@@ -6,7 +6,7 @@ pats={
 'tic':r'for a (moment|second|while|long time|beat)|said nothing|didn\'t say anything|didn\'t look at|without looking|without turning|very quietly|\bfiled\b|[Ss]omething in his chest|That was all|for a long (second|moment)',
 'banned':r'\b(delve|crucial|seamless|robust|vibrant|testament|highlight|leverage|showcase|enhance|tapestry|intricate|pivotal|realm|nuanced|meticulous|underscore|navigate|foster|embark|resonate)\w*',
 'negpar':r"\bnot (just |only )?\w+[,.] (but )?\w|, not \w+|wasn't \w+\. (It|He|She) was|didn't \w+[^.]{0,40}, (he|she|it) \w+ed|[Nn]ot because",
-'spelled':r'\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|hundred|first|second|third|fourth|fifth|once more)\b',
+'spelled':r'\b(once more)\b',  # number words are allowed now (Dec 4 rule: words except scores, times, money, labels, stats)
 'feeladv':r'\b\w+(ly)\b',
 }
 for k,p in pats.items():
