@@ -6102,7 +6102,7 @@ Sugawara's hands paused at the top.
 
 Sho saw it from the floor, still crouched where he'd landed, his palms on fire. He saw Sugawara look left, at Asahi. Then he saw him look away, toward the back row, where Shimada was already starting a run-up for a back attack.
 
-The safe ball. The ball that wouldn't run into 3 blockers.
+The safe ball. The ball that wouldn't run into three blockers.
 
 Sugawara's shoulders turned.
 
@@ -6112,9 +6112,9 @@ It came from Sho's own side of the net. Kageyama, in the back row, with his fist
 
 "KEEP SETTING HIM! UNTIL IT GOES THROUGH!"
 
-Sugawara didn't look at him. His hands were still up. His shoulders were still turned toward Shimada.
+Sugawara's hands were still up. His shoulders were still turned toward Shimada.
 
-Then, from the left, a voice Sho had heard once on a stairwell, low and soft and much too careful.
+Then, from across the net, a voice Sho had only ever heard low and soft and much too careful.
 
 Now it filled the gym.
 
@@ -6128,21 +6128,21 @@ Sugawara's shoulders turned back.
 
 The set went left, high and outside, the ace's ball, and it left his fingers without any pause at all.
 
-Sho was up. Tsukishima was beside him. Tanaka was coming across from the left, fast, closing the gap. 3 blockers again, the same 3, the same wall, and Sho went up with his elbows in and his thumbs up and his hands reaching over the net, the way he'd been taught, everything he had.
+Sho was up. Tanaka was already on the line, Tsukishima was beside him, and Sho closed the gap on Tsukishima's left. Three blockers again, the same three, and he went up with his elbows in and his thumbs up and his hands reaching over the net, the way he'd been taught, everything he had.
 
 Asahi's approach had no hitch in it.
 
 His arm came back and vanished, and came through.
 
-Sho felt the ball before he saw it. It hit the edge of his right hand and Tsukishima's left at the same time, at the seam between them, and it didn't care. It went through both of them like they were paper. Sho's fingers bent back. Something in his wrist sang. The ball blasted past his ear and hit the floor behind him so hard it bounced into the 2nd-floor railing.
+Sho felt the ball before he saw it. It hit the edge of his right hand and Tsukishima's left at the same time, at the seam between them, and it didn't care. It went through both of them like they were paper. Sho's fingers bent back. His wrist stung. The ball blasted past his ear and hit the floor behind him so hard it bounced into the second-floor railing.
 
-5-7.
+7-8.
 
 The gym went completely silent.
 
 Sho landed.
 
-He didn't turn around to look at where the ball had gone. For a second he didn't do anything. Then his left hand went down, by itself, and pressed against the side of his left knee.
+He didn't turn around to look at where the ball had gone. His left hand went down, by itself, and pressed against the side of his left knee.
 
 It didn't hurt. It hadn't hurt once in this body. His hand stayed there anyway, a beat too long, pressing on a joint that was perfectly fine.
 
@@ -6154,11 +6154,11 @@ He took his hand off his knee.
 
 ---
 
-On the other side of the net, Asahi was standing where he'd landed, staring at his own hand.
+On the other side of the net, Asahi hadn't moved from where he'd landed.
 
-Nishinoya was on his feet, standing very still in the back row with his arms at his sides, and his face was doing something that made Sho look away from it.
+Nishinoya was on his feet, standing very still in the back row with his arms at his sides, and he looked like he was about to cry.
 
-Sugawara was the one who moved. He walked over to Asahi and put a hand on his back, just for a second, and said something too quiet to hear. Asahi nodded without looking at him. Then Nishinoya came over and slapped them both on the back so hard Asahi staggered, and the sound came back into the gym all at once.
+Sugawara was the one who moved. He walked over to Asahi and put a hand on his back and said something too quiet to hear. Asahi nodded. Then Nishinoya came over and slapped them both on the back so hard Asahi staggered, and the sound came back into the gym all at once.
 
 "WHAT WAS THAT?!" Hinata was screaming. "KAGEYAMA! DID YOU SEE THAT?!"
 
@@ -6172,15 +6172,13 @@ Tanaka slammed into Sho from the side and threw an arm around his neck.
 
 "Yes, senpai," said Sho. "It was very educational."
 
-Tanaka laughed and let go and went back to his spot, still shaking his head. Daichi, in the back row, was smiling the way he'd smiled at Sugawara's first set: proud of somebody on the other team.
+Tanaka laughed and let go and went back to his spot, still shaking his head. Daichi, in the back row, was smiling, proud of somebody on the other team.
 
 On the sideline, Takeda-sensei was clasping his hands. "Nishinoya-kun's receiving! With him, they're invincible!"
 
 "No," said Ukai. "Saves like that don't happen every time. Not even for him." He was watching Asahi. "But that one did."
 
 ---
-
-The rest of the set belonged to the people it belonged to.
 
 Nishinoya scolded Asahi, loudly and at length, about how he couldn't jump anymore because he'd skipped a whole month. Asahi apologized in the specific tone of a big man who's been yelled at by a small one many times before. Daichi watched it from across the net with the face of someone hearing an old song on the radio.
 
@@ -6190,7 +6188,7 @@ Kageyama set Hinata a quick, eyes shut, and it hit the floor before Takinoue cou
 
 Hinata blinked at him. "I knew it was coming to me."
 
-Ukai stared at him for a long moment. Then he went back and sat down heavily on the bench beside Takeda, and Sho, who was closest to that side of the court, heard him mutter.
+Ukai stared at him. Then he went back and sat down heavily on the bench beside Takeda, and Sho, who was closest to that side of the court, heard him mutter.
 
 "Kageyama's a prodigy. A quick like that takes a year of practice, normally. He's got the ability." He rubbed his face. "But Suga's got the trust. Every one of them trusts Suga."
 
@@ -6206,7 +6204,7 @@ He jumped higher than Sho's block, higher than he had any right to. Asahi hit it
 
 19-25.
 
-"Good jump," Asahi said to Hinata, through the net, as they changed sides. He said it shyly, the way you'd hand someone a gift you weren't sure they wanted.
+"Good jump," Asahi said to Hinata, through the net, quietly, as they changed sides.
 
 Hinata's face lit up so bright it was hard to look at.
 
@@ -6214,25 +6212,23 @@ Ukai, on the bench, said, "A middle schooler blocking an adult," and shook his h
 
 ---
 
-As they changed sides, Ukai caught Sho by the shoulder for half a second.
+On the way to the other side, Ukai caught Sho by the shoulder for half a second.
 
 "Good block," Ukai said. "The first one. Your arms read it." He let go. "Your feet were late."
 
 Then he walked off before Sho could say anything.
 
-Sho stood there for a moment. Half a compliment and half a cut. He had no idea which part he was supposed to keep.
-
-He decided on both.
+Half a compliment and half a cut. Sho had no idea which part he was supposed to keep.
 
 ---
 
 In set 2, at 2-2, Hinata got hit in the face.
 
-He'd been staring at Asahi. He'd been staring at Asahi for the whole break, the way you'd stare at a mountain you'd just been told you couldn't climb, and when Asahi went up for a spike, Hinata was still staring, and he forgot to move.
+He'd been staring at Asahi. He'd been staring at Asahi for the whole break, and when Asahi went up for a spike, Hinata was still staring, and he forgot to move.
 
 The ball hit him square in the face. He went down like a dropped coat.
 
-Sho was first to him. He'd been closest, and he'd also been watching Hinata watch Asahi for 5 minutes and had seen this coming like a train. He crouched down with a towel.
+Sho was first to him. He'd been closest, and he'd also been watching Hinata watch Asahi for five minutes and had seen it coming. He crouched down with a towel.
 
 "Nice receive," Sho said. "Wrong body part."
 
@@ -6240,13 +6236,13 @@ Hinata, flat on his back, holding his nose, made a sound that might have been a 
 
 Then Kageyama's shadow fell over both of them, and Sho shut his mouth and stood up and stepped back.
 
-Kageyama looked down at Hinata for a long time.
+Kageyama looked down at Hinata.
 
-"You want to be the ace," Kageyama said. It wasn't a question.
+"You want to be the ace," Kageyama said.
 
 Hinata sat up slowly, the towel over his nose. He didn't deny it.
 
-Tsukishima, a few meters away, said something dry about how a decoy dreaming of being the ace was very touching. Kageyama ignored him. Sho walked to the other side of the court and picked up a ball that didn't need picking up and held it, because this one wasn't his, and he wasn't going to stand there and watch it like a show.
+Tsukishima, a few meters away, said something dry about how a decoy dreaming of being the ace was very touching. Kageyama ignored him. Sho walked to the other side of the court and picked up a ball that didn't need picking up and held it, because this one wasn't his.
 
 He heard pieces anyway. He heard Kageyama say Hinata couldn't be the ace. Not yet. He heard Kageyama say that Hinata had never once been blocked on Kageyama's sets. He heard him say: you can be the strongest decoy there is.
 
@@ -6262,21 +6258,21 @@ Kageyama's set was waiting for him there.
 
 3-2.
 
-Hinata landed and turned around, his nose still red, and Kageyama said, flatly, so that Sho had to strain to hear it: "That point counts the same as the ace's."
+Hinata landed and turned around, his nose still red, and Kageyama said, low, so that Sho had to strain to hear it: "That point counts the same as the ace's."
 
 Hinata looked at him. Then he grinned.
 
 "Decoys aren't lame anymore," he said.
 
-On the bench, Yamaguchi had his elbows on his knees and his chin in his hands, watching everything. Ennoshita sat next to him and didn't say anything. Both of them had the same look on their faces: people learning something from the outside.
+On the bench, Yamaguchi had his elbows on his knees and his chin in his hands, watching everything. Ennoshita sat next to him, watching too.
 
 ---
 
 Then Shimada started serving.
 
-The Neighborhood side was up 20-18. Shimada walked back to the end line in his SHIMADA MART polo, which he'd never changed out of, and bounced the ball twice, and looked across the net with a mild, friendly expression.
+Karasuno was down 18-20. Shimada walked back to the end line in his SHIMADA MART polo, which he'd never changed out of, and bounced the ball twice, and looked across the net with a mild, friendly expression.
 
-He tossed low. Barely above his head, no spin at all. 3 easy steps. A jump that went straight up, not forward. And he hit the ball with a flat, stiff hand, dead in the middle, and stopped his arm right there at contact, like a man knocking on a door.
+He tossed low. Barely above his head, no spin at all. Three easy steps. A jump that went straight up. And he hit the ball with a flat, stiff hand, dead in the middle, and stopped his arm right there at contact, like a man knocking on a door.
 
 Pop.
 
@@ -6284,13 +6280,13 @@ The ball came over the net low and flat, maybe half a meter above the tape. Sho 
 
 Hinata moved under it. He set his platform. And in the last meter the ball wobbled, lurched sideways like something had shoved it, and dropped, and went off Hinata's wrist into the bench.
 
-21-18.
+18-21.
 
-"Sorry, sorry!" Shimada called, cheerfully. He didn't look sorry at all. He looked like a man who'd been waiting all evening to do that.
+"Sorry, sorry!" Shimada called. He looked like a man who'd been waiting all evening to do that.
 
 He did it again. Same toss. Same pop. This time it went at the seam between Hinata and Daichi and changed its mind halfway there, and they both went for it, and neither of them got it.
 
-22-18.
+18-22.
 
 "Shimada," Takinoue said, "you're a jerk."
 
@@ -6302,13 +6298,13 @@ On the sideline, Takeda leaned over. "Ukai-kun, why does it move like that?"
 
 Sho, in the front row, was watching Shimada instead of the ball.
 
-Low toss. In line with the hitting shoulder. 3 steps. Up, not out. Flat hand, stiff wrist, contact in the middle of the ball. And the arm stopped dead. That was the whole trick. A float only floated if nothing put spin on it, and the easiest way to put spin on it was a follow-through.
+Low toss. In line with the hitting shoulder. Three steps. Straight up. Flat hand, stiff wrist, contact in the middle of the ball. And the arm stopped dead. That was the whole trick. A float only floated if nothing put spin on it, and the easiest way to put spin on it was a follow-through.
 
 He stopped his arm. He just stopped it.
 
-Shimada served 4 in a row, and Karasuno passed none of them. 24-18.
+Shimada served four in a row, and Karasuno passed none of them. 18-24.
 
-On the 5th, Daichi dug it. Badly: he got under it with everything he had and it went up high and ugly, and he hit the floor, and from the floor he said, very calmly, "Got it."
+On the fifth, Daichi dug it. Badly: he got under it with everything he had and it went up high and ugly, and he hit the floor, and from the floor he said, very calmly, "Got it."
 
 The ball went to Kageyama, and Hinata ran in as a decoy, and Kageyama went to Tanaka, and Tanaka hit it hard. Nishinoya was there. Of course he was. He dug it up perfect, a gift of a ball, and it floated down into Sugawara's hands.
 
@@ -6344,7 +6340,7 @@ There was a pause.
 
 Asahi lifted his head and looked at him.
 
-Then, for some reason, he turned and bowed to the first years too, just as deep. Hinata bowed back, panicked. Kageyama bowed back stiffly. Tsukishima didn't bow. Yamaguchi bowed twice to make up for it.
+Then he turned and bowed to the first years too, just as deep. Hinata bowed back, panicked. Kageyama bowed back stiffly. Tsukishima didn't bow. Yamaguchi bowed twice to make up for it.
 
 Sho bowed too. He held it for exactly as long as Asahi held his.
 
@@ -6372,7 +6368,7 @@ He was standing with his arms crossed and his feet apart, like a man who'd perso
 
 "We're not even," said Sho. "My block was prettier."
 
-Nishinoya stared at him. Then he grinned, a huge, delighted grin. "Your feet were LATE!"
+Nishinoya stared at him. Then he grinned. "Your feet were LATE!"
 
 "Everyone keeps telling me that."
 
@@ -6384,7 +6380,7 @@ He slapped Sho on the arm and went off to bother Asahi again.
 
 Shimada was changing his shoes by the door.
 
-Sho had prepared for this. He'd prepared for it since the 2nd ace. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
+Sho had prepared for this. He'd prepared for it since Shimada's second ace. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
 
 He bowed. "Shimada-san. I have a proposal. I'm talented, I'm very cheap to feed, I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
 
@@ -6404,13 +6400,11 @@ Sho stopped.
 
 "And look at the logo when you hit it. If you can still see it after, you didn't spin it." He picked up his bag. "Come by the store some Sunday. There's a lot behind it. I practice there."
 
-Sho stood in the doorway with his pitch half-finished and nothing to fight against, and felt something very strange, which was being completely disarmed by a man in a supermarket polo.
+Sho stood in the doorway with his pitch half-finished and nothing to fight against, completely disarmed by a man in a supermarket polo.
 
-Over Shimada's shoulder, he could see the bench. Yamaguchi was sitting there, still, staring at Shimada. He'd been staring at Shimada since the 1st ace.
+Over Shimada's shoulder, he could see the bench. Yamaguchi was sitting there, still, staring at Shimada. He'd been staring at Shimada since the first of those serves.
 
-Sho thought about it for exactly one second.
-
-"Can Yamaguchi come too?" he said.
+"Can Yamaguchi come too?" Sho said.
 
 Shimada glanced back at the bench. Yamaguchi went red to the ears and looked at the floor very fast.
 
@@ -6420,7 +6414,7 @@ Sho walked over to the bench. Yamaguchi was still looking at the floor.
 
 "Sundays," said Sho. "Behind Shimada Mart. I'll come get you."
 
-Yamaguchi looked up. His face did 3 different things very quickly.
+Yamaguchi looked up. His face did three different things very quickly.
 
 "...Okay," he said.
 
@@ -6428,19 +6422,19 @@ Yamaguchi looked up. His face did 3 different things very quickly.
 
 Ukai, grumbling, had gone across the road to the shop and come back with a bag of meat buns, which he dropped on the bench without a word and walked away from like it had nothing to do with him.
 
-Sho took 2.
+Sho took two.
 
 Asahi was sitting on the step outside the gym, alone, in the dark, his bag beside him. The streetlight made him look even bigger.
 
-Sho sat down a step above him and held out the 2nd bun.
+Sho sat down a step above him and held out the second bun.
 
 Asahi looked at it. Then up at Sho.
 
 "You're not going to say anything about the game?"
 
-"You owe me 2 meat buns now," said Sho. "That's all I've got."
+"You owe me two meat buns now," said Sho. "That's all I've got."
 
-Asahi stared at him. Then he laughed. It came out a little wet, and he wiped his eyes with the back of his wrist, and he took the meat bun.
+Asahi stared at him. Then he laughed. It came out shaky, and he wiped his eyes with the back of his wrist, and he took the meat bun.
 
 They ate on the step without saying anything else. After a while, Nishinoya came out and sat on Asahi's other side and stole half of Asahi's bun, and Asahi let him, and Sho got up and went home.
 
@@ -6448,25 +6442,25 @@ They ate on the step without saying anything else. After a while, Nishinoya came
 
 At dinner, his mother asked if they'd won.
 
-"Lost," said Sho. "2-0. Against a bunch of 26-year-olds."
+"Lost," said Sho. "2-0. Against a bunch of twenty-six-year-olds."
 
 "Ah," said his father.
 
-Mio said nothing at all. She finished her rice. Then she got up, went to the fridge, came back, and put a pudding cup down beside his plate without a word.
+Mio finished her rice. Then she got up, went to the fridge, came back, and put a pudding cup down beside his plate without a word.
 
 Sho looked at it. Then at her.
 
 She was already looking at the TV.
 
-Nobody said anything about the bet.
+Nobody mentioned the bet.
 
 ---
 
-Upstairs, he opened the notebook and turned back to the page from the walk home a week ago.
+Upstairs, he opened the notebook and turned back to the page from the walk home last Wednesday.
 
 > **Asahi.** Ace. Got blocked until he stopped asking for the ball.
 
-He looked at it for a long time. Then he picked up his pen and drew a single straight line through the last 5 words.
+He picked up his pen and drew a single straight line through the last five words.
 
 Underneath it, he wrote:
 
@@ -6484,7 +6478,7 @@ He fell asleep before he could think about why that mattered.
 
 **Continuity (ch 14)**
 
-- Canon covered: Suga starting to set Shimada a back attack, Kageyama yelling across the net to keep setting Asahi, Asahi calling for the ball ("SUGA! ONE MORE!"), the spike through the triple block (5-7), Hinata awed then "It's our turn now", Kageyama's "Don't get scared now", Ukai's "saves like that don't happen every time", Noya scolding Asahi about his jump, Ukai asking Hinata how he knew to jump ("I knew it was coming to me"), Ukai's "Kageyama's a prodigy, but Suga has the trust", "why didn't anyone tell me this team was this good" / "I did, several times", set 1 ending 19-25 on Asahi's spike off Hinata's block, Ukai doubting Hinata as a middle blocker, Hinata hit in the face at 2-2 in set 2 while staring at Asahi, Kageyama's decoy talk, announcing the set to the opponents, the "same one point" line, "decoys aren't lame anymore", Shimada's 4 straight jump float aces (20-18 to 24-18), Takinoue's "you're a jerk", Daichi's dig, the last rally (Hinata decoy, Tanaka spike, Noya dig, Suga sets Asahi), Ukai's verdict that receiving is the biggest problem, Asahi asking to come back, Daichi's "ace in name only, a greenhorn".
+- Canon covered: Suga starting to set Shimada a back attack, Kageyama yelling across the net to keep setting Asahi, Asahi calling for the ball ("SUGA! ONE MORE!"), the spike through the triple block (7-8; was 5-7 before ch 13's pickup score was rebuilt), Hinata awed then "It's our turn now", Kageyama's "Don't get scared now", Ukai's "saves like that don't happen every time", Noya scolding Asahi about his jump, Ukai asking Hinata how he knew to jump ("I knew it was coming to me"), Ukai's "Kageyama's a prodigy, but Suga has the trust", "why didn't anyone tell me this team was this good" / "I did, several times", set 1 ending 19-25 on Asahi's spike off Hinata's block, Ukai doubting Hinata as a middle blocker, Hinata hit in the face at 2-2 in set 2 while staring at Asahi, Kageyama's decoy talk, announcing the set to the opponents, the "same one point" line, "decoys aren't lame anymore", Shimada's 4 straight jump float aces (18-20 to 18-24, Karasuno first, as the prose now gives them), Takinoue's "you're a jerk", Daichi's dig, the last rally (Hinata decoy, Tanaka spike, Noya dig, Suga sets Asahi), Ukai's verdict that receiving is the biggest problem, Asahi asking to come back, Daichi's "ace in name only, a greenhorn".
 - Inferred or invented: final score 18-25 in set 2 (canon gives 24-18 then Asahi's winner); Asahi calling "Suga" by name (canon only says he called for the ball); "you never filed a withdrawal form", "Okaeri" / "Tadaima", and Asahi bowing to the first years are mine; Ukai's meat buns after the match.
 - Triple block fix: Sho, Tsukishima and Tanaka (with Sho front row at opposite, Kageyama is back row). Asahi's spike went through the seam between Sho's right hand and Tsukishima's left.
 - Sho's reaction: hand pressed to his healthy left knee a beat too long; one flash of the Osaka gym ("a setter calling his name and him not raising his hand"); said only "...Heavy."
@@ -6494,11 +6488,14 @@ He fell asleep before he could think about why that mattered.
 - Sho and Noya: "We're even." "My block was prettier." "Your feet were LATE!"
 - Sho and Suga: Suga rubs his right fingertips after setting Asahi; Sho walked away to give him the moment.
 - Sho and Shimada: Sho's full pitch was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the lot behind Shimada Mart. Sho asked for Yamaguchi to come too (in canon, Yamaguchi later learns from Shimada; this keeps it his).
-- Sho and Asahi: the 2nd meat bun on the gym step. "You're not going to say anything about the game?" "You owe me 2 meat buns now. That's all I've got." Asahi never thanks Sho for the block. Noya came out and stole half Asahi's bun.
-- Family: lost 2-0 "against a bunch of 26-year-olds". Mio silently put a pudding cup by Sho's plate. Nobody mentioned the bet.
+- Sho and Asahi: the 2nd meat bun on the gym step. "You're not going to say anything about the game?" "You owe me two meat buns now. That's all I've got." Asahi never thanks Sho for the block. Noya came out and stole half Asahi's bun.
+- Family: lost 2-0 "against a bunch of twenty-six-year-olds". Mio silently put a pudding cup by Sho's plate. Nobody mentioned the bet.
 - Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues. His left knee didn't hurt all night.
 - No status card.
+- Editorial pass (Dec 4, 2026): the second triple block now matches ch 13's climax: Tanaka already on the line, Tsukishima beside him, Sho closing the gap on Tsukishima's left (so "with Sho front row at opposite" above is stale: Sho is on the left wing, Nov 13; the seam between Sho's right hand and Tsukishima's left is unchanged). Asahi's call comes "from across the net", from a voice Sho "had only ever heard low and soft and much too careful" (they spoke at the net post in ch 13, so the old stairwell line is gone). After the spike Asahi "hadn't moved from where he'd landed" (the third "staring at his own hand" dropped). Breakthrough score 7-8. Set 2 scores are all Karasuno first (18-20, 18-21, 18-22, 18-24, 18-25). Numbers follow the Dec 4 rule in the prose and in the quotes above; the notebook keeps its digits.
+- In the "Next" bullet below, "first status card rank-up" is stale: status cards are retired (Nov 22).
 - Next: Ch 15, Golden Week training camp, Hinata gets #10, stories of Ikkei's old training; first status card rank-up.
+- Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): "Shimada's second ace" / "the first of those serves" (so "ace" can't be read as Asahi); Asahi's laugh "came out shaky".
 
 ## Chapter 15: Rice cooker
 

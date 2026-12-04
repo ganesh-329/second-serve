@@ -29,7 +29,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 11 | The ace who left | 3,949 | light, no split | done | 1 | about 3,815 (-3.4%); in arc1.md Dec 4 |
 | 12 | 40 yen | 3,807 | light, no split | done | 1 | about 3,705 (-2.7%); in arc1.md Dec 4 |
 | 13 | Neighborhood | 3,411 | light, no split | done | 1 | about 3,420 (+0.3% after Ganesh's line fixes); in arc1.md Dec 4 |
-| 14 | Call for the ball | 3,180 | light (maker's assessment) | awaiting-user-ok | 1 | about 2,998 (-5.7%); revised/ch14.md + ch14_cont.md |
+| 14 | Call for the ball | 3,180 | light (maker's assessment) | done | 1 | 2,994 (-5.8%); in arc1.md Dec 4 |
 | 15 | Rice cooker | 2,103 | light (maker's assessment) | awaiting-user-ok | 2 | 2,040 (-3.0%); revised/ch15.md + ch15_cont.md |
 | 16 | Prime number | 1,767 | light (maker's assessment) | awaiting-user-ok | 2 | 1,709 (-3.3%); revised/ch16.md + ch16_cont.md |
 | 17 | Garbage Dump | 2,307 | light (maker's assessment) | awaiting-user-ok | 1 | 2,281 (-1.1%); revised/ch17.md + ch17_cont.md |
@@ -71,6 +71,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 Status values: `queued`, `drafting`, `checking`, `awaiting-user-ok`, `done`, `escalated`.
 
 ## Flags (for the user; the loop does not resolve these itself)
+- Ch 21 Continuity block keeps the old stat letter "Serve stays D." as history; stat letters are retired (Nov 22). Not in the prose.
 
 1. **Length rule conflict.** The golden rule in `CLAUDE.md` and `NEW_CHAT_PROMPT.md` says chapters are "slow and stretched" at about 4,000 to 5,500 words. The editorial prompt asks for a modest reduction. For the chapters 1 to 13 pass the editorial prompt governs (recorded in `CLAUDE.md`). Open: does the same apply to chapter 14 onward?
 2. **Style rule conflict.** The user's standing hard rule bans negative parallelisms ("Not X. Y.", "It wasn't X. It was Y.") in any form. The editorial prompt says not to ban such constructions mechanically. The loop keeps the standing ban and treats the editorial prompt's "don't ban mechanically" as applying to the other repetition patterns (A to E). Open: confirm or change.
