@@ -42,6 +42,7 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 ## Story rules
 - Sho is an ACE (outside hitter) being built. Receive, defense and the eye are the all-rounder layer of an ace. At least 1 line of the ace in every chapter.
 - The eye in ch 1 to 26 is the partial awakening: it fires on its own, about a blink early, never on command. It shows the hitter's or setter's body, never where the ball lands; Sho's own tape memory turns a swing into a place. Nobody treats it as shocking; Sho never announces it. One forced fusion in ch 27.
+- The eye's "ghost" (Ganesh, Dec 4): it is Sho's own brain drawing what a body is about to do, a blink early, from the tells it reads; nothing is really on the court and nobody else sees anything. Ch 5 says so once at the first firing. Keep the look (silence, points of light, the burning limb, the ghost) and the costs; when a later line names the ghost, keep it plain enough that a reader knows it means that picture.
 - Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror in prose.
 - Sho is shameless about himself and never cruel. Out loud he's a polite 15-year-old; analyst jargon stays in his head. He never calls Tsukishima's blocks (ch 4: "Don't do that again.").
 - Canon is a starting point: Sho changes matches near him. Protected canon moments stay with their owners.
