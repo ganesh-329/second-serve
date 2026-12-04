@@ -5591,9 +5591,9 @@ Kageyama bowed, a short, stiff bow, and walked away from the net post with his f
 
 Sugawara turned round.
 
-Sho was the closest person to him. He had a ball in each hand. He saw Sugawara see him, and see what he'd heard, and then remember Wednesday.
+Sho was the closest person to him. He had a ball in each hand. He saw Sugawara see him, and see what he'd heard, and then remember the extra sets on Wednesday.
 
-"You noticed, didn't you," Sugawara said quietly. "Wednesday. The third high one. When I held it."
+"You noticed, didn't you," Sugawara said quietly. "On Wednesday. The third high set I gave you. My hands held on to it."
 
 "I didn't tell anybody."
 
