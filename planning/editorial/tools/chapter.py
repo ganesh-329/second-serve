@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Chapter tools for arc1.md (chapters 1 to 18).
+"""Chapter tools for arc1.md (ch 1 to 18), arc2.md (19 to 34) and arc3.md (35 to 50).
 
   chapter.py stats [FIRST LAST]       prose words per chapter (default 1 to 13) and the total
   chapter.py extract N OUTDIR         writes OUTDIR/chNN_prose.md and OUTDIR/chNN_cont.md (LF)
-  chapter.py replace N PROSE CONT     rewrites chapter N of arc1.md in place, CRLF kept
-  chapter.py check                    verifies extract then replace is a no-op for chapters 1 to 13
+  chapter.py replace N PROSE CONT     rewrites chapter N of its arc file in place, CRLF kept
+  chapter.py check [FIRST LAST]       verifies extract then replace is a no-op (default 1 to 13)
   chapter.py facts N PROSE            lists quoted lines, *italic* thoughts and scores named in chapter N's
                                       current Continuity block that are missing from PROSE (a prompt for
                                       human or checker judgement, since Continuity bullets paraphrase)
@@ -19,11 +19,26 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-ARC = ROOT / "arc1.md"
+ARCS = ((1, 18, "arc1.md"), (19, 34, "arc2.md"), (35, 50, "arc3.md"))
 
 
-def read_arc():
-    return ARC.read_text(encoding="utf-8", newline="")
+def arc_for(n):
+    for first, last, name in ARCS:
+        if first <= n <= last:
+            return ROOT / name
+    raise SystemExit(f"chapter {n}: no arc file covers it (1 to 50)")
+
+
+def read_arc(n):
+    return arc_for(n).read_text(encoding="utf-8", newline="")
+
+
+def trail(text, n):
+    """The line endings the file already has after the chapter's Continuity block (usually CRLF CRLF;
+    ch 25 has a single CRLF; the last chapter of an arc has whatever the file ends with). Kept as is."""
+    start, end = bounds(text, n)
+    chunk = text[start:end]
+    return chunk[len(chunk.rstrip("\r\n")):]
 
 
 def bounds(text, n):
@@ -50,10 +65,9 @@ def words(prose):
 
 def cmd_stats(args):
     first, last = (int(args[0]), int(args[1])) if len(args) == 2 else (1, 13)
-    text = read_arc()
     total = 0
     for n in range(first, last + 1):
-        prose, _ = split_chapter(text, n)
+        prose, _ = split_chapter(read_arc(n), n)
         title = prose.split("\n", 1)[0].replace("## ", "")
         w = words(prose)
         total += w
@@ -64,14 +78,15 @@ def cmd_stats(args):
 def cmd_extract(args):
     n, out = int(args[0]), Path(args[1])
     out.mkdir(parents=True, exist_ok=True)
-    prose, cont = split_chapter(read_arc(), n)
+    prose, cont = split_chapter(read_arc(n), n)
     (out / f"ch{n:02d}_prose.md").write_text(prose + "\n", encoding="utf-8", newline="")
     (out / f"ch{n:02d}_cont.md").write_text(cont + "\n", encoding="utf-8", newline="")
     print(f"wrote {out}/ch{n:02d}_prose.md ({words(prose)} words) and ch{n:02d}_cont.md")
 
 
-def build(prose_text, cont_text):
-    return (prose_text.rstrip("\n") + "\n\n" + cont_text.strip("\n") + "\n\n").replace("\r\n", "\n").replace("\n", "\r\n")
+def build(prose_text, cont_text, end="\r\n\r\n"):
+    body = (prose_text.rstrip("\n") + "\n\n" + cont_text.strip("\n")).replace("\r\n", "\n").replace("\n", "\r\n")
+    return body + end
 
 
 def cmd_replace(args):
@@ -82,11 +97,12 @@ def cmd_replace(args):
         raise SystemExit(f"prose file must start with '## Chapter {n}:'")
     if not re.match(r"\*\*Continuity \(ch %d\b" % n, cont.lstrip()):
         raise SystemExit(f"continuity file must start with '**Continuity (ch {n}...'")
-    text = read_arc()
+    text = read_arc(n)
     start, end = bounds(text, n)
-    new = text[:start] + build(prose, cont) + text[end:]
-    ARC.write_text(new, encoding="utf-8", newline="")
-    print(f"replaced chapter {n}: {end - start} -> {len(build(prose, cont))} chars")
+    built = build(prose, cont, trail(text, n))
+    new = text[:start] + built + text[end:]
+    arc_for(n).write_text(new, encoding="utf-8", newline="")
+    print(f"replaced chapter {n} in {arc_for(n).name}: {end - start} -> {len(built)} chars")
 
 
 SKIP_BULLET = re.compile(r"^\s*-\s*\**(for ch|next|review fixes)", re.I)
@@ -113,7 +129,7 @@ def cmd_facts(args):
     n = int(args[0])
     prose_tokens = tokens(Path(args[1]).read_text(encoding="utf-8"))
     prose_bigrams = set(zip(prose_tokens, prose_tokens[1:]))
-    cont = split_chapter(read_arc(), n)[1].replace("\u201c", '"').replace("\u201d", '"')
+    cont = split_chapter(read_arc(n), n)[1].replace("\u201c", '"').replace("\u201d", '"')
     wanted = []
     for line in cont.split("\n"):
         if SKIP_BULLET.match(line):
@@ -139,16 +155,17 @@ def cmd_facts(args):
         print("  missing score: ", x)
 
 
-def cmd_check(_):
-    text = read_arc()
+def cmd_check(args):
+    first, last = (int(args[0]), int(args[1])) if len(args) == 2 else (1, 13)
     bad = 0
-    for n in range(1, 14):
+    for n in range(first, last + 1):
+        text = read_arc(n)
         prose, cont = split_chapter(text, n)
         start, end = bounds(text, n)
-        if build(prose, cont) != text[start:end]:
+        if build(prose, cont, trail(text, n)) != text[start:end]:
             print(f"chapter {n}: round trip differs")
             bad += 1
-    print("round trip OK for chapters 1 to 13" if not bad else f"{bad} chapter(s) differ")
+    print(f"round trip OK for chapters {first} to {last}" if not bad else f"{bad} chapter(s) differ")
     sys.exit(1 if bad else 0)
 
 
