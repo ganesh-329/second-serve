@@ -20,7 +20,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 2 | The wig | 4,611 | moderate, no split | done | 1 | in arc1.md Dec 4 |
 | 3 | Dawn reps | 4,802 | light, no split | done | 2 | about 4,650 (-3%); in arc1.md Dec 4 |
 | 4 | The King | 4,814 | moderate, no split | done | 2 | about 4,745 (-1.5%); in arc1.md Dec 4 |
-| 5 | Eyes closed | 3,345 | light, no split | awaiting-user-ok | 2 | about 3,240 (-3%) |
+| 5 | Eyes closed | 3,345 | light, no split | awaiting-user-ok | 2 | about 3,255 (-3%) |
 | 6 | Jackets | 3,600 | moderate, no split | queued | 0 | |
 | 7 | Blue castle | 4,847 | moderate, no split | queued | 0 | |
 | 8 | Bottle cap | 4,435 | moderate, no split | queued | 0 | |
