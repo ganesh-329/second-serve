@@ -25,7 +25,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 7 | Blue castle | 4,847 | moderate, no split | done | 2 | 4,700 (-3.0%); in arc1.md Dec 4 |
 | 8 | Bottle cap | 4,435 | moderate, no split | done | 1 | 4,333 (-2.3%); in arc1.md Dec 4 |
 | 9 | Grand King | 4,620 | light, no split | done | 2 | about 4,552 (-1.5%); in arc1.md Dec 4 |
-| 10 | Guardian deity | 4,079 | light, no split | awaiting-user-ok | 1 | 4,013 (-1.6%); revised/ch10.md + ch10_cont.md |
+| 10 | Guardian deity | 4,079 | light, no split | done | 1 | 4,013 (-1.6%); in arc1.md Dec 4 |
 | 11 | The ace who left | 3,949 | moderate, no split | queued | 0 | |
 | 12 | 40 yen | 3,807 | moderate, no split | queued | 0 | |
 | 13 | Neighborhood | 3,411 | light, no split | queued | 0 | |
@@ -116,3 +116,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: ch 9 revised (light per Ganesh's E8 pick; set 3 run-in rewritten so it stops copying ch 8; Daichi's slide at Oikawa's contact; Continuity quotes match the prose; ch 13 to ch 15 ref). Checker REJECT on attempt 1 (run-in still echoed ch 8, 2 wording fixes), APPROVE on attempt 2. "Barely spinning" flagged for Ganesh. Waiting for his OK.
 - Dec 4: Ganesh OK on ch 9 (07:30 UTC) and dropped "barely spinning" from its Continuity; in arc1.md, round trip OK. Ch 10 drafting.
 - Dec 4: ch 9 gate line changed at Ganesh's request ("...I watched." now "No," he said. "I watched him. Every practice, for a whole year."). Ch 10 revised (4,013, -1.6%), checker APPROVE on attempt 1. Checker flags 2 stale Continuity notes in ch 10 (ch 11 opens at 4:15 Thursday, not end of practice; ch 13's "Two weeks ago" note done). Waiting for Ganesh.
+- Dec 4: Ganesh OK on ch 10 (07:41 UTC) with both stale Continuity notes fixed; in arc1.md, round trip OK. Ch 11 drafting (light, pending E8 pick).
