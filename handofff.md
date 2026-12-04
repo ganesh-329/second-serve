@@ -93,7 +93,7 @@ Read this first, then the story bible's "Canon and divergence", "Soul sheet", "P
 - **Not mushy either.** No speeches, no therapy language, no soft-voiced reassurance. But sincere moments are allowed to land plainly in the character's own words (canon is earnest), and they don't need a joke after them.
 - No AI narration tics: "didn't look at", "without turning his head", "said nothing", "for a second", "very quietly", "That was all", "Something in his chest", "filed that", "decided not to comment", 1-line stoic paragraphs after every exchange, 1-to-3-word answers every time, narrator explaining subtext, adverbs that name a feeling ("miserably", "warmly", "delighted").
 - Sho's inner voice: mostly plain thoughts, with Lloyd Frontera shamelessness and cold analysis underneath. Anime references 1 or 2 per chapter; analyst jargon mostly stays in his head. Out loud he's a polite 15-year-old. Italics, sparingly.
-- No em dashes. No negative parallelisms ("Not X. Y.", "didn't X, did Y", concession plus pivot), dialogue included. No banned AI words. Numbers as digits. Narration never names feelings.
+- No em dashes. No negative parallelisms ("Not X. Y.", "didn't X, did Y", concession plus pivot), dialogue included. No banned AI words. Numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired). Narration never names feelings.
 - Sho is never scared of his power. Rattled for 1 beat at most, then he analyzes and trains twice as hard.
 - Rivalries are healthy, and Tanaka's arc stays his. Ukai stays the coach: Sho tells him what he sees, Ukai decides.
 - Status card only when a rank changes, for readers only. (The old "Don't edit ch 1 and 2" rule is lifted for the revision.)
@@ -107,7 +107,7 @@ Read this first, then the story bible's "Canon and divergence", "Soul sheet", "P
    - (b) **Interactions agent** (opus). Most important, never dropped. Writes the 2 or 3 main conversations in full as finished prose, plus smaller beats, following "How these people talk". Give it the bible's rules and the canon voice notes in the brief. Its drafts get checked line by line for the artificial tells before use. The Projects tool may not exist inside subagents, so paste or file the key context (ch 3 excerpt, last Continuity block, playbook) into the brief.
    - (c) A topic agent specific to this chapter (sonnet), citing real sources.
 3. Draft at ch 3 pace, ending with a "**Continuity (ch N)**" bullet block that separates verified canon from invented.
-4. Mechanically scan for dashes, negative parallelisms, banned words, banned tics, named feelings and spelled-out numbers.
+4. Mechanically scan for dashes, negative parallelisms, banned words, banned tics, named feelings and digits that should be words.
 5. Run a fresh reviewer agent: the artificial-dialogue tells first, then continuity against the last 2 or 3 chapters, canon accuracy, score and rotation logic (a team keeps serving only while it wins rallies; pinch-server rule: only the replaced starter can come back for him), the tics, voices, mush count, and pace.
 6. Fix everything, insert into the Arc 2 doc, export, save to the project, and update this handoff.
 

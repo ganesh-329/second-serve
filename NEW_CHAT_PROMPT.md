@@ -15,7 +15,7 @@ I reread the early chapters and the soul was corrupted in most of them: the conv
 
 **Done so far:** ch 1 to 13 are revised (Ball to the face, The wig, Dawn reps, The King, Eyes closed, Jackets, Blue castle, Bottle cap, Grand King, Guardian deity, The ace who left, 40 yen, Neighborhood). The chapter count grew by 5 (Option B), and everything is renumbered: Arc 1 is ch 1 to 18, Arc 2 ch 19 to 34, Arc 3 ch 35 to 50, Arc 4 ch 51 to 72. The old-to-new table is `planning/revision/CHAPTER_MAP.md`.
 
-**Next:** ch 14 "Call for the ball" (Suga POV). The handoff's "Next" line has the details.
+**Next:** the editorial pass (ch 1 to 34 full, 35 to 50 light) per `planning/automation/RUN.md` and `planning/editorial/STATE.md`, per-chapter approval (Dec 4). The handoff's "Next" line has the current chapter.
 
 ## The heart of it (my words)
 THE CONVERSATIONS ARE THE SOUL OF CHAPTERS. ORCHESTRATE THE CHAPTERS BEAUTIFULLY.
@@ -49,7 +49,7 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 ## Style rules (hard)
 - No em dashes or en dashes.
 - No negative parallelisms in ANY form: no "Not X. Y.", "X, not Y", "It wasn't X. It was Y.", concession-then-pivot, or "didn't X, he Y". Say what is.
-- Numbers as digits, including "1st" and "2nd". Exception (Ganesh, Dec 4): when "one" is a pronoun or idiom, spell it out: "the one who...", "that one", "the next one", "one by one", "no one". Digits stay for counts and numbers ("1 hand", "1 in 4", "set 1", scores).
+- Numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired).
 - Contractions, short paragraphs, plain and specific words.
 - Banned words: delve, crucial, seamless, robust, vibrant, testament, highlight, leverage, showcase, enhance, and the rest of the AI-word list in my preferences.
 - Banned tics: "for a moment", "for a second", "for a while", "for a long time", "said nothing", "didn't say anything", "didn't look at", "without looking", "without turning", "very quietly", "filed", "Something in his chest", "That was all".
@@ -67,7 +67,7 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 1. **Audit:** read the chapter's sections in the 01 to 05 audits, the 07 or 08 plan and the 10 ledger (old numbers), plus the current text.
 2. **Plan:** what stays, what gets rebuilt, which scenes to add or slow down, the 2 or 3 main conversations with each person's want, and the hook.
 3. **Draft** in the scratchpad.
-4. **Grep** the draft for dashes, tics, negative parallelisms and spelled-out numbers, and fix them.
+4. **Grep** the draft for dashes, tics, negative parallelisms and digits that should be words, and fix them.
 5. **Review:** a strict report-only reviewer agent on the draft (golden rule, canon, volleyball logic, continuity with every later chapter that relies on it, style).
 6. **Fix** what it finds, or rewrite.
 7. **Replace** the chapter in place in `arc1.md` or `arc2.md`, keeping CRLF line endings (a Python script that reads with newline='' works).
@@ -76,4 +76,4 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 
 Reply to me in plain, short, direct English. Check your own grammar. Don't paste back long summaries of what you wrote.
 
-Start by reading the files, then finish ch 7.
+Start by reading the files, then take the next chapter from `planning/editorial/STATE.md`.

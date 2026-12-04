@@ -21,11 +21,11 @@ MY DECISIONS
 - Sho's mind is far ahead of his body. His body earns it: visible, measurable weaknesses in strength, stamina under match conditions, landing mechanics and repeated jumping, fixed over time by training on the page.
 - Sho is an ace (outside hitter) being built and plays the wing. Receive, defense and the eye are the all-rounder layer of an ace. Never make him excessively competent.
 - Canon is a starting point: Sho changes matches near him; protected canon moments stay with their owners.
-- Hard style rules: no em dashes or en dashes; no negative parallelisms in any form; numbers as digits; contractions; short plain paragraphs; no banned AI words or tics (NEW_CHAT_PROMPT.md has the list). Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror.
+- Hard style rules: no em dashes or en dashes; no negative parallelisms in any form; numbers as words, digits only where a digit is the natural form (scores, times, money, jersey numbers, stats); contractions; short plain paragraphs; no banned AI words or tics (NEW_CHAT_PROMPT.md has the list). Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror.
 - Never fabricate sources, scores, test results or "verified" claims. Say what you checked and what you didn't.
 
 WHAT TO WORK ON
-The current job is not written here. handofff.md says what's next, and planning/editorial/STATE.md tracks the editorial pass on ch 1 to 13 while it runs. If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. If a newer rule conflicts with an older one, flag it and ask me.
+The current job is not written here. handofff.md says what's next, and planning/editorial/STATE.md tracks the editorial pass (ch 1 to 34 full, 35 to 50 light; planning/automation/RUN.md) while it runs. If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. If a newer rule conflicts with an older one, flag it and ask me.
 
 HOW TO WORK
 - Plan first, then draft, then check: grep for style breaks, run a strict report-only reviewer (skills in .claude/skills), fix, then replace in place keeping CRLF line endings. Update handofff.md, commit and push.

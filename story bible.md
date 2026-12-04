@@ -1114,7 +1114,7 @@ Conversations are still the user's top priority. This replaces the Oct 29 playbo
  
 - Plain. "He said." Simple actions. One simile in a while, not one per gesture.
 - Still avoid the user's listed tics: "didn't look at", "without turning his head", "For a moment", "Something in his chest", "That was all", "filed that", stoic 1-line paragraphs after every exchange, the narrator explaining subtext. Don't replace them with ornate substitutes.
-- No em dashes, no negative parallelisms ("Not X. Y.", "It wasn't X, it was Y"), numbers as digits, no banned AI words.
+- No em dashes, no negative parallelisms ("Not X. Y.", "It wasn't X, it was Y"), numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired), no banned AI words.
 ### Canon voices (short notes)
  
 - **Hinata:** loud, short bursts, sound words ("the ball went whoosh"), lots of questions and "amazing!", honest, scared then fired up. Polite to seniors.

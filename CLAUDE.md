@@ -23,8 +23,8 @@ How it is run:
 - Goal: `planning/editorial/GOAL.md` (skill `editorial-goal`). Loop: `planning/editorial/LOOP.md` (skill `editorial-loop`). Checker rubric: skill `editorial-review`. Binding rules: `planning/editorial/loop-constraints.md`. Ledger: `planning/editorial/STATE.md`. Tools: `planning/editorial/tools/`.
 - Phase 1 (assessment and proposed chapter map) is report-only and ends at a hard gate. Phase 2 starts only on the user's own message approving the map, then 1 chapter per iteration with a separate checker; per-chapter approval is on by default.
 - For this pass the editorial prompt governs length: the 4,000 to 5,500 word target in the golden rule does not apply to chapters 1 to 13 here. "Never lag, never artificial, always soul" still stands.
-- The standing hard style rules in `NEW_CHAT_PROMPT.md` (no dashes, digits for numbers, no negative parallelisms in any form) still apply until the user says otherwise. See `STATE.md` Flags.
-- Chapter 14 (the Suga POV) is on hold until the user says whether these editorial rules apply to it.
+- The standing hard style rules in `NEW_CHAT_PROMPT.md` (no dashes, numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired), no negative parallelisms in any form) still apply until the user says otherwise. See `STATE.md` Flags.
+- Chapter 14 (the Suga POV) was on hold; `planning/automation/RUN.md` (Dec 4) puts ch 14 to 34 in the pass and a light pass on 35 to 50. The pass now runs in a project thread with per-chapter approval (Ganesh, Dec 4).
 
 ## Skills in this repo
 
