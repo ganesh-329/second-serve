@@ -49,7 +49,7 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 ## Style rules (hard)
 - No em dashes or en dashes.
 - No negative parallelisms in ANY form: no "Not X. Y.", "X, not Y", "It wasn't X. It was Y.", concession-then-pivot, or "didn't X, he Y". Say what is.
-- Numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired).
+- Numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired). Notebook entries keep their digits, but a pronoun "one" is spelled out there too ("Picks the one who'll mind most."; Ganesh, Dec 4).
 - Contractions, short paragraphs, plain and specific words.
 - Banned words: delve, crucial, seamless, robust, vibrant, testament, highlight, leverage, showcase, enhance, and the rest of the AI-word list in my preferences.
 - Banned tics: "for a moment", "for a second", "for a while", "for a long time", "said nothing", "didn't say anything", "didn't look at", "without looking", "without turning", "very quietly", "filed", "Something in his chest", "That was all".
