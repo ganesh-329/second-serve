@@ -3212,13 +3212,13 @@ The whistle went. Oikawa walked in, 1 step, 2, and threw the ball up.
 
 The gym went silent.
 
-Sho knew the silence. It had come in the 3v3 on Hinata's first freak quick, and at Golden Week, and once more against Date Tech, always on its own, never when he asked. The crowd and the drums and the squeak of shoes all went somewhere far off, as if somebody had shut a door. Oikawa turned into points of light. Shoulder, elbow, wrist, hips, knees, a skeleton made of light hanging in the air over the end line, and the brightest point of all was his right hand, burning white.
+Sho knew the silence. It had come in the 3v3 on Hinata's first freak quick, and at Golden Week, and once more against Date Tech, always on its own, never when he asked. The crowd and the drums and the squeak of shoes all went somewhere far off, as if somebody had shut a door. And everything about Oikawa came at him at once. Shoulder, elbow, wrist, hips, knees, the ball hanging in the air over the end line, the right hand coming back, and where he was looking.
 
-A ghost peeled off the hand, 1 blink early, and swung. Sho saw its path. It went across the ball and down, and the line it drew pointed at his own right hip, half a step from the seam, deep.
+His gut added it up before the hand reached the ball. Time seemed to slow, and Sho knew where the serve was going. Oikawa would hit the top of the ball so it dove late, and it would come down deep, at Sho's own right hip, half a step from the seam between him and Daichi.
 
 He moved before Oikawa hit it.
 
-He took 1 step back and to the right and dropped his hips. He kept his arms still and put them where the ghost had pointed and let the platform sit there. Then the sound came back, all at once, the smack of the serve and the drums and someone on the 2nd floor screaming, and the ball was already on him. It dove in the last 3 meters exactly the way it did on the page, and it dove into his forearms because they were already there.
+He took 1 step back and to the right and dropped his hips. He kept his arms still and put them where the read had said and let the platform sit there. Then the sound came back, all at once, the smack of the serve and the drums and someone on the 2nd floor screaming, and the ball was already on him. It dove in the last 3 meters exactly the way it did on the page, and it dove into his forearms because they were already there.
 
 It came up high. A little toward the net, a little right of the middle. High.
 
@@ -3230,9 +3230,9 @@ Kageyama was there. Hinata ran in, and Kindaichi went up with him, because now h
 
 The bench was on its feet. He could hear Tanaka yelling his name as if it were a curse word. Noya slammed into his back with both hands. "KIYOSE! THAT'S IT! THAT'S IT!"
 
-Sho stood where he was with his arms still out, and his eyes were burning. It was the old feeling, the one from the 3v3. Dry and hot, as if he'd been staring into a light. The ghost was going. He could feel it thinning out, the way the afterimage of a bright window thins out when you close your eyes, and the court was coming back to ordinary depth.
+Sho stood where he was with his arms still out, and his eyes were burning. It was the old feeling, the one from the 3v3. Dry and hot, as if he'd been staring into a light. The eye was going. He could feel it slipping, that everything-at-once feeling, and the court was coming back to ordinary depth.
 
-He held on to it. He didn't know how. He just kept hold of it, the way you'd keep a tune in your head by humming it before it faded. He kept it there, the faint burning outline of things, and then he did the other thing, the thing he'd been doing all day without the eye: he put the court together in his head, from above. Where every Seijoh player was. Who was front row. Who'd hit cross from which spot. Kindaichi always with Hinata. The end guy moving his outside hand when the hitter looked at it. Kunimi waking up when it was even. All 4 lines in the notebook and everything he hadn't written down. He laid the map out flat, and he put what was left of the eye inside it.
+He held on to it. He didn't know how. He just kept hold of it, the way you'd keep a tune in your head by humming it before it faded. He kept it there, faint and hot, the sense of everything at once, and then he did the other thing, the thing he'd been doing all day without the eye: he put the court together in his head, from above. Where every Seijoh player was. Who was front row. Who'd hit cross from which spot. Kindaichi always with Hinata. The end guy moving his outside hand when the hitter looked at it. Kunimi waking up when it was even. All 4 lines in the notebook and everything he hadn't written down. He laid the map out flat, and he put what was left of the eye inside it.
 
 It held. It hurt. A thumb pressed from inside his skull, right behind his eyes, and pushed.
 
@@ -3256,11 +3256,11 @@ Asahi sat back down. He had his towel in both hands and was twisting it, and his
 
 Across the net Iwaizumi was on the right side of Seijoh's front row, straight across from Sho. In this rotation he was the one who'd block Sho, and the one who'd hit at him.
 
-Kageyama served. It was a good serve, deep, and Seijoh's libero passed it a little off the net. Oikawa ran it down. Sho watched him, and only him, and the burning outline came up around Oikawa's body like a light switching on. His hands. The ghost of his hands went *back*. Over his own head, toward his right side.
+Kageyama served. It was a good serve, deep, and Seijoh's libero passed it a little off the net. Oikawa ran it down. Sho watched him, and only him, and it came again, all at once: Oikawa's feet, his back, his hands under the ball. A blink before they moved, Sho knew where the set was going. Oikawa was going to set it *backward*, over his own head, to Iwaizumi coming in on the right.
 
 "Right side!" Sho shouted. "Back set! The 4!"
 
-He was already moving along the net. Hinata heard him and came with him. Oikawa's set went exactly where the ghost had gone, back over his head to Iwaizumi, and Iwaizumi came in hard from the right and hit, and the ball hit Sho's hands and Hinata's together and went up off them, high, back toward Karasuno's end line.
+He was already moving along the net. Hinata heard him and came with him. Oikawa's set went exactly where Sho had known it would, back over his head to Iwaizumi, and Iwaizumi came in hard from the right and hit, and the ball hit Sho's hands and Hinata's together and went up off them, high, back toward Karasuno's end line.
 
 Daichi ran it down. He got it up with 1 arm, the ball spinning off it toward the middle. Kageyama was under it.
 
@@ -3292,9 +3292,9 @@ Iwaizumi came down and looked at his own hand. Then he looked at Oikawa. Oikawa 
 
 Kageyama served again.
 
-The pressure behind Sho's eyes had gone from a thumb to a fist. He let it. He kept the map up and the eye inside it and watched the court, and every rally, at the moment that mattered, the outline came up around whoever had the ball.
+The pressure behind Sho's eyes had gone from a thumb to a fist. He let it. He kept the map up and the eye inside it and watched the court, and every rally, at the moment that mattered, it came again on whoever had the ball.
 
-Seijoh passed. Oikawa set the left, to Kunimi. Sho was blocking on the far side from him, too far to get there, but the eye put its outline around Kunimi as he went up, and his arm was slowing. The ghost of it went soft, a short swing that stopped early, a tip over the top of Tanaka's block.
+Seijoh passed. Oikawa set the left, to Kunimi. Sho was blocking on the far side from him, too far to get there, but the eye took in Kunimi as he went up, all of him at once, and his arm was slowing. Sho knew before Kunimi touched the ball that he would stop his swing early and tip the ball over Tanaka's block, short and soft, into the empty floor just behind it.
 
 "TIP!" Sho yelled, before Kunimi touched the ball. "Short! Behind Tanaka-san!"
 
@@ -3310,7 +3310,7 @@ Noya came up off the floor shouting. "How'd you know?! Kiyose! How'd you *know* 
 
 "Okay."
 
-Kageyama served. Seijoh passed. This time Oikawa set the right, to Iwaizumi again, and Sho saw Iwaizumi's ghost go up and swing down the line, toward Karasuno's left sideline, where Sho was standing.
+Kageyama served. Seijoh passed. This time Oikawa set the right, to Iwaizumi again, and Sho knew, a blink before Iwaizumi went up, that he would hit it straight, along Karasuno's left sideline, right where Sho was standing at the net.
 
 "The 4! Line!"
 
@@ -3424,11 +3424,11 @@ Oikawa set.
 
 Sho was in the back right now, running into his defensive spot, and he reached for the eye one more time and pulled. It was like pulling a nail out with his fingers. It came.
 
-The gym went silent and the light came up, and he saw all of it. Oikawa in the front row with his hands over his head. Kindaichi going with a fake. Hanamaki running a fake on the left. And Iwaizumi, from the back row, behind the 3-meter line, coming through the middle on a back-row attack. Everybody looked good. Every hitter on Seijoh's side looked like he was getting the ball.
+The gym went silent, and he took in all of it. Oikawa in the front row with his hands over his head. Kindaichi going with a fake. Hanamaki running a fake on the left. And Iwaizumi, from the back row, behind the 3-meter line, coming through the middle on a back-row attack. Everybody looked good. Every hitter on Seijoh's side looked like he was getting the ball.
 
 *When all of them look good, that's him,* Ukai had said about a setter.
 
-The outline went up around Iwaizumi. His ghost swung down and across, at the right back corner. At Sho.
+Then everything about Iwaizumi came at him at once, and Sho knew where the ball was going before Iwaizumi jumped. Iwaizumi would hit it hard, at an angle across the court, into the right back corner. Right at Sho.
 
 Sho was already there, standing where the ball was going to be, low, with his arms together, and Iwaizumi's spike came into them like it had been posted there.
 
@@ -3523,7 +3523,7 @@ Sho took the towel off. The light came in like a slap, and he couldn't find her.
 - Score path (invented): 8-4 Seijoh timeout; 12-12; 15-15; 17-16; 17-17 (Iwaizumi off Tanaka's block). Oikawa served from 17-17: ace in the Asahi/Daichi seam (17-18), Asahi's shank became an overpass Kindaichi killed (17-19), Noya's receive and Tanaka blocked by 3 (17-20). Karasuno timeout (their 1st of set 2).
 - Rotation at 17-20, Karasuno (bookkeeping): 1 Noya (for Tsukishima), 2 Kageyama, 3 Hinata, 4 Tanaka, 5 Sho (for Asahi), 6 Daichi. Seijoh: Oikawa serving from 1, Iwaizumi at 2 (blocks and hits on the right in this rotation), Iwaizumi to serve after the next Seijoh side-out.
 - Sho in for Asahi at 17-20 (back row, receive). Ukai: "I'm taking you off. Just for his serve... When you rotate to the front, you're coming back on." At 18-20 Ukai kept Sho on instead: "Not yet. Iwaizumi's on his side now. I want to see one more." Asahi twisted his towel and watched the rotation. Asahi: "Sorry. Thanks." Sho: "Please let me borrow it for a bit." Asahi came back on for set 3.
-- The run: 18-20 Sho passes Oikawa's serve (the eye fires on its own; ghost of the arm aimed at Sho's right hip), Kageyama's fist (plain quick), Kindaichi commits and is coming down when Hinata hits. Kageyama serves from 18-20 to the 21-21 rally. 19-20: Sho calls "Right side! Back set! The 4!", he and Hinata touch Iwaizumi's spike, Daichi digs, Sho hits line past Iwaizumi after baiting him with the chin look (Oikawa's sink lesson used against Seijoh). Tanaka: "You LOOKED at him!" 20-20: Sho calls Kunimi's tip early, Noya digs it, Tanaka kills. 21-20: Sho and Hinata block Iwaizumi's line shot ("WE BLOCKED HIM!"). 21-21: Sho misjudges a short free ball at the 3 m line (depth). 22-21: Iwaizumi's jump serve, Sho passes it off chest and arms with no eye, Hinata fast quick. 22-22: Hinata serves, Hanamaki hits cross past Sho's late block, Daichi's touch goes out. 23-22: Kageyama sets Tanaka high ('higher', as Tanaka asked) and Tanaka hits line. Tsukishima back on for Noya: "Your eyes are red." "It's the lights." 23-23: Tanaka serves, Matsukawa (#2) quick off Sho's fingertips. 24-23: Kageyama asks Sho what toss he wants ("Flat. Out to the antenna. Like Date Tech."); Oikawa, front-left, stays on the left to block Sho himself instead of switching to right front; Sho baits him with the chin, Oikawa holds his outside hand still to seal the line, Sho tools the outer edge of it. Oikawa: "Rude." 25-23: Sho serves (jump float, Yamaguchi's toss), Sho forces the eye on Iwaizumi's back-row attack and digs it standing still, Kageyama sets Daichi, Daichi kills past Oikawa's block.
+- The run: 18-20 Sho passes Oikawa's serve (the eye fires on its own; the read puts the serve at Sho's right hip), Kageyama's fist (plain quick), Kindaichi commits and is coming down when Hinata hits. Kageyama serves from 18-20 to the 21-21 rally. 19-20: Sho calls "Right side! Back set! The 4!", he and Hinata touch Iwaizumi's spike, Daichi digs, Sho hits line past Iwaizumi after baiting him with the chin look (Oikawa's sink lesson used against Seijoh). Tanaka: "You LOOKED at him!" 20-20: Sho calls Kunimi's tip early, Noya digs it, Tanaka kills. 21-20: Sho and Hinata block Iwaizumi's line shot ("WE BLOCKED HIM!"). 21-21: Sho misjudges a short free ball at the 3 m line (depth). 22-21: Iwaizumi's jump serve, Sho passes it off chest and arms with no eye, Hinata fast quick. 22-22: Hinata serves, Hanamaki hits cross past Sho's late block, Daichi's touch goes out. 23-22: Kageyama sets Tanaka high ('higher', as Tanaka asked) and Tanaka hits line. Tsukishima back on for Noya: "Your eyes are red." "It's the lights." 23-23: Tanaka serves, Matsukawa (#2) quick off Sho's fingertips. 24-23: Kageyama asks Sho what toss he wants ("Flat. Out to the antenna. Like Date Tech."); Oikawa, front-left, stays on the left to block Sho himself instead of switching to right front; Sho baits him with the chin, Oikawa holds his outside hand still to seal the line, Sho tools the outer edge of it. Oikawa: "Rude." 25-23: Sho serves (jump float, Yamaguchi's toss), Sho forces the eye on Iwaizumi's back-row attack and digs it standing still, Kageyama sets Daichi, Daichi kills past Oikawa's block.
 - Forced fusion (bible: power ladder note). The eye fired on its own once; Sho held it and put it inside his "map" (all 4 notebook lines plus rotations) and kept forcing it. Thoughts: "Byakugan. The discount version." and Kakashi falling over after the Sharingan. Pressure grew thumb, fist, nail. Depth went in and out from 21-20, doubled lines on the floor and net, faces "flat like a photo". After 25-23: nosebleed on the court floor, misses Ukai's bottle by a hand's width, can't count Ukai's fingers ("3. Or 4."). Ukai: "You're done for today." "You knew. Out there. You knew it was costing you, and you kept going." Sho: "Yes." Ukai: "I saw you miss that one. And I left you on. So we're both going to talk about it. Later."
 - Sho's choice in his head: Satoshi's knee (3 months of pain, told nobody). *3 months is what took the knee. This is 1 set.* He told nobody. Tsukishima noticed first ("Your eyes are red."); Ukai unfolded his arms at 21-21 and left him on.
 - Set break before set 3: Sho at the end of the bench with a cold towel over his eyes and ice on his neck. Hinata stood in front of him without talking and left. Kageyama put a carton of milk with the straw in it on his knee: "Drink it."
