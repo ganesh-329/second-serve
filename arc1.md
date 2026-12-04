@@ -2180,15 +2180,19 @@ The gym went quiet.
 
 It happened between one heartbeat and the next. The squeak of shoes, the second years on the bench, Tanaka's breathing, all of it went out at once, as if somebody had pulled the plug on a speaker. Sho could hear his own pulse in his ears.
 
-And everything about Hinata came at him at once.
+And everything about Hinata reached him at once.
 
-The angle of his shoulder. His hips, already turned. The right arm coming through, and the way he was looking. For one second Sho was aware of all of it together, and his gut added it up before he could think: down, hard, across Hinata's body, toward Sho's left. Time seemed to slow, just long enough for him to know where the swing was going before Hinata made it. Nobody else in the gym noticed a thing.
+The angle of his shoulder. His hips, already turned. His right arm coming through. His face, pointed at nothing. Sho took all of it in together, in about a second, and something in his gut put it together faster than he could think. Time seemed to slow down. And in that slow second, before the ball had even touched Hinata's hand, Sho knew where it was going.
 
-Sho was in the back right corner, where Tsukishima had put him. His legs went before he told them to, left and back, the long way across the back of the court, after the place a swing like that would reach.
+Hinata was going to hit it hard, at an angle across the court, into the back corner on the far side from Sho. The one corner nobody was covering.
+
+It was like knowing the end of a sentence before someone finishes saying it. Nobody else in the gym noticed a thing.
+
+Sho was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. His legs went before he told them to, sprinting left along the back line toward the empty corner.
 
 They were too slow.
 
-The ball hit Hinata's palm with a crack like a door slamming in an empty house. It went past Tsukishima's fingertips and down into the deep left of the court, and hit the floor two meters short of Sho's arms.
+The ball hit Hinata's palm with a crack like a door slamming in an empty house. It went past Tsukishima's fingertips and down into the back left corner, and hit the floor two meters short of Sho's arms.
 
 20-17.
 
@@ -2198,7 +2202,7 @@ Sho stood with his arms still out, halfway across the back court, a long way fro
 
 Then he looked at Hinata.
 
-Hinata had landed. He was staring at his right hand as if it belonged to somebody else. And Sho, who'd been watching his face come up past the net under all that light, said it before he could stop himself.
+Hinata had landed. He was staring at his right hand as if it belonged to somebody else. And Sho, who'd been watching his face come up past the net, said it before he could stop himself.
 
 "His eyes were closed."
 
@@ -2252,7 +2256,7 @@ Hinata landed holding his face. Kageyama, behind him, picked up the ball, and Sh
 
 Kageyama's mouth went back down. It had been there, though. Sho had seen it.
 
-That made it Sho's serve. He went back to the line and served his plain float, and Tanaka passed it, and Kageyama set Hinata again, and Sho, coming in from the end line to the back court, watched again. The light stayed away. Hinata swung early this time, and the ball went under his fingers into the net.
+That made it Sho's serve. He went back to the line and served his plain float, and Tanaka passed it, and Kageyama set Hinata again, and Sho, coming in from the end line to the back court, watched again. Nothing happened. The gym stayed loud. Hinata swung early this time, and the ball went under his fingers into the net.
 
 22-17.
 
@@ -2272,11 +2276,11 @@ He served again at 22-17. It went in. Tanaka passed it high, and Kageyama ran un
 
 This time it worked.
 
-Sho was in the back right, watching for the light, and the light didn't come. He saw only what everybody saw. A fast flat set. A small body at the top of a jump that shouldn't have been possible. Hinata's arm coming round with his eyes screwed shut. A crack.
+Sho was in the back right, waiting for the gym to go quiet again, and it didn't. He saw only what everybody saw. A fast flat set. A small body at the top of a jump that shouldn't have been possible. Hinata's arm coming round with his eyes screwed shut. A crack.
 
 And Sho was standing still.
 
-His body had been waiting. It had been standing there with its weight even, its feet flat, ready to go wherever the light told it to, and the light had stayed off, and his feet had stayed flat. The ball went into the floor between Yamaguchi and the sideline before he'd shifted his weight an inch.
+His body had been waiting. It had been standing there with its weight even, its feet flat, ready to go wherever that feeling sent it, and the feeling never came, and his feet had stayed flat. The ball went into the floor between Yamaguchi and the sideline before he'd shifted his weight an inch.
 
 22-18.
 
@@ -2336,7 +2340,7 @@ Hinata ran left. Both blockers went with him.
 
 Then Hinata cut. He planted and turned on the spot and went right, across the front of Kageyama, eyes squeezed shut, away from both blockers, and Kageyama's hands were already moving.
 
-The gym went quiet, and it came again, all at once: Hinata's shoulder, his hips, the arm already swinging hard and cross, a long swing across his body. Sho had watched swings like that on tape for nine years. His head had the place before Hinata's arm had finished: the floor in front of the right sideline, two steps away.
+The gym went quiet, and it came again, all at once: Hinata's shoulder, his hips, his arm already starting a long swing across his body. Sho had watched swings like that on tape for nine years. Before Hinata's arm had finished, Sho knew where the ball would land: hard and at an angle, just inside the right sideline, two steps away from him.
 
 He didn't wait.
 
@@ -2360,7 +2364,7 @@ Yamaguchi scrambled under it and got it, barely, a clumsy push that floated over
 
 And Kageyama set Hinata again.
 
-Sho was still on the floor. He saw it from below: Hinata already in the air, eyes shut, the ball meeting his palm in that impossible place. The light stayed away this time. Sho's arms lay where they were. The ball hit the floor a meter from his face.
+Sho was still on the floor. He saw it from below: Hinata already in the air, eyes shut, the ball meeting his palm in that impossible place. The gym stayed loud this time. Sho's arms lay where they were. The ball hit the floor a meter from his face.
 
 23-21.
 
