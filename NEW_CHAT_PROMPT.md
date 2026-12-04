@@ -46,6 +46,16 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 - Sho is shameless about himself and never cruel. Out loud he's a polite 15-year-old; analyst jargon stays in his head. He never calls Tsukishima's blocks (ch 4: "Don't do that again.").
 - Canon is a starting point: Sho changes matches near him. Protected canon moments stay with their owners.
 
+## Plain English (hard, Ganesh, Dec 4)
+Every line, dialogue or narration, must be plain English a reader understands on the first pass, with no stopping to decode it (Ganesh, Dec 4):
+1. Avoid overused metaphors, similes and figures of speech.
+2. Choose short words over long ones.
+3. Cut every word that isn't needed.
+4. Use the active voice, not the passive.
+5. Use everyday English, not foreign phrases, scientific terms or jargon.
+6. Break any of these rules before writing anything barbarous or unnatural.
+Lines Ganesh flagged as hard to follow: "...I watched." (ch 9), "He just. Left." (ch 11), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 12).
+
 ## Style rules (hard)
 - No em dashes or en dashes.
 - No negative parallelisms in ANY form: no "Not X. Y.", "X, not Y", "It wasn't X. It was Y.", concession-then-pivot, or "didn't X, he Y". Say what is.

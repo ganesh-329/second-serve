@@ -27,6 +27,16 @@ The `loop-constraints` skill reads this file at the start of every run. Every ru
 - No em dashes or en dashes. Numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired). Contractions. No negative parallelisms in any form. No banned words or tics. Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror.
 - No status cards, stat letters or power-stage names (Nov 22).
 
+## Plain English (Ganesh, Dec 4, binding)
+Every line, dialogue or narration, must be plain English a reader understands on the first pass, with no stopping to decode it (Ganesh, Dec 4):
+1. Avoid overused metaphors, similes and figures of speech.
+2. Choose short words over long ones.
+3. Cut every word that isn't needed.
+4. Use the active voice, not the passive.
+5. Use everyday English, not foreign phrases, scientific terms or jargon.
+6. Break any of these rules before writing anything barbarous or unnatural.
+Lines Ganesh flagged as hard to follow: "...I watched." (ch 9), "He just. Left." (ch 11), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 12).
+
 ## Method
 - Maker and checker are different roles. The agent that edited a chapter never approves it.
 - Maximum 3 attempts per chapter, then escalate.

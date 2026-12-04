@@ -15,6 +15,17 @@ Every interaction has a purpose, a distinct voice, and a reason for the characte
 - No status cards, no stat letters, no named power stages in the prose or after chapters. Growth shows through training results, match performance and coach feedback.
 - Sho's mind is ahead of his body. His body earns what his mind knows: visible, measurable weaknesses in strength, stamina under match conditions, landing mechanics and repeated jumping, fixed over time by training on the page.
 
+## Plain English (user, Dec 4)
+
+Every line, dialogue or narration, must be plain English a reader understands on the first pass, with no stopping to decode it (Ganesh, Dec 4):
+1. Avoid overused metaphors, similes and figures of speech.
+2. Choose short words over long ones.
+3. Cut every word that isn't needed.
+4. Use the active voice, not the passive.
+5. Use everyday English, not foreign phrases, scientific terms or jargon.
+6. Break any of these rules before writing anything barbarous or unnatural.
+Lines Ganesh flagged as hard to follow: "...I watched." (ch 9), "He just. Left." (ch 11), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 12).
+
 ## Editorial pass on chapters 1 to 13 (user, Nov 23)
 
 The user's editorial prompt is saved verbatim at `planning/editorial/EDITORIAL_REVISION_PROMPT.md`. It is the review prompt for these chapters and it is binding: read it in full, never from memory, and never paraphrase it in its place. In short: restore natural, human-feeling prose; fix repetitive patterns, filler micro-actions, over-polished dialogue, overexplaining and forced literary description by judgement, not by banning; keep every chapter's soul; trim only what is truly redundant (a modest 5 to 10%, not a quota); split a chapter only for a real narrative reason; continuity is non-negotiable; when a sentence already works, leave it alone.

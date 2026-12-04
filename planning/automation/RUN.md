@@ -10,7 +10,10 @@ Written Dec 4, 2026 for the `/goal` and `/loop` prompts in this folder. Ganesh's
 
 - **Scope.** Ch 1 to 34 at the depth Phase 1 set for ch 1 to 13. Ch 14 to 34 have no Phase 1 entry: write a 5-line assessment at the top of the chapter's change log (purpose, what works, what drags, what to keep, light or moderate). Ch 35 to 50: **light** only (fix clear pattern problems A to E, dialogue polish and style breaks; no condensing; 0 to 3% change is normal).
 - **Files you may edit.** Add to the loop-constraints list: `arc2.md` and `arc3.md` (only through `chapter.py replace`), `planning/automation/**`, `planning/publishing/**`, and `planning/editorial/tools/chapter.py`. Still never: `story bible.md`, chapters 51+, the reports in `planning/revision/`.
-- **Approval mode.** `chapter_approval: batch` (Ganesh, Dec 4 08:01 UTC, in the project thread): a chapter goes into its arc file after checker APPROVE, with a short note to him per chapter; he comments later. Anything that would change a story fact still goes to him before it lands.
+- **Approval mode.** `chapter_approval: per-chapter` (Ganesh, Dec 4 08:02 UTC): drafts and checks may run ahead, with each revised chapter copied to project files for him; `chapter.py replace`, commit and push happen only after his approval (one OK may cover several chapters).
+- **Plain English (Ganesh, Dec 4).** The rule in `NEW_CHAT_PROMPT.md` ("Plain English") binds makers and checkers from ch 20 on, and a sweep of the ch 13 to 19 drafts. The checker rejects any line a reader would have to stop and decode, original or new, and gives a plain replacement.
+- **Recommended options (Ganesh, Dec 4 08:49).** Take the recommended option on every flag and story-fact question instead of asking; list each choice in the chapter's change log and the note to Ganesh.
+
 - **No splits, merges or renumbering.** If a chapter seems to need one, write it in `STATE.md` Flags and keep going with the next chapter.
 - **Length.** The 5 to 10% orientation of the editorial prompt applies to ch 14 to 34 too. It is never a quota.
 - **Ch 19 to 21.** Handoff says their dialogue was judged artificial and "stay as they are". Revise them like the others under the editorial prompt (that note predates the pass); flag in their change log anything that needs Ganesh's call.
