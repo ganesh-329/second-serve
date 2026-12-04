@@ -5,3 +5,4 @@ One row per chapter, added by the editorial run after the chapter is `done`. Rul
 | Ch | Title | Split after (first 8 words of Part 1's last paragraph) | Part 1 words | Part 2 words | Why here |
 | --- | --- | --- | --- | --- | --- |
 | 6 | Jackets | Hinata already had his on and was running | 1,773 | 1,687 | `---` break at 51%: Part 1 ends on the team getting its jackets ("It fit."); Part 2 opens on "The gym door banged open." with the Seijoh news |
+| 7 | Blue castle | *Don't play like you owe somebody.* | 2,237 | 2,463 | `---` break at 47%: Part 1 ends on the line-up just before the first serve, with Ennoshita on the bench; Part 2 opens on "Seijoh served first, and the first rally was over in three seconds." |
