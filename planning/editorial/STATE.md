@@ -1,13 +1,13 @@
 # Editorial pass state
 
-Last updated: Nov 23, 2026. This file is the loop's ledger. Keep it true; never let it replace looking at the actual chapters.
+Last updated: Dec 4, 2026. This file is the loop's ledger. Keep it true; never let it replace looking at the actual chapters.
 
 ```
 phase: 1                      # 1 = assessment (report-only), 2 = revision
 structure_approved: no        # only the user's own message can set this to yes
 chapter_approval: per-chapter # per-chapter | batch (user's choice; per-chapter is the safe default)
 paused: no                    # kill switch: yes = stop immediately and say so
-assessment: drafted, checker review pending   # planning/editorial/PHASE1_ASSESSMENT.md
+assessment: delivered Dec 4, waiting for the user's approval of part C   # planning/editorial/PHASE1_ASSESSMENT.md
 ```
 
 ## Baseline (chapter.py stats, Nov 23, before the pass)
@@ -16,19 +16,19 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 
 | Ch | Title | Words | Phase 1 verdict | Status | Checker attempts | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ball to the face | 5,575 | | queued | 0 | |
-| 2 | The wig | 4,611 | | queued | 0 | |
-| 3 | Dawn reps | 4,802 | | queued | 0 | |
-| 4 | The King | 4,814 | | queued | 0 | |
-| 5 | Eyes closed | 3,345 | | queued | 0 | |
-| 6 | Jackets | 3,600 | | queued | 0 | |
-| 7 | Blue castle | 4,847 | | queued | 0 | |
-| 8 | Bottle cap | 4,435 | | queued | 0 | |
-| 9 | Grand King | 4,620 | | queued | 0 | |
-| 10 | Guardian deity | 4,079 | | queued | 0 | |
-| 11 | The ace who left | 3,949 | | queued | 0 | |
-| 12 | 40 yen | 3,807 | | queued | 0 | |
-| 13 | Neighborhood | 3,411 | | queued | 0 | |
+| 1 | Ball to the face | 5,575 | moderate, no split | queued | 0 | |
+| 2 | The wig | 4,611 | moderate, no split | queued | 0 | |
+| 3 | Dawn reps | 4,802 | light, no split | queued | 0 | |
+| 4 | The King | 4,814 | moderate, no split | queued | 0 | |
+| 5 | Eyes closed | 3,345 | light, no split | queued | 0 | |
+| 6 | Jackets | 3,600 | moderate, no split | queued | 0 | |
+| 7 | Blue castle | 4,847 | moderate, no split | queued | 0 | |
+| 8 | Bottle cap | 4,435 | moderate, no split | queued | 0 | |
+| 9 | Grand King | 4,620 | moderate, no split | queued | 0 | |
+| 10 | Guardian deity | 4,079 | light, no split | queued | 0 | |
+| 11 | The ace who left | 3,949 | moderate, no split | queued | 0 | |
+| 12 | 40 yen | 3,807 | moderate, no split | queued | 0 | |
+| 13 | Neighborhood | 3,411 | light, no split | queued | 0 | |
 | | **Total** | **55,895** | | | | |
 
 Status values: `queued`, `drafting`, `checking`, `awaiting-user-ok`, `done`, `escalated`.
@@ -50,3 +50,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 
 - Nov 23: editorial prompt saved verbatim; goal, loop, constraints, state and the review skill created; `chapter.py` and `lint.py` added under `tools/`. Phase 1 not started (waiting for the user to start it).
 - Nov 23 (later): user said go. Phase 1 assessment drafted from a full read of ch 1 to 6, measurements across all 13 chapters (`tools/patterns.py`) and re-reads of ch 7 to 13; checker review running. Stopped at the approval gate: no chapter edited, `structure_approved` still no.
+- Dec 4: user re-sent the editorial prompt (matches the saved copy; not re-saved) and asked for the goal and loop skills (already in the repo; offered to the user's account). Fresh read of ch 7 to 13 and a quote check done; findings added to `PHASE1_ASSESSMENT.md` ("Second read of ch 7 to 13"), part C updated (ch 12 keeps the Yamaguchi scene; ch 9's set-3 run-in rewritten so it stops copying set 2). Phase 1 delivered. Stopped at the approval gate: no chapter edited, `structure_approved` still no.
