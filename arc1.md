@@ -1077,7 +1077,7 @@ Sho looked at the locked door. Then at the 2 of them, red-nosed with cold, with 
 
 Silence.
 
-Kageyama's face did something slow. Hinata's mouth opened and closed again.
+Kageyama's face did something slow.
 
 "...Oh," said Hinata.
 
@@ -1120,7 +1120,7 @@ Then it started.
 
 "Because you can't receive." Kageyama turned the ball over in his hands. "In a match, I toss to whoever's going to win us the point. That's not you. Not till you can receive."
 
-Hinata went red to the ears. "I'll get better!"
+Hinata went red. "I'll get better!"
 
 "Then get better 1st."
 
@@ -1154,7 +1154,7 @@ Tanaka coughed into his sleeve.
 
 "To see the toss." Sho rubbed his wrist. He'd watched national team setters on a screen in slow motion for 9 years, and they were men of 30. This was a 1st year in a cold gym at 5 in the morning. "I've never had 1 like that."
 
-Kageyama opened his mouth. Closed it. Red came up his neck.
+Red came up Kageyama's neck.
 
 "...Don't say weird things," he said, and went to get the ball.
 
@@ -1178,7 +1178,7 @@ Tanaka looked down at him from the edge of the stage. He had his hands in his ja
 
 "You've got the key. And it's 5:15."
 
-Tanaka looked at the far court, where Hinata was diving at a ball and missing it, and at the ball cart, and at Sho. He got down off the stage.
+Tanaka glanced at the far court, where Hinata was diving at a ball and missing it. He got down off the stage.
 
 "Fine," he said. "Fine. Get a ball."
 
@@ -1206,7 +1206,7 @@ Tanaka looked at his own hand as if it had betrayed him. "...When you touch it. 
 
 "Yes, senpai. Sorry."
 
-But it was enough. Sho had the swing in his head already, the whole shape of it, from 10,000 of his own and from hours of other people's on tape. What he hadn't had was Tanaka's turn at the very top, so late it looked like an afterthought. He stood on the chair, the way Tanaka had, and tossed for himself, and hit it straight into the net.
+But it was enough. Sho had the swing in his head already, the whole shape of it, from 10,000 of his own. What he hadn't had was Tanaka's turn at the very top, so late it looked like an afterthought. He stood on the chair, the way Tanaka had, and tossed for himself, and hit it straight into the net.
 
 "No," said Tanaka.
 
@@ -1230,7 +1230,7 @@ Tanaka stared at the curtain.
 
 Sho did 50, off the chair, while Tanaka stood beside him and said "no" and "no" and "closer" and, once, "THAT 1," loud enough that Hinata missed a ball on the far court to look round.
 
-At the end Tanaka took the ball off him and looked at it, and then at Sho, and then up at the back wall, where yesterday Sho's 1 heavy hit had gone and slammed.
+At the end Tanaka took the ball off him and looked up at the back wall, where yesterday Sho's 1 heavy hit had gone and slammed.
 
 "Yesterday," he said. "The 1 off the wall."
 
@@ -1306,9 +1306,7 @@ Then, to the carton again: "Get up. We've got 10 minutes."
 
 Hinata got up.
 
-Sugawara looked up at Sho from the step. He held the look a bit longer than people usually do, as if he were working out where to put him.
-
-At 6:50 he stood up and clapped his hands.
+At 6:50 Sugawara stood up and clapped his hands.
 
 "Right. Out, you 2. Daichi gets here at 7, and you were never here. Tanaka, the net stays up. Daichi likes it up."
 
@@ -1340,7 +1338,7 @@ Sugawara had a ball in each hand. He stood there with them.
 
 "Kageyama-kun is busy. He's got Hinata." Sho thought about what else to say, and the 29-year-old in him had a lot of things ready, and none of them were true enough. "And I like yours. They come down where I can find them."
 
-Sugawara laughed, quick, through his nose. He looked down at the 2 balls in his hands, and then at the far side of the gym, where the door was, as if somebody had just gone out of it.
+Sugawara laughed, quick, through his nose, and looked down at the 2 balls in his hands.
 
 "Okay," he said. "After school, at the end. 10 minutes, if Daichi says."
 
@@ -1372,7 +1370,7 @@ Daichi looked at the tops of the 2 heads.
 
 "Kageyama. You'd set. Who would receive?"
 
-Kageyama didn't answer. Hinata's ears went red.
+Kageyama didn't answer.
 
 Daichi looked past them, up the path, at the tall blond boy and the freckled 1, and his face changed a little, as if a problem had just solved itself.
 
@@ -1396,9 +1394,7 @@ Sho's hand was already up. It had gone up on its own, the way Hinata's whole bod
 
 "Yes, Captain. Please."
 
-Daichi looked at him a bit longer than he needed to, with something under the smile that Sho couldn't read.
-
-"I want to see you in a real match," he said. "And I want to watch this 1 from outside. Take my spot. You're with Tsukishima and Yamaguchi."
+"I want to see you in a real match," Daichi said. "And I want to watch this 1 from outside. Take my spot. You're with Tsukishima and Yamaguchi."
 
 "WHAT?" said Tanaka, from the ball cart. "He's on the ENEMY team?"
 
@@ -1422,7 +1418,7 @@ Tsukishima Kei was 188 centimeters, which Sho found out by asking.
 
 "Kiyose. 1st year," he said, during the stretches, because he was sitting next to him and because a 1st year who looked down at you from that height was the most interesting thing that had happened all afternoon. "Did you play middle in junior high?"
 
-Tsukishima looked at him. It took him about as long as a blink. Sho could see him look at the smile and decide what it was for.
+Tsukishima looked at him for about as long as a blink.
 
 "Yes."
 
@@ -1482,7 +1478,7 @@ Kageyama hit the next ball. It came off Hinata's arms high and wild, toward the 
 
 "Give it back," said Hinata.
 
-"You're really small, aren't you." Tsukishima said it pleasantly, as if he were telling Hinata the time. "Are you really a 1st year? I thought you were someone's little brother."
+"You're really small, aren't you." Tsukishima said it pleasantly. "Are you really a 1st year? I thought you were someone's little brother."
 
 Hinata's shoulders went up round his ears.
 
@@ -1526,7 +1522,7 @@ Tsukishima looked at him. In the edge of the light his glasses had the bike shed
 
 "Hm," said Tsukishima, and went.
 
-Yamaguchi stayed a beat. He looked at Sho, and then after Tsukishima, and then at Sho again, and opened his mouth, and shut it, and ran to catch up.
+Yamaguchi stayed a beat, looking at Sho. Then he ran to catch up.
 
 Behind the gym, Kageyama picked up the ball Hinata had dropped and looked at Hinata. Then he put it in Hinata's hands and walked back under the light, and Hinata followed him.
 
