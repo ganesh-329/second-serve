@@ -1,5 +1,8 @@
 # Phase 1: editorial assessment, Second Serve chapters 1 to 13
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Nov 23, 2026. Report only: nothing in `arc1.md` has been changed. Phase 2 does not start until you approve the chapter map in part C and answer the decisions in part E.
 
 **Version 2.** The first draft was rejected by the checker (wrong counts, a self-contradiction, and four proposals that conflicted with the Continuity ledger or the binding constraints). This version fixes those; what changed is listed under "Checker notes" at the end.

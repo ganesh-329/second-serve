@@ -1,5 +1,8 @@
 # Arc 4 planning, agent 8: Continuity audit (Arc 3, ch 30 to 45)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Sources read: every Continuity block in `arc3.md` (ch 30 to 45), the prose wherever a block was unclear or looked stale, and `handofff.md` (all of it, including the Arc 2 thread list). Line numbers below are `arc3.md` lines unless another file is named. Tags: [text] = on the page in arc3.md; [handoff] = handoff only; [memory] / [unsure] = not verified against canon.
 
 ---

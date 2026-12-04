@@ -1,5 +1,8 @@
 # 01: The real science of reading in volleyball (grounding for Meta Vision and the Emperor's Eye)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Agent 1 of 10. Sources are cited by URL at the end of each section. Search snippets only (most full texts not opened); anything from my own background knowledge is marked [memory]. Timing figures marked [derived] are my own arithmetic from typical speeds, meant as fiction-safe ballparks, not lab results.
 
 ---

@@ -1,5 +1,8 @@
 # 02 Source powers: Emperor Eye, Hawk Eye, Metavision, Ego's weapons, and what they become on a volleyball court
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Agent 2 of 10. Sources: web search snippets (URLs listed per section) plus my own recall, marked **[memory]**. Fandom wikis could not be fetched, so specifics from snippets are fan-wiki level; anything chapter-exact that I am unsure of is flagged **[memory, unsure]**.
 
 Physics and timing numbers in Part C are my own rough calculations, marked **[calc]**.

@@ -1,5 +1,8 @@
 # 03: Audit of ch 11 to 15 (arc1.md), report only
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Reviewer: strict, report-only. Scope: ch 11 "Neighborhood" (a1:3723), ch 12 "Call for the ball" (a1:3985), ch 13 "Golden Week" (a1:4389), ch 14 "Garbage Dump" (a1:4991), ch 15 "Not a Team Yet" (a1:5322), with ch 10 (a1:3306) and ch 16 (arc2.md) for context.
 
 Citations: `a1:L` = arc1.md line (CRLF stripped), `a2:L` / `a3:L` = arc2.md / arc3.md line after CRLF strip, `B` = story bible, `H` = handoff, `L09` = planning/arc3/09_continuity.md. Wiki = files in the scratchpad `wikipages/` folder; anything from memory is marked [memory, unverified].

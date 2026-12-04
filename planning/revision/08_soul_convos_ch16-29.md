@@ -1,5 +1,8 @@
 # 08: Soul and conversations, ch 16 to 29
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Report-only. Built for the rebuild of Arc 2 (`arc2.md` ch 16 to 29), one chapter at a time.
 
 Sources read: `planning/revision/BRIEF.md`; bible Master prompt, Writing guide (How these people talk, Artificial tells, Before and after, Voice sheet, Culture), Sho's place on the team, Original nouns (Sho, eye ladders), Canon and divergence, Soul sheet, POV chapters, Arc 2 outline, Eyes as a weapon (incl. the ace path), Arc 3 outline, Dialogue playbook; `handofff.md`; `planning/arc3/09_continuity.md`; `planning/arc4/08_continuity.md` debt table and `10_structure.md` (greps); `arc2.md` ch 16 to 29 in full (with every Continuity block); `arc3.md` ch 30 (full), 33 (Kenma, first half), 38 (Ukai, most), 41 (first two thirds), plus greps of ch 31 to 45 for every arc2 callback; `arc1.md` ch 15 end and greps of ch 13 to 15 (bet, magnet, Tanaka on the bus). Wiki: `Hayato_Ikejiri.txt`, `Ittetsu_Takeda.txt` (Takeda's canon losing quote, Season 1 ep 24).

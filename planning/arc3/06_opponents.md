@@ -1,5 +1,8 @@
 # Agent 6: Opponents and counters (Arc 3)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 How the Tokyo teams notice Sho's reading, how they fight it, how he adapts, what each relationship is about, and what each person can teach him. Built on the fic's established facts (ch 13 to 28 continuity blocks) and canon research.
 
 **Source key.** [web: X] = confirmed in a search result (links in "Sources" at the end). [memory] = from my knowledge of the series, not confirmed this session; check before it goes in a Continuity block. [fic] = already established in the fic. [proposal] = invented for the plan. WebFetch to the fandom wiki and to breezewiki was blocked, so canon detail is from search snippets only.

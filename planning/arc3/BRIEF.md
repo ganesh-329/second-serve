@@ -1,5 +1,8 @@
 # Shared brief for the Arc 3 planning agents ("Second Serve", a Haikyuu!! reincarnation fanfic)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 ## The job
 The user (the author) wants Arc 3 planned EXTENSIVELY before any more chapters are written. The central question: **how Kiyose Sho uses his eyes as his weapon.** "His eyes" = 2 separate powers (see below): Emperor's Eye (innate, awakened) and Meta Vision (learned, analyst-derived). The user's words: "plan first about how he will use his eyes as his weapon. that is main thing." Everything you produce feeds a new bible section and a chapter-by-chapter Arc 3 outline.
 

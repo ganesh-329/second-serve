@@ -1,5 +1,8 @@
 # 02: Audit of ch 6 to 10 (arc1.md)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Report only. Line numbers are `arc1.md` lines (`a1:L`); `a2:L` and `a3:L` are arc2.md and arc3.md. Wiki citations are files in the scratchpad `wikipages/` folder. Anything from memory is marked [memory, unverified].
 
 **Word counts.** Prose only, without the Continuity block: ch 6 = 2,306, ch 7 = 3,408, ch 8 = 3,110, ch 9 = 3,475, ch 10 = 3,243. For the same measure, Arc 3's models run ch 41 = 3,015, ch 42 = 3,172, ch 43 = 2,861, ch 44 = 4,565, ch 45 = 3,856. The brief's "4,000 to 6,500" counts the Continuity blocks (ch 41 is 4,006 with its block, ch 44 is 5,919). **The prose gap is smaller than it looks. What these chapters lack is depth per scene, not words.** Each one has 8 or 9 scenes (the handoff says 5 at most). They cover the time well enough but almost never stay inside a conversation. The targets below are prose-only.

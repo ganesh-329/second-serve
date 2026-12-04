@@ -1,5 +1,8 @@
 # 04 Volleyball tactics: how an exceptional READER becomes a weapon, skill by skill
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Agent 4 of 10. Subject: Kiyose Sho, 182 cm, 1st-year receiving outside hitter, Karasuno #13.
 Stats in force: Power C, Jump B, Speed C, Stamina B, Reception D, Serve D, Block E, Set E, Mentality B. Eye: partial awakening (fires on its own, 1 player, about 0.2s). Meta Vision: Scanning (neck checks, snapshots, overload/freeze), aiming at Field map Lv1 by Spring High prelims.
 

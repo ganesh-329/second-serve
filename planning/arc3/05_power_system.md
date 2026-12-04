@@ -1,5 +1,8 @@
 # 05: Power system design for Arc 3 (and the road to arcs 4 to 6)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Agent 5 of 10. Scope: exact rules of Emperor's Eye in arc 3, Meta Vision substages, how the 2 interact, named weapons, stat progression, pitfalls and secrecy.
 
 Everything in sections marked **Author mechanics** is for the author and the planning docs only. Sho never learns it in those words, and the prose never explains it. The prose shows it through the body (eyes "parked" or "jumping", the thumbnail crescent, red eyes, the silence) and through 1-line notebook rules.

@@ -1,5 +1,8 @@
 # 04: Audit of ch 16 to 22 (arc2.md)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Report-only. Line numbers are `arc2.md` lines (CRLF stripped). `a3:` = arc3.md line. Wiki files are in the scratchpad `wikipages/` folder. Word counts are prose only, without the Continuity block.
 
 | Ch | Title | Prose words | Target | Verdict |

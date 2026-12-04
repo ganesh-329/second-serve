@@ -1,5 +1,8 @@
 # 01: Audit of ch 1 to 5 (arc1.md)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Reviewer: report only. Line numbers are `arc1.md` lines (the CRLF-stripped file keeps the same numbering). `a2:` = arc2.md, `a3:` = arc3.md, `L:` = continuity ledger `planning/arc3/09_continuity.md`. Wiki files are in `.../scratchpad/wikipages/`; anything from memory is marked [memory, unverified].
 
 ## 0. Cross-chapter findings (read first)

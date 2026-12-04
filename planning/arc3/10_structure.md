@@ -1,5 +1,8 @@
 # Arc 3 structure: Tokyo expedition and summer camp (agent 10, STRUCTURE)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Sources read: BRIEF.md; bible "Master prompt", "Sho's place on the team", "Canon plot timeline" (Arc 3 and Arc 4 rows), "Original nouns" (both ladders, forced fusion note), "Canon and divergence", "Soul sheet", "POV chapters", "Arc 2 outline", "Arc 3 outline (draft)"; handoff rules and open threads; Continuity blocks for ch 14, 15, 27, 28.
 Canon checks done by WebSearch (fandom wiki snippets, wiki pages could not be fetched): camp games are mostly single sets; Karasuno beat Shinzen 25-21 on the first trip (ch 79, super quick); Karasuno lost to Shinzen 23-25 at ch 91; the final camp game vs Fukurodani was 25-23 Fukurodani, Bokuto scored the last point; Karasuno never beat Nekoma in any practice game before Nationals; Kuroo explains the penalty (a lap of flying falls) at ch 78; Lev is introduced ch 79; ch 91 3v3 = Owls (Hinata, Bokuto, Akaashi) vs Cats (Kuroo, Lev, Tsukishima), and Lev was supposed to be receiving with Yaku. Anything else canon below is marked [memory] or [verify] for the canon agent.
 

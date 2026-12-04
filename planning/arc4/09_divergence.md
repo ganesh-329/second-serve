@@ -1,5 +1,8 @@
 # 09 Divergence and Sho's place on the team (Arc 4: Spring High Miyagi prelims)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Agent 9 of 10. Subject: where Sho plays in each prelim match, what stays canon, what bends, and how big he is in the Shiratorizawa final.
 
 Sources read: bible "Sho's place on the team" (When Sho comes in, Rules for the rivalry, All-rounder and the libero role), "Canon and divergence", "Soul sheet", "The ace path", Canon plot timeline (Arc 4 row), handoff threads, ch 45 continuity.

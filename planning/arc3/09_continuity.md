@@ -1,5 +1,8 @@
 # 09: Continuity audit of the eyes (Emperor's Eye + Meta Vision), ch 1 to 28 + bible
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Sources: `/home/user/second-serve/arc1.md` (ch 1 to 15), `/home/user/second-serve/arc2.md` (ch 16 to 28), `/home/user/second-serve/story bible.md`, `/home/user/second-serve/handofff.md`.
 Citations: `a1:L` = arc1.md line, `a2:L` = arc2.md line, `B:L` = bible line, `H:L` = handoff line. Scores are written the way the chapter writes them (in the 3v3, Sho's side first; in official matches, Karasuno first).
 

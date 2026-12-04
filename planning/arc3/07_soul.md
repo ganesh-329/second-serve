@@ -1,5 +1,8 @@
 # Agent 7: SOUL. Sho's emotional arc for Arc 3, through his eyes as a weapon
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Sources read: BRIEF.md; bible "Original nouns", "Soul sheet", "POV chapters", Arc 2 and Arc 3 outlines, Canon plot timeline Arc 3, Sho's place on the team; arc2.md ch 22 to 28 in full; arc1.md continuity for ch 12 to 15 and the ch 1 memory flash; handoff. Canon details I lean on from memory are marked [memory].
 
 ---

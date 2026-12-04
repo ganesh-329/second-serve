@@ -1,5 +1,8 @@
 # Shared brief for the Arc 4 planning agents ("Second Serve", a Haikyuu!! reincarnation fanfic)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 ## The job
 The author wants Arc 4 (Spring High Miyagi prelims, after the summer camp, through the final vs Shiratorizawa) researched EXTENSIVELY before any chapter is written. Arc 4's spine, from the author: **Sho is an ACE (outside hitter) being built.** Arc 3 built the all-rounder layer (receive, defense, the eye, the map). Arc 4 is where the ace program goes on the page: weight room, approach and reach, jump float, back-row attack, the high bad ball, the knee moment told to Coach 1st, and his 1st real "1 more". Everything you produce feeds a new bible section and a chapter-by-chapter Arc 4 outline.
 

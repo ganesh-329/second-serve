@@ -1,5 +1,8 @@
 # 10: Continuity ledger for the ch 1 to 29 rewrite (MUST KEEP / WRONG / FREE)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Sources checked: `arc1.md` (ch 1 to 15), `arc2.md` (ch 16 to 29), `arc3.md` (ch 30 to 45), `story bible.md`, `handofff.md`, `planning/arc3/09_continuity.md`, `planning/arc4/08_continuity.md`, all `planning/arc4/*.md`. Files were read with CR stripped, so line numbers are those of the LF copy (they match `grep -n` on the repo files).
 Citations: `a1:L` arc1.md line, `a2:L` arc2.md, `a3:L` arc3.md, `B:L` bible, `H:L` handoff, `P4/NN:L` planning/arc4/NN file.
 Tags: **KEEP** (a later chapter or the Arc 4 plan uses it), **KEEP-WORDING** (the exact line is quoted back later; keep it word for word), **WRONG** (2 places disagree; fix proposed), **NEEDS USER OK** (the fix changes something a later chapter or plan already states), **ADD** (a later chapter remembers something the current ch 1 to 29 text never shows; the rewrite should put it on the page).

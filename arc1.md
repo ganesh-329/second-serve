@@ -2180,9 +2180,9 @@ The gym went quiet.
 
 It happened between one heartbeat and the next. The squeak of shoes, the second years on the bench, Tanaka's breathing, all of it went out at once, as if somebody had pulled the plug on a speaker. Sho could hear his own pulse in his ears.
 
-And Hinata changed.
+And everything about Hinata came at him at once.
 
-His body stayed where it was, but Sho saw it as joints. Shoulder, elbow, wrist, hips, knees: a skeleton made of points of light, and the brightest of them was the right forearm, burning white. A pale shape came off it and moved ahead of the rest: the arm, one blink early, swinging down and hard across Hinata's body, toward Sho's left. Nothing was really there. For one second Sho was aware of everything at once. Hinata's shoulder, his hips, the arm already coming through, the way he was looking: all of it hit Sho together, and his gut added it up into where the ball would go. Time seemed to slow down, just long enough for his head to draw the swing before Hinata made it. Nobody else in the gym saw a thing.
+The angle of his shoulder. His hips, already turned. The right arm coming through, and the way he was looking. For one second Sho was aware of all of it together, and his gut added it up before he could think: down, hard, across Hinata's body, toward Sho's left. Time seemed to slow, just long enough for him to know where the swing was going before Hinata made it. Nobody else in the gym noticed a thing.
 
 Sho was in the back right corner, where Tsukishima had put him. His legs went before he told them to, left and back, the long way across the back of the court, after the place a swing like that would reach.
 
@@ -2262,7 +2262,7 @@ Hinata glared at him. Kageyama walked back to his spot, flexing his fingers, as 
 
 Sho was looking at his own hands.
 
-Nothing since. No silence, no points of light. Twice Hinata had gone up, and twice Sho had seen a small boy jumping too high, and nothing more.
+Nothing since. No silence, no second where everything came at once. Twice Hinata had gone up, and twice Sho had seen a small boy jumping too high, and nothing more.
 
 *Observation Haki,* said a voice in his head, the part of him that had grown up on One Piece. He told it to be quiet.
 
@@ -2336,11 +2336,7 @@ Hinata ran left. Both blockers went with him.
 
 Then Hinata cut. He planted and turned on the spot and went right, across the front of Kageyama, eyes squeezed shut, away from both blockers, and Kageyama's hands were already moving.
 
-The gym went quiet.
-
-The light came back.
-
-Hinata's skeleton flared up in front of Sho, the forearm burning, and the pale shape came off it one blink early, swinging hard and cross, a long swing across his body. Sho had watched swings like that on tape for nine years. His head had the place before the shape had finished: the floor in front of the right sideline, two steps away.
+The gym went quiet, and it came again, all at once: Hinata's shoulder, his hips, the arm already swinging hard and cross, a long swing across his body. Sho had watched swings like that on tape for nine years. His head had the place before Hinata's arm had finished: the floor in front of the right sideline, two steps away.
 
 He didn't wait.
 
@@ -2528,14 +2524,14 @@ Sho pulled the towel off, blinked until the lights stopped stinging, and stood u
 - Canon: the 1st freak quick (Kageyama's fast flat set, Hinata swinging with his eyes closed); the reveal that his eyes were shut ("If I look at it, I can't stop looking at it!"; Kageyama: "I said don't LOOK at it. I didn't say close your..."); "It hit right here. Right in the middle."; the next try hits Hinata in the face and Kageyama smiles ("DON'T LAUGH!"); Tsukishima: "It worked once. Lucky." and "Stop setting to him"; Tsukishima cheats his block and Tanaka scores in the gap; Hinata stands beside Kageyama; Tsukishima pulls Yamaguchi into the block and leaves the back court; the cut-across freak quick; Tanaka scores the last point of set 1 down the line; set 1 to Hinata's side 25-23 (canon score).
 - Divergence (ours): Sho (in Daichi's spot) is the one who notices Hinata's closed eyes. On the cut-across, where canon Daichi lunged and missed [memory, unverified], Sho digs it; Yamaguchi pushes a free ball over and Hinata scores on the next quick anyway.
 - Servers (3 on 3, rally scoring): Yamaguchi at 20-16 (the 1st quick, 20-17); Hinata at 20-17 (the ball hits Hinata's face, 21-17); Sho at 21-17 (Hinata early into the net, 22-17) and 22-17 (the quick works with Sho flat-footed, 22-18); Tanaka at 22-18 (Sho reads the direction on his own, short, 22-19; Tsukishima's shifted block, Tanaka in the gap, 22-20; Sho's low line through the gap under Hinata's outside elbow, 23-20); Tsukishima at 23-20 (Hinata beside Kageyama; the cut-across; the dig; Yamaguchi's free ball; Hinata, 23-21); Kageyama at 23-21 (misread serve 23-22; Tsukishima covers Sho, Sho swings late into the net 23-23; Hinata 23-24; set point, Tanaka down the line past Sho's block, 23-25).
-- Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug, Hinata as a skeleton of points of light, the right forearm burning white, a ghost of the swing 1 blink early; from the back right corner Sho's legs go on their own, too slow; the ball lands deep left 2 m short of his arms). Firing 2 at 23-20 on the cut-across (the ghost's swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Sho moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost: burning dry eyes, a thumb of pressure behind them, watering; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
+- Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug; for about a second Sho takes in everything about Hinata at once, shoulder, hips, arm, where he looks, his gut adds it up, time seems to slow, and he knows the swing 1 blink early; nobody else notices; grounded eye rule, Dec 4; from the back right corner Sho's legs go on their own, too slow; the ball lands deep left 2 m short of his arms). Firing 2 at 23-20 on the cut-across (it comes again at once: the swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Sho moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost: burning dry eyes, a thumb of pressure behind them, watering; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
 - At 22-20 Sho sees Tsukishima's block shift and the gap open, and keeps "Tsukishima, left" in his mouth (ch 4: "Don't do that again.").
 - "Observation Haki" is a thought only; Sho never says it aloud (bible, ledger and handoff updated Nov 13). Tsukishima: "Are you concussed?" "Maybe." "Get up. You're in the way." Yamaguchi: "How did you know?" "I didn't." "Your eyes are red." (ch 27 echo) "Allergies."
 - Sho laughs on the floor after the dig (the origin of the habit; ch 37, 38, 42).
 - Tanaka: "That's the set, rookie." "Thank you for the lesson, senpai." (his grin wobbles).
 - Set break: Daichi: "Drink." "That dig." "Lucky." "Mm." "You moved before he hit it." (ch 15 Kageyama, ch 40 Ikkei repeat it). Sho tells nobody. Tsukishima: "Did it help? Staring." "Once." "You were standing in the wrong place." Hinata at the net post: "You were trying your hardest!" "I promised." "I'm still going to win. Just so you know." "I know."
 - Ace line: the low line through the gap under Hinata's elbow, 23-20.
-- Next: Ch 6, set 2 (canon: Hinata's side wins; Hinata as the decoy frees Tanaka), the handshake, Takeda and the Seijoh match, jackets, the notebook. Ch 6 must drop "Sho called 'line' twice", "Ball landed exactly where the ghost pointed" and "It showed me exactly where the first ball would land" (the eye shows the swing). Sho's receive cost 4 points in set 1 (ch 4: 0-2, 0-3, the 10-10 ace; ch 5: 23-22).
+- Next: Ch 6, set 2 (canon: Hinata's side wins; Hinata as the decoy frees Tanaka), the handshake, Takeda and the Seijoh match, jackets, the notebook. Ch 6 must drop "Sho called 'line' twice", "Ball landed exactly where the [eye] pointed" (old wording) and "It showed me exactly where the first ball would land" (the eye shows the swing). Sho's receive cost 4 points in set 1 (ch 4: 0-2, 0-3, the 10-10 ace; ch 5: 23-22).
 
 ## Chapter 6: Jackets
 
@@ -2865,7 +2861,9 @@ Sho looked at her. She was looking at the tag.
 
 When she'd gone, he sat at the desk with his hands flat on it and looked at them.
 
-They were steady. His eyes felt fine now, just tired. He thought about the gym going quiet, and Hinata turning into points of light, and his own eyes, which he'd asked at match point and which had given him nothing.
+They were steady. His eyes felt fine now, just tired. He thought about the gym going quiet, and everything about Hinata reaching him at once, and his own eyes, which he'd asked at match point and which had given him nothing.
+
+His eyes had always been good. Nine years of watching film had made them better, and maybe all that work had changed something behind them. But this was more than work could do. Maybe whatever had brought him back had done something to them too. He couldn't tell which, and there was nobody he could ask.
 
 His heart went fast, once, hard, against his ribs. He let it.
 
@@ -2875,7 +2873,7 @@ Then something older came up under it, from the analyst room at 2 a.m.: a patter
 
 He opened the gray notebook and wrote the date at the top of the first page. Under it he started to write a name, and wrote it in the wrong characters, 日名田, because he'd only ever heard it shouted, and crossed it out and wrote it again in kana. Under that he drew Hinata's run-up in arrows, three of them, the last two almost on top of each other.
 
-> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw the hitter as joints, hitting forearm brightest. Saw the swing about 1 blink early. Body moved, too slow. Swing went deep left.
+> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw everything on the hitter at once, hitting arm first. Knew the swing about 1 blink early. Body moved, too slow. Swing went deep left.
 >
 > **Event 2.** Set 1, 23-20. *Hinata*, cut-across freak quick. Same thing. Moved before contact. Dug it.
 >

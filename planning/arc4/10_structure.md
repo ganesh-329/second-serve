@@ -1,3 +1,5 @@
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
 Chapter numbers in this file were updated to the new numbering on Nov 14 (see planning/revision/CHAPTER_MAP.md).
 
 # Arc 4 structure: Spring High Miyagi prelims (agent 10, STRUCTURE)

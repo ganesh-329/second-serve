@@ -1,5 +1,8 @@
 # 03 Ace tactics: how a READER becomes an ACE, skill by skill (Arc 4)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Agent 3 of 10. Subject: Kiyose Sho, 183 cm, 1st-year receiving outside hitter, Karasuno #13, sub ace for Asahi and Tanaka.
 Stats in force (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C, Block D, Set D, Mentality A. Emperor's Eye: Conditioned (reads hitters and setters, a ghost a blink early, about 0.2s; never the ball after contact; currently not blockers). Meta Vision: Half map, Field map Lv1 planned at Ougiminami. Spike reach about 318 cm (bible), target 325 by the prelims.
 

@@ -1,5 +1,8 @@
 # 05: Power system for Arc 4 (Emperor's Eye + Meta Vision, Spring High Miyagi prelims)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 Agent 5 of 10. Scope: the exact Arc 4 rules for the Conditioned eye and Meta Vision; how the eye serves an attacker; Field map Lv1 at Ougiminami; fatigue across a 5-set final; the road to Full awakening Lv1 at Inarizaki (Arc 5) without spending it; secrecy; named weapons; the status card plan; pitfalls and guardrails.
 
 Sources read: BRIEF.md; story bible "Original nouns" (both ladders, stats, template), "Eyes as a weapon: the Arc 3 master plan (revised)" (incl. "The ace path"), "Arc 3 outline" and "Status card plan", the Arc 4 rows of the canon timeline, Shiratorizawa Noun KB, Oikawa's Soul sheet; arc3.md Continuity blocks ch 30 to 45 (every eye use); handofff.md rules; planning/arc3/05_power_system.md (format, and the parts the user overruled).

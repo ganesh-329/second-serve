@@ -1,5 +1,8 @@
 # Agent 4: Opponents and counters (Arc 4, Spring High Miyagi prelims)
 
+> **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
+
+
 How every Arc 4 opponent notices Sho the sub ace and reader, how they fight him, how he adapts, what each one teaches him as an ACE, the lines they'd say, the protected moments in each match, and the relationship each can carry into Arc 5. Nobody learns the eye exists.
 
 **Source key.** [web: N] = confirmed in a search result this session (numbered list in "Sources" at the end). [memory] = my knowledge of the series, not confirmed here; check before it goes in a Continuity block. [unsure] = I half remember it; don't use it without checking. [fic] = already on the page in arc1 to arc3. [proposal] = invented for the plan. WebFetch to haikyuu.fandom.com and breezewiki was blocked in this session (host not allowed), so canon detail comes from search snippets and memory. A canon agent with wiki access should check every [memory] row before chapters are drafted.
