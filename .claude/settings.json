@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Bash(git push *)",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/chapter-done-notify.sh\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

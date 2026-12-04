@@ -1,0 +1,42 @@
+# Unattended editorial run: Arc 1, Arc 2, then a light Arc 3 pass
+
+Written Dec 4, 2026 for the `/goal` and `/loop` prompts in this folder. Ganesh's Dec 4 message extends the editorial pass from ch 1 to 13 to **ch 1 to 34**, then a **light pass on ch 35 to 50**. Where this file and an older file disagree on scope, path limits or approval mode, this file wins for the run. Everything else in `planning/editorial/` still binds.
+
+## Read once per session (not per chapter)
+
+`CLAUDE.md`, `planning/editorial/loop-constraints.md`, `planning/editorial/STATE.md`, `planning/editorial/EDITORIAL_REVISION_PROMPT.md` (binding, in full), `NEW_CHAT_PROMPT.md` (hard style rules), skills `editorial-loop` and `editorial-review`. Re-read the editorial prompt after any compaction.
+
+## What changes for this run
+
+- **Scope.** Ch 1 to 34 at the depth Phase 1 set for ch 1 to 13. Ch 14 to 34 have no Phase 1 entry: write a 5-line assessment at the top of the chapter's change log (purpose, what works, what drags, what to keep, light or moderate). Ch 35 to 50: **light** only (fix clear pattern problems A to E, dialogue polish and style breaks; no condensing; 0 to 3% change is normal).
+- **Files you may edit.** Add to the loop-constraints list: `arc2.md` and `arc3.md` (only through `chapter.py replace`), `planning/automation/**`, `planning/publishing/**`, and `planning/editorial/tools/chapter.py`. Still never: `story bible.md`, chapters 51+, the reports in `planning/revision/`.
+- **Approval mode.** `chapter_approval: batch` for this run (Ganesh chose it by pasting the goal). A chapter goes into its arc file after checker APPROVE. Set that line in `STATE.md` on the first iteration and log it.
+- **No splits, merges or renumbering.** If a chapter seems to need one, write it in `STATE.md` Flags and keep going with the next chapter.
+- **Length.** The 5 to 10% orientation of the editorial prompt applies to ch 14 to 34 too. It is never a quota.
+- **Ch 19 to 21.** Handoff says their dialogue was judged artificial and "stay as they are". Revise them like the others under the editorial prompt (that note predates the pass); flag in their change log anything that needs Ganesh's call.
+
+## First iteration only: tooling
+
+`chapter.py` reads only `arc1.md`. Make it pick the arc file by chapter number (1 to 18 `arc1.md`, 19 to 34 `arc2.md`, 35 to 50 `arc3.md`), make `stats` and `check` accept a range, then run `chapter.py check 1 50` and confirm "round trip OK" before touching any chapter. Commit that alone.
+
+## One chapter per iteration (orchestrated to keep the main context small)
+
+The main session only orchestrates. Chapter text never enters the main context; agents read files and return short reports.
+
+1. **Pick.** `git pull`. Read only the `STATE.md` table. If `paused: yes`, stop. Take the lowest chapter whose status isn't `done` (add rows for 14 to 50 when first needed). A chapter left in `drafting` or `checking` restarts from its arc file. Set it to `drafting`.
+2. **Maker agent** (fresh context, model opus). Prompt: "You are the maker for chapter N of Second Serve. Follow `planning/automation/RUN.md` step 2 and the `editorial-loop` skill's Plan and Build steps." The maker: extracts the chapter, writes the must-survive list to `planning/editorial/changelog/chNN.md`, edits, runs `lint.py`, `chapter.py stats`, `chapter.py facts`, saves `planning/editorial/revised/chNN.md` and the change log, and returns at most 10 lines: word delta, lint result, facts misses explained yes/no, flags.
+3. **Checker agent** (fresh context, model opus, report-only, never the maker). Prompt: "Review chapter N with the `editorial-review` skill. Inputs: original via `chapter.py extract`, `revised/chNN.md`, `changelog/chNN.md`." Writes its full report to `planning/editorial/changelog/chNN_review.md` and returns the verdict plus the numbered findings in at most 15 lines.
+4. **Reflect.** REJECT: send the findings to a new maker agent (same step 2 prompt plus "fix these findings, change nothing else"), then re-check. 3 attempts maximum, then mark `escalated`, flag it, and move to the next chapter. ESCALATE_HUMAN: mark `escalated`, flag it, move on.
+5. **Deliver.** On APPROVE: `chapter.py replace N ...`, `chapter.py check`, update the `STATE.md` row (`done`, words, attempts) and one line in `handofff.md`.
+6. **Publishing split.** Add a row to `planning/publishing/SPLITS.md` (see `planning/automation/PUBLISHING.md`). Never change prose for a split.
+7. **Commit and push.** `git pull --no-rebase`, then one commit whose subject starts exactly `Ch N done:` (the notification hook keys on it), e.g. `Ch 14 done: arc1.md updated, checker APPROVE (attempt 1), -4.2%`. No AI co-author lines. Never open a PR. Then send a push notification if the tool exists: `Ch N fully revised. <delta>. <flags or "no flags">`.
+8. **Report** one line: `Ch N done · <delta> · attempts n/3 · next: ch M · on track: yes/no`.
+
+## Stop the whole run when
+
+- Every chapter 1 to 50 is `done` or `escalated`; or
+- `paused: yes`; or
+- a fix would change a story fact (continuity, score, timeline, who knows what) and it blocks every remaining chapter; or
+- git push fails 4 times.
+
+Never mark the run achieved by weakening a check, a Continuity bullet or the checker rubric. On stopping, list escalated chapters and open flags in one short message.
