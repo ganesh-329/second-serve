@@ -62,4 +62,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: user OK on ch 3 (06:31 UTC); in arc1.md, round trip OK, handoff updated. Ch 4 drafting.
 - Dec 4: ch 4 revised (about 4,745, -1.5%; middle protected by Continuity scores). Checker REJECT on attempt 1 (2 format breaks, 1 revert, 1 extra cut); fixed. Waiting for the user's OK.
 - Dec 4: user OK on ch 4 (06:34 UTC); in arc1.md, round trip OK, handoff updated. Ch 5 drafting.
-- Dec 4: ch 5 revised (about 3,240, -3%). Checker REJECT on attempt 1 (cut the young-defenders aside whole); fixed. Waiting for the user's OK.
+- Dec 4: ch 5 revised (about 3,255, -3%). Checker REJECT on attempt 1 (cut the young-defenders aside whole); fixed. Waiting for the user's OK.
