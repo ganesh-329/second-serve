@@ -27,7 +27,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 9 | Grand King | 4,620 | light, no split | done | 2 | about 4,552 (-1.5%); in arc1.md Dec 4 |
 | 10 | Guardian deity | 4,079 | light, no split | done | 1 | 4,013 (-1.6%); in arc1.md Dec 4 |
 | 11 | The ace who left | 3,949 | light, no split | done | 1 | about 3,815 (-3.4%); in arc1.md Dec 4 |
-| 12 | 40 yen | 3,807 | light, no split | awaiting-user-ok | 1 | about 3,705 (-2.7%); revised/ch12.md + ch12_cont.md |
+| 12 | 40 yen | 3,807 | light, no split | done | 1 | about 3,705 (-2.7%); in arc1.md Dec 4 |
 | 13 | Neighborhood | 3,411 | light, no split | queued | 0 | |
 | 14 | Call for the ball | 3,180 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
 | 15 | Rice cooker | 2,103 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
@@ -123,3 +123,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: ch 11 revised (light per Ganesh, every scene kept). Checker APPROVE on attempt 1; findings 1 to 3 and 6 applied. Asked Ganesh: ch 10/11 seam (thighs shake "by the eighth" vs "the third, the same as yesterday") and the Asahi flinch line.
 - Dec 4: Ganesh OK on ch 11 with both line fixes (07:49 UTC); in arc1.md, round trip OK. Ch 12 drafting.
 - Dec 4: ch 12 revised (light, every scene kept; D2 now "since set 2 at Seijoh"). Checker APPROVE on attempt 1; findings 1, 2, 3, 6 applied (2 working lines restored). Waiting for Ganesh's OK.
+- Dec 4: Ganesh OK on ch 12 (08:01 UTC: "if there is anything i will tell later, NOW OK"); in arc1.md, round trip OK. Ch 13 checking.

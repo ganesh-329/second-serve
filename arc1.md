@@ -5273,9 +5273,9 @@ Sho put the 40 yen back in his pocket. He'd pay it on Monday.
 
 ## Chapter 12: 40 yen
 
-Sunday was his rest day, and he rested, which was harder than training. He lay on the floor of his room with his legs up the wall and read the notebook from the 1st page to the last, twice, and on Monday morning at 4:15 his legs came down the stairs like legs again.
+Sunday was his rest day, and he rested, which was harder than training. He lay on the floor of his room with his legs up the wall and read the notebook from the first page to the last, twice, and on Monday morning at 4:15 his legs came down the stairs like legs again.
 
-Toss and catch. 11 in a row, and then the 12th went behind his head.
+Toss and catch. Eleven in a row, and then the twelfth went behind his head.
 
 He wrote *11* on his hand, and put 40 yen in the pocket of his track pants with his house key, and went up the hill.
 
@@ -5285,7 +5285,7 @@ Tanaka was sitting on the gym step with the key on its red string round his fing
 
 "EARLIER THAN YOU."
 
-They went in. Hinata and Kageyama came at 5:10, arguing about something to do with milk, and the 4 of them had the gym till 7. Tanaka spent most of it hitting cross. Sho spent most of it passing Kageyama's serves, and the coins in his pocket clinked every time he got down into *shu*.
+They went in. Hinata and Kageyama came at 5:10, arguing about something to do with milk, and the four of them had the gym till seven. Tanaka spent most of it hitting cross. Sho spent most of it passing Kageyama's serves, and the coins in his pocket clinked every time he got down into *shu*.
 
 "What's that noise?" said Tanaka, at 6:30, with his hands on his knees.
 
@@ -5295,15 +5295,15 @@ They went in. Hinata and Kageyama came at 5:10, arguing about something to do wi
 
 "I owe it to somebody."
 
-Tanaka looked at him as if he were very strange, and then let it go, because there were more important things.
+Tanaka looked at him as if he were very strange, and then let it go.
 
-"Takeda-sensei went to the shop again on Saturday," he said, to the floor. "Narita saw him. 6th time."
+"Takeda-sensei went to the shop again on Saturday," he said, to the floor. "Narita saw him. Sixth time."
 
 "What happened?"
 
 "Narita said he came out smiling." Tanaka straightened up. "Sensei always comes out smiling. That's what's scary about him."
 
-Then he hit 1 more cross, and at 7 the door opened and Daichi came in with the others for morning practice, and looked at the 4 of them, already soaked through, and said, "Mop that before sensei sees it."
+Then he hit one more cross, and at seven the door opened and Daichi came in with the others for morning practice, and looked at the four of them, already soaked through, and said, "Mop that before sensei sees it."
 
 ---
 
@@ -5321,7 +5321,7 @@ At the back, Kageyama had taken a step forward.
 
 "My grandfather," said Ukai.
 
-Kageyama stared at him. He'd been buying milk across that man's counter for 2 weeks. Then he bowed, deeper than he'd bowed to anybody since Sho had known him.
+Kageyama stared at him. He'd been buying milk across that man's counter for two weeks. Then he bowed, deeper than he'd bowed to anybody since Sho had known him.
 
 "Don't," said Ukai. "I run a shop." He looked away from Kageyama, at the net. "I'm here until the Nekoma match."
 
@@ -5347,9 +5347,9 @@ Sho stood there with the coins in his hand. Tanaka, beside him, looked from Sho 
 
 ---
 
-For the 1st half hour, Ukai hardly spoke.
+For the first half hour, Ukai hardly spoke.
 
-He stood on a chair on the far side of the net, the way Daichi did, and hit balls at the receive line, hard and flat and not always where you expected, and he watched where every 1 went. He hit at Daichi, and Daichi passed it, and Ukai hit the next. He hit at Tanaka. He hit at Hinata, and Hinata's elbows bent, and the ball went into the wall.
+He stood on a chair on the far side of the net, the way Daichi did, and hit balls at the receive line, hard and flat and not always where you expected, and he watched where every one went. He hit at Daichi, and Daichi passed it, and Ukai hit the next. He hit at Tanaka. He hit at Hinata, and Hinata's elbows bent, and the ball went into the wall.
 
 "Elbows," said Ukai.
 
@@ -5361,31 +5361,31 @@ He hit at Hinata again. The ball went into the wall again.
 
 "YES!"
 
-Nishinoya was in the line too, between Tanaka and Yamaguchi, and every ball Ukai hit at him came off his arms and went to the setter's spot as if it had been posted there. After the 3rd, Ukai stopped and looked at him properly, with the ball in his hand, and then hit the next 1 harder, and the next harder than that, and Nishinoya took both of them and grinned up at him.
+Nishinoya was in the line too, between Tanaka and Yamaguchi, and every ball Ukai hit at him came off his arms and went to the setter's spot as if it had been posted there. After the third, Ukai stopped and looked at him properly, with the ball in his hand, and then hit the next one harder, and the next harder than that, and Nishinoya took both of them and grinned up at him.
 
 "Hm," said Ukai.
 
-He hit at Yamaguchi. Yamaguchi's 1st went off the side of his arm and into the bleachers. His 2nd went up, high and wobbly, near enough. Ukai's eyes stayed on him for the ball after that, too, and Yamaguchi passed that 1 as well, and looked at the floor afterward as if he'd been caught at something.
+He hit at Yamaguchi. Yamaguchi's first went off the side of his arm and into the bleachers. His second went up, high and wobbly, near enough. Ukai's eyes stayed on him for the ball after that, too, and Yamaguchi passed that one as well, and looked at the floor afterward as if he'd been caught at something.
 
 Every so often Ukai got down off the chair and went over to Takeda on the bench and said something short, and Takeda wrote it down with his tongue between his teeth. Sho, waiting in the line, caught some of them.
 
 "Tsukishima. Arms are fine. Doesn't want it."
 
-"The small 1. Hinata. Hopeless. Fast, though. Put down fast."
+"The small one. Hinata. Hopeless. Fast, though. Put down fast."
 
 "Tanaka. Good. Loud."
 
 Then it was Sho's turn.
 
-Ukai hit at him, a hard flat ball at the left hip. Sho's feet went before his head had finished, the way Nishinoya had been shouting at him to do for 4 days, and they went a little wrong and he fixed it on the way, and he sat back on the invisible chair and gave the ball a short shove. It went up a meter short of the setter's spot.
+Ukai hit at him, a hard flat ball at the left hip. Sho's feet went before his head had finished, the way Nishinoya had been shouting at him to do for four days, and they went a little wrong and he fixed it on the way, and he sat back on the invisible chair and gave the ball a short shove. It went up a meter short of the setter's spot.
 
-Ukai hit the next 1 to his right. That 1 went into the net.
+Ukai hit the next one to his right. That one went into the net.
 
-The 3rd went up again.
+The third went up again.
 
 Ukai got down off the chair.
 
-"Oi. Tall 1st year."
+"Oi. Tall first year."
 
 "Yes, Coach."
 
@@ -5397,9 +5397,9 @@ Ukai got down off the chair.
 
 "Nishinoya-senpai."
 
-Ukai looked down the line at Nishinoya, who said "CHAIR!" at Sho from 3 places along, helpfully. Then Ukai looked back at Sho.
+Ukai looked down the line at Nishinoya, who said "CHAIR!" at Sho from three places along, helpfully.
 
-"Good," he said. "Keep cheating. You're guessing wrong half the time. Guess wrong faster."
+"Good," said Ukai. "Keep cheating. You're guessing wrong half the time. Guess wrong faster."
 
 He went back up on the chair.
 
@@ -5419,15 +5419,13 @@ Ukai's arms came uncrossed.
 
 "I know it's a quick." Ukai had taken a step onto the court. "Do it again."
 
-They did it again. It went in again. Ukai watched it with his mouth a little open and the cigarette hanging off his lip, and for 2 balls he looked about 10 years old.
+They did it again. It went in again. Ukai watched it with his mouth a little open and the cigarette hanging off his lip, and for two balls he looked about ten years old.
 
-Sho stood at the back of the hitting line and watched Ukai watch it. That 1 belonged to Hinata and Kageyama. He waited for his turn.
+Sho stood at the back of the hitting line and watched Ukai watch it. That one belonged to Hinata and Kageyama. He waited for his turn.
 
 On the bench, Takeda had his notebook open and his pen up. "Ukai-kun. What's special about it? I can see that it is. Everybody's face does that thing. But I don't know why."
 
-Ukai kept his eyes on the court.
-
-"Normal quick, the hitter runs in, and the setter watches him and puts the ball where he's going to be," he said. "That's hard enough. That 1, the kid's in the air before the setter's even touched it. Eyes shut. He swings at a place in the air." He jerked his chin at Kageyama. "And that 1 puts the ball in the place. Exactly. Every time. If he's off by the width of a hand, the kid hits nothing, or gets it in the face." He stopped. "I've never seen anybody do that."
+"Normal quick, the setter watches the hitter and puts it where he's going," said Ukai. "That's hard enough. That one, the kid's in the air before the setter's even touched it. Eyes shut. He swings at a place in the air." He jerked his chin at Kageyama. "And that one puts it there. Every time. If he's off by the width of a hand, the kid hits nothing, or gets it in the face." He stopped. "I've never seen anybody do that."
 
 Takeda wrote it all down. Then he looked up.
 
@@ -5439,67 +5437,67 @@ Takeda wrote that down too.
 
 When his turn came, Kageyama set Sho on the left, high, and Sho went. The approach was fine. The jump was what it was, a tall boy's quick shallow jump, better rested than it had been at Seijoh. He hit cross, flat, into the floor inside the far line, and came down on his left foot alone with the knee giving inward, and caught himself.
 
-*Both feet.* He'd done it all through Seijoh, on purpose, every ball. 2 days off, and a coach watching, and his legs had forgotten.
+*Both feet.* He'd done it since set 2 at Seijoh, on purpose, every ball. Two days off, and a coach watching, and his legs had forgotten.
 
 "Oi."
 
 Ukai was looking straight at him.
 
-"Your left foot," Ukai said. "On your 1st step. Why are you babying it?"
+"Your left foot," Ukai said. "On your first step. Why are you babying it?"
 
 The gym kept going around them. Hinata was still talking. Somebody's shoe squeaked on the far court. Sho couldn't hear any of it.
 
 Ennoshita had told him on the bus. *When you're nervous about a ball coming to you, your left foot turns out.* Sho had written it down as nerves.
 
-At 20, in Osaka, the left foot had set down soft on the 1st step, every approach, every morning, for 2 months. He'd thought nobody could see.
+At twenty, in Osaka, the left foot had set down soft on the first step, every approach, every morning, for two months. He'd thought nobody could see.
 
 "Old injury," Sho said. "From a past life."
 
 Ukai looked at him the way he looked at customers who tried to pay in 1-yen coins.
 
-"Tch. Smart-ass." He jerked his chin at the line. "Fix it. And you land like a bag of rice. On 1 leg. You've got 2. Use both. Every time."
+"Tch. Smart-ass." He jerked his chin at the line. "Fix it. And you land like a bag of rice. On one leg. You've got two. Use both. Every time."
 
 "Yes, Coach."
 
-Sho went back to the end of the line. He took his next approach with his left foot pointed straight, and it felt wrong, like writing with the wrong hand, and he landed on both feet and it cost him half a beat, and Kageyama's next set was already on its way to somebody else. On the 4th approach the foot felt a little less wrong.
+Sho went back to the end of the line. He took his next approach with his left foot pointed straight, and it felt wrong, like writing with the wrong hand, and he landed on both feet and it cost him half a beat, and Kageyama's next set was already on its way to somebody else. On the fourth approach the foot felt a little less wrong.
 
 ---
 
-Before the water break, Ukai sent Takeda to the club room for a roll of masking tape, stood on the chair by the stage door, and ran a long strip of it up the wall from about 2 meters to well past 3. He gave Takeda a marker.
+Before the water break, Ukai sent Takeda to the club room for a roll of masking tape, stood on the chair by the stage door, and ran a long strip of it up the wall from about two meters to well past three. He gave Takeda a marker.
 
 "Everybody," he said. "Standing reach, then jump. Touch as high as you can. Sensei writes it down."
 
-They lined up. Tsukishima touched the tape flat-footed higher than anybody, and jumped without seeming to try, and Takeda wrote 2 numbers next to his name. Daichi jumped. Tanaka jumped and slapped the wall so hard the strip came away at the bottom and Takeda had to press it back.
+They lined up. Tsukishima touched the tape flat-footed higher than anybody, and jumped without seeming to try, and Takeda wrote two numbers next to his name. Daichi jumped. Tanaka jumped and slapped the wall so hard the strip came away at the bottom and Takeda had to press it back.
 
-Hinata stood under it and touched the tape at the very bottom, standing, and somebody laughed. Then he backed up 3 steps and ran at the wall and went up, and kept going up, and slapped the tape higher than Daichi had, higher than Tanaka, and came down grinning.
+Hinata stood under it and touched the tape at the very bottom, standing, and somebody laughed. Then he backed up three steps and ran at the wall and went up, and kept going up, and slapped the tape higher than Daichi had, higher than Tanaka, and came down grinning.
 
-Ukai looked at the mark with his arms folded and his mouth pulled down at 1 corner.
+Ukai looked at the mark with his arms folded and his mouth pulled down at one corner.
 
 Sho went next. Standing, he touched higher than Hinata by most of a forearm. He backed up and ran in, left foot straight, and jumped, and touched.
 
 It was a fine mark. Above Tanaka's. A little below Hinata's.
 
-"Again," said Ukai. "5 times. No rest. Same spot."
+"Again," said Ukai. "Five times. No rest. Same spot."
 
-Sho jumped again, and again. By the 3rd he could feel it. By the 5th he was reaching for the tape and his fingers came down on it a hand's width below his 1st mark, and he landed on both feet and felt it all the way up his thighs.
+Sho jumped again, and again. By the third he could feel it. By the fifth he was reaching for the tape and his fingers came down on it a hand's width below his first mark, and he landed on both feet and felt it all the way up his thighs.
 
-Takeda wrote both down, the 1st and the 5th, and looked at them, and looked at Ukai.
+Takeda wrote both down, the first and the fifth, and looked at Ukai.
 
-Ukai looked at the 2 marks on the tape, a hand apart.
+Ukai looked at the two marks on the tape, a hand apart.
 
 "What'd you play before this?" he said.
 
-"Soccer. Swimming. Kendo, for 4 months."
+"Soccer. Swimming. Kendo, for four months."
 
 "And since?"
 
 "Nothing, Coach."
 
-"Shows." Ukai looked at Sho's legs, the way he'd look at a delivery that had come short. "Your legs are a kid's who sat in a chair for 3 years. That gets fixed with work. Months of it. You won't have it by Nekoma." He turned away. "Hinata. Again. 5 times."
+"Shows." Ukai looked at Sho's legs. "Your legs are a kid's who sat in a chair for three years. That gets fixed with work. Months of it. You won't have it by Nekoma." He turned away. "Hinata. Again. Five times."
 
-Hinata jumped 5 times. The 5th was about as high as the 1st. He came down bouncing.
+Hinata jumped five times. The fifth was about as high as the first. He came down bouncing.
 
-Sho looked at the 2 marks with his name next to them, 1 above the other. On Tuesday night he'd written *Ask somebody who knows legs* at the bottom of a page, because there hadn't been anybody.
+Sho looked at the two marks with his name next to them, one above the other. On Tuesday night he'd written *Ask somebody who knows legs* at the bottom of a page, because there hadn't been anybody.
 
 He went after Ukai.
 
@@ -5509,19 +5507,19 @@ Ukai turned round with an expression that said he'd been hoping not to be follow
 
 "What do I do?" said Sho. "Starting today."
 
-Ukai looked at him. Then he looked at the tape, and at Hinata still bouncing under it, and at the clock.
+Ukai looked at the tape, and then at the clock.
 
 "Stairs," he said. "You live up a hill?"
 
 "Near the school, Coach."
 
-"Then you live up a hill. Walk it. Every day. Up, down, up. Slow on the way down. That's 1." He held up a 2nd finger. "When you land, I want to hear both feet. Every time. In here, in the street, getting off a train. That's 2. And you sleep." He looked at Sho's face, as if he could see the 4:15 on it. "That's what you get till I've seen you play. Ask me again Wednesday."
+"Then you live up a hill. Walk it. Every day. Up, down, up. Slow on the way down. That's one." He held up a second finger. "When you land, I want to hear both feet. Every time. In here, in the street, getting off a train. That's two. And you sleep." He looked at Sho's face, as if he could see the 4:15 on it. "That's what you get till I've seen you play. Ask me again Wednesday."
 
 "Yes, Coach. Thank you."
 
 "Don't thank me. Go drink something."
 
-At the water break, Sho wrote it all under Ennoshita's line: *Coach saw it too. 1st step. Straight. Land on 2.* And under that, the 2 numbers from the tape, and the gap between them, and *Hill. Slow down. Both feet. Sleep. Wednesday.*
+At the water break, Sho wrote it all under Ennoshita's line: *Coach saw it too. 1st step. Straight. Land on 2.* And under that, the two numbers from the tape, and the gap between them, and *Hill. Slow down. Both feet. Sleep. Wednesday.*
 
 ---
 
@@ -5545,31 +5543,29 @@ Hinata stared at him with his mouth open, trying to work out whether that was al
 
 Nishinoya had been half-listening from the stage. He hopped down. He'd come to practice every day since his return, and every day he'd said he wasn't playing in matches, and every day he'd stayed until the lights went off.
 
-"A 1st year writing ACE?" he said, grinning up at Sho. "I like your guts!"
+"A first year writing ACE?" he said, grinning up at Sho. "I like your guts!"
 
 Then the grin went, and his voice went flat.
 
 "But Karasuno's ace is Asahi-san."
 
-Sho looked down at him. He thought about the stairwell, and the juice carton, and the hands in the pockets.
+Sho thought about the stairwell, and the juice carton, and the hands in the pockets.
 
 "Then we'll both have to fight him for it," he said. "Hinata and me. When he's back."
 
-Nishinoya looked up at him with his jaw tight.
-
-"...When he's back," he said, and went back to the stage.
+"...When he's back," said Nishinoya, and went back to the stage.
 
 ---
 
-Ukai called them in a little after 5.
+Ukai called them in a little after five.
 
 "I need to see you play a real game," he said. "So tonight, 6:30, you're playing a match."
 
 "Against who?" said Daichi.
 
-"My team. The Neighborhood Association. Karasuno old boys, most of them. Guys who've been at work all day." He looked at his phone. "I've got 4 coming. I need a setter, another spiker, and a libero."
+"My team. The Neighborhood Association. Karasuno old boys, most of them. Guys who've been at work all day." He looked at his phone. "I've got four coming. I need a setter, another spiker, and a libero."
 
-He looked at the team. "You've got 2 setters. They can't be on the same side. 1 of you comes with me."
+He looked at the team. "You've got two setters. They can't be on the same side. One of you comes with me."
 
 Kageyama and Sugawara looked at each other.
 
@@ -5583,11 +5579,11 @@ Sho was at the cart, sorting balls by how flat they were, close enough to the ne
 
 "Is it because of me?" Kageyama said. It came out low and stiff. "That you're going over there."
 
-"No. Well." Sugawara's voice was low too, but it carried. "...After Date Tech. Every set I gave him, they were waiting. And when you came, Kageyama. When I saw you set." He stopped. "Part of me was relieved. That I wouldn't have to be the 1 who sent it up to him any more. Relieved, Kageyama. That's a terrible thing for a setter to feel."
+"No. Well." Sugawara's voice was low too, but it carried. "...After Date Tech. Every set I gave him, they were waiting. And when you came, Kageyama. When I saw you set." He stopped. "Part of me was relieved. That I wouldn't have to be the one who sent it up to him any more. Relieved, Kageyama. That's a terrible thing for a setter to feel."
 
 Sho put a ball in the cart, and another.
 
-"But I want to set to him again," said Sugawara. "Just 1 more time. I want to see him hit 1. That's why I'm going over there."
+"But I want to set to him again," said Sugawara. "Just one more time. I want to see him hit one. That's why I'm going over there."
 
 There was a pause.
 
@@ -5597,7 +5593,7 @@ Sugawara turned round.
 
 Sho was the closest person to him. He had a ball in each hand. He saw Sugawara see him, and see what he'd heard, and then remember Wednesday.
 
-"You noticed, didn't you," Sugawara said quietly. "Wednesday. The 3rd high 1. When I held it."
+"You noticed, didn't you," Sugawara said quietly. "Wednesday. The third high one. When I held it."
 
 "I didn't tell anybody."
 
@@ -5615,15 +5611,15 @@ Sugawara laughed. It was small, and a little wet. Then he reached out and patted
 
 While Ukai was in the corridor on the phone finding out who was actually coming, Sho found himself at the stage steps next to Yamaguchi, who was stretching his hamstrings very thoroughly and looking at the court.
 
-"Do you think he'll put us on?" Yamaguchi said. "Tonight. Any of us. He's only seen us for 2 hours."
+"Do you think he'll put us on?" Yamaguchi said. "Tonight. Any of us. He's only seen us for two hours."
 
-"He watched you in the receive line," said Sho. "After you got the 2nd 1 up. He kept watching for the next 1."
+"He watched you in the receive line," said Sho. "After you got the second one up. He kept watching for the next one."
 
 Yamaguchi stopped stretching. "He didn't even talk to me."
 
-"He talks to the people who are bad at something, mostly. He talked to me 3 times."
+"He talks to the people who are bad at something, mostly. He talked to me three times."
 
-Yamaguchi went pink round the freckles and looked at the floor, and then he bent down and touched his toes again, harder, and Sho saw him look across at Tsukishima, who was on the other side of the gym with his headphones round his neck, looking at the ceiling.
+Yamaguchi went pink round the freckles and bent down and touched his toes again, harder. Sho saw him look across at Tsukishima, who was on the other side of the gym with his headphones round his neck, looking at the ceiling.
 
 "Don't tell Tsukki I asked," said Yamaguchi.
 
@@ -5649,7 +5645,7 @@ Ukai came back in from the corridor and turned to the door.
 
 Nishinoya looked at the court, at the net, at the club-room door with the old boys' voices behind it. His hand was tight on his bag strap.
 
-"We're still 1 short," said Ukai, counting on his fingers. "I need a spiker. Anybody."
+"We're still one short," said Ukai, counting on his fingers. "I need a spiker. Anybody."
 
 Hinata, who'd been staring out of the high window by the door for no reason at all, pointed and yelled.
 
@@ -5661,7 +5657,7 @@ He was standing outside in the dusk, on the path beside the gym, huge and hunche
 
 He took a step back.
 
-All Ukai could see was a very tall boy in a Karasuno uniform, and a team that was 1 short.
+All Ukai could see was a very tall boy in a Karasuno uniform, and a team that was one short.
 
 "You!" Ukai said. "Tall guy! You play?"
 
@@ -5673,19 +5669,19 @@ All Ukai could see was a very tall boy in a Karasuno uniform, and a team that wa
 
 "We're short a player. Get in here."
 
-The big 3rd year stood at the door, and nobody in the gym moved.
+The big third year stood at the door, and nobody in the gym moved.
 
-Sho looked at Nishinoya. Nishinoya was staring at Asahi with his jaw locked and his whole body pointed at him, and his hand on the bag strap had gone white at the knuckles.
+Nishinoya was staring at Asahi with his jaw locked and his whole body pointed at him, and his hand on the bag strap had gone white at the knuckles.
 
 Then Asahi came in.
 
-He came in slowly, like somebody walking into cold water. Daichi met him halfway across the floor with a spare practice shirt from the bag by the stage and held it out without a word, and Asahi took it, and looked at it, and went toward the club room with it in both hands. He passed Sho on the way. Sho, who had given him a meat bun on a staircase 3 days ago. Asahi's eyes went to him and away.
+He came in slowly, like somebody walking into cold water. Daichi met him halfway across the floor with a spare practice shirt from the bag by the stage and held it out without a word, and Asahi took it, and looked at it, and went toward the club room with it in both hands. He passed Sho on the way. Sho, who had given him a meat bun on a staircase three days ago. Asahi's eyes went to him and away.
 
 When he came back out, the borrowed shirt was too tight across his shoulders. He went to the far side of the net, where Ukai's team was, and stood there, large and still, while Sugawara came over and put a hand on his arm and said something nobody else could hear.
 
 Nishinoya put his bag down.
 
-He walked onto the court and took his place in the back row of the Neighborhood side, right behind Asahi. He kept his eyes on the net in front of Asahi and stood low and ready behind him, the way he stood behind every ball he'd ever received.
+He walked onto the court and took his place in the back row of the Neighborhood side, right behind Asahi. He stood low and ready, the way he stood behind every ball he'd ever received.
 
 On the Karasuno side, Kageyama was flexing his fingers. Hinata was bouncing on his toes, staring through the net at Asahi with his whole face. Daichi had gone to stand beside Ukai at the sideline, and Ukai was writing names on a clipboard with a stub of pencil, and Daichi was nodding.
 
@@ -5704,16 +5700,17 @@ Ukai's pencil stopped. His eyes went along the Karasuno side, and stopped, and h
 - **The tab: "You owe me 40 yen." "Thursday. I have it, Coach." "Put it away. It's on your tab."** (the 40 yen stays owed; a quiet Ukai-Sho thread).
 - Receive (Ukai on the chair): "Elbows." x2 to Hinata; Noya in the line, Ukai hits him harder ("Hm."); **Yamaguchi: 1 into the bleachers, the next up, Ukai watches the 3rd too**; notes to Takeda ("Tsukishima. Arms are fine. Doesn't want it." / "Hinata. Hopeless. Fast, though. Put down fast." / "Tanaka. Good. Loud."); Sho: 1 up short of the setter's spot, 1 into the net, 1 up; **"Who taught you to cheat like that?" "Nishinoya-senpai." "Good. Keep cheating. You're guessing wrong half the time. Guess wrong faster."**
 - The quick; **Ukai to Takeda: "...the kid's in the air before the setter's even touched it. Eyes shut... If he's off by the width of a hand, the kid hits nothing, or gets it in the face... I've never seen anybody do that." "So it's trust." "It's a stupid kid and a scary kid. Write that."**
-- **The left foot:** Sho lands on 1 foot (2 days off, he'd done both feet all through Seijoh); **"Your left foot. On your 1st step. Why are you babying it?"** (Satoshi at 20: the left foot set down soft on the 1st step for 2 months; never explained) **"Old injury. From a past life." "Tch. Smart-ass. Fix it. And you land like a bag of rice. On 1 leg. You've got 2. Use both. Every time."** Retraining: straight foot "like writing with the wrong hand", better by the 4th.
-- **The reach test (masking tape by the stage door, 2 m to past 3 m; Takeda writes numbers, never printed):** Tsukishima highest standing; Tanaka; Hinata lowest standing, jumps above Daichi and Tanaka; Sho's standing reach above Hinata's by most of a forearm, his 1st jump above Tanaka's, a little below Hinata's; **5 in a row: Sho's 5th a hand below his 1st; Hinata's 5th about the same as his 1st.** "What'd you play before this?" "Soccer. Swimming. Kendo, for 4 months." "And since?" "Nothing, Coach." **"Your legs are a kid's who sat in a chair for 3 years. That gets fixed with work. Months of it. You won't have it by Nekoma."**
+- **The left foot:** Sho lands on 1 foot (2 days off, he'd done both feet since set 2 at Seijoh; was "all through Seijoh", corrected Dec 4 editorial pass, Phase 1 D2: ch 7 has 1-foot landings in set 1, ch 8 "You didn't, in set 1."); **"Your left foot. On your first step. Why are you babying it?"** (Satoshi at 20: the left foot set down soft on the 1st step for 2 months; never explained) **"Old injury. From a past life." "Tch. Smart-ass. Fix it. And you land like a bag of rice. On one leg. You've got two. Use both. Every time."** Retraining: straight foot "like writing with the wrong hand", better by the 4th.
+- **The reach test (masking tape by the stage door, 2 m to past 3 m; Takeda writes numbers, never printed):** Tsukishima highest standing; Tanaka; Hinata lowest standing, jumps above Daichi and Tanaka; Sho's standing reach above Hinata's by most of a forearm, his 1st jump above Tanaka's, a little below Hinata's; **5 in a row: Sho's 5th a hand below his 1st; Hinata's 5th about the same as his 1st.** "What'd you play before this?" "Soccer. Swimming. Kendo, for four months." "And since?" "Nothing, Coach." **"Your legs are a kid's who sat in a chair for three years. That gets fixed with work. Months of it. You won't have it by Nekoma."**
 - **Sho asks (ch 9: "Ask somebody who knows legs"): "What do I do? Starting today." Ukai's program: walk the hill every day, up, down, up, slow on the way down; land on both feet every time, everywhere; sleep. "Ask me again Wednesday."** Later chapters must show this work and the Wednesday follow-up. Notebook: *Coach saw it too. 1st step. Straight. Land on 2.* / the 2 tape numbers and the gap / *Hill. Slow down. Both feet. Sleep. Wednesday.*
-- Water break: "Kiyose! Tanaka-senpai said you wrote ACE on your form!" "I did." "I'M going to be the ace!" "I know. You told me on the stairs." "So you can't!" "I'd still like to." Kageyama: "Both of you are idiots." Noya: "A 1st year writing ACE? I like your guts!... But Karasuno's ace is Asahi-san." **Sho: "Then we'll both have to fight him for it. Hinata and me. When he's back." Noya: "...When he's back."** (Replaces the ledger's "Forms are a manifesto" / "Then I'll be the opposite. Literally.": Sho plays the wing, Nov 13; "190 on the form" is gone too.)
-- Suga goes to Ukai's side. **Kageyama: "Is it because of me? That you're going over there." Suga: "...After Date Tech. Every set I gave him, they were waiting. And when you came... Part of me was relieved... Relieved, Kageyama. That's a terrible thing for a setter to feel... But I want to set to him again. Just 1 more time. I want to see him hit 1."** Kageyama's short stiff bow. **Suga to Sho: "You noticed, didn't you. Wednesday. The 3rd high 1. When I held it." "I didn't tell anybody." "...Why?" "It was your set, senpai."** The wet laugh; 2 pats, too hard.
+- Water break: "Kiyose! Tanaka-senpai said you wrote ACE on your form!" "I did." "I'M going to be the ace!" "I know. You told me on the stairs." "So you can't!" "I'd still like to." Kageyama: "Both of you are idiots." Noya: "A first year writing ACE? I like your guts!... But Karasuno's ace is Asahi-san." **Sho: "Then we'll both have to fight him for it. Hinata and me. When he's back." Noya: "...When he's back."** (Replaces the ledger's "Forms are a manifesto" / "Then I'll be the opposite. Literally.": Sho plays the wing, Nov 13; "190 on the form" is gone too.)
+- Suga goes to Ukai's side. **Kageyama: "Is it because of me? That you're going over there." Suga: "...After Date Tech. Every set I gave him, they were waiting. And when you came... Part of me was relieved... Relieved, Kageyama. That's a terrible thing for a setter to feel... But I want to set to him again. Just one more time. I want to see him hit one."** Kageyama's short stiff bow. **Suga to Sho: "You noticed, didn't you. Wednesday. The third high one. When I held it." "I didn't tell anybody." "...Why?" "It was your set, senpai."** The wet laugh; 2 pats, too hard.
 - Yamaguchi: "Do you think he'll put us on?" "He watched you in the receive line..." "Don't tell Tsukki I asked." (ch 13: Ukai crosses Yamaguchi off for Sho.)
-- 6:20: the alumni in work clothes go straight to the club room (ch 13 describes them). Noya by the door: "I'm not playing matches." "It's not a match. It's a game with my friends from the shopping street." "Just tonight." Hinata: "ASAHI-SAN!" Ukai: "You! Tall guy! You play?" **Daichi brings Asahi a spare practice shirt; it's too tight across the shoulders (ch 13).** Asahi passes Sho (the meat bun 3 days ago). Suga's hand on his arm. **Noya puts his bag down and stands behind Asahi.**
+- 6:20: the alumni in work clothes go straight to the club room (ch 13 describes them). Noya by the door: "I'm not playing matches." "It's not a match. It's a game with my friends from the shopping street." "Just tonight." Hinata: "ASAHI-SAN!" Ukai: "You! Tall guy! You play?" **Daichi brings Asahi a spare practice shirt; it's too tight across the shoulders (ch 13, where it's now "the borrowed shirt").** Asahi passes Sho (the meat bun 3 days ago). Suga's hand on his arm. **Noya puts his bag down and stands behind Asahi.**
 - Hook: Daichi with Ukai at the clipboard; *If he was on the court tonight, he was going to block him as hard as he could. Every ball.* Ukai's pencil stops on the Karasuno side. (Ch 13: Yamaguchi crossed off, Sho on the LEFT wing; Sho's reason "Because if I go easy, he'll know." stays ch 13's.)
 - No eye events.
 - Ace line: "Then we'll both have to fight him for it."
+- Dec 4 editorial pass: numbers in the prose are words except clock times, the *11* on his hand, yen, "set 2" and the notebook (digits kept, as ch 8 to 11); quotes above updated to match. Paraphrases keep their digits.
 - Next: Ch 13 "Neighborhood".
 
 ## Chapter 13: Neighborhood
