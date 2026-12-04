@@ -82,6 +82,8 @@ Status values: `queued`, `drafting`, `checking`, `awaiting-user-ok`, `done`, `es
 
 ## Open continuity contradictions found so far
 
+- Ch 3 Continuity: "Konbini by the shrine (ch 29 notebook)": old 29 = new 34, which has the notebook but no konbini (the konbini is in ch 26 and 33). Ch 4 Continuity: "ch 16" for the "Early" ritual: old 16 = new 19/20, neither has it (it's in ch 12, 21, 32, 35). Left as written (Dec 4 stale-number sweep).
+
 - Ch 9 Continuity says Oikawa's toss is "barely spinning"; ch 23 (arc2.md, the toss goes up "spinning") and the notebook ("Jump spin serve") say it spins. Not on the ch 9 page. Only Ganesh can drop the words (found by the ch 9 checker, Dec 4). Resolved Dec 4 07:30: Ganesh dropped "barely spinning".
 
 None logged by the pass yet. Known carried-over notes from the Nov 22 revisions live in `handofff.md` and the Continuity blocks.
@@ -117,3 +119,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: Ganesh OK on ch 9 (07:30 UTC) and dropped "barely spinning" from its Continuity; in arc1.md, round trip OK. Ch 10 drafting.
 - Dec 4: ch 9 gate line changed at Ganesh's request ("...I watched." now "No," he said. "I watched him. Every practice, for a whole year."). Ch 10 revised (4,013, -1.6%), checker APPROVE on attempt 1. Checker flags 2 stale Continuity notes in ch 10 (ch 11 opens at 4:15 Thursday, not end of practice; ch 13's "Two weeks ago" note done). Waiting for Ganesh.
 - Dec 4: Ganesh OK on ch 10 (07:41 UTC) with both stale Continuity notes fixed; in arc1.md, round trip OK. Ch 11 drafting (light, pending E8 pick).
+- Dec 4: ch 1 to 5 Continuity blocks: old chapter numbers updated via CHAPTER_MAP.md (E6), each checked against the arc files; 2 unresolved refs logged above. Ch 7 block: pronoun one.
