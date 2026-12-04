@@ -824,7 +824,7 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 ### Emperor's Eye (Elite Observational Genius): Arc 3 rules
 
 - **What it shows** (keep the established look): silence, a skeleton of points of light, the acting limb burning white, a ghost 1 blink early, a short afterglow. It shows what a body will do, so a decoy who really swings fools it, and it never shows where the ball goes after contact.
-- **What the ghost is** (Ganesh, Dec 4): Sho's own brain, not anything on the court. For about one second he is aware of everything at once (shoulder, hips, the arm coming through, where the player is looking), his gut adds it up, and time seems to slow just long enough for his head to draw the move a blink before the body makes it. Nobody else sees anything. Ch 5 says this once, at the first firing; later lines keep the look and name the ghost plainly.
+- **What the ghost is** (Ganesh, Dec 4): Sho's own brain, not anything on the court. For about one second he is aware of everything at once (shoulder, hips, the arm coming through, where the player is looking), his gut adds it up, and time seems to slow just long enough for his head to draw the move a blink before the body makes it. Nobody else sees anything. Ch 5 says this once, at the first firing. The word "ghost" never appears in the prose or notebook entries (Ganesh, Dec 4: it confuses readers); the prose says "a pale shape" or that he saw the move a blink early. "Ghost" in this bible and in planning notes is shorthand only.
 - **What raises it:** players he has studied (Long-Term Strategic Scrutiny feeds the eye), a quiet head, high stakes.
 - **The adaptation curve (the heart of Arc 3):**
 

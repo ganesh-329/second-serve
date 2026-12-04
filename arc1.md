@@ -2182,7 +2182,7 @@ It happened between one heartbeat and the next. The squeak of shoes, the second 
 
 And Hinata changed.
 
-His body stayed where it was, but Sho saw it as joints. Shoulder, elbow, wrist, hips, knees: a skeleton made of points of light, and the brightest of them was the right forearm, burning white. A pale shape came off it and moved ahead of the rest. A ghost of the arm, one blink early, swinging down and hard across Hinata's body, toward Sho's left. Nothing was really there. For one second Sho was aware of everything at once. Hinata's shoulder, his hips, the arm already coming through, the way he was looking: all of it hit Sho together, and his gut added it up into where the ball would go. Time seemed to slow down, just long enough for his head to draw the swing before Hinata made it. Nobody else in the gym saw a thing.
+His body stayed where it was, but Sho saw it as joints. Shoulder, elbow, wrist, hips, knees: a skeleton made of points of light, and the brightest of them was the right forearm, burning white. A pale shape came off it and moved ahead of the rest: the arm, one blink early, swinging down and hard across Hinata's body, toward Sho's left. Nothing was really there. For one second Sho was aware of everything at once. Hinata's shoulder, his hips, the arm already coming through, the way he was looking: all of it hit Sho together, and his gut added it up into where the ball would go. Time seemed to slow down, just long enough for his head to draw the swing before Hinata made it. Nobody else in the gym saw a thing.
 
 Sho was in the back right corner, where Tsukishima had put him. His legs went before he told them to, left and back, the long way across the back of the court, after the place a swing like that would reach.
 
@@ -2262,7 +2262,7 @@ Hinata glared at him. Kageyama walked back to his spot, flexing his fingers, as 
 
 Sho was looking at his own hands.
 
-Nothing since. No light, no ghost. Twice Hinata had gone up, and twice Sho had seen a small boy jumping too high, and nothing more.
+Nothing since. No silence, no points of light. Twice Hinata had gone up, and twice Sho had seen a small boy jumping too high, and nothing more.
 
 *Observation Haki,* said a voice in his head, the part of him that had grown up on One Piece. He told it to be quiet.
 
@@ -2340,7 +2340,7 @@ The gym went quiet.
 
 The light came back.
 
-Hinata's skeleton flared up in front of Sho, the forearm burning, and the ghost came off it one blink early, swinging hard and cross, a long swing across his body. Sho had watched swings like that on tape for nine years. His head had the place before the ghost had finished: the floor in front of the right sideline, two steps away.
+Hinata's skeleton flared up in front of Sho, the forearm burning, and the pale shape came off it one blink early, swinging hard and cross, a long swing across his body. Sho had watched swings like that on tape for nine years. His head had the place before the shape had finished: the floor in front of the right sideline, two steps away.
 
 He didn't wait.
 
@@ -2875,7 +2875,7 @@ Then something older came up under it, from the analyst room at 2 a.m.: a patter
 
 He opened the gray notebook and wrote the date at the top of the first page. Under it he started to write a name, and wrote it in the wrong characters, 日名田, because he'd only ever heard it shouted, and crossed it out and wrote it again in kana. Under that he drew Hinata's run-up in arrows, three of them, the last two almost on top of each other.
 
-> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw the hitter as joints, hitting forearm brightest. Ghost of the swing about 1 blink early. Body moved, too slow. Swing went deep left.
+> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw the hitter as joints, hitting forearm brightest. Saw the swing about 1 blink early. Body moved, too slow. Swing went deep left.
 >
 > **Event 2.** Set 1, 23-20. *Hinata*, cut-across freak quick. Same thing. Moved before contact. Dug it.
 >
