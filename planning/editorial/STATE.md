@@ -24,7 +24,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 6 | Jackets | 3,600 | moderate, no split | done | 2 | 3,447 (-4.2%); in arc1.md Dec 4 |
 | 7 | Blue castle | 4,847 | moderate, no split | done | 2 | 4,700 (-3.0%); in arc1.md Dec 4 |
 | 8 | Bottle cap | 4,435 | moderate, no split | done | 1 | 4,333 (-2.3%); in arc1.md Dec 4 |
-| 9 | Grand King | 4,620 | moderate, no split | queued | 0 | |
+| 9 | Grand King | 4,620 | light, no split | awaiting-user-ok | 2 | about 4,552 (-1.5%); revised/ch09.md + ch09_cont.md |
 | 10 | Guardian deity | 4,079 | light, no split | queued | 0 | |
 | 11 | The ace who left | 3,949 | moderate, no split | queued | 0 | |
 | 12 | 40 yen | 3,807 | moderate, no split | queued | 0 | |
@@ -82,6 +82,8 @@ Status values: `queued`, `drafting`, `checking`, `awaiting-user-ok`, `done`, `es
 
 ## Open continuity contradictions found so far
 
+- Ch 9 Continuity says Oikawa's toss is "barely spinning"; ch 23 (arc2.md, the toss goes up "spinning") and the notebook ("Jump spin serve") say it spins. Not on the ch 9 page. Only Ganesh can drop the words (found by the ch 9 checker, Dec 4).
+
 None logged by the pass yet. Known carried-over notes from the Nov 22 revisions live in `handofff.md` and the Continuity blocks.
 
 ## Log
@@ -111,3 +113,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: Ganesh OK on ch 7 (07:06 UTC); in arc1.md, round trip OK, handoff updated. Ch 8 drafting.
 - Dec 4: ch 8 revised (4,333, -2.3%). Checker ESCALATE_HUMAN on attempt 1 only for Suga's "Not even the ball. Your feet." (negative parallelism quoted in Continuity); recommended fix 2 applied. Asked Ganesh.
 - Dec 4: Ganesh picked "Just your feet." (07:14 UTC) after being told a pick counts as his OK for ch 8; ch 8 in arc1.md, round trip OK. Ch 9 drafting (light, pending his E8 pick).
+- Dec 4: ch 9 revised (light per Ganesh's E8 pick; set 3 run-in rewritten so it stops copying ch 8; Daichi's slide at Oikawa's contact; Continuity quotes match the prose; ch 13 to ch 15 ref). Checker REJECT on attempt 1 (run-in still echoed ch 8, 2 wording fixes), APPROVE on attempt 2. "Barely spinning" flagged for Ganesh. Waiting for his OK.
