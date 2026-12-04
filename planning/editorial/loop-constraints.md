@@ -37,6 +37,9 @@ Every line, dialogue or narration, must be plain English a reader understands on
 6. Break any of these rules before writing anything barbarous or unnatural.
 Lines Ganesh flagged as hard to follow: "...I watched." (ch 9), "He just. Left." (ch 11), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 12).
 
+## Cultural references explained (Ganesh, Dec 4, binding)
+Readers outside Japan must understand every Japanese cultural reference (Ganesh, Dec 4, hard rule for all chapters). When a scene uses a custom, holiday, food, object, place, school practice or phrase a non-Japanese reader may not know (Golden Week, koinobori carp streamers, Children's Day, onigiri, bento, konbini, senpai and kohai, club-room customs, "Itadakimasu", "Onegaishimasu", "Shitsurei shimasu"), say what it is or why it matters the first time, in a short plain clause inside the scene, never in a footnote, a glossary or a lecture. Example (ch 15): "It was May 2nd, in the middle of Golden Week, the run of spring holidays when most of Japan gets the days off ... Families put them up before Children's Day on the fifth, as a wish that their kids would grow up strong, like carp swimming upstream." Explain once per book, at first use; later uses need nothing. Volleyball terms follow the same rule (Ganesh, Dec 4: "roll shot" named and explained in ch 13).
+
 ## Method
 - Maker and checker are different roles. The agent that edited a chapter never approves it.
 - Maximum 3 attempts per chapter, then escalate.

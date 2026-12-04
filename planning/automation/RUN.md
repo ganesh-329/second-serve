@@ -14,6 +14,8 @@ Written Dec 4, 2026 for the `/goal` and `/loop` prompts in this folder. Ganesh's
 - **Plain English (Ganesh, Dec 4).** The rule in `NEW_CHAT_PROMPT.md` ("Plain English") binds makers and checkers from ch 20 on, and a sweep of the ch 13 to 19 drafts. The checker rejects any line a reader would have to stop and decode, original or new, and gives a plain replacement.
 - **Recommended options (Ganesh, Dec 4 08:49).** Take the recommended option on every flag and story-fact question instead of asking; list each choice in the chapter's change log and the note to Ganesh.
 
+- **Cultural references (Ganesh, Dec 4).** The rule in `NEW_CHAT_PROMPT.md` ("Cultural references explained") binds makers and checkers on every chapter, and a sweep of ch 1 to 21. The checker rejects any Japanese custom, holiday, food, object, phrase or volleyball term a non-Japanese reader wouldn't know, left unexplained at its first use, and gives a short in-scene clause for it.
+
 - **No splits, merges or renumbering.** If a chapter seems to need one, write it in `STATE.md` Flags and keep going with the next chapter.
 - **Length.** The 5 to 10% orientation of the editorial prompt applies to ch 14 to 34 too. It is never a quota.
 - **Ch 19 to 21.** Handoff says their dialogue was judged artificial and "stay as they are". Revise them like the others under the editorial prompt (that note predates the pass); flag in their change log anything that needs Ganesh's call.

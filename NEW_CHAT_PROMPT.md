@@ -56,6 +56,12 @@ Every line, dialogue or narration, must be plain English a reader understands on
 6. Break any of these rules before writing anything barbarous or unnatural.
 Lines Ganesh flagged as hard to follow: "...I watched." (ch 9), "He just. Left." (ch 11), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 12).
 
+## Rule changes (Ganesh, Dec 4)
+Every new or changed rule goes into all the rule, planning and skill files in the same commit: this file, `CLAUDE.md`, `planning/PROJECT_INSTRUCTIONS.md`, `planning/automation/RUN.md`, `planning/editorial/loop-constraints.md`, `planning/editorial/GOAL.md`, and the `editorial-review` and `editorial-loop` skills. Then grep for the old wording so no file disagrees.
+
+## Cultural references explained (hard, Ganesh, Dec 4)
+Readers outside Japan must understand every Japanese cultural reference (Ganesh, Dec 4, hard rule for all chapters). When a scene uses a custom, holiday, food, object, place, school practice or phrase a non-Japanese reader may not know (Golden Week, koinobori carp streamers, Children's Day, onigiri, bento, konbini, senpai and kohai, club-room customs, "Itadakimasu", "Onegaishimasu", "Shitsurei shimasu"), say what it is or why it matters the first time, in a short plain clause inside the scene, never in a footnote, a glossary or a lecture. Example (ch 15): "It was May 2nd, in the middle of Golden Week, the run of spring holidays when most of Japan gets the days off ... Families put them up before Children's Day on the fifth, as a wish that their kids would grow up strong, like carp swimming upstream." Explain once per book, at first use; later uses need nothing. Volleyball terms follow the same rule (Ganesh, Dec 4: "roll shot" named and explained in ch 13).
+
 ## Style rules (hard)
 - No em dashes or en dashes.
 - No negative parallelisms in ANY form: no "Not X. Y.", "X, not Y", "It wasn't X. It was Y.", concession-then-pivot, or "didn't X, he Y". Say what is.
