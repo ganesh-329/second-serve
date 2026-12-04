@@ -5603,7 +5603,7 @@ Sho looked at the ball in his left hand.
 
 "It was your set, senpai," he said.
 
-Sugawara laughed. It was small, and a little wet. Then he reached out and patted Sho on the back, too hard, twice.
+Sugawara laughed. It came out small, and his eyes were wet. Then he reached out and patted Sho on the back, too hard, twice.
 
 "Go warm up, Kiyose," he said, and went to the other side of the net, where Ukai's team would be.
 
