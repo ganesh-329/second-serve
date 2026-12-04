@@ -7,7 +7,7 @@ phase: 1                      # 1 = assessment (report-only), 2 = revision
 structure_approved: no        # only the user's own message can set this to yes
 chapter_approval: per-chapter # per-chapter | batch (user's choice; per-chapter is the safe default)
 paused: no                    # kill switch: yes = stop immediately and say so
-assessment: drafted, checker review pending   # planning/editorial/PHASE1_ASSESSMENT.md
+assessment: v2 written, waiting for the user's decisions (part E)   # planning/editorial/PHASE1_ASSESSMENT.md
 ```
 
 ## Baseline (chapter.py stats, Nov 23, before the pass)
@@ -50,3 +50,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 
 - Nov 23: editorial prompt saved verbatim; goal, loop, constraints, state and the review skill created; `chapter.py` and `lint.py` added under `tools/`. Phase 1 not started (waiting for the user to start it).
 - Nov 23 (later): user said go. Phase 1 assessment drafted from a full read of ch 1 to 6, measurements across all 13 chapters (`tools/patterns.py`) and re-reads of ch 7 to 13; checker review running. Stopped at the approval gate: no chapter edited, `structure_approved` still no.
+- Dec 4: checker REJECTED v1 (wrong counts, proposals that conflicted with the ledger). v2 fixes the numbers (verified by hand against the files), withdraws the conflicting proposals, re-sizes treatments to about -5.5% and adds decisions E1 to E7. No second checker pass yet. Still at the approval gate: nothing edited, `structure_approved: no`. Also saved `planning/PROJECT_INSTRUCTIONS.md` (the text for the Claude project's instructions box).
