@@ -17,8 +17,8 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | Ch | Title | Words | Phase 1 verdict | Status | Checker attempts | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Ball to the face | 5,575 | moderate, no split | done | 3 | 5,329 (-4.4%); in arc1.md Dec 4 |
-| 2 | The wig | 4,611 | moderate, no split | awaiting-user-ok | 1 | about 4,425 (-4%); revised/ch02.md, changelog/ch02.md |
-| 3 | Dawn reps | 4,802 | light, no split | queued | 0 | |
+| 2 | The wig | 4,611 | moderate, no split | done | 1 | in arc1.md Dec 4 |
+| 3 | Dawn reps | 4,802 | light, no split | drafting | 0 | |
 | 4 | The King | 4,814 | moderate, no split | queued | 0 | |
 | 5 | Eyes closed | 3,345 | light, no split | queued | 0 | |
 | 6 | Jackets | 3,600 | moderate, no split | queued | 0 | |
@@ -57,3 +57,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: ch 1 revised (about 5,330 words, -4.4%). Checker: REJECT x2 (restored 3 over-edited sentences, then 1 word), approvable on attempt 3. Saved to revised/ch01.md and changelog/ch01.md. `arc1.md` not touched; waiting for the user's OK (per-chapter mode).
 - Dec 4: user OK on ch 1 ("ok", 06:24 UTC); replaced in arc1.md, round trip OK, handoff updated. Ch 2 drafting.
 - Dec 4: ch 2 revised (about 4,425, -4%). Checker APPROVE on attempt 1 with 4 small fixes, applied. Waiting for the user's OK.
+- Dec 4: user OK on ch 2 (06:27 UTC); in arc1.md, round trip OK, handoff updated. Ch 3 drafting.

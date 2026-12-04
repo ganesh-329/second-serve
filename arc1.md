@@ -569,7 +569,7 @@ The face held. Then something went out of it.
 
 "Oh." Sho bowed. "Sorry. You looked like him."
 
-The 2nd year stared at him. His ears went red at the tops. He opened his mouth and nothing came out of it, and he turned round and walked 3 steps away and stood facing the wall with his arms folded.
+The 2nd year stared at him. His ears went red at the tops. He turned round, walked 3 steps away and stood facing the wall with his arms folded.
 
 "Technically," he said, to the wall.
 
@@ -587,7 +587,7 @@ Hinata had come all the way across the court. He stood in front of Sho, very clo
 
 "I'd still like to."
 
-Hinata opened his mouth, and shut it, and looked at Daichi as if Daichi might rule on it. Daichi was folding Sho's form in half along its old crease.
+Hinata looked at Daichi as if Daichi might rule on it. Daichi was folding Sho's form in half along its old crease.
 
 "Any experience, Kiyose?"
 
@@ -643,7 +643,7 @@ Kageyama stood there with the milk. He didn't move out of the way of the machine
 
 "No," Sho agreed. "Not yet."
 
-Kageyama frowned at that, as if *not yet* were a move he hadn't expected. He put the straw in the milk.
+Kageyama frowned at that. He put the straw in the milk.
 
 "How long did your serve take?" Sho said. "The 1 you hit at Hinata."
 
@@ -651,17 +651,17 @@ Kageyama frowned at that, as if *not yet* were a move he hadn't expected. He put
 
 "To learn."
 
-Kageyama thought about it. He thought about it seriously, which Sho hadn't expected, with his eyes on the floor and the straw in his mouth.
+Kageyama thought about it seriously, with his eyes on the floor and the straw in his mouth.
 
 "I started the jump serve in 1st year," he said. "Junior high. It was bad for a year. Then it was okay." He drank. "The 1 yesterday was a normal 1. Standing."
 
 "It was good."
 
-Kageyama's ears went red. He looked at the vending machine. "It hit your face."
+Kageyama looked at the vending machine. "It hit your face."
 
 "His elbows bent," said Sho.
 
-"I know that," said Kageyama. Then he looked at Sho properly, for the 1st time, as if he were checking something.
+"I know that," said Kageyama. Then he looked at Sho properly, for the 1st time.
 
 Sho bought a bottle of water. When he turned round Kageyama had gone, and the stairs were empty, and somewhere above him on the 2nd floor he could hear Hinata shouting "KAGEYAMA! WAIT!" and feet running.
 
@@ -685,7 +685,7 @@ The side door opened. A short, balding man in a gray suit came in with his hands
 
 Kageyama served anyway.
 
-Sho watched it go. The same hard topspin serve as yesterday. The same orange kid under it, and the same elbows bending, and Sho's own arms twitched at his sides as if they could fix it from there.
+Sho watched it go. It was yesterday's hard topspin serve, and Hinata's elbows bent under it again, and Sho's own arms twitched at his sides as if they could fix it from there.
 
 The ball came off Hinata's forearms in a perfect high arc across the gym and came down on top of the vice principal's head.
 
@@ -699,7 +699,7 @@ Hinata had gone white. Kageyama stood behind the end line with his serving hand 
 
 Sho kept his face still.
 
-Satoshi had sat through 9 years of team meetings where a general manager said something unbelievable and everybody nodded. He could have kept a straight face through anything. He looked at the clock over the door and thought about the quadratic.
+Satoshi had sat through team meetings where a general manager said something unbelievable and everybody nodded. Sho looked at the clock over the door and thought about the quadratic.
 
 Daichi lifted the hairpiece off his head with both hands, carefully, the way you'd lift a cake out of a tin, and turned, and held it out to the vice principal with a deep bow. The vice principal snatched it. He said several things. *Sawamura* was in most of them. Then the side door shut behind him, hard, and the gym was quiet.
 
@@ -745,7 +745,7 @@ Daichi's 1st ball to Sho went into the ceiling, rang off a light, and dropped on
 
 "Sorry, senpai."
 
-He'd swung at it. His legs had been late, so his arms had gone and done the work for them, the way they would until his legs learned to get there 1st.
+He'd swung at it.
 
 The 2nd ball went off his thumb into the net.
 
@@ -815,7 +815,7 @@ Tanaka blinked. "Huh?"
 
 "That. The cross. The thing your wrist does at the end." He bowed, properly, from the waist. "Please teach me, Tanaka-senpai."
 
-Tanaka looked at him. He looked at Daichi, at Sugawara, at the girl with the clipboard, who was writing, and back at Sho. His mouth moved.
+Tanaka stared at him, and round at the others, and back. His mouth moved.
 
 "...2 meat buns," he said.
 
@@ -851,7 +851,7 @@ He got down off the bench.
 
 "What?" he said, to Narita, who was looking at him.
 
-His legs were shaking. Satoshi's half of his head was already doing the sum, the way it used to do sums on other people's bodies: no base under any of it, a body that had quit swimming at 10, every good thing it had borrowed from being tall. Passing. Legs. Lungs. Landing. It was a long list. He'd seen worse lists turn into players. It had taken them a year.
+Sho's legs were shaking. Satoshi's half of his head was already making the list: no base under any of it, a body that had quit swimming at 10, every good thing it had borrowed from being tall. Passing. Legs. Lungs. Landing. It was a long list. He'd seen worse lists turn into players. It had taken them a year.
 
 Sugawara came over, still breathing hard, and handed him a bottle of water from the crate.
 
@@ -863,7 +863,7 @@ Sugawara came over, still breathing hard, and handed him a bottle of water from 
 
 "I don't know, Sugawara-san."
 
-Sugawara looked at him a bit longer. Then he laughed, and patted him on the shoulder, and went to put the balls away.
+Sugawara laughed, and patted him on the shoulder, and went to put the balls away.
 
 ---
 
@@ -913,8 +913,6 @@ The next ball didn't come right away. Sugawara was holding it.
 
 He threw the ball. Sho passed it, and it was good, and Sugawara caught it and threw again.
 
-Sho had a lot to say about it, from the older life. None of it was anything a 1st year could say to a 3rd year on his 2nd day.
-
 "Your tosses are easy to pass," he said in the end. "They come down the same every time."
 
 Sugawara laughed. "That's throwing, Kiyose. Setting's harder."
@@ -960,9 +958,7 @@ Kageyama looked at him. Then at the spot where Sho was standing, which was right
 
 "...Don't stand there," he said.
 
-Sho moved to the wall, by the bags. Kageyama hit the next 1. It came off Hinata's arms high and wild, back over his head toward the fence, and Hinata turned and ran after it, 3 steps, so fast the dirt sprayed, and jumped.
-
-There it was again. The jump. Higher than any 163 centimeters had a right to go, his whole head over the height where a net would be, his arm up and back like a drawn bow. He slapped the ball out of the air into the fence, and the fence rang, and he came down and fell over and got up laughing.
+Sho moved to the wall, by the bags. Kageyama hit the next 1. It came off Hinata's arms high and wild, back over his head toward the fence, and Hinata turned and ran after it, 3 steps, so fast the dirt sprayed, and jumped. His whole head went over the height where a net would be. He slapped the ball out of the air into the fence, and the fence rang, and he came down and fell over and got up laughing.
 
 "Receive it," said Kageyama. "Don't hit it."
 
@@ -970,7 +966,7 @@ There it was again. The jump. Higher than any 163 centimeters had a right to go,
 
 Sho stood by the wall and watched them for 20 minutes.
 
-He was supposed to be taking it apart. That was what his head did. It went to Hinata's feet, which were too fast and in the wrong place, and to Kageyama's hands, which were perfect even when all they were doing was hitting a ball at somebody. It found all of that, and kept coming back to the jump, which it couldn't sort at all.
+He was supposed to be taking it apart. That was what his head did. It went to Kageyama's hands, which were perfect even when all they were doing was hitting a ball at somebody, and it kept coming back to the jump, which it couldn't sort at all.
 
 If somebody ever put a set exactly where that kid's hand was going to be...
 
