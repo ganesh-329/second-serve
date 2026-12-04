@@ -5419,7 +5419,7 @@ Ukai's arms came uncrossed.
 
 "I know it's a quick." Ukai had taken a step onto the court. "Do it again."
 
-They did it again. It went in again. Ukai watched it with his mouth a little open and the cigarette hanging off his lip, and for two balls he looked about ten years old.
+They did it again. It went in again. Ukai watched it with his mouth a little open and the cigarette hanging off his lip, and for two seconds he looked about ten years old.
 
 Sho stood at the back of the hitting line and watched Ukai watch it. That one belonged to Hinata and Kageyama. He waited for his turn.
 
