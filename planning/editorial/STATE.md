@@ -5,7 +5,7 @@ Last updated: Dec 4, 2026. This file is the loop's ledger. Keep it true; never l
 ```
 phase: 2                      # 1 = assessment (report-only), 2 = revision
 structure_approved: yes       # user's message "approve", Dec 4 06:18 UTC; only the user's own message can set this to yes
-chapter_approval: per-chapter # per-chapter | batch (user's choice; per-chapter is the safe default)
+chapter_approval: batch      # per-chapter | batch (user's choice; batch for the RUN.md run, set Dec 4 from Ganesh's /goal message)
 paused: no                    # kill switch: yes = stop immediately and say so
 assessment: v2 delivered; map approved Dec 4 (no splits, no ch 12/13 move)   # planning/editorial/PHASE1_ASSESSMENT.md
 ```
@@ -21,7 +21,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 3 | Dawn reps | 4,802 | light, no split | done | 2 | about 4,650 (-3%); in arc1.md Dec 4 |
 | 4 | The King | 4,814 | moderate, no split | done | 2 | about 4,745 (-1.5%); in arc1.md Dec 4 |
 | 5 | Eyes closed | 3,345 | light, no split | done | 2 | about 3,255 (-3%); in arc1.md Dec 4 |
-| 6 | Jackets | 3,600 | moderate, no split | queued | 0 | |
+| 6 | Jackets | 3,600 | moderate, no split | done | 2 | 3,447 (-4.2%); in arc1.md Dec 4 |
 | 7 | Blue castle | 4,847 | moderate, no split | queued | 0 | |
 | 8 | Bottle cap | 4,435 | moderate, no split | queued | 0 | |
 | 9 | Grand King | 4,620 | moderate, no split | queued | 0 | |
@@ -29,7 +29,44 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 11 | The ace who left | 3,949 | moderate, no split | queued | 0 | |
 | 12 | 40 yen | 3,807 | moderate, no split | queued | 0 | |
 | 13 | Neighborhood | 3,411 | light, no split | queued | 0 | |
-| | **Total** | **55,895** | | | | |
+| 14 | Call for the ball | 3,180 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 15 | Rice cooker | 2,103 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 16 | Prime number | 1,767 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 17 | Garbage Dump | 2,307 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 18 | Not a Team Yet | 2,279 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 19 | Bracket | 1,951 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 20 | Fly | 1,018 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 21 | First Official Serve | 4,978 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 22 | Iron Wall | 3,497 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 23 | Ace | 3,778 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 24 | Scouting Seijoh | 3,500 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 25 | Set 1 | 4,290 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 26 | 1 finger | 3,376 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 27 | Set 2 | 4,326 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 28 | The rail (Mio) | 5,505 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 29 | Set 3 | 4,950 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 30 | Tall-kun | 3,552 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 31 | Dinner | 3,175 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 32 | The key (Tanaka) | 3,022 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 33 | Stay | 2,575 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 34 | Invitation | 3,855 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 35 | Red pen | 3,146 | light pass (RUN.md) | queued | 0 | |
+| 36 | Villager B | 3,355 | light pass (RUN.md) | queued | 0 | |
+| 37 | Flying falls | 4,513 | light pass (RUN.md) | queued | 0 | |
+| 38 | Read (Kenma) | 5,326 | light pass (RUN.md) | queued | 0 | |
+| 39 | Tape | 4,773 | light pass (RUN.md) | queued | 0 | |
+| 40 | Ikkei | 4,270 | light pass (RUN.md) | queued | 0 | |
+| 41 | Saitama | 5,384 | light pass (RUN.md) | queued | 0 | |
+| 42 | Moonrise | 3,451 | light pass (RUN.md) | queued | 0 | |
+| 43 | Hand up (Ukai) | 4,120 | light pass (RUN.md) | queued | 0 | |
+| 44 | All of it | 3,126 | light pass (RUN.md) | queued | 0 | |
+| 45 | Owls and cats | 2,818 | light pass (RUN.md) | queued | 0 | |
+| 46 | 4 into 1 | 3,000 | light pass (RUN.md) | queued | 0 | |
+| 47 | The lie | 3,155 | light pass (RUN.md) | queued | 0 | |
+| 48 | The last game | 2,846 | light pass (RUN.md) | queued | 0 | |
+| 49 | Last ball | 4,549 | light pass (RUN.md) | queued | 0 | |
+| 50 | Barbecue | 3,785 | light pass (RUN.md) | queued | 0 | |
+| | **Total ch 1 to 13** | **55,895** | | | | |
 
 Status values: `queued`, `drafting`, `checking`, `awaiting-user-ok`, `done`, `escalated`.
 
@@ -41,6 +78,7 @@ Status values: `queued`, `drafting`, `checking`, `awaiting-user-ok`, `done`, `es
 4. **Recent chapters grew under the old rule.** Chapters 7 to 13 were rebuilt Nov 22 to the old golden rule and added scenes (for example the tape reach test in ch 12, the pickup-rotation work and the extra rallies in ch 13). Phase 1 should judge those additions against the new rules, not assume they stay.
 5. **Splits renumber everything.** Any approved split shifts ch 14 to 72 and every cross-reference. It needs its own OK on the list of affected files (see `LOOP.md`).
 6. **Facts check is a prompt, not a gate.** `chapter.py facts` flags quoted lines and scores from a chapter's Continuity block that are missing from a revised file. It has about 10% noise (a dialogue tag splitting a quoted line, a bullet quoting another chapter or a replaced line), so every flagged line gets a judgement in the change log.
+7. **Ch 6 Golden Week (Phase 1 D1, run Dec 4).** Prose says "Golden Week's in 2 weeks"; Continuity says 3 weeks, and the dates support 3. Left unchanged in the prose for Ganesh's call. Ch 6 Continuity "Next:" bullet ("Before ch 7: freeze the chapter map...") is stale (E6).
 
 ## Open continuity contradictions found so far
 
@@ -64,3 +102,5 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: user OK on ch 4 (06:34 UTC); in arc1.md, round trip OK, handoff updated. Ch 5 drafting.
 - Dec 4: ch 5 revised (about 3,255, -3%). Checker REJECT on attempt 1 (cut the young-defenders aside whole); fixed. Waiting for the user's OK.
 - Dec 4: user OK on ch 5 (06:39 UTC); in arc1.md, round trip OK, handoff updated. User chose to hand ch 6 onward to the unattended run (planning/automation/RUN.md); the project thread stops here. Ch 6 is next for that run.
+- Dec 4: Ganesh started the RUN.md run (ch 1 to 34 full, 35 to 50 light) from a project thread with his /goal message. `chapter_approval` set to `batch`. `chapter.py` now reads arc1/2/3 by chapter number; `check 1 50` round trip OK (ch 25 has a single CRLF before ch 26; the tool keeps each chapter's existing line endings). Rows 14 to 50 added with current word counts. Ch 6 next.
+- Dec 4: ch 6 done (3,600 to 3,450, -4.2%). Checker REJECT on attempt 1 (cut "twice as hard and nothing twice as smart", which ch 22 calls back; not in Continuity, so facts missed it); fixed, APPROVE on attempt 2. In arc1.md, check 1 50 OK. Maker prompt now greps later chapters and the bible before any cut.

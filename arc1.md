@@ -2579,11 +2579,9 @@ On the next rally Tsukishima planted himself in front of Tanaka's approach and l
 
 They went for Hinata, and Kageyama set Tanaka, and Tanaka hit it off the antenna. 12-15.
 
-Sho kept his mouth shut. He could see Tanaka's shoulders open or square from the back court as well as he'd seen them in set 1, and twice he had *line* in his mouth, and twice he kept it there. Tsukishima picked his own way. He got a stuff block on Tanaka at 14-17, both hands, straight down, and Yamaguchi made a sound like a kettle and then put his hand over his mouth.
+Sho kept his mouth shut. He could see Tanaka's shoulders open or square from the back court as well as he'd seen them in set 1, and twice he had *line* in his mouth, and twice he kept it there. Tsukishima picked his own way. He got a stuff block on Tanaka at 14-17, both hands, straight down, and Yamaguchi yelped and then put his hand over his mouth.
 
 At 16-19 Kageyama set Tanaka again, and Sho, in the back left, read the shoulders square and took 2 steps to his left before Tanaka hit it. He was there. The ball came into his arms hard, and his platform was flat, and it went up, high, toward the net.
-
-He'd watched a hitter's shoulders and gone, and got there on his own.
 
 Yamaguchi set Tsukishima, and Tsukishima tipped it short into the space Hinata had left, and it was 17-19, and Tsukishima, landing, looked back at Sho over his shoulder, a short look, and turned round again.
 
@@ -2597,7 +2595,7 @@ Tanaka served, a hard float that Tsukishima took. Yamaguchi set Sho, and Sho hit
 
 Sho stood in the back court and watched Hinata line up beside Kageyama, bouncing on his toes, and thought very clearly: *Come on. Come on. Show me again.*
 
-He asked it. He stood there with his weight on the balls of his feet and his whole head turned toward Hinata, and asked.
+He stood there with his weight on the balls of his feet and his whole head turned toward Hinata, and asked.
 
 Hinata ran. Kageyama set. Sho's eyes stayed what they were, a pair of 15-year-old eyes in a gym, and the gym stayed loud.
 
@@ -2661,7 +2659,7 @@ Daichi waited.
 
 "4," said Sho. "You're being generous."
 
-Daichi looked at him a bit longer than he needed to. He'd asked a question with 2 answers and been handed 1 of them, and Sho could see him put the other 1 away for later.
+Daichi looked at him a bit longer than he needed to.
 
 "Mm," he said. "Good."
 
@@ -2681,8 +2679,6 @@ Sho sat down beside him.
 
 "Every point I scored today came off your sets. All 5."
 
-Yamaguchi turned the towel over in his hands, his eyes on it.
-
 "I'm not good at anything," he said, fast and low, to the towel. "Tsukki's good at blocking. He's always been good. I'm just... there."
 
 Sho thought about what to say to that. A coach would have had a speech. Satoshi had heard every speech there was, and none of them had ever helped.
@@ -2697,7 +2693,7 @@ Yamaguchi made a sound that was nearly a laugh.
 
 "You set 30 balls on Friday night," Sho said. "The 30th was better than the 1st."
 
-Yamaguchi looked at him then. He opened his mouth, and shut it, and looked at Tsukishima at the end of the bench.
+Yamaguchi looked at him then, and then at Tsukishima at the end of the bench.
 
 Tsukishima had his headphones on. He was looking at the floor. The volume had gone down, though, because Sho couldn't hear the music leaking out of them anymore.
 
@@ -2735,7 +2731,7 @@ She handed them out 1 by 1. Hinata. Kageyama. Tsukishima. Yamaguchi. Then she he
 
 It was heavier than he expected. Black, with KARASUNO across the back in white.
 
-Satoshi had owned a jacket like this once. A university 1, navy, with his name stitched on the sleeve. He'd worn it to every match for 2 years, and then to the hospital for the knee, and then for months after that, until 1 day he couldn't look at it anymore and folded it into a box at the back of a cupboard.
+Satoshi had owned a jacket like this once. A university 1, navy, with his name stitched on the sleeve. He'd worn it to every match for 2 years, and then to the hospital for the knee. After that he'd folded it into a box at the back of a cupboard.
 
 Sho put the new 1 on. It fit.
 
@@ -2773,11 +2769,11 @@ Sho looked at his face, and then at the paper in Takeda's hand. Seijoh was a str
 
 Hinata spoke 1st. "A real match," he said slowly. "With the whole team." Then, louder: "A REAL MATCH!"
 
-Sugawara was the 1st to speak after him.
+Sugawara spoke next.
 
 "That's fine," he said, and smiled. "That's good, actually. It's Seijoh. They want our best setter." He put his hand on Kageyama's shoulder, briefly, and took it away. "So they'll get him."
 
-He meant it. Sho could hear that he meant it. Kageyama stood under the hand and then without it, looking at the floor, and couldn't lift his eyes to Sugawara's face.
+Sho could hear that he meant it. Kageyama stood under the hand and then without it, and couldn't lift his eyes to Sugawara's face.
 
 Takeda looked from 1 to the other, and lowered his paper. "I've been reading," he said, "about how a team is built. It said a team isn't decided on the day it plays. It's decided in all the days before, by who turns up. You've all been turning up at 5 in the morning." He blinked. "Haven't you? Sawamura-kun told me."
 
@@ -2837,7 +2833,7 @@ His father nodded at the gate. Then he went in.
 
 ---
 
-His mother put an extra piece of grilled mackerel on his plate at dinner. Mio watched him eat it with narrowed eyes. She'd seen the new jacket on the back of his chair and the shoe bag by the door, and she was working something out.
+His mother put an extra piece of grilled mackerel on his plate at dinner. Mio watched him eat it with narrowed eyes. She'd seen the new jacket on the back of his chair and the shoe bag by the door.
 
 She came into his room at 9 without knocking, in her pajamas, with a pudding cup she was clearly planning to eat in front of him.
 
@@ -2869,11 +2865,11 @@ Sho looked at her. She was looking at the tag.
 
 When she'd gone, he sat at the desk with his hands flat on it and looked at them.
 
-They were steady. His eyes felt fine now, just tired. He thought about the gym going quiet, and Hinata turning into points of light, and his legs moving before the ball was hit, and his own eyes, which he'd asked at match point and which had given him nothing.
+They were steady. His eyes felt fine now, just tired. He thought about the gym going quiet, and Hinata turning into points of light, and his own eyes, which he'd asked at match point and which had given him nothing.
 
 His heart went fast, once, hard, against his ribs. He let it.
 
-Then something older came up under it, from the analyst room at 2 a.m., the thing Satoshi had chased for 9 years: a pattern on the screen that nobody had noticed yet.
+Then something older came up under it, from the analyst room at 2 a.m.: a pattern on the screen that nobody had noticed yet.
 
 *Okay,* he thought. *Weird. Weird is data nobody's logged yet.*
 
@@ -2889,9 +2885,9 @@ He opened the gray notebook and wrote the date at the top of the 1st page. Under
 >
 > **Pattern:** both times on Hinata. Both times on a play faster than my model of the game. Both times after I'd stopped watching for it.
 
-He sat back and looked at it.
+He sat back.
 
-So it came when something outran his head. When a play was too fast for 9 years of tape, something else took over for a blink, something that didn't care what Sho wanted. He couldn't train it directly. Fine. He'd train everything round it.
+So it came when something outran his head. He couldn't train it directly. Fine. He'd train everything round it.
 
 > **Plan.**
 >
@@ -2903,7 +2899,7 @@ So it came when something outran his head. When a play was too fast for 9 years 
 
 He stopped at number 4 and looked at it.
 
-Satoshi's knee had gone at 20. It had gone because a 20-year-old ace who thought he couldn't break trained through 3 months of a sore knee and told nobody, and did everything twice as hard and nothing twice as smart.
+Satoshi's knee had gone at 20. He'd trained through 3 months of a sore knee and told nobody, and did everything twice as hard and nothing twice as smart.
 
 Sho underlined number 4. Twice.
 
