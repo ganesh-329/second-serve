@@ -4809,17 +4809,17 @@ He looked at the two lines together. Then he underlined both, and walked home on
 
 Nishinoya had been right. On Thursday his legs hurt more.
 
-Last night the ache had reached the backs of his legs. This morning it had reached his calves, and the place where his hips met his legs, and it woke up with him at 4:15 and came down the stairs with him 1 step at a time, with a hand on the banister.
+Last night the ache had reached the backs of his legs. This morning it had reached his calves, and the place where his hips met his legs, and it woke up with him at 4:15 and came down the stairs with him one step at a time, with a hand on the banister.
 
 The porch light was on again.
 
-Toss and catch. The ball went up, came down, went up. On the 3rd go round he got 7 in a row in the same patch of grass, and then 9, and then the 10th came down on the edge of the patch and he had to lean for it, and that was the end of that. 9. He wrote it on the back of his hand under the ghost of yesterday's 6.
+Toss and catch. The ball went up, came down, went up. On the third go round he got seven in a row in the same patch of grass, and then nine, and then the tenth came down on the edge of the patch and he had to lean for it, and that was the end of that. Nine. He wrote it on the back of his hand under the ghost of yesterday's *6*.
 
 ---
 
 At practice, Nishinoya took him again for receive.
 
-Daichi climbed up on his chair on the other side of the net with the cart beside him. Sho got down into *shu* and stayed there, and counted. On the 3rd ball his thighs started to shake, the same as yesterday, and it hurt more getting there.
+Daichi climbed up on his chair on the other side of the net with the cart beside him. Sho got down into *shu* and stayed there, and counted. On the third ball his thighs started to shake, and it hurt more getting there.
 
 "You're sitting on your knees!" Nishinoya came over and walked round him, looking at him from the side like somebody looking at a badly parked bicycle. "Your weight's all in the front. Here." He slapped Sho on the back of the hips, hard. "Back! Put it back here! Like there's a chair!"
 
@@ -4827,15 +4827,15 @@ Daichi climbed up on his chair on the other side of the net with the cart beside
 
 "There's an INVISIBLE chair! Sit on it!"
 
-Sho pushed his hips back, the way he'd have told any 15-year-old on any tape to do it, and his weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
+Sho pushed his hips back, the way he'd have told any fifteen-year-old to do it, and his weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
 
 "Like that?"
 
 "Like THAT!" Nishinoya looked delighted with himself. "See? I'm good at teaching!"
 
-Daichi hit. Sho stayed on the invisible chair. He held it for 5 balls before the backs of his legs started complaining too, and then he came up, and Nishinoya shouted "CHAIR!" at him from the side, and he went back down.
+Daichi hit. Sho stayed on the invisible chair. He held it for five balls before the backs of his legs started complaining too, and then he came up, and Nishinoya shouted "CHAIR!" at him from the side, and he went back down.
 
-Out of 30 balls off Daichi's hand, 11 went up. Nishinoya shouted "GOOD!" at 2 of them and "THINKING!" at most of the rest.
+Out of thirty balls off Daichi's hand, eleven went up. Nishinoya shouted "GOOD!" at two of them and "THINKING!" at most of the rest.
 
 "Kiyose," said Daichi, from the chair, between balls. "Better than yesterday."
 
@@ -4845,7 +4845,7 @@ Out of 30 balls off Daichi's hand, 11 went up. Nishinoya shouted "GOOD!" at 2 of
 
 "Yes, Captain."
 
-Daichi hit the next 1.
+Daichi hit the next one.
 
 ---
 
@@ -4855,13 +4855,13 @@ He came in while they were putting the balls away and stood in the middle of the
 
 "Golden Week," he said. "We'll have a training camp. And on the last day, a practice match." He took a breath. "Against Nekoma."
 
-The 2nd years went silent. Then Tanaka shot up off the floor.
+The second years went silent. Then Tanaka shot up off the floor.
 
 "NEKOMA? The Tokyo Nekoma?"
 
 "Who's Nekoma?" said Hinata.
 
-Tanaka turned round to the 1st years and lowered his voice. A long time ago, he said, Karasuno's old coach and Nekoma's old coach had been rivals. The 2 schools played each other all the time, practice matches every year, crows against cats. The whole town used to come and watch. People had a name for it.
+Tanaka turned round to the first years and lowered his voice. A long time ago, he said, Karasuno's old coach and Nekoma's old coach had been rivals. The two schools played each other all the time, practice matches every year, crows against cats. The whole town used to come and watch. People had a name for it.
 
 "The Battle at the Garbage Dump," said Tanaka. "Because crows and cats both go through the garbage."
 
@@ -4877,7 +4877,7 @@ Takeda smiled and pushed his glasses up his nose.
 
 Sho, with a ball in each hand, looked at Takeda's face. It was the face of a man who'd set a trap and was very proud of it, and couldn't hide it.
 
-Daichi had been looking at the sheet in Takeda's hands. Then he looked across the gym at the stage steps, where Nishinoya was sitting with his elbows on his knees.
+Daichi looked across the gym at the stage steps, where Nishinoya was sitting with his elbows on his knees.
 
 "If we're playing Nekoma," Daichi said, "we'll want a libero who plays matches."
 
@@ -4885,9 +4885,7 @@ Nishinoya looked at the far wall.
 
 On the other side of the cart, Hinata had turned to Kageyama and was bouncing on his toes. "Kageyama! Nekoma! Cats! We'll beat them, right? And the ace'll be back by then, right?" He turned round to the whole gym. "Asahi-san?"
 
-Nobody answered him.
-
-Daichi looked at the cart. Sugawara looked at the ball in his hands. Nishinoya kept looking at the wall with his jaw set. Tanaka opened his mouth and shut it.
+Nobody answered him. Nishinoya was still looking at the wall.
 
 Hinata looked round at all their faces, and stopped bouncing.
 
@@ -4895,9 +4893,9 @@ Hinata looked round at all their faces, and stopped bouncing.
 
 ---
 
-Sakanoshita was on the way home for 4 of them. Hinata bought a meat bun and ate it in the doorway. Kageyama bought milk. Tanaka bought 2 buns and a drink and argued with Hinata about Nekoma with his mouth full.
+Sakanoshita was on the way home for four of them. Hinata bought a meat bun and ate it in the doorway. Kageyama bought milk. Tanaka bought two buns and a drink and argued with Hinata about Nekoma with his mouth full.
 
-Sho asked for a meat bun and, because he'd just watched Kageyama buy 1 and suddenly wanted 1 too, put a carton of milk on the counter beside his coins.
+Sho asked for a meat bun and, because he'd just watched Kageyama buy one and suddenly wanted one too, put a carton of milk on the counter beside his coins.
 
 200 yen. The bun was 120 and the milk was 120.
 
@@ -4925,11 +4923,11 @@ They walked down toward the main road in a row, Tanaka in the middle, with the l
 
 Tanaka chewed and swallowed.
 
-"Big," he said. "You'll see. People are scared of him. 1st years see him in the corridor and go the other way. There was a rumor last year he was 20 and he'd been held back twice." He snorted. "He looks like he's done time. And if you yell at him, he cries."
+"Big," he said. "You'll see. People are scared of him. First years see him in the corridor and go the other way. There was a rumor last year he was twenty and he'd been held back twice." He snorted. "He looks like he's done time. And if you yell at him, he cries."
 
 "He cries?" said Hinata.
 
-"He's soft. He's the softest guy in the club." Tanaka looked at the bun in his hand. "And when he hit, the whole gym shook. He's my senpai, you know. When I was a 1st year and I couldn't do anything, he used to stay late and hit at me till I could."
+"He's soft. He's the softest guy in the club." Tanaka looked at the bun in his hand. "And when he hit, the whole gym shook. He's my senpai, you know. When I was a first year and I couldn't do anything, he used to stay late and hit at me till I could."
 
 Kageyama was walking a little behind, drinking his milk. "Why did he stop?"
 
@@ -4937,7 +4935,7 @@ Kageyama was walking a little behind, drinking his milk. "Why did he stop?"
 
 Sho walked on Tanaka's other side, holding the milk he hadn't paid for all of.
 
-He had 1 question. He'd had it since Wednesday night, since Nishinoya at the door. It was the question Satoshi would have asked about any hitter on any tape, before anything else.
+He had one question. He'd had it since Wednesday night, since Nishinoya at the door.
 
 "Tanaka-senpai," he said. "What's the set he likes?"
 
@@ -4947,15 +4945,15 @@ Tanaka looked at him sideways. "Huh?"
 
 Tanaka walked a few more steps. The bun was gone, and he folded the paper round his fingers.
 
-"The bad 1," he said. "When everything's gone wrong. Nobody's passed it right and Suga-san's running backward and he just throws it up as high as he can, out to the left, and everybody knows it's going to Asahi-san because there isn't anybody else." He looked at the road ahead. "He used to shout for those. Suga-san's name. From the back of the court. You could hear him over everything."
+"The bad one," he said. "When everything's gone wrong. Nobody's passed it right and Suga-san's running backward and he just throws it up as high as he can, out to the left, and everybody knows it's going to Asahi-san because there isn't anybody else. He used to shout for those. Suga-san's name. From the back of the court. You could hear him over everything."
 
-Nobody spoke after that until the next corner. A truck went past with its lights on.
+Nobody spoke after that until the next corner.
 
 "Was he cool?" said Hinata. "When he hit those?"
 
-Tanaka laughed, a short real 1, and put him in a headlock. "He was SO cool," he said, into Hinata's hair, and Hinata yelled, and Kageyama stepped round them both and kept walking, and Sho followed with the milk.
+Tanaka laughed, a short real one, and put him in a headlock. "He was SO cool," he said, into Hinata's hair, and Hinata yelled, and Kageyama stepped round them both and kept walking, and Sho followed with the milk.
 
-*The bad 1. When everything's gone wrong.* Satoshi had hit that ball for years, the 1 you couldn't hide from, because there was nobody else to throw it to. A team had 1 of those. 1 person.
+*The bad one. When everything's gone wrong.* Satoshi had hit that ball for years, the one you couldn't hide from, because there was nobody else to throw it to. A team had one of those. One person.
 
 ---
 
@@ -4969,17 +4967,17 @@ He looked at the back of his hand. *9*, in blue, over the gray smudge of yesterd
 
 "It went up."
 
-"By 3."
+"By three."
 
 She thought about it with her pencil in her mouth. "Still bad."
 
 "Yes."
 
-"To 20?"
+"To twenty?"
 
-"To 20."
+"To twenty."
 
-"That's 11 more." She did it on her fingers anyway, to check. "That's ages."
+"That's eleven more." She did it on her fingers anyway, to check. "That's ages."
 
 "Yes."
 
@@ -4987,21 +4985,21 @@ Mio looked at his knees again. Then she went back to her homework.
 
 "Your milk's dripping," she said, writing, and it was, a little, out of the corner of the carton he'd forgotten he was holding.
 
-He took the stairs 1 at a time, with a hand on the wall, and on his bed he opened the notebook and wrote under Wednesday's lines:
+He took the stairs one at a time, with a hand on the wall, and on his bed he opened the notebook and wrote under Wednesday's lines:
 
 > Nekoma. Golden Week, last day.
 >
-> Asahi-san. Best ball: the bad 1. Used to shout for it.
+> Asahi-san. Best ball: the bad one. Used to shout for it.
 
-He looked at the 2nd line, and at the 1st, and turned off the light.
+He turned off the light.
 
 ---
 
 Hinata went on Friday, at lunch.
 
-Kageyama was waiting at the top of the 1st-year stairs when Hinata came out of 1-1. Nobody had asked him to. He fell in beside Hinata with his hands in his pockets, and Hinata looked round at him and let him.
+Kageyama was waiting at the top of the first-year stairs when Hinata came out of 1-1. Nobody had asked him to. He fell in beside Hinata with his hands in his pockets, and Hinata looked round at him and let him.
 
-Sho met them on the way and went with them as far as the stairs to the 3rd-year floor. Then he stopped on the landing and leaned on the railing.
+Sho met them on the way and went with them as far as the stairs to the third-year floor. Then he stopped on the landing and leaned on the railing.
 
 "You're not coming?" said Hinata.
 
@@ -5009,13 +5007,13 @@ Sho met them on the way and went with them as far as the stairs to the 3rd-year 
 
 "Why?"
 
-"It's his floor," said Sho. "3 of us is a lot of 1st years."
+"It's his floor," said Sho. "Three of us is a lot of first years."
 
 Hinata thought about that, and seemed to decide it was a reason, and went up. Kageyama went up after him.
 
-Sho stayed on the landing and ate his meat bun, the 1st of the 2 he'd bought at the 7-Eleven by the station on his way to school, and listened.
+Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school, and listened.
 
-The 3rd-year floor was louder than the 1st. He heard Hinata's "Shitsurei shimasu!" at a classroom door, much too loud. He heard somebody in the room call, "Azumane! Some 1st years here for you!" He heard Sugawara's voice, surprised and warm, coming over to make introductions.
+The third-year floor was louder than the first. He heard Hinata's "Shitsurei shimasu!" at a classroom door, much too loud. He heard somebody in the room call, "Azumane! Some first years here for you!" He heard Sugawara's voice, surprised and warm, coming over to make introductions.
 
 Then he heard a voice he didn't know. Low and soft and a little careful, the voice of somebody big who'd spent years trying to take up less room.
 
@@ -5039,7 +5037,7 @@ A chair scraped. Footsteps, going away down the corridor in the other direction,
 
 Sho finished his meat bun. He folded the paper sleeve in half and in half again and put it in his pocket.
 
-Hinata and Kageyama came back down 5 minutes later. Hinata's face had gone very still, the way it never was. Kageyama was frowning.
+Hinata and Kageyama came back down five minutes later. Hinata's face had gone very still, the way it never was. Kageyama was frowning.
 
 "He said he's not the ace," said Hinata.
 
@@ -5063,49 +5061,49 @@ Hinata blinked. "You're not going to say I'm too short?"
 
 "You know you're short."
 
-Hinata opened his mouth, and shut it, and looked at Kageyama. Kageyama shrugged.
+Hinata looked at Kageyama. Kageyama shrugged.
 
-"Go and eat something," said Sho. "You'll fall over in 5th period."
+"Go and eat something," said Sho. "You'll fall over in fifth period."
 
 They went down. Sho stayed on the landing.
 
-He had the 2nd meat bun in his bag. He'd been saving it for before practice. He left it there and stayed where he was, with his arms on the railing, and watched the stairs.
+He had the second meat bun in his bag. He'd been saving it for before practice. He left it there and stayed where he was, with his arms on the railing, and watched the stairs.
 
-10 minutes before the bell, somebody came down them.
+Ten minutes before the bell, somebody came down them.
 
-He was big. That was the 1st thing. Taller than Sho by a little, and much wider, with long dark hair tied back at his neck and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
+He was big. That was the first thing. Taller than Sho by a little, and much wider, with long dark hair tied back at his neck and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
 
 He saw Sho on the landing and stopped.
 
-Sho watched him take it in. The color of Sho's indoor shoes, which said 1st year. Sho's face. And then a small flinch, as if Sho might also be about to tell him what he was.
+Sho watched him take it in. The color of Sho's indoor shoes, which said first year. Sho's face. And then a small flinch, as if Sho might call him the ace too.
 
 Sho took the meat bun out of his bag and held it out.
 
-"Bought 1 too many," he said.
+"Bought one too many," he said.
 
-The big 3rd year looked at the meat bun. Then at Sho.
+The big third year looked at the meat bun. Then at Sho.
 
 "...Sorry," he said, and took it.
 
-Sho gave him the small bow you give a senpai on a staircase, and walked down the stairs ahead of him to the 1st-year floor, and didn't look back to see whether he'd eaten it.
+Sho gave him the small bow you give a senpai on a staircase, and walked down the stairs ahead of him to the first-year floor, and didn't look back to see whether he'd eaten it.
 
 ---
 
 Sugawara told them the rest that afternoon.
 
-It was before practice, while the others were stretching. Hinata had gone to him the moment he walked into the gym and asked, and Sugawara had looked at him, and then at the door, and then sat down on the edge of the stage with a ball in his lap, and the 1st years had sat down on the floor in front of him without being told to. Even Tsukishima, a little apart, with his back against the wall.
+It was before practice, while the others were stretching. Hinata had gone to him the moment he walked into the gym and asked, and Sugawara had looked at him, and then at the door, and then sat down on the edge of the stage with a ball in his lap, and the first years had sat down on the floor in front of him without being told to. Even Tsukishima, a little apart, with his back against the wall.
 
-"Asahi's the tallest of us," Sugawara said. "And the strongest. You've seen him. So last year he became the ace without anybody really deciding it. When things got bad, the ball went to him. When we couldn't score, he was the 1 who had to." He turned the ball over in his hands. "And every team we played knew that. So every block we played went straight to him."
+"Asahi's the tallest of us," Sugawara said. "And the strongest. You've seen him. So last year he became the ace without anybody really deciding it. When things got bad, the ball went to him. When we couldn't score, he was the one who had to." He turned the ball over in his hands. "And every team we played knew that. So every block we played went straight to him."
 
 "That's what an ace is," said Hinata.
 
-"Mm," said Sugawara. "Then we played Date Tech in the prelims. Date Tech have a block people call the Iron Wall. 3 big guys who all go up together, and they go wherever the ace goes." He stopped. "Every spike he hit that day, they blocked. Every 1. I don't think he got a single ball past them."
+"Mm," said Sugawara. "Then we played Date Tech in the prelims. Date Tech have a block people call the Iron Wall. Three big guys who all go up together, and they go wherever the ace goes." He stopped. "Every spike he hit that day, they blocked. Every one. I don't think he got a single ball past them."
 
 The gym had gone quiet around them. Behind them, Tanaka had stopped stretching.
 
-"After that," said Sugawara, "I think he started to hate it a bit. Volleyball. Being the 1 who has to. He and Nishinoya had a fight about it. Nishinoya said he should keep asking for the ball. Asahi said something like, what's the point, if it just comes back down. And then he stopped coming."
+"After that," said Sugawara, "I think he started to hate it a bit. Volleyball. Being the one who has to. He and Nishinoya had a fight about it. Nishinoya said he should keep asking for the ball. Asahi said something like, what's the point, if it just comes back down. And then he stopped coming."
 
-"Because of 1 match?" said Hinata.
+"Because of one match?" said Hinata.
 
 "...It was a lot of balls, Hinata," said Sugawara.
 
@@ -5133,7 +5131,7 @@ In the warm-up lines Hinata ended up next to Sho, jogging in place, with his fac
 
 Sho thought about it properly, because Hinata had asked it properly.
 
-"I'd want the next 1," he said. "Mostly so I could see what they did."
+"I'd want the next one," he said. "Mostly so I could see what they did."
 
 "Me too," said Hinata at once, and then, after a few more steps on the spot: "...I think."
 
@@ -5149,7 +5147,7 @@ At the receive drill, Nishinoya came and stood next to Sho in the line while Dai
 
 "On the stairs. After."
 
-Nishinoya was looking at the ball cart. "And?"
+"And?"
 
 "I gave him a meat bun."
 
@@ -5161,7 +5159,7 @@ Nishinoya thought about that. Then he nodded.
 
 "He'll have eaten it," he said. "He eats when he's sad. He eats everything." He bounced on his toes, once, twice, and dropped into *shu*. "Get down. Chair. You're up next. And if you stand up on me again I'm telling Daichi-san."
 
-Sho got down onto the invisible chair. His legs were better than Thursday. He held it for 6.
+Sho got down onto the invisible chair. His legs were better than Thursday. He held it for six.
 
 ---
 
@@ -5181,13 +5179,13 @@ Sho stopped in the doorway.
 
 *Ukai.*
 
-He knew that name. Kageyama had said it on Wednesday night, on the walk home, with a popsicle stick in his hand. The famous old coach. The 1 who'd taken Karasuno to Nationals. The 1 who'd collapsed before Kageyama got here.
+He knew that name. Kageyama had said it on Wednesday night, on the walk home, with a popsicle stick in his hand. The famous old coach. The one who'd taken Karasuno to Nationals. The one who'd collapsed before Kageyama got here.
 
 The blond man at the register, who gave him the biggest bun every time and let 40 yen go without a word, was named Ukai.
 
 Takeda straightened up too fast, and the papers slid out of his arms and fanned out across the floor between the shelves.
 
-Sho was crouched down and gathering them before he'd thought about it. Practice schedules. A list of gym times. A sheet with *Karasuno High School Boys' Volleyball Club* across the top in Takeda's neat handwriting, and under it a list of names, 3rd years, 2nd years, 1st years. His own name was the last 1. Somebody had written it in carefully and then gone over it again, as if they'd wanted to be sure of the characters.
+Sho was crouched down and gathering them before he'd thought about it. Practice schedules. A list of gym times. A sheet with *Karasuno High School Boys' Volleyball Club* across the top in Takeda's neat handwriting, and under it a list of names, third years, second years, first years. His own name was the last one. Somebody had written it in carefully and then gone over it again.
 
 He squared the edges against his knee and handed the stack back.
 
@@ -5195,25 +5193,23 @@ He squared the edges against his knee and handed the stack back.
 
 The man behind the counter looked at Sho.
 
-"That 1 tries to get my buns for 100," he said to Takeda.
+"That one tries to get my buns for 100," he said to Takeda.
 
-"He's 1 of ours," said Takeda.
+"He's one of ours," said Takeda.
 
 "Tch."
 
-Sho put 120 yen on the counter, exactly, and the man took a bun out of the steamer, the biggest 1 in it, the way he always did, and Sho said "Thank you," and went out after Takeda.
+Sho put 120 yen on the counter, exactly, and the man took a bun out of the steamer, the biggest one in it, the way he always did, and Sho said "Thank you," and went out after Takeda.
 
 ---
 
 On the pavement outside, Takeda stood looking back through the glass at the shop.
 
-"6th time tomorrow," he said, half to himself.
+"Sixth time tomorrow," he said, half to himself.
 
 "Sensei," said Sho. "Why him?"
 
-Takeda looked at him. Then he looked back at the shop.
-
-"He played here," he said. "At Karasuno. He was a setter. And his grandfather was our coach, back when we were strong. The 1 they still talk about." He held the papers a little tighter. "Everybody I ask says the same thing. If anybody in this town knows how to coach Karasuno, it's somebody named Ukai."
+"He played here," said Takeda. "At Karasuno. He was a setter. And his grandfather was our coach, back when we were strong. The one they still talk about." He held the papers a little tighter. "Everybody I ask says the same thing. If anybody in this town knows how to coach Karasuno, it's somebody named Ukai."
 
 "Does he want to?"
 
@@ -5227,7 +5223,7 @@ Takeda looked at him, and then he laughed.
 
 "Your face, sensei. When you told us."
 
-"Ah." Takeda touched his own cheek. "Nekomata-sensei, Nekoma's old coach, has gone back to coaching them. He and Ukai-kun's grandfather were rivals for 30 years." He smiled at the shop window. "If anything brings an Ukai into that gym, I think it'll be that. And if it doesn't, I'll come back tomorrow."
+"Ah." Takeda touched his own cheek. "Nekomata-sensei, Nekoma's old coach, has gone back to coaching them. He and Ukai-kun's grandfather were rivals for thirty years." He smiled at the shop window. "If anything brings an Ukai into that gym, I think it'll be that. And if it doesn't, I'll come back tomorrow."
 
 He pushed his glasses up.
 
@@ -5235,23 +5231,23 @@ He pushed his glasses up.
 
 Sho stood on the pavement with his meat bun going cold in his hand.
 
-Satoshi had worked 9 years under coaches who knew volleyball. He tried to think of 1 of them who'd have bowed to a shop counter 5 times in a week, for a sport that wasn't his.
+Satoshi had worked nine years under coaches who knew volleyball. He tried to think of one of them who'd have bowed to a shop counter five times in a week, for a sport that wasn't his.
 
 "Thank you, sensei," he said.
 
 Takeda looked surprised. "For what?"
 
-Sho didn't have an answer that wouldn't sound strange, so he bowed. Takeda bowed back, a small 1, with the papers held to his chest, and walked off toward the station.
+Sho didn't have an answer that wouldn't sound strange, so he bowed. Takeda bowed back, a small one, with the papers held to his chest, and walked off toward the station.
 
 Sho stayed where he was, with the 40 yen in his hand now, and turned back to the door to pay it.
 
-Through the glass, the man behind the counter had put down his magazine. He'd bent down behind the register, out of sight, and come up again with a sheet of paper in his hand, 1 that had gone under the counter when the stack fell, that Sho had missed. It had a table on it in ruler lines, days across the top. Takeda's Golden Week sheet.
+Through the glass, the man behind the counter had put down his magazine. He'd bent down behind the register, out of sight, and come up again with a sheet of paper in his hand, one that had gone under the counter when the stack fell, that Sho had missed. It had a table on it in ruler lines, days across the top. Takeda's Golden Week sheet.
 
 Ukai held it up to the light from the drinks fridge and read it, top to bottom, slowly, with the unlit cigarette in the corner of his mouth. At the bottom, he stopped. Whatever was written in the last box, he read it twice.
 
 Then he folded the sheet in half, and put it in the pocket of his apron, and picked his magazine back up, and stared at the same page, and left it open there.
 
-Sho put the 40 yen back in his pocket. He'd pay it on Monday. He went home the long way, past the school, where the gym lights were off and the shutters were down, and every window was dark.
+Sho put the 40 yen back in his pocket. He'd pay it on Monday.
 
 **Continuity (ch 11)**
 
@@ -5260,19 +5256,19 @@ Sho put the 40 yen back in his pocket. He'd pay it on Monday. He went home the l
 - Thursday: legs worse (backs, calves, hips); porch light on again; toss-and-catch best run **9** (on his hand over the *6*). Receive: *shu* shakes on the 3rd ball; **Noya fixes his hips ("Like there's a chair!" "There's an INVISIBLE chair!")**, he holds it for 5; **11 of 30 up**; Daichi: "Better than yesterday." "Still bad."
 - Takeda's sheet: a ruled table, days across the top (the Golden Week sheet). Daichi: "If we're playing Nekoma, we'll want a libero who plays matches." (Noya looks at the wall.) Hinata: "And the ace'll be back by then, right? Asahi-san?" Nobody answers. "Then I'll go ask him."
 - **Sakanoshita, Thursday: Sho is 40 yen short (bun 120 + milk 120, 200 yen). Ukai sweeps the coins, gives him both: "Next." Sho: "I'll bring it tomorrow."** (ch 12, "40 yen": Ukai calls it in on Monday; Sho has the coins.)
-- The walk: Tanaka on Asahi (people scared of him; the rumor he was 20 and held back twice; "He looks like he's done time. And if you yell at him, he cries."; "the softest guy in the club"; stayed late to hit at Tanaka when Tanaka was a 1st year). **Sho: "What's the set he likes?" Tanaka: "The bad 1. When everything's gone wrong... he used to shout for those. Suga-san's name. From the back of the court."** (ch 14 delivers the words; arc 3's "the bad ball is the ace's ball"). Hinata: "Was he cool?" "He was SO cool."
-- Home: Mio: "It went up." "By 3." "Still bad." "Yes." "To 20?" "That's 11 more... That's ages." Knees again. "Your milk's dripping." Notebook: *Nekoma. Golden Week, last day. / Asahi-san. Best ball: the bad 1. Used to shout for it.*
-- Friday lunch: Kageyama (1-3) waits for Hinata (1-1) at the top of the 1st-year stairs. Sho on the landing ("It's his floor. 3 of us is a lot of 1st years."); 2 meat buns from the 7-Eleven by the station. Heard in pieces: Hinata on the Little Giant on TV at Nationals; "I'm not the ace."; a chair; footsteps. **"He said he's not the ace." "I heard." "He just. Left." "I heard that too." Kageyama: "He had his hands in his pockets. The whole time... Hitters don't do that." Hinata: "Then I'll be the ace." "Okay." "You're not going to say I'm too short?" "You know you're short."**
-- **The landing: Asahi (big, hair tied back, stubble, unopened juice) sees Sho, flinches; "Bought 1 too many." "...Sorry."** Bun 1 of the Asahi bun thread (arc 2 "That's 3"). Sho walks down ahead and doesn't look back.
+- The walk: Tanaka on Asahi (people scared of him; the rumor he was 20 and held back twice; "He looks like he's done time. And if you yell at him, he cries."; "the softest guy in the club"; stayed late to hit at Tanaka when Tanaka was a 1st year). **Sho: "What's the set he likes?" Tanaka: "The bad one. When everything's gone wrong... he used to shout for those. Suga-san's name. From the back of the court."** (ch 14 delivers the words; arc 3's "the bad ball is the ace's ball"). Hinata: "Was he cool?" "He was SO cool."
+- Home: Mio: "It went up." "By three." "Still bad." "Yes." "To twenty?" "That's eleven more... That's ages." Knees again. "Your milk's dripping." Notebook: *Nekoma. Golden Week, last day. / Asahi-san. Best ball: the bad one. Used to shout for it.*
+- Friday lunch: Kageyama (1-3) waits for Hinata (1-1) at the top of the 1st-year stairs. Sho on the landing ("It's his floor. Three of us is a lot of first years."); 2 meat buns from the 7-Eleven by the station. Heard in pieces: Hinata on the Little Giant on TV at Nationals; "I'm not the ace."; a chair; footsteps. **"He said he's not the ace." "I heard." "He just. Left." "I heard that too." Kageyama: "He had his hands in his pockets. The whole time... Hitters don't do that." Hinata: "Then I'll be the ace." "Okay." "You're not going to say I'm too short?" "You know you're short."**
+- **The landing: Asahi (big, hair tied back, stubble, unopened juice) sees Sho, flinches; "Bought one too many." "...Sorry."** Bun 1 of the Asahi bun thread (arc 2 "That's 3"). Sho walks down ahead and doesn't look back.
 - Suga's story (on the stage, 1st years on the floor, Tsukishima by the wall): in direct speech; "they go wherever the ace goes"; "...It was a lot of balls, Hinata." **Kageyama: "If the ace gets blocked every time, that's the setter's fault too." Suga's thumbs stop: "...Yeah. It is."** (Ch 12's confession must go further: the relief when Kageyama came, "one more time"; it must not repeat "my fault".) Suga left with empty hands by the stage.
-- Hinata in the warm-up line: "If you got blocked every time... Would you come back?" Sho: "I'd want the next 1. Mostly so I could see what they did." "Me too... I think."
+- Hinata in the warm-up line: "If you got blocked every time... Would you come back?" Sho: "I'd want the next one. Mostly so I could see what they did." "Me too... I think."
 - Noya: "Did he eat it?" "I didn't stay to see." "He'll have eaten it. He eats when he's sad." Friday: *shu* held for 6.
-- Sakanoshita, Friday: Takeda bowing; "Every day this week, sensei. Go home."; **Sho learns the clerk is Ukai** (Kageyama's walk, ch 10); squares the papers, his own name last, written carefully and gone over; Ukai: "That 1 tries to get my buns for 100." Takeda: "He's 1 of ours." "Tch." The biggest bun. The 40 yen stays in his pocket.
-- Outside: "6th time tomorrow." **"Why him?" "...If anybody in this town knows how to coach Karasuno, it's somebody named Ukai." "Does he want to?" "...Sometimes people say no quickly because they've thought about it a lot." "The Nekoma match. Is that for him?" "Is it that obvious?" "Your face, sensei."** Nekomata back coaching Nekoma, rivals with old Ukai for 30 years. **"I don't know volleyball. You all deserve someone who does."** (word for word kept).
-- **Hook: through the glass Ukai finds the Golden Week sheet under the counter, reads it top to bottom, reads the last box twice, folds it into his apron pocket, stares at 1 page.** Sho keeps the 40 yen for Monday.
+- Sakanoshita, Friday: Takeda bowing; "Every day this week, sensei. Go home."; **Sho learns the clerk is Ukai** (Kageyama's walk, ch 10); squares the papers, his own name last, written carefully and gone over; Ukai: "That one tries to get my buns for 100." Takeda: "He's one of ours." "Tch." The biggest bun. The 40 yen stays in his pocket.
+- Outside: "Sixth time tomorrow." **"Why him?" "...If anybody in this town knows how to coach Karasuno, it's somebody named Ukai." "Does he want to?" "...Sometimes people say no quickly because they've thought about it a lot." "The Nekoma match. Is that for him?" "Is it that obvious?" "Your face, sensei."** Nekomata back coaching Nekoma, rivals with old Ukai for 30 years. **"I don't know volleyball. You all deserve someone who does."** (word for word kept).
+- **Hook: through the glass Ukai finds the Golden Week sheet under the counter, reads it top to bottom, reads the last box twice, folds it into his apron pocket, stares at 1 page.** Sho keeps the 40 yen for Monday. (Dec 4 editorial pass: the chapter now ends on "He'd pay it on Monday."; the walk home past the dark school was cut.)
 - **For ch 12 (must change):** cut "Shop-niisan?! You stalker. You followed my wallet here." (Sho already knows who Ukai is); the 40 yen: Sho reaches for the coins ("Thursday." "...I have it." / Ukai: "Keep it. I keep a tab." or similar); cut "Sho found out later" about the Nekoma lure and "Takeda had won it with nothing but bows. Sho had squared some papers."; the meat bun was **3** days ago, not 4; Suga's confession must go past "my fault".
 - No eye events. Body (Nov 22): toss 6 → 9; *shu* 3 → 5 (with the hips fixed) → 6; 11 of 30.
-- Ace line: "The bad 1. When everything's gone wrong." *A team had 1 of those. 1 person.* / "I'd want the next 1."
+- Ace line: "The bad one. When everything's gone wrong." *A team had one of those. One person.* / "I'd want the next one." (The notebook line now reads "the bad one" too: pronoun "1" to "one", author Dec 4.)
 - Next: Ch 12 "40 yen": Monday: Ukai walks in as coach.
 
 ## Chapter 12: 40 yen
