@@ -26,7 +26,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 8 | Bottle cap | 4,435 | moderate, no split | done | 1 | 4,333 (-2.3%); in arc1.md Dec 4 |
 | 9 | Grand King | 4,620 | light, no split | done | 2 | about 4,552 (-1.5%); in arc1.md Dec 4 |
 | 10 | Guardian deity | 4,079 | light, no split | done | 1 | 4,013 (-1.6%); in arc1.md Dec 4 |
-| 11 | The ace who left | 3,949 | moderate, no split | queued | 0 | |
+| 11 | The ace who left | 3,949 | light, no split | awaiting-user-ok | 1 | about 3,820 (-3.3%); revised/ch11.md + ch11_cont.md |
 | 12 | 40 yen | 3,807 | moderate, no split | queued | 0 | |
 | 13 | Neighborhood | 3,411 | light, no split | queued | 0 | |
 | 14 | Call for the ball | 3,180 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
@@ -120,3 +120,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: ch 9 gate line changed at Ganesh's request ("...I watched." now "No," he said. "I watched him. Every practice, for a whole year."). Ch 10 revised (4,013, -1.6%), checker APPROVE on attempt 1. Checker flags 2 stale Continuity notes in ch 10 (ch 11 opens at 4:15 Thursday, not end of practice; ch 13's "Two weeks ago" note done). Waiting for Ganesh.
 - Dec 4: Ganesh OK on ch 10 (07:41 UTC) with both stale Continuity notes fixed; in arc1.md, round trip OK. Ch 11 drafting (light, pending E8 pick).
 - Dec 4: ch 1 to 5 Continuity blocks: old chapter numbers updated via CHAPTER_MAP.md (E6), each checked against the arc files; 2 unresolved refs logged above. Ch 7 block: pronoun one.
+- Dec 4: ch 11 revised (light per Ganesh, every scene kept). Checker APPROVE on attempt 1; findings 1 to 3 and 6 applied. Asked Ganesh: ch 10/11 seam (thighs shake "by the eighth" vs "the third, the same as yesterday") and the Asahi flinch line.
