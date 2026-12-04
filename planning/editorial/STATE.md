@@ -5,7 +5,7 @@ Last updated: Dec 4, 2026. This file is the loop's ledger. Keep it true; never l
 ```
 phase: 2                      # 1 = assessment (report-only), 2 = revision
 structure_approved: yes       # user's message "approve", Dec 4 06:18 UTC; only the user's own message can set this to yes
-chapter_approval: batch      # per-chapter | batch (user's choice; batch for the RUN.md run, set Dec 4 from Ganesh's /goal message)
+chapter_approval: per-chapter # per-chapter | batch (Ganesh chose per-chapter in the project thread, Dec 4 06:50 UTC; the /goal run is stopped)
 paused: no                    # kill switch: yes = stop immediately and say so
 assessment: v2 delivered; map approved Dec 4 (no splits, no ch 12/13 move)   # planning/editorial/PHASE1_ASSESSMENT.md
 ```
@@ -104,3 +104,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: user OK on ch 5 (06:39 UTC); in arc1.md, round trip OK, handoff updated. User chose to hand ch 6 onward to the unattended run (planning/automation/RUN.md); the project thread stops here. Ch 6 is next for that run.
 - Dec 4: Ganesh started the RUN.md run (ch 1 to 34 full, 35 to 50 light) from a project thread with his /goal message. `chapter_approval` set to `batch`. `chapter.py` now reads arc1/2/3 by chapter number; `check 1 50` round trip OK (ch 25 has a single CRLF before ch 26; the tool keeps each chapter's existing line endings). Rows 14 to 50 added with current word counts. Ch 6 next.
 - Dec 4: ch 6 done (3,600 to 3,450, -4.2%). Checker REJECT on attempt 1 (cut "twice as hard and nothing twice as smart", which ch 22 calls back; not in Continuity, so facts missed it); fixed, APPROVE on attempt 2. In arc1.md, check 1 50 OK. Maker prompt now greps later chapters and the bible before any cut.
+- Dec 4 (06:50): Ganesh stopped the /goal run and chose the project thread with per-chapter OK. `chapter_approval` back to per-chapter. E6 answered yes: ch 6 Continuity block's old chapter numbers updated via CHAPTER_MAP.md (ch 22/28 to 26/33, ch 32 to 37, knee ch 22 to 27); round trip OK. Ch 6 prose from the /goal run is in arc1.md; Ganesh to pick between it and the thread's draft.
