@@ -16,8 +16,8 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 
 | Ch | Title | Words | Phase 1 verdict | Status | Checker attempts | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ball to the face | 5,575 | moderate, no split | awaiting-user-ok | 3 | about 5,330 (-4.4%); revised/ch01.md, changelog/ch01.md |
-| 2 | The wig | 4,611 | moderate, no split | queued | 0 | |
+| 1 | Ball to the face | 5,575 | moderate, no split | done | 3 | 5,329 (-4.4%); in arc1.md Dec 4 |
+| 2 | The wig | 4,611 | moderate, no split | drafting | 0 | |
 | 3 | Dawn reps | 4,802 | light, no split | queued | 0 | |
 | 4 | The King | 4,814 | moderate, no split | queued | 0 | |
 | 5 | Eyes closed | 3,345 | light, no split | queued | 0 | |
@@ -55,3 +55,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4 (merge): the two Dec 4 entries above came from 2 sessions working at once. Both are merged into `PHASE1_ASSESSMENT.md`: v2 is the main body, the second read is kept in full at the end, and the differences are put to the user as E8. Nothing in `arc1.md` changed.
 - Dec 4 (approval): user wrote "approve" (06:18 UTC). Read as: the chapter map in part C is approved (no splits; the optional ch 12 to 13 move and the ch 1 split not taken). Defaults applied until the user says otherwise: E2 notebook entries untouched; E3 the stated Satoshi-aside default; E5 the negative-parallelism ban stays; E7 per-chapter approval. Still open and asked: E4 (Ennoshita's "Mm."), E6 (stale chapter numbers), E8 (v2 vs second read sizes), ch 9 Continuity wording. Phase 2 started with ch 1.
 - Dec 4: ch 1 revised (about 5,330 words, -4.4%). Checker: REJECT x2 (restored 3 over-edited sentences, then 1 word), approvable on attempt 3. Saved to revised/ch01.md and changelog/ch01.md. `arc1.md` not touched; waiting for the user's OK (per-chapter mode).
+- Dec 4: user OK on ch 1 ("ok", 06:24 UTC); replaced in arc1.md, round trip OK, handoff updated. Ch 2 drafting.

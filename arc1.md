@@ -32,7 +32,7 @@ Mio had looked up from her cereal. She was 10 and still had her pajama top on ov
 
 He hadn't had an answer to that. The entry form had come home in his bag on Friday, and it was in his blazer pocket now, folded in 4, blank. Every 1st year got 1. You were supposed to hand it in by the end of the month.
 
-He went out the back of the main building, the long way round to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was thinking about whether the konbini by the station would still have nikuman this late in the season, or whether they'd switched the steamer over to the summer things.
+He went out the back of the main building, the long way round to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini by the station would still have nikuman this late in the season.
 
 Shouting came out of the 2nd gym.
 
@@ -110,7 +110,7 @@ He looked at the cloud. He knew what had happened in that room. Nobody would hav
 
 He'd died. He'd died, and here was a cloud.
 
-Both lives sat in his head, side by side. They didn't argue about it. The 15 years were his, the mother and the rice and the stair, and the 29 years were his too, the knee and the room and the clock. It felt like remembering, the plain way you remember where you left your shoes, and that was the part he couldn't get his mind around, lying there on the concrete with a cloud going over.
+Both lives sat in his head, side by side. The 15 years were his, the mother and the rice and the stair, and the 29 years were his too, the knee and the room and the clock. It felt like remembering, the plain way you remember where you left your shoes. That was the part he couldn't get his mind around.
 
 Something warm ran out of his nose and over his lip.
 
@@ -122,7 +122,7 @@ Something warm ran out of his nose and over his lip.
 
 Sho sat up.
 
-The world swung once and came back. He touched his upper lip, and his fingers came away red. He looked at his hand. It was a big hand, square in the palm, the nails short. A 15-year-old's hand, soft on the inside where Satoshi's had been hard as a shoe sole from 12 years of balls. It was the right hand, and it was his, and he turned it over to look at the back of it.
+The world swung once and came back. He touched his upper lip, and his fingers came away red. He looked at his hand. It was a big hand, square in the palm, the nails short. A 15-year-old's hand, soft on the inside where Satoshi's had been hard as a shoe sole from 12 years of balls.
 
 "Are you okay?" said the orange kid. "Can you see? How many fingers?" He held up 3.
 
@@ -138,7 +138,7 @@ Sho opened his mouth and found that what he wanted to say was *Your elbows bent.
 
 "I'm okay," he said, in his own. "Sorry. I was in the way."
 
-The server looked at him a bit longer. Then he nodded, once, and went back inside.
+The server nodded once and went back inside.
 
 The ball that had hit him was by his knee. It had rolled to a stop against his leg, and sat there, blue and yellow, the panels a little gray along the seams from a gym floor.
 
@@ -146,11 +146,11 @@ He picked it up.
 
 It was the most ordinary feeling in the world. A volleyball, 260 grams or so, soft, the leather slightly tacky. His fingers went to the seams by themselves, the way your feet find the stairs in the dark, and the moment they did, he wanted to play so badly that his palms hurt with it.
 
-Satoshi had loved volleyball carefully, from the edge of the room, for 9 years. Now a 15-year-old body that had never wanted anything wanted this, all at once, with the volume turned all the way up. 10 minutes ago he'd been thinking about nikuman.
+Satoshi had loved volleyball carefully, from the edge of the room, for 9 years. Now a 15-year-old body that had never wanted anything wanted this, all at once. 10 minutes ago he'd been thinking about nikuman.
 
 He held on to the ball.
 
-Under the wanting, the other half of his head was doing what it had done for 9 years, all on its own. It ran the last 10 seconds back. The serve: a hard topspin serve, tossed a little in front, hit right on top of the ball so it dipped. A serious serve for a 1st year. The receive: the orange kid's elbows had bent as the ball arrived, and the ball had hit the soft inside of his left forearm, off the edge of the platform, and skidded off at whatever angle it liked. Feet set too late. Arms swinging up at it. Every beginner did it, and every tired pro did it at the end of a long 5th set, and Satoshi had written *platform* in the margin of more scouting reports than he could count.
+The other half of his head had already run the last 10 seconds back. A hard topspin serve, tossed a little in front, hit right on top of the ball so it dipped. A serious serve for a 1st year. The orange kid's elbows had bent as the ball arrived, and it had hit the soft inside of his left forearm, off the edge of the platform, and skidded off at whatever angle it liked. Feet set too late. Arms swinging up at it. Every beginner did it.
 
 "Oh no. Was that our ball?"
 
@@ -168,9 +168,9 @@ Hinata ran.
 
 Hinata came back with a whole packet of tissues and gave him all of them. Sugawara rolled 2 into plugs and Sho put them in, 1 each side, and sat on the step of the gym with the tissue sticking out of his nose and the ball on his knee.
 
-Hinata stood in front of him. He couldn't keep still. He bounced on his toes and then made himself stop and then bounced again.
+Hinata stood in front of him and couldn't keep still. He bounced on his toes, made himself stop, and bounced again.
 
-"Are you joining?" he said. "Are you a 1st year? Me too. 1-1. I came from Yukigaoka. Nobody's heard of it. We didn't have a team, really. It was just me for ages and then 3 1st years joined and I borrowed 2 more and we played 1 match. 1. In 3rd year." He pointed through the door, at the dark-haired 1, who was back at the end line, bouncing his ball. "Against his school. Kitagawa Daiichi. They won 2-0. He was the setter."
+"Are you joining? Are you a 1st year? Me too. 1-1. I'm from Yukigaoka, nobody's heard of it, we didn't really have a team. It was just me for ages and then 3 1st years joined and I borrowed 2 more and we played 1 match. 1. In 3rd year." He pointed through the door at the dark-haired 1, back at the end line, bouncing his ball. "Against his school. Kitagawa Daiichi. They won 2-0. He was the setter."
 
 "Ah," said Sho.
 
@@ -186,7 +186,7 @@ Hinata stood in front of him. He couldn't keep still. He bounced on his toes and
 
 "I know."
 
-Sugawara was looking at Sho over Hinata's head. His eyes went to the ball on Sho's knee, and to Sho's hand on top of it, and away again.
+Sugawara was watching Sho's hand on the ball.
 
 "Hinata. Go and get the mop. Kageyama's going to want to do 50 more."
 
@@ -204,7 +204,7 @@ The form was in his pocket, folded in 4. Sho could feel the corner of it through
 
 "I think I am now."
 
-Sugawara turned his head and looked at him properly. He had a way of looking that took its time.
+Sugawara looked at him properly.
 
 "Do you have any experience?"
 
@@ -230,7 +230,7 @@ He sat on the step till 6.
 
 The sun went down behind the clubhouse and the light in the gym went from gold to the flat white of the ceiling lamps. The cold came up out of the concrete through his trousers. Sugawara went back in, and set balls for the 2 of them, high ones, easy ones, and Hinata hit them into the net and over the end line and once, by luck, into the court, and screamed. Kageyama served, and Hinata received, and the ball went everywhere.
 
-Sho watched it all. He watched the way Kageyama's whole body went still before he served, like a held breath. He watched Sugawara's hands. He watched Hinata's feet, which were fast and in the wrong place, every time, and his arms, which were wrong in a new way every time. His nose throbbed.
+Sho watched it all. He watched Kageyama go completely still before every serve. He watched Sugawara's hands. He watched Hinata's feet, which were fast and in the wrong place, every time, and his arms, which were wrong in a new way every time. His nose throbbed.
 
 At 10 to 6, Kageyama walked to the net and tossed a ball straight up, high, for nobody in particular.
 
@@ -238,7 +238,7 @@ Hinata went after it.
 
 He ran from the 3-meter line, 3 steps, and his last 2 were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. 163 centimeters of kid, maybe, and his hand went up past the tape, and past it, and his whole head came above the net, and at the top his hand came round and slapped the ball down into the floor on the other side with a bang that went round the roof.
 
-Satoshi had spent 9 years watching V.League middles on a screen. He knew what a jump looked like when it was good. He sat on the step with the tissues in his nose and tried to work out where that 1 had come from, and the numbers wouldn't add up.
+Satoshi knew what a good jump looked like. Sho sat on the step with the tissues in his nose and tried to work out where that 1 had come from, and the numbers wouldn't add up.
 
 Hinata landed and screamed "YES!" at the ceiling. Then he turned round, to the door, and pointed at Sho.
 
@@ -264,7 +264,7 @@ Sugawara held out his hand, still smiling, and waited. Sho looked at the ball, a
 
 Home was 6 minutes. He ran it in 4.
 
-His legs wanted to, so he let them, and he went up the hill past the dry cleaner's and the shrine with the 1 stone fox and the house with the dog that barked at everybody, and the dog barked at him, and he ran past it with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. He noticed that, and kept going.
+His legs wanted to, so he let them, and he went up the hill past the dry cleaner's and the shrine with the 1 stone fox and the house with the dog that barked at everybody, and he ran past it with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. He noticed that, and kept going.
 
 At the corner by the vending machine the streetlight had just come on. He stopped under it and looked at his hands again. Normal hands. A bit big. No calluses. If this were Naruto there'd be a fox sealed in his stomach, and if he concentrated hard enough it would start talking to him. He tried it. A cat came out from under a car and looked at him and went back under the car.
 
@@ -310,7 +310,7 @@ He put his hands together.
 
 "Itadakimasu," he said.
 
-He said it properly. He heard himself do it: both hands, a little bow of the head, the whole word, every syllable.
+He said it properly, both hands, a little bow of the head, the whole word.
 
 Across the table, Mio stopped with her spoon in the air.
 
@@ -356,7 +356,7 @@ His mother put her own spoon down.
 
 "I'm just saying." Mio put her spoon down too, now, so that all 3 of them had, and only their father was still eating. "I'm saying he'll quit by Golden Week."
 
-Sho looked at her. She was sitting up very straight on her chair with her chin out, and her ears had gone pink at the tops. She looked about as sure as anybody had ever looked about anything.
+She was sitting up very straight on her chair with her chin out, and her ears had gone pink at the tops. She looked about as sure as anybody had ever looked about anything.
 
 He'd quit kendo in July. He remembered that now. He remembered her standing in the hallway in her summer pajamas when he came back from the last practice he went to, and him walking past her up the stairs, and her asking if he'd won, and him saying he wasn't going anymore. She'd been 6. He hadn't thought about it once since.
 
@@ -366,7 +366,7 @@ Mio blinked. "What?"
 
 "Your pudding cups." She had a row of them in the fridge, the little ones with the caramel at the bottom, 4 of them, lined up on the door shelf where everybody could see them and nobody was allowed to touch them. "If I'm still going after Golden Week. All of them."
 
-She thought about it. She thought about it hard. He could see her doing it.
+She thought about it, hard. He could see her doing it.
 
 "Deal," she said. "And if you quit, I get your room."
 
@@ -394,9 +394,7 @@ Their mother watched her do it. Then she watched Sho, and Sho ate his curry.
 
 He went back to the news. He was eating slowly, the way he ate when he was thinking about work, and every so often his eyes came off the TV and went to Sho's nose.
 
-Sho put the edamame down and looked at his rice.
-
-His mother bought it from the same shop every time, from a man in Natori whose family grew it, and she always made too much, and Sho had eaten it every day of his life. The bowl was warm in his hand. The steam had made the rim wet.
+Sho put the edamame down and picked up his rice. His mother bought it from the same shop every time, from a man in Natori whose family grew it, and she always made too much. The bowl was warm in his hand.
 
 "Is it bad?" his mother said. "Your nose?"
 
@@ -404,7 +402,7 @@ He looked up.
 
 "No," he said. "It's good. Everything's good."
 
-She looked at him a bit longer than she usually did. Then she nodded, and picked up her spoon, and asked Mio about her math test, and Mio said it was fine.
+She looked at him over her bowl. Then she nodded, and picked up her spoon, and asked Mio about her math test, and Mio said it was fine.
 
 When the curry was finished and his father had got up to put the pot in the sink, Sho said, "Dad."
 
@@ -478,7 +476,7 @@ It stayed open a little at the side. He picked the ball out of the hedge and wen
 
 In the bathroom he washed his arms in the sink and looked at himself in the mirror.
 
-A 15-year-old face. His own. Puffy across the bridge of the nose, a little purple under the left eye, a bit of dried blood still in the corner of 1 nostril. He'd seen this face every morning, bored, brushing his teeth. He was looking at it differently now, and it took him a while to see how: he was looking at it the way Satoshi looked at tape.
+A 15-year-old face. His own. Puffy across the bridge of the nose, a little purple under the left eye, a bit of dried blood still in the corner of 1 nostril. He'd seen it every morning of his life, bored, brushing his teeth.
 
 He dried his hands. His left hand went down, all on its own, and rested on his left knee, on the kneecap, and stayed there.
 
