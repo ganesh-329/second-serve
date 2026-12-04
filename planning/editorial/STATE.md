@@ -3,11 +3,11 @@
 Last updated: Dec 4, 2026. This file is the loop's ledger. Keep it true; never let it replace looking at the actual chapters.
 
 ```
-phase: 1                      # 1 = assessment (report-only), 2 = revision
-structure_approved: no        # only the user's own message can set this to yes
+phase: 2                      # 1 = assessment (report-only), 2 = revision
+structure_approved: yes       # user's message "approve", Dec 4 06:18 UTC; only the user's own message can set this to yes
 chapter_approval: per-chapter # per-chapter | batch (user's choice; per-chapter is the safe default)
 paused: no                    # kill switch: yes = stop immediately and say so
-assessment: v2 merged with a 2nd session's fresh read (Dec 4), waiting for the user's decisions E1 to E8   # planning/editorial/PHASE1_ASSESSMENT.md
+assessment: v2 delivered; map approved Dec 4 (no splits, no ch 12/13 move)   # planning/editorial/PHASE1_ASSESSMENT.md
 ```
 
 ## Baseline (chapter.py stats, Nov 23, before the pass)
@@ -16,7 +16,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 
 | Ch | Title | Words | Phase 1 verdict | Status | Checker attempts | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ball to the face | 5,575 | moderate, no split | queued | 0 | |
+| 1 | Ball to the face | 5,575 | moderate, no split | drafting | 0 | |
 | 2 | The wig | 4,611 | moderate, no split | queued | 0 | |
 | 3 | Dawn reps | 4,802 | light, no split | queued | 0 | |
 | 4 | The King | 4,814 | moderate, no split | queued | 0 | |
@@ -53,3 +53,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: user re-sent the editorial prompt (matches the saved copy; not re-saved) and asked for the goal and loop skills (already in the repo; offered to the user's account). Fresh read of ch 7 to 13 and a quote check done; findings added to `PHASE1_ASSESSMENT.md` ("Second read of ch 7 to 13"), part C updated (ch 12 keeps the Yamaguchi scene; ch 9's set-3 run-in rewritten so it stops copying set 2). Phase 1 delivered. Stopped at the approval gate: no chapter edited, `structure_approved` still no.
 - Dec 4: checker REJECTED v1 (wrong counts, proposals that conflicted with the ledger). v2 fixes the numbers (verified by hand against the files), withdraws the conflicting proposals, re-sizes treatments to about -5.5% and adds decisions E1 to E7. No second checker pass yet. Still at the approval gate: nothing edited, `structure_approved: no`. Also saved `planning/PROJECT_INSTRUCTIONS.md` (the text for the Claude project's instructions box).
 - Dec 4 (merge): the two Dec 4 entries above came from 2 sessions working at once. Both are merged into `PHASE1_ASSESSMENT.md`: v2 is the main body, the second read is kept in full at the end, and the differences are put to the user as E8. Nothing in `arc1.md` changed.
+- Dec 4 (approval): user wrote "approve" (06:18 UTC). Read as: the chapter map in part C is approved (no splits; the optional ch 12 to 13 move and the ch 1 split not taken). Defaults applied until the user says otherwise: E2 notebook entries untouched; E3 the stated Satoshi-aside default; E5 the negative-parallelism ban stays; E7 per-chapter approval. Still open and asked: E4 (Ennoshita's "Mm."), E6 (stale chapter numbers), E8 (v2 vs second read sizes), ch 9 Continuity wording. Phase 2 started with ch 1.
