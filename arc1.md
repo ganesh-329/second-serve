@@ -5717,7 +5717,7 @@ Ukai's pencil stopped. His eyes went along the Karasuno side, and stopped, and h
 
 Ukai wrote the Karasuno lineup standing at the sideline with the clipboard against his chest, fast, the way you'd write a shopping list.
 
-Then he looked at it, and crossed 1 name out with a line of pencil, and wrote another over it.
+Then he looked at it, and crossed one name out with a line of pencil, and wrote another over it.
 
 "Yamaguchi, you sit," he said. "Kiyose, you're on. Left side."
 
@@ -5731,41 +5731,41 @@ He looked across the gym at Tsukishima, who was already on the court with his ba
 
 Sho stood there with nothing to say back. He bowed to him, and turned to go out onto the court.
 
-On the bench, Ennoshita had his towel on his knees again and his bottle at his feet. He looked up at Sho as Sho went past.
+On the bench, Ennoshita had his towel on his knees again and his bottle at his feet.
 
-"Left side," he said.
+"So Coach put you on the left," he said.
 
 "Yes, senpai."
 
-"Mm." Ennoshita looked at the far side of the net, at Asahi in the too-tight shirt. "Warm your hands up. He hits heavy."
+"Mm." Ennoshita looked at the far side of the net, at Asahi in the borrowed shirt. "Then a lot of his spikes are coming to you. Warm your hands up. He hits heavy."
 
 ---
 
 The Neighborhood Association had changed in the club room, and they came out looking like what they were: men who'd worked all day.
 
-1 was thin, with glasses and black hair, and still wearing a polo shirt with SHIMADA MART stitched on the chest. 1 had dyed blond hair and an easy grin. 1 was quiet and broad through the shoulders. A 4th was stretching against the wall with a groan.
+One was thin, with glasses and black hair, and still wearing a polo shirt with SHIMADA MART stitched on the chest. One had dyed blond hair and an easy grin. One was quiet and broad through the shoulders. A fourth was stretching against the wall with a groan.
 
-"Kei-chan!" said the blond 1, to Ukai. "Look at you! You look like a coach!"
+"Kei-chan!" said the blond one, to Ukai. "Look at you! You look like a coach!"
 
 Ukai looked at the ceiling.
 
-"I did inventory all day," the 1 in the polo told the gym. "So go easy on me, kids."
+"I did inventory all day," the one in the polo told the gym. "So go easy on me, kids."
 
-"Shimada-san," Tanaka whispered to the 1st years. "And that's Takinoue-san. And Uchizawa-san. They were on the team. Back when."
+"Shimada-san," Tanaka whispered to the first years. "And that's Takinoue-san. And Uchizawa-san. They played for Karasuno back when Coach was a student here."
 
-Sho did the sum. Somewhere around 26, most of them. A couple of years younger than Satoshi had been at his desk at 3:14 in the morning.
+Sho did the sum. Somewhere around twenty-six, most of them. A few years younger than Satoshi had been when he died at his desk.
 
-*Kids,* he thought, and nearly called the 1 in the polo Shimada-kun out loud.
+*Kids,* he thought, and nearly called the one in the polo Shimada-kun out loud.
 
-Sugawara stood on their side of the net in a borrowed bib with his hands loose at his sides, flexing his fingers. Asahi stood in the back row in the borrowed practice shirt, and looked at the floor. Nishinoya stood beside him, low and ready.
+Sugawara stood on their side of the net in a borrowed bib with his hands loose at his sides, flexing his fingers. Asahi stood in the back row and looked at the floor. Nishinoya had moved up beside him, low and ready.
 
 "Onegaishimasu!"
 
 ---
 
-The 4th alumnus served 1st, a float that came in flat and dropped toward Tanaka. Tanaka passed it. Kageyama came running in from the back row and set Sho on the left, high and wide.
+The fourth alumnus served first, a float that came in flat and dropped toward Tanaka. Tanaka passed it. Kageyama came running in from the back row and set Sho on the left, high and wide.
 
-Sho's legs had been through 2 hours of Ukai already, and a reach test. He went up into what they had. It was enough to see over the net. He hit a hard cross, flat, at the deep corner, the best ball he had.
+Sho's legs had been through two hours of Ukai already, and a reach test. He went up into what they had. It was enough to see over the net. He hit a hard cross, flat, at the deep corner, the best ball he had.
 
 Nishinoya was already there. *Thup.* The ball went up soft and floated down to Sugawara.
 
@@ -5785,21 +5785,23 @@ Sugawara laughed. Sho, walking back to his spot, saw him look at the back of Asa
 
 The next rally went to them too, and Sho spent it watching Nishinoya.
 
-The 4th alumnus served again. Daichi passed. Kageyama set Daichi on the right this time, and Daichi hit a hard cross, and Nishinoya was moving before Daichi's hand came through, 1 long step to his left, and then a little shuffle back half a step when the ball came off the hand straighter than he'd guessed. The ball came off his forearms up to Sugawara. Sugawara set Takinoue's quick again, and Sho went up beside Tsukishima to block it, and his fingers only got to the top of the tape. The ball went off his fingertips and down into the gap behind Hinata.
+The fourth alumnus served again. Daichi passed. Kageyama set Daichi on the right this time, and Daichi hit a hard cross, and Nishinoya was moving before Daichi's hand came through, one long step to his left, and then a little shuffle back half a step when the ball came off the hand straighter than he'd guessed. The ball came off his forearms up to Sugawara. Sugawara set Takinoue's quick again, and Sho went up beside Tsukishima to block it, and his fingers only got to the top of the tape. The ball went off his fingertips and down into the gap behind Hinata.
 
 0-2.
 
-Sho landed on both feet and looked at his hands. At 4 o'clock that afternoon, those fingertips would have been over the net.
+Sho landed on both feet and looked at his hands. On fresh legs that afternoon, those fingertips would have been over the net.
 
 He'd seen it twice now, though. Nishinoya's step, and then the fix.
 
-Nishinoya moved 1st. That was the whole of what he'd taught Sho on Wednesday: you don't wait to be sure, you just go. So when a hitter's arm came back, Nishinoya read it and took 1 big step toward where the ball should go, and corrected on the way.
+Nishinoya moved first. It was the one thing he'd taught Sho on Wednesday: don't wait to be sure, just go. So when a hitter's arm came back, Nishinoya read it and took one big step toward where the ball should go, and corrected on the way.
 
 Which meant that for a fraction of a beat, the short middle he'd just left was empty.
 
-At 0-2, Tanaka passed again, and Kageyama set Sho on the left again, the same high ball. Sho went up and swung his whole arm through as if he were going to hit the same hard cross. He watched Nishinoya's weight go. At the last instant he turned his wrist over and rolled the ball, soft and short, over the block and into the space Nishinoya had just stepped out of.
+At 0-2, Tanaka passed again, and Kageyama set Sho on the left again, the same high ball. Sho went up and swung his whole arm through as if he were going to hit the same hard cross. He watched Nishinoya's weight go. At the last instant he slowed his arm and rolled the ball off his fingers instead, a soft roll shot that went just over the block and dropped into the space Nishinoya had just stepped out of.
 
 Nishinoya twisted and lunged and missed it by a hand.
+
+"A roll shot?" he yelled from the floor. "You swung like you were going to kill it!"
 
 1-2.
 
@@ -5813,11 +5815,11 @@ He sat up, and pointed at Sho, and stopped with his finger in the air.
 
 "Yes, senpai."
 
-Nishinoya laughed, a huge laugh that went round the roof, and got up, and went back to his spot beside Asahi. The next time he got ready, Sho saw, his 1st step was a little smaller.
+Nishinoya laughed, a huge laugh that went round the roof, and got up, and went back to his spot beside Asahi. The next time he got ready, Sho saw, his first step was a little smaller.
 
 ---
 
-Tsukishima served the next 1 into the middle, and the Neighborhood side passed it, and Takinoue sided out off the block. 1-3.
+Tsukishima served the next one into the middle, and the Neighborhood side passed it, and Takinoue sided out off the block. 1-3.
 
 At 1-3, with Uchizawa serving, Kageyama set Sho on the left again, and Sho tried it again. The big swing, the late turn of the wrist, the soft roll into the short middle.
 
@@ -5829,7 +5831,7 @@ Sugawara set Takinoue, and Takinoue put it down. 1-4.
 
 Uchizawa served again, and Sho got another ball. Daichi passed, Kageyama set him on the left, and across the net Shimada and Sugawara came up to block him, Shimada on the outside, late, with his hands held stiff like a man who hadn't blocked anybody in a few years. His outside hand was turned in toward the court.
 
-Sho had swung at a lot of hands in 2 lives. He hit at that 1. The ball went off the outside of Shimada's fingers and away past the antenna into the wall.
+Sho had swung at a lot of hands in two lives. He hit at that one. The ball went off the outside of Shimada's fingers and away past the antenna into the wall.
 
 2-4.
 
@@ -5875,13 +5877,13 @@ At the edge of his eye, Sho saw Sugawara's right hand come up off his thigh, a c
 
 Kageyama set Hinata. Nishinoya dug the quick, somehow, flat on the floor, and the ball went up, and Sugawara ran in from the end line and got under it and set Asahi.
 
-It was a good set. High and outside on the left, where an ace wants it. Asahi came in on his approach, and he was big, and he was fast, and he was beautiful to watch for 3 steps.
+It was a good set. High and outside on the left, where an ace wants it. Asahi came in on his approach, and he was big, and he was fast, and he was beautiful to watch for three steps.
 
-On the 4th, he slowed down.
+On the fourth, he slowed down.
 
 It was tiny. A hitch on the last step, the speed going out of his legs as if he'd changed his mind halfway. His arm came up short. And at the top, his hand opened before it got to the ball.
 
-Sho had watched a hitch like that on tape 1,000 times. He knew what came out of the end of it before Asahi's hand touched the ball.
+He knew how a hitch like that ended before Asahi's hand touched the ball.
 
 "TIP! SHORT!" he called, loud enough for the whole gym.
 
@@ -5897,21 +5899,21 @@ On the sideline, Ukai said, "Oi. Kiyose."
 
 "His last step slowed down," said Sho. "And his arm was short. And his hand opened early."
 
-Ukai looked at him. Then he looked across the net at Asahi, and kept looking at him, with his arms folded and the cigarette still behind his ear.
+Ukai looked across the net at Asahi, and kept looking at him, with his arms folded and the cigarette still behind his ear.
 
 ---
 
 The ball from Hinata's quick had rolled to the net post on the other side. Sho went to get it.
 
-Asahi got there 1st. He bent down and picked it up, and straightened, and they were standing a meter apart with the net between them, and Asahi was holding the ball.
+Asahi got there first. He bent down and picked it up, and straightened, and they were standing a meter apart with the net between them, and Asahi was holding the ball.
 
 "...You called it," Asahi said.
 
 "Yes, senpai."
 
-Asahi's eyes went to Sho's face, and down to the ball, and back to Sho's face. He turned the ball over once in his big hands.
+Asahi turned the ball over once in his big hands.
 
-"Um," he said. "Sorry. It was a... bad 1."
+"Um," he said. "Sorry. It was a... bad one."
 
 He held it out under the net. Sho took it. He couldn't think of anything to say that wasn't worse than nothing, so he bowed, a little, with the ball against his chest.
 
@@ -5935,21 +5937,21 @@ Sho looked down at him.
 
 "Know what?"
 
-"That we think he's going to break." Sho stopped. It sounded worse out loud. "That we're all being careful with him. He'd know. If we let it through, he'd know why."
+"That we think he's going to break." Sho stopped. It sounded worse out loud. "That we're all being careful with him."
 
-Tanaka held onto his shirt. His jaw was working.
+Tanaka kept hold of his shirt. His jaw was working.
 
-"He's my senpai," he said. "He stayed late for me. Every day. When I was nothing."
+"He's my senpai," he said. "When I was a first year and couldn't do anything, he stayed late every day and hit at me till I could."
 
-"I know."
+"I know. You told me."
 
-"You don't know anything. You've been here 2 weeks."
+"You've been here two weeks. You don't get to tell me how to treat him."
 
 "Yes, senpai."
 
-Tanaka looked at him a beat longer. He let go of the shirt, and smoothed the front of it flat with 1 hand, once, rough.
+Tanaka looked across the net at Asahi. Then he let go of the shirt and smoothed it flat with one rough swipe of his hand.
 
-"...Then block him harder," Tanaka said. "Damn it."
+"...Fine. If we go easy on him, he'll know," he said. "So block him harder. Damn it."
 
 Daichi had stopped at the end line with the ball. He'd heard all of it.
 
@@ -5959,15 +5961,15 @@ Tanaka turned his head. "Daichi-san..."
 
 Daichi bounced the ball, once, and looked at the net.
 
-Hinata had drifted over from the net. He looked at Tanaka's back, and at Sho, with his eyebrows pulled together.
+Hinata had drifted over from the net with his eyebrows pulled together.
 
 "Kiyose," he said. "Are you being mean to Asahi-san?"
 
-"I don't know," said Sho. It was true.
+"I don't know," said Sho.
 
-Hinata thought about that. Then he looked across the net at Asahi, the way he'd looked at him on the stairs, as if Asahi were still the ace he'd come to see.
+Hinata thought about that. Then he looked across the net at Asahi as if Asahi were still the ace he'd gone upstairs to see.
 
-"I want to see him hit 1," said Hinata. "A real 1."
+"I want to see him hit one," said Hinata. "A real one."
 
 "Me too."
 
@@ -5989,7 +5991,7 @@ Daichi dug it, and Kageyama set Tanaka, and Tanaka hit it into the floor so hard
 
 As they reset, Tsukishima looked sideways at Sho.
 
-"You didn't have to yell it," he said. "The 1st 1."
+"You didn't have to yell it," he said. "The first one."
 
 "...Yes," said Sho.
 
@@ -5999,17 +6001,17 @@ Daichi served again, and the Neighborhood side sided out on a hit from Takinoue.
 
 Between rallies, while Shimada was retying his shoe, Sho saw Asahi turn round to Nishinoya.
 
-They were too far away to hear. Sho could see Asahi's mouth move, only a little. He could see Nishinoya listening, and Nishinoya's face going from flat to the face he had on before a ball he meant to get.
+They were too far away to hear. Sho could see Asahi's mouth move, only a little. He could see Nishinoya listening, and Nishinoya's face going hard, the way it did before a ball he meant to get.
 
 Nishinoya said something back. Even shorter.
 
 Then he slapped Asahi on the back, hard, and went back to his spot.
 
-Asahi turned round to face the net. He looked straight across it, and for the 1st time all game he kept his eyes up. He looked along Karasuno's front row, and past it, at Sho in the back, and held it.
+Asahi turned round to face the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, and past it, at Sho in the back, and kept looking.
 
 ---
 
-Tanaka sided out with a cross into the corner. 6-6. Kageyama served 1 into the net, 6-7, and the Neighborhood side was serving.
+Tanaka sided out with a cross into the corner. 6-6. Kageyama served one into the net, 6-7, and the Neighborhood side was serving.
 
 Sho was in the back row for it, on the left, and he got down onto Nishinoya's invisible chair, and his thighs burned holding it. Shimada's float came to him. He passed it. It went up, ugly, toward the net.
 
@@ -6035,13 +6037,13 @@ On the far side, Asahi was looking across at Hinata. Hinata pointed at him with 
 
 The rotation brought Hinata to the end line, and Sho to the front row on the left, and Tsukishima to the middle, and Tanaka to the right.
 
-Sho's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. 2, he thought. 3, if 1 of them was small.
+Sho's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. Two, he thought. Three, if one of them was small.
 
 Tanaka looked along the net at him, past Tsukishima. He put up his hands, both of them, flat, the way you show somebody what you're going to do with them, and turned back.
 
 Hinata served.
 
-It was a bad serve. It clipped the top of the net, wobbled, and dropped over, and Shimada had to lunge for it from the back row. His pass went sideways, way off the net. Sugawara, in the back, couldn't get to it. Uchizawa, the quiet 1, got under it at the net and shoved it up, high and loopy and out toward their left side, a desperate ball with nothing behind it but hope.
+It was a bad serve. It clipped the top of the net, wobbled, and dropped over, and Shimada had to lunge for it from the back row. His pass went sideways, way off the net. Sugawara, in the back, couldn't get to it. Uchizawa, the quiet one, got under it at the net and shoved it up, high and loopy and out toward their left side.
 
 It was the kind of set you give the ace when everything else has gone wrong.
 
@@ -6049,46 +6051,50 @@ Asahi went for it.
 
 He was coming in on Karasuno's right, in front of Tanaka. Sho was on the left, at the far end of the net. The ball was so high that he had time, almost. He was already moving, running along the net toward Tsukishima, watching Asahi's approach the whole way.
 
-Asahi came in hard on all 4 steps, and the last 1 was the fastest. His arm came back big, all the way, and his hand disappeared behind his head.
+Asahi came in hard on all four steps, and the last one was the fastest. His arm came back big, all the way, and his hand disappeared behind his head.
 
 "BLOCK!" Tanaka roared, and went up on the line.
 
 Tsukishima closed from the middle and went up beside him. Sho's last step came down short and a beat late, his legs a little behind where his head had told them to be, and he went up a beat after Tsukishima, on Tsukishima's left, with the best jump he had left. His hands got there anyway. He'd read it early, and his arms were long, and he drove them up and over the net the way he'd been taught, elbows in, thumbs up, shoulders to his ears, reaching over onto Asahi's side.
 
-6 hands. Asahi swung into them.
+Six hands. Asahi swung into them.
 
 The ball hit Sho's hands like a door slammed on them. It drove his fingers back. The sting went up both arms to the elbows. And the ball went straight down, hard, back onto the Neighborhood side, almost as fast as it had come.
 
 Sho came down on both feet with his hands burning, his eyes on Asahi's face a meter away through the net. Asahi's face had gone white.
 
-Sho kept his own face still. His knees were already bending for the next 1, because the ball wasn't dead until it hit the floor, and it hadn't hit the floor. Nishinoya had dived.
+Sho kept his own face still. His knees were already bending for the next one, because the ball wasn't dead until it hit the floor, and it hadn't hit the floor. Nishinoya had dived.
 
-Sho saw him at the edge of his eye, a small dark shape flying flat across the boards behind Asahi with 1 arm out and his whole body stretched. He'd started moving before Asahi swung. His fist got under the ball a hand's width above the floor, and the ball went up, high and ugly, and up.
+Sho saw him at the edge of his eye, a small dark shape flying flat across the boards behind Asahi with one arm out and his whole body stretched. He'd started moving before Asahi swung. His fist got under the ball a hand's width above the floor, and the ball went up, high and ugly, and up.
 
-Nishinoya lifted his head off the boards, still flat on his chest, and screamed it, with everything he had, at the big 3rd year standing frozen at the net.
+Nishinoya lifted his head off the boards, still flat on his chest, and screamed it, with everything he had, at the big third year standing frozen at the net.
 
 "ASAHI-SAN! CALL FOR IT AGAIN!"
 
-The ball was coming down. Sugawara had run in from the back and was under it, his hands up, and Sho saw them go still at the top. The same pause. The same hold as the 3rd high ball on Wednesday.
+The ball was coming down. Sugawara had run in from the back and was under it, his hands up, and Sho saw them stop at the top and hold on to the ball, the way they had on Wednesday.
 
 Sugawara was about to set somebody else.
 
 **Continuity (ch 13)**
 
 - Revised Nov 22 (revision pass of ch 1 to 34). Old ch 11. Monday evening, from Ukai's lineup to Noya's save. No status card (cards retired Nov 22).
-- Canon: the Neighborhood Association after work (Shimada of Shimada Mart, Takinoue, Uchizawa, a 4th alumnus; "Kei-chan"); Suga sets for them; Suga's quick to Takinoue for the 1st point; Daichi: "He's a real setter."; Noya: "Suga-san! That was cool!"; the 1st freak quick stuns the alumni ("...Is that allowed?" "I don't think there's a rule against it."); Asahi watching Hinata; Asahi's hesitant attacks (tips); Tanaka shouting at Asahi to keep asking for the ball; Asahi and Noya talking at the net (unheard; canon: Asahi says he still wants to hit, Noya that he'll keep the ball alive); Hinata's net-cord serve; Shimada's bad receive; Uchizawa's desperate set; Asahi's full swing; the triple block; Noya's save and "CALL FOR IT AGAIN!"; Suga's hands pause (canon: he starts to set someone else). Canon's triple block was Kageyama, Tanaka, Tsukishima; ours is Tanaka, Tsukishima, Sho (ledger). Ages: Shimada and Takinoue 26, Uchizawa 28 (Sho guesses "around 26").
-- Divergence: Ukai crosses Yamaguchi off for Sho, "Left side." Yamaguchi: "Okay." / "Do your best, Kiyose." (smooths his jacket; looks at Tsukishima 1st). Ennoshita: "Left side." "Yes, senpai." "Mm. Warm your hands up. He hits heavy." Sho on the LEFT wing (Nov 13). Ukai's thrown-together order puts Tanaka and Sho together in the front row only once round (Hinata's serve).
+- Canon: the Neighborhood Association after work (Shimada of Shimada Mart, Takinoue, Uchizawa, a 4th alumnus; "Kei-chan"); Suga sets for them; Suga's quick to Takinoue for the 1st point; Daichi: "He's a real setter."; Noya: "Suga-san! That was cool!"; the 1st freak quick stuns the alumni ("...Is that allowed?" "I don't think there's a rule against it."); Asahi watching Hinata; Asahi's hesitant attacks (tips); Tanaka shouting at Asahi to keep asking for the ball; Asahi and Noya talking at the net (unheard; canon: Asahi says he still wants to hit, Noya that he'll keep the ball alive); Hinata's net-cord serve; Shimada's bad receive; Uchizawa's desperate set; Asahi's full swing; the triple block; Noya's save and "CALL FOR IT AGAIN!"; Suga's hands pause (canon: he starts to set someone else). Canon's triple block was Kageyama, Tanaka, Tsukishima; ours is Tanaka, Tsukishima, Sho (ledger). Ages: Shimada and Takinoue 26, Uchizawa 28 (Sho guesses "around twenty-six").
+- Divergence: Ukai crosses Yamaguchi off for Sho, "Left side." Yamaguchi: "Okay." / "Do your best, Kiyose." (smooths his jacket; looks at Tsukishima 1st). Ennoshita: "So Coach put you on the left." "Yes, senpai." "Mm. Then a lot of his spikes are coming to you. Warm your hands up. He hits heavy." (fuller wording, Ganesh, Dec 4) Sho on the LEFT wing (Nov 13). Ukai's thrown-together order puts Tanaka and Sho together in the front row only once round (Hinata's serve).
 - Karasuno order (pickup): Kageyama, Hinata, Tanaka, Tsukishima, Sho, Daichi. Neighborhood order: the 4th alumnus, Uchizawa, Suga, Takinoue, Shimada, Asahi (Asahi front row only from Suga's serve on; Shimada back row at the climax; Suga back row at the climax). Neighborhood serves 1st; Karasuno receives with Tanaka at P1.
-- Flow: 0-1 Noya digs Sho's cross ("Too honest, Kiyose!"), Suga's quick to Takinoue; 0-2 Daichi's cross dug (Noya's step and fix), Takinoue's quick off Sho's fingertips at the top of the tape (**his legs: "At 4 o'clock that afternoon, those fingertips would have been over the net."**); 1-2 Sho's roll shot into the short middle Noya stepped out of ("WHO taught you THAT?... ME?! I taught you that! That's MY step!"; Noya's step gets smaller); Tsukishima serves, 1-3 Takinoue; 1-4 Sho tries the roll again, Noya digs it: "NOT TWICE!"; 2-4 Sho tools Shimada's turned-in outside hand ("OW. Kids these days."; Kageyama: "That set was for the line." "His outside hand was turned in." "...Hn."); Sho serves, 3-4 Hinata's 1st quick of the night; 3-5 Takinoue tip; Suga serves at Sho on purpose, the *shu/don* pass, Suga's hand lifts 2 cm; Hinata's quick dug by Noya, Suga runs in and sets Asahi; the hitch; **"TIP! SHORT!" (loud)**; Daichi digs; Hinata, 4-5.
+- Flow: 0-1 Noya digs Sho's cross ("Too honest, Kiyose!"), Suga's quick to Takinoue; 0-2 Daichi's cross dug (Noya's step and fix), Takinoue's quick off Sho's fingertips at the top of the tape (**his legs: "On fresh legs that afternoon, those fingertips would have been over the net."**); 1-2 Sho's roll shot into the short middle Noya stepped out of ("WHO taught you THAT?... ME?! I taught you that! That's MY step!"; Noya's step gets smaller); Tsukishima serves, 1-3 Takinoue; 1-4 Sho tries the roll again, Noya digs it: "NOT TWICE!"; 2-4 Sho tools Shimada's turned-in outside hand ("OW. Kids these days."; Kageyama: "That set was for the line." "His outside hand was turned in." "...Hn."); Sho serves, 3-4 Hinata's 1st quick of the night; 3-5 Takinoue tip; Suga serves at Sho on purpose, the *shu/don* pass, Suga's hand lifts 2 cm; Hinata's quick dug by Noya, Suga runs in and sets Asahi; the hitch; **"TIP! SHORT!" (loud)**; Daichi digs; Hinata, 4-5.
 - **Ukai: "How'd you know that?" Sho: "His last step slowed down. And his arm was short. And his hand opened early."** (replaces the old "He told me."). Ukai watches Asahi.
-- **The net post: Asahi picks up the ball: "...You called it." "Yes, senpai." "Um. Sorry. It was a... bad 1."** Sho bows with the ball. Suga: "Asahi. Your spot."
-- **Tanaka's shirt grab** (unresolved): "Why'd you do that?" **"Because if I go easy, he'll know."** "Know what?" "That we think he's going to break... we're all being careful with him." "He's my senpai. He stayed late for me. Every day. When I was nothing." "I know." "You don't know anything. You've been here 2 weeks." "...Then block him harder. Damn it." Daichi: "Kiyose. Next time you see it, call it." Tanaka: "Daichi-san..." (no answer). Hinata: "Are you being mean to Asahi-san?" "I don't know." "I want to see him hit 1. A real 1." "Me too." Tanaka: "ASAHI-SAN! KEEP ASKING FOR THE BALL! YOU'RE THE ACE!"
-- Daichi serves: Asahi's 2nd tip, Tsukishima calls it from the back row ("Tip."), Tanaka into the floor, 5-5. **Tsukishima: "You didn't have to yell it. The 1st 1." "...Yes."** 5-6 Takinoue. Asahi and Noya at the net (unheard); Asahi keeps his eyes up, looks at Sho in the back row. 6-6 Tanaka's cross; 6-7 Kageyama nets a serve; 7-7 Hinata's quick, Asahi jumps with it (touch, out; Hinata: "He JUMPED!"; Tsukishima: "That's our point."). Yamaguchi: "NICE RECEIVE, KIYOSE!" (pink; Ennoshita nearly smiling).
-- **Climax at 7-7, Hinata serving; Karasuno front: Tanaka (right), Tsukishima (middle), Sho (left).** Sho's legs: "2. 3, if 1 of them was small." Tanaka shows him both hands flat before the serve. Net-cord serve, Shimada's pass off the net from the back row, Uchizawa's desperate high set to the left; Asahi's full approach, the last step the fastest, hand behind his head; **Tanaka: "BLOCK!"**; Tanaka on the line, Tsukishima closes, **Sho's last step short and a beat late, up a beat after Tsukishima, on Tsukishima's left; his hands get there by reach and the early read** (ch 14 Ukai: "Your feet were late."); stuff block, the sting to the elbows; both feet; Noya's dive and save; "ASAHI-SAN! CALL FOR IT AGAIN!"; **ends on Suga's hands holding at the top, about to set somebody else.**
+- **The net post: Asahi picks up the ball: "...You called it." "Yes, senpai." "Um. Sorry. It was a... bad one."** Sho bows with the ball. Suga: "Asahi. Your spot."
+- **Tanaka's shirt grab** (unresolved): "Why'd you do that?" **"Because if I go easy, he'll know."** "Know what?" "That we think he's going to break... we're all being careful with him." "He's my senpai. He stayed late for me. Every day. When I was nothing." "I know." "You don't know anything. You've been here two weeks." "...Then block him harder. Damn it." Daichi: "Kiyose. Next time you see it, call it." Tanaka: "Daichi-san..." (no answer). Hinata: "Are you being mean to Asahi-san?" "I don't know." "I want to see him hit one. A real one." "Me too." Tanaka: "ASAHI-SAN! KEEP ASKING FOR THE BALL! YOU'RE THE ACE!"
+- Daichi serves: Asahi's 2nd tip, Tsukishima calls it from the back row ("Tip."), Tanaka into the floor, 5-5. **Tsukishima: "You didn't have to yell it. The first one." "...Yes."** 5-6 Takinoue. Asahi and Noya at the net (unheard); Asahi keeps his eyes up, looks at Sho in the back row. 6-6 Tanaka's cross; 6-7 Kageyama nets a serve; 7-7 Hinata's quick, Asahi jumps with it (touch, out; Hinata: "He JUMPED!"; Tsukishima: "That's our point."). Yamaguchi: "NICE RECEIVE, KIYOSE!" (pink; Ennoshita nearly smiling).
+- **Climax at 7-7, Hinata serving; Karasuno front: Tanaka (right), Tsukishima (middle), Sho (left).** Sho's legs: "Two. Three, if one of them was small." Tanaka shows him both hands flat before the serve. Net-cord serve, Shimada's pass off the net from the back row, Uchizawa's desperate high set to the left; Asahi's full approach, the last step the fastest, hand behind his head; **Tanaka: "BLOCK!"**; Tanaka on the line, Tsukishima closes, **Sho's last step short and a beat late, up a beat after Tsukishima, on Tsukishima's left; his hands get there by reach and the early read** (ch 14 Ukai: "Your feet were late."); stuff block, the sting to the elbows; both feet; Noya's dive and save; "ASAHI-SAN! CALL FOR IT AGAIN!"; **ends on Suga's hands holding at the top, about to set somebody else.**
 - No eye events. Body (Nov 22): legs after Ukai's afternoon; fingertips only to the tape at 0-2; burning thighs in *shu*; the late last step at the block.
 - Ace line: the tool off Shimada; the block on the ace's full swing.
 - **For ch 14 (Suga POV, must change):** the breakthrough score is 7-8 (was 5-7); Sho on the left wing (no "opposite"); Tanaka was already on the line and Sho crossed from the left; Shimada is back row (his back-attack run-up works); Asahi and Sho have spoken at the net post ("a voice Sho had heard once on a stairwell" no longer fits); "Asahi staring at his own hand" would be the 3rd use: vary it; ch 14 opens at Suga's held hands (Kageyama's "KEEP SETTING HIM", then Asahi's "SUGA! ONE MORE!" KEEP-WORDING).
+- Editorial pass (Dec 4, 2026): Ennoshita now sees "Asahi in the borrowed shirt" (ch 12 keeps "too tight across his shoulders", the one place the arc says it). Before the first serve "Nishinoya had moved up beside him" in the back row, so ch 12's "right behind Asahi" (before the lineup) and ch 13's back-row spots agree; no position changed. Numbers follow the Dec 4 rule in the prose and in the quotes above ("four o'clock", "two weeks", "hit one", "The first one.", "Two. Three, if one of them was small."); paraphrases keep their digits.
 - Next: Ch 14 "Call for the ball" (Suga POV).
+- Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): eight lines made plainer; Suga's held set now "stop at the top and hold on to the ball, the way they had on Wednesday" (pays off ch 12's "My hands held on to it.").
+- Sho's 1-2 point is named as a roll shot (Ganesh, Dec 4): a full swing slowed at the last instant, the ball rolled off his fingers over the block into the space Nishinoya left. Nishinoya: "A roll shot? You swung like you were going to kill it!"
+- Tanaka's shirt grab smoothed (Ganesh, Dec 4): "He's my senpai. When I was a first year and couldn't do anything, he stayed late every day and hit at me till I could." (ch 11's walk) "I know. You told me." "You've been here two weeks. You don't get to tell me how to treat him." "Yes, senpai." "...Fine. If we go easy on him, he'll know. So block him harder. Damn it." The older quote above keeps the first wording as history.
 
 ## Chapter 14: Call for the ball
 

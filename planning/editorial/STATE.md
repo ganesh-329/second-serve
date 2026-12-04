@@ -5,7 +5,7 @@ Last updated: Dec 4, 2026. This file is the loop's ledger. Keep it true; never l
 ```
 phase: 2                      # 1 = assessment (report-only), 2 = revision
 structure_approved: yes       # user's message "approve", Dec 4 06:18 UTC; only the user's own message can set this to yes
-chapter_approval: batch      # Ganesh, Dec 4 08:01 UTC: checker APPROVE is enough; he comments later. Fact changes still go to him first.
+chapter_approval: per-chapter # Ganesh, Dec 4 08:02 UTC: drafts may run ahead into project files; nothing goes into the arc file or gets committed until he approves.
 paused: no                    # kill switch: yes = stop immediately and say so
 assessment: v2 delivered; map approved Dec 4 (no splits, no ch 12/13 move)   # planning/editorial/PHASE1_ASSESSMENT.md
 ```
@@ -28,14 +28,14 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 10 | Guardian deity | 4,079 | light, no split | done | 1 | 4,013 (-1.6%); in arc1.md Dec 4 |
 | 11 | The ace who left | 3,949 | light, no split | done | 1 | about 3,815 (-3.4%); in arc1.md Dec 4 |
 | 12 | 40 yen | 3,807 | light, no split | done | 1 | about 3,705 (-2.7%); in arc1.md Dec 4 |
-| 13 | Neighborhood | 3,411 | light, no split | queued | 0 | |
-| 14 | Call for the ball | 3,180 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 15 | Rice cooker | 2,103 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 16 | Prime number | 1,767 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 17 | Garbage Dump | 2,307 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 18 | Not a Team Yet | 2,279 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 19 | Bracket | 1,951 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 20 | Fly | 1,018 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
+| 13 | Neighborhood | 3,411 | light, no split | done | 1 | about 3,420 (+0.3% after Ganesh's line fixes); in arc1.md Dec 4 |
+| 14 | Call for the ball | 3,180 | light (maker's assessment) | awaiting-user-ok | 1 | about 2,998 (-5.7%); revised/ch14.md + ch14_cont.md |
+| 15 | Rice cooker | 2,103 | light (maker's assessment) | awaiting-user-ok | 2 | 2,040 (-3.0%); revised/ch15.md + ch15_cont.md |
+| 16 | Prime number | 1,767 | light (maker's assessment) | awaiting-user-ok | 2 | 1,709 (-3.3%); revised/ch16.md + ch16_cont.md |
+| 17 | Garbage Dump | 2,307 | light (maker's assessment) | awaiting-user-ok | 1 | 2,281 (-1.1%); revised/ch17.md + ch17_cont.md |
+| 18 | Not a team yet | 2,279 | light (maker's assessment) | awaiting-user-ok | 2 | 2,236 (-1.9%); revised/ch18.md + ch18_cont.md |
+| 19 | Bracket | 1,951 | light (maker's assessment) | awaiting-user-ok | 2 | 1,891 (-3.1%); revised/ch19.md + ch19_cont.md |
+| 20 | Fly | 1,018 | light (maker's assessment) | awaiting-user-ok | 2 | 1,012 (-0.6%); revised/ch20.md + ch20_cont.md |
 | 21 | First Official Serve | 4,978 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
 | 22 | Iron Wall | 3,497 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
 | 23 | Ace | 3,778 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
@@ -125,3 +125,7 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: ch 12 revised (light, every scene kept; D2 now "since set 2 at Seijoh"). Checker APPROVE on attempt 1; findings 1, 2, 3, 6 applied (2 working lines restored). Waiting for Ganesh's OK.
 - Dec 4: Ganesh OK on ch 12 (08:01 UTC: "if there is anything i will tell later, NOW OK"); in arc1.md, round trip OK. Ch 13 checking.
 - Dec 4 (08:01): Ganesh switched to batch: chapters go into the arc file on checker APPROVE, a short note per chapter, he comments later. Questions that change a story fact still go to him first.
+- Dec 4 (08:02): Ganesh revised that: keep drafting and checking ahead, put each chapter's md in project files, and replace/commit/push only after his approval.
+- Dec 4: ch 13 revised (light). Checker APPROVE on attempt 1; findings 1, 3, 5 applied. In project files, waiting for Ganesh's OK (not committed).
+- Dec 4: ch 14 revised (light, Sho's POV kept: the text was never rebuilt as a Suga POV). Score 5-7 to 7-8 per ch 13's must-change bullet; set 2 scores written Karasuno first. Checker APPROVE on attempt 1; findings 1, 2, 10 applied. Ganesh to decide: keep Sho POV or order a Suga rewrite; notebook's "Up, not out.". In project files, not committed.
+- Dec 4: ch 15 revised (light). Checker REJECT on attempt 1 (maker rewrote the bet line; reverted to the original), APPROVE on attempt 2. In project files, not committed.
