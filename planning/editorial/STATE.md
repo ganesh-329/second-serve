@@ -5,7 +5,7 @@ Last updated: Dec 4, 2026. This file is the loop's ledger. Keep it true; never l
 ```
 phase: 2                      # 1 = assessment (report-only), 2 = revision
 structure_approved: yes       # user's message "approve", Dec 4 06:18 UTC; only the user's own message can set this to yes
-chapter_approval: per-chapter # per-chapter | batch (Ganesh chose per-chapter in the project thread, Dec 4 06:50 UTC; the /goal run is stopped)
+chapter_approval: batch      # Ganesh, Dec 4 08:01 UTC: checker APPROVE is enough; he comments later. Fact changes still go to him first.
 paused: no                    # kill switch: yes = stop immediately and say so
 assessment: v2 delivered; map approved Dec 4 (no splits, no ch 12/13 move)   # planning/editorial/PHASE1_ASSESSMENT.md
 ```
@@ -124,3 +124,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: Ganesh OK on ch 11 with both line fixes (07:49 UTC); in arc1.md, round trip OK. Ch 12 drafting.
 - Dec 4: ch 12 revised (light, every scene kept; D2 now "since set 2 at Seijoh"). Checker APPROVE on attempt 1; findings 1, 2, 3, 6 applied (2 working lines restored). Waiting for Ganesh's OK.
 - Dec 4: Ganesh OK on ch 12 (08:01 UTC: "if there is anything i will tell later, NOW OK"); in arc1.md, round trip OK. Ch 13 checking.
+- Dec 4 (08:01): Ganesh switched to batch: chapters go into the arc file on checker APPROVE, a short note per chapter, he comments later. Questions that change a story fact still go to him first.
