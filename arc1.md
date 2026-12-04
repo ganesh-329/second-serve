@@ -1666,7 +1666,7 @@ Sho thought about how to answer that. There were true answers, and none of them 
 
 Tsukishima looked at him as if he'd said something in poor taste. "That's worse."
 
-Behind him, Yamaguchi made a small noise. He looked at Tsukishima, then at Sho, then leaned round Tsukishima's arm and said, very fast, "Tsukki likes strawberry shortcake."
+Behind him, Yamaguchi made a small noise. Then he leaned round Tsukishima's arm and said, very fast, "Tsukki likes strawberry shortcake."
 
 "Yamaguchi."
 
@@ -1940,8 +1940,6 @@ Kageyama's jaw was set. When he spoke, it came out low and flat.
 
 "It's true," he said. "I set it, and I turned round, and there was nobody. A toss to nobody." He looked at the floor. "Then I was on the bench."
 
-Sho, in the corner, felt that 1 land somewhere under his ribs.
-
 "That's what scares me," said Kageyama.
 
 Hinata blinked at him. Then he shrugged.
@@ -1954,7 +1952,7 @@ Sho was 3 meters from Kageyama. He saw Kageyama's face before Kageyama could fix
 
 Tsukishima blocked Hinata a 3rd time at 9-9, and Hinata walked back to his spot with his fists clenched. Tanaka hit 2 off Yamaguchi's arms. At 10-10, Kageyama served an ace into the corner, and Sho, on the next 1, got his feet there 1st and his arms flat and passed it, high, nearly to Yamaguchi. Yamaguchi set Tsukishima, and Tsukishima tipped it over Hinata's head into the empty middle. 11-11.
 
-Nobody cheered the pass. Sho didn't need them to.
+Nobody cheered the pass.
 
 Yamaguchi served. Tanaka passed it, and Kageyama set Tanaka, and Tsukishima got a touch on it, and it came up off his fingers soft and high on Sho's side. Yamaguchi ran under it and sent up another nervous rainbow toward the left.
 
@@ -2004,7 +2002,7 @@ He landed and pointed at Sho with both index fingers.
 
 "Please teach me that 1 too, senpai."
 
-Tanaka opened his mouth, and closed it, and went back to his spot grinning at the floor.
+Tanaka went back to his spot grinning at the floor.
 
 ---
 
@@ -2100,7 +2098,7 @@ Yamaguchi served. Kageyama set Hinata again, faster. Hinata missed it by more. 1
 
 Kageyama stopped in the middle of it, with his mouth still open and his hands up in the air.
 
-*Faster. Higher. Why can't you keep up.* Tsukishima had said those words across this net 10 minutes ago, telling the story of the King and the junior high team that got shouted at until they stopped jumping. Kageyama had just heard himself start shouting them again. Sho saw it land on his face.
+*Faster. Higher. Why can't you keep up.* Tsukishima had said those words across this net 10 minutes ago, and Kageyama had just heard himself start shouting them again. Sho saw it land on his face.
 
 The match had more or less stopped round them. Tanaka stood between the 2 of them with his hands up, saying "Oi, oi, oi."
 
@@ -2118,13 +2116,13 @@ He came to the sideline beside Daichi and said Kageyama's name, quietly, and the
 
 Kageyama turned round.
 
-"Hinata's fast," Sugawara said. "Faster than anybody here. And he can jump higher than anybody here. That's what he's got. And you're setting the ball to a place where he isn't yet, and then telling him to get there. You're cutting off the only things he has." He said it gently, the way you'd point out a step somebody was about to miss. "I think you could put the ball where he's going to be. You're good enough to do that. I don't know anybody else who is."
+"Hinata's fast," Sugawara said. "Faster than anybody here. And he can jump higher than anybody here. That's what he's got. And you're setting the ball to a place where he isn't yet, and then telling him to get there. You're cutting off the only things he has. I think you could put the ball where he's going to be. You're good enough to do that. I don't know anybody else who is."
 
 Kageyama was looking at Sugawara. His mouth had gone tight.
 
 "I'm a little jealous, honestly," said Sugawara. He smiled. "Your hands. Your control. How fast you decide. I've had 3 years. I don't have that."
 
-Sho watched Sugawara's face while he said it. He was smiling, and it was a very good smile. Satoshi had seen that smile on a teammate in college, a 3rd-year setter, the morning the coach told him a freshman was starting ahead of him. He'd smiled exactly like that, and then he'd carried the ball cart out to the court by himself.
+Sho watched Sugawara's face while he said it. Satoshi had seen that smile on a teammate in college, a 3rd-year setter, the morning the coach told him a freshman was starting ahead of him. He'd smiled exactly like that, and then he'd carried the ball cart out to the court by himself.
 
 Kageyama stood on the court with his hands at his sides.
 
