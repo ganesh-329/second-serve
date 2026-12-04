@@ -3936,7 +3936,7 @@ Oikawa landed a meter inside the court and was already smiling.
 
 On the bench, Sugawara said something to Ennoshita, and Sho, at the net, heard the end of it: "...stronger than Kageyama's. And he puts it where he wants."
 
-Sho kept his eyes on the net and ran it back at quarter speed, the way Satoshi would have. Satoshi had seen that serve from the best servers in the V.League. He'd never seen a high school kid toss it that clean.
+Sho kept his eyes on the net and ran it back at quarter speed, the way Satoshi would have. Satoshi had seen that serve from the best servers in the V.League, Japan's top professional league. He'd never seen a high school kid toss it that clean.
 
 Oikawa got the ball back and walked to the same spot. Four steps. Three bounces. He pointed at Tsukishima again.
 
