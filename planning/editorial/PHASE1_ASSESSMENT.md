@@ -6,6 +6,8 @@ Nov 23, 2026. Report only: nothing in `arc1.md` has been changed. Phase 2 does n
 
 **How this was made, and its limit.** I read chapters 1 to 6 in full this session. I rebuilt chapters 7 to 13 myself on Nov 22, so my read of those is the least independent. For them I used measurements (`planning/editorial/tools/patterns.py`, scene counts, phrase counts across all 13 chapters), re-read the passages quoted below, and had a separate checker agent read all of 7 to 13 fresh. Every count in this document was reproduced against the files; where I could not reproduce one, it is not here.
 
+**Merged Dec 4.** A second session did an independent fresh read of ch 7 to 13 on the same day. Its findings are kept in full in the last section. Where it and this version disagree, both views are shown and the call is yours (E8).
+
 ---
 
 ## A. Overall diagnosis
@@ -159,6 +161,7 @@ Treatment key: **light** (about 3 to 5% off), **moderate** (about 6 to 10%). Exp
 - **Treatment:** light, about 3,650 (-4%).
 - **Split:** no.
 - **Flag:** "He'd done it all through Seijoh, on purpose, every ball" contradicts ch 7 (1-foot landings in the warm-up and at 4-9) and ch 8 (Ennoshita: "You didn't, in set 1.").
+- **Second read adds:** trim the dawn scene but keep the *11*, the coins and Takeda's 6th visit; keep the Yamaguchi scene, tightened. It sizes ch 12 at moderate, about 3,550.
 
 ### Ch 13: Neighborhood (3,411, 10 scenes)
 - **Purpose:** Sho against Asahi; Tanaka's unresolved argument; Noya's call.
@@ -182,14 +185,16 @@ No splits and no merges are recommended. The existing boundaries fall on real tu
 | 4 | The King | moderate | 4,814 | about 4,480 | the middle score run; roughen the two speeches |
 | 5 | Eyes closed | light | 3,345 | about 3,250 | the lecturing asides |
 | 6 | Jackets | moderate | 3,600 | about 3,350 | narration around the notebook, the jacket aside, the knee delivery, the 10x10 fold |
-| 7 | Blue castle | moderate | 4,847 | about 4,550 | warm-up business, button lines |
+| 7 | Blue castle | moderate | 4,847 | about 4,550 | warm-up business, button lines; fold the sinks report into the warm-up; vary the doubled "the way he'd say the time" |
 | 8 | Bottle cap | moderate | 4,435 | about 4,170 | Satoshi parallels, Hinata's "now you know", duplicate bus quote |
-| 9 | Grand King | light | 4,620 | about 4,450 | the thread image, the narrated spread, the closing image |
-| 10 | Guardian deity | light | 4,079 | about 3,920 | the tape aside, opener wording |
-| 11 | The ace who left | light to moderate | 3,949 | about 3,750 | the group stack, the money line, transitions |
+| 9 | Grand King | light | 4,620 | about 4,450 | the thread image, the narrated spread, the closing image; retell the 19-17 to 24-20 run so it stops copying the end of set 2 |
+| 10 | Guardian deity | light | 4,079 | about 3,920 | the tape aside, opener wording; change the reused "set you give the ace when everything else has gone wrong" (ch 13 keeps it) |
+| 11 | The ace who left | light to moderate | 3,949 | about 3,750 | the group stack, the money line, transitions; drop the last sentence after Ukai pockets the sheet |
 | 12 | 40 yen | light | 3,807 | about 3,650 | look/hands density, small connective lines |
 | 13 | Neighborhood | light | 3,411 | about 3,240 | the extra reaction beats, Sho's over-articulate reply |
 | | **Total** | | **55,895** | **about 52,800 (-5.5%)** | |
+
+The second read sized the same map at about 51,800 (-7.3%), mainly by making ch 9, 11 and 12 moderate and folding ch 11's Thursday receive. This version protects that receive scene (it plants the invisible chair) and keeps the lower estimate. See E8.
 
 That is at the low end of your 5 to 10% orientation, and I think it should stay there: a large share of this material is protected by the Continuity ledger and by the family and training scenes you asked to keep. If a chapter turns out to have more safe material than listed, the checker will say so; if not, it stays closer to where it is.
 
@@ -224,10 +229,11 @@ That is at the low end of your 5 to 10% orientation, and I think it should stay 
 5. **Style rule.** The standing ban on negative parallelisms stays, unless you say otherwise.
 6. **Stale references.** May I correct the old chapter numbers in the Continuity blocks (flag 3)? It changes Continuity text but loses no fact.
 7. **Approval mode.** Per-chapter (you say OK before a revised chapter goes into `arc1.md`) or batch.
+8. **Second-read findings.** Accept the cross-chapter repeats it found (set 3 retold so it stops copying set 2, the reused lines, the "on tape" Satoshi tic, ch 11's last sentence), and answer its continuity flags 7 and 8 below (ch 9's Continuity quotes that aren't in the prose; Daichi's position at ch 9 match point). Where it and this version differ (ch 11's Thursday receive, the size of the cut), say which way.
 
 ---
 
-## Checker notes
+## Checker notes (v1 rejected, v2 fixes)
 
 The checker's verdict on version 1 was REJECT. What it found and what I did:
 
@@ -239,3 +245,34 @@ The checker's verdict on version 1 was REJECT. What it found and what I did:
 - **Added:** the "for 9 years" formula, scene-ending buttons, the repeated tool sentence and the thread simile; a reason under every "no split"; the ch 12 to 13 join; the competence correction (Kindaichi's drift was Ennoshita's read); the stale-number, ch 12 landing and ch 9 quote flags; the "hands" caveat.
 - **Not accepted as stated:** the checker suggested ch 12's Ukai-explains-the-quick is not a "works" item; I kept it as "works, but voiced exposition", since it is in Ukai's voice and in the Continuity block.
 - **Not re-run.** The corrected version has not had a second independent checker pass. I verified the corrections myself against the files. If you want a second pass before approving, say so.
+
+## Second read of ch 7 to 13 (Dec 4, separate session)
+
+A fresh read, start to finish, with the Continuity blocks, by a session that didn't write these chapters. Short version: the draft's diagnosis holds, ch 7 to 13 are in better shape than ch 1 to 6 on dialogue, and the biggest new problem is repetition *between* chapters, which the per-chapter counts couldn't see.
+
+### What holds up better than the draft said
+
+- **The volleyball in ch 7 to 9 is the strongest in the arc.** The 7-17 rally with the jumps counted, the 9-7 read off Kindaichi's drift, the 16-15 dig, the 14-13 tool off Kindaichi's little finger: each one teaches Sho something his body then has to pay for. I checked the rotations and servers in set 3 of ch 9 and the whole pickup game in ch 13, and they hold.
+- **Ch 13's dialogue mostly works.** Tanaka's "You don't know anything. You've been here 2 weeks." and "...Then block him harder. Damn it." are rough and in voice. Sho's "That we think he's going to break" is the one line that still reads written, and the draft was right to name it. Shorten it; don't cut the argument.
+- **Ch 11's warm-up question ("Would you come back?") isn't a mouthpiece.** It's short, it's Hinata, and Sho's answer ("I'd want the next 1. Mostly so I could see what they did.") is character. Keep it.
+
+### New problems the draft missed
+
+1. **Set 3 copies the end of set 2.** Ch 8: Tanaka serves 2 deep into the corner and nets the 3rd; Tsukishima serves, "Hinata put the overpass down", then a tape ace, "and Tsukishima looked at it as if it had embarrassed him." Ch 9, 20 pages later: Tanaka serves 1 into the corner and 1 into the net; Tsukishima serves, "Hinata put the overpass down", a tape ace, and the same sentence word for word. The scores are on record (Continuity), but how the points are told can change. This is the clearest case in the arc of the prose running on a template.
+2. **Lines reused across chapters.** "the kind of set you give the ace when everything else has gone wrong" appears in ch 10 (Suga's sets) and again in ch 13 (Uchizawa's set). Ch 13's use is the payoff of Tanaka's "The bad 1" in ch 11, so keep that one and change ch 10's. "A team had 1 of those" ends ch 1 and comes back in ch 11's Satoshi aside. "said it the way he'd say the time" is used for Daichi and for Kageyama 200 lines apart in ch 7. "Opened his mouth and shut it" turns up again in ch 8 and ch 10 (Tanaka both times).
+3. **The Satoshi asides in ch 7 to 13 are mostly "on tape".** "Satoshi had watched tape of setters for 9 years" (ch 10), "Sho had watched a hitch like that on tape 1,000 times" (ch 13), "Satoshi had seen that serve on tape 1,000 times" (ch 9), "the way he'd watched hitters on tape for 9 years" (ch 8). By ch 13 it's a tic. The ones that carry weight here are the 22-22 memory (ch 10), the knee and *fine* (ch 8) and the left foot (ch 12).
+4. **The ch 12 Yamaguchi scene shouldn't go.** The draft said ch 13 carries it. It doesn't: ch 13 opens with Ukai crossing Yamaguchi off, and that only lands because ch 12 showed him hoping ("Do you think he'll put us on?" / "Don't tell Tsukki I asked."). His "NICE RECEIVE, KIYOSE!" from the bench in ch 13 pays it off. Part C now keeps it, tightened.
+5. **The ch 12 dawn scene carries more than connective tissue.** The toss count 11 (the progress thread), the coins clinking (sets up "It's on your tab") and Takeda's 6th visit are all in it. Trim it hard; don't cut it to 2 sentences.
+6. **Your shirt example is in this arc.** Asahi's borrowed shirt is "too tight across his shoulders" (ch 12) and Ennoshita sees "Asahi in the too-tight shirt" (ch 13). Here it has a reason (it's Daichi's spare, handed over without a word, and it shows how big Asahi is next to everyone), so I'd keep it once, in ch 12, and let ch 13 say "the borrowed shirt" instead.
+7. **Ch 11's last sentence is the closing image the brief warns about.** Ukai folding the sheet into his apron and staring at the same page is the real ending. "...and every window was dark" after it adds nothing.
+
+### Continuity flags (new; not fixed, yours to decide)
+
+7. **Ch 9's Continuity block quotes lines that aren't in the prose:** Sho's legs "like an old man coming down a staircase" (the prose has "It was a short walk home from school, and it had never been longer."); "Respect." after Daichi calls the spread (no such line); Ennoshita's "Not so much after" (the prose says "Less after."). The prose is probably the later version. Which wording is canon for later callbacks?
+8. **Ch 9, match point: Daichi's position.** Karasuno receives with Tsukishima at P1 and Daichi at P2 (front right). The prose has Daichi sliding over "until he was covering almost half the back of the court". A front-row player can receive, but to cover that much of the back while staying in front of Tsukishima (P1) is a stretch on the overlap rule. Worth a look before Phase 2 touches that rally. Low confidence; I haven't checked canon's positions for this rally.
+9. **Ch 7's Continuity block repeats a bullet sentence** ("You hit his set with your eyes shut. On Saturday." twice). Cosmetic.
+10. **The ch 07 draft mentioned in older notes** (`planning/revision/drafts/ch07_draft.md`) isn't on this branch or on `main`. Nothing to restore; noting it so nobody goes looking.
+
+### Effect on the chapter map
+
+Still no splits and no merges. I looked again at ch 7 to 9 (13,900 words for one practice match) as the obvious candidate for a merge, and the set breaks are where Sho's day actually turns (set 1 he learns the hands, set 2 the legs, set 3 Oikawa), so they stay 3 chapters. The changes are inside chapters: ch 9's set-3 run-in, ch 12's Yamaguchi scene kept, and the cross-chapter repeats above. Part C is updated.
