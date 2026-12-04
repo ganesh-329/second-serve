@@ -5043,7 +5043,7 @@ Hinata and Kageyama came back down five minutes later. Hinata's face had gone ve
 
 "I heard."
 
-"He just. Left."
+"He just walked away."
 
 "I heard that too."
 
@@ -5258,7 +5258,7 @@ Sho put the 40 yen back in his pocket. He'd pay it on Monday.
 - **Sakanoshita, Thursday: Sho is 40 yen short (bun 120 + milk 120, 200 yen). Ukai sweeps the coins, gives him both: "Next." Sho: "I'll bring it tomorrow."** (ch 12, "40 yen": Ukai calls it in on Monday; Sho has the coins.)
 - The walk: Tanaka on Asahi (people scared of him; the rumor he was 20 and held back twice; "He looks like he's done time. And if you yell at him, he cries."; "the softest guy in the club"; stayed late to hit at Tanaka when Tanaka was a 1st year). **Sho: "What's the set he likes?" Tanaka: "The bad one. When everything's gone wrong... he used to shout for those. Suga-san's name. From the back of the court."** (ch 14 delivers the words; arc 3's "the bad ball is the ace's ball"). Hinata: "Was he cool?" "He was SO cool."
 - Home: Mio: "It went up." "By three." "Still bad." "Yes." "To twenty?" "That's eleven more... That's ages." Knees again. "Your milk's dripping." Notebook: *Nekoma. Golden Week, last day. / Asahi-san. Best ball: the bad one. Used to shout for it.*
-- Friday lunch: Kageyama (1-3) waits for Hinata (1-1) at the top of the 1st-year stairs. Sho on the landing ("It's his floor. Three of us is a lot of first years."); 2 meat buns from the 7-Eleven by the station. Heard in pieces: Hinata on the Little Giant on TV at Nationals; "I'm not the ace."; a chair; footsteps. **"He said he's not the ace." "I heard." "He just. Left." "I heard that too." Kageyama: "He had his hands in his pockets. The whole time... Hitters don't do that." Hinata: "Then I'll be the ace." "Okay." "You're not going to say I'm too short?" "You know you're short."**
+- Friday lunch: Kageyama (1-3) waits for Hinata (1-1) at the top of the 1st-year stairs. Sho on the landing ("It's his floor. Three of us is a lot of first years."); 2 meat buns from the 7-Eleven by the station. Heard in pieces: Hinata on the Little Giant on TV at Nationals; "I'm not the ace."; a chair; footsteps. **"He said he's not the ace." "I heard." "He just walked away." "I heard that too." Kageyama: "He had his hands in his pockets. The whole time... Hitters don't do that." Hinata: "Then I'll be the ace." "Okay." "You're not going to say I'm too short?" "You know you're short."**
 - **The landing: Asahi (big, hair tied back, stubble, unopened juice) sees Sho, flinches; "Bought one too many." "...Sorry."** Bun 1 of the Asahi bun thread (arc 2 "That's 3"). Sho walks down ahead and doesn't look back.
 - Suga's story (on the stage, 1st years on the floor, Tsukishima by the wall): in direct speech; "they go wherever the ace goes"; "...It was a lot of balls, Hinata." **Kageyama: "If the ace gets blocked every time, that's the setter's fault too." Suga's thumbs stop: "...Yeah. It is."** (Ch 12's confession must go further: the relief when Kageyama came, "one more time"; it must not repeat "my fault".) Suga left with empty hands by the stage.
 - Hinata in the warm-up line: "If you got blocked every time... Would you come back?" Sho: "I'd want the next one. Mostly so I could see what they did." "Me too... I think."
