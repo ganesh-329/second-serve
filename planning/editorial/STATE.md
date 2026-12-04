@@ -20,7 +20,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 2 | The wig | 4,611 | moderate, no split | done | 1 | in arc1.md Dec 4 |
 | 3 | Dawn reps | 4,802 | light, no split | done | 2 | about 4,650 (-3%); in arc1.md Dec 4 |
 | 4 | The King | 4,814 | moderate, no split | done | 2 | about 4,745 (-1.5%); in arc1.md Dec 4 |
-| 5 | Eyes closed | 3,345 | light, no split | awaiting-user-ok | 2 | about 3,255 (-3%) |
+| 5 | Eyes closed | 3,345 | light, no split | done | 2 | about 3,255 (-3%); in arc1.md Dec 4 |
 | 6 | Jackets | 3,600 | moderate, no split | queued | 0 | |
 | 7 | Blue castle | 4,847 | moderate, no split | queued | 0 | |
 | 8 | Bottle cap | 4,435 | moderate, no split | queued | 0 | |
@@ -63,3 +63,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4: ch 4 revised (about 4,745, -1.5%; middle protected by Continuity scores). Checker REJECT on attempt 1 (2 format breaks, 1 revert, 1 extra cut); fixed. Waiting for the user's OK.
 - Dec 4: user OK on ch 4 (06:34 UTC); in arc1.md, round trip OK, handoff updated. Ch 5 drafting.
 - Dec 4: ch 5 revised (about 3,255, -3%). Checker REJECT on attempt 1 (cut the young-defenders aside whole); fixed. Waiting for the user's OK.
+- Dec 4: user OK on ch 5 (06:39 UTC); in arc1.md, round trip OK, handoff updated. User chose to hand ch 6 onward to the unattended run (planning/automation/RUN.md); the project thread stops here. Ch 6 is next for that run.

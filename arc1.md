@@ -2220,7 +2220,7 @@ Kageyama had turned round. He stared at Hinata.
 
 "Over a toss," said Tsukishima, to nobody. "That's insane."
 
-Sho kept quiet. Satoshi had watched setters and hitters on tape for 9 years, the timing, the hours it took 2 people to trust each other, and he had seen a lot of hitters trust a set. He'd never seen 1 hand his eyes to somebody. It had taken them a week.
+Sho kept quiet. Satoshi had seen a lot of hitters trust a set. He'd never seen 1 hand his eyes to somebody. It had taken them a week.
 
 Tanaka came running across his own court and slapped Hinata on the back so hard he staggered. "THAT WAS AMAZING! You little monster! Do it again!"
 
@@ -2262,7 +2262,7 @@ Hinata glared at him. Kageyama walked back to his spot, flexing his fingers, as 
 
 Sho was looking at his own hands.
 
-Nothing since. No light, no ghost. Twice Hinata had gone up and twice Sho had watched him with everything he had, and twice he'd seen a small boy jumping too high, and nothing more.
+Nothing since. No light, no ghost. Twice Hinata had gone up, and twice Sho had seen a small boy jumping too high, and nothing more.
 
 *Observation Haki,* said a voice in his head, the part of him that had grown up on One Piece. He told it to be quiet.
 
@@ -2281,8 +2281,6 @@ His body had been waiting. It had been standing there with its weight even, its 
 22-18.
 
 He looked down at his feet.
-
-He knew what that was. Satoshi had seen it on tape in young defenders: a boy who'd been lucky once and spent the rest of the match waiting to be lucky again. You could see it in their feet. They stopped reading the hitter and started waiting for a feeling.
 
 *Stop it,* he told himself. *Play the ball you can see.*
 
@@ -2346,7 +2344,7 @@ Hinata's skeleton flared up in front of Sho, the forearm burning, and the ghost 
 
 He didn't wait.
 
-Every coach Satoshi ever had had said the same thing. Be still when the hitter makes contact. Don't guess. A defender who moves early gets burned.
+Every coach Satoshi ever had had said the same thing. Don't guess. A defender who moves early gets burned.
 
 Sho moved early.
 
@@ -2460,7 +2458,7 @@ Sho bowed. His arm still hurt. His eyes still burned.
 
 "Thank you for the lesson, senpai."
 
-Tanaka's grin wobbled. He opened his mouth, shut it, then turned round very fast and walked off rubbing the back of his neck.
+Tanaka's grin wobbled. Then he turned round very fast and walked off rubbing the back of his neck.
 
 ---
 
