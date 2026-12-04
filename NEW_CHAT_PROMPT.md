@@ -49,7 +49,7 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 ## Style rules (hard)
 - No em dashes or en dashes.
 - No negative parallelisms in ANY form: no "Not X. Y.", "X, not Y", "It wasn't X. It was Y.", concession-then-pivot, or "didn't X, he Y". Say what is.
-- Numbers as digits, including "1st", "2nd", "the 1 who...", "1 by 1".
+- Numbers as digits, including "1st" and "2nd". Exception (Ganesh, Dec 4): when "one" is a pronoun or idiom, spell it out: "the one who...", "that one", "the next one", "one by one", "no one". Digits stay for counts and numbers ("1 hand", "1 in 4", "set 1", scores).
 - Contractions, short paragraphs, plain and specific words.
 - Banned words: delve, crucial, seamless, robust, vibrant, testament, highlight, leverage, showcase, enhance, and the rest of the AI-word list in my preferences.
 - Banned tics: "for a moment", "for a second", "for a while", "for a long time", "said nothing", "didn't say anything", "didn't look at", "without looking", "without turning", "very quietly", "filed", "Something in his chest", "That was all".
