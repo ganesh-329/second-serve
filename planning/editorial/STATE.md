@@ -22,7 +22,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 4 | The King | 4,814 | moderate, no split | done | 2 | about 4,745 (-1.5%); in arc1.md Dec 4 |
 | 5 | Eyes closed | 3,345 | light, no split | done | 2 | about 3,255 (-3%); in arc1.md Dec 4 |
 | 6 | Jackets | 3,600 | moderate, no split | done | 2 | 3,447 (-4.2%); in arc1.md Dec 4 |
-| 7 | Blue castle | 4,847 | moderate, no split | queued | 0 | |
+| 7 | Blue castle | 4,847 | moderate, no split | awaiting-user-ok | 2 | 4,700 (-3.0%); revised/ch07.md + ch07_cont.md |
 | 8 | Bottle cap | 4,435 | moderate, no split | queued | 0 | |
 | 9 | Grand King | 4,620 | moderate, no split | queued | 0 | |
 | 10 | Guardian deity | 4,079 | light, no split | queued | 0 | |
@@ -107,3 +107,4 @@ None logged by the pass yet. Known carried-over notes from the Nov 22 revisions 
 - Dec 4 (06:50): Ganesh stopped the /goal run and chose the project thread with per-chapter OK. `chapter_approval` back to per-chapter. E6 answered yes: ch 6 Continuity block's old chapter numbers updated via CHAPTER_MAP.md (ch 22/28 to 26/33, ch 32 to 37, knee ch 22 to 27); round trip OK. Ch 6 prose from the /goal run is in arc1.md; Ganesh to pick between it and the thread's draft.
 - Dec 4 (06:51): Ganesh chose the /goal run's ch 6 plus the Golden Week fix (prose "2 weeks" to "3 weeks", matching Continuity); applied, round trip OK. Ch 6 final. E4 answered: thin Ennoshita's "Mm." in ch 7 to 13, keep the uses Continuity blocks quote. Ch 7 drafting.
 - Dec 4 (06:52): Ganesh: pronoun "1" reads wrong ("the 1 who had to stop it" should be "the one who..."). Rule changed in NEW_CHAT_PROMPT.md. Swept ch 1 to 6 in arc1.md (66 lines, prose and matching Continuity quotes; counts, ratios and quotes of later chapters kept as digits); round trip OK. Ch 7 onward gets it in the revision.
+- Dec 4: ch 7 revised (4,700, -3.0%), "Mm." thinned to the quoted one, numbers as words. Checker REJECT on attempt 1 (paragraph merge, orphaned pronoun, 2 working lines cut); fixed; APPROVE on attempt 2. "after 6" made "after six" (loose hour). Waiting for Ganesh's OK.
