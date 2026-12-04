@@ -2859,7 +2859,7 @@ Sho looked at her. She was looking at the tag.
 
 "I'm going to keep it."
 
-"Golden Week's in 2 weeks," said Mio, and went out with her pudding.
+"Golden Week's in 3 weeks," said Mio, and went out with her pudding.
 
 ---
 
