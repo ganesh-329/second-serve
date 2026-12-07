@@ -1078,11 +1078,11 @@ Hinata shot to his feet. "Kiyose? What are you doing here?"
 
 Sho looked at the locked door. Then at the two of them, red-nosed with cold, with a ball between them they'd clearly been passing in the dark already. Hinata's knees were still scraped from last night. Kageyama had a carton of milk in his jacket pocket.
 
-"Did anyone tell you who has the key?"
+"Tanaka-senpai has the key," he said. "He asked Daichi-san for it last night, after you two had gone. Did anyone tell you?"
 
 Silence.
 
-Kageyama's face did something slow.
+Kageyama looked at the locked door, then back at Sho.
 
 "...Oh," said Hinata.
 
@@ -1100,11 +1100,11 @@ Tanaka looked into the bag. Two nikuman, still steaming a little in the cold.
 
 Tanaka's ears went pink. He shoved the key into the lock with a lot more force than it needed.
 
-"...Senpai doesn't need bribes," he said, to the lock.
+"You actually bought them," he said.
 
-"It's for the lesson."
+"You said two. Big ones."
 
-"I know what it's for."
+"I was joking." He kept his eyes on the lock. "...Mostly."
 
 He ate the first bun in three bites while he wrestled the door open. The second one he wrapped back up in its paper and put inside his jacket, against his chest, and zipped the jacket up over it, and Sho looked at the door.
 
@@ -1157,11 +1157,11 @@ Tanaka coughed into his sleeve.
 
 "Then why did you ask?"
 
-"To see the toss." Sho rubbed his wrist. He'd watched national team setters on a screen in slow motion for nine years, and they were men of thirty. This was a first year in a cold gym at five in the morning. "I've never had one like that."
+"I wanted to feel your toss." Sho rubbed his wrist. For nine years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game. And now a first year had put one exactly where he wanted it, in a cold gym at five in the morning. "That's the best set anyone's ever given me."
 
-Red came up Kageyama's neck.
+Red came up Kageyama's neck. He didn't seem to know what to do with praise.
 
-"...Don't say weird things," he said, and went to get the ball.
+"...Don't say weird stuff like that," he said, and went to get the ball.
 
 Behind him, Hinata had started laughing, a helpless, hiccupping laugh, bent over with his hands on his knees. "You're bad too! You're SO bad!"
 
@@ -1181,7 +1181,7 @@ Tanaka looked down at him from the edge of the stage. He had his hands in his ja
 
 "Now?"
 
-"You've got the key. And it's 5:15."
+"It's only 5:15. Practice doesn't start till seven."
 
 Tanaka glanced at the far court, where Hinata was diving at a ball and missing it. He got down off the stage.
 
@@ -1283,7 +1283,7 @@ A pause. A bird somewhere on the gym roof.
 
 "No?"
 
-"Sorry, Sugawara-san. Sorry. Your sets are really..." Hinata's voice went up and down. "But if I took yours now, it'd be like losing. To him. I only played one match in junior high. One. And it was against his team, and they beat us so fast, and he was just standing there on the other side being... I want to beat that. I want to beat him. If I let somebody else set me so I don't have to deal with him, then I already lost."
+"Sorry, Sugawara-san. Sorry. Your sets are really..." Hinata's voice went up and down. "But if I took yours now, it'd be like losing. To him. I only played one match in junior high. One. And it was against his team, and they beat us so fast, and he was just standing there on the other side, looking at us like we weren't even worth beating. I want to beat that. I want to beat him. If I let somebody else set me so I don't have to deal with him, then I already lost."
 
 The wind came around the corner and took some of what Sugawara said next. Sho caught the end of it.
 
@@ -1299,15 +1299,15 @@ Kageyama looked at it. "...What."
 
 "I have money."
 
-"I know you have money."
+"I know. I just wanted to buy you one."
 
-He kept holding it out. After a bit Kageyama took it, carefully, as if it might go off.
+He kept holding it out. After a bit Kageyama took it, carefully, as if nobody had ever bought him anything before.
 
-"Why do you keep saying weird things," he said to the carton.
+"...You're a weird guy," he muttered, looking at the carton instead of at Sho.
 
 Sho didn't have an answer to that, so he didn't give one. They walked back around the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him with his elbows on his knees. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
 
-Then, to the carton again: "Get up. We've got ten minutes."
+Then, still without looking at anybody: "Get up. We've got ten minutes."
 
 Hinata got up.
 
@@ -1415,7 +1415,7 @@ Hinata, on the step, was looking at Sho over Daichi's arm. He looked like somebo
 
 "Out," said Daichi to the pair, kindly. "Go and practice somewhere I can't see you."
 
-They went. The blond boy watched them go, and came up the step, and bowed to Daichi at exactly the right angle with nothing behind it.
+They went. The blond boy watched them go, and came up the step, and gave Daichi a quick, polite bow.
 
 ---
 
@@ -1491,13 +1491,13 @@ Then Tsukishima turned his head and looked at Kageyama, and smiled.
 
 "And you're the King," he said. "The King of the Court. Everybody at the tournaments knew who you were. The setter who tossed however he liked, and yelled at his team when they couldn't keep up. I'd have liked to see what that was like from the inside. It sounded awful."
 
-Kageyama moved. He had Tsukishima by the front of his shirt before Sho had his other arm in his jacket.
+Kageyama moved. Before anyone could stop him, he had Tsukishima by the front of his shirt.
 
 Sho's body went half a step forward and stopped there. He stood in the dark by the bikes and kept still.
 
-Tsukishima looked down at the hand on his shirt.
+Tsukishima looked down at the hand on his shirt. He didn't seem bothered at all.
 
-"Saturday, then," he said. "Honestly, I don't care much who wins. It's a practice match. If it matters that much to you, I don't mind losing it. I could just not try very hard. Would that help?"
+"You really want to win on Saturday, don't you," he said. "It's only a practice match. Honestly, I don't care who wins. If it matters that much to you, I could just not try very hard. Would that help?"
 
 Kageyama let go, and Hinata ran.
 
@@ -1585,10 +1585,10 @@ He lay there and counted Hinata's run-up steps until he fell asleep.
 - Canon: Hinata and Kageyama come at 5 a.m. after Tanaka's "nobody before 7" (ch 2); Tanaka has the key and lets them in; Kageyama refuses to toss to Hinata until he can receive and drills his receive instead; Sugawara catches them ("You asked Daichi for the key yesterday with the worst poker face") and keeps quiet; Sugawara offers to set for Hinata and Hinata refuses (he wants to beat Kageyama), with Kageyama overhearing; Hinata and Kageyama bow at the gym door and ask for a match against the 2nd years; Daichi makes it a 3v3 against the new 1st years with Tanaka on their side; the penalty (if they lose they're in, but Kageyama doesn't play setter while Daichi's on the team); Tsukishima and Yamaguchi arrive; the evening taunt (small, "King", tossing however he liked and yelling at his team), Kageyama grabs his shirt, Tsukishima offers not to try, and Hinata jumps and takes the ball out of Tsukishima's raised hand ("I'm going to spike over you").
 - Divergence (ours): canon sets the challenge on the 1st day; here Kageyama asks on Wednesday afternoon at the door, with Tsukishima and Yamaguchi arriving on the path. Daichi gives his 3v3 spot to Sho and watches from outside. Sho is at all 3 canon talks. Tsukishima's words are invented (canon content only). The toss nobody went for in Kageyama's last junior high match is saved for the 3v3 (ch 4, canon). Daichi doesn't catch them at dawn; Sugawara clears them out at 6:50 ("you were never here"), so ch 4's "It's good that you all got so much morning practice in this week" still lands.
 - Invented: Wednesday (2 days after ch 1). Alarm 4:30; Mom at 4:40, salmon onigiri, 3 of them; Sho reads her hands before she speaks (the salmon pot open, the umeboshi jar shut; ch 28); Sho hates umeboshi since 4, the older life ate it from the jar. "Wear the jacket. It's cold." 6 degrees. Konbini by the shrine (ch 29 notebook), the last 2 nikuman; Tanaka eats 1 and zips the 2nd inside his jacket (Soul sheet). Cherry trees still in bud. The key on its red string.
-- Kageyama tosses to Sho once, a set built to fit an outside hitter; Sho is early. "...Your timing is garbage." "Yes." "I've never had one like that." "...Don't say weird things." Hinata: "We're both bad!"
+- Kageyama tosses to Sho once, a set built to fit an outside hitter; Sho is early. "...Your timing is garbage." "Yes." "That's the best set anyone's ever given me." "...Don't say weird stuff like that." (Dec 7: was "I've never had one like that." / "Don't say weird things.") Hinata: "We're both bad!"
 - Tanaka's lesson, 5:15 to 5:40, off a chair: he can't explain it ("You just do that." "At the END." "You think about it way too much, Kiyose."); Sho's 3rd lands cross inside the far sideline ("Huh." "That was kind of it."); 50 more; "Yesterday. The one off the wall." "It was out." "I know it was out." (ch 4: "You USED my hand.")
 - Receive with Sugawara: about 1 clean pass in 3 by 6:30.
-- Vending machine: Sho buys Kageyama milk. "...What." "Milk. You were going to buy milk." "I have money." "I know you have money." "Why do you keep saying weird things." "Get up. We've got ten minutes."
+- Vending machine: Sho buys Kageyama milk. "...What." "Milk. You were going to buy milk." "I have money." "I know. I just wanted to buy you one." "...You're a weird guy." "Get up. We've got ten minutes." (Dec 7: Ganesh's notes; Tanaka's "You actually bought them." "You said two. Big ones." "I was joking... Mostly." replaces "Senpai doesn't need bribes"; Sho tells them Tanaka has the key.)
 - Sho asks Sugawara for tosses in practice (never in a match; P4/06): "You want my tosses." "Kageyama's tosses are better." "I like yours. They come down where I can find them." "Okay. After school, at the end. Ten minutes, if Daichi says." "Your timing's still garbage, though." Daichi sees 1 hit.
 - Tsukishima: "Yes." "That's what a middle does." "One eighty-eight. Why? Are you measuring the whole team?" "Yes. Sorry." "Great." "I like you." "...Please don't." "Try not to make it a whole thing."
 - Tanaka: "Oh, you little... Good. GOOD. I'll crush you, Kiyose!" "Please do your best, senpai."

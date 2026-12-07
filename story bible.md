@@ -692,7 +692,7 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 - **Never says:** that the empty court still frightens him. That Suga's way of talking to people is something he can't do yet.
 - **Shows it:** gets faster and flatter when he's rattled. Goes red and stiff when praised. Drinks milk when he doesn't know what to say.
 - **Set 2 (canon):** comes back having watched Suga, and starts asking his hitters what they want, Tsukishima included.
-- **Sho to him:** the first year who keeps saying weird things and handing him milk; a hitter whose timing he's had to fit.
+- **Sho to him:** the first year who says weird things (praises his sets to his face) and buys him milk; a hitter whose timing he's had to fit.
 
 ### Tanaka Ryunosuke (canon)
 
