@@ -32,7 +32,7 @@ Mio had looked up from her cereal. She was ten and still had her pajama top on o
 
 He hadn't had an answer to that. The entry form had come home in his bag on Friday, and it was in his blazer pocket now, folded in four, blank. Every first year got one. You were supposed to hand it in by the end of the month.
 
-He went out the back of the main building, the long way round to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini, the corner shop by the station, would still have steamed nikuman buns this late in the season.
+He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini, the corner shop by the station, would still have steamed nikuman buns this late in the season.
 
 Shouting came out of the second gym.
 
@@ -62,7 +62,7 @@ The dark-haired one tossed the ball up and stepped into it and hit it. It came o
 
 "That was a practice one!"
 
-Sho stood in the doorway and watched them do it again. Serve, receive, wall. He'd seen volleyball in PE. He'd been on a team of six boys who all stood still and let it land between them. This looked about the same, louder, and he was mostly thinking that if he went round by the bike sheds he'd still make the 4:20 light at the crossing.
+Sho stood in the doorway and watched them do it again. Serve, receive, wall. He'd seen volleyball in PE. He'd been on a team of six boys who all stood still and let it land between them. This looked about the same, louder, and he was mostly thinking that if he went around by the bike sheds he'd still make the 4:20 light at the crossing.
 
 The dark-haired one served again. Harder.
 
@@ -78,11 +78,11 @@ White.
 
 Then a gym. Bigger, with a curved roof and windows high up full of gray Osaka sky, and the floor wax smell so strong it was almost a taste. A setter's voice, a man's voice, shouting "Matsumoto!" and the ball going up over the net, high and soft, hanging at the top of its climb right where he wanted it, the way it hung when the setter had looked at you and decided you were the one. His own arm going back. His own hand.
 
-A sound in his left knee like somebody snapping a pencil, so loud the bench heard it.
+A sound came from his left knee, like somebody snapping a pencil. It was so loud that even the people on the bench heard it.
 
-Crutches in a hospital corridor. A rehab room with a mirror. The same knee, six months later, twelve, and a doctor saying *recreational level* in the voice doctors use for the end of something.
+Then crutches in a hospital corridor, and long hours in a rehab room with a mirror. Six months later the knee still wasn't right. Twelve months later it still wasn't, and a doctor told him he could only ever play at a *recreational level*, in the voice doctors use when they're telling you something is over.
 
-A narrow room with three monitors and the blinds down. A hitter's shoulder on the screen, frozen. A setter's hips. A league's worth of other people's rallies, rewound and played, rewound and played, at quarter speed, for nine years. A can of coffee gone cold on the desk. His thumb on the rewind button. The clock in the corner of the middle screen: 3:14 a.m.
+After that, a small room with three monitors and the blinds shut. A hitter's shoulder, frozen on one screen. A setter's hips on another. For nine years he'd sat in that room studying other teams' matches, a whole league of them, playing each rally, rewinding it and playing it again, often at a quarter of the normal speed. A can of coffee gone cold on the desk. His thumb on the rewind button. The clock in the corner of the middle screen: 3:14 a.m.
 
 His heart doing something it shouldn't, all at once, hard.
 
@@ -154,9 +154,9 @@ The other half of his head had already run the last ten seconds back. A hard top
 
 "Oh no. Was that our ball?"
 
-A third year had come round the side of the gym at a jog, carrying two more balls under his arm. He had soft gray hair and a beauty mark under one eye, and he took one look at Sho's face and winced.
+A third year had come around the side of the gym at a jog, carrying two more balls under his arm. He had soft gray hair and a beauty mark under one eye, and he took one look at Sho's face and winced.
 
-"It was his receive," said the orange kid, pointing at himself, and he put the polite -san on the older boy's name. "Mine. I'm sorry. Sugawara-san, I'm so sorry."
+"That was my receive," said the orange kid, pointing at himself. "Mine. I'm sorry. Sugawara-san, I'm so sorry." He'd put *-san* on the older boy's name, the polite ending you add for someone older than you.
 
 "Hinata. Okay. Breathe." The third year put the balls down and crouched in front of Sho. "Hi. Don't tip your head back. Forward. Like this." He put two fingers on the back of Sho's head and pushed it gently down. "Pinch here. The soft part. Hinata, there's tissues in my bag. Front pocket."
 
@@ -236,11 +236,11 @@ At ten to six, Kageyama walked to the net and tossed a ball straight up, high, f
 
 Hinata went after it.
 
-He ran from the three-meter line, three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe, and his hand went up past the tape, and past it, and his whole head came above the net, and at the top his hand came round and slapped the ball down into the floor on the other side with a bang that went round the roof.
+He ran from the three-meter line, three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe, and his hand went up past the tape, and past it, and his whole head came above the net, and at the top his hand came around and slapped the ball down into the floor on the other side with a bang that went around the roof.
 
 Satoshi knew what a good jump looked like. Sho sat on the step with the tissues in his nose and tried to work out where that one had come from, and the numbers wouldn't add up.
 
-Hinata landed and screamed "YES!" at the ceiling. Then he turned round, to the door, and pointed at Sho.
+Hinata landed and screamed "YES!" at the ceiling. Then he turned around, to the door, and pointed at Sho.
 
 "DID YOU SEE?"
 
@@ -296,7 +296,7 @@ He took the plugs out. His mother made a noise and took them off him with the to
 
 ---
 
-His father was at the stove in his work shirt with the sleeves rolled up, stirring the pot with a ladle. He made curry on Mondays because Monday was the day he got home first, and he made it the same way every time, out of the box, with extra potato, and it was always good. His newspaper was folded small on the corner of the table, the way he left it when he'd only read half. He looked round when Sho came in with the edamame on his face, and his eyebrows went up and stayed up.
+His father was at the stove in his work shirt with the sleeves rolled up, stirring the pot with a ladle. He made curry on Mondays because Monday was the day he got home first, and he made it the same way every time, out of the box, with extra potato, and it was always good. His newspaper was folded small on the corner of the table, the way he left it when he'd only read half. He looked around when Sho came in with the edamame on his face, and his eyebrows went up and stayed up.
 
 "Volleyball," said Sho.
 
@@ -376,7 +376,7 @@ She thought about it, hard. He could see her doing it.
 
 "I won't."
 
-Mio got down from her chair. She went to the fridge, where the calendar hung on the door, the free one from the bank with the whole year on one sheet and a photo of Matsushima across the top. She took a magnet off the corner of it, round and red, with the bank's logo in white. She found May, and found Golden Week, and put the magnet on it, right in the middle, and pressed it flat with her thumb so it wouldn't slide.
+Mio got down from her chair. She went to the fridge, where the calendar hung on the door, the free one from the bank with the whole year on one sheet and a photo of Matsushima across the top. She took a magnet off the corner of it, around and red, with the bank's logo in white. She found May, and found Golden Week, and put the magnet on it, right in the middle, and pressed it flat with her thumb so it wouldn't slide.
 
 Then she came back and sat down and picked up her spoon and went on eating.
 
@@ -406,7 +406,7 @@ She looked at him over her bowl. Then she nodded, and picked up her spoon, and a
 
 When the curry was finished and his father had got up to put the pot in the sink, Sho said, "Dad."
 
-His father turned round with the pot in both hands.
+His father turned around with the pot in both hands.
 
 "If it's all right," Sho said, "I'm going to need shoes. Volleyball ones. The kind with gum soles, for the gym floor. And knee pads." He stopped. "If it's all right. I'll use them. I'm going to use them."
 
@@ -426,11 +426,11 @@ Mio was looking at the magnet on the fridge.
 
 He couldn't sleep.
 
-He lay in bed with the light off and both lives going round in his head, the clock at 3:14 and the clock on his own desk, which said 10:31, then 10:36, then 10:40. At 10:40 he gave up and got up and went downstairs in his socks.
+He lay in bed with the light off and both lives going around in his head, the clock at 3:14 and the clock on his own desk, which said 10:31, then 10:36, then 10:40. At 10:40 he gave up and got up and went downstairs in his socks.
 
 The hall cupboard had the vacuum in it and the umbrellas and the box of things that didn't have a place. Under the box, flat and soft and gray with dust, was a ball. A volleyball, an old soft one, from a beach trip when he was seven. He remembered his father throwing it to him in the shallow water and him missing every time and crying, and his father laughing and saying it didn't matter.
 
-He found the bike pump by the back door and pumped it until it was hard and took it out to the side of the house, where the wall had no windows, only the drainpipe and the gas meter and the light from the kitchen coming round the corner.
+He found the bike pump by the back door and pumped it until it was hard and took it out to the side of the house, where the wall had no windows, only the drainpipe and the gas meter and the light from the kitchen coming around the corner.
 
 Wall passes. The most boring drill there was. You stood three meters from a wall and passed the ball against it and passed it again when it came back, and you did it 1,000 times, and every coach in Japan made every beginner in Japan do it until they hated walls.
 
@@ -549,7 +549,7 @@ The broad one held out his hand, and Sho gave him the form. Sawamura Daichi, cap
 
 "'Position,'" he read out. "'Ace.'"
 
-Hinata spun round. "ACE?"
+Hinata spun around. "ACE?"
 
 The third person by the net, a second year with a shaved head and his practice shirt sleeves rolled to the shoulder, came over and read the form across Daichi's arm. Then he looked up at Sho, and came closer, and closer, until his face was about a hand's width from Sho's and tilted to one side, with his eyebrows pulled down and his mouth pulled up.
 
@@ -569,7 +569,7 @@ The face held. Then something went out of it.
 
 "Oh." Sho bowed. "Sorry. You looked like him."
 
-The second year stared at him. His ears went red at the tops. He turned round, walked three steps away and stood facing the wall with his arms folded.
+The second year stared at him. His ears went red at the tops. He turned around, walked three steps away and stood facing the wall with his arms folded.
 
 "Technically," he said, to the wall.
 
@@ -617,7 +617,7 @@ School was strange.
 
 It was the same school as yesterday: the same third-floor classroom, 1-5, the window row, at the back, with the radiator that knocked and a view of the hill behind the gyms. The same teacher, a woman in her fifties who said "Well then" before everything. The same boy in front of him, Okada, who slept through homeroom with his head on his arms. Sho knew all of it. He'd known it for a week.
 
-But the twenty-nine-year-old in him hadn't sat in a high school classroom for eleven years, and he kept noticing things. How small the desks were. The smell of chalk. How every one of the thirty people in the room was so young that it was almost hard to look at, their faces round and soft and worried about the math quiz, and how he was one of them, and his own hands on the desk were the same.
+But the twenty-nine-year-old in him hadn't sat in a high school classroom for eleven years, and he kept noticing things. How small the desks were. The smell of chalk. How every one of the thirty people in the room was so young that it was almost hard to look at, their faces around and soft and worried about the math quiz, and how he was one of them, and his own hands on the desk were the same.
 
 In math, the teacher wrote a quadratic on the board, and Sho looked at it with both lives' worth of school behind him and had no idea. He wrote it down anyway.
 
@@ -627,7 +627,7 @@ Then he went down to the vending machines by the stairs, because he wanted a dri
 
 He was standing in front of the machine with a 100-yen coin, looking at the milk. There were three kinds of milk. He was looking at them as if one of them had insulted him.
 
-Sho waited behind him. Kageyama pushed a button. A carton of milk dropped. He took it out and turned round and saw Sho and stopped.
+Sho waited behind him. Kageyama pushed a button. A carton of milk dropped. He took it out and turned around and saw Sho and stopped.
 
 "...Kiyose," he said. He said it carefully, like a word in a test.
 
@@ -663,7 +663,7 @@ Kageyama looked at the vending machine. "It hit your face."
 
 "I know that," said Kageyama. Then he looked at Sho properly, for the first time.
 
-Sho bought a bottle of water. When he turned round Kageyama had gone, and the stairs were empty, and somewhere above him on the second floor he could hear Hinata shouting "KAGEYAMA! WAIT!" and feet running.
+Sho bought a bottle of water. When he turned around Kageyama had gone, and the stairs were empty, and somewhere above him on the second floor he could hear Hinata shouting "KAGEYAMA! WAIT!" and feet running.
 
 ---
 
@@ -703,7 +703,7 @@ Satoshi had sat through team meetings where a general manager said something unb
 
 Daichi lifted the hairpiece off his head with both hands, carefully, the way you'd lift a cake out of a tin, and turned, and held it out to the vice principal with a deep bow. The vice principal snatched it. He said several things. *Sawamura* was in most of them. Then the side door shut behind him, hard, and the gym was quiet.
 
-Daichi turned round.
+Daichi turned around.
 
 He was smiling.
 
@@ -725,7 +725,7 @@ The door slid shut. Straight away somebody hit it from outside with both fists.
 
 "WE'LL GET ALONG!" That was Hinata. "WE'LL GET ALONG, DAICHI-SAN, WE PROMISE!"
 
-Then Kageyama's voice, flat through the door: "I'll get along with him. I'll do it." A pause. "I'd still rather spike and toss and receive all by myself."
+Then Kageyama's voice, flat through the door: "Fine. I'll get along with him." A pause. "But I don't need him. I could receive, set and spike everything myself."
 
 "KAGEYAMA!"
 
@@ -767,7 +767,7 @@ Arms locked. Platform flat. The ball went up in a soft arc and came down into Su
 
 Sho stood very still with his arms out.
 
-It was a beginner's pass. A normal, boring, beginner's pass, the kind Satoshi used to do 1,000 of before breakfast. He wanted to run round the gym shouting.
+It was a beginner's pass. A normal, boring, beginner's pass, the kind Satoshi used to do 1,000 of before breakfast. He wanted to run around the gym shouting.
 
 "Next," said Daichi.
 
@@ -783,11 +783,13 @@ The floor went away.
 
 He went up. It was a tall boy's jump: long legs, long arms, and nothing loaded behind them. Satoshi's last step used to go down deep and throw him; these legs skipped that part and just left, quick and shallow, the way you'd hop a puddle.
 
-He was early. He was much too early. He was at the top with nothing to hit, swung at empty air, and came down on his left foot alone, knee folding in, in time for the ball to land on his head.
+He was early. He was much too early. He was at the top with nothing to hit, swung at empty air, and came down on his left foot alone, knee folding in, just in time for the ball to land on his head.
 
-His left hand was on his left knee before he'd straightened up. The knee was fine. He took the hand off it.
+*Bonk.*
 
-Tanaka sat down on the floor.
+Tanaka fell over laughing.
+
+Sho's left hand was on his left knee before he'd straightened up. The knee was fine. He took the hand off it.
 
 The second time he waited too long, and the ball dropped past his hand while he was still on his way up.
 
@@ -797,9 +799,9 @@ It was about a meter out.
 
 The gym had gone quiet anyway.
 
-Tanaka had stopped laughing. He was looking at the back wall, then at Sho, and his jaw had gone tight.
+Tanaka had stopped laughing. He was looking at the back wall, then at Sho, and his jaw had gone tight. Sho knew that look from a hundred locker rooms. It was the look of a hitter who wanted to hit one harder.
 
-"Again," Tanaka said to Sugawara, already walking to the line. "Me."
+"Sugawara-san," Tanaka said, already walking to the line. "Set me one."
 
 Sugawara set. Tanaka took three hard steps and went up, and his arm came through like a whip, and at the very top his wrist turned over and the ball went cross-court, sharp, inside the line, into the floor with a crack.
 
@@ -815,7 +817,7 @@ Tanaka blinked. "Huh?"
 
 "That. The cross. The thing your wrist does at the end." He bowed, properly, from the waist. "Please teach me, Tanaka-senpai."
 
-Tanaka stared at him, and round at the others, and back. His mouth moved.
+Tanaka stared at him, and around at the others, and back. His mouth moved.
 
 "...two meat buns," he said.
 
@@ -883,7 +885,7 @@ Daichi turned his head. "You? Early?"
 
 "I'm turning over a new leaf."
 
-Daichi looked at him. Tanaka looked at the ceiling. Then Daichi took the key off the hook by the door, a single brass key on a red string with a plastic tag that said 第二体育館, and dropped it into Tanaka's hand, and didn't ask why, and Tanaka didn't offer. He went and sat on the stage steps with his bag to wait for them to finish.
+Daichi looked at him. Tanaka looked at the ceiling. Then Daichi took the key off the hook by the door, a single brass key on a red string with a plastic tag that said *Gym 2*, and dropped it into Tanaka's hand, and didn't ask why, and Tanaka didn't offer. He went and sat on the stage steps with his bag to wait for them to finish.
 
 Sho saw Sugawara see it. Sugawara was at the cart with a ball in each hand, and he watched Tanaka sit down on the steps with the key in his fist, and smiled, and put the balls in the cart.
 
@@ -909,7 +911,7 @@ Sho got one good pass in six. Then one in four. He didn't talk. Sugawara didn't 
 
 The next ball didn't come right away. Sugawara was holding it.
 
-"I am," he said. He threw it. Sho passed it, late, off to the left. Sugawara went and got it and came back. "So is he," he said. He tipped his head at the door Kageyama had gone out of. "So is Kageyama."
+"I am," he said. He threw it. Sho passed it, late, off to the left. Sugawara went and got it and came back. "So is Kageyama." He tipped his head at the door Kageyama had gone out of.
 
 He threw the ball. Sho passed it, and it was good, and Sugawara caught it and threw again.
 
@@ -979,7 +981,7 @@ If somebody ever put a set exactly where that kid's hand was going to be...
 
 Hinata stopped on the far edge of the light, panting, and looked at Sho too.
 
-Sho thought about it. He thought about standing on a court with that jump coming at him from the other side of the net, and a set that perfect behind it, and what it would be like to be the one who had to stop it.
+Sho thought about it. He pictured himself on the other side of the net, with that jump coming at him and one of Kageyama's perfect sets behind it. He wondered what it would feel like to be the one who had to stop it.
 
 "I know," he said.
 
@@ -1003,7 +1005,9 @@ There were other lines under it. Sho had forgotten they were there. They went do
 
 "Mm," said his father. He put the tape measure and the pencil in the drawer, and the dictionary on the shelf, and sat down, and unfolded the newspaper.
 
-"Saturday," he said, turning a page.
+"Saturday," he said, turning a page. "For the shoes."
+
+He hadn't forgotten.
 
 Sho stood in the doorway in his socks and looked at the line, the new one at the top, a long way up from the rest.
 
@@ -1017,8 +1021,8 @@ Tomorrow, Kageyama was going to ask for his match.
 - Invented: Tuesday, the day after ch 1. Morning practice 7 to 8; 6 people (the 2nd years who live far out come only after school). Class 1-5: window row at the back (arc3 ch 36), knocking radiator, the teacher's "Well then", Okada asleep in front of him. Bento with *eat all of it*. Lunch at the vending machines with Kageyama: "You wrote ace." "You can't receive either." "No. Not yet."; Kageyama learned the jump serve in junior high 1st year, bad for a year; "The one yesterday was a normal one. Standing."; "It hit your face." "His elbows bent." "I know that."
 - The form: Daichi reads "'Position,' 'Ace.'" aloud. Tanaka: "Oi. First year. You think you can walk in here and be the ace?" "I'd like to be." "Are you the ace, senpai?" "...I'm not technically the ace." "Sorry. You looked like him." Tanaka, to the wall: "Technically." Hinata: "I'm going to be the ace. I told you." "I'd still like to." Daichi: "Any experience?" "In a past life." (said aloud; never the name).
 - 1st practice: receive drill, the 11th ball is his 1st clean pass ("Nice receive!"). Spikes: too early (ball on his head), too late, then 1 heavy hit about 1 m out off the back wall. Tanaka's cross with the late wrist snap; "Teach me." "...two meat buns." "Big ones." (paid ch 3). 25 laps, 2nd to last, legs gone below the knee (Nov 22: body behind the brain; the jump is a tall boy's jump, quick and shallow, no load; landed on the left foot alone, knee in, hand to the knee); Ennoshita on the stage steps: "It's like that every day... In case you were wondering." "Thank you, senpai." "Don't thank me." Sugawara: "Have you played before?... So where did that spike come from? The one off the back wall." "I don't know, Sugawara-san."
-- Tanaka takes the gym key (brass, red string, tag 第二体育館; ch 32: "lived on a red string") to lock up and "open early"; he waits on the stage steps and locks up after Sho and Sugawara (ch 3: he lets Hinata and Kageyama in at dawn).
-- Extra 20 (+5) minutes with Sugawara feeding (throwing, never setting him in a match; P4/06 relies on this): 1 in 6, 1 in 4, 1 in 3, last one clean. "Are you a setter?" "I am... So is he. So is Kageyama." "Your tosses are easy to pass." "That's throwing, Kiyose. Setting's harder." Sho mops twice.
+- Tanaka takes the gym key (brass, red string, tag *Gym 2*; ch 32: "lived on a red string") to lock up and "open early"; he waits on the stage steps and locks up after Sho and Sugawara (ch 3: he lets Hinata and Kageyama in at dawn).
+- Extra 20 (+5) minutes with Sugawara feeding (throwing, never setting him in a match; P4/06 relies on this): 1 in 6, 1 in 4, 1 in 3, last one clean. "Are you a setter?" "I am... So is Kageyama." "Your tosses are easy to pass." "That's throwing, Kiyose. Setting's harder." Sho mops twice.
 - Behind the gym: bare dirt, the 1 working light above the fire door (ch 3, ch 32). "Provisionally." Hinata: "You got in first. On your second day. With your face." Kageyama: "We're going to ask for a match. Tomorrow. Us against the second years. If we win, he has to let us in." Hinata: "And then we're going to WIN." "Don't stand there." Sho watches 20 minutes. Kageyama, at 7: "You're on their side. You know that." "I know."
 - Home: Mom's covered plate, *miso in the pot*. Dad measures him at the kitchen door frame (dictionary flat on his head, pencil line, tape measure): *182. Apr.* Older lines step down the frame, Sho's and Mio's (pink felt-tip, then pencil); the lowest of Sho's, *Sho 4*, at hip height (ch 50). "Saturday."
 - Ace line: the 1 heavy hit off the back wall, and Tanaka's "Again. Me."
@@ -1044,7 +1048,7 @@ He looked at her hands before she said anything. They were pink from the hot ric
 
 "...How did you know?"
 
-"You set your alarm to the loudest one. The whole street knows." She wrapped a strip of nori round the rice and set it with the others. "Salmon, then. You hate umeboshi."
+"You set your alarm to the loudest one. The whole street knows." She wrapped a strip of nori around the rice and set it with the others. "Salmon, then. You hate umeboshi."
 
 He did hate umeboshi. He had since he was four. The man in the other half of his head used to eat it out of the jar with a spoon at his desk at two in the morning. He stood in the kitchen in his socks with both of those true at once, and then the kettle clicked off, and he was a kid watching his mother make him breakfast in the dark.
 
@@ -1082,7 +1086,7 @@ Kageyama's face did something slow.
 
 "...Oh," said Hinata.
 
-At 5:04, footsteps came slapping up the path. Tanaka appeared in a tracksuit, yawning so wide his jaw cracked, with the key on its red string looped round one finger.
+At 5:04, footsteps came slapping up the path. Tanaka appeared in a tracksuit, yawning so wide his jaw cracked, with the key on its red string looped around one finger.
 
 "I knew it," he said. "I knew you idiots would come at five." Then he saw Sho. "Why are YOU here?"
 
@@ -1125,7 +1129,7 @@ Hinata went red. "I'll get better!"
 
 "Then get better first."
 
-Sho, stretching his hamstrings against the wall, was watching Kageyama's hands while he said it. Big hands, long fingers, very still round the ball. Setter's hands.
+Sho, stretching his hamstrings against the wall, was watching Kageyama's hands while he said it. Big hands, long fingers, very still around the ball. Setter's hands.
 
 "Kageyama-kun," Sho said. "Could you toss me one? Please."
 
@@ -1171,7 +1175,7 @@ He took Hinata to the far court and started hitting balls at him, hard, one afte
 
 "Tanaka-senpai."
 
-Tanaka looked down at him from the edge of the stage. He had his hands in his jacket pockets, round the second bun.
+Tanaka looked down at him from the edge of the stage. He had his hands in his jacket pockets, around the second bun.
 
 "The lesson," said Sho.
 
@@ -1229,7 +1233,7 @@ Tanaka stared at the curtain.
 
 "Don't THANK me. That was one. Do fifty."
 
-Sho did fifty, off the chair, while Tanaka stood beside him and said "no" and "no" and "closer" and, once, "THAT one," loud enough that Hinata missed a ball on the far court to look round.
+Sho did fifty, off the chair, while Tanaka stood beside him and said "no" and "no" and "closer" and, once, "THAT one," loud enough that Hinata missed a ball on the far court to look around.
 
 At the end Tanaka took the ball off him and looked up at the back wall, where yesterday Sho's one heavy hit had gone and slammed.
 
@@ -1267,7 +1271,7 @@ By 6:30, Sho's forearms had gone from pink to red to a blotchy purple, and he wa
 
 At 6:45, Sho went out to the vending machines by the bike sheds for water. Kageyama came too.
 
-They stood at the machine. Sho fed in his coins and got his water. Round the corner of the gym, voices came on the cold air: Sugawara and Hinata, sitting on the step.
+They stood at the machine. Sho fed in his coins and got his water. Around the corner of the gym, voices came on the cold air: Sugawara and Hinata, sitting on the step.
 
 Kageyama had stopped with his coin halfway to the slot, so Sho stopped too.
 
@@ -1281,7 +1285,7 @@ A pause. A bird somewhere on the gym roof.
 
 "Sorry, Sugawara-san. Sorry. Your sets are really..." Hinata's voice went up and down. "But if I took yours now, it'd be like losing. To him. I only played one match in junior high. One. And it was against his team, and they beat us so fast, and he was just standing there on the other side being... I want to beat that. I want to beat him. If I let somebody else set me so I don't have to deal with him, then I already lost."
 
-The wind came round the corner and took some of what Sugawara said next. Sho caught the end of it.
+The wind came around the corner and took some of what Sugawara said next. Sho caught the end of it.
 
 "...the person you most want to beat. Sometimes that's the same person who's going to make you strongest."
 
@@ -1301,7 +1305,7 @@ He kept holding it out. After a bit Kageyama took it, carefully, as if it might 
 
 "Why do you keep saying weird things," he said to the carton.
 
-Sho didn't have an answer to that, so he didn't give one. They walked back round the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him with his elbows on his knees. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
+Sho didn't have an answer to that, so he didn't give one. They walked back around the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him with his elbows on his knees. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
 
 Then, to the carton again: "Get up. We've got ten minutes."
 
@@ -1313,7 +1317,7 @@ At 6:50 Sugawara stood up and clapped his hands.
 
 "Yes, Suga-san."
 
-Hinata and Kageyama went, with their bags, at a run, out of the door and round the back of the gym toward the dirt.
+Hinata and Kageyama went, with their bags, at a run, out of the door and around the back of the gym toward the dirt.
 
 ---
 
@@ -1361,7 +1365,7 @@ They stood outside on the step in their gym clothes with their school bags at th
 
 "Please!" said Hinata.
 
-Behind them, on the path, two boys Sho didn't know had stopped walking. One was blond and very tall, with glasses and headphones round his neck. The other was shorter and freckled. They had their gakuran jackets over their arms and they were watching the bowing with interest.
+Behind them, on the path, two boys Sho didn't know had stopped walking. One was blond and very tall, with glasses and headphones around his neck. The other was shorter and freckled. They had their gakuran jackets over their arms and they were watching the bowing with interest.
 
 Daichi looked at the tops of the two heads.
 
@@ -1455,7 +1459,7 @@ Tsukishima's face did a small thing it hadn't decided to do. "...Please don't."
 
 After practice the first years mopped. There were three of them in the club now, officially, and three mops, so Daichi said "one each, end to end," and Yamaguchi took off.
 
-Sho hadn't known it was a race until he was four meters behind. He went after him. Yamaguchi ran a mop the way some people ran the hundred meters, head down, elbows out, and he wouldn't let Sho past on the turn, and at the far wall he slapped it with his mop and turned round with his freckled face shining.
+Sho hadn't known it was a race until he was four meters behind. He went after him. Yamaguchi ran a mop the way some people ran the hundred meters, head down, elbows out, and he wouldn't let Sho past on the turn, and at the far wall he slapped it with his mop and turned around with his freckled face shining.
 
 "Won," said Yamaguchi.
 
@@ -1469,7 +1473,7 @@ Sugawara gave Sho his ten minutes. Then Sho changed and went out, and the light 
 
 Hinata and Kageyama were on the dirt under it. Kageyama had a bag of balls and was hitting them at Hinata from six meters away, hard, one after another, and Hinata was getting in front of them, or getting a hand to them, or being hit by them, and getting up, and saying "AGAIN," and Kageyama was saying "Elbows" every time in the same flat voice.
 
-Sho stopped by the bike racks to put his jacket on, and while he had one arm in it, Tsukishima and Yamaguchi came round the other end of the gym, walking toward the gate.
+Sho stopped by the bike racks to put his jacket on, and while he had one arm in it, Tsukishima and Yamaguchi came around the other end of the gym, walking toward the gate.
 
 They stopped at the edge of the light.
 
@@ -1481,7 +1485,7 @@ Kageyama hit the next ball. It came off Hinata's arms high and wild, toward the 
 
 "You're really small, aren't you." Tsukishima said it pleasantly. "Are you really a first year? I thought you were someone's little brother."
 
-Hinata's shoulders went up round his ears.
+Hinata's shoulders went up around his ears.
 
 Then Tsukishima turned his head and looked at Kageyama, and smiled.
 
@@ -1499,7 +1503,7 @@ Kageyama let go, and Hinata ran.
 
 He went from the edge of the light, three steps on the dirt, so fast it sprayed. Tsukishima had lifted the ball up over his own head, out of reach, holding it there in one hand the way you'd hold a toy away from a dog. Hinata jumped. He went up past Tsukishima's shoulder, past his chin, past the top of his head, and at the top he reached out and took the ball out of Tsukishima's raised hand from above.
 
-He landed. He turned round and pointed up at Tsukishima, who stood more than a head above him.
+He landed. He turned around and pointed up at Tsukishima, who stood more than a head above him.
 
 "Don't you dare not try," said Hinata. "I'm going to spike over you. Over your head. On Saturday. So you'd better try."
 
@@ -1599,7 +1603,7 @@ He lay there and counted Hinata's run-up steps until he fell asleep.
 
 On Thursday Tanaka was there first.
 
-Sho came up the path at 4:56 with the konbini bag, and the big door of the second gym was already open, with the lights on inside, and Tanaka was sitting on the step in his tracksuit with the key on its red string round his finger, watching him come.
+Sho came up the path at 4:56 with the konbini bag, and the big door of the second gym was already open, with the lights on inside, and Tanaka was sitting on the step in his tracksuit with the key on its red string around his finger, watching him come.
 
 "Early," said Sho, and bowed.
 
@@ -1621,7 +1625,7 @@ Hinata got up.
 
 Kageyama tossed.
 
-The ball came off his fingers soft and high toward the left side of the net. Hinata's head went round. He ran three steps, jumped, and hit it. It was ugly, and it landed in.
+The ball came off his fingers soft and high toward the left side of the net. Hinata's head went around. He ran three steps, jumped, and hit it. It was ugly, and it landed in.
 
 The gym was quiet. Sugawara, at the cart, had stopped with a ball in each hand.
 
@@ -1631,7 +1635,7 @@ Hinata made a sound like a kettle.
 
 Sho was by the stage, holding a ball he'd forgotten about. He'd wanted to see that toss go where it belonged since Monday, since the step and the tissues. On Saturday he'd be on the other side of the net from it.
 
-Hinata spun round, still red, still panting, and pointed straight at him.
+Hinata spun around, still red, still panting, and pointed straight at him.
 
 "Kiyose! You're going to play seriously, right? Saturday? No going easy!"
 
@@ -1667,7 +1671,7 @@ Sho thought about how to answer that. There were true answers, and none of them 
 
 Tsukishima looked at him as if he'd said something in poor taste. "That's worse."
 
-Behind him, Yamaguchi made a small noise. Then he leaned round Tsukishima's arm and said, very fast, "Tsukki likes strawberry shortcake."
+Behind him, Yamaguchi made a small noise. Then he leaned around Tsukishima's arm and said, very fast, "Tsukki likes strawberry shortcake."
 
 "Yamaguchi."
 
@@ -1883,7 +1887,7 @@ It was a high, loopy, nervous ball, exactly like the thirty on Friday night. Sho
 
 He was at the top of his jump with his arm back, and the ball was still a meter above him.
 
-He came down. The ball came down after him and landed on his forearm on the way, and dribbled over the net, and Hinata dove and dug it, and Kageyama set Tanaka, and Tanaka hit it into the floor between Sho and Yamaguchi before either of them had turned round.
+He came down. The ball came down after him and landed on his forearm on the way, and dribbled over the net, and Hinata dove and dug it, and Kageyama set Tanaka, and Tanaka hit it into the floor between Sho and Yamaguchi before either of them had turned around.
 
 0-5.
 
@@ -1939,7 +1943,7 @@ Hinata looked at Kageyama.
 
 Kageyama's jaw was set. When he spoke, it came out low and flat.
 
-"It's true," he said. "I set it, and I turned round, and there was nobody. A toss to nobody." He looked at the floor. "Then I was on the bench."
+"It's true," he said. "I set it, and I turned around, and there was nobody. A toss to nobody." He looked at the floor. "Then I was on the bench."
 
 "That's what scares me," said Kageyama.
 
@@ -1985,7 +1989,7 @@ Tanaka shook his hand out and stared at it. Then he looked at Sho through the ne
 
 "I DID NOT TEACH YOU THAT."
 
-Satoshi had learned it at nineteen from a grumpy setter in Osaka, who'd said *if you can't get round the wall, hit the wall.* Sho bowed anyway.
+Satoshi had learned it at nineteen from a grumpy setter in Osaka, who'd said *if you can't get around the wall, hit the wall.* Sho bowed anyway.
 
 Yamaguchi served again and lost the rally to a Tanaka spike off his forearm. 12-12. Hinata served into the net. 13-12.
 
@@ -2053,7 +2057,7 @@ Sho looked at him.
 
 ---
 
-Tsukishima kept serving. At 15-14 Hinata hit Kageyama's set into the net. At 16-14 Kageyama set Tanaka so fast that Tanaka was still turning round when it went past him.
+Tsukishima kept serving. At 15-14 Hinata hit Kageyama's set into the net. At 16-14 Kageyama set Tanaka so fast that Tanaka was still turning around when it went past him.
 
 The accident happened at 17-14.
 
@@ -2101,7 +2105,7 @@ Kageyama stopped in the middle of it, with his mouth still open and his hands up
 
 *Faster. Higher. Why can't you keep up.* Tsukishima had said those words across this net ten minutes ago, and Kageyama had just heard himself start shouting them again. Sho saw it land on his face.
 
-The match had more or less stopped round them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
+The match had more or less stopped around them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
 
 Sho could see what was wrong. Kageyama was putting the ball where a finished hitter would be, a hitter with five years of timing, and Hinata had a week of it and twice anybody's speed. Kageyama was setting for the hitter in his head and yelling at the real one for being somebody else. Sho could have said so in two sentences.
 
@@ -2115,7 +2119,7 @@ He came to the sideline beside Daichi and said Kageyama's name, quietly, and the
 
 "Kageyama. Can I say something?"
 
-Kageyama turned round.
+Kageyama turned around.
 
 "Hinata's fast," Sugawara said. "Faster than anybody here. And he can jump higher than anybody here. That's what he's got. And you're setting the ball to a place where he isn't yet, and then telling him to get there. You're cutting off the only things he has. I think you could put the ball where he's going to be. You're good enough to do that. I don't know anybody else who is."
 
@@ -2215,7 +2219,7 @@ On the other side, Tanaka's mouth fell open. "Wait. Wait wait wait. You hit that
 
 "I can't look at the ball!" Hinata said, still staring at his hand. "If I look at it, I can't stop looking at it! He said don't look, so I didn't!"
 
-Kageyama had turned round. He stared at Hinata.
+Kageyama had turned around. He stared at Hinata.
 
 "You closed your eyes," he said.
 
@@ -2277,7 +2281,7 @@ He served again at 22-17. It went in. Tanaka passed it high, and Kageyama ran un
 
 This time it worked.
 
-Sho was in the back right, waiting for the gym to go quiet again, and it didn't. He saw only what everybody saw. A fast flat set. A small body at the top of a jump that shouldn't have been possible. Hinata's arm coming round with his eyes screwed shut. A crack.
+Sho was in the back right, waiting for the gym to go quiet again, and it didn't. He saw only what everybody saw. A fast flat set. A small body at the top of a jump that shouldn't have been possible. Hinata's arm coming around with his eyes screwed shut. A crack.
 
 And Sho was standing still.
 
@@ -2323,7 +2327,7 @@ There was a small orange blocker in front of him. Hinata jumped like a boy who w
 
 23-20.
 
-Hinata landed and spun round. "WHOA! Kiyose, that was so cool!"
+Hinata landed and spun around. "WHOA! Kiyose, that was so cool!"
 
 Sho didn't answer. He was looking at Hinata's feet, at where they'd been when he took off, and at where they were now, a whole meter to the right of it. That boy went sideways in the air.
 
@@ -2459,7 +2463,7 @@ Sho bowed. His arm still hurt. His eyes still burned.
 
 "Thank you for the lesson, senpai."
 
-Tanaka's grin wobbled. Then he turned round very fast and walked off rubbing the back of his neck.
+Tanaka's grin wobbled. Then he turned around very fast and walked off rubbing the back of his neck.
 
 ---
 
@@ -2584,7 +2588,7 @@ Sho kept his mouth shut. He could see Tanaka's shoulders open or square from the
 
 At 16-19 Kageyama set Tanaka again, and Sho, in the back left, read the shoulders square and took two steps to his left before Tanaka hit it. He was there. The ball came into his arms hard, and his platform was flat, and it went up, high, toward the net.
 
-Yamaguchi set Tsukishima, and Tsukishima tipped it short into the space Hinata had left, and it was 17-19, and Tsukishima, landing, looked back at Sho over his shoulder, a short look, and turned round again.
+Yamaguchi set Tsukishima, and Tsukishima tipped it short into the space Hinata had left, and it was 17-19, and Tsukishima, landing, looked back at Sho over his shoulder, a short look, and turned around again.
 
 Kageyama kept choosing, and almost every time he chose, Tsukishima had picked the other one.
 
@@ -2606,7 +2610,7 @@ Hinata hit it with his eyes shut, hard and cross, the same long swing from set 1
 
 21-25.
 
-He stood there with his arms half out and looked at the ball rolling away toward the stage. Then he turned round and went to the net, because that was what you did.
+He stood there with his arms half out and looked at the ball rolling away toward the stage. Then he turned around and went to the net, because that was what you did.
 
 ---
 
@@ -2890,7 +2894,7 @@ He opened the gray notebook and wrote the date at the top of the first page. Und
 
 He sat back.
 
-So it came when something outran his head. He couldn't train it directly. Fine. He'd train everything round it.
+So it came when something outran his head. He couldn't train it directly. Fine. He'd train everything around it.
 
 > **Plan.**
 >
@@ -2967,7 +2971,7 @@ Sho paid 120. The man took a bun out of the steamer with the tongs, looked at it
 
 "It's 120, kid. Every time."
 
-Outside, the club was gathered round the bench in front of the shop with their bags in a heap against the vending machine. It was Monday, a little after six, and the light was going orange on the hill. Daichi stood in front of them with a sheet of paper folded in half.
+Outside, the club was gathered around the bench in front of the shop with their bags in a heap against the vending machine. It was Monday, a little after six, and the light was going orange on the hill. Daichi stood in front of them with a sheet of paper folded in half.
 
 "Tomorrow's lineup," he said. "Kageyama sets. Hinata and Tsukishima in the middle."
 
@@ -3049,7 +3053,7 @@ The bus was a rented school minibus that smelled of old seats and pine air fresh
 
 Hinata had an onigiri in his lap. He was holding it in both hands and hadn't unwrapped it.
 
-Hinata turned round and knelt up on his seat. "Are you scared?"
+Hinata turned around and knelt up on his seat. "Are you scared?"
 
 Sho thought about it. "A bit."
 
@@ -3095,7 +3099,7 @@ On the way to the changing rooms, two Seijoh players came the other way down the
 
 "They've got the King now. Should be fun watching him order them about."
 
-The one who'd said *King* was a first year, Sho guessed, tall, with dark hair that stood straight up. Tanaka turned round. His face did its thing, the eyebrows and the jaw. Kageyama had stopped walking. Tsukishima said, in his politest voice, "Please go easy on us. We're only crows," and Yamaguchi stood behind his shoulder and tried to look as if he'd said it too.
+The one who'd said *King* was a first year, Sho guessed, tall, with dark hair that stood straight up. Tanaka turned around. His face did its thing, the eyebrows and the jaw. Kageyama had stopped walking. Tsukishima said, in his politest voice, "Please go easy on us. We're only crows," and Yamaguchi stood behind his shoulder and tried to look as if he'd said it too.
 
 "Tanaka," said Daichi.
 
@@ -3161,7 +3165,7 @@ Then Daichi came over and put a hand on Hinata's shoulder and told him that it w
 
 "We're counting on you," she said, and went on with the bottles.
 
-Hinata stopped moving altogether. His eyes had gone round and fixed. Four meters away, Tanaka had frozen too, staring at the shoulder Kiyoko had touched.
+Hinata stopped moving altogether. His eyes had gone around and fixed. Four meters away, Tanaka had frozen too, staring at the shoulder Kiyoko had touched.
 
 When they lined up at the net to bow, Sho was across from Kindaichi.
 
@@ -3201,17 +3205,17 @@ On the third, Kageyama went high to Tanaka instead. Tanaka came in shouting. Kin
 
 On the far side of the net Kindaichi landed and looked at Kageyama. He just looked, with his mouth flat.
 
-Tanaka got the next high ball too, and swung at Kindaichi's hands on purpose, hard, and the ball went off the top of them and up into the balcony railing. 1-3. He turned round and pointed at Sho with both fingers. "HARDER THAN HIM."
+Tanaka got the next high ball too, and swung at Kindaichi's hands on purpose, hard, and the ball went off the top of them and up into the balcony railing. 1-3. He turned around and pointed at Sho with both fingers. "HARDER THAN HIM."
 
-Karasuno had won the serve back, so everyone moved one spot round the court, and the rotation sent Hinata back to serve. Sho was in the middle of the back row now, between him and the net. He looked over his shoulder. Hinata had the ball in both hands and was holding it like an egg. His serve went up soft and high and only just cleared the tape, and Seijoh's libero passed it with no effort at all, and Kindaichi put a quick into the floor in front of Tsukishima.
+Karasuno had won the serve back, so everyone moved one spot around the court, and the rotation sent Hinata back to serve. Sho was in the middle of the back row now, between him and the net. He looked over his shoulder. Hinata had the ball in both hands and was holding it like an egg. His serve went up soft and high and only just cleared the tape, and Seijoh's libero passed it with no effort at all, and Kindaichi put a quick into the floor in front of Tsukishima.
 
-1-4. It had gone in. Hinata let his breath out so loudly that Sho heard it from four meters away, and Kageyama, at the net, never turned round.
+1-4. It had gone in. Hinata let his breath out so loudly that Sho heard it from four meters away, and Kageyama, at the net, never turned around.
 
 ---
 
 Kageyama set him for the first time at 4-8.
 
-He'd moved round to the front row on the left. The serve came to Daichi, and Daichi's pass was good, and Kageyama ran in from the back row and his hands went up and the ball came out to the left, to him.
+He'd moved around to the front row on the left. The serve came to Daichi, and Daichi's pass was good, and Kageyama ran in from the back row and his hands went up and the ball came out to the left, to him.
 
 He'd spent three days learning to wait. Watch the ball climb, watch it stop at the top, count one, then go. It had worked on Yamaguchi's sets, which went up like rainbows. Kageyama's set to the left came out flat and fast and never stopped anywhere, and by the time the count in Sho's head said *go*, the ball was already dropping past the place he should have met it.
 
@@ -3251,7 +3255,7 @@ Kageyama looked across the net. Kindaichi was at the net post on their side, sha
 
 "He watches me," Kageyama said. "Every time."
 
-*I set it, and I turned round, and there was nobody.* Sho had heard Kageyama say that on Saturday.
+*I set it, and I turned around, and there was nobody.* Sho had heard Kageyama say that on Saturday.
 
 "Okay," he said. "Does anybody watch me?"
 
@@ -3325,7 +3329,7 @@ Then Tanaka made a strangled noise and folded in half, and Tsukishima turned his
 
 10-25.
 
-Kageyama turned round slowly. Sho kept his own face still, and it took some doing.
+Kageyama turned around slowly. Sho kept his own face still, and it took some doing.
 
 Kageyama walked back past him to Hinata. Hinata was backing away with his hands up, saying something that was mostly vowels. Kageyama stopped in front of him. He reached up and slapped the back of his own head, hard, twice, right where the ball had hit.
 
@@ -3357,7 +3361,7 @@ Hinata opened his mouth.
 
 He stood up and stretched and went to get his water.
 
-Sho had been standing a few steps off with a towel round his neck, keeping out of it. Hinata sat on the bench, a little straighter than before, with his eyes very wide and wet at the edges. Sho went over and took the onigiri out of his jacket pocket and put it on Hinata's knee.
+Sho had been standing a few steps off with a towel around his neck, keeping out of it. Hinata sat on the bench, a little straighter than before, with his eyes very wide and wet at the edges. Sho went over and took the onigiri out of his jacket pocket and put it on Hinata's knee.
 
 Hinata looked at it. He looked up.
 
@@ -3383,7 +3387,7 @@ Sho sat with the open bottle in his hand. He'd been three meters from that block
 
 "The left side. Yours." Ennoshita's eyes stayed on the court. "And the one next to him doesn't jump much. He's saving his legs for something."
 
-Sho drank. The water was cold, and his hand round the bottle wasn't quite steady, and he didn't try to hide it.
+Sho drank. The water was cold, and his hand around the bottle wasn't quite steady, and he didn't try to hide it.
 
 "Thank you, Ennoshita-san."
 
@@ -3400,7 +3404,7 @@ Across the gym, Daichi had finished with Takeda and was walking back toward the 
 - Warm-up: Hinata in the bathroom; Seijoh's number 4 (Iwaizumi, unnamed) "doesn't hurry"; Tanaka: "You're staring." "I'm hitting harder than him today." Tanaka wears Sho's T-shirt (too long for him). On his 3rd warm-up swing he lands on the left foot alone, knee bending in; *Both feet. Knees over toes.* 10 slow arm circles each way.
 - Hinata's report, live: "His name's Kindaichi. He told me. He said it like a threat... pieces on a board." Sho: "You hit his set with your eyes shut. On Saturday." Sho: "You hit his set with your eyes shut. On Saturday. And you told him you'd jump for every one." Hinata: "I did. I did say that." (ch 4: Hinata heard the King story and answered it).
 - Sho wears a plain black practice shirt with no number (numbers come at Golden Week, ch 15/16; ch 9: his jacket has no number). Kindaichi looks him over and moves on; Kunimi glances. In the warm-up Kageyama keeps looking at Seijoh's bench, coach and doors (seed for ch 8's "not their real setter").
-- Karasuno serve order (all match): Kageyama, Tanaka, Tsukishima, Daichi, Sho, Hinata. Set 1: Seijoh serves 1st; Karasuno's starting rotation has Sho at P1 (P2 Hinata, P3 Kageyama, P4 Tanaka, P5 Tsukishima, P6 Daichi). Score flow: 0-1 Hinata cuts in front of Daichi; 0-2 Hinata late with his eyes open ("THEY'RE HUGE!"); 0-3 Kindaichi stuffs Tanaka; 1-3 Tanaka tools Kindaichi ("HARDER THAN HIM."); Hinata's 1st serve goes in soft, 1-4 (Kageyama at the net never turns round); 2-5 side-out; Kageyama ace 3-5; 3-6; 3-7; 4-7 Daichi; Tanaka serves, 4-8; Sho's 1st set (front left, Tanaka at P1), late, into Kindaichi, 4-9 ("Mine. Sorry. I was late." / "Go when it leaves my hands."); dead ball, Kageyama on Kindaichi ("He went up for everything, he never..." / "He watches me. Every time." / "Nobody knows who you are." and Sho goes back to the left), 4-10; Sho goes on the hands and tools Kindaichi's outside hand, 5-10; Tsukishima serves, 6-10, 6-11; strip serves (1 into the bleachers, 1 dropped between Sho and Daichi: "Mine, next time, all of them"); Tsukishima: "They found the hole." "I know. Hide me better." "That's the captain's job." (ch 4, Friday after practice: "You're the hole." "So hide me."); 7-14 side-out; Daichi serves, 7-15; 2 strip serves passed; twice early, swinging at air; the 7-17 rally (Daichi at P1: Daichi passes, Kageyama sets Hinata's quick, the libero digs; Sho blocks Kindaichi's quick with Hinata, jump 1; line hit dug, jump 2; blocks Seijoh's right side, jump 3, off his fingertips, Tsukishima runs it down; cross with everything, jump 4, a full hand lower than jump 1; the libero digs it "as if it had been tossed to him underhand"; number 4 hits past Kageyama alone and takes Daichi off his feet), 7-18; Iwaizumi has 6 kills; 8-20 side-out; Sho serves 9-20, nets 9-21; 9-24; 10-24 Tanaka off the block; Hinata's 2nd serve into the back of Kageyama's head (Sho in the middle back, Kageyama at P2; Kunimi turns his face away laughing; his eyes-wide beat is saved for ch 8's apology), 10-25.
+- Karasuno serve order (all match): Kageyama, Tanaka, Tsukishima, Daichi, Sho, Hinata. Set 1: Seijoh serves 1st; Karasuno's starting rotation has Sho at P1 (P2 Hinata, P3 Kageyama, P4 Tanaka, P5 Tsukishima, P6 Daichi). Score flow: 0-1 Hinata cuts in front of Daichi; 0-2 Hinata late with his eyes open ("THEY'RE HUGE!"); 0-3 Kindaichi stuffs Tanaka; 1-3 Tanaka tools Kindaichi ("HARDER THAN HIM."); Hinata's 1st serve goes in soft, 1-4 (Kageyama at the net never turns around); 2-5 side-out; Kageyama ace 3-5; 3-6; 3-7; 4-7 Daichi; Tanaka serves, 4-8; Sho's 1st set (front left, Tanaka at P1), late, into Kindaichi, 4-9 ("Mine. Sorry. I was late." / "Go when it leaves my hands."); dead ball, Kageyama on Kindaichi ("He went up for everything, he never..." / "He watches me. Every time." / "Nobody knows who you are." and Sho goes back to the left), 4-10; Sho goes on the hands and tools Kindaichi's outside hand, 5-10; Tsukishima serves, 6-10, 6-11; strip serves (1 into the bleachers, 1 dropped between Sho and Daichi: "Mine, next time, all of them"); Tsukishima: "They found the hole." "I know. Hide me better." "That's the captain's job." (ch 4, Friday after practice: "You're the hole." "So hide me."); 7-14 side-out; Daichi serves, 7-15; 2 strip serves passed; twice early, swinging at air; the 7-17 rally (Daichi at P1: Daichi passes, Kageyama sets Hinata's quick, the libero digs; Sho blocks Kindaichi's quick with Hinata, jump 1; line hit dug, jump 2; blocks Seijoh's right side, jump 3, off his fingertips, Tsukishima runs it down; cross with everything, jump 4, a full hand lower than jump 1; the libero digs it "as if it had been tossed to him underhand"; number 4 hits past Kageyama alone and takes Daichi off his feet), 7-18; Iwaizumi has 6 kills; 8-20 side-out; Sho serves 9-20, nets 9-21; 9-24; 10-24 Tanaka off the block; Hinata's 2nd serve into the back of Kageyama's head (Sho in the middle back, Kageyama at P2; Kunimi turns his face away laughing; his eyes-wide beat is saved for ch 8's apology), 10-25.
 - Break: Tanaka's talk in direct speech ("Everybody on this side of the net is on your side. So quit playing like you're out there by yourself."; ch 9 quotes it). The onigiri back on his knee ("Eat."). Daichi, at the scorer's table, hasn't said anything about set 2; at the end he looks at Ennoshita, then at Sho (ch 8 opens on his call). Ennoshita's loosened bottle cap; "You were late on the first one and early on two of them. The one off his fingers was good." The read: when a rally goes long, Kindaichi drifts a step or 2 toward Kageyama, leaving the left side (Sho's); the one next to him "doesn't jump much. He's saving his legs for something." (Kunimi; ch 29). "Use it." His hand on the bottle isn't steady and he doesn't hide it.
 - Body (Nov 22 decision, shown): thighs and calves heavy and humming by the end of set 1; jump fades over a long rally (4th jump a hand lower than the 1st); lands on 1 foot (left) in the warm-up and on the 4-9 swing; the best cross of the set dug easily (strength).
 - No eye events. Sho's read of Hinata's serve is plain (the crooked, low toss).
@@ -3410,7 +3414,7 @@ Across the gym, Daichi had finished with Takeda and was walking back toward the 
 
 ## Chapter 8: Bottle cap
 
-They changed ends. Sho carried his bottle round the net post with the cap still loose, and put it down by the Karasuno bench on the new side, and stood up, and found Daichi looking past him at the bench.
+They changed ends. Sho carried his bottle around the net post with the cap still loose, and put it down by the Karasuno bench on the new side, and stood up, and found Daichi looking past him at the bench.
 
 Ennoshita had sat down again the way he'd sat all set, with the towel on his knee. He stayed sitting and lifted his own bottle about three centimeters off his knee, toward the court, and put it down again.
 
@@ -3434,7 +3438,7 @@ Across the net, Kindaichi said something to Hinata. Sho caught his face, which w
 
 Kageyama walked over to Hinata.
 
-Sho watched Hinata brace. His shoulders came up round his ears.
+Sho watched Hinata brace. His shoulders came up around his ears.
 
 "That one was too high," Kageyama said. "My fault. I'll fix it."
 
@@ -3442,7 +3446,7 @@ Hinata's shoulders stayed up. His mouth opened.
 
 On the other side of the net, Kindaichi's face went completely blank. The pale boy beside him opened his eyes all the way and looked at Kageyama, and then at Kindaichi, and then back at Kageyama.
 
-Kindaichi was still holding the look he'd made for Hinata, and nobody was using it, and he didn't seem to know what to do with his face. Then he turned round and walked back to his spot, fast, with his head down.
+Kindaichi was still holding the look he'd made for Hinata, and nobody was using it, and he didn't seem to know what to do with his face. Then he turned around and walked back to his spot, fast, with his head down.
 
 *He went up for everything,* Kageyama had said. Sho watched the back of Kindaichi's neck go red.
 
@@ -3450,7 +3454,7 @@ The next set to Hinata was the fast one. Daichi passed it, Kageyama's hands went
 
 1-2.
 
-Hinata came down from it with both hands up and his whole face open, and looked round at all of them. At Tanaka, who was roaring. At Daichi. At Kageyama, who was looking at his own hands. At Sho, who nodded at him.
+Hinata came down from it with both hands up and his whole face open, and looked around at all of them. At Tanaka, who was roaring. At Daichi. At Kageyama, who was looking at his own hands. At Sho, who nodded at him.
 
 ---
 
@@ -3520,7 +3524,7 @@ Sho hit it high off the top of his fingertips, hard, and it went off them and ou
 
 9-7.
 
-He came down on both feet. He'd been doing it on purpose all set, *knees over toes*, and it cost him half a beat getting back, and he did it anyway. Then he turned round and lifted one hand at the Karasuno bench as he walked back to his spot.
+He came down on both feet. He'd been doing it on purpose all set, *knees over toes*, and it cost him half a beat getting back, and he did it anyway. Then he turned around and lifted one hand at the Karasuno bench as he walked back to his spot.
 
 On the bench, Ennoshita lifted his bottle three centimeters off his knee. Sugawara, beside him, said something, and Ennoshita kept his eyes on the court.
 
@@ -3568,7 +3572,7 @@ Sho stood on the left and looked across the net at the pale boy, who was standin
 
 For the next four rallies he only jumped when he could reach. When Seijoh's quick went to the middle and Hinata was already up with the hitter, Sho stayed down and turned and got ready to dig. When the ball went to Seijoh's right side, where he could actually get his hands on it, he went. He felt the difference in his thighs almost straight away. There was a little more left in them each time he did go.
 
-At 12-12, Kageyama set him on the left again. Kindaichi had gone round to the back row by then. Their other middle and the pale boy were both there. Sho went up, and it was a better jump than the last one, and he looked at the four hands in front of him and hit the ball hard off the pale boy's outside hand, the one he held out late, and it went off the hand and out past the antenna.
+At 12-12, Kageyama set him on the left again. Kindaichi had gone around to the back row by then. Their other middle and the pale boy were both there. Sho went up, and it was a better jump than the last one, and he looked at the four hands in front of him and hit the ball hard off the pale boy's outside hand, the one he held out late, and it went off the hand and out past the antenna.
 
 13-12.
 
@@ -3584,7 +3588,7 @@ Tanaka came past on the way to his spot and hit Sho on the back, hard, the way h
 
 "Next one's mine," said Tanaka, and went.
 
-At 14-13 the next one was his, a high ball on the left, and he hit it off the end blocker's hands so hard it went into the balcony, and he turned round and pointed at Sho with both fingers, and Sho bowed.
+At 14-13 the next one was his, a high ball on the left, and he hit it off the end blocker's hands so hard it went into the balcony, and he turned around and pointed at Sho with both fingers, and Sho bowed.
 
 ---
 
@@ -3632,11 +3636,11 @@ Seijoh's coach called a timeout at 18-15, after two of Kageyama's serves in a ro
 
 In the huddle, Hinata talked fast. Everybody else was drinking. Hinata had a bottle in his hand and had forgotten it.
 
-"In middle school, I didn't have a team," he said. "Not really. I had three first years and two guys we borrowed from other clubs. So I had to do everything myself. Receive, and set, and everything. And I was bad at all of it." He looked round at them, at Tanaka and Daichi and Kageyama, and even at Tsukishima, who was looking at the ceiling. "But here I don't have to. I can just jump. And trust you guys to do the rest."
+"In middle school, I didn't have a team," he said. "Not really. I had three first years and two guys we borrowed from other clubs. So I had to do everything myself. Receive, and set, and everything. And I was bad at all of it." He looked around at them, at Tanaka and Daichi and Kageyama, and even at Tsukishima, who was looking at the ceiling. "But here I don't have to. I can just jump. And trust you guys to do the rest."
 
 Daichi smiled at him. "That's a real weapon, Hinata."
 
-Sho stood at the back of the huddle with a towel round his neck, watching Kageyama. Kageyama was looking down at his own hands while Hinata talked, turning them over.
+Sho stood at the back of the huddle with a towel around his neck, watching Kageyama. Kageyama was looking down at his own hands while Hinata talked, turning them over.
 
 Sho drank. The water had gone warm.
 
@@ -3696,7 +3700,7 @@ Across the net, the pale boy landed a meter from him, on his own side, and looke
 
 One set each.
 
-Hinata ran a lap of their half of the court with his arms out. Tanaka chased him. Daichi let them. On the second time round, Hinata stopped in front of Sho, who was still on the floor, and grabbed both his hands and pulled. Sho came up about halfway and stuck there.
+Hinata ran a lap of their half of the court with his arms out. Tanaka chased him. Daichi let them. On the second time around, Hinata stopped in front of Sho, who was still on the floor, and grabbed both his hands and pulled. Sho came up about halfway and stuck there.
 
 "They jumped with YOU!" Hinata said. "The sleepy one jumped! Did you see? He went right up!"
 
@@ -3740,7 +3744,7 @@ Sho sat down beside him. It was the first time he'd sat down since the set start
 
 Ennoshita drank again, and screwed the cap back on, and looked at the court, where Hinata was still explaining something to Kageyama with both arms.
 
-"You'd only just found it," he said. "The left side. It'd be a waste." He turned the bottle round in his hands. "And I'd have had to warm up again."
+"You'd only just found it," he said. "The left side. It'd be a waste." He turned the bottle around in his hands. "And I'd have had to warm up again."
 
 Sho looked at him. Ennoshita's face was as half asleep as it always was.
 
@@ -3827,7 +3831,7 @@ Oikawa warmed up for the whole of set 3.
 
 The coach had told him to take it slow, and he took it slow. He stretched on the strip of floor behind the Seijoh bench. He jogged a lap of the free half of the gym. He bounced a ball, caught it, bounced it again, and every few minutes he looked up at the balcony and waved, and the balcony screamed.
 
-And every time Karasuno received a serve, his head came round.
+And every time Karasuno received a serve, his head came around.
 
 Sho noticed it on the fourth rally. Daichi passed, and Oikawa's eyes went to Daichi's arms. Tanaka passed, and they went to Tanaka's. Hinata ran into a serve with his elbows bent and sent it into the net, and Oikawa, bent over his own knee, smiled at the floor.
 
@@ -3899,11 +3903,11 @@ On Tsukishima's serve, Seijoh's pass came straight back over, and Hinata, next t
 
 Then Seijoh sided out on a tip that dropped behind Hinata. 24-21.
 
-Match point. Seijoh's rotation came round, and the pale boy walked to the end line to serve.
+Match point. Seijoh's rotation came around, and the pale boy walked to the end line to serve.
 
 The Seijoh coach lifted his hand.
 
-The pale boy turned round, saw who was coming on, and walked off the court with no visible feeling about it. Oikawa walked on, waving.
+The pale boy turned around, saw who was coming on, and walked off the court with no visible feeling about it. Oikawa walked on, waving.
 
 ---
 
@@ -4003,7 +4007,7 @@ Oikawa hadn't moved. He was standing where he'd come down after the dig he hadn'
 
 They lined up and bowed. "Arigatou gozaimashita!"
 
-Karasuno ran across to bow to the Seijoh bench, and ran back to bow to their own, and Sho found himself standing next to Ennoshita in the line. He stepped half a pace back, so that Ennoshita was in front of him. Ennoshita looked round at him once, and faced front again.
+Karasuno ran across to bow to the Seijoh bench, and ran back to bow to their own, and Sho found himself standing next to Ennoshita in the line. He stepped half a pace back, so that Ennoshita was in front of him. Ennoshita looked around at him once, and faced front again.
 
 Sugawara, passing behind them with the ball bag, reached out and flicked Sho in the forehead.
 
@@ -4025,7 +4029,7 @@ He picked up Tsukishima's towel off the floor, where it had fallen, and put it o
 
 "I know when the bus is."
 
-Tsukishima put his headphones round his neck and picked up his bag and went toward the door. He left his bottle on the bench, next to Sho's.
+Tsukishima put his headphones around his neck and picked up his bag and went toward the door. He left his bottle on the bench, next to Sho's.
 
 Sho picked up both of them and carried them out.
 
@@ -4067,7 +4071,7 @@ Kageyama's mouth stayed shut, and his hands were fists at his sides.
 
 Daichi stepped forward. "You're right about the receive," he said, calmly. "It's going to get a lot better. One of our members is coming back soon." He smiled his ordinary smile. "Our Guardian Deity."
 
-Hinata's head snapped round. "Our WHAT?"
+Hinata's head snapped around. "Our WHAT?"
 
 Oikawa looked at Daichi with his eyebrows up, interested, and seemed about to go.
 
@@ -4101,7 +4105,7 @@ Oikawa's smile got wider.
 
 "OIKAWA."
 
-Number 4 came down the path, took Oikawa by the back of the collar without slowing down, and turned him round.
+Number 4 came down the path, took Oikawa by the back of the collar without slowing down, and turned him around.
 
 "Iwa-chan! I was being nice!"
 
@@ -4155,7 +4159,7 @@ Ennoshita chewed, and swallowed, and looked out of the window at the dark shops 
 
 "They will."
 
-"Somebody will." Ennoshita turned the paper wrapper round in his fingers. "And you."
+"Somebody will." Ennoshita turned the paper wrapper around in his fingers. "And you."
 
 Sho waited.
 
@@ -4183,7 +4187,7 @@ Ennoshita was quiet for so long that Sho thought he hadn't heard.
 
 Sho ate his bread.
 
-Somewhere past the river, Takeda-sensei turned round in his seat at the front with his notebook open.
+Somewhere past the river, Takeda-sensei turned around in his seat at the front with his notebook open.
 
 "Kiyose-kun. Sorry. What do you call it when the ball touches the block and goes out? Whose point is that? I was trying to write it down."
 
@@ -4191,11 +4195,11 @@ Somewhere past the river, Takeda-sensei turned round in his seat at the front wi
 
 "Block-out," Takeda repeated, writing. "Block-out. Thank you."
 
-He turned back round. Sho leaned forward over the seat.
+He turned back around. Sho leaned forward over the seat.
 
 "Sensei. I can draw it for you, if you like. With the angles."
 
-Takeda turned round so fast his glasses slid. "Could you?"
+Takeda turned around so fast his glasses slid. "Could you?"
 
 Sho drew it in the back of Takeda's notebook, with the bus going over every bump in Miyagi. Ennoshita watched over his shoulder and pointed at one of the arrows and said, "That one's wrong," and it was. By the time they got back to Karasuno, there were four diagrams, and Takeda had underlined *block-out* twice, right under *coach*.
 
@@ -4325,7 +4329,7 @@ He counted. Best run, four in a row in the same patch of grass. Then six. Then h
 
 By 4:30 the best run was still six.
 
-He wrote it on the back of his hand with the pen from his pocket, *6*, and went round to the side of the house to do wall passes, very slowly, with his thighs shaking every time he bent his knees.
+He wrote it on the back of his hand with the pen from his pocket, *6*, and went around to the side of the house to do wall passes, very slowly, with his thighs shaking every time he bent his knees.
 
 ---
 
@@ -4419,7 +4423,7 @@ Nishinoya's whole face changed. It went still, and then it went red, and he put 
 
 "I heard," said Tanaka, wiping his eyes.
 
-Nishinoya spun round and put both hands on Hinata's shoulders. "I'll buy you a popsicle. Two popsicles."
+Nishinoya spun around and put both hands on Hinata's shoulders. "I'll buy you a popsicle. Two popsicles."
 
 ---
 
@@ -4435,7 +4439,7 @@ Hinata looked worried. "So is he a delinquent? Nishinoya-senpai?"
 
 "No!" Tanaka made a shape with both hands, an explosion going off. "He's just. Very. You know?"
 
-When Nishinoya came back out, he looked round the gym at each of them. Then he looked at Sugawara.
+When Nishinoya came back out, he looked around the gym at each of them. Then he looked at Sugawara.
 
 "Where's Asahi-san?"
 
@@ -4591,7 +4595,7 @@ Nishinoya grabbed the next ball out of the cart and slapped it into Sho's chest.
 
 He did it again. It went into the net. He did it again, and it went up. Out of the last ten, four went up, and by the end his legs were shaking so hard that when Daichi got down off the chair, Sho sat down on the floor where he was.
 
-His left hand went to his left knee. He felt round it, the way you'd check a pocket for keys. It was fine. It was only the thighs. He took the hand away.
+His left hand went to his left knee. He felt around it, the way you'd check a pocket for keys. It was fine. It was only the thighs. He took the hand away.
 
 Nishinoya looked at him sitting there and laughed and sat down next to him.
 
@@ -4753,7 +4757,7 @@ Nobody laughed. Tanaka opened his mouth, looked at Kageyama's face, and shut it 
 
 "So I came here," Kageyama went on, stiffly. "Because I heard Coach Ukai was coming back. The old one. He was famous. He took Karasuno to Nationals." He looked at the stick in his hand. "And then he collapsed. Before I got here. So."
 
-The road was quiet. A car went past with its headlights on, and their four shadows swung round on the pavement and swung back.
+The road was quiet. A car went past with its headlights on, and their four shadows swung around on the pavement and swung back.
 
 "...I'm glad you didn't get in," Hinata said.
 
@@ -4816,7 +4820,7 @@ Last night the ache had reached the backs of his legs. This morning it had reach
 
 The porch light was on again.
 
-Toss and catch. The ball went up, came down, went up. On the third go round he got seven in a row in the same patch of grass, and then nine, and then the tenth came down on the edge of the patch and he had to lean for it, and that was the end of that. Nine. He wrote it on the back of his hand under the ghost of yesterday's *6*.
+Toss and catch. The ball went up, came down, went up. On the third go around he got seven in a row in the same patch of grass, and then nine, and then the tenth came down on the edge of the patch and he had to lean for it, and that was the end of that. Nine. He wrote it on the back of his hand under the ghost of yesterday's *6*.
 
 ---
 
@@ -4824,7 +4828,7 @@ At practice, Nishinoya took him again for receive.
 
 Daichi climbed up on his chair on the other side of the net with the cart beside him. Sho got down into *shu* and stayed there, and counted. On the third ball his thighs started to shake, and it hurt more getting there.
 
-"You're sitting on your knees!" Nishinoya came over and walked round him, looking at him from the side like somebody looking at a badly parked bicycle. "Your weight's all in the front. Here." He slapped Sho on the back of the hips, hard. "Back! Put it back here! Like there's a chair!"
+"You're sitting on your knees!" Nishinoya came over and walked around him, looking at him from the side like somebody looking at a badly parked bicycle. "Your weight's all in the front. Here." He slapped Sho on the back of the hips, hard. "Back! Put it back here! Like there's a chair!"
 
 "There isn't a chair, senpai."
 
@@ -4864,7 +4868,7 @@ The second years went silent. Then Tanaka shot up off the floor.
 
 "Who's Nekoma?" said Hinata.
 
-Tanaka turned round to the first years and lowered his voice. A long time ago, he said, Karasuno's old coach and Nekoma's old coach had been rivals. The two schools played each other all the time, practice matches every year, crows against cats. The whole town used to come and watch. People had a name for it.
+Tanaka turned around to the first years and lowered his voice. A long time ago, he said, Karasuno's old coach and Nekoma's old coach had been rivals. The two schools played each other all the time, practice matches every year, crows against cats. The whole town used to come and watch. People had a name for it.
 
 "The Battle at the Garbage Dump," said Tanaka. "Because crows and cats both go through the garbage."
 
@@ -4886,11 +4890,11 @@ Daichi looked across the gym at the stage steps, where Nishinoya was sitting wit
 
 Nishinoya looked at the far wall.
 
-On the other side of the cart, Hinata had turned to Kageyama and was bouncing on his toes. "Kageyama! Nekoma! Cats! We'll beat them, right? And the ace'll be back by then, right?" He turned round to the whole gym. "Asahi-san?"
+On the other side of the cart, Hinata had turned to Kageyama and was bouncing on his toes. "Kageyama! Nekoma! Cats! We'll beat them, right? And the ace'll be back by then, right?" He turned around to the whole gym. "Asahi-san?"
 
 Nobody answered him. Nishinoya was still looking at the wall.
 
-Hinata looked round at all their faces, and stopped bouncing.
+Hinata looked around at all their faces, and stopped bouncing.
 
 "Okay," he said, quieter. "Then I'll go ask him."
 
@@ -4946,7 +4950,7 @@ Tanaka looked at him sideways. "Huh?"
 
 "Asahi-san. Which ball."
 
-Tanaka walked a few more steps. The bun was gone, and he folded the paper round his fingers.
+Tanaka walked a few more steps. The bun was gone, and he folded the paper around his fingers.
 
 "The bad one," he said. "When everything's gone wrong. Nobody's passed it right and Suga-san's running backward and he just throws it up as high as he can, out to the left, and everybody knows it's going to Asahi-san because there isn't anybody else. He used to shout for those. Suga-san's name. From the back of the court. You could hear him over everything."
 
@@ -4954,7 +4958,7 @@ Nobody spoke after that until the next corner.
 
 "Was he cool?" said Hinata. "When he hit those?"
 
-Tanaka laughed, a short real one, and put him in a headlock. "He was SO cool," he said, into Hinata's hair, and Hinata yelled, and Kageyama stepped round them both and kept walking, and Sho followed with the milk.
+Tanaka laughed, a short real one, and put him in a headlock. "He was SO cool," he said, into Hinata's hair, and Hinata yelled, and Kageyama stepped around them both and kept walking, and Sho followed with the milk.
 
 *The bad one. When everything's gone wrong.* Satoshi had hit that ball for years, the one you couldn't hide from, because there was nobody else to throw it to. A team had one of those. One person.
 
@@ -5000,7 +5004,7 @@ He turned off the light.
 
 Hinata went on Friday, at lunch.
 
-Kageyama was waiting at the top of the first-year stairs when Hinata came out of 1-1. Nobody had asked him to. He fell in beside Hinata with his hands in his pockets, and Hinata looked round at him and let him.
+Kageyama was waiting at the top of the first-year stairs when Hinata came out of 1-1. Nobody had asked him to. He fell in beside Hinata with his hands in his pockets, and Hinata looked around at him and let him.
 
 Sho met them on the way and went with them as far as the stairs to the third-year floor. Then he stopped on the landing and leaned on the railing.
 
@@ -5282,7 +5286,7 @@ Toss and catch. Eleven in a row, and then the twelfth went behind his head.
 
 He wrote *11* on his hand, and put 40 yen in the pocket of his track pants with his house key, and went up the hill.
 
-Tanaka was sitting on the gym step with the key on its red string round his finger, yawning, in the gray light.
+Tanaka was sitting on the gym step with the key on its red string around his finger, yawning, in the gray light.
 
 "Early," said Sho.
 
@@ -5312,7 +5316,7 @@ Then he hit one more cross, and at seven the door opened and Daichi came in with
 
 On Monday, after school, Takeda-sensei walked into the gym with Ukai behind him.
 
-Ukai was wearing a black tracksuit instead of his shop apron, and his hair was held back with the headband, and he had the unlit cigarette behind his ear. He stopped just inside the door and looked round the gym, at the net, the ball cart with its bad wheel, the banner over the stage, the old scoreboard with the numbers that had to be turned by hand, as if he were checking that it was all still where he'd left it.
+Ukai was wearing a black tracksuit instead of his shop apron, and his hair was held back with the headband, and he had the unlit cigarette behind his ear. He stopped just inside the door and looked around the gym, at the net, the ball cart with its bad wheel, the banner over the stage, the old scoreboard with the numbers that had to be turned by hand, as if he were checking that it was all still where he'd left it.
 
 "THE SHOP GUY?!" said Hinata.
 
@@ -5506,7 +5510,7 @@ He went after Ukai.
 
 "Coach."
 
-Ukai turned round with an expression that said he'd been hoping not to be followed.
+Ukai turned around with an expression that said he'd been hoping not to be followed.
 
 "What do I do?" said Sho. "Starting today."
 
@@ -5574,7 +5578,7 @@ Kageyama and Sugawara looked at each other.
 
 "I'll go," said Sugawara.
 
-He said it lightly. Ukai nodded, already looking at his phone again, and Sugawara walked round the net post to the other side.
+He said it lightly. Ukai nodded, already looking at his phone again, and Sugawara walked around the net post to the other side.
 
 Kageyama stood where he was. Then he went after him.
 
@@ -5592,7 +5596,7 @@ There was a pause.
 
 Kageyama bowed, a short, stiff bow, and walked away from the net post with his face shut, toward the far wall.
 
-Sugawara turned round.
+Sugawara turned around.
 
 Sho was the closest person to him. He had a ball in each hand. He saw Sugawara see him, and see what he'd heard, and then remember the extra sets on Wednesday.
 
@@ -5622,7 +5626,7 @@ Yamaguchi stopped stretching. "He didn't even talk to me."
 
 "He talks to the people who are bad at something, mostly. He talked to me three times."
 
-Yamaguchi went pink round the freckles and bent down and touched his toes again, harder. Sho saw him look across at Tsukishima, who was on the other side of the gym with his headphones round his neck, looking at the ceiling.
+Yamaguchi went pink around the freckles and bent down and touched his toes again, harder. Sho saw him look across at Tsukishima, who was on the other side of the gym with his headphones around his neck, looking at the ceiling.
 
 "Don't tell Tsukki I asked," said Yamaguchi.
 
@@ -5818,7 +5822,7 @@ He sat up, and pointed at Sho, and stopped with his finger in the air.
 
 "Yes, senpai."
 
-Nishinoya laughed, a huge laugh that went round the roof, and got up, and went back to his spot beside Asahi. The next time he got ready, Sho saw, his first step was a little smaller.
+Nishinoya laughed, a huge laugh that went around the roof, and got up, and went back to his spot beside Asahi. The next time he got ready, Sho saw, his first step was a little smaller.
 
 ---
 
@@ -5866,11 +5870,11 @@ Takinoue looked at the floor. Then at Shimada.
 
 On the sideline, Ukai had uncrossed his arms again.
 
-In the back row on the Neighborhood side, Asahi was watching Hinata. He watched him land, and whoop, and spin round to Kageyama with both fists up. He watched for so long that Nishinoya had to say his name twice to get him back into position.
+In the back row on the Neighborhood side, Asahi was watching Hinata. He watched him land, and whoop, and spin around to Kageyama with both fists up. He watched for so long that Nishinoya had to say his name twice to get him back into position.
 
 Sho served again, and the Neighborhood side sided out on a tip from Takinoue that dropped behind Hinata. 3-5.
 
-Sugawara went back to serve. Asahi came round to the front row on the left.
+Sugawara went back to serve. Asahi came around to the front row on the left.
 
 Sugawara served at Sho on purpose. Sho saw the decision in the toss. A float, nothing special, aimed at the seam between Sho and Daichi. A week ago it would have gone off his arm into the stage.
 
@@ -5976,7 +5980,7 @@ Hinata thought about that. Then he looked across the net at Asahi as if Asahi we
 
 "Me too."
 
-Tanaka's jaw worked. He turned round, toward the net, toward the other side, and filled his lungs.
+Tanaka's jaw worked. He turned around, toward the net, toward the other side, and filled his lungs.
 
 "ASAHI-SAN! KEEP ASKING FOR THE BALL! YOU'RE THE ACE!"
 
@@ -6002,7 +6006,7 @@ Tsukishima looked at him a beat longer than he seemed to mean to. Then he pushed
 
 Daichi served again, and the Neighborhood side sided out on a hit from Takinoue. 5-6.
 
-Between rallies, while Shimada was retying his shoe, Sho saw Asahi turn round to Nishinoya.
+Between rallies, while Shimada was retying his shoe, Sho saw Asahi turn around to Nishinoya.
 
 They were too far away to hear. Sho could see Asahi's mouth move, only a little. He could see Nishinoya listening, and Nishinoya's face going hard, the way it did before a ball he meant to get.
 
@@ -6010,7 +6014,7 @@ Nishinoya said something back. Even shorter.
 
 Then he slapped Asahi on the back, hard, and went back to his spot.
 
-Asahi turned round to face the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, and past it, at Sho in the back, and kept looking.
+Asahi turned around to face the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, and past it, at Sho in the back, and kept looking.
 
 ---
 
@@ -6026,7 +6030,7 @@ It was Asahi. He was in the front row now, and he'd been watching Hinata all nig
 
 "NICE RECEIVE, KIYOSE!" came from the bench.
 
-It was Yamaguchi. He was sitting forward with his jacket still over his knees and both hands cupped round his mouth, and when Sho looked over he went pink and put his hands down. Ennoshita, beside him, kept his eyes on the court and was very nearly smiling.
+It was Yamaguchi. He was sitting forward with his jacket still over his knees and both hands cupped around his mouth, and when Sho looked over he went pink and put his hands down. Ennoshita, beside him, kept his eyes on the court and was very nearly smiling.
 
 Hinata had come down shouting. "He jumped! Did you see? Asahi-san JUMPED! He touched it!"
 
@@ -6082,7 +6086,7 @@ Sugawara was about to set somebody else.
 
 - Revised Nov 22 (revision pass of ch 1 to 34). Old ch 11. Monday evening, from Ukai's lineup to Noya's save. No status card (cards retired Nov 22).
 - Canon: the Neighborhood Association after work (Shimada of Shimada Mart, Takinoue, Uchizawa, a 4th alumnus; "Kei-chan"); Suga sets for them; Suga's quick to Takinoue for the 1st point; Daichi: "He's a real setter."; Noya: "Suga-san! That was cool!"; the 1st freak quick stuns the alumni ("...Is that allowed?" "I don't think there's a rule against it."); Asahi watching Hinata; Asahi's hesitant attacks (tips); Tanaka shouting at Asahi to keep asking for the ball; Asahi and Noya talking at the net (unheard; canon: Asahi says he still wants to hit, Noya that he'll keep the ball alive); Hinata's net-cord serve; Shimada's bad receive; Uchizawa's desperate set; Asahi's full swing; the triple block; Noya's save and "CALL FOR IT AGAIN!"; Suga's hands pause (canon: he starts to set someone else). Canon's triple block was Kageyama, Tanaka, Tsukishima; ours is Tanaka, Tsukishima, Sho (ledger). Ages: Shimada and Takinoue 26, Uchizawa 28 (Sho guesses "around twenty-six").
-- Divergence: Ukai crosses Yamaguchi off for Sho, "Left side." Yamaguchi: "Okay." / "Do your best, Kiyose." (smooths his jacket; looks at Tsukishima 1st). Ennoshita: "So Coach put you on the left." "Yes, senpai." "Mm. Then a lot of his spikes are coming to you. Warm your hands up. He hits heavy." (fuller wording, Ganesh, Dec 4) Sho on the LEFT wing (Nov 13). Ukai's thrown-together order puts Tanaka and Sho together in the front row only once round (Hinata's serve).
+- Divergence: Ukai crosses Yamaguchi off for Sho, "Left side." Yamaguchi: "Okay." / "Do your best, Kiyose." (smooths his jacket; looks at Tsukishima 1st). Ennoshita: "So Coach put you on the left." "Yes, senpai." "Mm. Then a lot of his spikes are coming to you. Warm your hands up. He hits heavy." (fuller wording, Ganesh, Dec 4) Sho on the LEFT wing (Nov 13). Ukai's thrown-together order puts Tanaka and Sho together in the front row only once around (Hinata's serve).
 - Karasuno order (pickup): Kageyama, Hinata, Tanaka, Tsukishima, Sho, Daichi. Neighborhood order: the 4th alumnus, Uchizawa, Suga, Takinoue, Shimada, Asahi (Asahi front row only from Suga's serve on; Shimada back row at the climax; Suga back row at the climax). Neighborhood serves 1st; Karasuno receives with Tanaka at P1.
 - Flow: 0-1 Noya digs Sho's cross ("Too honest, Kiyose!"), Suga's quick to Takinoue; 0-2 Daichi's cross dug (Noya's step and fix), Takinoue's quick off Sho's fingertips at the top of the tape (**his legs: "On fresh legs that afternoon, those fingertips would have been over the net."**); 1-2 Sho's roll shot into the short middle Noya stepped out of ("WHO taught you THAT?... ME?! I taught you that! That's MY step!"; Noya's step gets smaller); Tsukishima serves, 1-3 Takinoue; 1-4 Sho tries the roll again, Noya digs it: "NOT TWICE!"; 2-4 Sho tools Shimada's turned-in outside hand ("OW. Kids these days."; Kageyama: "That set was for the line." "His outside hand was turned in." "...Hn."); Sho serves, 3-4 Hinata's 1st quick of the night; 3-5 Takinoue tip; Suga serves at Sho on purpose, the *shu/don* pass, Suga's hand lifts 2 cm; Hinata's quick dug by Noya, Suga runs in and sets Asahi; the hitch; **"TIP! SHORT!" (loud)**; Daichi digs; Hinata, 4-5.
 - **Ukai: "How'd you know that?" Sho: "His last step slowed down. And his arm was short. And his hand opened early."** (replaces the old "He told me."). Ukai watches Asahi.
