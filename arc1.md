@@ -922,6 +922,7 @@ Sugawara threw him another one. He threw for the full twenty minutes and then fi
 "There," said Sugawara. "Mop."
 
 Sho mopped the whole floor twice while Tanaka sat on the steps and complained about it, and then Tanaka locked the big door behind the three of them, and turned the key twice to be sure, and put it in his pocket with his hand over it.
+
 ---
 
 Behind the gym, under the one light that worked, he found Hinata and Kageyama.
