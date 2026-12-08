@@ -53,11 +53,12 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 ## Plain English (hard, Ganesh, Dec 4)
 Every line, dialogue or narration, must be plain English a reader understands on the first pass, with no stopping to decode it (Ganesh, Dec 4):
 1. Avoid overused metaphors, similes and figures of speech.
-2. Choose short words over long ones.
-3. Cut every word that isn't needed.
+2. Use everyday words a reader knows at once. A longer everyday word is fine when it reads more naturally (Ganesh, Dec 8).
+3. Cut padding and repetition, but keep the small words that make a sentence flow and its meaning clear (articles, linking words, who is speaking, why something happens). Never squeeze a sentence until it reads clipped, choppy or telegraphic. Readability beats word count (Ganesh, Dec 8).
 4. Use the active voice, not the passive.
 5. Use everyday English, not foreign phrases, scientific terms or jargon.
 6. Break any of these rules before writing anything barbarous or unnatural.
+If a line sounds stiff when read aloud, rewrite it with fuller, natural wording (Ganesh, Dec 8: the old "short words" and "cut every word" rules made drafts clipped and hard to read).
 Lines Ganesh flagged as hard to follow: "...I watched." (ch 9), "He just. Left." (ch 11), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 12).
 
 ## Rule changes (Ganesh, Dec 4)
