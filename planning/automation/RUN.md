@@ -54,3 +54,28 @@ The main session only orchestrates. Chapter text never enters the main context; 
 - git push fails 4 times.
 
 Never mark the run achieved by weakening a check, a Continuity bullet or the checker rubric. On stopping, list escalated chapters and open flags in one short message.
+
+## Working with Ganesh: likes, dislikes and process (Ganesh, Dec 10)
+
+Collected from his notes and corrections, Dec 4 to 10. They apply in every thread.
+
+What he likes and dislikes in the prose:
+- Direct, slightly fuller lines over clipped, oblique ones. His test: "If I don't understand, then other readers won't either." Fix the line; never defend it.
+- Every beat must keep its point after an edit: a joke keeps its punchline ("*Bonk.*" and Tanaka falling over laughing), a reaction keeps a reason the reader can see, a callback points to something on the page.
+- Nothing random: a chant, a blush, a bow or a joke needs a cause in the scene (ch 4 "baldy" chant, ch 3 Tanaka's embarrassment over buns he asked for).
+- No lines that say what isn't needed (ch 25 "behind them Mio sat down").
+- Polished "AI" description reads false to him ("at exactly the right angle"). Plain and specific beats elegant.
+- He loves Karasuno's passion and the canon characters' growth; Sho adds to it and never takes it over.
+
+Process:
+- His line notes: apply each one in house style, then write a before/after file in `/mnt/project-files/second-serve/notes/` (model: `ch3_changes.md`, `ch4_25_changes.md`) with a short "why" per change. Show him and wait for his OK, then pull, run `chapter.py check 1 50`, commit and push. Fix any knock-on line (continuity block, bible, a later "again") in the same batch and say so.
+- Revised drafts and line-note changes are committed only after his OK. "Commit and push after every chapter" means after his OK.
+- Always take the recommended option on editorial flags and story-fact questions; don't ask, list what was chosen in the chapter's note (Dec 4). A change that alters a fact later chapters rely on is still his call.
+- Never restore material he had removed: a past revision was fully reverted because he disliked it.
+- Only one thread edits a chapter at a time. Pull before every commit; if another thread owns a chapter, hand your edit to that thread instead of pushing it.
+- Before changing a line, grep later chapters for anything that depends on it (example: ch 28 relies on Mio sitting down in ch 25).
+
+How to reply to him:
+- Plain, short, direct English with correct grammar. Lead with the result. No long summaries of what you wrote.
+- Numbers as words in replies too ("one", never "1" as a word).
+- When he asks for a judgement, give advantages and disadvantages, a TLDR and your own conclusion, reached on the evidence and never just because he suggested it.
