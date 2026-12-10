@@ -5641,7 +5641,7 @@ He looked at the 2 little triangles. He couldn't think of anything to say agains
 
 "When's the next 1?" said Mio. "The next big game."
 
-"The Spring High prelims. In the autumn. In Sendai." He hesitated. "If we win those, the nationals are in Tokyo. In January. Daichi-san said it in the timeout. *Next time we're in Tokyo, it's January.*"
+"The Spring High prelims. They start at the end of this month, and the last rounds are in October, in Sendai." He hesitated. "If we win those, the nationals are in Tokyo. In January. Daichi-san said it in the timeout. *Next time we're in Tokyo, it's January.*"
 
 Mio put her spoon down.
 

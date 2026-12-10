@@ -162,6 +162,8 @@ Sho got to the gym at 6:10 on Wednesday to teach Tanaka the foot thing. Tanaka w
 
 "It's 6:10, senpai."
 
+*Senpai* was what a first year called an older student in his club, and a first year wasn't supposed to argue with one. Sho was doing it anyway.
+
 "You're LATE."
 
 Hinata and Kageyama were shouting at each other at the other end of the gym. Nobody paid them any attention. That was just the weather now.
