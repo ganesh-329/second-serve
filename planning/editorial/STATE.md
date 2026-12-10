@@ -55,11 +55,11 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 37 | Flying falls | 4,513 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 4492 to 4409 words, checker-reviewed; changelog in project files second-serve/revised/ch37_changelog.md |
 | 38 | Read (Kenma) | 5,326 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 5289 to 5143 words, checker-reviewed; changelog in project files second-serve/revised/ch38_changelog.md |
 | 39 | Tape | 4,773 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 4762 to 4688 words, checker-reviewed; changelog in project files second-serve/revised/ch39_changelog.md |
-| 40 | Ikkei | 4,270 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 41 | Saitama | 5,384 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 42 | Moonrise | 3,451 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 43 | Hand up (Ukai) | 4,120 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 44 | All of it | 3,126 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 40 | Ikkei | 4,270 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 4226 to 4149 words, checker-reviewed; changelog in project files second-serve/revised/ch40_changelog.md |
+| 41 | Saitama | 5,384 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 5379 to 5264 words, checker-reviewed; changelog in project files second-serve/revised/ch41_changelog.md |
+| 42 | Moonrise | 3,451 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 3424 to 3359 words, checker-reviewed; changelog in project files second-serve/revised/ch42_changelog.md |
+| 43 | Hand up (Ukai) | 4,120 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 4061 to 4000 words, checker-reviewed; changelog in project files second-serve/revised/ch43_changelog.md |
+| 44 | All of it | 3,126 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 3110 to 3050 words, checker-reviewed; changelog in project files second-serve/revised/ch44_changelog.md |
 | 45 | Owls and cats | 2,818 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 46 | 4 into 1 | 3,000 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 47 | The lie | 3,155 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
