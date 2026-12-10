@@ -44,7 +44,7 @@ THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file).
 ## Canon, Takeda-sensei and the long-term plan (user, Dec 10)
 
 - Canon changes only slightly (Ganesh, Dec 10). Sho affects the matches near him, "but not that much". Canon reads, fixes and turning points stay with their owners: in the Inter-High Seijoh match Hinata shouts the quick calls, Oikawa decodes them himself and calls the early timeout on purpose to rattle Kageyama, and Suga's hand signals are the fix. Sho never solves a canon problem for someone else. Karasuno can also grow in good ways that don't come from Sho.
-- Sho's narration calls the advisor "Takeda-sensei", never bare "Takeda" (Ganesh, Dec 10). Dialogue keeps "Takeda-sensei" or "Sensei".
+- All narration calls the advisor "Takeda-sensei", never bare "Takeda", in Sho's chapters and in every POV chapter, Ukai's included, because even Ukai calls him Sensei (Ganesh, Dec 10). Dialogue keeps "Takeda-sensei" or "Sensei".
 - Long-term results (Ganesh, Dec 10) live in `planning/future/LONG_TERM_DIRECTION.md`: in Sho's 1st year Karasuno reach the Spring High final and lose it; his 2nd and 3rd years are planned there. Nothing a chapter says may contradict it. Don't build lore or chapters from it until Ganesh starts that work.
 - The heart of the story (Ganesh, Dec 10): read the bible's first section, "The heart of the story", before planning any chapter. Haikyuu has no villains, only passionate athletes pushing each other to grow; Sho's presence should push the others to grow and burn with more passion; and the story is about youth and passion, starting again from the bottom after losing everything, and going on with no regrets, even without reaching the top.
 

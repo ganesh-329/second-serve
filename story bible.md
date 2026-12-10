@@ -129,7 +129,7 @@ STYLE
 - No em or en dashes. No negative parallelisms in any form. No purple
   prose. Plain English, Japanese customs explained at first use,
   numbers as words (full rules: NEW_CHAT_PROMPT.md).
-- Sho's narration calls the advisor "Takeda-sensei", never bare
+- All narration (every POV, Ukai's included) calls the advisor "Takeda-sensei", never bare
   "Takeda" (Dec 10).
 - Dialogue sounds like real teenagers and canon voices: mostly plain lines, humor from situations, sincere moments allowed to land.
 - Follow the writing guide in the KB: every side character wants
@@ -1131,7 +1131,7 @@ Conversations are still the user's top priority. This replaces the Oct 29 playbo
 ### Narration
  
 - Plain. "He said." Simple actions. One simile in a while, not one per gesture.
-- Sho's narration calls the advisor "Takeda-sensei", never bare "Takeda" (Ganesh, Dec 10). Dialogue already uses "Takeda-sensei" or "Sensei".
+- All narration calls the advisor "Takeda-sensei", never bare "Takeda", in Sho's chapters and in every POV chapter, Ukai's included, because even Ukai calls him Sensei (Ganesh, Dec 10). Dialogue already uses "Takeda-sensei" or "Sensei".
 - Still avoid the user's listed tics: "didn't look at", "without turning his head", "For a moment", "Something in his chest", "That was all", "filed that", stoic 1-line paragraphs after every exchange, the narrator explaining subtext. Don't replace them with ornate substitutes.
 - AI patterns (Ganesh, Dec 10): the turn, a negative half answered by a positive half or the reverse, with any hinge word or none ("...a first year wasn't supposed to argue with one. Sho was doing it anyway."; "had no idea how to solve it. He copied it down like everybody else."), and the rest of the list in `planning/editorial/AI_PATTERNS.md`. Judge the slot, not the word; keep lines that carry meaning or voice and rewrite their shape naturally.
 - No em dashes, no negative parallelisms ("Not X. Y.", "It wasn't X, it was Y"), numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired), no banned AI words.

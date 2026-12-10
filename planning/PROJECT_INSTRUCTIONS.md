@@ -48,7 +48,7 @@ MY DECISIONS
 - Write "around", never "round", for direction or position (Dec 7).
 - A shortened paragraph keeps its intent, and never leave the reader guessing: if a line depends on something the reader hasn't been told, say it on the page (Dec 7).
 - Canon changes only slightly (Dec 10): Sho affects the matches near him "but not that much". Canon reads, fixes and turning points stay with their owners.
-- Sho's narration says "Takeda-sensei", never bare "Takeda" (Dec 10).
+- All narration says "Takeda-sensei", never bare "Takeda", in every POV, Ukai's included (Dec 10).
 - Basic terms like senpai, kohai, -san and -sensei need no explanation (Dec 10).
 - Long-term results live in planning/future/LONG_TERM_DIRECTION.md (in Sho's first year Karasuno reach the Spring High final and lose it). Nothing a chapter says may contradict it.
 - The heart of the story (Dec 10): no villains, only passionate athletes pushing each other to grow. Sho's presence pushes the others to burn with more passion. It's about youth, starting again from the bottom after losing everything, and going on with no regrets.

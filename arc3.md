@@ -3112,7 +3112,7 @@ Takeda-sensei wrote it on the clipboard.
 
 ## Chapter 43: Hand up (Ukai)
 
-Ukai Keishin couldn't sleep on a futon. He never had. At home he slept on a proper bed above the shop, with the delivery trucks going past at four and the fridge compressor downstairs going on and off all night, and that was fine. On a classroom floor in Saitama, with thirteen teenagers snoring and Takeda talking in his sleep about lesson plans, he lay awake from three and gave up at 5:30.
+Ukai Keishin couldn't sleep on a futon. He never had. At home he slept on a proper bed above the shop, with the delivery trucks going past at four and the fridge compressor downstairs going on and off all night, and that was fine. On a classroom floor in Saitama, with thirteen teenagers snoring and Takeda-sensei talking in his sleep about lesson plans, he lay awake from three and gave up at 5:30.
 
 By six he was standing at the vending machines outside Shinzen's main gym with a can of black coffee and an unlit cigarette, which he held between two fingers to give his hand something to do.
 
@@ -3122,7 +3122,7 @@ Kiyose.
 
 Ukai watched him pass six in a row onto a strip of tape by the net. Then a seventh. On the eighth the ball came off his arms half a step wide, and the little libero said something short, and Kiyose nodded and went back to his spot and started again from one without any face about it at all.
 
-He'd been doing that every morning. Nobody had told him to. Ukai had found out on the second day from Takeda, who'd found out from Nekomata, who'd mentioned it the way you'd mention that somebody's dog had been sleeping in your garden: *Your tall one turned up at six and begged Yaku to bully him.*
+He'd been doing that every morning. Nobody had told him to. Ukai had found out on the second day from Takeda-sensei, who'd found out from Nekomata, who'd mentioned it the way you'd mention that somebody's dog had been sleeping in your garden: *Your tall one turned up at six and begged Yaku to bully him.*
 
 Ukai drank his coffee.
 
@@ -3182,15 +3182,15 @@ Ukai had never even asked what position he'd played in middle school. He suspect
 
 Asahi was graduating in March.
 
-He walked to the bench, where Takeda was sitting with the clipboard.
+He walked to the bench, where Takeda-sensei was sitting with the clipboard.
 
 "Sensei. Is there a weight room at Karasuno?"
 
-Takeda blinked. "There's a room with some weights in it. Under the old gym. The baseball club used it, I think, before they moved. I don't know who has the key."
+Takeda-sensei blinked. "There's a room with some weights in it. Under the old gym. The baseball club used it, I think, before they moved. I don't know who has the key."
 
 "Find out," said Ukai. "When we get home."
 
-Takeda looked at him, and then at the hitting line, where Kiyose was jogging around again, and nodded.
+Takeda-sensei looked at him, and then at the hitting line, where Kiyose was jogging around again, and nodded.
 
 ---
 
@@ -3234,7 +3234,7 @@ A plain float, flat and slow, at #1's chest. #1 passed it fine. And then #1 had 
 
 Block. Karasuno's point.
 
-"He served their ace," said Takeda, beside him. "Their best passer. Why?"
+"He served their ace," said Takeda-sensei, beside him. "Their best passer. Why?"
 
 "Because then the ace has to pass," said Ukai. "If the ace passes, he's late to hit, or he's tired when he hits. Either way their setter's got one less good option. It's an old trick. Your first serve at a team you don't know, you go at the guy who's going to hit next." He watched the kid walk back to the end line with his face doing nothing at all. "I didn't teach him that."
 
@@ -3262,9 +3262,9 @@ He got under it. His hands came up square and steady, a passer's hands doing a s
 
 Asahi used it. 12-13.
 
-Ukai sat down. Takeda was looking at him.
+Ukai sat down. Takeda-sensei was looking at him.
 
-"I didn't know he could set," said Takeda.
+"I didn't know he could set," said Takeda-sensei.
 
 "Neither did I," said Ukai.
 
@@ -3282,7 +3282,7 @@ It dropped off their hands onto Karasuno's side, and nobody could cover it.
 
 15-19.
 
-Ukai didn't move. Beside Takeda, Tanaka sat up.
+Ukai didn't move. Beside Takeda-sensei, Tanaka sat up.
 
 Kiyose got up off the floor and looked at the three blockers, the way he'd looked at the tape on Yaku's floor at six in the morning.
 
@@ -3340,7 +3340,7 @@ He looked surprised, and the surprise was for his own hand, halfway up in the ai
 
 The hand came down. At the substitution zone Tanaka let out a breath and sat back down on the bench with the paddle across his knees.
 
-Ukai went back to the bench too. Takeda was looking at him. Ukai kept his eyes on the court. He found the cigarette was in his fingers, though he couldn't remember taking it from behind his ear, and that his hand wasn't entirely steady, and he put it back.
+Ukai went back to the bench too. Takeda-sensei was looking at him. Ukai kept his eyes on the court. He found the cigarette was in his fingers, though he couldn't remember taking it from behind his ear, and that his hand wasn't entirely steady, and he put it back.
 
 ---
 
@@ -3370,11 +3370,11 @@ They lost that one too, 20-25. Karasuno went up the hill again. Ukai sat on the 
 
 ---
 
-That night he stood at the vending machines again, with a cigarette that was lit, and Takeda came and stood beside him with two cans of cold tea and gave him one.
+That night he stood at the vending machines again, with a cigarette that was lit, and Takeda-sensei came and stood beside him with two cans of cold tea and gave him one.
 
 The moon was up over the hill behind the school, small and white. From the third gym at the far edge of the campus came the steady thud of balls on a wooden floor.
 
-"He's in there," said Takeda. "Kiyose-kun. Until 9:20."
+"He's in there," said Takeda-sensei. "Kiyose-kun. Until 9:20."
 
 "I know."
 
@@ -3382,13 +3382,13 @@ The moon was up over the hill behind the school, small and white. From the third
 
 "I know that too."
 
-Takeda drank his tea.
+Takeda-sensei drank his tea.
 
 "Can I ask what you'd call it?" he said. "What he does. You said IQ, before exams."
 
 "It's IQ," said Ukai.
 
-He smoked half the cigarette. Takeda waited.
+He smoked half the cigarette. Takeda-sensei waited.
 
 "And an arm," said Ukai.
 
@@ -3396,7 +3396,7 @@ He smoked half the cigarette. Takeda waited.
 
 "I've been using him as a passer who can serve. Back row, receive, defense. He's good at all of it, so I kept using him for it." He tapped ash into the tin by the machine. "He's a wing spiker, sensei. He's an ace. You should've seen him in hitting lines this morning, when he wasn't being careful. I know what an ace's arm looks like. That's one."
 
-Takeda was quiet.
+Takeda-sensei was quiet.
 
 "He needs five kilos," said Ukai. "Maybe more. Legs, shoulders. A year of somebody putting bad balls up for him. And the weight room, if there is one."
 
@@ -3440,7 +3440,7 @@ He'd tell the kid himself, when they got home, at Karasuno, in a room under the 
 
 "The key. Don't forget."
 
-"I won't," said Takeda.
+"I won't," said Takeda-sensei.
 
 **Continuity (ch 43)**
 
