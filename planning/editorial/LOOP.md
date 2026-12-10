@@ -18,7 +18,7 @@ Pre-flight each time: `STATE.md` says `structure_approved: yes`, `paused: no`, a
 
 1. **Plan.** `chapter.py extract N <scratchpad dir>`. Read the chapter's Phase 1 entry, its Continuity block, the next chapter's opening, and grep later chapters (arc1, arc2, arc3, bible, handoff) for callbacks to it. Write the list of facts that must survive.
 2. **Build.** Edit the prose with the smallest changes that repair real problems (artificial patterns A to E, overexplaining, micro-actions, polished dialogue, redundancy). Keep sentences that work. Do not add scenes. Additions to the Continuity block are allowed; deletions are not. Contradictions go to STATE.md "Flags", not into the text.
-3. **Test, mechanical.** `lint.py`; `chapter.py stats` for the word delta; `chapter.py facts N <revised>`. Explain every missing line (replaced, moved, or cut with a reason) in the change log.
+3. **Test, mechanical.** `lint.py` (includes the AI-pattern scan, `planning/editorial/AI_PATTERNS.md`); `chapter.py stats` for the word delta; `chapter.py facts N <revised>`. Explain every missing line (replaced, moved, or cut with a reason) in the change log.
 4. **Test, checker.** Spawn a report-only agent with the `editorial-review` rubric and the chapter's must-survive list. It never edits and is never the maker. Verdict: APPROVE, REJECT (numbered findings) or ESCALATE_HUMAN.
 5. **Reflect and improve.** On REJECT, fix the cause and re-run steps 3 and 4. Maximum 3 attempts per chapter; after that, mark the chapter `escalated` and stop for the user.
 6. **Deliver.** Save the complete revised chapter to `revised/chNN.md` and the change log to `changelog/chNN.md` (significant cuts, structural changes, continuity adjustments, flags). Update `STATE.md`.

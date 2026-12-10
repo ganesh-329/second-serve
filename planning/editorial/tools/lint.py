@@ -18,3 +18,14 @@ for k,p in pats.items():
             if w not in ('angrily','sadly','happily','miserably','warmly','delightedly','nervously','anxiously','proudly','gently','softly','tiredly','kindly','coldly','sheepishly','grimly','cheerfully','pleasantly','bitterly','eagerly','fondly','shyly','sternly','smugly','gratefully','helplessly','wearily','glumly','flatly'): continue
         print(f'[{k}] {m.group(0)!r}: ...{line[max(0,m.start()-s-60):m.end()-s+60]}...')
 print('words(prose):',len(re.findall(r"\b[\w'-]+\b",body)))
+# AI-pattern scan (Ganesh, Dec 10; rules in planning/editorial/AI_PATTERNS.md). Hits are places to look:
+# judge the slot, not the word, and keep lines that carry meaning or voice.
+from pathlib import Path as _P
+sys.path.insert(0, str(_P(__file__).resolve().parent))
+import aipatterns as _ap  # noqa: E402
+_skip = {'old_tic', 'negpar', 'banned_word'}  # already reported above
+for _k, _lines in _ap.scan(body).items():
+    if _k in _skip:
+        continue
+    for _l in _lines:
+        print(f'[ai:{_k}] ...{_l}...')
