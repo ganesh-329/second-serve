@@ -2,6 +2,8 @@
 
 ## Chapter 35: Red pen
 
+*Late June, a week after Seijoh. End-of-term exams next week, and then Tokyo.*
+
 Tanaka was already on the step when Sho came up the hill on Monday, sitting on it with the key on its red string hanging from 1 finger and his chin on his fist, watching the bottom of the path.
 
 When Sho came around the corner by the shrine Tanaka stood up and put the key in the lock and turned it. *Clack.*
@@ -614,6 +616,8 @@ Tomorrow morning, against Fukurodani, or Nekoma, or whoever came 1st, Suga would
 - No status card.
 
 ## Chapter 37: Flying falls
+
+*Early July. The first trip to Tokyo: a weekend of practice matches at Fukurodani Academy.*
 
 The bus was at the school gate at 5:40, white, with *Karasuno High School* on a card in the windscreen in Takeda-sensei's handwriting. The engine was running. The driver was a man of about 60 in a cap, reading a sports newspaper with his feet up on the dashboard.
 

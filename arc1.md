@@ -8,6 +8,8 @@ Arc 2 chapters: https://claude.ai/artifact/Vb8jKuNfrZmwMYVo927Uwv
 
 ## Chapter 1: Ball to the face
 
+*Early April. Club recruitment week, the first week of the new school year.*
+
 Kiyose Sho had one rule for club recruitment week, and it was to keep walking.
 
 It was the first Monday of it, and Karasuno's corridors were full of people who wanted his name. A second year with a trumpet case stood at the top of the stairs saying "Brass band, brass band" to every first year who passed. The calligraphy club had a table by the shoe lockers with a brush and an ink stone on it and a sign that said TRY IT! in very good handwriting. A boy in full kendo armor bowed at him from the doorway of the old judo room.

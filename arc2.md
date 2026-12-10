@@ -4,6 +4,8 @@ Story bible: https://claude.ai/artifact/CzEHV4vyfey9WUYExLRVrK Arc 1 chapters: h
 
 ## Chapter 19: Bracket
 
+*Mid-May, the week after Golden Week. A few weeks before the Inter-High prelims.*
+
 Ukai came into the gym on the Monday after Nekoma in sandals, with a cigarette he wasn't allowed to light tucked behind his ear, and announced it like he was reading a weather report.
 
 "I'm staying. Coach. Officially. Through the prelims and after."
@@ -837,6 +839,8 @@ He tapped the pen in the middle of the box, once, and left a small dot.
 - Next: Ch 21, Tokonami. Sho's first official serve.
 
 ## Chapter 21: First Official Serve
+
+*Early June. Inter-High prefectural prelims, day one.*
 
 At 4:15 the sky behind the house was the gray of dishwater.
 
