@@ -142,7 +142,7 @@ Sho went to the back of the line. At the end of the drill Ukai got down off the 
 
 "I had you at 4." Ukai tucked the clipboard under his arm. "Tomorrow, same. Ears and eyes. You hear it, you look where it tells you."
 
-He walked away across the court, and at the far end Sho heard him say, not loudly, to Takeda, who'd come in during the drill with a stack of papers, "Kid reads servers like a book," and Takeda say, "Is that good?" and Ukai say, "It's IQ. You can't teach it," and blow his whistle.
+He walked away across the court, and at the far end Sho heard him say, not loudly, to Takeda-sensei, who'd come in during the drill with a stack of papers, "Kid reads servers like a book," and Takeda-sensei say, "Is that good?" and Ukai say, "It's IQ. You can't teach it," and blow his whistle.
 
 ---
 
@@ -456,11 +456,11 @@ Every feather in the crow's wings had its own edge. Somebody had sat up late wit
 
 In 1-5, Yachi was at her desk in the front row with her head down on her arms, and there was a small bandage on her left thumb. Her 2 friends were standing over her saying *Hitoka, everybody's looking at it, everybody*, and Yachi was saying into her arms, "Don't. Please. Thank you. Don't."
 
-At practice that afternoon she came in with Kiyoko in a tracksuit a size too big for her, holding a clipboard to her chest. Before the warm-up she went to Takeda, who was by the door with his own notebook, and held out a sheet of paper with both hands, bowing over it.
+At practice that afternoon she came in with Kiyoko in a tracksuit a size too big for her, holding a clipboard to her chest. Before the warm-up she went to Takeda-sensei, who was by the door with his own notebook, and held out a sheet of paper with both hands, bowing over it.
 
 It was the club registration form. At the bottom, in the box for a parent's seal, there was a red seal, pressed carefully, a little crooked.
 
-Takeda took it in both hands and bowed back.
+Takeda-sensei took it in both hands and bowed back.
 
 Then Daichi called everyone in and said, "This is Yachi Hitoka-san. She's going to be a manager," and Yachi bowed so low and so fast her clipboard hit her knees.
 
@@ -615,7 +615,7 @@ Tomorrow morning, against Fukurodani, or Nekoma, or whoever came 1st, Suga would
 
 ## Chapter 37: Flying falls
 
-The bus was at the school gate at 5:40, white, with *Karasuno High School* on a card in the windscreen in Takeda's handwriting. The engine was running. The driver was a man of about 60 in a cap, reading a sports newspaper with his feet up on the dashboard.
+The bus was at the school gate at 5:40, white, with *Karasuno High School* on a card in the windscreen in Takeda-sensei's handwriting. The engine was running. The driver was a man of about 60 in a cap, reading a sports newspaper with his feet up on the dashboard.
 
 It was barely light. The sky over the hills was the color of milk, and the street lamps along the school wall were still on, and a crow sat on top of the gate post watching them load the bags into the hold underneath. Sho had his bag on 1 shoulder and the bundle Mom had tied for him in the other hand: onigiri, 4 of them, and a frozen bottle of barley tea wrapped in a towel to keep them cold. In the inside pocket of his bag, zipped shut, the permission form in its clear plastic folder, and next to it, folded, a Classical test with *58* on it in red.
 
@@ -629,7 +629,7 @@ Tanaka stood by the bus door with his arms folded, looking up the empty street t
 
 "She drives like a demon," Tanaka agreed. "They'll be fine."
 
-Daichi counted heads twice, the way he always did. Takeda counted them a 3rd time. Ukai came out of the convenience store across the road with a coffee and a bag of bread rolls and got on without counting anybody. Kiyoko sat at the front with the first-aid box on her knees. Yachi sat beside her with a clipboard she'd been given on Monday and hadn't put down since, reading the schedule for the 3rd time with her lips moving.
+Daichi counted heads twice, the way he always did. Takeda-sensei counted them a 3rd time. Ukai came out of the convenience store across the road with a coffee and a bag of bread rolls and got on without counting anybody. Kiyoko sat at the front with the first-aid box on her knees. Yachi sat beside her with a clipboard she'd been given on Monday and hadn't put down since, reading the schedule for the 3rd time with her lips moving.
 
 Sho got the window seat halfway down on the left. Yamaguchi sat next to him, and then got up again because Tsukishima was across the aisle and he wanted to tell him something, and then sat down again. The bus pulled away from the gate at 6:02. Through the back window Sho watched the school go, the gym roof, the cherry trees, the crow on the gate post, and then the road turned and it was gone.
 
@@ -1447,7 +1447,7 @@ He closed the notebook and looked out of the window.
 
 ---
 
-The bus pulled into Nasukogen service area at 9:20, for the toilets and the vending machines. Ukai went straight to the smoking corner. Takeda went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't.
+The bus pulled into Nasukogen service area at 9:20, for the toilets and the vending machines. Ukai went straight to the smoking corner. Takeda-sensei went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't.
 
 Sho walked to the end of the car park, where the light from the shop didn't reach and the trucks were parked in a long sleeping row with their engines ticking, and called home.
 
@@ -1535,7 +1535,7 @@ Mio thought about it. He could hear her thinking: a small breath through the nos
 
 "Then stop at 11," she said. "That's not bed. 11's the bus." Scratch. "I'm writing that down too. Goodnight. Tell me about the film."
 
-She hung up. He stood there with the phone in his hand, and then went back toward the light of the shop, where Takeda was standing at the bus door with an armful of cold barley tea, trying to give the cans out without dropping any.
+She hung up. He stood there with the phone in his hand, and then went back toward the light of the shop, where Takeda-sensei was standing at the bus door with an armful of cold barley tea, trying to give the cans out without dropping any.
 
 ---
 
@@ -1581,7 +1581,7 @@ He got his phone out and set an alarm for 11:00, because Mio had said 11 and wri
 
 ---
 
-The 1st thing on the tape was Fukurodani's ceiling, very bright, for 4 seconds, while Yachi worked out which way up to hold it. Then the floor. Then a corner of Karasuno's bench, and Takeda's knee, and a water bottle. Then the court.
+The 1st thing on the tape was Fukurodani's ceiling, very bright, for 4 seconds, while Yachi worked out which way up to hold it. Then the floor. Then a corner of Karasuno's bench, and Takeda-sensei's knee, and a water bottle. Then the court.
 
 Then him.
 
@@ -1767,7 +1767,7 @@ Yachi had gone pink to the ears and run into the gym, and filmed the whole 6-on-
 
 ---
 
-At 7:30, after practice, Sho sat on the concrete step by the side door with the camcorder and the notebook and an alarm set for 8:15. The light over the side door had been broken since June. Yachi held the torch from Takeda's car over the page for him, a little too high, the way she held everything, while he counted stops in the margin.
+At 7:30, after practice, Sho sat on the concrete step by the side door with the camcorder and the notebook and an alarm set for 8:15. The light over the side door had been broken since June. Yachi held the torch from Takeda-sensei's car over the page for him, a little too high, the way she held everything, while he counted stops in the margin.
 
 Inside, the gym lights went off bank by bank. Somebody was still in there. The thud of a ball against a wall. Then the side door opened, and Kageyama came out with his bag on his shoulder, and Hinata came out after him, fast.
 
@@ -2260,7 +2260,7 @@ He pulled up at the school gate at 8:20, by the dead lamp post, and Sho turned o
 
 *Slow for a month. (He said maybe 2.)*
 
-Then, under that, because Takeda had pinned the camp letter to the club room door that morning and he'd counted the days on the way out:
+Then, under that, because Takeda-sensei had pinned the camp letter to the club room door that morning and he'd counted the days on the way out:
 
 *Saitama: 16 days.*
 
@@ -3048,7 +3048,7 @@ He heard her pencil. Then it stopped.
 
 She hung up. He sat on the bench with the phone in his hand and the moon going gold over the hill.
 
-A lighter clicked in the dark, near the vending machines. Ukai came along the path from the staff building with Takeda beside him, Takeda carrying a clipboard against his chest and talking quietly about tomorrow's games, Ukai with the cigarette lit for once and held low. They were nearly past the bench when Ukai's eyes went to Sho's forearms, purple to the elbow under the light.
+A lighter clicked in the dark, near the vending machines. Ukai came along the path from the staff building with Takeda-sensei beside him, Takeda-sensei carrying a clipboard against his chest and talking quietly about tomorrow's games, Ukai with the cigarette lit for once and held low. They were nearly past the bench when Ukai's eyes went to Sho's forearms, purple to the elbow under the light.
 
 He stopped.
 
@@ -3056,9 +3056,9 @@ He stopped.
 
 "Yes, Coach."
 
-Ukai looked at the forearms a little longer. Then at Sho's face. Then he said to Takeda, without taking his eyes off Sho, "Tomorrow. 1st game. He starts. Whole set."
+Ukai looked at the forearms a little longer. Then at Sho's face. Then he said to Takeda-sensei, without taking his eyes off Sho, "Tomorrow. 1st game. He starts. Whole set."
 
-Takeda wrote it on the clipboard.
+Takeda-sensei wrote it on the clipboard.
 
 "Hm," said Ukai, to nobody, and walked on.
 
@@ -4279,7 +4279,7 @@ He hit it straight down past both of them, between their hands, into the floor.
 
 Nobody on the court moved.
 
-Then Hinata screamed, high and enormous, with no words in it, and it went up into the roof, and then Hinata was running, and Noya was running, and the bench was off the bench, Yamaguchi and Ennoshita and Narita and Kinoshita and Asahi with his stiff back, all of them, and Suga, and Takeda was standing up in front of the bench with his hands over his face.
+Then Hinata screamed, high and enormous, with no words in it, and it went up into the roof, and then Hinata was running, and Noya was running, and the bench was off the bench, Yamaguchi and Ennoshita and Narita and Kinoshita and Asahi with his stiff back, all of them, and Suga, and Takeda-sensei was standing up in front of the bench with his hands over his face.
 
 Tanaka had landed on the other side of the 3-meter line and was standing with his arms straight out, both fists clenched, his head back, his mouth open. No sound was coming out of it. Then a sound came out of it, and it was the loudest sound Sho had ever heard a human being make.
 
@@ -4546,7 +4546,7 @@ At 23-23 Tsukishima ran a quick, and Kuroo read it and got a hand on it, and it 
 
 Karasuno's set point.
 
-The whole of Karasuno's bench was on its feet. Yamaguchi had both hands over his mouth. Takeda was gripping the clipboard so hard it bent. On the court Hinata was bouncing on his toes and couldn't stop.
+The whole of Karasuno's bench was on its feet. Yamaguchi had both hands over his mouth. Takeda-sensei was gripping the clipboard so hard it bent. On the court Hinata was bouncing on his toes and couldn't stop.
 
 *The Little Giant's team never beat Nekoma.*
 
@@ -4743,7 +4743,7 @@ Then Hinata landed and screamed, and Kageyama stood at the net with his hands st
 
 Sho stood in the back row with his hands on his knees. Then he went back to his spot and got ready for Karasuno's serve.
 
-On the bench, Takeda was crying again. Ukai sat very straight, with his arms folded, and he'd stopped blinking.
+On the bench, Takeda-sensei was crying again. Ukai sat very straight, with his arms folded, and he'd stopped blinking.
 
 ---
 
@@ -4751,7 +4751,7 @@ After that it went into the net twice more, and Washio, who'd seen it now, block
 
 At the set break Asahi came off the court and went straight to Ukai.
 
-He stood in front of Ukai with his big hands at his sides and his face pale, and he said, low, so that only Ukai and Takeda and Sho, who was beside the bench getting his water, could hear:
+He stood in front of Ukai with his big hands at his sides and his face pale, and he said, low, so that only Ukai and Takeda-sensei and Sho, who was beside the bench getting his water, could hear:
 
 "Coach. My back."
 
@@ -4807,7 +4807,7 @@ Noya was there. Noya was always there. He threw himself at it full length and go
 
 Daichi ran it down.
 
-He ran it down past the bench, past Takeda's chair, nearly into the wall, and got under it with his back to the court, and threw it back over his own head, blind and high, toward the right antenna. No setter. Kageyama was on the floor from covering. Nobody anywhere near it.
+He ran it down past the bench, past Takeda-sensei's chair, nearly into the wall, and got under it with his back to the court, and threw it back over his own head, blind and high, toward the right antenna. No setter. Kageyama was on the floor from covering. Nobody anywhere near it.
 
 The bad ball.
 
@@ -4863,7 +4863,7 @@ Hinata came down out of his decoy jump screaming and didn't stop moving and went
 
 Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run the ball down into the wall, came and stood over the pile with his hands on his knees, breathing hard, and laughing, actually laughing, the captain, out loud.
 
-From underneath all of them Sho could see, upside down, a slice of the bench. Asahi with the ice on his back, on his feet anyway, both fists in the air. Suga with his towel pressed over his face. Takeda openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
+From underneath all of them Sho could see, upside down, a slice of the bench. Asahi with the ice on his back, on his feet anyway, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
 
 And Ukai.
 
@@ -5154,7 +5154,7 @@ He was there. He'd been there for a whole second, which was forever. His feet we
 
 It was heavier than anything Bokuto had hit in the 3rd gym. It was heavier than anything he'd ever had on his arms in this life. It hit his platform like a car door shutting, and his arms gave. The right 1 more than the left. Only a little. A few degrees.
 
-The ball went off his arms sideways, off the right forearm, up and out over the sideline and into the bench, between Takeda and Yachi, who both ducked, and it hit the wall behind them and came back and rolled under Takeda's chair.
+The ball went off his arms sideways, off the right forearm, up and out over the sideline and into the bench, between Takeda-sensei and Yachi, who both ducked, and it hit the wall behind them and came back and rolled under Takeda-sensei's chair.
 
 The whistle went.
 
@@ -5349,7 +5349,7 @@ The coaches had built the grills out of oil drums cut in half, 4 of them in a ro
 
 The smoke went straight up. There was no wind at all. It went up past the gym roof into a sky that was still light at the top and going dark at the edges, and the smell of pork fat and soy and onions hung over the whole school. 5 schools stood around the drums in their camp T-shirts with paper plates, pushing.
 
-Nekomata and Fukurodani's coach were at the 1st drum with tongs, arguing about when to turn things. Ukai was at the 2nd, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda stood beside him holding a plate out for each finished piece as if he were receiving a diploma.
+Nekomata and Fukurodani's coach were at the 1st drum with tongs, arguing about when to turn things. Ukai was at the 2nd, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece as if he were receiving a diploma.
 
 Sho got a plate and went to the 3rd drum, where the line was shortest, and found out why. Bokuto was cooking.
 

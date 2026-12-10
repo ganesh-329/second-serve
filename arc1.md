@@ -2752,7 +2752,7 @@ A small man in glasses and a green track jacket over a shirt and tie came in at 
 
 "Takeda-sensei," said Daichi. "Our advisor," he added, to the first years.
 
-Takeda stopped in front of them, out of breath, beaming. He bowed. Then he bowed again, as if the first one hadn't counted.
+Takeda-sensei stopped in front of them, out of breath, beaming. He bowed. Then he bowed again, as if the first one hadn't counted.
 
 "A practice match," he said. "Against Aoba Johsai. Next Tuesday!"
 
@@ -2760,7 +2760,7 @@ The second years went quiet. Even Tanaka stopped posing.
 
 "Seijoh?" said Sugawara, which was what everyone called Aoba Johsai. "They're one of the top four in the prefecture."
 
-"They agreed!" Takeda looked so happy about it that it was hard to look at him straight on. "I asked several times. Quite a few times. But they agreed! There's one condition."
+"They agreed!" Takeda-sensei looked so happy about it that it was hard to look at him straight on. "I asked several times. Quite a few times. But they agreed! There's one condition."
 
 He looked down at his paper.
 
@@ -2770,7 +2770,7 @@ Everybody turned to look at Kageyama.
 
 Kageyama had gone stiff inside his new jacket.
 
-Sho looked at his face, and then at the paper in Takeda's hand. Seijoh was a strong school. Kageyama had come from a strong junior high. If a strong school asked for a first-year setter by name, for a whole match, somebody over there knew exactly who he was.
+Sho looked at his face, and then at the paper in Takeda-sensei's hand. Seijoh was a strong school. Kageyama had come from a strong junior high. If a strong school asked for a first-year setter by name, for a whole match, somebody over there knew exactly who he was.
 
 Hinata spoke first. "A real match," he said slowly. "With the whole team." Then, louder: "A REAL MATCH!"
 
@@ -2780,7 +2780,7 @@ Sugawara spoke next.
 
 Sho could hear that he meant it. Kageyama stood under the hand and then without it, and couldn't lift his eyes to Sugawara's face.
 
-Takeda looked from one to the other, and lowered his paper. "I've been reading," he said, "about how a team is built. It said a team isn't decided on the day it plays. It's decided in all the days before, by who turns up. You've all been turning up at five in the morning." He blinked. "Haven't you? Sawamura-kun told me."
+Takeda-sensei looked from one to the other, and lowered his paper. "I've been reading," he said, "about how a team is built. It said a team isn't decided on the day it plays. It's decided in all the days before, by who turns up. You've all been turning up at five in the morning." He blinked. "Haven't you? Sawamura-kun told me."
 
 Later, while they were packing up, Sho saw Kageyama find Sugawara by the door and bow, low, and stay bowed. He couldn't hear what was said, and he walked the other way so he wouldn't.
 
@@ -3646,7 +3646,7 @@ Sho drank. The water was cold, and his hand around the bottle wasn't quite stead
 
 "Thank you, Ennoshita-san."
 
-Across the gym, Daichi had finished with Takeda and was walking back toward the bench, and his eyes went to Ennoshita, and then to Sho. Ennoshita picked up his own bottle. "Use it."
+Across the gym, Daichi had finished with Takeda-sensei and was walking back toward the bench, and his eyes went to Ennoshita, and then to Sho. Ennoshita picked up his own bottle. "Use it."
 
 **Continuity (ch 7)**
 
@@ -4298,7 +4298,7 @@ He stopped. He'd gone pink to the ears.
 
 "No, that was good, sensei," said Hinata, who had understood maybe half of it.
 
-Before Takeda closed the notebook, Sho saw a word on the open page, underlined twice. *Coach.*
+Before Takeda-sensei closed the notebook, Sho saw a word on the open page, underlined twice. *Coach.*
 
 ---
 
@@ -4448,15 +4448,15 @@ Somewhere past the river, Takeda-sensei turned around in his seat at the front w
 
 "Block-out," said Sho. "It's the attacker's point. The block touched it last."
 
-"Block-out," Takeda repeated, writing. "Block-out. Thank you."
+"Block-out," Takeda-sensei repeated, writing. "Block-out. Thank you."
 
 He turned back around. Sho leaned forward over the seat.
 
 "Sensei. I can draw it for you, if you like. With the angles."
 
-Takeda turned around so fast his glasses slid. "Could you?"
+Takeda-sensei turned around so fast his glasses slid. "Could you?"
 
-Sho drew it in the back of Takeda's notebook, with the bus going over every bump in Miyagi. Ennoshita watched over his shoulder and pointed at one of the arrows and said, "That one's wrong," and it was. By the time they got back to Karasuno, there were four diagrams, and Takeda had underlined *block-out* twice, right under *coach*.
+Sho drew it in the back of Takeda-sensei's notebook, with the bus going over every bump in Miyagi. Ennoshita watched over his shoulder and pointed at one of the arrows and said, "That one's wrong," and it was. By the time they got back to Karasuno, there were four diagrams, and Takeda-sensei had underlined *block-out* twice, right under *coach*.
 
 ---
 
@@ -5133,11 +5133,11 @@ Tanaka turned around to the first years and lowered his voice. A long time ago, 
 
 Sugawara was frowning a little. "We haven't played them in years, sensei. Not since the old coach left. Why now?"
 
-Takeda smiled and pushed his glasses up his nose.
+Takeda-sensei smiled and pushed his glasses up his nose.
 
 "Let's just say," he said, "I'm hoping it gets someone's attention."
 
-Sho, with a ball in each hand, looked at Takeda's face. It was the face of a man who'd set a trap and was very proud of it, and couldn't hide it.
+Sho, with a ball in each hand, looked at Takeda-sensei's face. It was the face of a man who'd set a trap and was very proud of it, and couldn't hide it.
 
 Daichi looked across the gym at the stage steps, where Nishinoya was sitting with his elbows on his knees.
 
@@ -5429,7 +5429,7 @@ On Friday, after practice, Sho went into Sakanoshita on his own with the 40 yen 
 
 A deep bow, all the way down, with a stack of papers held against his chest.
 
-"Please," Takeda was saying. "Just once. Just come and look at them."
+"Please," Takeda-sensei was saying. "Just once. Just come and look at them."
 
 "No," said the blond man behind the counter.
 
@@ -5445,47 +5445,47 @@ He knew that name. Kageyama had said it on Wednesday night, on the walk home, wi
 
 The blond man at the register, who gave him the biggest bun every time and let 40 yen go without a word, was named Ukai.
 
-Takeda straightened up too fast, and the papers slid out of his arms and fanned out across the floor between the shelves.
+Takeda-sensei straightened up too fast, and the papers slid out of his arms and fanned out across the floor between the shelves.
 
-Sho was crouched down and gathering them before he'd thought about it. Practice schedules. A list of gym times. A sheet with *Karasuno High School Boys' Volleyball Club* across the top in Takeda's neat handwriting, and under it a list of names, third years, second years, first years. His own name was the last one. Somebody had written it in carefully and then gone over it again.
+Sho was crouched down and gathering them before he'd thought about it. Practice schedules. A list of gym times. A sheet with *Karasuno High School Boys' Volleyball Club* across the top in Takeda-sensei's neat handwriting, and under it a list of names, third years, second years, first years. His own name was the last one. Somebody had written it in carefully and then gone over it again.
 
 He squared the edges against his knee and handed the stack back.
 
-"Kiyose-kun." Takeda had gone pink. "Ah. Thank you."
+"Kiyose-kun." Takeda-sensei had gone pink. "Ah. Thank you."
 
 The man behind the counter looked at Sho.
 
-"That one tries to get my buns for 100," he said to Takeda.
+"That one tries to get my buns for 100," he said to Takeda-sensei.
 
-"He's one of ours," said Takeda.
+"He's one of ours," said Takeda-sensei.
 
 "Tch."
 
-Sho put 120 yen on the counter, exactly, and the man took a bun out of the steamer, the biggest one in it, the way he always did, and Sho said "Thank you," and went out after Takeda.
+Sho put 120 yen on the counter, exactly, and the man took a bun out of the steamer, the biggest one in it, the way he always did, and Sho said "Thank you," and went out after Takeda-sensei.
 
 ---
 
-On the pavement outside, Takeda stood looking back through the glass at the shop.
+On the pavement outside, Takeda-sensei stood looking back through the glass at the shop.
 
 "Sixth time tomorrow," he said, half to himself.
 
 "Sensei," said Sho. "Why him?"
 
-"He played here," said Takeda. "At Karasuno. He was a setter. And his grandfather was our coach, back when we were strong. The one they still talk about." He held the papers a little tighter. "Everybody I ask says the same thing. If anybody in this town knows how to coach Karasuno, it's somebody named Ukai."
+"He played here," said Takeda-sensei. "At Karasuno. He was a setter. And his grandfather was our coach, back when we were strong. The one they still talk about." He held the papers a little tighter. "Everybody I ask says the same thing. If anybody in this town knows how to coach Karasuno, it's somebody named Ukai."
 
 "Does he want to?"
 
-"I don't know," said Takeda. "He says no very quickly. Sometimes people say no quickly because they've thought about it a lot."
+"I don't know," said Takeda-sensei. "He says no very quickly. Sometimes people say no quickly because they've thought about it a lot."
 
 "The Nekoma match," said Sho. "Is that for him?"
 
-Takeda looked at him, and then he laughed.
+Takeda-sensei looked at him, and then he laughed.
 
 "Is it that obvious?"
 
 "Your face, sensei. When you told us."
 
-"Ah." Takeda touched his own cheek. "Nekomata-sensei, Nekoma's old coach, has gone back to coaching them. He and Ukai-kun's grandfather were rivals for thirty years." He smiled at the shop window. "If anything brings an Ukai into that gym, I think it'll be that. And if it doesn't, I'll come back tomorrow."
+"Ah." Takeda-sensei touched his own cheek. "Nekomata-sensei, Nekoma's old coach, has gone back to coaching them. He and Ukai-kun's grandfather were rivals for thirty years." He smiled at the shop window. "If anything brings an Ukai into that gym, I think it'll be that. And if it doesn't, I'll come back tomorrow."
 
 He pushed his glasses up.
 
@@ -5497,13 +5497,13 @@ Satoshi had worked nine years under coaches who knew volleyball. He tried to thi
 
 "Thank you, sensei," he said.
 
-Takeda looked surprised. "For what?"
+Takeda-sensei looked surprised. "For what?"
 
-Sho didn't have an answer that wouldn't sound strange, so he bowed. Takeda bowed back, a small one, with the papers held to his chest, and walked off toward the station.
+Sho didn't have an answer that wouldn't sound strange, so he bowed. Takeda-sensei bowed back, a small one, with the papers held to his chest, and walked off toward the station.
 
 Sho stayed where he was, with the 40 yen in his hand now, and turned back to the door to pay it.
 
-Through the glass, the man behind the counter had put down his magazine. He'd bent down behind the register, out of sight, and come up again with a sheet of paper in his hand, one that had gone under the counter when the stack fell, that Sho had missed. It had a table on it in ruler lines, days across the top. Takeda's Golden Week sheet.
+Through the glass, the man behind the counter had put down his magazine. He'd bent down behind the register, out of sight, and come up again with a sheet of paper in his hand, one that had gone under the counter when the stack fell, that Sho had missed. It had a table on it in ruler lines, days across the top. Takeda-sensei's Golden Week sheet.
 
 Ukai held it up to the light from the drinks fridge and read it, top to bottom, slowly, with the unlit cigarette in the corner of his mouth. At the bottom, he stopped. Whatever was written in the last box, he read it twice.
 
@@ -5575,7 +5575,7 @@ Ukai was wearing a black tracksuit instead of his shop apron, and his hair was h
 
 "THE SHOP GUY?!" said Hinata.
 
-"Everyone," said Takeda, glowing. "This is Ukai Keishin-kun. From today, he'll be coaching us."
+"Everyone," said Takeda-sensei, glowing. "This is Ukai Keishin-kun. From today, he'll be coaching us."
 
 At the back, Kageyama had taken a step forward.
 
@@ -5587,7 +5587,7 @@ Kageyama stared at him. He'd been buying milk across that man's counter for two 
 
 "Don't," said Ukai. "I run a shop." He looked away from Kageyama, at the net. "I'm here until the Nekoma match."
 
-"Until the Nekoma match," Takeda agreed, still glowing.
+"Until the Nekoma match," Takeda-sensei agreed, still glowing.
 
 "After that, we'll see." Ukai put his hand in the pocket of his tracksuit, and Sho saw the corner of a folded sheet of paper there, ruled lines showing through the fold, before Ukai's hand covered it. "Nekomata's coming out for this. The old cat himself. I'm not having Nekoma come all the way up here and play a team nobody's coached." He looked at them. "Well?"
 
@@ -5629,7 +5629,7 @@ Nishinoya was in the line too, between Tanaka and Yamaguchi, and every ball Ukai
 
 He hit at Yamaguchi. Yamaguchi's first went off the side of his arm and into the bleachers. His second went up, high and wobbly, near enough. Ukai's eyes stayed on him for the ball after that, too, and Yamaguchi passed that one as well, and looked at the floor afterward as if he'd been caught at something.
 
-Every so often Ukai got down off the chair and went over to Takeda on the bench and said something short, and Takeda wrote it down with his tongue between his teeth. Sho, waiting in the line, caught some of them.
+Every so often Ukai got down off the chair and went over to Takeda-sensei on the bench and said something short, and Takeda-sensei wrote it down with his tongue between his teeth. Sho, waiting in the line, caught some of them.
 
 "Tsukishima. Arms are fine. Doesn't want it."
 
@@ -5685,17 +5685,17 @@ They did it again. It went in again. Ukai watched it with his mouth a little ope
 
 Sho stood at the back of the hitting line and watched Ukai watch it. That one belonged to Hinata and Kageyama. He waited for his turn.
 
-On the bench, Takeda had his notebook open and his pen up. "Ukai-kun. What's special about it? I can see that it is. Everybody's face does that thing. But I don't know why."
+On the bench, Takeda-sensei had his notebook open and his pen up. "Ukai-kun. What's special about it? I can see that it is. Everybody's face does that thing. But I don't know why."
 
 "Normal quick, the setter watches the hitter and puts it where he's going," said Ukai. "That's hard enough. That one, the kid's in the air before the setter's even touched it. Eyes shut. He swings at a place in the air." He jerked his chin at Kageyama. "And that one puts it there. Every time. If he's off by the width of a hand, the kid hits nothing, or gets it in the face." He stopped. "I've never seen anybody do that."
 
-Takeda wrote it all down. Then he looked up.
+Takeda-sensei wrote it all down. Then he looked up.
 
 "So it's trust," he said.
 
 Ukai made a face as if the word tasted bad. "It's a stupid kid and a scary kid," he said. "Write that."
 
-Takeda wrote that down too.
+Takeda-sensei wrote that down too.
 
 When his turn came, Kageyama set Sho on the left, high, and Sho went. The approach was fine. The jump was what it was, a tall boy's quick shallow jump, better rested than it had been at Seijoh. He hit cross, flat, into the floor inside the far line, and came down on his left foot alone with the knee giving inward, and caught himself.
 
@@ -5725,11 +5725,11 @@ Sho went back to the end of the line. He took his next approach with his left fo
 
 ---
 
-Before the water break, Ukai sent Takeda to the club room for a roll of masking tape, stood on the chair by the stage door, and ran a long strip of it up the wall from about two meters to well past three. He gave Takeda a marker.
+Before the water break, Ukai sent Takeda-sensei to the club room for a roll of masking tape, stood on the chair by the stage door, and ran a long strip of it up the wall from about two meters to well past three. He gave Takeda-sensei a marker.
 
 "Everybody," he said. "Standing reach, then jump. Touch as high as you can. Sensei writes it down."
 
-They lined up. Tsukishima touched the tape flat-footed higher than anybody, and jumped without seeming to try, and Takeda wrote two numbers next to his name. Daichi jumped. Tanaka jumped and slapped the wall so hard the strip came away at the bottom and Takeda had to press it back.
+They lined up. Tsukishima touched the tape flat-footed higher than anybody, and jumped without seeming to try, and Takeda-sensei wrote two numbers next to his name. Daichi jumped. Tanaka jumped and slapped the wall so hard the strip came away at the bottom and Takeda-sensei had to press it back.
 
 Hinata stood under it and touched the tape at the very bottom, standing, and somebody laughed. Then he backed up three steps and ran at the wall and went up, and kept going up, and slapped the tape higher than Daichi had, higher than Tanaka, and came down grinning.
 
@@ -5743,7 +5743,7 @@ It was a fine mark. Above Tanaka's. A little below Hinata's.
 
 Sho jumped again, and again. By the third he could feel it. By the fifth he was reaching for the tape and his fingers came down on it a hand's width below his first mark, and he landed on both feet and felt it all the way up his thighs.
 
-Takeda wrote both down, the first and the fifth, and looked at Ukai.
+Takeda-sensei wrote both down, the first and the fifth, and looked at Ukai.
 
 Ukai looked at the two marks on the tape, a hand apart.
 
@@ -6450,13 +6450,13 @@ Kageyama set Hinata a quick, eyes shut, and it hit the floor before Takinoue cou
 
 Hinata blinked at him. "I knew it was coming to me."
 
-Ukai stared at him. Then he went back and sat down heavily on the bench beside Takeda, and Sho, who was closest to that side of the court, heard him mutter.
+Ukai stared at him. Then he went back and sat down heavily on the bench beside Takeda-sensei, and Sho, who was closest to that side of the court, heard him mutter.
 
 "Kageyama's a prodigy. A quick like that takes a year of practice, normally. He's got the ability." He rubbed his face. "But Suga's got the trust. Every one of them trusts Suga."
 
 Then, a moment later, sounding personally offended: "Sensei. Why didn't anybody tell me this team was this good?"
 
-"I did," said Takeda. "Several times."
+"I did," said Takeda-sensei. "Several times."
 
 Asahi hit a line shot past Sho's outside hand that Sho didn't even get a fingertip on. They traded points. Daichi hit one off Takinoue's block to make it 19-24.
 
@@ -6554,7 +6554,7 @@ He did it again. Same toss. Same pop. This time it went at the seam between Hina
 
 "I'm a businessman," said Shimada.
 
-On the sideline, Takeda leaned over. "Ukai-kun, why does it move like that?"
+On the sideline, Takeda-sensei leaned over. "Ukai-kun, why does it move like that?"
 
 "No spin," said Ukai. "Ball doesn't know where it's going. So the passer doesn't either."
 
@@ -6781,7 +6781,7 @@ The rules went up on the wall of the big room in Takeda-sensei's neat handwritin
 
 Kiyoko went home at night. Ukai went home to the shop, after informing them that if anyone broke anything he would personally break them.
 
-That left Takeda, the team, and a row of futons on the tatami.
+That left Takeda-sensei, the team, and a row of futons on the tatami.
 
 Daichi held out his hand to Sho.
 
@@ -6885,7 +6885,7 @@ Sho did 20 more. He made the rest of his jokes under his breath after that.
 
 ---
 
-They cooked curry on the first night. Takeda had a recipe printed out from the internet for 20 people, and he read it aloud like a poem while the first years chopped.
+They cooked curry on the first night. Takeda-sensei had a recipe printed out from the internet for 20 people, and he read it aloud like a poem while the first years chopped.
 
 Sho was put in charge of the rice cooker.
 
@@ -6939,7 +6939,7 @@ Then Asahi walked past the door behind him, very tall, with his long wet hair do
 
 ---
 
-Lights out was at 10. Takeda turned the lights off himself and said goodnight to each of them by name, which was very kind and also took a long time.
+Lights out was at 10. Takeda-sensei turned the lights off himself and said goodnight to each of them by name, which was very kind and also took a long time.
 
 The futons were in 2 long rows. Sho had Kageyama on his left and Tsukishima on his right, which he suspected was Sugawara's doing.
 
@@ -7375,7 +7375,7 @@ Before the first whistle, a tall Nekoma first year with short spiky hair and a v
 
 "I'm not," said the first year, sincerely. "I just noticed."
 
-On the bench, Takeda leaned over to Sho with the face of a man who'd done his reading.
+On the bench, Takeda-sensei leaned over to Sho with the face of a man who'd done his reading.
 
 "Do you know what they call this match up? Karasuno and Nekoma. Crows and cats." He held up a finger. "The Battle at the Garbage Dump."
 
@@ -7575,11 +7575,11 @@ For exactly 1 breath he didn't do anything at all. The gym was very loud. Somebo
 
 Then the breath was over.
 
-Takeda sat down beside him and held out 2 things: a drink, and a sheet of paper covered in small neat marks.
+Takeda-sensei sat down beside him and held out 2 things: a drink, and a sheet of paper covered in small neat marks.
 
-"I marked every touch in your rotations," said Takeda. "In case the notebook wants company."
+"I marked every touch in your rotations," said Takeda-sensei. "In case the notebook wants company."
 
-Sho took the drink. He took the sheet. He looked at the marks. Takeda had written them like a man who'd learned what a dig was 3 weeks ago and had decided to take it seriously, and every single one was right.
+Sho took the drink. He took the sheet. He looked at the marks. Takeda-sensei had written them like a man who'd learned what a dig was 3 weeks ago and had decided to take it seriously, and every single one was right.
 
 "Thank you, sensei."
 
@@ -7856,7 +7856,7 @@ Hinata glanced one off the block. Kenma dumped one into a hole that only Kenma h
 
 23 to 24.
 
-The last rally lasted forever. Hinata hit, Yaku dug, the ball went into the net and came back out. Kai missed one, and somebody saved it with his foot. Takeda whispered the old coach's saying to Sho, very fast: the team that let the ball touch the floor first lost. Sho nodded without looking at him.
+The last rally lasted forever. Hinata hit, Yaku dug, the ball went into the net and came back out. Kai missed one, and somebody saved it with his foot. Takeda-sensei whispered the old coach's saying to Sho, very fast: the team that let the ball touch the floor first lost. Sho nodded without looking at him.
 
 The ball went high. It came down in Karasuno's back court, in the empty space between Nishinoya and Hinata, who both dove and both missed.
 
