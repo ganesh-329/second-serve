@@ -352,7 +352,7 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
 |  | vs Tsubakihara | Won 25-23, 25-23 |  |
 | \~291 \[U\] | vs Inarizaki; Tanaka's slump and comeback | Won 27-25, 16-25, 32-30 | Sho's reads meet the twins' minus tempo. Tanaka's comeback stays his |
 | 294 to \~325 | vs Nekoma (Dumpster Battle) | Won 25-27, 26-24, 25-21 | Sho vs Kenma's plans again |
-| 365 to 367 | vs Kamomedai; Hinata's 39.1C fever, Tsukishima cramp | Canon: lost 20-25, 25-22, 23-25. **Fic (Ganesh, Dec 10): Karasuno win by a narrow margin** | Hinata's fever stays as in canon and he comes off; with Sho on court they hold on without him. The fever clears by the Jan 12 semifinal (real 2013 dates), but Ukai won't let him play full matches: his body is wrecked, and Ukai remembers Sho breaking down (planning/future) |
+| 365 to 367 | vs Kamomedai; Hinata's 39.1C fever, Tsukishima cramp | Canon: lost 20-25, 25-22, 23-25. **Fic (Ganesh, Dec 10): Karasuno win by a narrow margin** | Hinata's fever stays as in canon and he comes off; with Sho on court they hold on without him. The fever clears by the Jan 12 semifinal (real 2013 dates), but Ukai won't let him play full matches: short stints in the 1st set, then Ukai takes him back off. His body is worn out from overwork, Ukai remembers Sho breaking down, and the restraint is the lesson for Hinata and the team (planning/future) |
 |  | Champion: Ichibayashi beats Fukurodani \[set scores U\] |  |  |
 |  | **Fic (Ganesh, Dec 10): Karasuno reach the final and lose it** (best of 5): "in the final they can't hold that long". They lose narrowly to a better team, without the quick | Opponent open |  |
  
@@ -367,7 +367,7 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
  
 If Sho changes a result, mark the row so later chapters follow the new result.
 
-**Changed (Ganesh, Dec 10):** the Kamomedai, final and later-years rows above follow his plan. The open "how" questions (how much Hinata plays in the semifinal and final, the final's opponent, Iwaizumi after he graduates, Yamaguchi without the captaincy) are in `planning/future/LONG_TERM_DIRECTION.md` section C.
+**Changed (Ganesh, Dec 10):** the Kamomedai, final and later-years rows above follow his plan. The open "how" questions (how Karasuno win the semifinal with Hinata limited, the final's opponent, Iwaizumi after he graduates, Yamaguchi without the captaincy) are in `planning/future/LONG_TERM_DIRECTION.md` section C.
  
 ### Sources
  
