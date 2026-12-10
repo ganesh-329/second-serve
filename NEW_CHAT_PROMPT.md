@@ -27,7 +27,7 @@ Chapters are slow and stretched out, but they must never lag. Every scene earns 
 
 ## Read before you touch anything
 - `handofff.md`: the hard rules, the status (every revised chapter has a line), the threads and the "Next" line.
-- `story bible.md`: "Revision of ch 1 to 34" (my decisions) first, then Master prompt, Writing guide, Sho's place on the team, Original nouns (Sho, both power ladders, stats), Canon and divergence, Soul sheet, POV chapters, Dialogue playbook, and the Arc 1 and Arc 2 outlines.
+- `story bible.md`: "Revision of ch 1 to 34" (my decisions) first, then Master prompt, Writing guide, Sho's place on the team, Original nouns (Sho, how the eye and the map grow), Canon and divergence, Soul sheet, POV chapters, Dialogue playbook, and the Arc 1 and Arc 2 outlines.
 - The planning reports in `planning/revision/`: 01 to 05 audits, 06 canon, 07 and 08 soul and conversations plans, 09 structure, 10 fact ledger. **They use the OLD chapter numbers; read them through CHAPTER_MAP.md.**
 - The pace and voice model: `arc3.md` ch 46 to 50, plus the revised ch 1 to 6 in `arc1.md`.
 - The Haikyuu wiki dump: `haikyuufandomcom-20200223-history.xml.7z` in the repo. Extract it into the scratchpad with py7zr in a venv, then split it into 1 text file per article (about 1,243). The manga chapter and match pages are empty stubs; character, team, episode and "List of matches" pages hold the detail.
@@ -41,14 +41,17 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 
 ## Story rules
 - Sho is an ACE (outside hitter) being built. Receive, defense and the eye are the all-rounder layer of an ace. At least 1 line of the ace in every chapter.
-- The eye in ch 1 to 26 is the partial awakening: it fires on its own, about a blink early, never on command. It shows the hitter's or setter's body, never where the ball lands; Sho's own tape memory turns a swing into a place. Nobody treats it as shocking; Sho never announces it. One forced fusion in ch 27.
+- In ch 1 to 26 the eye fires on its own, about a blink early, never on command (no stage names; Nov 22). It shows the hitter's or setter's body, never where the ball lands; Sho's own tape memory turns a swing into a place. Nobody treats it as shocking; Sho never announces it. One forced fusion in ch 27.
 - THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause: years of volleyball and film changed how his eyes and nerves work, plus something more that came with his second life, which he can't explain (ch 6 gives his guess once; never a lecture). Keep the costs physical: tired or burning eyes, lost depth, headaches, and the read arriving later and less sure when he is worn out. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule.
 - Write "around", never "round", for direction or position ("turned around", "looked around", "came around the corner", "a towel around his neck") (Ganesh, Dec 7). "Round" stays only for a shape or a stage of a tournament ("the round red magnet", "round two") and in "round and round".
 - A shortened paragraph must keep its intent (Ganesh, Dec 7). Cut only when the reader can still tell what the beat was for: a joke, a reaction, a reason, a payoff. If a cut hides the point, restore enough to make it land. Example: in ch 2 the ball landing on Sho's head keeps "*Bonk.*" and Tanaka falling over laughing.
 - Never leave the reader guessing (Ganesh, Dec 7). If a line depends on something the reader hasn't been told or can't see (who has the key, why a character reacts the way he does, what a half-finished sentence was going to say, what a callback points to), say it on the page in plain words. A reaction needs a reason the reader can see; a trailing "..." must still make its meaning clear.
+- Canon changes only slightly (Ganesh, Dec 10). Sho affects the matches near him, "but not that much". Canon reads, fixes and turning points stay with their owners: in the Inter-High Seijoh match Hinata shouts the quick calls, Oikawa decodes them himself and calls the early timeout on purpose to rattle Kageyama, and Suga's hand signals are the fix. Sho never solves a canon problem for someone else. Karasuno can also grow in good ways that don't come from Sho.
+- Sho's narration calls the advisor "Takeda-sensei", never bare "Takeda" (Ganesh, Dec 10). Dialogue keeps "Takeda-sensei" or "Sensei".
+- Long-term results (Ganesh, Dec 10) live in `planning/future/LONG_TERM_DIRECTION.md`: in Sho's 1st year Karasuno reach the Spring High final and lose it; his 2nd and 3rd years are planned there. Nothing a chapter says may contradict it. Don't build lore or chapters from it until Ganesh starts that work.
 - Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror in prose.
 - Sho is shameless about himself and never cruel. Out loud he's a polite 15-year-old; analyst jargon stays in his head. He never calls Tsukishima's blocks (ch 4: "Don't do that again.").
-- Canon is a starting point: Sho changes matches near him. Protected canon moments stay with their owners.
+- Canon is a starting point: Sho changes matches near him, only slightly (Dec 10, above). Protected canon moments stay with their owners.
 
 ## Plain English (hard, Ganesh, Dec 4)
 Every line, dialogue or narration, must be plain English a reader understands on the first pass, with no stopping to decode it (Ganesh, Dec 4):
@@ -93,7 +96,7 @@ Readers outside Japan must understand every Japanese cultural reference (Ganesh,
 6. **Fix** what it finds, or rewrite.
 7. **Replace** the chapter in place in `arc1.md` or `arc2.md`, keeping CRLF line endings (a Python script that reads with newline='' works).
 8. **Update** `handofff.md`: a "Revised:" line for the chapter, and the "Next" line.
-9. **Commit** with the attribution lines and push.
+9. **Commit** and push. No AI co-author or attribution lines in commits (Ganesh).
 
 Reply to me in plain, short, direct English. Check your own grammar. Don't paste back long summaries of what you wrote.
 

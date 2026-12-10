@@ -2,6 +2,8 @@
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
+> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
+
 
 Sources: `/home/user/second-serve/arc1.md` (ch 1 to 15), `/home/user/second-serve/arc2.md` (ch 16 to 28), `/home/user/second-serve/story bible.md`, `/home/user/second-serve/handofff.md`.
 Citations: `a1:L` = arc1.md line, `a2:L` = arc2.md line, `B:L` = bible line, `H:L` = handoff line. Scores are written the way the chapter writes them (in the 3v3, Sho's side first; in official matches, Karasuno first).

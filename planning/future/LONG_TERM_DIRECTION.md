@@ -1,8 +1,8 @@
 # Long-term direction and worldbuilding brief (filed Dec 10, 2026)
 
-Status: **filed, not developed.** Ganesh (Dec 10): "the given below will be developed way later : but i need you to file it in". Don't build lore, outlines or chapters from this file until Ganesh starts that work. When that work starts, resolve the conflicts in section C with him first.
+Status: **filed, not developed.** Ganesh (Dec 10): "the given below will be developed way later : but i need you to file it in". Don't build lore, outlines or chapters from this file until Ganesh starts that work. When that work starts, settle the open items in section C with him first.
 
-Sections A and B are Ganesh's words, copied verbatim (including his dashes and spelling). Section C is Claude's list of conflicts with the current repo plans. It's flagged only; nothing has been changed to resolve it.
+Sections A and B are Ganesh's words, copied verbatim (including his dashes and spelling). Section C lists where these decisions clashed with the old plans: what's been changed in the bible (Dec 10) and what's still open.
 
 ---
 
@@ -95,15 +95,20 @@ The ultimate objective is to make the expanded Haikyuu universe feel like a genu
 
 ---
 
-## C. Conflicts with current repo plans (flagged Dec 10, not resolved)
+## C. Conflicts with the old plans, and where each one stands (updated Dec 10)
 
-Checked against `story bible.md`, `planning/arc4/BRIEF.md`, `planning/arc4/09_divergence.md` and `planning/arc4/10_structure.md` on branch `claude/ecstatic-sagan-930qnw`. Canon facts marked [memory] weren't checked against the wiki dump in this pass.
+Ganesh (Dec 10): "the wrongness in some parts of bible contradicts what i said. SO i need you to change it." The bible and rule files now follow sections A and B. What's left open is *how* the story gets to each result, which waits until this work starts. Where a choice is needed, the recommended option below is the working plan (Ganesh, Dec 7: "always go with recommended"); he can change any of them.
 
-1. **First-year nationals result.** The bible's canon timeline (Arc 5 table) says of the Kamomedai quarterfinal: "canon loss stands". Ganesh now wants Karasuno to reach the final and lose there. To get there, Karasuno has to beat Kamomedai, plus a semifinal opponent, and then lose a best-of-five final (the bible says Spring High goes best of five from the semifinals). The final opponent isn't chosen. The bible's own row on the canon champion is marked uncertain, so check the wiki dump before picking.
-2. **Protected canon moments at nationals.** Hinata's fever against Kamomedai is one of his biggest canon moments, and the bible says protected moments stay with their owners. If Karasuno wins that match, someone has to decide whether the fever still happens (and Karasuno wins without him), moves, or goes. Same question for Tsukishima's cramp.
-3. **Later years in canon.** The bible's Arc 6 row lists canon's later results: second-year Inter-High final lost to Date Tech, round 3 of the Spring High lost to Inarizaki, third-year semifinal lost to Itachiyama (third place). Section B replaces these. The bible says to mark any row Sho changes, so these rows will need marking when the plan is developed.
-4. **Iwaizumi in second year.** Iwaizumi is a third year in Sho's first year and graduates in March, so in Sho's second year he can't play high school volleyball against Karasuno. In canon he goes on to study athletic training in the US [memory]. "Two defeats against him or his associated team" needs a believable path: for example a team he trains or coaches, his old Seijoh teammates, or an open competition where school teams can meet university or club teams. Whether such an open competition fits the real Japanese calendar needs research first.
-5. **Captain in third year.** Canon has Ennoshita as captain in Sho's second year and Yamaguchi in the third. Section B makes Sho captain in third year. Yamaguchi's arc (the float serve, "I'm just... there", his POV interlude) is built toward leadership, so his own path will need a replacement that keeps him growing on his own terms (section B, third year, last bullet).
-6. **Sho's past life.** The bible says Satoshi "never saw Haikyuu, Kuroko or Blue Lock". Section B says Sho comes from a timeline "where Haikyuu does not exist as an anime or manga". These can both be true, but the bible's wording should match whichever Ganesh means, since the ch 1 "anime brain" lines depend on it.
-7. **Old power ladder.** The bible's eye and map ladders still name stages for nationals and the national team (for example "Full awakening (Lv1)" vs Inarizaki and "Lv4 National team"). The Nov 22 grounded-tone rule and section B's "no power-scaling" principle both rule these out. This was already stale before Dec 10; it's listed so the long-term plan isn't built on it.
-8. **Timeline audit.** Another thread is auditing the in-story timeline against the wiki (Dec 10). Any dates for second and third year (graduation, entrance exams, Inter-High and Spring High calendars) should be built on that audit, not on the old canon table.
+**Settled in the bible (Dec 10):**
+1. **First-year nationals.** The bible's Arc 5 table now says Karasuno beat Kamomedai and lose the final (best of five). Hard rule 8, "Canon and divergence" and "The ace path" say the same.
+2. **Later years.** The Arc 6 row now carries Ganesh's results in place of canon's (Inter-High final lost to Date Tech, Spring High round 3 lost to Inarizaki, third-year semifinal lost to Itachiyama).
+3. **Captain.** "Sho's place on the team" says Sho is captain in his 3rd year. Ennoshita stays captain in Sho's 2nd year (canon).
+4. **Sho's past life.** The bible now says Haikyuu doesn't exist in Satoshi's world (he never saw Kuroko or Blue Lock either). No chapter names Haikyuu, so nothing in the prose changes.
+5. **Old power ladder.** The levels ("Full awakening (Lv1)" to "Lv4 National team", "Field map Lv1", "Predictive map Lv2") and the stat letters are gone from the bible. The eye and the map now grow "only as far as training on the page earns".
+
+**Open, with the working plan:**
+6. **The final's opponent.** Not chosen. Canon's champion row in the bible is marked uncertain, so check the wiki dump in the repo first. Working plan: pick a team the story has already built up, so the loss means something.
+7. **Hinata's fever.** Canon's fever comes in the Kamomedai quarterfinal and is one of Hinata's defining moments. Working plan: keep the fever and move it to the final, so Karasuno beat Kamomedai at full strength and lose the final with Hinata taken off. That keeps his canon lesson (Takeda pulling him because a body that can't play isn't strong enough) and gives the final loss a canon reason. Alternative: keep it at Kamomedai and have Karasuno win without him, which is team growth beyond Sho but takes the sting out of his moment.
+8. **Iwaizumi in Sho's 2nd year.** He graduates in March of Sho's 1st year, and in canon he goes on to study athletic training in the US [memory, check the wiki dump]. Working plan for "him or his associated team": Seijoh's next generation (Yahaba, Kyoutani, Kindaichi, Kunimi), with Iwaizumi helping them before he leaves, or a team he works with as a student trainer. Research before deciding: whether an open competition (for example the Emperor's Cup) can put a school team against university or club teams in Miyagi. Note the knock-on: two prelim losses to Seijoh would mean no nationals in Sho's 2nd year, so decide where the two defeats fall.
+9. **Yamaguchi without the captaincy.** Canon builds him toward captain. Working plan: give him a different leadership role he earns on his own terms (vice-captain, or the server and voice the team trusts in a crisis), shown through his own scenes, never as a consolation from Sho.
+10. **Timeline.** Dates for 2nd and 3rd year (graduation, entrance exams, Inter-High and Spring High calendars) build on the Dec 10 timeline audit (the "Rebuild the story timeline from the wiki" thread), not on the old canon table.

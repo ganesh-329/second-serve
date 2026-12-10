@@ -1665,7 +1665,7 @@ Tsukishima was changing into his indoor shoes. He went on doing it. "It's a club
 
 "No." Tsukishima straightened up and looked down at him. "Why do you even care? You've been playing for a week."
 
-Sho thought about how to answer that. There were true answers, and none of them could be said at a shoe locker on a Thursday. A desk. A clock at 3:14. Nine years of other people's Saturdays.
+Sho thought about how to answer that. The true answers were ones he couldn't give at a shoe locker on a Thursday. He hadn't been playing for a week. In his other life he'd played for twelve years, until the knee, and then spent nine more in a dark room watching other teams' matches on a screen, until the night his heart stopped at his desk at 3:14 in the morning. For nine years every match had belonged to somebody else. This Saturday's was his, and he didn't want to waste it.
 
 "I promised Hinata," he said. "That I'd try my hardest."
 
@@ -1833,7 +1833,7 @@ Then the dark-haired girl in glasses walked past the open doorway with a clipboa
 
 "Out of respect!"
 
-On the bench, Ennoshita and Narita and Kinoshita started a soft chant of "baldy, baldy, baldy" that Tanaka didn't even hear.
+On the bench, Ennoshita pressed a hand to his heart and breathed "Kiyoko-san" in Tanaka's voice. Narita and Kinoshita doubled over laughing. Tanaka didn't even hear them.
 
 Kiyoko sat down at the scoreboard, a flip chart on a stand, and turned it to 0 and 0, with her eyes on the chart.
 

@@ -41,6 +41,12 @@ THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file).
 - A shortened paragraph must keep its intent (Ganesh, Dec 7). Cut only when the reader can still tell what the beat was for: a joke, a reaction, a reason, a payoff. If a cut hides the point, restore enough to make it land. Example: in ch 2 the ball landing on Sho's head keeps "*Bonk.*" and Tanaka falling over laughing.
 - Never leave the reader guessing (Ganesh, Dec 7). If a line depends on something the reader hasn't been told or can't see (who has the key, why a character reacts the way he does, what a half-finished sentence was going to say, what a callback points to), say it on the page in plain words. A reaction needs a reason the reader can see; a trailing "..." must still make its meaning clear.
 
+## Canon, Takeda-sensei and the long-term plan (user, Dec 10)
+
+- Canon changes only slightly (Ganesh, Dec 10). Sho affects the matches near him, "but not that much". Canon reads, fixes and turning points stay with their owners: in the Inter-High Seijoh match Hinata shouts the quick calls, Oikawa decodes them himself and calls the early timeout on purpose to rattle Kageyama, and Suga's hand signals are the fix. Sho never solves a canon problem for someone else. Karasuno can also grow in good ways that don't come from Sho.
+- Sho's narration calls the advisor "Takeda-sensei", never bare "Takeda" (Ganesh, Dec 10). Dialogue keeps "Takeda-sensei" or "Sensei".
+- Long-term results (Ganesh, Dec 10) live in `planning/future/LONG_TERM_DIRECTION.md`: in Sho's 1st year Karasuno reach the Spring High final and lose it; his 2nd and 3rd years are planned there. Nothing a chapter says may contradict it. Don't build lore or chapters from it until Ganesh starts that work.
+
 ## Editorial pass on chapters 1 to 13 (user, Nov 23)
 
 The user's editorial prompt is saved verbatim at `planning/editorial/EDITORIAL_REVISION_PROMPT.md`. It is the review prompt for these chapters and it is binding: read it in full, never from memory, and never paraphrase it in its place. In short: restore natural, human-feeling prose; fix repetitive patterns, filler micro-actions, over-polished dialogue, overexplaining and forced literary description by judgement, not by banning; keep every chapter's soul; trim only what is truly redundant (a modest 5 to 10%, not a quota); split a chapter only for a real narrative reason; continuity is non-negotiable; when a sentence already works, leave it alone.

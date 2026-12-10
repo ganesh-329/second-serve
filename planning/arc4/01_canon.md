@@ -1,5 +1,7 @@
 # 01: Haikyuu Arc 4 canon, detailed (Spring High Miyagi prelims, manga ch ~98 to ~190, anime S2 ep 12 to 25 and S3 ep 1 to 10)
 
+> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
+
 Agent 1 of 10 (CANON). Method: 41 WebSearch calls. Every WebFetch failed on DNS or proxy blocks (haikyuu.fandom.com, breezewiki, antifandom, en.wikipedia.org, myanimelist.net, sites.google.com, animefillerguide, a fandom mirror on netlify, and HuggingFace through curl). So every [web] fact here comes from a **search snippet**, not a full page I read. That is weaker than reading the page: snippets get paraphrased by the search tool and sometimes disagree with each other. Where 2 snippets disagree I say so.
 
 Tags:
