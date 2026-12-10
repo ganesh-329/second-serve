@@ -1945,7 +1945,7 @@ He put the notebook away. On the far side, the big one crouched in the middle wi
 
 Kageyama looked at Hinata for a while. Then he went back to his spot and bent his knees.
 
-Date Tech served. Daichi passed it high. Hinata ran, and the big one ran with him, and Kageyama set the quick anyway, the way Hinata had asked.
+Date Tech served. Daichi passed it high. Hinata ran, and the big one ran with him, and Kageyama set the quick, the way Hinata had asked.
 
 The big one's hands were already there. The ball came off them hard, down at an angle behind Hinata's back, and the whole Karasuno bench leaned the same way.
 
@@ -1979,7 +1979,7 @@ On the bench Suga was clapping with his hands up by his face. He had stopped doi
 
 The rest of the set went the way it had been going before the big one caught up, only harder.
 
-Date Tech put 2 blockers on Hinata now, sometimes 3, and Hinata kept running into them on purpose, and Kageyama kept sending the ball wherever they weren't. Once Hinata got a quick through the gap between 2 blockers anyway, and landed, and looked at his own hand.
+Date Tech put 2 blockers on Hinata now, sometimes 3, and Hinata kept running into them on purpose, and Kageyama kept sending the ball wherever they weren't. Once Hinata got a quick through the gap between 2 blockers, and landed, and looked at his own hand.
 
 At 24-19 Asahi got a high ball on the left. The block was 2 men. He hit it off the top of their hands and out. The referee's arm went out.
 
@@ -2259,7 +2259,7 @@ Ukai's arms were folded. "Right now a high one's what the team needs."
 
 Suga had both hands on his knees.
 
-Asahi went up into it. The big one was there, and the number 1, and the captain with the band, all 3 of them. Asahi hit it into their hands anyway, as hard as Sho had seen anyone hit a ball in either life. It went through the top of the block. It clipped the tape, rolled along it, and dropped on the other side.
+Asahi went up into it. The big one was there, and the number 1, and the captain with the band, all 3 of them. Asahi hit it straight into their hands, as hard as Sho had seen anyone hit a ball in either life. It went through the top of the block. It clipped the tape, rolled along it, and dropped on the other side.
 
 The number 6 dove for it and missed by the width of a finger.
 
@@ -2460,7 +2460,7 @@ They went down the stairs in a line. Kageyama was the last one off the rail.
 
 ---
 
-On the bus Hinata fell asleep against the window before they'd left the parking lot, with his mouth open and a paper bag in his lap that Tanaka had put there anyway. 2 rows back, Nishinoya talked at Asahi about the foot save until he fell asleep against Asahi's arm in the middle of a sentence. Asahi sat very still and looked at his own right hand.
+On the bus Hinata fell asleep against the window before they'd left the parking lot, with his mouth open and a paper bag in his lap that Tanaka had put there just in case. 2 rows back, Nishinoya talked at Asahi about the foot save until he fell asleep against Asahi's arm in the middle of a sentence. Asahi sat very still and looked at his own right hand.
 
 Tanaka leaned across the aisle. "Oi. Kiyose. Did you tell your mom? About the katsu?"
 
@@ -2912,7 +2912,7 @@ On the scoreboard Seijoh was ahead by 3.
 
 The next rally Tanaka hit a cross past the end of the block and yelled so loud the bench jumped. Yamaguchi laughed out loud. Ennoshita clapped twice, hard. Tanaka came down with both fists up and pointed at the bench, and Sho put his own fist up, because it seemed like the thing to do.
 
-Karasuno served and lost the serve right back. Kageyama was in the front row now, and Hinata had rotated into the back row, so Kageyama had only two hitters in front with him, and Seijoh's blockers knew it. He took the 2nd ball off the net and tried a dump anyway, and Seijoh's other tall middle came across and blocked it flat. Oikawa watched from under the net with his head a little to one side. Kageyama's face stayed the same. His ears had gone red.
+Karasuno served and lost the serve right back. Kageyama was in the front row now, and Hinata had rotated into the back row, so Kageyama had only two hitters in front with him, and Seijoh's blockers knew it. He took the 2nd ball off the net and tried a dump, and Seijoh's other tall middle came across and blocked it flat. Oikawa watched from under the net with his head a little to one side. Kageyama's face stayed the same. His ears had gone red.
 
 The two teams traded side-outs for a few rallies, and then it was Kageyama's turn to serve. He bounced the ball, looked across at Oikawa, and threw it up too far in front of him. It came down toward the end line and he had to hit it with the heel of his hand to stay behind it. It went over soft. Seijoh's number 3 took it near the net, and Oikawa tapped it back so that the first touch on Karasuno's side was Kageyama's. Daichi put it up for Tanaka. Tanaka hit it, and it went into the block and out.
 
@@ -4708,7 +4708,7 @@ Kunimi landed and looked at Tsukishima's hands. Tsukishima walked back to his sp
 
 Deuce. After 24-24 you needed 2 in a row to win. Sho had explained it to Mio once, in May, and she'd said it was a stupid rule.
 
-Tsukishima went back to serve. It was a good float, deep, and Seijoh's pass went up anyway, and Oikawa set Hanamaki on the left. Hanamaki hit cross. Sho heard the slap of it, and Suga's "Daichi... no," and the ball hitting the floor.
+Tsukishima went back to serve. It was a good float, deep, and Seijoh passed it up, and Oikawa set Hanamaki on the left. Hanamaki hit cross. Sho heard the slap of it, and Suga's "Daichi... no," and the ball hitting the floor.
 
 24-25. Seijoh's match point, again.
 
@@ -5616,7 +5616,7 @@ The path was empty.
 
 Coach had texted everybody last night, 1 line, at 10:40: *Kiyose's out till Thursday. Eyes. Doctor's orders. Nobody throw anything at his face.* Tanaka had read it in bed 4 times. So he knew.
 
-He stood on the step anyway, with the key on his finger, and watched the bottom of the hill where the path came around by the shrine. A delivery bike went past on the road down there. The crow shifted its feet. 4:55. 4:58.
+He stood on the step with the key on his finger and watched the bottom of the hill where the path came around by the shrine. A delivery bike went past on the road down there. The crow shifted its feet. 4:55. 4:58.
 
 At 5:00 he went in.
 
@@ -5702,7 +5702,7 @@ Tanaka had stopped throwing at the wall. He stood there with the ball in his han
 
 Kageyama's hands had gone tight on the ball. Hinata was standing very straight with his fists at his sides. Neither of them looked at Tanaka.
 
-Hinata ran in anyway, eyes wide open, and jumped. Kageyama didn't set. The ball stayed in Kageyama's hands. Hinata came down with his hand still up in the air over nothing.
+Hinata ran in with his eyes wide open and jumped. Kageyama didn't set. The ball stayed in Kageyama's hands. Hinata came down with his hand still up in the air over nothing.
 
 "I'm not setting it," said Kageyama.
 

@@ -372,7 +372,7 @@ On the stage Yachi jumped every time Tanaka yelled. Her eyes went from the recei
 
 On the far court, Hinata and Kageyama had a cart of balls between them.
 
-They still weren't speaking. Ukai had put them on the far net together anyway, and Kageyama tossed and Hinata ran, and neither of them said a word. The 1st 2 went the old way. Hinata in the air before the ball left Kageyama's hands, his eyes shut, the ball arriving at his palm as if it had always been going there, the crack of it on the floor. On the stage Yachi leaned forward with her mouth open.
+They still weren't speaking. Ukai had put them on the far net together, and Kageyama tossed and Hinata ran, and neither of them said a word. The 1st 2 went the old way. Hinata in the air before the ball left Kageyama's hands, his eyes shut, the ball arriving at his palm as if it had always been going there, the crack of it on the floor. On the stage Yachi leaned forward with her mouth open.
 
 On the 3rd, Hinata kept his eyes open.
 
@@ -418,7 +418,7 @@ Sho stood at the end of the court.
 
 Oikawa had said it at the sink, after Seijoh. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, the day of the strange one, with Oikawa's serve coming at him and his whole head gone quiet.
 
-Today the eye hadn't fired. Today it had been an ordinary drill, an ordinary float, and he'd gone still anyway, every time, enough for Ennoshita to see it from the side of the court.
+Today the eye hadn't fired. Today it had been an ordinary drill, an ordinary float, and he'd gone still every time, enough for Ennoshita to see it from the side of the court.
 
 It was him now. His body had learned to stop and wait for the read, and it did it whether the eye came or not, and anybody who watched him for long enough could see it.
 
@@ -488,7 +488,7 @@ Math and English were on Tuesday. He finished both early and went through them t
 
 Classical was Thursday, 2nd period.
 
-On Wednesday the exams finished at noon, and at 1 o'clock Suga was at the window table in the library with the old paper-covered book. His own exams were the same days as Sho's. His English was Thursday, the same as Sho's Classical. He'd come in anyway, on his own revision afternoon.
+On Wednesday the exams finished at noon, and at 1 o'clock Suga was at the window table in the library with the old paper-covered book. His own exams were the same days as Sho's. His English was Thursday, the same as Sho's Classical. He'd come in on his own revision afternoon.
 
 "Last one," said Suga, and slid a practice paper across. "Then you go home and sleep, and I go home and cry over English."
 
@@ -835,7 +835,7 @@ Sho stood at the net with his fingers stinging and looked at his own hands.
 
 He'd been right about everything. The set, the cross, the angle. He'd been right too early.
 
-On the next one he waited, and Bokuto hit over him anyway, because Bokuto was 2 years older and had about 20 centimeters of jump on him. But on the one after that he waited, and Tsukishima waited next to him, and the ball hit Tsukishima's hands and came straight back down onto Fukurodani's floor. Bokuto stood looking at it with his mouth open, and for the next 3 rallies he hit everything into the net, and Akaashi set the middle and the right side and said "Bokuto-san" twice, quietly, until he came back.
+On the next one he waited, and Bokuto hit over him, because Bokuto was 2 years older and had about 20 centimeters of jump on him. But on the one after that he waited, and Tsukishima waited next to him, and the ball hit Tsukishima's hands and came straight back down onto Fukurodani's floor. Bokuto stood looking at it with his mouth open, and for the next 3 rallies he hit everything into the net, and Akaashi set the middle and the right side and said "Bokuto-san" twice, quietly, until he came back.
 
 Back in the back row Sho called the short ones. "Short!" when Akaashi tipped, and Daichi was there. "Line!" once, and Suga was there. He didn't call Tsukishima's blocks. Tsukishima would have looked at him.
 
@@ -2764,7 +2764,7 @@ The 1st hit the floor before Sho had moved.
 
 The 2nd hit him on the shoulder and went into the stage.
 
-The 3rd, he crossed out the line, and Bokuto turned in the air, the way he had on the 1st day, and hit the line anyway, and it went past Sho's right hand so close he felt the air of it.
+The 3rd, he crossed out the line, and Bokuto turned in the air, the way he had on the 1st day, and hit the line, and it went past Sho's right hand so close he felt the air of it.
 
 "3!" said Bokuto. "HEY! 4!"
 
@@ -3284,7 +3284,7 @@ It came up off his side, flat, the way the rule said, and stopped about halfway 
 
 Ukai was on his feet before he'd decided to be.
 
-He'd made that rule in June, standing under the awning by the drainpipe at the dinner after Seijoh, in the rain, with a boy whose eyes had stopped working together. He'd made it because of 21 all in the 2nd set, when he'd seen the kid miss a free ball he'd have eaten in his sleep, and blink at it, and he'd left him on for the rest of the set anyway, because they were winning and Ukai had wanted it. *It was mine,* he'd told the kid, *and I got it wrong.* He'd had a teammate once, under his grandfather, who'd played the last 2 sets of a match on an ankle that turned out to be broken, and nobody had said a word, because under the old man you didn't. Ukai had made a different rule. His own.
+He'd made that rule in June, standing under the awning by the drainpipe at the dinner after Seijoh, in the rain, with a boy whose eyes had stopped working together. He'd made it because of 21 all in the 2nd set, when he'd seen the kid miss a free ball he'd have eaten in his sleep, and blink at it, and he'd left him on for the rest of the set, because they were winning and Ukai had wanted it. *It was mine,* he'd told the kid, *and I got it wrong.* He'd had a teammate once, under his grandfather, who'd played the last 2 sets of a match on an ankle that turned out to be broken, and nobody had said a word, because under the old man you didn't. Ukai had made a different rule. His own.
 
 *Right hand, flat, to shoulder height. You come off. No argument. And I don't ask you anything in front of anybody.*
 
@@ -4289,7 +4289,7 @@ Tanaka had landed on the other side of the 3-meter line and was standing with hi
 
 Sho stood in the middle of the back row and let his hands come down out of the shape of the window.
 
-His right hand had stayed at his side all game. He noticed that, and said, under his breath, to the hand, anyway, the way Mio had told him to: "It's fine."
+His right hand had stayed at his side all game. He noticed that, and said under his breath to the hand, the way Mio had told him to: "It's fine."
 
 Then Tanaka hit him.
 
@@ -4865,7 +4865,7 @@ Hinata came down out of his decoy jump screaming and didn't stop moving and went
 
 Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run the ball down into the wall, came and stood over the pile with his hands on his knees, breathing hard, and laughing, actually laughing, the captain, out loud.
 
-From underneath all of them Sho could see, upside down, a slice of the bench. Asahi with the ice on his back, on his feet anyway, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
+From underneath all of them Sho could see, upside down, a slice of the bench. Asahi on his feet with the ice on his back, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
 
 And Ukai.
 
@@ -5579,7 +5579,7 @@ Mio put the 4 puddings in a row on the kitchen table and counted them with her f
 
 So he told her.
 
-He told her about Shinzen 1st, and Tanaka-senpai finishing it, and Nekoma, and the dump he'd crossed out, and Ubugawa. Then the final. He told her about set 2. The bad ball. Hinata running past it and giving it to him. Then he told her about set 3. Bokuto blocking him and shouting about it. The ball he'd wiped off Bokuto's little finger into the chairs. Daichi-san's hand on his back. Tsukishima at 23-23. He told her about the last ball in order, the way he'd tell it to Coach: where everybody was, why it had to be Bokuto, why it had to be the line, where he'd stood. He told her the ball had come exactly where he'd been standing, and that his arms had been exactly where they had to be, and that it had gone into the bench anyway.
+He told her about Shinzen 1st, and Tanaka-senpai finishing it, and Nekoma, and the dump he'd crossed out, and Ubugawa. Then the final. He told her about set 2. The bad ball. Hinata running past it and giving it to him. Then he told her about set 3. Bokuto blocking him and shouting about it. The ball he'd wiped off Bokuto's little finger into the chairs. Daichi-san's hand on his back. Tsukishima at 23-23. He told her about the last ball in order, the way he'd tell it to Coach: where everybody was, why it had to be Bokuto, why it had to be the line, where he'd stood. He told her the ball had come exactly where he'd been standing, and that his arms had been exactly where they had to be, and that it had gone into the bench.
 
 Mio listened with the spoon in her mouth. When he got to the bench, she took it out.
 

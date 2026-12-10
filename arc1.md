@@ -502,7 +502,7 @@ He thought about a setter yelling a name that belonged to somebody dead, and the
 
 A team had one of those.
 
-He wrote it anyway, small, in the box at the end of the line.
+He wrote it small, in the box at the end of the line.
 
 *Ace.*
 
@@ -2291,7 +2291,7 @@ He looked down at his feet.
 
 *Stop it,* he told himself. *Play the ball you can see.*
 
-Tanaka served. Tsukishima passed it, and Yamaguchi set Sho, and Sho waited and counted and hit it hard and cross, and Tanaka got his arms under it, and Kageyama set Hinata from a pass that was nowhere near him, and Hinata went anyway.
+Tanaka served. Tsukishima passed it, and Yamaguchi set Sho, and Sho waited and counted and hit it hard and cross, and Tanaka got his arms under it, and Kageyama set Hinata from a pass that was nowhere near him, and Hinata went.
 
 Sho played the ball he could see. He watched Hinata's run, which was coming from the right this time, and his shoulders, which were turned, and he took two steps to his left before Hinata left the floor, because a boy running that way at that speed couldn't hit anywhere else. He was right about the direction and wrong about the depth. The ball went down beside Tsukishima's left foot, short, half a meter in front of Sho's hands.
 
@@ -2928,7 +2928,7 @@ She considered this. "Am I in it?"
 
 "Good," she said, and went. He heard her laughing all the way down the hall.
 
-Tomorrow was Sunday. He set his alarm for 4:15 anyway, and looked at number 4 in the notebook, and moved the alarm to Monday. He put the new shoes, still in their box, at the end of the bed, where he'd see them. The jacket hung on the back of his chair, and the streetlight through the curtain caught the white letters across its back.
+Tomorrow was Sunday. He set his alarm for 4:15, and looked at number 4 in the notebook, and moved the alarm to Monday. He put the new shoes, still in their box, at the end of the bed, where he'd see them. The jacket hung on the back of his chair, and the streetlight through the curtain caught the white letters across its back.
 
 **Continuity (ch 6)**
 
@@ -3069,7 +3069,7 @@ Narita nodded.
 
 Kinoshita pointed his straw at him. "And if he's not lost?"
 
-"Then I'll know where the holes are anyway," said Ennoshita. He screwed his bread wrapper into a ball and threw it at the bin, and missed.
+"Then I'll know where the holes are," said Ennoshita. He screwed his bread wrapper into a ball and threw it at the bin, and missed.
 
 ---
 
@@ -3115,7 +3115,7 @@ It was most of it. The rest was that Kiyose had taken his spot, and a small, mea
 
 It was Ennoshita's turn. He passed the ball straight into Sugawara's hands, so that Sugawara didn't have to move them at all, and ran to the back of the line.
 
-Kiyose stepped up. Daichi sent him one a meter to his right. Kiyose watched it all the way onto his arms, as he'd been told, and his shoulders turned early anyway, and the ball went off toward the stage.
+Kiyose stepped up. Daichi sent him one a meter to his right. Kiyose watched it all the way onto his arms, as he'd been told, and his shoulders turned early, and the ball went off toward the stage.
 
 He stood looking at the stage with his mouth pressed tight. Then he ran to the back of the line.
 
@@ -3777,7 +3777,7 @@ Sho hit it high off the top of his fingertips, hard, and it went off them and ou
 
 9-7.
 
-He came down on both feet. He'd been doing it on purpose all set, *knees over toes*, and it cost him half a beat getting back, and he did it anyway. Then he turned around and lifted one hand at the Karasuno bench as he walked back to his spot.
+He came down on both feet. He'd been doing it on purpose all set, *knees over toes*, and paying for it with half a beat getting back. Then he turned around and lifted one hand at the Karasuno bench as he walked back to his spot.
 
 On the bench, Ennoshita lifted his bottle three centimeters off his knee. Sugawara, beside him, said something, and Ennoshita kept his eyes on the court.
 
@@ -4112,7 +4112,7 @@ He hit the ball at that hand. Hard and flat, at the fingertips. It went off them
 
 10-8.
 
-He came down on both feet, and it cost him half a beat getting back, and he did it anyway.
+He came down on both feet, and it cost him half a beat getting back.
 
 At 12-11, with Daichi serving, he did it again, off the other blocker's hand, and the ball went out toward the Karasuno bench, and Ennoshita moved his feet so it wouldn't hit them. 13-11.
 
@@ -5237,7 +5237,7 @@ She thought about it with her pencil in her mouth. "Still bad."
 
 "To twenty."
 
-"That's eleven more." She did it on her fingers anyway, to check. "That's ages."
+"That's eleven more." She checked it on her fingers. "That's ages."
 
 "Yes."
 
@@ -6404,7 +6404,7 @@ Sho landed.
 
 He didn't turn around to look at where the ball had gone. His left hand went down, by itself, and pressed against the side of his left knee.
 
-It didn't hurt. It hadn't hurt once in this body. His hand stayed there anyway, a beat too long, pressing on a joint that was perfectly fine.
+His hand stayed there a beat too long, pressing on a joint that had never hurt once in this body.
 
 A gym in Osaka. Floor wax. A setter calling his name and him not raising his hand.
 
@@ -7429,7 +7429,7 @@ Sugawara was watching Sho's neck, which was turning left, right, left, right, ev
 
 "Worth it, Suga-san."
 
-"Mm." Sugawara put a water bottle next to his foot. "Drink this anyway."
+"Mm." Sugawara put a water bottle next to his foot. "Drink this."
 
 Hinata missed a serve. Tanaka hit a ball past Yamamoto so hard that Yamamoto yelled at it. Karasuno went up 12 to 9, and the old man in Nekoma's chair raised a hand for a timeout.
 
