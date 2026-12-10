@@ -1,6 +1,6 @@
 # Chapter map (frozen Nov 14, Option B)
 
-The single source for old to new chapter numbers. Arc 1 is ch 1 to 18, Arc 2 ch 19 to 34, Arc 3 ch 35 to 50, Arc 4 (planned) ch 51 to 72. Historical planning reports (`planning/arc3/`, `planning/arc4/01` to `09`, `planning/revision/01` to `10`) keep the OLD numbers; read them through this table.
+The single source for old to new chapter numbers. Arc 1 is ch 1 to 18, Arc 2 ch 19 to 34, Arc 3 ch 35 to 50, Arc 4 (planned) ch 51 to 72. Historical planning reports (`planning/arc3/`, `planning/arc4/01` to `09` and `planning/arc4/BRIEF.md`, `planning/revision/01` to `10`) keep the OLD numbers; read them through this table.
 
 | Old | New | Title (current) | File |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ The single source for old to new chapter numbers. Arc 1 is ch 1 to 18, Arc 2 ch 
 | 19 | 23 | Ace | arc2.md |
 | 20 | 24 | Scouting Seijoh | arc2.md |
 | 21 | 25 | Set 1 | arc2.md |
-| 22 | 26 | 1 finger | arc2.md |
+| 22 | 26 | One finger | arc2.md |
 | 22 (2nd half) | 27 | Set 2 | arc2.md |
 | 23 | 28 | The rail (Mio) | arc2.md |
 | 24 | 29 | Set 3 | arc2.md |

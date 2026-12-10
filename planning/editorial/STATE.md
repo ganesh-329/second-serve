@@ -41,7 +41,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 23 | Ace | 3,778 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 24 | Scouting Seijoh | 3,500 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 25 | Set 1 | 4,290 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 26 | 1 finger | 3,376 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 26 | One finger | 3,376 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 27 | Set 2 | 4,326 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 28 | The rail (Mio) | 5,505 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 29 | Set 3 | 4,950 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
