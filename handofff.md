@@ -17,6 +17,8 @@ Read this first, then the story bible's "Canon and divergence", "Soul sheet", "P
 
 ## Status
 
+- **Dec 10: the Dec 5 editorial revisions of ch 15 to 49 are in the book**, merged with that day's edits (Seijoh rework, Takeda-sensei, datelines, culture lines, July camp, pattern purge). Nothing from either side was lost: a script checked all 442 paragraphs the Dec 10 edits touched. In ch 24 to 26 the canon rework won and only the drafts' style fixes were taken. Ch 50 still has no editorial pass. Report: project files second-serve/merge/MERGE_SUMMARY.md.
+
 - Chapter numbers in this file are the NEW numbering (Option B, Nov 14); see planning/revision/CHAPTER_MAP.md.
 - Arc 1 (ch 1 to 18) is done. It ends with the Nekoma loss.
 - Arc 2 (Inter-High prelims, ch 19 to 34) is underway. Ch 19 "Bracket" and ch 20 "Fly" (old ch 16 "The Map"), ch 21 "First Official Serve" (Tokonami, 25-12, 25-14), ch 22 "Iron Wall" (Date Tech set 1 to 12-9), ch 23 "Ace" (Date Tech won 25-19, 25-22), ch 24 "Scouting Seijoh" (end of day 1, family dinner, day 2 start vs Seijoh to Oikawa's early timeout) and ch 25 "Set 1" (Seijoh won set 1 25-15; Suga for Kageyama at 20-11) are written. Ch 22 is the first chapter under the Oct 30 dialogue rules: use it, with ch 25, as the dialogue model.

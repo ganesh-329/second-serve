@@ -30,41 +30,41 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 12 | 40 yen | 3,807 | light, no split | done | 1 | about 3,705 (-2.7%); in arc1.md Dec 4 |
 | 13 | Neighborhood | 3,411 | light, no split | done | 1 | about 3,420 (+0.3% after Ganesh's line fixes); in arc1.md Dec 4 |
 | 14 | Call for the ball | 3,180 | light (maker's assessment) | done | 1 | 2,994 (-5.8%); in arc1.md Dec 4 |
-| 15 | Rice cooker | 2,103 | light (maker's assessment) | awaiting-user-ok | 2 | 2,040 (-3.0%); revised/ch15.md + ch15_cont.md |
-| 16 | Prime number | 1,767 | light (maker's assessment) | awaiting-user-ok | 2 | 1,709 (-3.3%); revised/ch16.md + ch16_cont.md |
-| 17 | Garbage Dump | 2,307 | light (maker's assessment) | awaiting-user-ok | 1 | 2,281 (-1.1%); revised/ch17.md + ch17_cont.md |
-| 18 | Not a team yet | 2,279 | light (maker's assessment) | awaiting-user-ok | 2 | 2,236 (-1.9%); revised/ch18.md + ch18_cont.md |
-| 19 | Bracket | 1,951 | light (maker's assessment) | awaiting-user-ok | 2 | 1,891 (-3.1%); revised/ch19.md + ch19_cont.md |
-| 20 | Fly | 1,018 | light (maker's assessment) | awaiting-user-ok | 2 | 1,012 (-0.6%); revised/ch20.md + ch20_cont.md |
-| 21 | First Official Serve | 4,978 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 22 | Iron Wall | 3,497 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 23 | Ace | 3,778 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 24 | Scouting Seijoh | 3,500 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 25 | Set 1 | 4,290 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 26 | 1 finger | 3,376 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 27 | Set 2 | 4,326 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 28 | The rail (Mio) | 5,505 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 29 | Set 3 | 4,950 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 30 | Tall-kun | 3,552 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 31 | Dinner | 3,175 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 32 | The key (Tanaka) | 3,022 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 33 | Stay | 2,575 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 34 | Invitation | 3,855 | no Phase 1 entry (RUN.md: 5-line assessment) | queued | 0 | |
-| 35 | Red pen | 3,146 | light pass (RUN.md) | queued | 0 | |
-| 36 | Villager B | 3,355 | light pass (RUN.md) | queued | 0 | |
-| 37 | Flying falls | 4,513 | light pass (RUN.md) | queued | 0 | |
-| 38 | Read (Kenma) | 5,326 | light pass (RUN.md) | queued | 0 | |
-| 39 | Tape | 4,773 | light pass (RUN.md) | queued | 0 | |
-| 40 | Ikkei | 4,270 | light pass (RUN.md) | queued | 0 | |
-| 41 | Saitama | 5,384 | light pass (RUN.md) | queued | 0 | |
-| 42 | Moonrise | 3,451 | light pass (RUN.md) | queued | 0 | |
-| 43 | Hand up (Ukai) | 4,120 | light pass (RUN.md) | queued | 0 | |
-| 44 | All of it | 3,126 | light pass (RUN.md) | queued | 0 | |
-| 45 | Owls and cats | 2,818 | light pass (RUN.md) | queued | 0 | |
-| 46 | 4 into 1 | 3,000 | light pass (RUN.md) | queued | 0 | |
-| 47 | The lie | 3,155 | light pass (RUN.md) | queued | 0 | |
-| 48 | The last game | 2,846 | light pass (RUN.md) | queued | 0 | |
-| 49 | Last ball | 4,549 | light pass (RUN.md) | queued | 0 | |
+| 15 | Rice cooker | 2,103 | light (maker's assessment) | done | 2 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 16 | Prime number | 1,767 | light (maker's assessment) | done | 2 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 17 | Garbage Dump | 2,307 | light (maker's assessment) | done | 1 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 18 | Not a team yet | 2,279 | light (maker's assessment) | done | 2 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 19 | Bracket | 1,951 | light (maker's assessment) | done | 2 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 20 | Fly | 1,018 | light (maker's assessment) | done | 2 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 21 | First Official Serve | 4,978 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 22 | Iron Wall | 3,497 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 23 | Ace | 3,778 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 24 | Scouting Seijoh | 3,500 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 25 | Set 1 | 4,290 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 26 | 1 finger | 3,376 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 27 | Set 2 | 4,326 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 28 | The rail (Mio) | 5,505 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 29 | Set 3 | 4,950 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 30 | Tall-kun | 3,552 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 31 | Dinner | 3,175 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 32 | The key (Tanaka) | 3,022 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 33 | Stay | 2,575 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 34 | Invitation | 3,855 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 35 | Red pen | 3,146 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 36 | Villager B | 3,355 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 37 | Flying falls | 4,513 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 38 | Read (Kenma) | 5,326 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 39 | Tape | 4,773 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 40 | Ikkei | 4,270 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 41 | Saitama | 5,384 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 42 | Moonrise | 3,451 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 43 | Hand up (Ukai) | 4,120 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 44 | All of it | 3,126 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 45 | Owls and cats | 2,818 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 46 | 4 into 1 | 3,000 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 47 | The lie | 3,155 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 48 | The last game | 2,846 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 49 | Last ball | 4,549 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 50 | Barbecue | 3,785 | light pass (RUN.md) | queued | 0 | |
 | | **Total ch 1 to 13** | **55,895** | | | | |
 
