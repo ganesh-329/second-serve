@@ -24,6 +24,7 @@ PLAIN ENGLISH (Dec 4, revised Dec 8): every line, dialogue or narration, must be
 4. Use the active voice, not the passive.
 5. Use everyday English, not foreign phrases, scientific terms or jargon (volleyball terms a reader needs are fine).
 6. Break any of these rules sooner than write something awkward or unnatural.
+7. Check the grammar of every line, dialogue included, before it ships: correct prepositions, articles and word order, the way a native speaker would say it (Ganesh, Dec 10: Mio says "From One Piece.", not "In One Piece."). Casual speech is fine; wrong grammar is not.
 If a reader would have to stop and work out what a line means, or a line sounds stiff when read aloud, rewrite it with fuller, natural wording.
 
 AI PATTERNS (Dec 10, hard rule; full rule in planning/editorial/AI_PATTERNS.md)

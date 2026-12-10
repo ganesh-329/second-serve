@@ -24,6 +24,7 @@ Every line, dialogue or narration, must be plain English a reader understands on
 4. Use the active voice, not the passive.
 5. Use everyday English, not foreign phrases, scientific terms or jargon.
 6. Break any of these rules before writing anything barbarous or unnatural.
+7. Check the grammar of every line, dialogue included, before it ships: correct prepositions, articles and word order, the way a native speaker would say it (Ganesh, Dec 10: Mio says "From One Piece.", not "In One Piece."). Casual speech is fine; wrong grammar is not.
 If a line sounds stiff when read aloud, rewrite it with fuller, natural wording (Ganesh, Dec 8: the old "short words" and "cut every word" rules made drafts clipped and hard to read).
 Lines Ganesh flagged as hard to follow: "...I watched." (ch 9), "He just. Left." (ch 11), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 12).
 
