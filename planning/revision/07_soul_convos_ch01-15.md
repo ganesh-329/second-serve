@@ -1,5 +1,7 @@
 # 07: Soul and conversations, ch 1 to 15
 
+> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
+
 Report only. Built from: BRIEF.md; the bible's Soul sheet, Writing guide, Dialogue playbook, Sho sections and POV rules; arc3.md ch 41 to 45 (voice model), ch 33 (Kenma) and ch 38 (Ukai); arc1.md ch 1 to 15 in full; planning/arc3/09_continuity.md; greps of arc2.md and arc3.md for every arc 1 callback.
 
 Line refs: `a1:L`, `a2:L`, `a3:L` are lines in the CRLF-stripped copies (same numbering as the files). Sample lines are proposals in canon voice; "KEEP" marks lines already in the text that should stay word for word or close to it.

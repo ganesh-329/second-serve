@@ -2,6 +2,8 @@
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
+> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
+
 
 ## The job
 The author wants Arc 4 (Spring High Miyagi prelims, after the summer camp, through the final vs Shiratorizawa) researched EXTENSIVELY before any chapter is written. Arc 4's spine, from the author: **Sho is an ACE (outside hitter) being built.** Arc 3 built the all-rounder layer (receive, defense, the eye, the map). Arc 4 is where the ace program goes on the page: weight room, approach and reach, jump float, back-row attack, the high bad ball, the knee moment told to Coach 1st, and his 1st real "1 more". Everything you produce feeds a new bible section and a chapter-by-chapter Arc 4 outline.

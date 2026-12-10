@@ -1,5 +1,7 @@
 # 07: Training calendar. Sho's ace program from the Monday after camp to the Spring High Miyagi final
 
+> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
+
 Agent 7 of 10. Tags: [web: URL] = found in a search result or page this session; [memory] = from memory, unverified; [unsure] = a guess that needs checking; [design] = my invention for the fic. Fan wiki pages (haikyuu.fandom.com and a mirror) could not be fetched from this session (host blocked), so canon dates below come from search-result snippets of those pages, not from the pages themselves.
 
 ---

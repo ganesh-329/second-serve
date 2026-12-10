@@ -19,8 +19,9 @@ back, along with a strange, burning love of volleyball. Sho is one
 person with both lives: his own 15 years and Satoshi's 29. He has
 loving parents and a little sister, Mio (10), and lives a short walk
 from school. Satoshi grew up on Naruto, One Piece, Bleach and Gintama,
-but never saw Haikyuu, Kuroko or Blue Lock. Sho knows nothing of canon
-events or characters, or what his eyes are.
+but Haikyuu doesn't exist in his world, and he never saw Kuroko or
+Blue Lock. Sho knows nothing of canon events or characters, or what
+his eyes are.
  
 SHO
 - Body (user, Nov 22): tall (182 cm) and long-armed, with no base
@@ -40,18 +41,24 @@ SHO
  
 HARD RULES
 1. Canon is where the story starts. Characters, voices,
-   relationships and the big results I choose stay. Everything near
-   Sho bends: scores, rally order, who scores, what opponents adjust
-   to. A 13th player with a pro analyst's brain changes things, and
-   the story shows it. Never invent canon names; invented scores are
-   fine once Sho has changed a match. See "Canon and divergence".
+   relationships and the big results I choose stay. Sho changes canon
+   only slightly (Dec 10). Near him, scores, rally order and who
+   scores can bend, and the story shows it. Canon reads, fixes and
+   turning points stay with their owners (Oikawa decodes Hinata's
+   spoken calls; Suga's hand signals fix it). Karasuno can also grow
+   in good ways that don't come from Sho. Never invent canon names;
+   invented scores are fine once Sho has changed a match. See "Canon
+   and divergence".
 2. Sho has no system. No windows, quests or status screens in the
    story. All growth comes from training and matches shown on the page.
-3. Emperor's Eye partially awakens at Hinata's first freak quick in
-   the 3v3. After that it fires on its own, about 0.2s ahead, never on
-   command. Sho calls it "Observation Haki" and never learns its real
-   name. It fully awakens at Nationals vs Inarizaki. Follow the power
-   ladders in the KB for both eyes and their costs.
+3. The eye is grounded (Dec 4). It first fires at Hinata's first
+   freak quick in the 3v3. After that it fires on its own, about a
+   blink ahead, and training slowly lets him invite it. He sees
+   nothing that isn't there: he reads real tells (shoulders, hips,
+   wrists, weight, where a player looks), and for a moment time seems
+   to slow. Sho calls it "Observation Haki" in his head and never
+   learns another name. No named stages or levels (Nov 22). See
+   "The eye: how it grows" in the KB.
 4. Sho is the sub ace until Nationals. He comes in for Asahi or Tanaka
    at specific moments to change the pace, takes back-row receive like
    Daichi, and trains as libero only in practice and camps. Nishinoya
@@ -62,6 +69,8 @@ HARD RULES
    down to make Sho look good.
 7. Canon characters keep their canon voice and personality.
 8. Sho loses matches canon Karasuno loses, unless I say otherwise.
+   I have: in Sho's 1st year Karasuno reach the Spring High final
+   and lose it (Dec 10). Later years: planning/future/.
    Losing the match doesn't mean losing the chapter: inside a loss,
    Sho can be the reason a set is won.
 9. Every chapter carries the soul of its characters (see "Soul
@@ -79,7 +88,8 @@ CHAPTER FORMAT
 - End on a hook (a question, a threat, a reveal).
 - No status cards (retired Nov 22). Growth shows through training
   results, match performance and coach feedback.
-- Then a "Continuity" block: stat changes, new nouns, open threads,
+- Then a "Continuity" block: what changed (training numbers, coach
+  feedback), new nouns, open threads,
   and which canon event comes next.
  
 STYLE
@@ -87,7 +97,11 @@ STYLE
   that one character.
 - Short paragraphs, 1 to 3 sentences. Vary sentence length.
 - Volleyball action is concrete: who touched the ball, where, how.
-- No em dashes. No "not X, but Y" lines. No purple prose.
+- No em or en dashes. No negative parallelisms in any form. No purple
+  prose. Plain English, Japanese customs explained at first use,
+  numbers as words (full rules: NEW_CHAT_PROMPT.md).
+- Sho's narration calls the advisor "Takeda-sensei", never bare
+  "Takeda" (Dec 10).
 - Dialogue sounds like real teenagers and canon voices: mostly plain lines, humor from situations, sincere moments allowed to land.
 - Follow the writing guide in the KB: every side character wants
   something of their own, comedy beats are followed by quiet ones,
@@ -174,10 +188,10 @@ Early on his shifts are short, a few rotations at a time. His body can last, but
 | --- | --- | --- |
 | Blockers have read Karasuno's attack rhythm | Tanaka | Different tempo and angles reset the block |
 | Asahi gets stuffed and needs to reset | Asahi | Sho takes the ace sets for a rotation or two |
-| A tall block sits on Asahi (Date Tech, Shiratorizawa) | Asahi | Before Nationals: a flicker sometimes shows the gap. After: he reads it on command |
+| A tall block sits on Asahi (Date Tech, Shiratorizawa) | Asahi | He reads the blockers' real tells and the gap they leave; it gets more reliable with training |
 | Sho's serve lines up at a key moment | Either | Pinch serve, then stays on for the rally |
  
-After the eye awakens at Nationals, Sho's minutes grow. Whether he becomes a starter at Nationals is still open.
+Sho's minutes grow at Nationals as his body and his reads catch up. Whether he becomes a starter there is still open.
  
 ### Rules for the rivalry
  
@@ -209,7 +223,7 @@ So the libero role shows up in 2 places:
 | Wing spiker | Tanaka Ryunosuke | 2nd |
 | Libero | Nishinoya Yu | 2nd |
  
-Long term, Sho becomes Karasuno's ace once Asahi graduates, with Tanaka as the wing spiker who made him earn it.
+Long term, Sho becomes Karasuno's ace once Asahi graduates, with Tanaka as the wing spiker who made him earn it. In his 3rd year he is also captain (Ganesh, Dec 10; see `planning/future/LONG_TERM_DIRECTION.md`).
  
 **Open question:** Sho wears #13. Whether a 13th player forces a roster cut for official tournaments couldn't be confirmed on the wiki. If it does, that's a ready-made conflict with Kinoshita or Yamaguchi.
  
@@ -217,7 +231,7 @@ Long term, Sho becomes Karasuno's ace once Asahi graduates, with Tanaka as the w
  
 Arc 1 covers canon Ch 1 to 34 in 18 chapters and ends with the Nekoma loss. Sho knows nothing about Haikyuu's plot. He just loves volleyball, so every canon event is new to him. Chapter titles are working titles.
  
-**The 3v3 swap:** Sho takes Daichi's spot on Tsukishima and Yamaguchi's side, and Daichi watches as captain. When Hinata's first freak quick comes, Emperor's Eye partially awakens and Sho digs it on instinct. **Hinata's side still wins.** If Sho's side won, Kageyama would lose the setter spot and canon would fall apart. The eye doesn't fire again that match, and Sho can't make it.
+**The 3v3 swap:** Sho takes Daichi's spot on Tsukishima and Yamaguchi's side, and Daichi watches as captain. When Hinata's first freak quick comes, the eye fires for the first time and Sho digs it on instinct. **Hinata's side still wins.** If Sho's side won, Kageyama would lose the setter spot and canon would fall apart. The eye doesn't fire again that match, and Sho can't make it.
  
 | Ch | Working title | Canon ch | What happens | Sho's beat |
 | --- | --- | --- | --- | --- |
@@ -225,7 +239,7 @@ Arc 1 covers canon Ch 1 to 34 in 18 chapters and ends with the Nekoma loss. Sho 
 | 2 | The wig | 2 | A receive knocks off the vice principal's wig; Daichi throws Hinata and Kageyama out. Sho signs up | First practice: his body shanks passes his brain knows cold. He asks Daichi for extra reps without shame |
 | 3 | Dawn reps | 3 to 4 | Hinata and Kageyama practice at dawn with Suga's and Tanaka's help; Tsukishima and Yamaguchi mock them | Sho trains in the same gym and talks Suga into tossing for him too. Daichi puts him on Tsukishima's side for the 3v3 |
 | 4 | The King | 5 to 7 | 3v3 starts; Tsukishima needles Kageyama with "King of the Court" | Sho vs Tanaka at the net, first healthy rivalry beat. The ace instincts are there, the technique isn't |
-| 5 | Eyes closed | 7 to 8 | The freak quick is born | Emperor's Eye partially awakens: Sho sees Hinata's next swing a blink early; misses the 1st quick, digs the cut-across. In his head (never aloud) he wonders if it's Observation Haki |
+| 5 | Eyes closed | 7 to 8 | The freak quick is born | The eye fires for the first time: Sho reads Hinata's next swing a blink early; misses the 1st quick, digs the cut-across. In his head (never aloud) he wonders if it's Observation Haki |
 | 6 | Jackets | 9 | Hinata's side wins; all 4 first years join; jerseys handed out; Seijoh match announced | The eye won't fire again. Sho's first loss in this life; team jackets only (jersey numbers come before the Nekoma match). Rattled for a minute, then the notebook and a plan to train twice as hard |
 | 7 | Blue castle | 10 to 13 | Seijoh practice match: Sakanoshita, the bus, set 1 (lost); Hinata's nerves, serve to Kageyama's head | Sho starts in the 6th spot (Ennoshita's in canon) beside Daichi, Tanaka, Tsukishima, Hinata, Kageyama. Asahi and Noya aren't back yet |
 | 8 | Bottle cap | 10 to 13 | Set 2 | Sho on the wing; Ennoshita's read on Kindaichi drifting toward Kageyama; Sho uses it to score off Kunimi |
@@ -236,15 +250,15 @@ Arc 1 covers canon Ch 1 to 34 in 18 chapters and ends with the Nekoma loss. Sho 
 | 13 | Neighborhood | 20 to 22 | Match vs the Neighborhood Association; Suga steps aside; Asahi on the other side | Sho and Asahi face off, ace against ace |
 | 14 | Call for the ball | 23 to 24 | Asahi's spike gets blocked, Noya saves it, Asahi calls for it again and scores; Asahi and Noya rejoin. Neighborhood wins 2-0 | Asahi's moment stays his. Sho watches from across the net |
 | 15 | Rice cooker | 25 to 28 | Golden Week camp, days 1 to 3; stories of Ikkei's old training | Training grind. Neck-check drills (the Meta Vision seed) |
-| 16 | Prime number | 25 to 28 | Last camp day; Hinata gets #10; Nekoma arrives | Status card: Reception E to D, Meta Vision to Scanning. Gets #13; bench for Nekoma |
-| 17 | Garbage Dump | 29 to 32 | Nekoma practice match; Inuoka learns to block the quick | Kenma reads Sho. Scanning overloads and Sho freezes mid-rally |
+| 16 | Prime number | 25 to 28 | Last camp day; Hinata gets #10; Nekoma arrives | Receive and neck-check drills pay off on the page (no status card). Gets #13; bench for Nekoma |
+| 17 | Garbage Dump | 29 to 32 | Nekoma practice match; Inuoka learns to block the quick | Kenma reads Sho. Too many neck checks overload him and Sho freezes mid-rally |
 | 18 | Not a Team Yet | 33 to 34 | Nekoma wins 25-22, 25-23 and every rematch; Ukai: strong individuals, no team; promise to meet at Nationals | Hook: Inter-High is coming, and the eye fires when it wants, never when he asks |
  
 **Settled:** In canon, Ennoshita filled the 6th spot against Seijoh ([wiki](<https://haikyuu.fandom.com/wiki/Karasuno_vs_Aoba_Johsai_(Practice_Match)>)). Sho takes it instead. Ennoshita's real arc comes later at Wakutani South, so nothing he loses here matters.
  
 ## Canon plot timeline
  
-Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win over Shiratorizawa, Nationals quarterfinal loss to Kamomedai. Chapter numbers were checked on each chapter's wiki page; arc boundaries and anything marked \[U\] are inferred because the wiki's Arcs page wouldn't load. The "Sho hook" column is a suggestion, not canon.
+Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win over Shiratorizawa, Nationals quarterfinal loss to Kamomedai. Chapter numbers were checked on each chapter's wiki page; arc boundaries and anything marked \[U\] are inferred because the wiki's Arcs page wouldn't load. (Dec 10: the wiki dump in the repo now works. Where this table and the Dec 10 timeline audit differ, the audit wins. Rows the fic changes are marked **Fic**.) The "Sho hook" column is a suggestion, not canon.
  
 ### Arc 1: Team formation (about Ch 1 to 34)
  
@@ -253,13 +267,13 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
 | 1 | Yukigaoka vs Kitagawa Daiichi; Hinata meets Kageyama | Kitagawa wins | Story starts after this |
 | 2 | Hinata and Kageyama fight, knock off the vice principal's wig, get thrown out by Daichi |  | A stray ball from their fight hits Sho in the face; Satoshi's memories return. Sho signs up |
 | 3 to 4 \[U\] | Suga and Tanaka help them practice; Tsukishima and Yamaguchi mock them |  | Sho's body fails drills his brain knows cold |
-| 5 to 9 | 3v3: Hinata, Kageyama, Tanaka vs Tsukishima, Yamaguchi, Daichi. Kageyama's setter role on the line. Freak quick born | Hinata's side wins | Sho takes Daichi's spot; Emperor's Eye partially awakens and he digs the freak quick |
+| 5 to 9 | 3v3: Hinata, Kageyama, Tanaka vs Tsukishima, Yamaguchi, Daichi. Kageyama's setter role on the line. Freak quick born | Hinata's side wins | Sho takes Daichi's spot; the eye fires for the first time and he digs the freak quick |
 | 10 to 14 | Practice match vs Aoba Johsai; Oikawa pinch serves at 24-21 targeting Tsukishima | Karasuno 2-1 (set 3 25-23) | Sho starts in Ennoshita's spot; Oikawa notices his eyes |
 | 16 | Kageyama's Shiratorizawa rejection revealed; Nishinoya returns from suspension |  | Sho begs Noya to teach him receiving |
 | 18 | Asahi's backstory: blocked out vs Date Tech, quit |  |  |
 | 19 | Ukai Keishin agrees to coach (at first only until Nekoma) |  |  |
 | 20 to 24 | vs Neighborhood Association; Suga steps aside, Asahi and Noya return | Neighborhood wins 2-0 | Sho faces Asahi, ace against ace |
-| 25 to 33 | Golden Week camp; Hinata gets #10; Nekoma practice match | Nekoma 25-22, 25-23, wins every rematch | Kenma reads Sho; scanning overload, first freeze |
+| 25 to 33 | Golden Week camp; Hinata gets #10; Nekoma practice match | Nekoma 25-22, 25-23, wins every rematch | Kenma reads Sho; too many neck checks, first freeze |
  
 ### Arc 2: Inter-High (about Ch 35 to 71)
  
@@ -268,7 +282,7 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
 | 35 | Ukai lays out Miyagi's strong teams |  |  |
 | 37 to 40 | vs Tokonami; quick silences the arena | Won 25-12, 25-14 | Sho's first official serve |
 | 41 to 47 | vs Date Tech; Asahi beats the Iron Wall, Noya foot save | Won 25-19, 25-22 | Sho subs for Tanaka to change pace; Asahi's breakthrough stays his |
-| 48 to 69 \[start U\] | vs Aoba Johsai; Yamaguchi pinch serve at 15-15; final quick blocked | Lost 15-25, 25-23, 31-33 | Sho subs in set 3; one flicker, then nothing when he needs it most |
+| 48 to 69 \[start U\] | vs Aoba Johsai; Yamaguchi pinch serve at 15-15; final quick blocked | Lost 15-25, 25-23, 31-33 | **Fic:** Sho comes in for Asahi at 17-20 in set 2 and carries it to 25-23, then a nosebleed puts him out. Canon's signal story stays canon (Dec 10): Hinata shouts the calls and Oikawa decodes them in set 1 |
 | 69 | Takeda's speech; team cries over dinner |  |  |
 | 71 | 3rd years stay; Shiratorizawa wins Miyagi; Tokyo invite |  |  |
  
@@ -276,7 +290,7 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
  
 | Ch | Event | Result | Sho hook |
 | --- | --- | --- | --- |
-| 73 | Exams for the Tokyo camp; Tsukishima tutors; Yachi introduced |  | Satoshi's 29-year-old brain aces exams |
+| 73 | Exams for the Tokyo camp; Tsukishima tutors; Yachi introduced |  | Exams are easy for Satoshi's brain except Classical Japanese |
 | 75 | Yachi joins as manager |  |  |
 | 78 | Hinata and Kageyama fail, make-up tests, Saeko drives them | Loss to Fukurodani |  |
 | 80 to 81 | Lev read-blocks; Hinata wants eyes open on the quick | Loss to Nekoma |  |
@@ -292,12 +306,12 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
  
 | Ch | Event | Result | Sho hook |
 | --- | --- | --- | --- |
-| 99+ | vs Ougiminami | Won 25-16, 25-13 | Meta Vision field map (Lv1) forms |
+| 99+ | vs Ougiminami | Won 25-16, 25-13 | His court map takes its full shape |
 |  | vs Kakugawa (2m Hyakuzawa) | Won 2-0 | Sho vs a taller hitter |
 |  | vs Johzenji; Kageyama nosebleed, Narita in | Won 2-0 |  |
 |  | vs Wakutani South; Daichi injured, Ennoshita leads | Won 25-20, 20-25, 25-23 | Ennoshita's leadership stays his; Sho takes back-row receive |
 |  | vs Aoba Johsai rematch; Kyoutani debut, Yamaguchi floaters | Won 25-23, 26-28, 26-24 |  |
-| 170 to 188 | Final vs Shiratorizawa; Tsukishima blocks Ushijima, Hinata blocks Ushijima | Won 3-2 (16-25, 31-29, 18-25, 29-27, 21-19) | Sho vs Tendou's guess block; flickers come more often |
+| 170 to 188 | Final vs Shiratorizawa; Tsukishima blocks Ushijima, Hinata blocks Ushijima | Won 3-2 (16-25, 31-29, 18-25, 29-27, 21-19) | Sho vs Tendou's guess block; the eye comes more often |
  
 ### Arc 5: Tokyo Nationals (about Ch 191 to 369)
  
@@ -307,23 +321,24 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
 | 212 | Hinata learns to read spikes from above, split step |  |  |
 | 220 | Reunion; team adds jump serves |  |  |
 |  | vs Tsubakihara | Won 25-23, 25-23 |  |
-| \~291 \[U\] | vs Inarizaki; Tanaka's slump and comeback | Won 27-25, 16-25, 32-30 | Emperor's Eye awakens vs the twins' minus tempo. Tanaka's comeback stays his |
-| 294 to \~325 | vs Nekoma (Dumpster Battle) | Won 25-27, 26-24, 25-21 | First on-command reads vs Kenma's plans |
-| 365 to 367 | vs Kamomedai; Hinata's 39.1C fever, Tsukishima cramp | Lost 20-25, 25-22, 23-25 | Sho holds the team without Hinata, overuses the eye; canon loss stands |
+| \~291 \[U\] | vs Inarizaki; Tanaka's slump and comeback | Won 27-25, 16-25, 32-30 | Sho's reads meet the twins' minus tempo. Tanaka's comeback stays his |
+| 294 to \~325 | vs Nekoma (Dumpster Battle) | Won 25-27, 26-24, 25-21 | Sho vs Kenma's plans again |
+| 365 to 367 | vs Kamomedai; Hinata's 39.1C fever, Tsukishima cramp | Canon: lost 20-25, 25-22, 23-25. **Fic (Ganesh, Dec 10): Karasuno win** | How, and what happens to Hinata's fever, is open (planning/future) |
 |  | Champion: Ichibayashi beats Fukurodani \[set scores U\] |  |  |
+|  | **Fic (Ganesh, Dec 10): Karasuno reach the final and lose it** (best of 5) | Opponent open |  |
  
 ### Arc 6: Final arc (Ch 370 to 402)
  
 | Ch | Event |
 | --- | --- |
-| 370 | Later years: lose Inter-High final to Date Tech, round 3 Spring High to Inarizaki, 3rd year semifinal to Itachiyama (3rd place) |
+| 370 | Canon later years: lose Inter-High final to Date Tech, round 3 Spring High to Inarizaki, 3rd year semifinal to Itachiyama (3rd place). **Fic (Ganesh, Dec 10), replaces these:** 2nd year, two defeats tied to Iwaizumi; 3rd year, Sho is captain and Karasuno win one national title and finish runner-up in the other (planning/future) |
 | 371 to 377 | Hinata in Brazil beach volleyball with Heitor; meets Oikawa |
 | 378 to \~401 | MSBY Black Jackals beat Schweiden Adlers 3-1 (Nov 2018, Sendai) |
 | 402 | 2021 Tokyo Olympics: Japan vs Argentina; 2022 club final Hinata vs Kageyama |
  
 If Sho changes a result, mark the row so later chapters follow the new result.
 
-**Under review (Dec 10):** Ganesh wants first-year Karasuno to reach the Spring High final and lose there, and has set new second- and third-year results that replace the Arc 5 Kamomedai row ("canon loss stands") and the Arc 6 later-years row. See `planning/future/LONG_TERM_DIRECTION.md` (section C lists the open conflicts). These rows aren't changed yet.
+**Changed (Ganesh, Dec 10):** the Kamomedai, final and later-years rows above follow his plan. The open "how" questions (Hinata's fever, the final's opponent, Iwaizumi after he graduates, Yamaguchi without the captaincy) are in `planning/future/LONG_TERM_DIRECTION.md` section C.
  
 ### Sources
  
@@ -449,7 +464,7 @@ Pulled from the Haikyuu fandom wiki. Rows marked \[U\] couldn't be confirmed on 
 | [Shinzen](https://haikyuu.fandom.com/wiki/Shinzen_High) | Saitama | Summer camp host | Sasagawa Yoshiki | Fukurodani Group |
 | [Tsubakihara](https://haikyuu.fandom.com/wiki/Tsubakihara_Academy) | Kanagawa | "Tsubako" | Osado Tatsumi | Karasuno's first Nationals opponent |
 | [Inarizaki](https://haikyuu.fandom.com/wiki/Inarizaki_High) | Hyogo | Banner: no need for memories | Kurosu Norimune | Inter-High runner-up, 2nd seed, upset by Karasuno |
-| [Kamomedai](https://haikyuu.fandom.com/wiki/Kamomedai_High) | Nagano (per wiki) | Serve and block | Aaron Murphy | Hoshiumi's team, knocks Karasuno out |
+| [Kamomedai](https://haikyuu.fandom.com/wiki/Kamomedai_High) | Nagano (per wiki) | Serve and block | Aaron Murphy | Hoshiumi's team; knocks Karasuno out in canon (the fic changes this, Dec 10) |
 | [Itachiyama](https://haikyuu.fandom.com/wiki/Itachiyama_Institute) | Tokyo | Banner "Effort" | Unnamed | Inter-High champion, 1st seed, Sakusa |
 | [Mujinazaka](https://haikyuu.fandom.com/wiki/Mujinazaka_High) | Oita | Kiryu's team | Kuzuri Michiko | 30 Spring appearances |
 | [MSBY Black Jackals](https://haikyuu.fandom.com/wiki/MSBY_Black_Jackal) | Osaka, V.League D1 | Post-timeskip pros | Not on page | Hinata, Atsumu, Bokuto, Sakusa |
@@ -491,7 +506,7 @@ Pulled from the Haikyuu fandom wiki. Rows marked \[U\] couldn't be confirmed on 
  
 Spelling note: Spring High is read Haruko (春高).
  
-## Original nouns: Sho, his eyes and the status cards
+## Original nouns: Sho and his eyes
  
 These are the story's own rules. Canon never overrides them, and they never override canon outside Sho's direct reach.
  
@@ -509,7 +524,7 @@ These are the story's own rules. Canon never overrides them, and they never over
 | Position | Sub ace until Nationals, rotation sub for Asahi and Tanaka, takes back-row receive, all-rounder goal |
 | Jersey | 13 (1 to 12 are taken) |
 | Family | Warm, loving mother and father; little sister Kiyose Mio (10); house a short walk from Karasuno |
-| Anime brain | Satoshi grew up on Naruto, One Piece, Bleach, Gintama and more. He never saw Haikyuu, Kuroko or Blue Lock, so he has no idea what his eyes are |
+| Anime brain | Satoshi grew up on Naruto, One Piece, Bleach, Gintama and more. Haikyuu doesn't exist in his world, and he never saw Kuroko or Blue Lock, so he has no idea what his eyes are |
 | Dream | Pro, national team, best player in the world |
  
 ### Body
@@ -539,77 +554,46 @@ Modeled on Lloyd Frontera from The Greatest Estate Developer.
 - **Hard limit:** shameless about himself, never cruel to teammates. Rivalries stay healthy.
 **Under the jokes:** Sho is cold, calculating and deep. A shock rattles him for a beat, never longer, and he's never scared of his own power. He treats it as data: rattled, then analyze, then plan, then act. After the 3v3 he trains twice as hard, and he keeps doing it.
  
-### Emperor's Eye: power ladder
+### The eye: how it grows
  
 **THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause: years of volleyball and film changed how his eyes and nerves work, plus something more that came with his second life, which he can't explain (ch 6 gives his guess once; never a lecture). Keep the costs physical: tired or burning eyes, lost depth, headaches, and the read arriving later and less sure when he is worn out. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule.**
 
 Sho never learns the name. The name is an author's label for planning only; since Nov 22 it never appears in a chapter or after one. In the prose it's just something his eyes do.
 
-**User, Oct 30:** the eye is pure talent, not a debuff. It works like any muscle: the more he uses it, the more it adapts, and as his stats rise it becomes his to control. The early burning is a body meeting a new demand, and it fades. Nobody treats it as shocking, and Sho never announces it; it shows as his play changing, as he becomes an all-rounder. Reader-facing trait: *Elite Observational Genius*. Meta Vision's trait: *Long-Term Strategic Scrutiny*. See "Eyes as a weapon".
+**User, Oct 30:** the eye is pure talent, not a debuff. It works like any muscle: the more he uses it, the more it adapts, and as his body and training catch up it becomes his to control. The early burning is a body meeting a new demand, and it fades. Nobody treats it as shocking, and Sho never announces it; it shows as his play changing, as he becomes an all-rounder. Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See "Eyes as a weapon".
  
-| Stage | When | What it does | Cost / limit |
-| --- | --- | --- | --- |
-| Dormant | Ch 1 to 4 | Nothing yet. Satoshi's analyst habits only (film brain) | None |
-| Partial awakening | 3v3, Hinata's first freak quick | Sho sees Hinata's next swing a blink early (misses the 1st, digs the cut-across). From then on it fires on its own: for about a second he takes in one player all at once and knows the next move a blink ahead, never on command | Unreliable. Sho can't plan around it, so Ukai can't either |
-| Adapting | Arc 3, Tokyo to the Saitama week | Fires more often, mostly on studied players; can be held 2 or 3 rallies | Soreness that fades, then stops |
-| Conditioned | End of Arc 3 | Fires most rallies when he's settled and the player is studied; he can invite it in calm moments | Tired eyes after a long day, nothing more |
-| Full awakening (Lv1) | Nationals, vs Inarizaki | On command. 1 player, about 0.5s ahead | Fatigue; about 3 clean reads per set before it blurs |
-| Lv2 | 2nd year | 1 player at 0.7s, or 2 players at 0.3s. Reads the setter's body to call the set | Fewer headaches, still a per-set cap |
-| Lv3 | V.League | Reads a whole attacking play from the setter's first step | Drains focus; can't run it a full match |
-| Lv4 | National team | Reads, then baits: shows a hitter a fake gap and blocks the shot he made them take | The peak; a few uses per match |
+Growth in plain terms (Nov 22 and Dec 10: the old ladder's levels, from "Full awakening (Lv1)" at Inarizaki up to "Lv4 National team", are retired):
+
+| When | What it does | Cost / limit |
+| --- | --- | --- |
+| Ch 1 to 4 | Nothing yet. Satoshi's analyst habits only (film brain) | None |
+| 3v3 (ch 5) to ch 33 | Fires on its own, rarely: for about a second he takes in one player all at once and knows the next move a blink ahead. Can't be called. Misses Hinata's 1st quick, digs the cut-across | Unreliable; Sho can't plan around it, so Ukai can't either. Burning eyes and lost depth when he forces it (ch 27) |
+| Arc 3 | Fires more often, mostly on players he has studied; holds for 2 or 3 rallies | Soreness that fades, then stops |
+| End of Arc 3 on | Fires most rallies when he's settled and the player is studied; he can invite it in calm moments | Tired eyes after a long day; the read comes later and less sure when he's worn out |
+| Later (Nationals and after) | Grows only as far as training on the page earns. Planned in `planning/future/` when that work starts | Stays physical and limited; no power scaling |
  
-### Meta Vision: power ladder
+### Meta Vision: how the map grows
  
 Meta Vision is learned, grown from Satoshi's analyst habits, with no awakening. Sho doesn't know this name either. Like the eye's, it's an author's label for planning only and never appears in or after a chapter (Nov 22).
  
-| Stage | When | What it does | Cost / limit |
-| --- | --- | --- | --- |
-| Film brain | Start | Spots patterns between rallies, like rewinding tape | Too slow mid-rally |
-| Scanning | Golden Week to Tokyo camp | Neck checks before every serve and set; snapshots of all 12 players | Overload; freezes mid-rally (first time vs Nekoma) |
-| Field map (Lv1) | Spring High prelims | A top-down map in his head, updated every touch | Can't run it while the eye fires |
-| Predictive map (Lv2) | Nationals | The map plus where each player is about to go | Mental fatigue by the 3rd set |
-| Dual (eye inside the map) | Pro era | The eye's exact read placed inside the full map | Forced early: migraine and nosebleed |
+| When | What it does | Cost / limit |
+| --- | --- | --- |
+| Start | Spots patterns between rallies, like rewinding tape | Too slow mid-rally |
+| Golden Week to Tokyo camp | Neck checks before every serve and set; a snapshot of all 12 players | Overload; freezes mid-rally (first time vs Nekoma) |
+| Arc 3 | Sound, a wide gaze and a running file on players give him a rough picture of the other side that rules options out | Thins out when he's tired |
+| Spring High prelims | A fuller picture of both sides, updated every touch | Can't hold it while the eye fires |
+| Later | Grows only as far as the page earns it (planning/future) | Mental fatigue late in long matches |
 
-**Forced fusion, once (ch 27, set 2 vs Seijoh).** The eye fires on its own on Oikawa's serve, and Sho, already running his notebook lines as a crude map, holds on to it and keeps forcing it rally after rally. For 11 rallies (18-20 to 25-23) he plays like a much better player: early on serve receive, early on digs, and he calls Seijoh's attacks for his blockers. He doesn't keep it. The cost is the old cost pushed past its limit: burning eyes, a thumb of pressure behind them that grows into a migraine, depth perception sliding in and out, and a nosebleed after the last point. He's out for the rest of the match, and the depth comes and goes for days and is only properly back by the Wednesday clinic (ch 33). The eye goes back to firing on its own, at 0.2s, never on command, and Sho knows he can't do it again until something about him changes. The real fusion stays in the pro era.
+**Forced fusion, once (ch 27, set 2 vs Seijoh).** The eye fires on its own on Oikawa's serve, and Sho, already running his notebook lines as a crude map, holds on to it and keeps forcing it rally after rally. For 11 rallies (18-20 to 25-23) he plays like a much better player: early on serve receive, early on digs, and he calls Seijoh's attacks for his blockers. He doesn't keep it. The cost is the old cost pushed past its limit: burning eyes, a thumb of pressure behind them that grows into a migraine, depth perception sliding in and out, and a nosebleed after the last point. He's out for the rest of the match, and the depth comes and goes for days and is only properly back by the Wednesday clinic (ch 33). The eye goes back to firing on its own, about a blink ahead, never on command, and Sho knows he can't do it again until something about him changes. Whether he ever can is for the later plan (planning/future).
 
 **Why he forces it:** Satoshi lost his knee by training through 3 months of pain and telling nobody. Sho knows that. In ch 27 he does the same thing on a smaller scale, on purpose, for 1 set, with his eyes open. The story never says whether that was right. Mio, Ukai and Sho himself each answer it differently in the chapters after.
  
-### Status cards (RETIRED Nov 22: kept for history only)
+### Status cards (RETIRED Nov 22)
 
 **User, Nov 22: grounded tone.** The cards gave readers an easy way to track growth, but they fought the story's grounded presentation, and the Emperor's Eye and Meta Vision labels added a game-like progression. The story should feel like a sports novel. No more cards, letter grades or stage names in chapters. Growth shows through training results, match performance and coach feedback. The cards already in ch 1 and 5 are removed; the ones in arc3.md (ch 41, 44, 50) were removed Nov 22 (user: yes); ch 16 and any later card in ch 1 to 34 go as each chapter is revised. The Arc 4 plan's card lines (planning/arc4, "Status card plan") are retired too: write the growth as training results, match performance and coach feedback.
 
  
-Sho has no system. No windows, no quests, no shop, and he never sees a status screen.
- 
-- Cards go at the end of a chapter, only when a stat or skill changes rank.
-- Every rank change needs training or a match on the page that earned it. No free growth.
-- Cards name Emperor's Eye and Meta Vision even though Sho doesn't know them.
-### Stats (letter grades F to S)
- 
-| Stat | Start | Note |
-| --- | --- | --- |
-| Power | C | Strong body, no volleyball arm swing yet |
-| Jump | B | Physique carries him |
-| Speed | C | Good, nothing absurd |
-| Stamina | B | Toji-style conditioning, scaled down |
-| Reception | E | Knows the form, hands don't |
-| Serve | D | Ace memory, raw body |
-| Block | E | Height helps, timing doesn't |
-| Set | E | Reads well, raw hands |
-| Mentality | B | 29 years of losing |
-| Shamelessness | S | Joke stat for readers |
- 
-### Status card template
- 
-```
-[Kiyose Sho]
-Age: 15 | Height: 182cm | Karasuno #13
-Power: C   Jump: B   Speed: C   Stamina: B
-Reception: E   Serve: D   Block: E   Set: E
-Mentality: B   Shamelessness: S
-Emperor's Eye: Partial awakening
-Meta Vision: Film brain
-```
+Sho has no system. No windows, no quests, no shop, and he never sees a status screen. The old stat table and card template were deleted Dec 10 (they're in git history).
  
 ## Revision of ch 1 to 34 (old 1 to 29) (user decisions, Nov 13)
 
@@ -640,9 +624,10 @@ The user's call: the fic had turned into canon with a guy on the bench. Every ch
 **What stays from canon**
 
 - Who people are: personality, voice, history, relationships.
-- The big results the user picks. Arc 2: Karasuno beats Tokonami and Date Tech, then loses to Seijoh in 3 sets. Shiratorizawa wins Miyagi.
+- The big results the user picks. Arc 2: Karasuno beats Tokonami and Date Tech, then loses to Seijoh in 3 sets. Shiratorizawa wins Miyagi. Nationals: Karasuno reach the Spring High final and lose it (Ganesh, Dec 10).
 - A short protected list of moments that define someone else. They happen, and they stay with that person:
   - Asahi breaking Date Tech's wall (done, ch 23).
+  - Oikawa decoding Hinata's spoken calls in set 1 and calling the early timeout on purpose to rattle Kageyama; Suga's hand signals as the fix (Ganesh, Dec 10).
   - Tanaka's arc: the slump against Oikawa's serve, the self-slap, the comeback (done, ch 25), and later Inarizaki.
   - Kageyama coming back in set 2 changed by watching Suga, and asking his hitters what they want from his sets (canon, ep 22 "Evolution": "Kageyama begins to try to communicate with each of his teammates" and "tries to get a bit closer to Tsukishima").
   - Yamaguchi's pinch serve in set 3.
@@ -651,7 +636,8 @@ The user's call: the fic had turned into canon with a guy on the bench. Every ch
 
 **What bends**
 
-- Anything Sho touches. Scores, rally order, who scores, timeouts, what an opponent changes. If Sho is there, the match is different, and the story shows how.
+- What Sho touches, a little (Ganesh, Dec 10: canon changes "in a slight way"; Sho affects things, "but not that much"). Scores, rally order and who scores can bend near him, and the story shows how. Canon reads and turning points stay with their owners, and Sho never solves a canon problem for someone else.
+- Karasuno can grow in good ways that don't come from Sho (Ganesh, Dec 10: "I hope in addition of Sho there will be additional positive changes").
 - Opponents react to Sho. Oikawa especially: he noticed Sho on day 1, and from ch 26 he plays against him.
 - Ukai listens to Sho. Sho says what he saw; Ukai checks and decides.
 
@@ -729,7 +715,7 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 
 - **Noya:** wants to be the guardian behind everyone. Loud certainty is how he keeps people steady.
 - **Tsukishima:** won't care too much because his brother cared and got hurt. Plays smart, gives the minimum on purpose. Notices Sho noticing.
-- **Yamaguchi:** wants to matter on court before Tsukki notices he's trying. His float is a secret.
+- **Yamaguchi:** wants to matter on court before Tsukki notices he's trying. His float is a secret. Canon makes him captain in his 3rd year; in the fic Sho is captain (Ganesh, Dec 10), so Yamaguchi's growth needs a path of its own (planning/future).
 - **Ennoshita:** ran from practice once and came back. Watches everything; says little.
 
 ### Ukai Keishin (canon)
@@ -755,6 +741,7 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 ### Iwaizumi Hajime (canon)
 
 - Oikawa's childhood friend, the ace, the vice-captain. Keeps Oikawa honest ("Shittykawa"), headbutted him out of a slump in middle school. Plain, fair, rough. Doesn't play head games; hits hard.
+- **Later (Ganesh, Dec 10):** he's a 3rd year and graduates in March of Sho's 1st year, yet the plan has Karasuno lose twice to him or a team tied to him in Sho's 2nd year. How is open (planning/future).
 
 ### Kiyose Mio (fic)
 
@@ -792,8 +779,8 @@ Ends with the Seijoh loss and the Tokyo invite. Sho's thread from ch 26 to 27: h
 
 | Ch | Title | POV | What happens | Soul thread |
 | --- | --- | --- | --- | --- |
-| 19 to 25 | (written) | Sho | Tokonami, Date Tech, Seijoh set 1 | |
-| 26 | 1 finger | Sho | Set break: Sho takes his notebook to Ukai (Seijoh hears the spoken quick calls; hand signals fix it). Kageyama back, asks his hitters what they want (canon). Set 2 opens with the silent quick working. Oikawa sees where it came from. | Sho speaks instead of writing it down. |
+| 19 to 25 | (written) | Sho | Tokonami, Date Tech, Seijoh set 1. Ch 24 and 25 are being reworked to canon's signal story (Dec 10): Hinata shouts the calls, Oikawa decodes them and calls the early timeout on purpose, Kageyama panics, Suga comes in | |
+| 26 | 1 finger | Sho | Set break: Sho takes his notebook to Ukai, but with his own read (Seijoh's end blocker moves his outside hand late, after the hitter looks), since decoding the calls is Oikawa's and the fix is Suga's hand signal (Dec 10). Kageyama back, asks his hitters what they want (canon: Tsukishima's "consistent"). Set 2 opens with Hinata silent and the signals working. | Sho speaks instead of writing it down. |
 | 27 | Set 2 | Sho | At 17-20, on Oikawa's serve run, Ukai sends Sho in for Asahi to receive. The eye fires on its own; Sho holds it inside the notebook map and keeps forcing it. He takes Oikawa's serve, hits the line past Iwaizumi using the chin trick as bait, reads Seijoh's attacks for his blockers, tools Oikawa's block at 24-23, serves at set point and digs the last ball. Daichi kills it. 25-23. Then the nosebleed, depth gone, out for the match. Mio's voice from the rail | Twice as hard, and was it twice as smart? |
 | 28 | The rail | Mio | From the stands: watching her brother play set 2 without knowing volleyball; the blood; Dad; wanting to go down; set 3 starts | What Mio has been afraid of since spring, and what she does about it |
 | 29 | Set 3 | Sho | On the bench, eyes half useless, hearing more than seeing. Oikawa adjusts. Yamaguchi's pinch serve. Deuce. The final quick blocked. 31-33 (canon score; Sho isn't on court for it) | Sitting behind glass again, the exact thing he swore off |
@@ -812,10 +799,10 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 ### The user's direction (Oct 30, verbatim in spirit)
 
 - **The eye is pure talent, dug out. It is not a debuff.** The eye works like any muscle: the more he uses it, the more it adapts, and it becomes his weapon. The burning was a body meeting a new demand for the 1st time. It fades with use.
-- **As his stats rise, the power becomes his to control.**
+- **As his body and training catch up, the power becomes his to control.**
 - **Nobody, including Sho, treats it as shocking.** No dramatic talk about burning eyes. He doesn't announce anything. **His play changes.** He is gradually becoming the all-rounder.
 - **Ukai reads it as volleyball IQ:** elite anticipation, elite reaction, reading the game early. That interpretation keeps the eye secret without Sho saying a word.
-- **Named traits (reader-facing, on status cards):** *Elite Observational Genius* (the eye) and *Long-Term Strategic Scrutiny* (Meta Vision: the analyst's habit of studying people across days and matches until their patterns are his).
+- **Planning labels (never in prose; status cards are retired):** *Elite Observational Genius* (the eye) and *Long-Term Strategic Scrutiny* (Meta Vision: the analyst's habit of studying people across days and matches until their patterns are his).
 
 ### The doctrine
 
@@ -834,10 +821,10 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 
 | Stage | When | What it does | What it costs |
 | --- | --- | --- | --- |
-| Partial awakening | Ch 5 to 33 | Fires on its own, rarely; holding it was beyond his body (ch 27) | Burning; depth loss when held |
+| First firings | Ch 5 to 33 | Fires on its own, rarely; holding it was beyond his body (ch 27) | Burning; depth loss when held |
 | **Adapting** | Arc 3, first trip to the middle of the Saitama week | Fires more often, mostly on studied players; he can hold it 2 or 3 rallies | Soreness that fades by the next morning, then by the next set |
-| **Conditioned** | End of Arc 3 (status card) | Fires most rallies he's settled and the player is studied; he can **invite** it in calm moments (between serves, on a known setter) and it often comes | Tired eyes after a long day, like tired legs. Nothing more |
-| Full awakening (Lv1) | Nationals, vs Inarizaki (unchanged) | On command, 1 player, about 0.5s ahead | As in the original ladder, now as fatigue rather than injury |
+| **Conditioned** | End of Arc 3 | Fires most rallies he's settled and the player is studied; he can **invite** it in calm moments (between serves, on a known setter) and it often comes | Tired eyes after a long day, like tired legs. Nothing more |
+| Later | Nationals and after | Grows only as far as training on the page earns (planning/future); no levels | Physical and limited |
 
 - **The doctor thread closes quietly:** at a check-up before the Saitama week, the fly test is clean and the convergence numbers are better than in June. "Your eyes have adapted. Like any muscle you train." No MRI. The hand-up rule from ch 31 stays on the books and is barely used (see ch 43).
 - **The secret stays a secret because nobody needs to ask:** Ukai, Takeda, the team and the Tokyo coaches see reading, anticipation, reflexes. Oikawa's "strange one" becomes, to Kageyama, "he sees it early". Only Ikkei comes close, and he never names it.
@@ -846,25 +833,25 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 
 ### Meta Vision (Long-Term Strategic Scrutiny): Arc 3 substages
 
-| Stage | What it does | Earned by | Card |
+| Stage | What it does | Earned by | When |
 | --- | --- | --- | --- |
-| Scanning (start) | Eyes-only scan of all 12 before serves; 2 checks max in a rally | Arc 1 to 2 | On the card |
-| Sound layer | Reads passes, sets and hits on his own side by sound, eyes free | Tanaka's 5 a.m. chalk scores; eyes-shut drills; the noisy Tokyo gym at first | No card |
-| Wide gaze | Gaze on 1 anchor, the rest in peripheral vision | Ikkei ("Shut them for the ones you don't need. You'll still hear it."); Yaku | No card |
-| **Half map** | A wordless map of the opponent's side, own side by ear; rules options out; a running file on every Tokyo setter and hitter | 2 camps of volume; the 3rd gym; Owls vs Cats | **Arc 3 end card** |
-| Field map Lv1 | The full top-down map | Spring High prelims (Ougiminami) | Arc 4 |
+| Scanning (start) | Eyes-only scan of all 12 before serves; 2 checks max in a rally | Arc 1 to 2 | Arc 1 to 2 |
+| Sound layer | Reads passes, sets and hits on his own side by sound, eyes free | Tanaka's 5 a.m. chalk scores; eyes-shut drills; the noisy Tokyo gym at first | Arc 3 |
+| Wide gaze | Gaze on 1 anchor, the rest in peripheral vision | Ikkei ("Shut them for the ones you don't need. You'll still hear it."); Yaku | Arc 3 |
+| **Half map** | A wordless map of the opponent's side, own side by ear; rules options out; a running file on every Tokyo setter and hitter | 2 camps of volume; the 3rd gym; Owls vs Cats | End of Arc 3 |
+| Full map | The full picture of both sides | Spring High prelims (Ougiminami) | Arc 4 |
 
 ### The all-rounder (how his play changes, skill by skill)
 
 | Skill | Start of Arc 3 | How it changes on the page | End of Arc 3 |
 | --- | --- | --- | --- |
-| Reception | D | Reads the server's shoulder and toss, moves early, then Yaku fixes his feet ("You see it fine. Your feet are late.") | **C** |
+| Reception | Shaky on hard serves | Reads the server's shoulder and toss, moves early, then Yaku fixes his feet ("You see it fine. Your feet are late.") | Passes most jump serves (Yaku's 10) |
 | Dig / defense | (part of Reception) | Stands in the hitter's line before the swing; digs Bokuto in the 3rd gym (1, then 3, then 6 a night) | Visible weapon |
-| Block | E | Stops jumping early; learns to wait; voice and position more than hands; a soft block that channels the ball to Noya | **D** |
-| Set | E | Emergency 2nd ball: calls "Mine!" and sends a high set to the side with the smaller block; Akaashi teaches him hands | **D** |
-| Serve | D | Target selection: the weakest passer, the new sub, the ace; a float that's visibly worse than Yamaguchi's but goes where he wants | **C** |
-| Attack | (Power C) | Off-speed into the space the map shows empty; tools a still hand on purpose | Smarter, not stronger |
-| Mentality | B | Being read by Tokyo, then outgrowing it | **A** |
+| Block | Jumps early | Stops jumping early; learns to wait; voice and position more than hands; a soft block that channels the ball to Noya | Waits; channels the ball to Noya |
+| Set | Only by accident | Emergency 2nd ball: calls "Mine!" and sends a high set to the side with the smaller block; Akaashi teaches him hands | A usable high set |
+| Serve | A plain float | Target selection: the weakest passer, the new sub, the ace; a float that's visibly worse than Yamaguchi's but goes where he wants | A float that goes where he wants |
+| Attack | Thin arms | Off-speed into the space the map shows empty; tools a still hand on purpose | Smarter, not stronger |
+| Mentality | Rattled by being read | Being read by Tokyo, then outgrowing it | Laughs it off and adjusts |
 
 By Spring High prelims, Ukai has a 1st year he can put in for anyone in the back row or on the wing.
 
@@ -894,7 +881,7 @@ Nobody names the eye. Everybody explains it as something else:
 | Kuroo | "He reads the block, so give him one to read." | Ignores the chin bait; trades a look at the notebook: "You missed one." Tsukishima's lessons stay Tsukishima's |
 | Akaashi (#5, Satoshi's old number) | Someone to manage | Disguises sets; teaches Sho setting; the closest mirror |
 | Bokuto | A digger he can hit at | "Akaashi! He wants 50!" |
-| Yaku | Good eyes, late feet | Receive mentor; Reception D to C |
+| Yaku | Good eyes, late feet | Receive mentor; his passing steadies |
 | Nekomata | "Lookers get tired." Then, watching him not get tired: "Hm." | Shows Sho tape: "You'd make a fine analyst." "I'd rather play." |
 | Ukai Ikkei | Closest: "He sees the hit before the hitter." | "Your feet wait for it. Stop waiting for sometimes." "Look at what can't happen." |
 | Oikawa (via Kageyama) | "The strange one" | Kageyama: "He sees it early." Oikawa's canon advice to Kageyama stays his |
@@ -924,8 +911,8 @@ The doctor's limits from ch 33 lift as the eyes adapt: Brock string with Dad hol
 | **Strength** (gym, 3 x 40 min a week, off court, logged) | Technique before load. Lower: goblet squat to front squat, Romanian deadlift, split squats, step-downs, hip thrusts, calf raises. **Knee armor (the ACL lesson):** Nordic hamstring curls, single-leg landings held 3 seconds, lateral band walks, deceleration and cutting drills, knees tracking over toes (never caving in). Upper: push-ups to light bench, rows, pull-ups. **Shoulder armor (an ace's shoulder takes 1000s of swings):** band external rotations, Y-T-W raises, scapular work, thoracic mobility. Core: anti-rotation holds, rotational medicine-ball throws (the arm swing's power comes from the hips and trunk) | Squat and Nordic numbers in the notebook; Mio counts reps at home |
 | **Jump** | The 4-step approach and its penultimate step; arm drive; low-volume plyometrics (box jumps; depth jumps only once the landing is perfect); approach jumps measured against a tape mark on the gym wall | **Spike reach**: about 318 cm now, 325 by the Spring High prelims, 335 in his 2nd year (Satoshi peaked at 340 in college). Mio's notebook gets a *REACH* page |
 | **Arm swing and hitting** | Bow and arrow, high elbow, contact at full reach in front of the hitting shoulder, wrist snap. **The same approach for line and cross** (he knows tells, so he builds an approach nobody can read: the mirror of Kenma and Akaashi reading him). Tool the block (wipe off the outside hand: he did it to Kuroo in arc 1). Roll shot and off-speed (Blind Spot). **The high ball out of system**, the ace's real job: kill the bad set when everything's gone wrong (Asahi's soul). **Back-row attack** (pipe and D), because he lives in the back row: pass, then attack from behind the 3 m line. Transition footwork after a dig | Kills off bad sets out of 10; hitting error rate; tooled blocks |
-| **Serve** | Float targeting now (Sogeking; Serve D to C at the end of Arc 3). **Jump float** in Arc 4, his own (Asahi owns Karasuno's jump spin serve; Yamaguchi owns the float). A jump spin serve in his 2nd year | Serve C to B in Arc 4 |
-| **The eye and the map, for attack** | Reading the block instead of the hitter (Arc 4 rule, Nov 12: the eye never reads blockers in Arc 4; the map reads the block; blocker reads wait for Inarizaki). Original seed: the blockers' hands a blink early (Arc 4 seed; the eye stays rare and uninvited there). At Inarizaki (Full awakening Lv1, on command, 1 player) the player can be a blocker. The map shows the hole; the arm finds it. "The ace who sees" | (story beats, not numbers) |
+| **Serve** | Float targeting now (Sogeking). **Jump float** in Arc 4, his own (Asahi owns Karasuno's jump spin serve; Yamaguchi owns the float). A jump spin serve in his 2nd year | Serves in out of 10, aimed |
+| **The eye and the map, for attack** | Reading the block instead of the hitter (Arc 4 rule, Nov 12: the eye never reads blockers in Arc 4; the map reads the block; blocker reads wait for Inarizaki). Original seed: the blockers' hands a blink early (Arc 4 seed; the eye stays rare and uninvited there). At Inarizaki the eye may start reading a blocker, if training has earned it (no levels). The map shows the hole; the arm finds it. "The ace who sees" | (story beats, not numbers) |
 | **Body and recovery** | Food (Mom's rice and onigiri, protein, "eat, that's training" from Ukai); sleep; growth (182 cm, still growing; about 185 to 187 by 3rd year); the knee rule above; eye rest stays as before | Height on the kitchen door frame (Dad's pencil) |
 
 **Who helps (each from their own want; protected moments stay with their owners).**
@@ -939,9 +926,9 @@ The doctor's limits from ch 33 lift as the eyes adapt: Brock string with Dad hol
 
 **Timeline.**
 - **Arc 3 (rest of it, ch 43 to 50): seed only, lightly.** Ch 43 (Ukai POV): Ukai watches his arm swing in warm-up and admits he's been using an ace as a passer with a serve; asks Takeda about a weight room. Ch 48 to 49: on the last day Sho plays wing and gets the high bad ball at least once (1 kill, 1 blocked). Ch 50 (barbecue): the aces talk (top 3 aces), Satoshi's reaction is an ace's; the new notebook's 1st page carries ace lines (reach, the knee rule, "1 more").
-- **Arc 4 (Spring High prelims):** the program on the page: weight room 3 times a week; approach and reach marks; jump float; the knee moment (tells Coach 1st); plays wing for Tanaka and Asahi more; back-row attack becomes a weapon; **the 1st "1 more"**. Power C to B by the end of Arc 4; Serve C to B.
-- **Arc 5 (Spring High nationals):** sub ace who matters; Inarizaki: the eye on command, possibly on the block.
-- **2nd year:** Karasuno's ace. Power B to A, Jump B to A.
+- **Arc 4 (Spring High prelims):** the program on the page: weight room 3 times a week; approach and reach marks; jump float; the knee moment (tells Coach 1st); plays wing for Tanaka and Asahi more; back-row attack becomes a weapon; **the 1st "1 more"**. By the end of Arc 4 his arms and serve are visibly stronger, shown in numbers on the page.
+- **Arc 5 (Spring High nationals):** sub ace who matters; Karasuno reach the final and lose it (Ganesh, Dec 10).
+- **2nd year:** Karasuno's ace, with the arms and jump to match. **3rd year:** ace and captain (Ganesh, Dec 10). See `planning/future/LONG_TERM_DIRECTION.md`.
 
 **Guardrails.** Never let receive chapters forget he's an ace (1 line of the ace per chapter is enough). Never make strength a montage: 1 concrete exercise, 1 number, 1 person counting. Never let the gym become the knee again: pain means hand up, every time.
 
@@ -970,23 +957,20 @@ Canon venues (03_canon): trip 1 is a weekend of away games at **Fukurodani Acade
 | 38 | Read | **Kenma (surprise POV 1)** | 79 to 81 | Fooled by a decoy | From outside: how readable Sho is, and how much he's improved since May. Lev's arc stays Lev's. Loss to Nekoma |
 | 39 | Tape | Sho | 82 | No eye | Sho watches his own stillness tell on Yachi's camcorder. Hinata and Kageyama's fight; Tanaka breaks it up (theirs). Mio starts her own notebook |
 | 40 | Ikkei | Sho | 83 to 84 | Ruling options out, seeded | Ukai takes Sho to his grandfather on a different day from Hinata's lessons. Kageyama comes back from Oikawa: "He asked if you still squint." |
-| 41 | Saitama | Sho | 85 to 86 | The eye holds 2 rallies without soreness for the 1st time | The week at Shinzen. Doctor's check-up before leaving: "adapted, like any muscle." Begs Yaku for reps. Reception D to C. Serve targeting on Ubugawa |
+| 41 | Saitama | Sho | 85 to 86 | The eye holds 2 rallies without soreness for the 1st time | The week at Shinzen. Doctor's check-up before leaving: "adapted, like any muscle." Begs Yaku for reps; his passing steadies. Serve targeting on Ubugawa |
 | 42 | Moonrise | Sho | 87 to 89 | **He invites the eye for the 1st time** (on Bokuto, in the 3rd gym) and it comes | Akaashi sets, Sho digs Bokuto 6 times. The moonrise night itself is Tsukishima and Yamaguchi's; Sho has left the gym before it |
 | 43 | Hand up | **Ukai (surprise POV 2)** | (fic camp game) | Ukai watches Sho's play change | Ukai sees a 1st year become an all-rounder in a week: the dig, the block that finally waits, the 2nd-ball set, the serve at the right man. Once, out of habit, Sho's hand twitches toward the rule. Ukai: "Burning?" "...No." "Then stay on." Ukai's word for it: IQ |
-| 44 | All of it | Sho | (fic) | Notebook of every Tokyo setter | Phone call: tells Mio all of it. Akaashi teaches him hands (Set E to D). Nekomata's tape: "You'd make a fine analyst." "I'd rather play." |
+| 44 | All of it | Sho | (fic) | Notebook of every Tokyo setter | Phone call: tells Mio all of it. Akaashi teaches him hands. Nekomata's tape: "You'd make a fine analyst." "I'd rather play." |
 | 45 | Owls and cats | Sho | 90 to 91 | Map only | 3v3 lineups untouched (canon). Hinata: "What's yours?" |
 | 46 | 4 into 1 | Sho | (fic; flips the ch 91 Shinzen game) | Eye and map agree on Shinzen's setter | Karasuno beats Shinzen 25-23 (user approved). Sho as the all-rounder: the dig, the call, the serve; Tanaka finishes it |
 | 47 | The lie | Sho | (fic, last day game 1) | **Showcase:** the lie + ears + Half map + the eye he invites; Kai | Nekoma. He fakes the stillness Kenma learned to read and digs 2. Tanaka: "FACE LIES!" Nekomata calls a timeout for #13. Kenma switches to his feet and wins it 26-24 with a dump into the 1 spot the map ruled out. "You patched it." "Mostly." |
 | 48 | The last game | Sho | 92 to 94 | 1 rally where map and eye run together | Last day games 2 and 3: Ubugawa (brief), then the canon final vs Fukurodani. The new quick lands (theirs). Sho on court every set |
 | 49 | Last ball | Sho | 94 to 96 | Map right on Bokuto's last ball; arms not enough | Fukurodani wins (canon). Kageyama: "You were there. All 3." Penalty dives, laughing |
-| 50 | Barbecue | Sho | 96 to 98 | None | The aces talk (canon speaker unconfirmed). Little Giant: "Matsumoto. Number 5." Home: Mio, "fast-forward", magnet to January. New notebook, new 1st page. **Status card** (below). Hook into Spring High |
+| 50 | Barbecue | Sho | 96 to 98 | None | The aces talk (canon speaker unconfirmed). Little Giant: "Matsumoto. Number 5." Home: Mio, "fast-forward", magnet to January. New notebook, new 1st page. Hook into Spring High |
 
-### Status card plan
+### Status card plan (retired Nov 22)
 
-- **Ch 34:** none (Arc 2 cost him and earned no rank).
-- **Ch 41:** Reception D to C (written; Yaku's 10). The eye's "Adapting" stage stays prose-only; the card reads Partial awakening until ch 50.
-- **Ch 44:** Set E to D.
-- **Ch 50 (end of Arc 3):** Block E to D, Serve D to C, Mentality B to A. (Power stays C at the end of Arc 3; the ace path moves it to B by the end of Arc 4: see "The ace path".) Emperor's Eye: Conditioned (trait: Elite Observational Genius). Meta Vision: Half map (trait: Long-Term Strategic Scrutiny).
+None. The cards in ch 41, 44 and 50 were removed. Growth shows in training numbers, match play and what coaches say.
 
 ## Arc 4 outline: Spring High Miyagi prelims (ch 51 to 72, planned Nov 12)
 
@@ -1001,13 +985,13 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 
 ### Other decisions (structure report's picks; change them here if needed)
 
-- **Calendar:** weight room opens Mon Aug 19; 1st stage Sat Aug 31 (Ougiminami, Kakugawa); representative round Fri Oct 25 (Johzenji, Wakutani South), Sat Oct 26 (Seijoh), Sun Oct 27 (final). Sourced only by an official-timeline snippet (07); weekdays are the fic's.
-- **The jump float is Shimada's serve coming back** (Arc 1 cues, 3 jump floats in ch 21). Back in training Sep 3 with Yamaguchi there; match debut at Johzenji; proven at Wakutani set 3 (Serve C to B); absent from the Seijoh chapters (Yamaguchi's floaters are his); once in the final.
+- **Calendar:** weight room opens Mon Aug 19; 1st stage Sat Aug 31 (Ougiminami, Kakugawa; Dec 10 timeline audit: canon plays it in the summer holidays, see its section 8, open); representative round Fri Oct 25 (Johzenji, Wakutani South), Sat Oct 26 (Seijoh), Sun Oct 27 (final). Sourced only by an official-timeline snippet (07); weekdays are the fic's.
+- **The jump float is Shimada's serve coming back** (Arc 1 cues, 3 jump floats in ch 21). Back in training Sep 3 with Yamaguchi there; match debut at Johzenji; proven at Wakutani set 3; absent from the Seijoh chapters (Yamaguchi's floaters are his); once in the final.
 - **Johzenji:** Suga in for Kageyama after the nosebleed, Narita in for Hinata; Sho on the bench beside Hinata.
 - **The knee:** Thu Sep 26 (week 6), early patellar tendon pain under the left kneecap (2/10 on stairs, no swelling, no giving way), 3 days after a practice match vs Date Tech (invented) on the Sep 23 holiday that pushes his jump count to 152. Told to Ukai at the gym door before practice. Ukai: "Show me." No praise, no clinic. No jumping for a few days, Spanish squat holds, Takeda logs morning pain numbers to 0/0 in about 8 days. It never comes back.
 - **Satoshi's home is Osaka** (his college gym, arc 1 ch 1); Sendai was an away tournament.
 - **Sub rules (FIVB):** a sub enters once per set, for 1 starter, and only that starter brings him back; starting a set is a lineup choice and costs no sub. Rotation order when Sho takes Asahi's spot stays Arc 3's.
-- **Canon still unconfirmed** (the wiki is blocked in this environment; see 01 and 10 section 11): final set 3 (18-25 or 20-25; the fic plays 21-25 anyway), when Tsukishima is hurt, Suga's double switch in the final, whether Daichi returns at Wakutani, Kakugawa/Johzenji set 2 scores.
+- **Canon to check before Arc 4** (Dec 10: the wiki dump in the repo now works; older "wiki blocked" notes are stale): final set 3 is 20-25 per the wiki (the fic plays 21-25 on purpose); when Tsukishima is hurt, Suga's double switch in the final, whether Daichi returns at Wakutani, Kakugawa/Johzenji set 2 scores.
 
 ### Calendar
 
@@ -1050,11 +1034,11 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 
 ### Chapter spine
 
-| Ch | Title | POV | Date | Canon | Eye / map | Ace beat | Card |
+| Ch | Title | POV | Date | Canon | Eye / map | Ace beat | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 51 | Shoes you don't care about | Sho | Mon Aug 19 | gap after ch 97 to 98 | None | The room; goblet 10 kg; 318 | |
 | 52 | The light was on | Sho | Wed Aug 21 to Sat Aug 24 | gap | Map: Tanaka's pointing drill 6/10 | Tanaka's numbers; Asahi's bad balls; the 40 box | |
-| 53 | Group 4 | Sho | Sat Aug 31 a.m. | 99 to 101, Ougiminami | 1 invited, thin; **Field map forms (Kagura Shingan)** | His 1st official full set; 1 OOS kill | **1** |
+| 53 | Group 4 | Sho | Sat Aug 31 a.m. | 99 to 101, Ougiminami | 1 invited, thin; **Field map forms (Kagura Shingan)** | His 1st official full set; 1 OOS kill | |
 | 54 | Nobody measured it | Sho | Sat Aug 31 p.m. to Sun Sep 1 | 102 to 104, Kakugawa | 0 to 1 noisy read; map on the block's shape; Shunpo | Stuffed by 2 m; high hands; **the tipped bad ball** | |
 | 55 | Behind Shimada Mart | Sho | Tue Sep 3 to Sun Sep 8 | gap | None | Jump float back, 4/10; bad balls 3/10 | |
 | 56 | Land it | Sho | Mon Sep 16 to Sun Sep 22 | gap | None (Yachi's tape: the head tilt) | Landings 10/10; the high back-row ball; 321 | |
@@ -1065,7 +1049,7 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 | 61 | 10 bad balls | Sho | Mon Oct 14 to Sun Oct 20 | gap | Field map snapshot on the penultimate step | **6/10 on the whiteboard**; "That's 10. Go home."; 323 | |
 | 62 | Porch light | Sho | Thu Oct 24 | gap | None (20 min of tape, shut at 9) | 325 | |
 | 63 | Playground | Sho | Fri Oct 25 a.m. | ~108 to 115, Johzenji | 1 read that splits two ways, wrong; the freeze costs a point | **Jump float debut (Mirage Tempo)**; pipe late, then in; he laughs | |
-| 64 | Ennoshita's set | Sho | Fri Oct 25 p.m. | ~116 to 125, Wakutani South | 0; map on where tools go | 4-serve run; **swings at the bad ball (Getsuga)** | **2** |
+| 64 | Ennoshita's set | Sho | Fri Oct 25 p.m. | ~116 to 125, Wakutani South | 0; map on where tools go | 4-serve run; **swings at the bad ball (Getsuga)** | |
 | 65 | Tall-kun | Sho | Sat Oct 26 a.m., set 1 | ~126 to 148, Seijoh | 1 on Oikawa, late | Passes Oikawa; aced by his own tell | |
 | 66 | The hand stays there | Sho | Seijoh set 2 | | Map vs Iwaizumi's promise | Chin bait once; stuffed at 21-21 | |
 | 67 | 1 more | Sho | Seijoh set 3, evening | | 1 on Kyoutani, noisy | **"KAGEYAMA! 1 MORE!"** | |
@@ -1073,21 +1057,19 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 | 69 | Guess | Sho | Final set 3 | | Invited on Shirabu, 3 good ones; "Not him!"; Kage Bunshin | His full set vs Tendou; stuffed by Ushijima | |
 | 70 | Arms | Sho | Final set 4 | | Mid-rally ask, late | "Again?" "Yes." Through Ohira's hands | |
 | 71 | 21-19 | Sho | Final set 5 | | 1, on its own, no lead; Tekkai | Jump float; the dig holds | |
-| 72 | January | Sho | Sun Oct 27 night to Mon Oct 28 | (Arc 5 opens) | Mio's columns 3, 1, 1 | *Arms* half ticked; *5.* | **3** |
+| 72 | January | Sho | Sun Oct 27 night to Mon Oct 28 | (Arc 5 opens) | Mio's columns 3, 1, 1 | *Arms* half ticked; *5.* | |
 
 ### Power rules for Arc 4 (from 05)
 
 - The Conditioned eye: about 1 blink ahead, 1 player, hitters and setters only, never where the ball goes after contact. Comes on its own mostly on defense and receive when he's settled and the player is studied; invited only in dead time between rallies, except once in the final (mid-rally, and it comes too late).
 - It never hurts. In a long match its cost is time: the read arrives later and less sure (final: a full blink in set 3, thin by set 4, almost no lead in set 5). No lead numbers in prose.
-- **Field map Lv1 forms at Ougiminami** (ch 53): both sides of the net from above, updated every touch, the present only (predicting is Lv2). It freezes while the eye fires; it shrinks back to Half map when he's tired (his own side goes first).
+- **The full map forms at Ougiminami** (ch 53): both sides of the net, updated every touch, the present only (predicting comes later, if the page earns it). It freezes while the eye fires; it shrinks back to the half map when he's tired (his own side goes first).
 - The eye loses on the page in every match after Ougiminami. If a draft has the eye winning a big point, rewrite it so the arms win.
 - Weapons (private names, each used once in prose): Kagura Shingan (Field map, ch 53), Shunpo (dig into a full approach, ch 54), Mirage Tempo (his jump float, ch 63), Getsuga (back-row attack, ch 64), Kage Bunshin (same approach for line and cross, ch 69), Tekkai (the platform that holds, ch 71). The "1 more", the knee and the bad ball never get names.
 
-### Status cards
+### Status cards (retired Nov 22)
 
-- **Ch 53:** Meta Vision Half map to Field map (Lv1).
-- **Ch 64:** Serve C to B; height 183 to 184 (Dad's pencil, Oct 1).
-- **Ch 72 (end of Arc 4):** Power C to B. Everything else stays (the eye stays Conditioned for Inarizaki; Jump B; Reception C; Block D; Set D; Mentality A). No card for the knee.
+- None. Ch 53's map, ch 64's serve and height 184 (Dad's pencil, Oct 1), and ch 72's stronger arms show on the page as numbers and coach feedback.
 
 ### POV chapters
 
@@ -1118,6 +1100,7 @@ Conversations are still the user's top priority. This replaces the Oct 29 playbo
 ### Narration
  
 - Plain. "He said." Simple actions. One simile in a while, not one per gesture.
+- Sho's narration calls the advisor "Takeda-sensei", never bare "Takeda" (Ganesh, Dec 10). Dialogue already uses "Takeda-sensei" or "Sensei".
 - Still avoid the user's listed tics: "didn't look at", "without turning his head", "For a moment", "Something in his chest", "That was all", "filed that", stoic 1-line paragraphs after every exchange, the narrator explaining subtext. Don't replace them with ornate substitutes.
 - No em dashes, no negative parallelisms ("Not X. Y.", "It wasn't X, it was Y"), numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired), no banned AI words.
 ### Canon voices (short notes)

@@ -2,6 +2,8 @@
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
+> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
+
 
 Sources checked: `arc1.md` (ch 1 to 15), `arc2.md` (ch 16 to 29), `arc3.md` (ch 30 to 45), `story bible.md`, `handofff.md`, `planning/arc3/09_continuity.md`, `planning/arc4/08_continuity.md`, all `planning/arc4/*.md`. Files were read with CR stripped, so line numbers are those of the LF copy (they match `grep -n` on the repo files).
 Citations: `a1:L` arc1.md line, `a2:L` arc2.md, `a3:L` arc3.md, `B:L` bible, `H:L` handoff, `P4/NN:L` planning/arc4/NN file.
