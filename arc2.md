@@ -2628,7 +2628,7 @@ The alarm went at 4:15. Downstairs the kitchen light was already on, and his mot
 
 "Chicken." She tied the furoshiki.
 
-The jersey on the hanger was dry. The shorts were still a little damp at the waistband, and he put them on anyway.
+He put on the jersey from the hanger, dry now, and the shorts, still a little damp at the waistband.
 
 In the genkan, Mio's sneakers were lined up by the door again, toes pointing out, laces tucked in. Sho stepped around them, put his shoes on and took the umbrella without being told.
 
@@ -3026,7 +3026,7 @@ The bench was on its feet. Yamaguchi had both arms in the air. Tanaka stood with
 
 ---
 
-Karasuno had the serve back, and Hinata was in the front row on the right. On the next rally he ran in yelling "Send it!", the call for the slower ball, and Kindaichi stayed down. He waited until the ball had left Kageyama's hands, then went up with his hands already over where it was going. Kageyama had set Hinata anyway. The ball came off Kindaichi's fingertips and straight to a Seijoh back-row player, who put it up easily.
+Karasuno had the serve back, and Hinata was in the front row on the right. On the next rally he ran in yelling "Send it!", the call for the slower ball, and Kindaichi stayed down. He waited until the ball had left Kageyama's hands, then went up with his hands already over where it was going. Kageyama had set Hinata. The ball came off Kindaichi's fingertips and straight to a Seijoh back-row player, who put it up easily.
 
 "Huh," said Suga.
 
@@ -4056,7 +4056,7 @@ Sho kept playing.
 
 He played 6 more points after that. Mio counted them on her fingers against the rail.
 
-She didn't watch the ball for those. She watched him. Between points he blinked hard, 3 or 4 times, and once he put his hand out toward the net as if he was checking it was there. When the angry setter walked up to him and said something, Sho looked at the angry setter's face for a while before he answered, the way you look at a word you can't read. When he jumped, he still jumped higher than anyone on his side. When he landed, he put his hand down on the floor first.
+She didn't watch the ball for those. She watched him. Between points he blinked hard, 3 or 4 times, and once he put his hand out toward the net as if he was checking it was there. When the angry setter walked up to him and said something, Sho looked at the angry setter's face for a while before he answered, the way you look at a word you can't read. When he jumped, he jumped higher than anyone on his side. When he landed, he put his hand down on the floor first.
 
 The girls didn't see any of that. They saw the ball go off the hands of the boy with the face and into the seats on the other side.
 
@@ -4246,7 +4246,7 @@ The lady looked at Sho. Sho looked at the ceiling.
 
 Takeda-sensei was standing by the door with his hands together. Through the wall, far off, there was a whistle, and then the drums started up again, and then a big noise from a lot of people at once.
 
-Sho's head turned toward the wall. He couldn't see anything. It was just a wall, with a poster about heatstroke on it. He turned his head anyway.
+Sho's head turned toward the wall, toward the noise.
 
 "Sensei," said Dad.
 
@@ -4756,7 +4756,7 @@ Daichi sided out, off the right, his face completely calm. 30-30. Daichi served.
 
 Tsukishima went back to serve.
 
-Sho's eyes had come back enough to read faces if he squinted, and he wished they hadn't. Tanaka's face was wet and red and he was grinning anyway, grinning with his teeth. Asahi's mouth was open. Hinata was bouncing on his toes between every rally, as if he couldn't make himself stand still, as if he'd fall over if he stopped. Kageyama looked the way he'd looked in set 1, before Suga: jaw tight, hands opening and closing at the net.
+Sho's eyes had come back enough to read faces if he squinted, and he wished they hadn't. Tanaka's face was wet and red, and he was grinning with his teeth. Asahi's mouth was open. Hinata was bouncing on his toes between every rally, as if he couldn't make himself stand still, as if he'd fall over if he stopped. Kageyama looked the way he'd looked in set 1, before Suga: jaw tight, hands opening and closing at the net.
 
 Tsukishima served. Seijoh passed it, and Oikawa set Iwaizumi on the right, and Iwaizumi hit it hard at Tanaka's block, at the outside edge of Tanaka's hands, the fingertips nearest the antenna. The ball went off them sideways, out past the antenna and into the stands.
 
@@ -4968,7 +4968,7 @@ Sho kept the can on his eye.
 
 "Now you'll be thinking about squinting. Every time you jump." Oikawa smiled at him over the can. "It's very hard to hit when you're thinking about squinting."
 
-It was the same thing he'd done this morning with the chin. Sho knew it, and knew he'd be thinking about squinting anyway.
+It was the same trick he'd pulled this morning with the chin, and Sho knew he'd be thinking about squinting every time he jumped.
 
 Oikawa's eyes went to the back pocket where the notebook was. Then to Sho's face.
 
@@ -5058,7 +5058,7 @@ The clinic was on the 3rd floor of a building beside Sendai Station, above a pha
 
 Dad gave the insurance card and filled in the form at the counter, holding the clipboard at arm's length. Mio sat next to Sho on the plastic chairs and swung her feet and watched the baseball.
 
-They waited 20 minutes. The can had stopped being cold, and Sho kept it on his eyes anyway.
+They waited 20 minutes. Sho kept the can on his eyes.
 
 "Kiyose-san."
 

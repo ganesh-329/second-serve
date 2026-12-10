@@ -482,7 +482,7 @@ Their eyes filled up together.
 
 The exams started on Tuesday: 3 days of them, the 1st-semester end-of-term exams, 2 or 3 subjects every morning and then home at noon. The desks were pulled apart into rows. The blinds were half down against the July sun. The gym was locked all week.
 
-On Tuesday Sho woke at 4:14 anyway. He lay in the dark and listened to the house, the water heater ticking, a car going past at the bottom of the street, and then got up and did 30 minutes of verb endings at his desk under the lamp. When he went downstairs his mother was already at the counter in her cardigan making onigiri, and there was a cup of tea poured and going cold at his place.
+On Tuesday Sho woke at 4:14. He lay in the dark and listened to the house, the water heater ticking, a car going past at the bottom of the street, and then got up and did 30 minutes of verb endings at his desk under the lamp. When he went downstairs his mother was already at the counter in her cardigan making onigiri, and there was a cup of tea poured and going cold at his place.
 
 Math and English were on Tuesday. He finished both early and went through them twice and put his pencil down and looked out of the window at the hills behind the gym, which had turned the dark heavy green of real summer.
 
@@ -783,7 +783,7 @@ It was the hardest ball he'd ever had come at him. Harder than Iwaizumi. It hit 
 
 "NICE, KIYOSE!" Noya yelled, from the floor. "LEAVE THE REST TO ME!"
 
-Fukurodani put it away on the next touch anyway. 1-0 to them.
+Fukurodani put it away on the next touch. 1-0 to them.
 
 On the far side of the net Bokuto had landed and was standing quite still, pointing at Sho.
 
@@ -1118,7 +1118,7 @@ The quick went wrong on the 3rd rally.
 
 Kenma had been waiting for it. Karasuno's setter got a good pass and turned his hands toward the middle, and Shoyo was already in the air before the ball had left Kageyama's fingers, the way he always was. That was the trick of it. Shoyo flew to a spot and the ball was delivered there, and Shoyo never had to look, because the ball was always there.
 
-But Shoyo was looking.
+This time, Shoyo was looking.
 
 His eyes were open and on the ball. His arm was back. And Kenma, who'd watched this attack all through May's match, saw what was wrong before anybody: Shoyo's arm was waiting. It was waiting for the ball to arrive so he could see it arrive, and Kageyama's set wasn't built for anybody to wait, and the ball came through where Shoyo's hand had been a blink ago.
 
@@ -3086,7 +3086,7 @@ Takeda-sensei wrote it on the clipboard.
 
 Ukai Keishin couldn't sleep on a futon. He never had. At home he slept on a proper bed above the shop, with the delivery trucks going past at 4 and the fridge compressor downstairs going on and off all night, and that was fine. On a classroom floor in Saitama, with 13 teenagers snoring and Takeda talking in his sleep about lesson plans, he lay awake from 3 and gave up at 5:30.
 
-By 6 he was standing at the vending machines outside Shinzen's main gym with a can of black coffee and a cigarette he hadn't lit. He held it between 2 fingers anyway. It gave his hand something to do.
+By 6 he was standing at the vending machines outside Shinzen's main gym with a can of black coffee and an unlit cigarette, which he held between two fingers to give his hand something to do.
 
 The mist was still lying in the trees. Through the high windows of the gym he could see 3 figures and hear the thump of balls. The small 1 at the service line was Nekoma's libero, Yaku. The enormous 1 in the middle of the court, arms everywhere, was Nekoma's new middle, Lev. And the 3rd, standing a little apart from Lev with his weight easy and his arms out, was his own 1st year.
 
@@ -4404,9 +4404,7 @@ He played honest for the 1st half of the set.
 
 He had to. He had to know Kenma was still reading the stop, and he had to know how, today, before he tried to lie to it. So he stood in his circle, the wide stop Ikkei had given him, heels down anywhere in a room, and played the way he'd played all week.
 
-Kenma read it anyway.
-
-It took him 3 rallies. On the 4th, Yamamoto came in loud from the left, the stampede, every step a shout, and Sho crossed out the line and the tip and stood in the room that was left, and his heels came down, and Kenma, at the top of his set, waited a fraction longer than he needed to. Then he set Kai, from the back row, up the middle, into the 1 part of the room that Sho's heels had said was least likely.
+It took Kenma 3 rallies to read it. On the 4th, Yamamoto came in loud from the left, the stampede, every step a shout, and Sho crossed out the line and the tip and stood in the room that was left, and his heels came down, and Kenma, at the top of his set, waited a fraction longer than he needed to. Then he set Kai, from the back row, up the middle, into the 1 part of the room that Sho's heels had said was least likely.
 
 It hit the floor a step from Sho's right foot.
 

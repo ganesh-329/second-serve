@@ -4,7 +4,7 @@ Ganesh, Dec 10: he keeps finding AI patterns in the chapters, and he also doesn'
 
 Scanner: `python3 -I planning/editorial/tools/aipatterns.py` (counts per chapter), `... show PATTERN [FIRST LAST]` (the lines), `... file PATH` (one draft). `lint.py` runs the same scan on a draft.
 
-**When it runs (Ganesh, Dec 10).** Every time a chapter is revised, for any reason, the maker runs the scan on the whole chapter and fixes the real hits, and the checker reviews every hit (editorial-review 9a). Chapters nobody is revising are not swept in bulk, because a full sweep costs too many tokens. The one exception was the Dec 10 sweep of flip lines in ch 1 to 50.
+**When it runs (Ganesh, Dec 10).** Every time a chapter is revised, for any reason, the maker runs the scan on the whole chapter and fixes the real hits, and the checker reviews every hit (editorial-review 9a). Chapters nobody is revising are not swept in bulk, because a full sweep costs too many tokens. The one exception was the Dec 10 sweep of turns and flip lines in ch 1 to 50.
 
 ## Read this first: the balance
 
@@ -14,40 +14,37 @@ Scanner: `python3 -I planning/editorial/tools/aipatterns.py` (counts per chapter
 4. **Other rules win where they require wording.** The eye's "time seemed to slow" is the required way to describe it (grounded-eye rule), so it isn't a hedge. Continuity-protected lines stay; rephrase around them.
 5. **Fixed means it reads naturally aloud.** A fix that leaves a line stiffer, vaguer or more clipped than before is worse than the pattern. Plain English and "never leave the reader guessing" still apply to every rewrite.
 
-## Rule 1: the flip line (Ganesh's first rule)
+## Rule 1: the turn (Ganesh's first rule; the flip line is its best-known form)
 
-**The pattern.** One sentence states a norm, rule, cost or expectation. Then a short line flips it for effect, usually ending on "anyway".
+**The pattern underneath.** A beat is built from two halves that point in opposite directions, and the second half exists to answer the first. First a negative (a lack, a rule, a cost, a failure, something that "wasn't"), then a positive that pushes back against it. Or the other way around: a positive, then a negative that cuts it down. The reader gets a little seesaw instead of an event.
 
-> *Senpai* was what a first year called an older student in his club, and a first year wasn't supposed to argue with one. Sho was doing it anyway.
+Ganesh's reading (Dec 10): it's an advanced form of "not X but Y". The first half is the X, the second half is the Y.
 
-Ganesh's reading: it's an advanced form of "not X but Y". The first sentence is the X (what should happen), the flip is the Y (what happened), and the pair exists to tell the reader "this is notable" instead of letting the scene show it.
+**Why it keeps coming back.** Models are trained on writing where contrast reads as insight, so they attach a small reversal to ordinary beats to make them feel meaningful. When the marker word is banned, the same seesaw comes back with a different hinge. Ganesh caught exactly this on Dec 10: "had no idea. He wrote it down anyway." was "fixed" into "had no idea how to solve it. He copied it into his notebook like everybody else." The "anyway" was gone; the negative-then-compensating-positive shape was still there. So the check is on the shape, never on the hinge word.
 
-**Other shapes of the same move:**
-- "Nobody had asked him to. He did it anyway."
-- "It was small, and he said it anyway."
-- "This one wasn't his. He heard pieces anyway."
-- "He should have been tired. He wasn't." / "It shouldn't have worked. It did."
-- A standalone paragraph like "But Shoyo was looking." after a line about everyone else.
-- "Which was the point." / "That was the problem." tacked on after a setup.
+**The shapes it takes:**
+- The flip line: "...and a first year wasn't supposed to argue with one. Sho was doing it anyway."
+- Lack, then compensation: "He had no idea how to solve it. He copied it down like everybody else." / "It was small, and he said it anyway." / "The knee was fine. He let the water run anyway."
+- Cost, then persistence: "It was just a wall. He turned his head anyway." / "The can had stopped being cold, and he kept it on his eyes."
+- Expectation, then reversal: "He should have been tired. He wasn't." / "It shouldn't have worked. It did." / "Shoyo never had to look. But Shoyo was looking."
+- Positive, then deflation: "He was fast. Not fast enough." / "It was a good set. Almost."
+- The hinge words it hides behind: anyway, still, even so, all the same, though, but, yet, at least, instead, long after, kept (doing it), like everybody else, either way. With no hinge word at all, the shape still counts.
 
-**Why it reads as AI.** The setup sentence often exists only to set up the flip. The flip is a drumbeat line, the same rhythm every time. And the narrator is explaining the social rule and then underlining that it got broken, which is telling the reader how to feel about it.
+**How to write it naturally: one direction per beat.**
+1. **Decide which half is the point, and keep only that half.** If the lack is the point (the joke is that a grown man has forgotten quadratics), say the lack and stop: "In math, the teacher wrote a quadratic on the board, and Sho, with both lives' worth of school behind him, had no idea how to solve it." If the action is the point, say the action and drop the lack.
+2. **Let the next real event carry the reaction.** "It was about a meter out. / The gym had gone quiet anyway." becomes "It was about a meter out." followed by the next paragraph, where Tanaka stops laughing. The reader sees the effect without a hinge.
+3. **Cut the setup when the scene already shows it.** "He'd believed 4:30 a.m. was a rumor. / He got up anyway." loses the second line; the next paragraph already has him going downstairs.
+4. **A real story turn stays.** If the turn is the event itself (he missed the first ball and dug the second; the plan failed and the score changed), that's plot, told in order. What goes is the decorative turn attached to a beat to make it feel deeper.
+5. **Keep meaning that only the contrast carries.** If the whole point is a contrast nobody else sees (Suga's tiny hold that still produced a normal set), keep it, said plainly once.
 
-**How to write it naturally** (pick whichever keeps the meaning):
-1. **Let the action carry it.** Show what he does and how the other person takes it. Tanaka's face, Daichi's pause or a laugh tells the reader a first year just pushed back. No narrator line needed.
-   - Before: "It's 6:10, senpai." *Senpai was what a first year called... Sho was doing it anyway.*
-   - After: "It's 6:10, senpai." Tanaka stared at him, then at the clock, then laughed. (Or whatever Tanaka would really do.)
-2. **Give the real reason, tied to what he wants.** If the reader needs to know why he breaks the norm, say the want plainly: "Sho wanted the last twenty minutes of the gym, so he said it to Tanaka's face."
-3. **Fold a useful fact into the action.** "He let the water run anyway." can become "He let the water run over the knee that was fine," if the point is the habit that isn't his.
-4. **Keep plain "anyway" when it's information, not a punch.** "Kageyama served anyway." right after Daichi says "wait" is plot: the reader needs to know he ignored it. Keep lines like that, or join them to the next action so they stop sounding like a beat.
-
-**Quick test.** Read the two sentences aloud. If the second sounds like a drumbeat, or if cutting the first loses nothing but the setup, rewrite.
+**Quick test.** Cover the first half. Does the second half still say something? Then the first half may be decoration. Cover the second half. Does the first half need an answer? If it was only there to set up the answer, rewrite.
 
 ## Rule 2: the pattern list (merged and adapted for fiction)
 
 This merges the old banned-tics list in `NEW_CHAT_PROMPT.md` with the list Ganesh shared (a Reddit post of the patterns Claude says it produces), cut down to what applies to a novel. Article-only items (whether-you're-X-or-Y openers, "modern", "In this article") are left out. Scanner column names are in brackets.
 
 ### A. Flips, pivots and reveals
-- **The flip line** (Rule 1) [flip, anyway_beat].
+- **The turn and the flip line** (Rule 1) [turn, flip, anyway_beat].
 - **Negative parallelisms in any form** (old rule, still hard): "Not X. Y.", "X, not Y", "It wasn't X. It was Y.", concession then pivot, "didn't X, he Y" [negpar].
 - **One-word pivot sentences**: "But." "Except." "Almost." "Still." "Mostly." A dramatic pause dressed as prose. Join it to the sentence it belongs to, or say the thing [pivot].
 - **The colon reveal**: "The problem: Kageyama." "The catch: he'd have to jump." Write the sentence: "The problem was Kageyama." Better still, show the problem [colon_reveal].

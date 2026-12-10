@@ -63,7 +63,31 @@ PATTERNS = {
     "negpar": r"\b(?:It|He|She|That|This)\s+(?:wasn't|isn't|didn't|hadn't|couldn't)\b[^.\n]{0,70}\.\s+(?:It|He|She|That|They|Just)\b(?! (?:was|did)n't)|\bNot [a-z]+(?:,| \w+,)?[^.\n]{0,30}\.\s+[A-Z]|\bnot\b[^.\n]{0,30},\s+but\b",
     "banned_word": r"\b(?:delve|crucial|seamless|robust|vibrant|testament|highlight|leverage|showcase|enhance|tapestry|intricate|pivotal|realm|nuanced|meticulous|underscore|foster|embark|resonate)\w*",
 }
-COLS = list(PATTERNS)
+# The turn (Rule 1): a negative half, then a half that answers it (or the reverse), in one sentence or two.
+TURN_NEG = (r"(?:n't\b|\bno\b|\bnever\b|\bnothing\b|\bnobody\b|\bno one\b|\bno idea\b|\bwas fine\b|\bsupposed to\b|"
+            r"\bshould\b|\btoo \w+\b|\bonly\b|\bjust a\b|\bstopped being\b)")
+TURN_HINGE = (r"\b(?:anyway|all the same|even so|regardless|at least|either way|long after|like everybody else|"
+              r"like everyone else|kept (?:\w+ing|it|them|on)|did it|said it|"
+              r"still (?:\w+ed|\w+s|had|was|got|went|did|made|knew|came|held|felt|could))\b")
+SENT = r"[^.!?\n]+[.!?]"
+
+
+def turns(body, masked):
+    out = []
+    for para, mpara in zip(re.split(r"\n\s*\n", body), re.split(r"\n\s*\n", masked)):
+        sents = [(x.start(), x.end()) for x in re.finditer(SENT, mpara)]
+        for i, (s, e) in enumerate(sents):
+            ms = mpara[s:e]
+            neg = re.search(TURN_NEG, ms)
+            if neg and re.search(TURN_HINGE, ms[neg.end():]):
+                out.append(para[s:e].strip())
+            elif (i and len(ms.split()) <= 16 and re.search(TURN_HINGE, ms)
+                  and re.search(TURN_NEG, mpara[sents[i - 1][0]:sents[i - 1][1]])):
+                out.append((para[sents[i - 1][0]:sents[i - 1][1]] + " |" + para[s:e]).strip())
+    return out
+
+
+COLS = ["turn"] + list(PATTERNS)
 # These run on narration only: dialogue is masked first, because people talk this way and a character's
 # voice is judged by the reviewer, not by a regex.
 NARRATION_ONLY = {"flip", "anyway_beat", "pivot", "colon_reveal", "announce", "significance", "flag", "hedge",
@@ -102,6 +126,7 @@ def prose(n):
 def scan(body):
     hits = {k: [] for k in COLS}
     masked = mask_dialogue(body)
+    hits["turn"] = [t[-240:] for t in turns(body, masked)]
     for k, pat in PATTERNS.items():
         for m in re.finditer(pat, masked if k in NARRATION_ONLY else body, flags=re.M):
             s = body.rfind("\n", 0, m.start()) + 1
