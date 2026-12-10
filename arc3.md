@@ -2339,7 +2339,7 @@ In the stairwell going down, Mom walked beside him with her bag over her shoulde
 
 The bus for Saitama left the school gate at midnight.
 
-Dad walked him there, carrying the bag. Mio came too, in her pajamas with a cardigan over them and her school shoes on with no socks, holding Dad's other hand, because she'd said that if she wasn't allowed to come she'd stay awake anyway and then she'd be tired *and* angry, and Mom, who'd seen her do both at once, had let her.
+Dad walked him there, carrying the bag. Mio came too, in her pajamas with a cardigan over them and her school shoes on with no socks, holding Dad's other hand, because she'd said that if she wasn't allowed to come she'd lie awake until they got back and then she'd be tired *and* angry, and Mom, who'd seen her do both at once, had let her.
 
 The street was hot and black and full of cicadas even at that hour. The bus was waiting under the lamp post that worked, engine running, lights on inside, and half the team was already standing around it in tracksuits, yawning. Hinata was there, bouncing. Kageyama was there, 10 meters from Hinata, not bouncing.
 

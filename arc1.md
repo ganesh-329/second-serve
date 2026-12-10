@@ -4518,7 +4518,7 @@ Upstairs, after the bath, he sat on the floor with his back against the bed, bec
 
 > **Oikawa.** Setter, Aoba Johsai. Captain. Jump spin serve. 1-hand toss, right hand, about 2 m, in front of the hitting shoulder. 4-step approach, starts 4 big steps back. Lands about 1 m inside. 3 bounces before every serve.
 >
-> Watched our receive all through set 3 from behind the bench. Saw me shank 1 into the table. Picked Tsukishima anyway. **Picks the one who'll mind most.**
+> Watched our receive all through set 3 from behind the bench. Saw me shank 1 into the table. Served Tsukishima. **Picks the one who'll mind most.**
 >
 > Smiled at the quick. Shut down for half a beat when I asked to learn his serve. **He hates being asked.** Kageyama went stiff when I asked. Number 4 looked at Kageyama 1st.
 >
