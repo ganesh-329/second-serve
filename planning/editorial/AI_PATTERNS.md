@@ -50,7 +50,7 @@ When the same phrase keeps coming back, reading gets tedious. In this book the w
 
 ## Dialogue is never cut to fix a pattern (Ganesh, Dec 10)
 
-If a spoken line carries a pattern ("You'll mop anyway."), rewrite it into a fuller line the character would really say ("First years mop every night, Kiyose. That's not a trade."). Removing only the hinge word, or the whole line, is not a fix.
+If a spoken line carries a pattern ("You'll mop anyway."), rewrite it into a fuller line the character would really say ("First years mop every evening, Kiyose. That's not a trade."). Removing only the hinge word, or the whole line, is not a fix.
 
 ## Rule 2: the pattern list (merged and adapted for fiction)
 

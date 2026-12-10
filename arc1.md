@@ -873,7 +873,7 @@ At six, while everyone was pulling down the net, Sho went to Daichi and bowed.
 
 "Please give me twenty more minutes," he said. "Passing. I'll mop."
 
-"First years mop every night, Kiyose. That's not a trade."
+"First years mop every evening, Kiyose. That's not a trade."
 
 "I'll mop twice."
 
