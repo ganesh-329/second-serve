@@ -352,9 +352,9 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
 |  | vs Tsubakihara | Won 25-23, 25-23 |  |
 | \~291 \[U\] | vs Inarizaki; Tanaka's slump and comeback | Won 27-25, 16-25, 32-30 | Sho's reads meet the twins' minus tempo. Tanaka's comeback stays his |
 | 294 to \~325 | vs Nekoma (Dumpster Battle) | Won 25-27, 26-24, 25-21 | Sho vs Kenma's plans again |
-| 365 to 367 | vs Kamomedai; Hinata's 39.1C fever, Tsukishima cramp | Canon: lost 20-25, 25-22, 23-25. **Fic (Ganesh, Dec 10): Karasuno win** | How, and what happens to Hinata's fever, is open (planning/future) |
+| 365 to 367 | vs Kamomedai; Hinata's 39.1C fever, Tsukishima cramp | Canon: lost 20-25, 25-22, 23-25. **Fic (Ganesh, Dec 10): Karasuno win by a narrow margin** | Hinata's fever stays as in canon and he comes off; with Sho on court they hold on without him. Whether Hinata is fit for the final is open (planning/future) |
 |  | Champion: Ichibayashi beats Fukurodani \[set scores U\] |  |  |
-|  | **Fic (Ganesh, Dec 10): Karasuno reach the final and lose it** (best of 5) | Opponent open |  |
+|  | **Fic (Ganesh, Dec 10): Karasuno reach the final and lose it** (best of 5): "in the final they can't hold that long" | Opponent open |  |
  
 ### Arc 6: Final arc (Ch 370 to 402)
  
@@ -367,7 +367,7 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
  
 If Sho changes a result, mark the row so later chapters follow the new result.
 
-**Changed (Ganesh, Dec 10):** the Kamomedai, final and later-years rows above follow his plan. The open "how" questions (Hinata's fever, the final's opponent, Iwaizumi after he graduates, Yamaguchi without the captaincy) are in `planning/future/LONG_TERM_DIRECTION.md` section C.
+**Changed (Ganesh, Dec 10):** the Kamomedai, final and later-years rows above follow his plan. The open "how" questions (whether Hinata is fit for the final, the final's opponent, Iwaizumi after he graduates, Yamaguchi without the captaincy) are in `planning/future/LONG_TERM_DIRECTION.md` section C.
  
 ### Sources
  
