@@ -784,6 +784,7 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 - **Sho from outside.** At least once, the reader sees Sho the way someone else does, which is different from how he sees himself.
 - **Same rules:** pace, dialogue, no tics, no named feelings in narration, the hook at the end.
 - **Title format:** "Chapter N: <title> (<character>)".
+- **Interludes (Ganesh, Dec 7):** a POV piece placed between two chapters without a number, so no chapter numbers change. Heading "## Interlude: <title> (<character>)", with its own Continuity block. Same rules as a POV chapter. Written: "The sixth spot" (Ennoshita, between ch 6 and 7, in arc1.md) and "Don't wave goodbye" (Yamaguchi, between ch 19 and 20, in arc2.md).
 
 ## Arc 2 outline: Inter-High prelims (ch 19 to 34, rewritten Oct 30)
 

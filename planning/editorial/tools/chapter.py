@@ -45,6 +45,10 @@ def bounds(text, n):
     start = text.index(f"## Chapter {n}:")
     nxt = text.find(f"## Chapter {n + 1}:")
     end = len(text) if nxt == -1 else nxt
+    # An unnumbered interlude between chapters ends the chapter before it.
+    inter = text.find("## Interlude:", start)
+    if inter != -1 and inter < end:
+        end = inter
     return start, end
 
 
