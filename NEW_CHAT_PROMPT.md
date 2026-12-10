@@ -27,7 +27,7 @@ Chapters are slow and stretched out, but they must never lag. Every scene earns 
 
 ## Read before you touch anything
 - `handofff.md`: the hard rules, the status (every revised chapter has a line), the threads and the "Next" line.
-- `story bible.md`: "Revision of ch 1 to 34" (my decisions) first, then Master prompt, Writing guide, Sho's place on the team, Original nouns (Sho, how the eye and the map grow), Canon and divergence, Soul sheet, POV chapters, Dialogue playbook, and the Arc 1 and Arc 2 outlines.
+- `story bible.md`: "The heart of the story" (Dec 10) and "Revision of ch 1 to 34" (my decisions) first, then Master prompt, Writing guide, Sho's place on the team, Original nouns (Sho, how the eye and the map grow), Canon and divergence, Soul sheet, POV chapters, Dialogue playbook, and the Arc 1 and Arc 2 outlines.
 - The planning reports in `planning/revision/`: 01 to 05 audits, 06 canon, 07 and 08 soul and conversations plans, 09 structure, 10 fact ledger. **They use the OLD chapter numbers; read them through CHAPTER_MAP.md.**
 - The pace and voice model: `arc3.md` ch 46 to 50, plus the revised ch 1 to 6 in `arc1.md`.
 - The Haikyuu wiki dump: `haikyuufandomcom-20200223-history.xml.7z` in the repo. Extract it into the scratchpad with py7zr in a venv, then split it into 1 text file per article (about 1,243). The manga chapter and match pages are empty stubs; character, team, episode and "List of matches" pages hold the detail.
@@ -49,6 +49,7 @@ My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twi
 - Canon changes only slightly (Ganesh, Dec 10). Sho affects the matches near him, "but not that much". Canon reads, fixes and turning points stay with their owners: in the Inter-High Seijoh match Hinata shouts the quick calls, Oikawa decodes them himself and calls the early timeout on purpose to rattle Kageyama, and Suga's hand signals are the fix. Sho never solves a canon problem for someone else. Karasuno can also grow in good ways that don't come from Sho.
 - Sho's narration calls the advisor "Takeda-sensei", never bare "Takeda" (Ganesh, Dec 10). Dialogue keeps "Takeda-sensei" or "Sensei".
 - Long-term results (Ganesh, Dec 10) live in `planning/future/LONG_TERM_DIRECTION.md`: in Sho's 1st year Karasuno reach the Spring High final and lose it; his 2nd and 3rd years are planned there. Nothing a chapter says may contradict it. Don't build lore or chapters from it until Ganesh starts that work.
+- The heart of the story (Ganesh, Dec 10): read the bible's first section, "The heart of the story", before planning any chapter. Haikyuu has no villains, only passionate athletes pushing each other to grow; Sho's presence should push the others to grow and burn with more passion; and the story is about youth and passion, starting again from the bottom after losing everything, and going on with no regrets, even without reaching the top.
 - Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror in prose.
 - Sho is shameless about himself and never cruel. Out loud he's a polite 15-year-old; analyst jargon stays in his head. He never calls Tsukishima's blocks (ch 4: "Don't do that again.").
 - Canon is a starting point: Sho changes matches near him, only slightly (Dec 10, above). Protected canon moments stay with their owners.
