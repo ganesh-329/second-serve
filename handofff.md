@@ -2,6 +2,8 @@
 
 Read this first, then the story bible's "Canon and divergence", "Soul sheet", "POV chapters", "Dialogue playbook", "Writing guide", "Original nouns" (Sho) and "Arc 2 outline" sections, then the last chapter in arc-2-chapters.md. Also read **Chapter 3 "Dawn reps"** in arc-1-chapters.md: it is the pace model.
 
+**Long-term direction (filed Dec 10, not developed yet):** Ganesh's brief for second and third year, the wider volleyball world, and his wish that first-year Karasuno reaches the Spring High final and loses there, is in `planning/future/LONG_TERM_DIRECTION.md`. It overrides the old canon results for nationals and later years, but section C lists conflicts to settle with Ganesh before anyone plans from it. Don't build lore or chapters from it until he starts that work.
+
 ## Where things live
 
 - Story bible (live doc): https://claude.ai/artifact/CzEHV4vyfey9WUYExLRVrK. Project copy: second-serve/story-bible.md

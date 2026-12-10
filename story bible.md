@@ -322,6 +322,8 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
 | 402 | 2021 Tokyo Olympics: Japan vs Argentina; 2022 club final Hinata vs Kageyama |
  
 If Sho changes a result, mark the row so later chapters follow the new result.
+
+**Under review (Dec 10):** Ganesh wants first-year Karasuno to reach the Spring High final and lose there, and has set new second- and third-year results that replace the Arc 5 Kamomedai row ("canon loss stands") and the Arc 6 later-years row. See `planning/future/LONG_TERM_DIRECTION.md` (section C lists the open conflicts). These rows aren't changed yet.
  
 ### Sources
  
