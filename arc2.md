@@ -46,6 +46,8 @@ Sho ran 20 laps. On lap 7, Hinata joined him for no reason at all, and on lap 12
 
 The bracket went up on the whiteboard that afternoon in Ukai's handwriting, which looked like it had been written on a moving bus.
 
+It was the Inter-High bracket. The Inter-High was the big summer tournament for high school teams, the national one, and every prefecture held its own prelims in June to decide who got to go. Miyagi sent one boys' team. Lose in June, and the next chance was the Spring High, the other national tournament, in winter.
+
 "Day 1, Tokonami." Tap. "Win that, it's Date Tech." Tap, harder. "Day 2, if you're still breathing, probably Seijoh. And up here," he drew a big lopsided circle, "Shiratorizawa. Ushijima. They win Miyagi every year. It's boring."
 
 "Date Tech!" Nishinoya slapped Asahi on the back hard enough to move him. "We're gonna SMASH them, right, Asahi-san?"
@@ -164,7 +166,13 @@ Hinata and Kageyama were shouting at each other at the other end of the gym. Nob
 
 Sho picked up a ball. "Okay. The foot thing."
 
-"The foot thing," said Tanaka, very seriously, like it was a kata.
+"The foot thing," said Tanaka, very seriously, like it was a kata. Then he frowned. "Wait. I can already hit line. I hit one past Tsukishima in the three on three."
+
+"The first one, yes. He was late." Sho turned the ball in his hands. "The second time, you squared your shoulders and hips to the net before you jumped, and I told him 'line', and he was standing right there."
+
+"...You did do that." Tanaka's eyes narrowed. "Traitor."
+
+"I was on the other team, senpai. Your body says line before you hit it. Anybody who watches feet and hips can see it. So we make it say cross."
 
 "Your left foot is the liar. Plant it square, the same as if you're going cross, so the blocker's eyes say cross. Same approach. Same shoulders. Then, at the top, the left arm drops and the hand goes to the line." Sho mimed it, slowly, twice. "Foot says cross. Hand says line."
 
@@ -832,7 +840,7 @@ He tapped the pen in the middle of the box, once, and left a small dot.
 
 At 4:15 the sky behind the house was the gray of dishwater.
 
-Sendai got its sunrise early in June and its rain late, and the rainy season hadn't been declared yet. The air coming through the kitchen window screen was mild and wet and smelled like asphalt that had been rained on in the night. Overnight, the tape holding Dad's prelim schedule to the fridge had curled up at 1 corner, right next to Mio's magnet, still parked on August, and the fish magnet had slid down 2 centimeters.
+Sendai got its sunrise early in June and its rain late, and the rainy season, the month of June rain that the weather service announces every year, hadn't been declared yet. The air coming through the kitchen window screen was mild and wet and smelled like asphalt that had been rained on in the night. Overnight, the tape holding Dad's prelim schedule to the fridge had curled up at 1 corner, right next to Mio's magnet, still parked on August, and the fish magnet had slid down 2 centimeters.
 
 Sho came down the stairs with his bag on his shoulder and his shoes in his hand. The plan was out the door by 4:30 and at the gym by 4:50, because Tanaka had beaten him there 6 mornings in a row, and on prelim day that streak was going to end.
 
@@ -5856,7 +5864,7 @@ He went to the back of the line. When it came around, his 1st ball went sideways
 
 His forearms were purple by 5.
 
-At the water break the 3rd years stood by the stage, the 3 of them, Daichi-san and Suga-san and Asahi-san, and talked low. Suga-san's bag was open on the stage beside them. Sticking out of the top of it was a thick book with a blue cover and a lot of colored tabs, and on the spine, in white letters, it said *Center Exam: English*.
+At the water break the 3rd years stood by the stage, the 3 of them, Daichi-san and Suga-san and Asahi-san, and talked low. Suga-san's bag was open on the stage beside them. Sticking out of the top of it was a thick book with a blue cover and a lot of colored tabs, and on the spine, in white letters, it said *Center Exam: English*. The Center Exam was the national university entrance test, in January, the one every third year who wanted university had to sit.
 
 When Tanaka came near with his bottle, the 3 of them stopped talking.
 
@@ -6256,7 +6264,7 @@ Takeda-sensei's message was long enough that Sho had to scroll it with his thumb
 
 *Nekoma practices every summer with a group of strong schools from the Tokyo area, called the Fukurodani Academy Group: Fukurodani Academy, Ubugawa High School, Shinzen High School, and Nekoma. Nekomata-sensei asked them, and they have agreed to let us join them this summer!!*
 
-*In all, a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day! 1st a weekend of practice matches at Fukurodani Academy, after end-of-term exams. Then a full training camp in August at Shinzen High School, in Saitama. Fukurodani's ace is one of the best in the country, Nekomata-sensei says.*
+*In all, a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day! 1st a weekend of practice matches at Fukurodani Academy, after end-of-term exams. Then, a couple of weeks later, a full week's training camp at Shinzen High School, in Saitama, when the summer holidays start. Fukurodani's ace is one of the best in the country, Nekomata-sensei says.*
 
 *I know some of you will be thinking about money. I am working on it! Please don't worry yet.*
 
@@ -6628,7 +6636,7 @@ Dad put his chopsticks down and picked up the form and held it at arm's length a
 
 "Tokyo," said Dad.
 
-"Yes. And Saitama, in August."
+"Yes. And Saitama, in the summer holidays."
 
 "Mm."
 
@@ -6689,7 +6697,7 @@ Under the question he wrote:
 **Continuity (ch 34)**
 
 - Sho POV, Thursday 11 p.m. to Saturday night. The last chapter of Arc 2; no status card (see bible "Eyes as a weapon").
-- **Takeda's message** (quoted in full; matches ch 28's 1st line and the 4th-line clause "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day"): Nekomata (invented quote): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now." The Fukurodani Academy Group: Fukurodani Academy, Ubugawa, Shinzen, Nekoma. A weekend of practice matches at Fukurodani after end-of-term exams; then a full camp in August at Shinzen High, Saitama. Money: "I am working on it!" Group replies: Hinata 11 times (TOKYO, a cat picture); Tanaka *TOKYOOOOOOO* then *wait are there girls' teams at camp*; Noya *RYU*; Kageyama *Understood.*; Ennoshita *Sensei, it's 11 at night.*; Yamaguchi a thumbs-up; Tsukishima nothing; Daichi *Everyone sleep.* Sho put the phone down (not before bed).
+- **Takeda's message** (quoted in full; matches ch 28's 1st line and the 4th-line clause "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day"): Nekomata (invented quote): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now." The Fukurodani Academy Group: Fukurodani Academy, Ubugawa, Shinzen, Nekoma. A weekend of practice matches at Fukurodani after end-of-term exams; then, a couple of weeks later, a full week's camp at Shinzen High, Saitama, when the summer holidays start (canon: "in two weeks", official timeline: July; fixed Dec 10). Money: "I am working on it!" Group replies: Hinata 11 times (TOKYO, a cat picture); Tanaka *TOKYOOOOOOO* then *wait are there girls' teams at camp*; Noya *RYU*; Kageyama *Understood.*; Ennoshita *Sensei, it's 11 at night.*; Yamaguchi a thumbs-up; Tsukishima nothing; Daichi *Everyone sleep.* Sho put the phone down (not before bed).
 - Sho's memory of Nekoma (ch 14 to 15): Kuroo's door-left-open line; Yaku's half step; Kenma's 1-beat hold, dumping where Sho stopped looking, 4 rallies by Sho's count; "You stopped looking."; Kuroo: "Win your prelims, notebook. We'll see you in Tokyo."
 - Friday 4:55 on the step: Tanaka predicted "a part about exams"; sound calls ("Left."). **Sho's weak subject: Classical Japanese, 41 on the last test** (Satoshi forgot it; math and English came back, English better from 9 years of scouting reports). Tanaka didn't say his own score.
 - **Friday after practice (canon kept, wording invented):** Bokuto Kotaro, 3rd year, top 5 in the country (per Nekomata); camp matches 1 set each, loser does a *flying fall* the length of the court; the condition: end-of-term exams the week before trip 1; failing (below 30 in any subject, invented threshold) means a make-up test on the departure Saturday and no Tokyo (vice principal). Hinata and Kageyama "would rather not say" their English scores. Ukai: "Anybody who thinks he might fail something, I want to know by Monday... Sort out who you're studying with." Hinata and Kageyama both looked at Tsukishima, who looked at the ceiling (the asking is theirs, in ch 30). Ukai to Sho: "It's 11 more than 30. Don't let it get closer." Light practice Monday, back of the court. "Everybody plays. Everybody."
