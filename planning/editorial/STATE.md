@@ -50,11 +50,11 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 32 | The key (Tanaka) | 3,022 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 33 | Stay | 2,575 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 34 | Invitation | 3,855 | no Phase 1 entry (RUN.md: 5-line assessment) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 35 | Red pen | 3,146 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 36 | Villager B | 3,355 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 37 | Flying falls | 4,513 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 38 | Read (Kenma) | 5,326 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 39 | Tape | 4,773 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 35 | Red pen | 3,146 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 3165 to 3087 words, checker-reviewed; changelog in project files second-serve/revised/ch35_changelog.md |
+| 36 | Villager B | 3,355 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 3392 to 3319 words, checker-reviewed; changelog in project files second-serve/revised/ch36_changelog.md |
+| 37 | Flying falls | 4,513 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 4492 to 4409 words, checker-reviewed; changelog in project files second-serve/revised/ch37_changelog.md |
+| 38 | Read (Kenma) | 5,326 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 5289 to 5143 words, checker-reviewed; changelog in project files second-serve/revised/ch38_changelog.md |
+| 39 | Tape | 4,773 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 4762 to 4688 words, checker-reviewed; changelog in project files second-serve/revised/ch39_changelog.md |
 | 40 | Ikkei | 4,270 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 41 | Saitama | 5,384 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 42 | Moonrise | 3,451 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
