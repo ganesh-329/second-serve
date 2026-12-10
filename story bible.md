@@ -3,6 +3,32 @@
  
 Oct 28, 2026 · @Ganesh Krishna
  
+## The heart of the story (Ganesh, Dec 10)
+
+Ganesh's words, verbatim. Every chapter serves this. Read it before planning anything.
+
+> I hope the addition of sho also pushes the others to grow and be much passionate. The end goal and goals of some chapters will be to make the readers understand the passion, the heart wrenching emotion that lets you follow that passion with all your heart. The youth. Everything that someone who is at the verge of losing everything has a chance to build, whatever they lost, once more. They should once again start from the bottom, even if they don't reach the top. They should go on and on and not have any regrets .
+
+What he values in Haikyuu, as he pasted it (link citations left out):
+
+> Haikyuu!! became a global sensation because it turns realistic volleyball into an emotional character drama where there are no true villains, only passionate athletes pushing each other to grow. Even people who have zero interest in volleyball end up hooked by its pacing, humor, and heart.
+>
+> What Makes Haikyuu!! Stand Out
+>
+> * No real villains. Opposing teams aren't portrayed as evil obstacles. Every rival school gets its own backstory, struggles, and motivations, often making you root for both sides at once.
+> * Deep, relatable character growth. The series focuses heavily on the psychological weight of competition—self-doubt, jealousy, burnout, and finding your role on a team. Even bench players and managers get meaningful arcs.
+> * Grounded, tactical action. Instead of relying on supernatural powers, the tension comes from real volleyball strategy, momentum shifts, and split-second adjustments. The show naturally teaches you the rules and tactics as the characters learn them.
+> * Electric animation and sound. Studio Production I.G uses dynamic camera angles, slow-motion impacts, and an iconic soundtrack to make a single point feel like a life-or-death climax.
+> * Earned victories and meaningful losses. The main team, Karasuno High, doesn't win everything. Losses hurt, feel realistic, and serve as the fuel for their next breakthrough.
+> * Effortless comedy. Between high-stakes rallies, the show balances tension with sharp, natural humor and endearing team chemistry.
+
+What this means on the page:
+- **Sho lights fires in other people.** His hunger pushes teammates and rivals to want more and work harder, and their growth is their own. Nobody becomes a prop for him.
+- **No villains.** Every opponent has a reason to want the win as badly as Karasuno does, and the reader should feel it.
+- **Passion the reader feels.** Some chapters exist mainly to make the reader feel why these people give everything to this, including the ache when it hurts.
+- **Starting again from the bottom.** Satoshi lost everything once; Sho gets to build it again. Others in the story lose things too (a match, a spot, a last summer) and start over. They keep going, with no regrets, even when they don't reach the top.
+- **Earned wins, meaningful losses, natural comedy, and a single point that can feel like everything.** Prose does what the anime's camera and music do: slow the key moment down and let it land.
+
 ## Master prompt
  
 Paste this at the start of any chat where you want a chapter written. Fill the 3 bracketed lines at the bottom each time, and paste the relevant rows from the timeline and KB below it.
@@ -79,6 +105,9 @@ HARD RULES
 10. POV chapters from other characters are sprinkled between Sho's
    chapters as surprises, 1 character each, never 2 in a row (see
    "POV chapters"; the 1st is ch 14, Suga).
+11. The heart of the story comes first (see "The heart of the
+    story" above): no villains, Sho pushes others to grow and burn
+    hotter, and people start again from the bottom with no regrets.
  
 CHAPTER FORMAT
 - As long as the chapter needs. Slow pace: every rally that matters is
@@ -779,7 +808,7 @@ Ends with the Seijoh loss and the Tokyo invite. Sho's thread from ch 26 to 27: h
 
 | Ch | Title | POV | What happens | Soul thread |
 | --- | --- | --- | --- | --- |
-| 19 to 25 | (written) | Sho | Tokonami, Date Tech, Seijoh set 1. Ch 24 and 25 are being reworked to canon's signal story (Dec 10): Hinata shouts the calls, Oikawa decodes them and calls the early timeout on purpose, Kageyama panics, Suga comes in | |
+| 19 to 25 | (written) | Sho | Tokonami, Date Tech, Seijoh set 1. Ch 24 to 26 were reworked (Dec 10) to canon's signal story (Dec 10): Hinata shouts the calls, Oikawa decodes them and calls the early timeout on purpose, Kageyama panics, Suga comes in | |
 | 26 | 1 finger | Sho | Set break: Sho takes his notebook to Ukai, but with his own read (Seijoh's end blocker moves his outside hand late, after the hitter looks), since decoding the calls is Oikawa's and the fix is Suga's hand signal (Dec 10). Kageyama back, asks his hitters what they want (canon: Tsukishima's "consistent"). Set 2 opens with Hinata silent and the signals working. | Sho speaks instead of writing it down. |
 | 27 | Set 2 | Sho | At 17-20, on Oikawa's serve run, Ukai sends Sho in for Asahi to receive. The eye fires on its own; Sho holds it inside the notebook map and keeps forcing it. He takes Oikawa's serve, hits the line past Iwaizumi using the chin trick as bait, reads Seijoh's attacks for his blockers, tools Oikawa's block at 24-23, serves at set point and digs the last ball. Daichi kills it. 25-23. Then the nosebleed, depth gone, out for the match. Mio's voice from the rail | Twice as hard, and was it twice as smart? |
 | 28 | The rail | Mio | From the stands: watching her brother play set 2 without knowing volleyball; the blood; Dad; wanting to go down; set 3 starts | What Mio has been afraid of since spring, and what she does about it |
