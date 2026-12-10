@@ -2958,7 +2958,7 @@ At 9:20 Sho bowed.
 
 "9:30, Bokuto-san."
 
-"Who is it, anyway?" said Kuroo, from the net. "Every night. Girlfriend?"
+"Who keeps calling you home at 9:30?" said Kuroo, from the net. "Every night. Girlfriend?"
 
 "My sister."
 
@@ -5587,7 +5587,7 @@ Mio listened with the spoon in her mouth. When he got to the bench, she took it 
 
 "Yes."
 
-"And it went in the bench anyway."
+"And then it went in the bench."
 
 "Coach says my arms are too weak. So on Monday I start in a room under the old gym with a squat rack from 1990."
 
@@ -5736,7 +5736,7 @@ Downstairs the television was on, low, and Mom was saying something to Dad. Outs
 - **The Little Giant (user approved, used once):** on the step, yakisoba. "Tonight. You said." "I know." **"Matsumoto. Number 5." "Matsumoto who?" "Nobody's heard of him." "Was he good?" "He was good at 19... He wanted the bad ball... put his hand up and shout for it." "Like you did." "Where does he play now?" "He doesn't." "Why?" "His knee." "Where did you see him?" "In a gym in Sendai. A long time ago." "I'll remember him."** Sho had never said the name aloud in this life. **His left hand on his left knee (Mio's #3); he left it there.** Never explained.
 - **Home (next day):** bus 9 a.m., Karasuno a little after 3. **Sakanoshita: 4 custard puddings; "I owe them to my sister... I told her everything. Except once." Ukai: "Monday. 7 in the morning. The room under the old gym. Bring shoes you don't care about."** Meat bun still 120 ("I've lost a lot of weight. For the team." "It's 120, Kiyose."); bought 1.
 - **Mio at the genkan:** checked knees, forearms (bruise purple, dark edges: "Who did that?" "Bokuto-san."), then his eyes, his face in both hands (sticky, popsicle). "Okay." Mom: "Dinner before the bath." "You're thinner."
-- **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And it went in the bench anyway." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 asked. Didn't hurt.* **1st time she asks what it looks like; Sho: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like fast-forward."** (Never explained: the camcorder buttons in ch 39, Satoshi's rewind at 3 a.m.) **Mio's page: *FAST-FORWARD* in a box with 2 triangles; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
+- **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And then it went in the bench." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 asked. Didn't hurt.* **1st time she asks what it looks like; Sho: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like fast-forward."** (Never explained: the camcorder buttons in ch 39, Satoshi's rewind at 3 a.m.) **Mio's page: *FAST-FORWARD* in a box with 2 triangles; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
 - **The magnet:** Spring High prelims in the autumn in Sendai; nationals in Tokyo in January (Daichi). **The fridge calendar is 1 year on 1 sheet (June, July and the first few days of August crossed out in red); Mio's round red bank magnet moved from August to the bare fridge door below December: "January."** Dad: "Mm."
 - **Dad's pencil:** kitchen door frame, *183. Aug.* (April mark 1 cm lower; *Sho 4* at hip height). "Your sister wants to know how high you can reach. She wants to mark it on the garage wall." "I'll find some chalk." (Reach page seed.)
 - **The old notebook is full** (last line on the bus: *Bokuto: line at match point. Correct. Platform: no.*; Hinata asleep on his shoulder). The June page reread. **Mio's gift: a new pale blue notebook, *SHO 2* on the cover ("I had 3. That's the good 1." "Don't put sad things on the 1st page.").**

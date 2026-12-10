@@ -588,9 +588,9 @@ Yamaguchi looked at his right hand.
 
 "Your hand got scared and tried to help," said Shimada. "Everybody's hand does. Mine still does, sometimes, and I'm twenty-six." He went and took the ball from Kiyose over the net and dried it on his polo, which didn't help. "That's the part I can't teach you out here. Nerves only really come in a gym. When they come, remember what your arm just did."
 
-"What if it does it anyway?"
+"What if my hand does it in a real match?"
 
-"Then it does it anyway," said Shimada, "and you come back here on Sunday and we work on it."
+"Then you lose that serve," said Shimada, "and you come back here on Sunday and we work on it."
 
 He tossed him the ball.
 
@@ -4182,7 +4182,7 @@ Sho was looking at the floor somewhere near Dad's feet. He held the tissues agai
 
 "Sorry," said Sho. "For making you come down."
 
-"We were here anyway," said Dad.
+"We were already in the building," said Dad.
 
 Sho looked up. His eyes went to Dad's face, and to Mio's, and back.
 
@@ -4424,7 +4424,7 @@ On the court the ball went up, and came down, and everybody shouted. At the end 
 - What Mio saw that Sho didn't: Sho handing over the notebook (he never shows it to anybody; in May he took it out of her hands); Oikawa's wave; Sho rubbing his eyes with his wrist from 21-20; Ukai's arms coming down after the free ball; Dad's thumb denting the newspaper. In the 6 points after the free ball: Sho blinking hard, putting a hand out toward the net, looking at Kageyama's face "the way you look at a word you can't read", landing hand-first.
 - Mio tied the nosebleed to April, the week of the club flyers (ball to the face, nose packed with tissue, "Did a girl hit you?").
 - At the rail (order matches ch 22): Kageyama put the milk on Sho's knee; buzzer; "SHO!" (voice cracked); Sho couldn't find her; Kiyoko turned him to face her; he squinted "as if she were the small print on the fridge calendar"; Dad: "Mio. Mio, wait."; she ran for the stairs, guessing they'd take him through the corner door. Dad ran after her (she'd never heard him run).
-- Hallway by the sink with 2 taps: Takeda met Dad, bowed low, explained in long sentences, started to say what Sho did out there and stopped ("Sorry. That can wait."). Dad: "We were here anyway." Sho: "...Today too?" Mio: "Yesterday too. Both days." Dad took Kageyama's milk.
+- Hallway by the sink with 2 taps: Takeda met Dad, bowed low, explained in long sentences, started to say what Sho did out there and stopped ("Sorry. That can wait."). Dad: "We were already in the building." Sho: "...Today too?" Mio: "Yesterday too. Both days." Dad took Kageyama's milk.
 - First aid room: volunteer nurse (older woman, short gray hair, white jacket over a tracksuit, cooler of ice packs). Finger test: eyes went out instead of in. Mio: "He's lying." (his mouth when he says it's fine; the flu in February). Sho: "...More than a little." Dad sent Takeda back ("I'll stay with him."). Takeda: "Rest. Please. That's an instruction from a teacher."
 - Sho knows about the door check ("Knees, then arms."). Mio moved to where his eyes landed. Sho on why he stayed on: "if I came off, we'd lose the set... I wanted it."
 - **The new bet rule:** getting hurt doesn't count; hurting yourself on purpose counts as quitting (you have to stop playing), so Mio wins. No new pudding number. Sho: "I won't quit." He answered the question next to the question and never agreed to the on-purpose rule. Open thread.
@@ -5519,7 +5519,7 @@ He sat on the floor by the bed with his back against the side of it, so she was 
 
 "Thanks for the edamame."
 
-"It was going off anyway."
+"It was the last of the bag. Don't make it weird."
 
 The manga's pages turned, 1, 2, without being read.
 

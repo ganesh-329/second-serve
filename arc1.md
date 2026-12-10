@@ -873,7 +873,7 @@ At six, while everyone was pulling down the net, Sho went to Daichi and bowed.
 
 "Please give me twenty more minutes," he said. "Passing. I'll mop."
 
-"You'll mop anyway. You're a first year."
+"First years mop every night, Kiyose. That's not a trade."
 
 "I'll mop twice."
 
@@ -2051,7 +2051,7 @@ Sho looked at him.
 
 "You moved!"
 
-"I was going to move anyway."
+"I moved because that's where the ball was going."
 
 ---
 
@@ -2638,7 +2638,7 @@ Daichi walked over from the sideline and looked at Tsukishima, who'd got his han
 
 "So," Daichi said. "How did that feel?"
 
-Tsukishima shrugged. "I didn't really care. I figured we'd lose to the King anyway."
+Tsukishima shrugged. "I didn't really care. Losing to the King was the plan."
 
 Daichi smiled. "You got pretty serious out there, though."
 
@@ -3069,7 +3069,7 @@ Narita nodded.
 
 Kinoshita pointed his straw at him. "And if he's not lost?"
 
-"Then I'll know where the holes are," said Ennoshita. He screwed his bread wrapper into a ball and threw it at the bin, and missed.
+"Then I'll know where the holes are for next time," said Ennoshita. He screwed his bread wrapper into a ball and threw it at the bin, and missed.
 
 ---
 
@@ -4874,7 +4874,7 @@ When Nishinoya went to drink, Sho got up off the floor and stepped into his spot
 
 Kageyama looked at him. "You'll shank it."
 
-"Yes," said Sho. "Serve anyway."
+"Yes," said Sho. "That's why I need it."
 
 Kageyama nodded, once, and served.
 
@@ -5051,7 +5051,7 @@ He looked at the two lines together. Then he underlined both, and walked home on
 - Afternoon: Tanaka hits cross after cross while Ennoshita counts at the net post ("Fourteen." "AGAIN." ... "Fifteen," to nobody during the reunion; ch 9's bus tip). Noya's entrance, the reunion; Suga: "Nishinoya Yu. Second year. Libero. Our Guardian Deity." Tanaka on the suspension ("He's just. Very. You know?"). Noya: "That idiot. That big idiot." / drops his bag by the stage: "I'll practice. I'll come in every day. But I'm not playing in matches. Not till he's back." / "Not without him, Daichi-san." (ch 12: every day he says he won't play matches and stays till the lights go off). Sho: "Sorry. Who's Asahi?" Daichi: "Third year. Wing spiker... Receiving drill."
 - **Noya digs Sho's best cross** (1 set from Suga before the drill; the tape level with his eyes again) ("That ball should have died."). The 90-degree bow: "Nishinoya-senpai. Please teach me to receive." "...Is a guy that tall making fun of me?" **"No, senpai. I'm 182 centimeters and you just ate my best spike like a snack. I'm begging."** "Say it again." (cut in the Nov 22 rewrite) Noya, red-eared: "Ryu. He called me senpai too." (Iwaizumi keeps "There's two of them now", ch 9.) "Fine! I'll teach you! Both of you! Line up!"
 - The lesson (Sho, Hinata, Tsukishima take turns; Tsukishima came without being told, 1 in 3 up, ears pink at Noya's "GOOD!"; Hinata: "He said my receive was terrible. The Great King. Yesterday." Tsukishima: "It is terrible." "So's yours!" "I know what he said." "So I'm FIXING it."): "You go *shu*. And then *don*." *shu → don*; Hinata "I get it!" "You do not get it."; Tanaka: "*Shu* means you get down low. Fast... And *don* means *don*." **Body (Nov 22): Sho can hold *shu* for 3 balls; by the 8th his thighs shake and he's receiving "standing almost straight"; "You're standing UP!"** On the 21st shank: **"You're thinking with your eyes!... You're waiting to be sure!" "I need to be sure where it's going." "Then you're too late! You just go! If you're wrong, you fix it on the way!"** Sho links it to the eye (it came when a play outran his head and he stopped talking to himself). The 1st *shu, don* pass lands a meter from the setter's spot; 4 of the last 10 up; he sits on the floor; **his left hand checks his left knee, "the way you'd check a pocket for keys"; it's fine; only the thighs**; Noya: "Tomorrow your legs'll hurt... That's how you know it's working."
-- Kageyama after 6: "Nishinoya-san. Onegaishimasu."; 3 serves dug. **"Serve at me." "You'll shank it." "Yes. Serve anyway."** 25 serves, **6 up**, Kageyama fetches every shank; **around the 20th the right ring finger jams (hands instead of arms) and Sho says "Again."**; on the last, Kageyama ducks under the tape, picks it up, sets it once to himself: **"Better."**
+- Kageyama after 6: "Nishinoya-san. Onegaishimasu."; 3 serves dug. **"Serve at me." "You'll shank it." "Yes. That's why I need it."** 25 serves, **6 up**, Kageyama fetches every shank; **around the 20th the right ring finger jams (hands instead of arms) and Sho says "Again."**; on the last, Kageyama ducks under the tape, picks it up, sets it once to himself: **"Better."**
 - **Kiyoko tapes the finger to the next one, 3 turns, tears it off clean: "You write a lot."** (her eyes on *shu → don* and the *6*).
 - **Suga: "Three. Your knees are shaking from here." "Five, please." "Three."; his hands hold the 3rd a fraction too long** (ch 11, 12 pay it off). Sho notices and says only "Thank you, Sugawara-san."
 - The guard, while the net comes down: "What do you think of Kiyoko-san?" **"Like the sun. You don't look directly at it."** (Tanaka on Saturday, when Sho asked who she was, ch 4) Tanaka: "Noya. He LISTENED to me." Noya: "...He's really tall, though." "What's that got to do with it?" "I don't know! It's suspicious!"
@@ -7139,7 +7139,7 @@ Nobody laughed.
 
 Narita threw a pillow at him. Ennoshita caught it and put it at the top of his futon without comment.
 
-"Anyway," said Ennoshita. He looked at Hinata and Kageyama, very calm, with his sleepy face. "We're not getting left behind this time. So. We'll be right behind you."
+"Enough about us," said Ennoshita. He looked at Hinata and Kageyama, very calm, with his sleepy face. "We're not getting left behind this time. So. We'll be right behind you."
 
 Hinata straightened up. "Okay!"
 
@@ -7429,7 +7429,7 @@ Sugawara was watching Sho's neck, which was turning left, right, left, right, ev
 
 "Worth it, Suga-san."
 
-"Mm." Sugawara put a water bottle next to his foot. "Drink this."
+"Mm." Sugawara put a water bottle next to his foot. "Drink this. You've been sweating since the first set."
 
 Hinata missed a serve. Tanaka hit a ball past Yamamoto so hard that Yamamoto yelled at it. Karasuno went up 12 to 9, and the old man in Nekoma's chair raised a hand for a timeout.
 
@@ -7950,7 +7950,7 @@ On the bus back to the school gate, Tanaka sat down hard in the seat beside Sho 
 
 Tanaka was quiet for a while. The bus went over a bump.
 
-"When you froze," he said, gruffer, "I thought, good. My spot." He scratched his head. "Then you went back in and tooled their captain and I yelled anyway. Don't tell anyone."
+"When you froze," he said, gruffer, "I thought, good. My spot." He scratched his head. "Then you went back in and tooled their captain, and I yelled louder than anybody. Don't tell anyone."
 
 "Senpai," Sho said, "I'm writing it down."
 
