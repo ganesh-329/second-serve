@@ -2,6 +2,8 @@
 
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
+**Dates moved Dec 10:** the weight room opens Mon Aug 5 (ch 51), Obon rest mid-August, ch 52 is Mon Aug 19 to Fri Aug 23, and the 1st stage (ch 53, 54) is Sat Aug 24 in the summer holidays. The bible's Arc 4 calendar is the current one; dates below that say Aug 19 for ch 51 or Aug 31 for the 1st stage are stale.
+
 Chapter numbers in this file were updated to the new numbering on Nov 14 (see planning/revision/CHAPTER_MAP.md).
 
 # Arc 4 structure: Spring High Miyagi prelims (agent 10, STRUCTURE)

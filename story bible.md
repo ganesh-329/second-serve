@@ -1014,7 +1014,7 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 
 ### Other decisions (structure report's picks; change them here if needed)
 
-- **Calendar:** weight room opens Mon Aug 19; 1st stage Sat Aug 31 (Ougiminami, Kakugawa; Dec 10 timeline audit: canon plays it in the summer holidays, see its section 8, open); representative round Fri Oct 25 (Johzenji, Wakutani South), Sat Oct 26 (Seijoh), Sun Oct 27 (final). Sourced only by an official-timeline snippet (07); weekdays are the fic's.
+- **Calendar (moved Dec 10 to fit canon and the July camp):** weight room opens Mon Aug 5, the Monday Ukai names in ch 50; Obon break mid-August; 1st stage Sat Aug 24 (Ougiminami, Kakugawa), the last weekend of the summer holidays, as in canon; 2nd term starts Mon Aug 26; representative round Fri Oct 25 (Johzenji, Wakutani South), Sat Oct 26 (Seijoh), Sun Oct 27 (final). Sourced only by an official-timeline snippet (07); weekdays are the fic's.
 - **The jump float is Shimada's serve coming back** (Arc 1 cues, 3 jump floats in ch 21). Back in training Sep 3 with Yamaguchi there; match debut at Johzenji; proven at Wakutani set 3; absent from the Seijoh chapters (Yamaguchi's floaters are his); once in the final.
 - **Johzenji:** Suga in for Kageyama after the nosebleed, Narita in for Hinata; Sho on the bench beside Hinata.
 - **The knee:** Thu Sep 26 (week 6), early patellar tendon pain under the left kneecap (2/10 on stairs, no swelling, no giving way), 3 days after a practice match vs Date Tech (invented) on the Sep 23 holiday that pushes his jump count to 152. Told to Ukai at the gym door before practice. Ukai: "Show me." No praise, no clinic. No jumping for a few days, Spanish squat holds, Takeda logs morning pain numbers to 0/0 in about 8 days. It never comes back.
@@ -1026,8 +1026,10 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 
 | Week | Dates | Weight | What happens | Chapter |
 | --- | --- | --- | --- | --- |
-| 1 | Mon Aug 19 to Sun Aug 25 | CW | Weight room opens; garage wall 318; Tanaka finds the room; Asahi's back; Dad's 40 box; Tanaka's pointing drill 6/10 | 51, 52 |
-| 2 | Mon Aug 26 to Sun Sep 1 | 1L, then CW | 2nd term starts Mon 26 (1L); light taper; **Sat Aug 31: Ougiminami, Kakugawa**; Sun: 318 "same" | 53, 54 |
+| 0 | Mon Aug 5 to Sun Aug 11 | CW | Weight room opens (Ukai's "Monday. 7 in the morning"); garage wall 318 | 51 |
+| Obon | about Tue Aug 13 to Fri Aug 16 | rest | Obon, the mid-August holiday when families visit their ancestors' graves and the club takes a few days off (explain at first use) | (a line in 52) |
+| 1 | Mon Aug 19 to Sun Aug 25 | CW | Tanaka finds the room; Asahi's back; Dad's 40 box; Tanaka's pointing drill 6/10; light taper; **Sat Aug 24: Ougiminami, Kakugawa** (still summer holidays); Sun: 318 "same" | 52, 53, 54 |
+| 2 | Mon Aug 26 to Sun Sep 1 | 1L, then CW | 2nd term starts Mon 26 (1L) | (gap) |
 | 3 | Mon Sep 2 to Sun Sep 8 | CW | Jump float back (Tanaka's chalk 4/10); 10 bad balls 3/10; Sunday behind Shimada Mart | 55 |
 | 4 | Mon Sep 9 to Sun Sep 15 | **1L** | Culture festival Sat-Sun 14-15 [design, optional]; Sun: 320 | opening of 56 |
 | 5 | Mon Sep 16 (holiday) to Sun Sep 22 | CW | Landings on tape earn depth jumps; Kageyama's high ball; Asahi's feet; 321 | 56 |
@@ -1065,10 +1067,10 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 
 | Ch | Title | POV | Date | Canon | Eye / map | Ace beat | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 51 | Shoes you don't care about | Sho | Mon Aug 19 | gap after ch 97 to 98 | None | The room; goblet 10 kg; 318 | |
-| 52 | The light was on | Sho | Wed Aug 21 to Sat Aug 24 | gap | Map: Tanaka's pointing drill 6/10 | Tanaka's numbers; Asahi's bad balls; the 40 box | |
-| 53 | Group 4 | Sho | Sat Aug 31 a.m. | 99 to 101, Ougiminami | 1 invited, thin; **Field map forms (Kagura Shingan)** | His 1st official full set; 1 OOS kill | |
-| 54 | Nobody measured it | Sho | Sat Aug 31 p.m. to Sun Sep 1 | 102 to 104, Kakugawa | 0 to 1 noisy read; map on the block's shape; Shunpo | Stuffed by 2 m; high hands; **the tipped bad ball** | |
+| 51 | Shoes you don't care about | Sho | Mon Aug 5 | gap after ch 97 to 98 | None | The room; goblet 10 kg; 318 | |
+| 52 | The light was on | Sho | Mon Aug 19 to Fri Aug 23 | gap | Map: Tanaka's pointing drill 6/10 | Tanaka's numbers; Asahi's bad balls; the 40 box | |
+| 53 | Group 4 | Sho | Sat Aug 24 a.m. | 99 to 101, Ougiminami | 1 invited, thin; **Field map forms (Kagura Shingan)** | His 1st official full set; 1 OOS kill | |
+| 54 | Nobody measured it | Sho | Sat Aug 24 p.m. to Sun Aug 25 | 102 to 104, Kakugawa | 0 to 1 noisy read; map on the block's shape; Shunpo | Stuffed by 2 m; high hands; **the tipped bad ball** | |
 | 55 | Behind Shimada Mart | Sho | Tue Sep 3 to Sun Sep 8 | gap | None | Jump float back, 4/10; bad balls 3/10 | |
 | 56 | Land it | Sho | Mon Sep 16 to Sun Sep 22 | gap | None (Yachi's tape: the head tilt) | Landings 10/10; the high back-row ball; 321 | |
 | 57 | Tanaka starts | Sho | Mon Sep 23 | gap (fic practice match) | Map vs a read block | High hands vs Aone; ledger 152 | |
