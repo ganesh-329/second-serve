@@ -60,11 +60,11 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 42 | Moonrise | 3,451 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 3424 to 3359 words, checker-reviewed; changelog in project files second-serve/revised/ch42_changelog.md |
 | 43 | Hand up (Ukai) | 4,120 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 4061 to 4000 words, checker-reviewed; changelog in project files second-serve/revised/ch43_changelog.md |
 | 44 | All of it | 3,126 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 3110 to 3050 words, checker-reviewed; changelog in project files second-serve/revised/ch44_changelog.md |
-| 45 | Owls and cats | 2,818 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 46 | 4 into 1 | 3,000 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 47 | The lie | 3,155 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 48 | The last game | 2,846 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 49 | Last ball | 4,549 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
+| 45 | Owls and cats | 2,818 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 2791 to 2749 words, checker-reviewed; changelog in project files second-serve/revised/ch45_changelog.md |
+| 46 | 4 into 1 | 3,000 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 2977 to 2956 words, checker-reviewed; changelog in project files second-serve/revised/ch46_changelog.md |
+| 47 | The lie | 3,155 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 3088 to 3034 words, checker-reviewed; changelog in project files second-serve/revised/ch47_changelog.md |
+| 48 | The last game | 2,846 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 2799 to 2796 words, checker-reviewed; changelog in project files second-serve/revised/ch48_changelog.md |
+| 49 | Last ball | 4,549 | medium pass (Dec 10) | done | 1 | medium pass Dec 10, 4514 to 4446 words, checker-reviewed; changelog in project files second-serve/revised/ch49_changelog.md |
 | 50 | Barbecue | 3,785 | full pass (Dec 10) | done | 1 | Ganesh line-edited and confirmed Dec 10; in arc3.md |
 | | **Total ch 1 to 13** | **55,895** | | | | |
 
