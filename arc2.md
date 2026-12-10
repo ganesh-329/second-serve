@@ -5968,7 +5968,7 @@ It was Tuesday's paper. Dad had kept it, and folded it the way he folded everyth
 
 Sho picked up the square and held it close. The print was small, and it stood still on the 1st try, which it hadn't on Monday.
 
-*SHIRATORIZAWA TAKE MIYAGI INTER-HIGH TITLE. Shiratorizawa Academy beat Aoba Johsai in Monday's prefectural final to win the Miyagi Inter-High preliminaries and advance to the national tournament in August.* There was a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn back, and the caption said *Ushijima Wakatoshi (3rd year)*. Further down there was 1 sentence for Aoba Johsai: *Aoba Johsai, led by captain and setter Oikawa Toru, pushed the 1st set to deuce.*
+*SHIRATORIZAWA TAKE MIYAGI INTER-HIGH TITLE. Shiratorizawa Academy beat Aoba Johsai in Monday's prefectural final to win the Miyagi Inter-High preliminaries and advance to the national tournament this summer.* There was a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn back, and the caption said *Ushijima Wakatoshi (3rd year)*. Further down there was 1 sentence for Aoba Johsai: *Aoba Johsai, led by captain and setter Oikawa Toru, pushed the 1st set to deuce.*
 
 The article moved on to the girls' final.
 
