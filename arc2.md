@@ -1144,7 +1144,7 @@ Then noise came back all at once, and most of it was Tanaka.
 
 By 15-10, Sho was standing in the warm-up area behind the bench in his knee pads, doing calf raises in the exact spot where Ukai's eyes landed every time he turned to yell at Hinata.
 
-"That's the 4th time you've stretched that hamstring," said Sugawara from the bench. He sat with his elbows on his knees and a towel around his neck.
+"That's the 4th time you've stretched that hamstring," said Sugawara from the bench. He sat with a towel around his neck.
 
 "It's a long hamstring, Suga-san."
 
@@ -1694,7 +1694,7 @@ The big one got there in time. Hinata's quick hit his hands and came straight do
 
 Kageyama went over to Hinata and said something short. Hinata nodded hard.
 
-Sho sat forward on the bench with his elbows on his knees. Beside him, Suga had his hands in his lap, and his fingers moved a beat behind every set Kageyama made.
+Sho sat forward on the bench. Beside him, Suga had his hands in his lap, and his fingers moved a beat behind every set Kageyama made.
 
 "He's committing," said Sho. "To Hinata. He goes before the set."
 
@@ -1824,7 +1824,7 @@ Sho thought back to the rail upstairs, the 2 of them leaning on it through Date 
 
 "I saw it twice upstairs. Once today."
 
-Kageyama looked across the net at the left side. The Date Tech blocker there stood with his hands on his knees, listening to his coach.
+Kageyama looked across the net at the left side. The Date Tech blocker there stood listening to his coach.
 
 "How'd you see that from up there?"
 
@@ -2960,7 +2960,7 @@ The next serve went at Tanaka. It came up off his arms short and crooked, and Ki
 
 Yamaguchi looked at him. "To Tanaka-san?"
 
-Ennoshita nodded. He had his elbows on his knees and his hands together in front of his mouth.
+Ennoshita nodded. He had his hands together in front of his mouth.
 
 It went at Tanaka again. He got a hand under it and sent it out past the antenna.
 
@@ -3414,7 +3414,7 @@ Kindaichi landed with nothing in his hands.
 
 Karasuno kept the serve. On the next rally Kindaichi waited, and it was the fast one, and Hinata hit it past his ear before he'd left the ground. On the one after that he jumped with Hinata again, and this time he guessed right. It was the fast one and he got his fingers on it, and the ball went high off them back toward Karasuno's end line. Noya ran it down. Kageyama set Tanaka on the left, high, and Tanaka hit a cross so hard it bounced into the 2nd row of seats.
 
-"YEAAAAAAH!" Tanaka ran a little circle with his arms out.
+"YEAAAAAAH!" Tanaka ran a little circle with both fists up.
 
 Kageyama walked up to him. "Was that okay?"
 
@@ -3848,7 +3848,7 @@ Ukai looked at him. Then he looked at the spot on the 3-meter line where the fre
 
 ---
 
-They put him at the end of the bench with a cold towel folded over his eyes and a bag of ice from Kiyoko's cooler on the back of his neck. The blood had slowed. The pressure hadn't. The dark under the towel was much better than the light, and he sat in it with his elbows on his knees and listened.
+They put him at the end of the bench with a cold towel folded over his eyes and a bag of ice from Kiyoko's cooler on the back of his neck. The blood had slowed. The pressure hadn't. The dark under the towel was much better than the light, and he sat in it and listened.
 
 He could hear Ukai with the line-up paper. Asahi going back in. Takeda-sensei saying *Kiyose-kun* to someone in a low voice and someone else answering. He could hear Kageyama ask Suga a question, and Suga answer it. Hinata came and stood in front of him, he could tell from the breathing, and stood there for a while, shifting from foot to foot so that his shoes squeaked, and then went away again.
 
@@ -4394,7 +4394,7 @@ Mio sat down.
 
 She didn't stand on her seat. She sat on it with her knees together and her hands holding the edge of the seat on either side, and looked down.
 
-Sho was at the end of the bench. He had the cold pack across his eyes, held there with 1 hand, and his elbows on his knees. Every time the ball got hit, his head moved toward the sound. Every whistle, he turned.
+Sho was at the end of the bench. He had the cold pack across his eyes, held there with 1 hand. Every time the ball got hit, his head moved toward the sound. Every whistle, he turned.
 
 The boy with the face was serving. The girls on the other side were screaming. He served, and somebody on Sho's team got it, and it went over, and came back.
 

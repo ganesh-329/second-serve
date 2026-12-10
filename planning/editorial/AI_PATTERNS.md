@@ -4,7 +4,7 @@ Ganesh, Dec 10: he keeps finding AI patterns in the chapters, and he also doesn'
 
 Scanner: `python3 -I planning/editorial/tools/aipatterns.py` (counts per chapter), `... show PATTERN [FIRST LAST]` (the lines), `... file PATH` (one draft). `lint.py` runs the same scan on a draft.
 
-**When it runs (Ganesh, Dec 10).** Every time a chapter is revised, for any reason, the maker runs the scan on the whole chapter and fixes the real hits, and the checker reviews every hit (editorial-review 9a). Chapters nobody is revising are not swept in bulk, because a full sweep costs too many tokens. The one exception was the Dec 10 sweep of turns and flip lines in ch 1 to 50.
+**When it runs (Ganesh, Dec 10).** Every time a chapter is revised, for any reason, the maker runs the scan on the whole chapter and fixes the real hits, and the checker reviews every hit (editorial-review 9a). Chapters nobody is revising are not swept in bulk, because a full sweep costs too many tokens. The exceptions were the Dec 10 sweeps of ch 1 to 50: turns, flip lines, "anyway", and the most repeated phrases.
 
 ## Read this first: the balance
 
@@ -38,6 +38,19 @@ Ganesh's reading (Dec 10): it's an advanced form of "not X but Y". The first hal
 5. **Keep meaning that only the contrast carries.** If the whole point is a contrast nobody else sees (Suga's tiny hold that still produced a normal set), keep it, said plainly once.
 
 **Quick test.** Cover the first half. Does the second half still say something? Then the first half may be decoration. Cover the second half. Does the first half need an answer? If it was only there to set up the answer, rewrite.
+
+## Rule 3: repeated phrases (Ganesh, Dec 10)
+
+When the same phrase keeps coming back, reading gets tedious. In this book the worst were stage business used as filler between lines: "went back to his spot" (48 times before the Dec 10 sweep), "with his arms folded" (33), "pushed his glasses up" (18), "bouncing on his toes" (16), "hands/elbows on his knees" (30), "Sho thought about it" (15), "looked at his own hands" (14), "rubbed the back of his neck" (10), "came straight back down" (14), "with his whole body" (12) and the banned "for a long time" (15).
+
+- Run `python3 -I planning/editorial/tools/aipatterns.py repeats` to see the book-wide list. The `file` mode flags any of those phrases in a draft.
+- Purge the pattern, not the surface. If the gesture is filler, cut it; the dialogue or the next action carries the beat. If it means something, say the specific thing ("Asahi's ears went red" tells you he's embarrassed; "rubbed the back of his neck" for the fifth time tells you nothing).
+- A signature gesture can stay where it matters (Tsukishima's glasses when his ears go pink; Ukai unfolding his arms as a signal), so it keeps its weight.
+- Court geography (back row, end line, the other side of the net) repeats because volleyball needs it. The scanner skips it.
+
+## Dialogue is never cut to fix a pattern (Ganesh, Dec 10)
+
+If a spoken line carries a pattern ("You'll mop anyway."), rewrite it into a fuller line the character would really say ("First years mop every night, Kiyose. That's not a trade."). Removing only the hinge word, or the whole line, is not a fix.
 
 ## Rule 2: the pattern list (merged and adapted for fiction)
 

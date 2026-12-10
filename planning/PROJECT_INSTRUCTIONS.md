@@ -32,6 +32,8 @@ AI PATTERNS (Dec 10, hard rule; full rule in planning/editorial/AI_PATTERNS.md)
 - Judge the slot, not the word: a synonym swap never fixes a pattern.
 - The balance: never delete a line only because it looks like a pattern. If it carries a fact, a reason, a joke or a character's voice, keep the meaning and rewrite the shape naturally. Dialogue gets more room than narration.
 - Every chapter revision checks the whole chapter for these (scanner planning/editorial/tools/aipatterns.py, then the reviewer). No bulk sweeps of chapters nobody is revising.
+- Purge the pattern, not the surface: deleting the hinge word alone is no fix. Never cut dialogue to fix a pattern; rewrite it into a fuller line in the character's voice.
+- Repeated phrases: a gesture or beat that keeps coming back ("went back to his spot", arms folded, glasses pushed up, hands on knees, "Sho thought about it", "for a long time") makes the book tedious. Cut the filler or say the specific thing; keep a signature gesture only where it means something (aipatterns.py repeats lists them).
 
 EXPLAIN JAPANESE CULTURE (Dec 4, hard rule): readers may not know Japan. When a scene uses a Japanese custom, holiday, food, object, school practice or honorific whose meaning matters (for example Golden Week, Children's Day, koinobori carp streamers), weave a short, natural explanation into the narration or dialogue the first time it appears. Keep it to a clause or a line, in Sho's voice, never a lecture or footnote.
 

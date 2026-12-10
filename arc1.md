@@ -2501,7 +2501,7 @@ The bench creaked. Somebody long had sat down at the other end of it, and Sho kn
 
 "Once," said Sho.
 
-"Hm." Tsukishima drank. He sat there with the bottle hanging from two fingers and his elbows on his knees, looking at the far court. "In the corner. Earlier. You were standing in the wrong place."
+"Hm." Tsukishima drank. He sat there with the bottle hanging from two fingers, looking at the far court. "In the corner. Earlier. You were standing in the wrong place."
 
 "You moved in front of me."
 
@@ -3951,7 +3951,7 @@ Across the net, the pale boy landed a meter from him, on his own side, and looke
 
 One set each.
 
-Hinata ran a lap of their half of the court with his arms out. Tanaka chased him. Daichi let them. On the second time around, Hinata stopped in front of Sho, who was still on the floor, and grabbed both his hands and pulled. Sho came up about halfway and stuck there.
+Hinata ran a lap of their half of the court, yelling. Tanaka chased him. Daichi let them. On the second time around, Hinata stopped in front of Sho, who was still on the floor, and grabbed both his hands and pulled. Sho came up about halfway and stuck there.
 
 "They jumped with YOU!" Hinata said. "The sleepy one jumped! Did you see? He went right up!"
 
@@ -5135,7 +5135,7 @@ Takeda-sensei smiled and pushed his glasses up his nose.
 
 Sho, with a ball in each hand, looked at Takeda-sensei's face. It was the face of a man who'd set a trap and was very proud of it, and couldn't hide it.
 
-Daichi looked across the gym at the stage steps, where Nishinoya was sitting with his elbows on his knees.
+Daichi looked across the gym at the stage steps, where Nishinoya was sitting.
 
 "If we're playing Nekoma," Daichi said, "we'll want a libero who plays matches."
 
@@ -6520,7 +6520,7 @@ Hinata looked at him. Then he grinned.
 
 "Decoys aren't lame anymore," he said.
 
-On the bench, Yamaguchi had his elbows on his knees and his chin in his hands, watching everything. Ennoshita sat next to him, watching too.
+On the bench, Yamaguchi had his chin in his hands, watching everything. Ennoshita sat next to him, watching too.
 
 ---
 

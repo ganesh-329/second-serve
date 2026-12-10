@@ -3186,7 +3186,7 @@ Then he grinned, a big ugly generous grin, and hit Kiyose on the back so hard th
 
 "Yes, Coach."
 
-They went out. Ubugawa again, the jump serve school. Ukai sat on the bench next to Takeda-sensei, and Tanaka sat on his other side with his elbows on his knees and his eyes on the court.
+They went out. Ubugawa again, the jump serve school. Ukai sat on the bench next to Takeda-sensei, and Tanaka sat on his other side with his eyes on the court.
 
 ---
 
@@ -3882,7 +3882,7 @@ Tsukishima came down off the block as calm as ever.
 
 Sho realized he'd been holding his breath, and let it go.
 
-He sat on the edge of the stage with his hands on his knees and watched. A rally. Another. Hinata stuffed again, and up again. Bokuto shouting at Lev to jump higher, which made Lev jump later. Kuroo laughing on his back on the floor after a dig. The smell of old wood and cut grass coming in through the windows that didn't shut.
+He sat on the edge of the stage and watched. A rally. Another. Hinata stuffed again, and up again. Bokuto shouting at Lev to jump higher, which made Lev jump later. Kuroo laughing on his back on the floor after a dig. The smell of old wood and cut grass coming in through the windows that didn't shut.
 
 In the room with the monitors a good play had been a clip, something to cut and label and send to a coach by 8 in the morning. He watched Tsukishima wait at the net again, a beat and then another beat, and go up late, and the ball come off his hands to Kuroo, and he didn't reach for a pen he didn't have.
 
@@ -4741,7 +4741,7 @@ Nobody on Karasuno's side moved.
 
 Then Hinata landed and screamed, and Kageyama stood at the net with his hands still up in the shape of the set, and didn't move, and his face did something that Sho had never seen it do, and then it stopped, and he turned around and walked back to his spot as if nothing had happened, with his ears bright red.
 
-Sho stood in the back row with his hands on his knees. Then he got ready for Karasuno's serve.
+Sho stood in the back row and got his breath back. Then he got ready for Karasuno's serve.
 
 On the bench, Takeda-sensei was crying again. Ukai sat very straight, with his arms folded, and he'd stopped blinking.
 

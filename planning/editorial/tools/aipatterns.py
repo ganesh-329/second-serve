@@ -3,7 +3,10 @@
 
   aipatterns.py [FIRST LAST]              counts per chapter and per pattern (default 1 to 50, interludes included)
   aipatterns.py show PATTERN [FIRST LAST] [LIMIT]   prints the matching lines (PATTERN is a column name or "all")
-  aipatterns.py file PATH                 scans one draft file (prose up to its Continuity block)
+  aipatterns.py file PATH                 scans one draft file (prose up to its Continuity block), and lists the
+                                          draft's phrases that the rest of the book already repeats
+  aipatterns.py repeats [FIRST LAST] [MIN] narration phrases (4 to 6 words) repeated MIN+ times (default 6) across
+                                          4+ chapters: stock gestures and beats that make the book tedious
 
 Every hit is a place to look, never an automatic fix. The rule judges the slot, not the word: a line that
 carries real meaning or a character's voice stays, or is rewritten naturally with its meaning kept. Synonym
@@ -176,18 +179,68 @@ def cmd_show(args):
                     return
 
 
+# Court geography and plain match words repeat by necessity; they are not reported.
+REPEAT_SKIP = re.compile(r"\b(?:side of the net|other side|far side|front row|back row|end line|the bench|of the court|"
+                         r"the net|the ball|the floor|the left|the right|the antenna|the serve|the set)\b")
+STOPW = set("the a an and of to in on at it he his him was had for with that as but is be by from she her they".split())
+
+
+def ngrams(body):
+    m = re.sub(r"\x00+", " | ", mask_dialogue(body))
+    for sent in re.split(r"[.!?;:,|\n*>]+", m):
+        w = re.findall(r"[A-Za-z']+", sent.lower())
+        for n in (4, 5, 6):
+            for i in range(len(w) - n + 1):
+                g = w[i:i + n]
+                if sum(x not in STOPW for x in g) >= 2:
+                    yield " ".join(g)
+
+
+def repeat_table(first=1, last=50, minc=6):
+    import collections
+    cnt, chs = collections.Counter(), collections.defaultdict(set)
+    for label, body in bodies(first, last):
+        for g in ngrams(body):
+            cnt[g] += 1
+            chs[g].add(label)
+    rows = sorted(((c, len(chs[g]), g) for g, c in cnt.items()
+                   if c >= minc and len(chs[g]) >= 4 and not REPEAT_SKIP.search(g)), reverse=True)
+    out = []
+    for c, nc, g in rows:
+        if any(g in h for _, _, h in out):
+            continue
+        out.append((c, nc, g))
+    return out
+
+
+def cmd_repeats(args):
+    first, last = (int(args[0]), int(args[1])) if len(args) >= 2 else (1, 50)
+    minc = int(args[2]) if len(args) >= 3 else 6
+    print("count chapters phrase")
+    for c, nc, g in repeat_table(first, last, minc):
+        print(f"{c:>5} {nc:>8} {g}")
+
+
 def cmd_file(args):
     text = Path(args[0]).read_text(encoding="utf-8").replace("\r\n", "\n")
     body = text.split("**Continuity")[0]
     for k, lines in scan(body).items():
         for line in lines:
             print(f"[{k}] ...{line}...")
+    book = {g: c for c, nc, g in repeat_table()}
+    seen = set()
+    for g in ngrams(body):
+        if g in book and g not in seen:
+            seen.add(g)
+            print(f"[repeat] '{g}' is already used {book[g]} times in ch 1 to 50: use it only if nothing plainer fits")
 
 
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a and a[0] == "show":
         cmd_show(a[1:])
+    elif a and a[0] == "repeats":
+        cmd_repeats(a[1:])
     elif a and a[0] == "file":
         cmd_file(a[1:])
     else:
