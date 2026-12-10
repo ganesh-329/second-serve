@@ -4,6 +4,8 @@ Ganesh, Dec 10: he keeps finding AI patterns in the chapters, and he also doesn'
 
 Scanner: `python3 -I planning/editorial/tools/aipatterns.py` (counts per chapter), `... show PATTERN [FIRST LAST]` (the lines), `... file PATH` (one draft). `lint.py` runs the same scan on a draft.
 
+**When it runs (Ganesh, Dec 10).** Every time a chapter is revised, for any reason, the maker runs the scan on the whole chapter and fixes the real hits, and the checker reviews every hit (editorial-review 9a). Chapters nobody is revising are not swept in bulk, because a full sweep costs too many tokens. The one exception was the Dec 10 sweep of flip lines in ch 1 to 50.
+
 ## Read this first: the balance
 
 1. **Judge the slot, not the word.** Before touching a line, ask what it does. If it carries a fact, a reason, a joke, a feeling the scene earned, or a character's voice, the meaning stays. Fix the shape by rewriting the line naturally. Never delete a line only because it matches a pattern, and never swap one word for a cousin and call it fixed.
