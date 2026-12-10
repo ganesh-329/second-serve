@@ -21,7 +21,7 @@ The `loop-constraints` skill reads this file at the start of every run. Every ru
 - Never delete a Continuity bullet or a fact a later chapter relies on. Additions only.
 - Contradictions go to "Flags" in `STATE.md`. Do not invent a fix.
 - Do not change scores, match outcomes, rotations, who knows what, timelines, nicknames, bets or notebook lines.
-- Do not restore anything the revision pass removed on purpose (status cards, "Observation Haki" aloud, the old Sho "opposite" position, the ledger lines replaced in ch 12 and 13).
+- Do not restore anything the revision pass removed on purpose (status cards, "Observation Haki" aloud from Sho (Mio says it in ch 50, Dec 10), the old Sho "opposite" position, the ledger lines replaced in ch 12 and 13).
 
 ## Style (standing hard rules from `NEW_CHAT_PROMPT.md` still apply)
 - No em dashes or en dashes. Numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, set and item labels, coach-style stats, numbers over 100), as a published novel would do it ("two forms", "nine years", "first year", "the one who") (Ganesh, Dec 4: the old "numbers as digits" rule was a token-saving habit and is retired). Contractions. No negative parallelisms in any form. No banned words or tics. Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror.

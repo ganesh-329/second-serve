@@ -5396,27 +5396,27 @@ Sho lay in the grass a little longer, with his red arms on his chest, and listen
 - Editorial pass (Dec 5, light): numbers as words (Dec 4 rule; scores, Bokuto's "13", the navy 5 and 1990 keep digits); "the real hands" (left over from the old eye images) is "Akaashi's hands"; the new quick "stopping dead at the top" (was "as if it had run into a wall made of air"); "for something else, just once" (was "for 1 ball", a time span); Daichi's "He said it to the court." cut (object as speech target); the eye's arrival "like somebody he knew sitting down beside him on a bench".
 - The eye is grounded (Ganesh, Dec 4): it fires once in ch 49, invited, on Akaashi in the rally that made 8-10 (Akaashi's "At 8-10. The line."): the court noise goes thin, everything about Akaashi comes at once, and a blink early Sho knows the wrists will push out late, so the set goes wide to Konoha and Konoha hits the line; he moves two steps right and digs it. Cost: eyes "used, and fine", tired on the hill. On the last ball he leaves the eye alone (map only). No image, no "ghost".
 - Cultural and volleyball first uses: nothing new needs a clause (pipe, platform, float, tool, three-meter line, antenna, quick, -kun, -sensei, senpai, Nationals, Spring High all explained earlier). The back-row set at match point is explained in the scene ("a ball for a hitter coming from behind the three-meter line").
-- Next: Ch 50 "Barbecue" (Sho), end of Arc 3: the aces talk (Bokuto on the top 3: Ushijima, Kiryu, Sakusa; speaker per 03_canon flag 3); Hinata gets his answer, once: "Matsumoto. Number 5." "Nobody's heard of him." "I'll remember him."; home: Mio names the eye "fast-forward" and moves her magnet to January; Sho pays the 4 puddings; new notebook, ace lines on page 1.
+- Next: Ch 50 "Barbecue" (Sho), end of Arc 3: the aces talk (Bokuto on the top 3: Ushijima, Kiryu, Sakusa; speaker per 03_canon flag 3); Hinata gets his answer, once: "Matsumoto. Number 5." "Nobody's heard of him." "I'll remember him."; home: Mio names the eye "Observation Haki" (from One Piece) and moves her magnet to January; Sho pays the 4 puddings; new notebook, ace lines on page 1.
 
 ## Chapter 50: Barbecue
 
-The coaches had built the grills out of oil drums cut in half, 4 of them in a row on the gravel behind the main gym, and by the time Karasuno came down the hill the charcoal had gone white and the 1st meat was on.
+The coaches had built the grills out of oil drums cut in half, four of them in a row on the gravel behind the main gym, and by the time Karasuno came down the hill the charcoal had gone white and the first meat was on.
 
-The smoke went straight up. There was no wind at all. It went up past the gym roof into a sky that was still light at the top and going dark at the edges, and the smell of pork fat and soy and onions hung over the whole school. 5 schools stood around the drums in their camp T-shirts with paper plates, pushing.
+There was no wind, and the smoke went straight up past the gym roof into a sky that was still light at the top and going dark at the edges, and the smell of pork fat and soy and onions hung over the whole school. Five schools stood around the drums in their camp T-shirts with paper plates, pushing.
 
-Nekomata and Fukurodani's coach were at the 1st drum with tongs, arguing about when to turn things. Ukai was at the 2nd, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece as if he were receiving a diploma.
+Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about when to turn things. Ukai was at the second, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece as if he were receiving a diploma.
 
-Sho got a plate and went to the 3rd drum, where the line was shortest, and found out why. Bokuto was cooking.
+Sho got a plate and went to the third drum, where the line was shortest, and found out why. Bokuto was cooking.
 
 "13!" Bokuto pointed the tongs at him. A piece of beef fell off them into the coals and went up in a flame, and he didn't notice. "Plate! Give me your plate!"
 
-Sho held it out. Bokuto put 3 pieces of meat on it, then a 4th, then looked at Sho's forearms, the right 1 with the patch going from red to purple at the edges, and put on a 5th.
+Sho held it out. Bokuto put three pieces of meat on it, then a fourth, then looked at Sho's forearms, the right one with the patch going from red to purple at the edges, and put on a fifth.
 
-"For your arms," said Bokuto, and pointed the tongs at Sho's arm.
+"For your arms," said Bokuto.
 
 "Thank you, Bokuto-san."
 
-"You need about 1000 more of those."
+"You need about a thousand more of those."
 
 "Bokuto-san," said Akaashi, from behind him, where he was quietly taking the pieces Bokuto had forgotten off the grill before they turned to charcoal. "Other people are waiting."
 
@@ -5424,9 +5424,9 @@ Sho held it out. Bokuto put 3 pieces of meat on it, then a 4th, then looked at S
 
 They ate standing up, or sitting on the concrete step along the side of the gym, or on the gravel. Sho sat on the step between Asahi, who had an ice pack strapped to his lower back under his T-shirt and a plate of nothing but cabbage, and Tanaka, who had a plate of nothing but meat.
 
-Across the gravel, Daichi was standing over Tsukishima with a full plate, holding it out and waiting, and Tsukishima was looking at it as if it were a homework assignment. Nekoma's 1st years were staring at Kiyoko and Yachi and Fukurodani's 2 managers, who were standing together by the drinks cooler, and Yamamoto was explaining to anybody who would listen, with real tears in his eyes, that Nekoma had never once had a manager. Lev was on his 3rd plate. Hinata was everywhere.
+Across the gravel, Daichi was standing over Tsukishima with a full plate, holding it out and waiting, and Tsukishima was looking at it as if it were a homework assignment. Nekoma's first years were staring at Kiyoko and Yachi and Fukurodani's two managers, who were standing together by the drinks cooler, and Yamamoto was explaining to anybody who would listen, with real tears in his eyes, that Nekoma had never once had a manager. Lev was on his third plate. Hinata was everywhere.
 
-Then Bokuto came over with Kuroo, both of them with plates piled up like mountains, and sat down on the gravel in front of the step.
+Then Bokuto came over with Kuroo, both of them with plates piled high, and sat down on the gravel in front of the step.
 
 Kuroo started, the way Kuroo started most things, by poking.
 
@@ -5434,13 +5434,13 @@ Kuroo started, the way Kuroo started most things, by poking.
 
 "What list?" said Hinata.
 
-"Every volleyball magazine in the country's got the same 3 names on it," said Kuroo. "Top 3 high school aces." He held up 3 fingers and folded them down 1 at a time. "Ushijima Wakatoshi, Shiratorizawa. Kiryu Wakatsu, Mujinazaka, down in Kyushu. Sakusa Kiyoomi, Itachiyama, here in Tokyo. And then, a little way down the page..."
+"Every volleyball magazine in the country's got the same three names on it," said Kuroo. "Top three high school aces." He held up three fingers and folded them down one at a time. "Ushijima Wakatoshi, Shiratorizawa. Kiryu Wakatsu, Mujinazaka, down in Kyushu. Sakusa Kiyoomi, Itachiyama, here in Tokyo. And then, a little way down the page..."
 
-"I'm top 5," said Bokuto. "Top 5 in the country."
+"I'm top five," said Bokuto. "Top five in the country."
 
-"Top 5," Kuroo agreed, and ate a piece of Bokuto's meat.
+"Top five," Kuroo agreed, and ate a piece of Bokuto's meat.
 
-"TOP 3 IS JUST 3 GUYS!" Bokuto said, so loud that Nekomata looked over from the 1st drum. "5 is MORE guys! 5 is BIGGER!"
+"TOP THREE IS JUST THREE GUYS!" Bokuto said, so loud that Nekomata looked over from the first drum. "FIVE is MORE guys! FIVE is BIGGER!"
 
 Hinata had stopped eating. He was sitting very still in the gravel with his chopsticks in the air.
 
@@ -5452,11 +5452,11 @@ Hinata had stopped eating. He was sitting very still in the gravel with his chop
 
 The way he said it, flat, with all the bounce gone out of him, made Bokuto stop shouting and look at him properly.
 
-Sho knew the name. He'd seen it in June, in a square of newspaper Dad had folded small and left beside his bowl: a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn all the way back. Shiratorizawa had beaten Seijoh in the final. Oikawa's team. Oikawa, who'd beaten Karasuno in 3 sets and smiled about it at the sink. And somebody had beaten Oikawa.
+Sho knew the name. He'd seen it in June, in a square of newspaper Dad had folded small and left beside his bowl: a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn all the way back. Shiratorizawa had beaten Seijoh in the final. Oikawa's team. Oikawa, who'd beaten Karasuno in three sets and smiled about it at the sink. And somebody had beaten Oikawa.
 
-The other 2 names meant nothing to him. A boy in Kyushu. A boy in Tokyo. He wanted to stand across a net from all 3 of them. He wanted to find out how high they reached, and then reach higher. A list like that got written again every year, and it was written in pencil.
+The other two names, a boy in Kyushu and a boy in Tokyo, meant nothing to him yet. Lists like that got written again every year. He wanted to stand across a net from all three of them, find out how high they reached, and then reach higher.
 
-He looked down at his right forearm, at the purple edge of the patch, and closed his hand slowly and opened it again.
+He looked down at the purple edge of the patch on his right forearm and closed his hand.
 
 Beside him, Asahi had stopped eating his cabbage.
 
@@ -5464,7 +5464,7 @@ Beside him, Asahi had stopped eating his cabbage.
 
 "Mm."
 
-Asahi was looking at the gravel between his feet. His big hands were holding the paper plate very carefully, by the edges, as if it might break.
+Asahi was looking at the gravel between his feet, holding his paper plate by the edges.
 
 "You want to be on that," he said. Very low, so it went no further than the step.
 
@@ -5472,15 +5472,15 @@ Sho thought about pretending he hadn't heard. Then he thought about Asahi at the
 
 "Yes," said Sho.
 
-Asahi nodded slowly. He turned the plate a little in his hands.
+Asahi nodded slowly.
 
 "Me too," said Asahi.
 
-He said it to the gravel, and his ears went pink, and he put a piece of cabbage in his mouth and chewed it slowly. Sho sat beside him and ate Bokuto's 5th piece of meat, and let it lie there between them, and in front of them Bokuto had put his arm around Hinata's neck and was telling him about the 1st time he'd ever stuffed a 3rd year, and Hinata's bounce was coming back.
+He said it to the gravel, and his ears went pink, and he put a piece of cabbage in his mouth. Sho sat beside him and ate Bokuto's fifth piece of meat. In front of them, Bokuto had put his arm around Hinata's neck and was telling him about the first time he'd ever stuffed a third year, and Hinata's bounce was coming back.
 
 ---
 
-He went to get water from the cooler, and Kenma was standing beside it with an empty cup, waiting for Lev to finish filling 6 bottles.
+He went to get water from the cooler, and Kenma was standing beside it with an empty cup, waiting for Lev to finish filling six bottles.
 
 Kenma's eyes went to his feet. Then, this time, to his face.
 
@@ -5490,31 +5490,31 @@ Sho stopped with his hand on the cooler lid.
 
 "How did you know?"
 
-"You turned your head." Kenma tipped his own head, a few degrees, toward his left shoulder, exactly the way Sho must have done it. "On the tap. In the 2nd lie. Before you moved." He held his cup under the tap now that Lev had gone. "You still do it. You did it at the grill. When Bokuto dropped the meat."
+"You turned your head." Kenma tipped his own head a little toward his left shoulder, the way Sho must have done it. "The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved. That's how you got to it." He held his cup under the cooler's spout now that Lev had gone. "You still do it. You did it at the grill, when Bokuto's meat fell in the coals."
 
-Sho stood there by the cooler and laughed.
+Sho laughed out loud.
 
-Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play," and Sho said, "Everybody says that," and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he went back across the gravel to where Hinata was sitting under Bokuto's arm.
+Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play," and Sho said, "Everybody says that," and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
 
 ---
 
-It got dark. Somebody turned on the light over the gym door, and the moths found it. The coaches ran out of meat and started on yakisoba, on a hot plate balanced across the last drum, and Ukai let Hinata stir it until Hinata nearly put the whole thing on the ground.
+It got dark. Somebody turned on the light over the gym door, and the moths found it. The coaches ran out of meat and started on yakisoba, fried noodles with cabbage and sauce, on a hot plate balanced across the last drum, and Ukai let Hinata stir it until Hinata nearly put the whole thing on the ground.
 
 Sho was back on the step, with a plate of noodles on his knee, when Hinata sat down beside him.
 
-He sat down hard, the way he did everything, and pulled his knees up, and put his plate on top of them, and ate 4 mouthfuls very fast. Then he stopped.
+He sat down hard, the way he did everything, and pulled his knees up, and put his plate on top of them, and ate four mouthfuls very fast. Then he stopped.
 
 "Tonight," said Hinata. "You said."
 
 "I know."
 
-Hinata turned on the step and looked at him. His face was orange on 1 side from the gym light and dark on the other. "Who's your Little Giant?"
+Hinata turned on the step and looked at him. His face was orange on one side from the gym light and dark on the other. "Who's your Little Giant?"
 
-The yakisoba hissed on the hot plate. Over by the drums Tanaka and Noya were trying to teach Lev a dance. Somewhere behind the gym a cicada had started up and was going on and on, like somebody who's forgotten what he came in to say.
+The yakisoba hissed on the hot plate. Over by the drums Tanaka and Noya were trying to teach Lev a dance. Somewhere behind the gym a cicada had started up.
 
 Sho put his chopsticks down across his plate.
 
-In 4 months, in this life, with this mouth, he'd never once said the name out loud. He'd thought it at the desk in his room at 4:15 in the morning, and on the hill, and in the dark on the bus home from Tokyo with Yachi's tiny screen glowing on his knees.
+In four months, in this life, with this mouth, he'd never once said the name out loud. He'd thought it at the desk in his room at 4:15 in the morning, and on the hill, and in the dark on the bus home from Tokyo with Yachi's tiny screen glowing on his knees.
 
 "Matsumoto," said Sho. "Number 5."
 
@@ -5526,13 +5526,11 @@ Hinata waited for more.
 
 "Was he good?"
 
-Sho thought about it.
-
-"He was good at 19," he said. "He played on the wing. He wanted the bad ball. Whenever it all went wrong and there was no setter and nobody knew what to do, he wanted it. He used to put his hand up and shout for it before anybody else had worked out what was happening."
+"He was good at nineteen," Sho said. "He played on the wing. He wanted the bad ball. Whenever it all went wrong and there was no setter and nobody knew what to do, he wanted it. He used to put his hand up and shout for it before anybody else had worked out what was happening."
 
 "Like you did."
 
-Sho opened his mouth, and shut it again.
+Sho opened his mouth to answer, and shut it again.
 
 "Where does he play now?" said Hinata.
 
@@ -5542,7 +5540,7 @@ Sho opened his mouth, and shut it again.
 
 "His knee."
 
-Hinata was quiet. He looked down at his plate. He was quiet for long enough that the cicada stopped, and started again.
+Hinata looked down at his plate. He was quiet for long enough that the cicada stopped, and started again.
 
 "Where did you see him?" Hinata said at last.
 
@@ -5550,7 +5548,7 @@ Hinata was quiet. He looked down at his plate. He was quiet for long enough that
 
 Hinata nodded, as if that made sense.
 
-"Okay," said Hinata. He picked up his chopsticks. He put a big mouthful of noodles in, and chewed, and swallowed, and said, to the gravel and the drums and the moths around the light:
+"Okay," said Hinata. He picked up his chopsticks. He put a big mouthful of noodles in, chewed, swallowed, and said:
 
 "I'll remember him."
 
@@ -5560,25 +5558,25 @@ He left it there, and picked up his chopsticks with the other hand, and they ate
 
 ---
 
-The bus left Shinzen at 9 the next morning and got to Karasuno a little after 3.
+The bus left Shinzen at nine the next morning and got to Karasuno a little after three.
 
-Sho walked out of the school gate with his bag over his shoulder and the summer coming up off the road in waves, and went the long way, past Sakanoshita.
+Sho walked out of the school gate with his bag over his shoulder and the heat coming up off the road, and went the long way, past Sakanoshita.
 
-The shop door was propped open with a crate of empty bottles. Ukai had got there before him, somehow, and was already behind the counter in his apron, with his headband pushing his hair back, opening a box of cigarettes for the rack. He looked up when Sho came in and didn't seem surprised.
+The shop door was propped open with a crate of empty bottles. Ukai had gone straight from the bus to the shop and was already behind the counter in his apron, with his headband pushing his hair back, opening a box of cigarettes for the rack. He looked up when Sho came in and didn't seem surprised.
 
-Sho went to the fridge cabinet at the back and took out 4 puddings, the custard kind with the caramel at the bottom and the little plastic spoon taped to the lid. He brought them to the counter and lined them up.
+Sho went to the fridge cabinet at the back and took out four puddings, the custard kind with the caramel at the bottom and the little plastic spoon taped to the lid. He brought them to the counter and lined them up.
 
 Ukai looked at them.
 
-"4," he said.
+"Four," he said.
 
 "I owe them to my sister."
 
 "What for?"
 
-Sho thought about how to put it. "I told her everything. Except once."
+"I told her everything," said Sho. "Except once."
 
-Ukai rang them up. He didn't ask anything else. He put them in a bag with a cold pack from under the counter, and pushed it across, and said, "Monday. 7 in the morning. The room under the old gym. Bring shoes you don't care about."
+Ukai rang them up. He didn't ask anything else. He put them in a bag with a cold pack from under the counter, and pushed it across, and said, "Monday. Seven in the morning. The room under the old gym. Bring shoes you don't care about."
 
 "Yes, Coach."
 
@@ -5592,7 +5590,7 @@ Sho paid. He looked at the steamer by the register, where the meat buns sat in t
 
 "It's 120, Kiyose."
 
-He bought 1 for 120 and ate it on the walk home, out of the paper, in the heat.
+He bought one for 120 and ate it on the walk home, out of the paper, in the heat.
 
 ---
 
@@ -5600,19 +5598,19 @@ Mio was waiting at the door.
 
 She had been waiting a while, by the look of it. She was sitting on the step inside the genkan with her knees up and her pale blue notebook on them, and when the door opened she stood up so fast the notebook slid off onto the shoe rack.
 
-She looked at his knees 1st. Both of them, left and then right, the way she'd looked at them every evening since April when she thought he wasn't watching. Then his forearms. She took his right wrist in both hands and turned it over and looked at the bruise, which had gone purple in the middle and dark at the edges, the size of a hand.
+She looked at his knees first. Both of them, left and then right, the way she'd looked at them every evening since April when she thought he wasn't watching. Then his forearms. She took his right wrist in both hands and turned it over and looked at the bruise, which had gone purple in the middle and dark at the edges, the size of a hand.
 
 "Who did that?" said Mio.
 
 "Bokuto-san."
 
-She touched the edge of it with 1 finger, very lightly. Then she let go of his wrist and reached up, and took his face in both hands, and pulled it down to her level, and looked at his eyes. 1 and then the other. Close. Her hands were sticky. She'd had a popsicle.
+She touched the edge of it with one finger, very lightly. Then she let go of his wrist and reached up, and took his face in both hands, and pulled it down to her level, and looked at his eyes. One and then the other. Close. Her hands were sticky. She'd had a popsicle.
 
 "Okay," said Mio, and let go, and he held up the bag, and she looked at it and then at him.
 
-"4," said Sho.
+"Four," said Sho.
 
-From the kitchen, Mom said, "Dinner before the bath," without coming out, and then she did come out, wiping her hands on a cloth, and looked at him the way she always did, all of him at once, the way you'd look at a room to see if anything had been moved. Her eyes stopped on his arm. Then they went back to his face.
+From the kitchen, Mom said, "Dinner before the bath," without coming out, and then she did come out, wiping her hands on a cloth, and looked him over from head to foot, the way she always did. Her eyes stopped on his arm, and then on his face.
 
 "You're thinner," said Mom.
 
@@ -5622,7 +5620,7 @@ From the kitchen, Mom said, "Dinner before the bath," without coming out, and th
 
 ---
 
-Mio put the 4 puddings in a row on the kitchen table and counted them with her finger. Then she put 3 in the fridge, at the back, behind the miso, and wrote *MIO* on each lid in marker so nobody would make a mistake. She sat down across from him with the 4th, and peeled the lid, and opened her notebook beside it.
+Mio put the four puddings in a row on the kitchen table and counted them with her finger. Then she put three in the fridge, at the back, behind the miso, and wrote *MIO* on each lid in marker so nobody would make a mistake. She sat down across from him with the fourth, and peeled the lid, and opened her notebook beside it.
 
 "All of it," said Mio.
 
@@ -5632,7 +5630,7 @@ Mio put the 4 puddings in a row on the kitchen table and counted them with her f
 
 So he told her.
 
-He told her about Shinzen 1st, and Tanaka-senpai finishing it, and Nekoma, and the dump he'd crossed out, and Ubugawa. Then the final. He told her about set 2. The bad ball. Hinata running past it and giving it to him. Then he told her about set 3. Bokuto blocking him and shouting about it. The ball he'd wiped off Bokuto's little finger into the chairs. Daichi-san's hand on his back. Tsukishima at 23-23. He told her about the last ball in order, the way he'd tell it to Coach: where everybody was, why it had to be Bokuto, why it had to be the line, where he'd stood. He told her the ball had come exactly where he'd been standing, and that his arms had been exactly where they had to be, and that it had gone into the bench.
+He told her about Shinzen first, and Tanaka-senpai finishing it, and Nekoma, and the dump he'd crossed out, and Ubugawa. Then the final. He told her about the bad ball in set two, and Hinata running past it and leaving it for him. He told her about set three: Bokuto blocking him and shouting about it, the ball he'd wiped off Bokuto's little finger into the chairs, Daichi-san's hand on his back, Tsukishima at 23-23. He told her about the last ball in order, the way he'd tell it to Coach: where everybody was, why it had to be Bokuto, why it had to be the line, where he'd stood. He told her the ball had come right to where he'd been standing, and his arms had been where they had to be, and it had gone into the bench.
 
 Mio listened with the spoon in her mouth. When he got to the bench, she took it out.
 
@@ -5646,15 +5644,15 @@ Mio listened with the spoon in her mouth. When he got to the bench, she took it 
 
 Scratch. She wrote it down. He could read it upside down: *ARMS. Monday. Room. 1990.*
 
-"Eyes," said Mio.
+"What about your eyes?" said Mio.
 
-"3 times. Once on its own, against Shinzen. I asked it twice. It didn't hurt."
+"It came three times. Once by itself, against Shinzen. The other two times I made it happen on purpose. It didn't hurt."
 
 "Who on?"
 
-"Shinzen's setter. Nekoma's loud 1. And Akaashi-san, their setter, in the 3rd set."
+"Shinzen's setter. Nekoma's loud one. And Akaashi-san, Fukurodani's setter, in the third set."
 
-Scratch. *Eyes: 3. 1 by itself. 2 asked. Didn't hurt.*
+Scratch. *Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.*
 
 "What does it look like?" said Mio.
 
@@ -5662,25 +5660,23 @@ He looked up.
 
 She'd never asked that. All summer she'd asked *did it come* and *how long* and *where did it hurt*, and kept the score in a column in her notebook.
 
-She was looking at him across the table, with the pudding in 1 hand and the pencil in the other, waiting, the way Hinata had waited on the step.
+She was looking at him across the table, with the pudding in one hand and the pencil in the other, waiting.
 
 "It goes quiet," said Sho slowly. "The gym. All the noise goes thin. And the person I'm looking at... I get all of them at once. Shoulders, hips, hands, where they're looking. And I just know what their hands are going to do, or their arm, just before they do it. Then they do it. And then the noise comes back."
 
-Mio thought about that. She ate a spoonful of pudding while she thought.
+Mio ate a spoonful of pudding while she thought about that.
 
 "So you see it before," she said. "A bit before everybody else."
 
 "A bit."
 
-"Like fast-forward."
+"Like Observation Haki," said Mio. "From One Piece." She'd been reading the manga all summer.
 
-Sho's hands went still on the table.
+"A very small one," said Sho. "It only lasts a second, and only on one person."
 
-He thought about a camcorder on a bus in the dark, and the little rubber buttons worn shiny by other people's thumbs.
+"It still counts," said Mio.
 
-"Yes," he said. "Like that."
-
-Mio turned to a clean page in her notebook. At the top, in capitals, pressing hard, she wrote *FAST-FORWARD*, and drew a box around it, and then 2 little triangles after it, pointing right, the way they were on the button.
+She turned to a clean page in her notebook. At the top, in capitals, pressing hard, she wrote *OBSERVATION HAKI*, and drew a box around it.
 
 "That's its name now," she said.
 
@@ -5688,15 +5684,15 @@ Mio turned to a clean page in her notebook. At the top, in capitals, pressing ha
 
 "It does for my notebook." She tapped the page with the pencil. "You keep saying *eyes*. *Eyes* is a column already. This gets its own page."
 
-He looked at the 2 little triangles. He couldn't think of anything to say against them.
+He looked at the two words in their box. He couldn't think of anything to say against them.
 
-"When's the next 1?" said Mio. "The next big game."
+"When's the next one?" said Mio. "The next big game."
 
 "The Spring High prelims. They start at the end of this month, and the last rounds are in October, in Sendai." He hesitated. "If we win those, the nationals are in Tokyo. In January. Daichi-san said it in the timeout. *Next time we're in Tokyo, it's January.*"
 
 Mio put her spoon down.
 
-She got up and went to the fridge. The calendar was still there, the whole year on 1 sheet, with every day of June and July crossed out in red marker, and the first few days of August. Her magnet, the round red 1 from the bank, was still sitting on August like a flag.
+She got up and went to the fridge. The calendar was still there, the whole year on one sheet, with every day of June and July crossed out in red marker, and the first few days of August. Her magnet, the round red one from the bank, was still sitting on August.
 
 She took it off. She looked at the bottom of the calendar, where it ran out at December.
 
@@ -5712,7 +5708,7 @@ From behind the newspaper at the other end of the table, Dad said, "Mm."
 
 After the bath, Dad was waiting in the hall with a pencil.
 
-He didn't explain. He never did. He stood by the kitchen door frame, where the paint was scratched with years of lines, Sho's and Mio's both, little marks with dates beside them in his small square handwriting, and he held up the pencil, and waited.
+Dad didn't say what it was for. He never did. He stood by the kitchen door frame, where the paint was scratched with years of lines, Sho's and Mio's both, little marks with dates beside them in his small square handwriting, and he held up the pencil, and waited.
 
 Sho stood with his back to the frame and his heels against the wood. Dad put the flat of a book on his head, pressed it down, and drew a line under it. Then he took the book away, and took the tape measure from his pocket, and measured, and wrote beside the line.
 
@@ -5734,27 +5730,27 @@ His notebook was full.
 
 He'd known it would be. He'd written the last of the Fukurodani page on the bus that morning, in the back seat, with Hinata asleep on his shoulder and drooling on his T-shirt: *Bokuto: line at match point. Correct. Platform: no.* There was no more room after that. The inside of the back cover had a column of scores in it already, and the times of Mio's calls.
 
-He sat at his desk in the lamp light and turned through it from the front. April. The 1st page, with Hinata's name spelled wrong. May, and Nekoma, with the box around *Kenma*. June, and Seijoh, in 2 different handwritings, his and Suga's. The June page that Ikkei had stopped on. *Hand up at the burning. Tell Coach 1st. Build the map so I don't need the eye. Listen. Play all 3 sets.*
+He sat at his desk in the lamp light and turned through it from the front. April. The first page, with Hinata's name spelled wrong. May, and Nekoma, with the box around *Kenma*. June, and Seijoh, in two different handwritings, his and Suga's. The June page that Ikkei had stopped on. *Hand up at the burning. Tell Coach 1st. Build the map so I don't need the eye. Listen. Play all 3 sets.*
 
 He stopped on the last line.
 
-There was a knock on his door, a single knock with 1 knuckle, and Mio came in without waiting. She was in her pajamas. She had something flat under her arm.
+There was a knock on his door, a single knock with one knuckle, and Mio came in without waiting. She was in her pajamas. She had something flat under her arm.
 
 "Here," she said, and put it on the desk.
 
 It was a notebook. The cheap kind with a pale blue cover that every primary school child in Miyagi had a stack of. Brand new. Nothing torn out of it. On the front, in marker, in the same capitals as the page downstairs, she'd written *SHO 2*.
 
-"I had 3," said Mio. "That's the good 1."
+"I had three," said Mio. "That's the good one."
 
 "Thank you."
 
-"Don't put sad things on the 1st page," said Mio, and went out, and closed the door, and opened it again. "Goodnight."
+"Don't put sad things on the first page," said Mio, and went out, and closed the door, and opened it again. "Goodnight."
 
 "Goodnight."
 
 The door closed.
 
-He opened *SHO 2* to the 1st page and smoothed it flat with the side of his hand. The paper was very white under the lamp. He uncapped the pen and sat with it over the page.
+He opened *SHO 2* to the first page and smoothed it flat with the side of his hand. The paper was very white under the lamp. He uncapped the pen and sat with it over the page.
 
 He wrote:
 
@@ -5768,11 +5764,11 @@ He wrote:
 
 *The bad ball. Ask for it.*
 
-He sat with the pen over that 1. Then he wrote under it, small:
+He sat with the pen over that line. Then he wrote under it, small:
 
 *1 more.*
 
-And then, at the bottom, because it had been at the bottom of the old 1 and he wasn't finished with it:
+And then, at the bottom, because it had been at the bottom of the old one and he wasn't finished with it:
 
 *Play all 3 sets. In a match that counts.*
 
@@ -5783,15 +5779,16 @@ Downstairs the television was on, low, and Mom was saying something to Dad. Outs
 **Continuity (ch 50)**
 
 - Sho POV. **End of Arc 3.** The last night of the Shinzen camp (barbecue), then home the next day. Status card removed Nov 22 (grounded tone). Growth is on the page across the arc (serve, block, the eye settling, the map); height 182 to 183 (Dad's pencil).
-- **Barbecue (canon: the coaches host a barbecue at the end of the camp; managers; Nekoma has no manager; Daichi makes Tsukishima eat [memory]).** Fic: 5 schools; 4 oil-drum grills; Nekomata and Fukurodani's coach arguing over turning; Ukai turning things whenever; Takeda receiving each piece "as if he were receiving a diploma"; Yamamoto in tears about managers; Lev on his 3rd plate. **Bokuto at the 3rd drum: 5 pieces on Sho's plate, "For your arms." "You need about 1000 more of those."** Akaashi rescuing burnt meat.
-- **The aces talk (canon: Bokuto on rivals around the country; top 3 Ushijima, Kiryu, Sakusa, Bokuto "top 5" [memory; speaker unconfirmed, fic: Kuroo pokes, Bokuto answers]):** "TOP 3 IS JUST 3 GUYS! 5 is MORE guys!" **Hinata: "He's who we have to beat to get to Tokyo."** Sho: the June newspaper photo of Ushijima (left arm drawn back; arc 2); "somebody had beaten Oikawa"; Sho's want (an ace's): stand across a net from all 3, reach higher; the list "written in pencil." **Asahi (ice pack, cabbage): "You want to be on that." "Yes." "Me too."** (ace to ace; ears pink).
-- **Kenma at the cooler: "Next time I'll watch your ears." "How did you know?" "You turned your head. On the tap. In the 2nd lie. Before you moved... You did it just now."** (fic: Sho tilts his head toward a sound.) "Shoyo's more fun to play." "Everybody says that."
-- **The Little Giant (user approved, used once):** on the step, yakisoba. "Tonight. You said." "I know." **"Matsumoto. Number 5." "Matsumoto who?" "Nobody's heard of him." "Was he good?" "He was good at 19... He wanted the bad ball... put his hand up and shout for it." "Like you did." "Where does he play now?" "He doesn't." "Why?" "His knee." "Where did you see him?" "In a gym in Sendai. A long time ago." "I'll remember him."** Sho had never said the name aloud in this life. **His left hand on his left knee (Mio's #3); he left it there.** Never explained.
+- **Barbecue (canon: the coaches host a barbecue at the end of the camp; managers; Nekoma has no manager; Daichi makes Tsukishima eat [memory]).** Fic: 5 schools; 4 oil-drum grills; Nekomata and Fukurodani's coach arguing over turning; Ukai turning things whenever; Takeda receiving each piece "as if he were receiving a diploma"; Yamamoto in tears about managers; Lev on his 3rd plate. **Bokuto at the 3rd drum: 5 pieces on Sho's plate, "For your arms." "You need about a thousand more of those."** Akaashi rescuing burnt meat.
+- **The aces talk (canon: Bokuto on rivals around the country; top 3 Ushijima, Kiryu, Sakusa, Bokuto "top 5" [memory; speaker unconfirmed, fic: Kuroo pokes, Bokuto answers]):** "TOP 3 IS JUST 3 GUYS! 5 is MORE guys!" **Hinata: "He's who we have to beat to get to Tokyo."** Sho: the June newspaper photo of Ushijima (left arm drawn back; arc 2); "somebody had beaten Oikawa"; Sho's want (an ace's): stand across a net from all 3, reach higher; lists like that "got written again every year." **Asahi (ice pack, cabbage): "You want to be on that." "Yes." "Me too."** (ace to ace; ears pink).
+- **Kenma at the cooler: "Next time I'll watch your ears." "How did you know?" "You turned your head... The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved... You still do it."** (fic: Sho tilts his head toward a sound.) "Shoyo's more fun to play." "Everybody says that."
+- **The Little Giant (user approved, used once):** on the step, yakisoba. "Tonight. You said." "I know." **"Matsumoto. Number 5." "Matsumoto who?" "Nobody's heard of him." "Was he good?" "He was good at nineteen... He wanted the bad ball... put his hand up and shout for it." "Like you did." "Where does he play now?" "He doesn't." "Why?" "His knee." "Where did you see him?" "In a gym in Sendai. A long time ago." "I'll remember him."** Sho had never said the name aloud in this life. **His left hand on his left knee (Mio's #3); he left it there.** Never explained.
 - **Home (next day):** bus 9 a.m., Karasuno a little after 3. **Sakanoshita: 4 custard puddings; "I owe them to my sister... I told her everything. Except once." Ukai: "Monday. 7 in the morning. The room under the old gym. Bring shoes you don't care about."** Meat bun still 120 ("I've lost a lot of weight. For the team." "It's 120, Kiyose."); bought 1.
 - **Mio at the genkan:** checked knees, forearms (bruise purple, dark edges: "Who did that?" "Bokuto-san."), then his eyes, his face in both hands (sticky, popsicle). "Okay." Mom: "Dinner before the bath." "You're thinner."
-- **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And then it went in the bench." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 asked. Didn't hurt.* **1st time she asks what it looks like; Sho: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like fast-forward."** (Never explained: the camcorder buttons in ch 39, Satoshi's rewind at 3 a.m.) **Mio's page: *FAST-FORWARD* in a box with 2 triangles; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
+- **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And then it went in the bench." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.* **1st time she asks what it looks like; Sho: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like Observation Haki. From One Piece."** (Mio: "From One Piece." She's been reading the manga all summer. It's her comparison, not what the eye is: Sho: "A very small one. It only lasts a second, and only on one person." Mio: "It still counts." Sho never calls it Haki himself.) **Mio's page: *OBSERVATION HAKI* in a box; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
 - **The magnet:** Spring High prelims in the autumn in Sendai; nationals in Tokyo in January (Daichi). **The fridge calendar is 1 year on 1 sheet (June, July and the first few days of August crossed out in red); Mio's round red bank magnet moved from August to the bare fridge door below December: "January."** Dad: "Mm."
 - **Dad's pencil:** kitchen door frame, *183. Aug.* (April mark 1 cm lower; *Sho 4* at hip height). "Your sister wants to know how high you can reach. She wants to mark it on the garage wall." "I'll find some chalk." (Reach page seed.)
 - **The old notebook is full** (last line on the bus: *Bokuto: line at match point. Correct. Platform: no.*; Hinata asleep on his shoulder). The June page reread. **Mio's gift: a new pale blue notebook, *SHO 2* on the cover ("I had 3. That's the good 1." "Don't put sad things on the 1st page.").**
 - **Page 1 of SHO 2 (ace lines):** *Reach: ___. (Measure Monday. Garage wall. Mio.)* / *Weight room. Mon, Wed, Fri. 40 min. Technique 1st. Write the numbers.* / *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* / *Arms. Enough to hold Bokuto's line. Then enough to hit it.* / *The bad ball. Ask for it.* / *1 more.* / *Play all 3 sets. In a match that counts.* Final image: the red magnet on the fridge door "on its own, past the end of the year."
 - Next: Arc 4 (Spring High prelims). Opens with the weight room under the old gym (Monday 7 a.m.; Ukai, Takeda's key; technique 1st, light loads) and the reach mark on the garage wall (Mio's *REACH* page, Dad's chalk). See the bible's "The ace path" (Arc 4 timeline) and the canon timeline for Arc 4.
+- Full editorial pass (Dec 10, Ganesh asked for an Arc 1 style pass): number words; yakisoba explained at first use; similes and filler gestures cut (smoke, cicada, Asahi's plate, Mom's look, Mio's magnet "like a flag"); Mio's "all of it" paragraph smoothed; Sho "opened his mouth to answer, and shut it again" (never explained); Ukai went straight from the bus to the shop; every quoted line above and the notebook entries untouched.

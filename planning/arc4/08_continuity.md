@@ -70,8 +70,8 @@ Format: thread / where it was set / who owes what / status at the end of ch 45 /
 | 31 | **Pudding bet A (tell-all):** if Sho uses the eye and doesn't tell Mio *all of it* (what it was like, how long, where it hurt), she wins 5 puddings | Arc 2 ch 26 | Triggered ch 39 (the hand he held back a day); reduced to 4 "Because you told me today. Today counts a bit." (3786); **paid ch 45: 4 custard puddings from Sakanoshita, 3 in the fridge behind the miso with MIO on each lid, 1 eaten at the table** (5592) | The bet still stands. Arc 4 day matches mean calls from Sendai or home the same night |
 | 32 | **Pudding bet B (quit):** "It's still 3 puddings. When you quit." Hurting yourself on purpose counts as quitting | Arc 2 (arc2.md 2240, 4068) | Standing, never triggered | The knee moment in Arc 4: telling Coach 1st is the opposite of quitting; Mio can check this in her own words |
 | 33 | Mio's magnet: round red bank magnet, moved from August to the bare fridge door below December: "January." Dad: "Mm." | ch 45 (5666-5676) | Sits "on its own, past the end of the year" | Arc 4 end: next year's calendar goes up and the magnet goes onto January for real |
-| 34 | Mio's notebook *SHO* (pale blue, 2 pages torn out): THINGS HE DOES 1 to 8 (list in section 6); SCORE columns; *Eyes: 2 rallies. Hurt: 0* circled; *ARMS. Monday. Room. 1990.*; *Eyes: 1. Asked. Didn't hurt. Setter.*; **FAST-FORWARD page** (boxed, 2 triangles) | ch 34, 36, 39, 45 | Next entry is **#9** | Candidates: head tilt toward sounds (Kenma's find); "Puts both hands flat on the table when he wants to rewind" |
-| 35 | "Fast-forward": Mio's name for the eye. "That's its name now." "It doesn't need a name." | ch 45 (5650) | Mio uses it; Sho doesn't | Sho never says it aloud to anyone else. Mio may |
+| 34 | Mio's notebook *SHO* (pale blue, 2 pages torn out): THINGS HE DOES 1 to 8 (list in section 6); SCORE columns; *Eyes: 2 rallies. Hurt: 0* circled; *ARMS. Monday. Room. 1990.*; *Eyes: 1. Asked. Didn't hurt. Setter.*; **OBSERVATION HAKI page** (in a box; ch 50, Dec 10) | ch 34, 36, 39, 45 | Next entry is **#9** | Candidates: head tilt toward sounds (Kenma's find); "Puts both hands flat on the table when he wants to rewind" |
+| 35 | "Observation Haki" (from One Piece): Mio's name for the eye (ch 50, Dec 10). "That's its name now." "It doesn't need a name." | ch 45 (5650) | Mio uses it; Sho doesn't | Sho never says it aloud to anyone else. Mio may |
 | 36 | REACH page and garage wall: Dad: "Your sister wants to know how high you can reach... I'll find some chalk." | ch 45 (5690-5698) | Measure Monday | Ch 46: the 1st chalk mark. Bible: spike reach about 318 cm now (bible 875) |
 | 37 | Mio's door check (knees, then arms) | ch 36 bus (2731), ch 45 genkan (5570) | Ritual | Keep. Add eyes at the end (she did it ch 45) |
 | 38 | 9:30 calls every night away | Arc 2 ch 29 terms | Every camp night | Prelims are in Sendai, day trips: the "call" becomes dinner at home the same day |
@@ -98,7 +98,7 @@ Format: thread / where it was set / who owes what / status at the end of ch 45 /
 
 ### 1d. The brief's named items, checked one by one
 
-- **Kenma's ears**: item 6. **Bokuto's Nationals**: item 8. **Oikawa's 3 sets**: item 1. **Hinata's next bad 1**: item 3. **Ikkei**: item 13. **Yaku**: item 12. **Akaashi's sets**: items 9, 10 (Set D). **Nekomata's tape**: items 14, 15. **Mio's notebook entries and fast-forward**: items 34, 35. **The magnet**: 33. **4 puddings**: 31 (paid). **Asahi's back**: 21. **Tsukishima**: protected list, section 7. **Yamaguchi**: 28. **Yachi's camcorder**: section 6 (AV room camcorder, films Sho every evening). **"Tanaka's chalk sound reads"**: there is no chalk in Tanaka's Arc 3 scenes. The chalk is Dad's (ch 45). Tanaka's sound thread is his left arm: Sho hears the "flat hard note" off the bone and calls "Left" (ch 30, 93 and 109; Arc 2 ch 27 and 28 "It sounds different"). **Dad's string**: 41. **The eye clinic**: section 2.
+- **Kenma's ears**: item 6. **Bokuto's Nationals**: item 8. **Oikawa's 3 sets**: item 1. **Hinata's next bad 1**: item 3. **Ikkei**: item 13. **Yaku**: item 12. **Akaashi's sets**: items 9, 10 (Set D). **Nekomata's tape**: items 14, 15. **Mio's notebook entries and Observation Haki**: items 34, 35. **The magnet**: 33. **4 puddings**: 31 (paid). **Asahi's back**: 21. **Tsukishima**: protected list, section 7. **Yamaguchi**: 28. **Yachi's camcorder**: section 6 (AV room camcorder, films Sho every evening). **"Tanaka's chalk sound reads"**: there is no chalk in Tanaka's Arc 3 scenes. The chalk is Dad's (ch 45). Tanaka's sound thread is his left arm: Sho hears the "flat hard note" off the bone and calls "Left" (ch 30, 93 and 109; Arc 2 ch 27 and 28 "It sounds different"). **Dad's string**: 41. **The eye clinic**: section 2.
 
 ---
 
@@ -117,7 +117,7 @@ Format: thread / where it was set / who owes what / status at the end of ch 45 /
 | **Ukai's new-quick rule** | No new quick in games until 7/10 in practice (ch 38); "7. Out of 10." "Then you can use it." (ch 43); "use it when you want" (ch 44) | Ukai | Closed. Quick is Hinata's and Kageyama's; Sho gives no notes on it (he "saw how and didn't write it", ch 43) |
 | **Eye rules (author)** | Pure talent; adapts like a muscle; never announced; shows only in play; Ukai calls it IQ; shows hitter or setter a blink early; never the ball after contact; never blockers unless an earned change. Sho can invite it in calm moments ("*If you'd like to come, now would be a good time.*"); it sometimes comes on its own | — | Lv1 on command reserved for Arc 5 Inarizaki. Arc 4 must not let Sho summon it in a hot rally on purpose and get it every time |
 | **Map rules** | Rules options out by scouting, sound, memory, elimination ("Look at what can't happen. Stand in what's left."). Ikkei: "Terrible hitters do things that can't happen. So do good ones, sometimes." | — | Field map Lv1 forms at Ougiminami (bible). Bible: "Can't run it while the eye fires" (bible 548). Note: ch 41 has them *agree* in 1 rally; that is the eye and the half map together, allowed |
-| **Older Arc 2 rules, now dead** | "2 checks max"; "Don't ask it. Be ready for both."; "Observation Haki" name | — | Superseded by "ask it nicely" and "fast-forward". Don't revive |
+| **Older Arc 2 rules, now dead** | "2 checks max"; "Don't ask it. Be ready for both."; Sho saying a name for the eye aloud | — | Superseded by "ask it nicely". Since Dec 10 Mio names it "Observation Haki" in ch 50 (Sho's old private name, now hers); Sho never says it aloud |
 
 ---
 
@@ -257,7 +257,7 @@ Ordered by how much they matter for Arc 4.
 6. Says "it's fine" in his normal voice when it IS fine. (Check.)
 7. Talks to the cat next door.
 8. Hand goes up when he's scared. (GOOD)
-Plus SCORE (Floor, Eyes, Laughed, Film), *Eyes: 2 rallies. Hurt: 0* circled, *ARMS. Monday. Room. 1990.*, *FAST-FORWARD* page, the June sticky note (*1. Is it better. 2. How much better (number).* / *120*), the flyer sound game 11/20 (Arc 2). **Next: #9.**
+Plus SCORE (Floor, Eyes, Laughed, Film), *Eyes: 2 rallies. Hurt: 0* circled, *ARMS. Monday. Room. 1990.*, *OBSERVATION HAKI* page, the June sticky note (*1. Is it better. 2. How much better (number).* / *120*), the flyer sound game 11/20 (Arc 2). **Next: #9.**
 
 ### Facts about canon people that Arc 3 fixed (don't contradict)
 - Kenma's theory: 13 goes still when he knows, then stays decided. Kenma reads feet first, then face; switched to toes in ch 42. Kenma hasn't told Kuroo he pointed Sho at the camcorder.

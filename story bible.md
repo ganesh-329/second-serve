@@ -579,7 +579,7 @@ Modeled on Lloyd Frontera from The Greatest Estate Developer.
 - "Stealing is learning." He copies anyone's technique and tells them so.
 - He complains like he's lazy, then outworks everyone when it pays off.
 - He runs every situation through a 29-year-old analyst's brain.
-- He thinks in anime references and only sometimes says them. The eye is "Observation Haki", a tight 3rd set is "Bankai time".
+- He thinks in anime references and only sometimes says them. The eye is "Observation Haki" (he never says it aloud; Mio does, in ch 50), a tight 3rd set is "Bankai time".
 - **Hard limit:** shameless about himself, never cruel to teammates. Rivalries stay healthy.
 **Under the jokes:** Sho is cold, calculating and deep. A shock rattles him for a beat, never longer, and he's never scared of his own power. He treats it as data: rattled, then analyze, then plan, then act. After the 3v3 he trains twice as hard, and he keeps doing it.
  
@@ -965,7 +965,7 @@ The doctor's limits from ch 33 lift as the eyes adapt: Brock string with Dad hol
 
 - **Surface question:** can he play all 3 sets? **Real question:** what does he become when the talent is fully his? Satoshi lost his playing life at 20 and watched for 9 years. Arc 3 is the 1st time he plays among strong teams from the playing side, and he finds out he can do more than watch.
 - **The arc in 3 steps:** early, Tokyo reads him (Kenma, Akaashi) and he loses a lot; middle, he begs, trains, and the eye stops costing anything, the burning gone by the Saitama week; end, his play has changed and the camp notices, and he plays every set of the last day. They still lose the canon final.
-- **Mio:** he tells her about each camp day on the phone, all of it, the way he promised. She keeps her own notebook. At the end she names the eye "fast-forward" (Satoshi died rewinding tape) and moves her magnet from August to January.
+- **Mio:** he tells her about each camp day on the phone, all of it, the way he promised. She keeps her own notebook. At the end she names the eye "Observation Haki", from One Piece, which she read all summer (Dec 10; the name Sho has used in his head since ch 5, though she doesn't know that), and moves her magnet from August to January.
 - **Satoshi:** Akaashi wears #5. He laughs on the floor in the penalty dives. At the barbecue Hinata asks who his Little Giant is: "Matsumoto. Number 5. Nobody's heard of him." Hinata: "I'll remember him." (User approved; once, never explained.)
 - No tears from Sho this arc. Never state the hand symbolism or the Hinata mirror (Hinata wants to see more; Sho is learning to see more with less).
 
@@ -995,7 +995,7 @@ Canon venues (03_canon): trip 1 is a weekend of away games at **Fukurodani Acade
 | 47 | The lie | Sho | (fic, last day game 1) | **Showcase:** the lie + ears + Half map + the eye he invites; Kai | Nekoma. He fakes the stillness Kenma learned to read and digs 2. Tanaka: "FACE LIES!" Nekomata calls a timeout for #13. Kenma switches to his feet and wins it 26-24 with a dump into the 1 spot the map ruled out. "You patched it." "Mostly." |
 | 48 | The last game | Sho | 92 to 94 | 1 rally where map and eye run together | Last day games 2 and 3: Ubugawa (brief), then the canon final vs Fukurodani. The new quick lands (theirs). Sho on court every set |
 | 49 | Last ball | Sho | 94 to 96 | Map right on Bokuto's last ball; arms not enough | Fukurodani wins (canon). Kageyama: "You were there. All 3." Penalty dives, laughing |
-| 50 | Barbecue | Sho | 96 to 98 | None | The aces talk (canon speaker unconfirmed). Little Giant: "Matsumoto. Number 5." Home: Mio, "fast-forward", magnet to January. New notebook, new 1st page. Hook into Spring High |
+| 50 | Barbecue | Sho | 96 to 98 | None | The aces talk (canon speaker unconfirmed). Little Giant: "Matsumoto. Number 5." Home: Mio, "Observation Haki", magnet to January. New notebook, new 1st page. Hook into Spring High |
 
 ### Status card plan (retired Nov 22)
 
@@ -1110,7 +1110,7 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 
 - Protected moments stay with their owners: Hinata's block-out on Hyakuzawa; Kageyama's nosebleed and the Suga/Narita stint; Ennoshita's leadership at Wakutani; Kyoutani's debut; Yamaguchi's floaters vs Seijoh; Kageyama and Oikawa's setter story and Oikawa's last match; Tsukishima's Ushijima blocks and his injury; Hinata vs Ushijima; Asahi vs Ushijima; the last ball of every match.
 - Sho's attack efficiency never beats Asahi's. Every point Sho helps win costs something in the same match. Tanaka gets his own answer every time Sho comes off.
-- Never say aloud: Satoshi, Matsumoto (used once, in ch 50), the ACL, any link between "1 more" and Asahi's line, "fast-forward" against rewind, why Dad builds the boxes, anything about hands.
+- Never say aloud: Satoshi, Matsumoto (used once, in ch 50), the ACL, any link between "1 more" and Asahi's line, that Mio's "Observation Haki" is Sho's own private name for the eye, why Dad builds the boxes, anything about hands.
 
 ## Dialogue playbook (rewritten Oct 30)
  

@@ -572,7 +572,7 @@ Every chapter carries at least 2 of these engines, and each engine is a want aga
 3. Ukai praising the telling ("Good, you told me") on the knee day. It's ordinary now.
 4. The link between Sho's "1 more" and Asahi's "SUGA! ONE MORE!". Not by Suga, Asahi, Noya, Sho or the narrator.
 5. The link between "1 more" for the ball and "1 more clip" at 3:14 a.m.
-6. The link between "fast-forward" (Mio's name) and the rewind button.
+6. Why Mio's name for the eye ("Observation Haki") is the same one Sho used in his head since ch 5.
 7. Hinata connecting Matsumoto's knee to Sho's knee. He says "Then don't jump," and nothing else.
 8. Oikawa's knee brace as a mirror of Sho's knee. "Don't stare, it's rude" is the limit.
 9. Oikawa's "no next time". He stops mid-sentence; nobody finishes it.
@@ -584,7 +584,7 @@ Every chapter carries at least 2 of these engines, and each engine is a want aga
 15. Daichi: a speech about the last tournament or the fallen crows. 1 word ("January") is his maximum.
 16. Dad explaining the boxes. Mom explaining the heavier bento. Mio explaining the magnet in her pocket.
 17. Ukai's own old reach mark on the weight-room wall.
-18. The eye by any name except Ukai's "IQ" and Mio's "fast-forward" (her notebook only).
+18. The eye by any name except Ukai's "IQ" and Mio's "Observation Haki" (hers, said aloud only by her; Sho never says it).
 19. "Hand" as a symbol: the narration may show a hand going up; it never comments on hands.
 
 ---

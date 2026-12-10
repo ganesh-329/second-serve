@@ -65,7 +65,7 @@ Words of prose, heading and scene breaks excluded. 5 to 10% off the total is the
 | 47 | The lie | 3,155 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 48 | The last game | 2,846 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
 | 49 | Last ball | 4,549 | light pass (RUN.md) | done | 0 | merged Dec 10 with the day's edits (commits 7caee80, aa5ef79, a745ce5); report in project files second-serve/merge/ |
-| 50 | Barbecue | 3,785 | light pass (RUN.md) | queued | 0 | |
+| 50 | Barbecue | 3,785 | full pass (Dec 10) | done | 1 | Ganesh line-edited and confirmed Dec 10; in arc3.md |
 | | **Total ch 1 to 13** | **55,895** | | | | |
 
 Status values: `queued`, `drafting`, `checking`, `awaiting-user-ok`, `done`, `escalated`.

@@ -39,7 +39,7 @@ Every eye use from ch 30 to 45 (from the Continuity blocks):
 | 43 | none on the bad ball | | "Map only (the eye shows hitters and setters)" | Kill through the seam, 25-23 | |
 | 44 | Akaashi, between serves | Invited, came easily | Wrists pushed out late (line) | Dug Konoha's line, 9-10 | "Used, and fine" |
 | 44 | Bokuto's last ball | **Left alone on purpose** | Map only | Right read, right place, platform gave a few degrees: 23-25 | Eyes tired like legs after a hill |
-| 45 | (told to Mio) | | "A bit of them goes on ahead... like a ghost" | *Eyes: 1. Asked. Didn't hurt. Setter.* / *FAST-FORWARD* | |
+| 45 | (told to Mio) | | "A bit of them goes on ahead... like a ghost" | *Eyes: 1. Asked. Didn't hurt. Setter.* / *OBSERVATION HAKI* | |
 
 Lore lines in force: "The eye shows where. The body has to get there." "The map says which door. The eye says which hand opens it." "Then ask it nicely." It shows a body, so a decoy who really swings fools it, and it never shows the ball after contact. Arc 3 rate: about 1 played fire per match day, often 0.
 
@@ -209,7 +209,7 @@ Takeda keeps a tally Ukai asked for in September ("Write down when he's early.")
 
 ### 4.5 After the match
 
-Tired eyes, the kind that make the scoreboard lights soft. No clinic, no drama. At home: Mio's *FAST-FORWARD* page gets a column per set (5, 3, 2, 1, 1) because he tells her all of it (the bet). Mio: "It got tired." "Yes." "Did you?" "No." She writes *ARMS: did it* on the *REACH* page, not the eye page.
+Tired eyes, the kind that make the scoreboard lights soft. No clinic, no drama. At home: Mio's *OBSERVATION HAKI* page gets a column per set (5, 3, 2, 1, 1) because he tells her all of it (the bet). Mio: "It got tired." "Yes." "Did you?" "No." She writes *ARMS: did it* on the *REACH* page, not the eye page.
 
 ---
 
@@ -260,13 +260,13 @@ Rule for all of Arc 4: **nobody names it, nobody gets proof, each near-miss is 1
 | **Tendou** | Sho going still before the swing; the early dig on Ushijima | "A reader. Like me, but he waits. Boring." He thinks it's guessing done slowly | Teases from the block, sings; guesses Sho's line twice (Kage Bunshin beats him once) | During the match, through the net: "Do you guess, 13? ... No. You wait. Waiting's boring~." After the set 5 dig on Ushijima: "Huh. That one wasn't a guess." He shrugs it off | **The kind** (another reader) |
 | **Washijo** | A 183 cm 1st year who holds Ushijima's spike and hits through a block | Height and power; dismisses reading as tricks | Notices only the ace | To his assistant: "Karasuno's 13. Where did he play in middle school?" (Sho didn't.) The man who only believes in power is the one who sees an ace. He never sees the eye | **The ace** (and nothing else, which is the joke) |
 | **Ukai** | Everything; Takeda's "early" tally by set | IQ, plus "tired eyes" | Uses it: who to sub for receive, when to stop relying on it | "You're later on him than in the 1st." "Tired eyes." "Eyes." ... "Then hit." He's close to knowing it's a thing that tires. He chooses not to ask | **The cost** |
-| **Mio ("fast-forward")** | All of it, by phone and at the final | It's a thing he has, it has a name now, it gets tired | Keeps the *FAST-FORWARD* page; watches the final from the stands with Mom and Dad; notices from the stands that his feet stop less in set 5 | "You stopped stopping." "Yes." "Did it get tired?" "Yes." "Did you?" "No." She's inside the secret; her role is to make the reader feel its size: a column of small numbers | **The truth** (she has it, and it's small) |
+| **Mio ("Observation Haki")** | All of it, by phone and at the final | It's a thing he has, it has a name now, it gets tired | Keeps the *OBSERVATION HAKI* page; watches the final from the stands with Mom and Dad; notices from the stands that his feet stop less in set 5 | "You stopped stopping." "Yes." "Did it get tired?" "Yes." "Did you?" "No." She's inside the secret; her role is to make the reader feel its size: a column of small numbers | **The truth** (she has it, and it's small) |
 | Kageyama | "He sees it early" (told Oikawa) | Same | Watches Sho's feet once; asks nothing | At most "You saw that early." "Sometimes." | |
 | Ennoshita | "You go still" (ch 31) | A habit | Leads at Wakutani (his); uses Sho in back row | "You didn't go still that time." (after a Getsuga) | |
 | Yachi | Films him "because you stand still a lot" | No theory | Films from the gallery rail (the top-down tape that helps the map) | None needed | |
 | Kenma, Akaashi, Kuroo | Offstage in Arc 4 | | Kenma's "Next time I'll watch your ears" waits for Arc 5 | None | |
 
-**Rule for Mio:** she can know "fast-forward", the counts and that it gets tired. Sho still never describes the skeleton of light or the map from above to anyone, Mio included. She gets kid-level words: "a bit of them goes on ahead."
+**Rule for Mio:** she can know "Observation Haki" (her name for it, from One Piece; Sho never says it), the counts and that it gets tired. Sho still never describes the skeleton of light or the map from above to anyone, Mio included. She gets kid-level words: "a bit of them goes on ahead."
 
 ---
 

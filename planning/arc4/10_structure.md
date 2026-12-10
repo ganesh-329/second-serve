@@ -480,7 +480,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Date:** Sun Oct 27 bus and night; Mon Oct 28 after school (rest day, no weight room).
 - **Canon anchor:** Karasuno are Miyagi's representative [web]; canon's camp invitations (Kageyama to All-Japan Youth; Tsukishima to the Miyagi 1st-year camp; Hinata not invited) come right after the final [memory; they open canon's Arc 5].
 - **Sho wants:** to take it home whole.
-- **He does:** at home Mio puts the magnet on the January of next year's calendar, which Mom brought home from the stationery shop and hung beside this year's [design; 06 has a bank calendar, but banks hand them out in December, flag]. It clicks. "It's real now." Dad: "Mm." He tells her all of it. On the *FAST-FORWARD* page she makes a column per set: *3, 1, 1*. "It got tired." "Yes." "Did you?" "No." On the *REACH* page, under *USHIJIMA?*: *ARMS: did it.* *SHO 2*: he ticks the 1st half of *Arms. Enough to hold Bokuto's line. Then enough to hit it.* and leaves the 2nd. Under *Play all 3 sets. In a match that counts.*, below Saturday's date, he writes, small: *5.* Monday at Sakanoshita, Takeda reports what Washijo asked him at the officials' table: "Karasuno's 13. Where did he play in middle school?" "Nowhere, I told him." Ukai has a letter on the counter: the Miyagi 1st-year selection camp at Shiratorizawa. Tsukishima. Kiyose. Hinata, at the counter with a meat bun, hears it.
+- **He does:** at home Mio puts the magnet on the January of next year's calendar, which Mom brought home from the stationery shop and hung beside this year's [design; 06 has a bank calendar, but banks hand them out in December, flag]. It clicks. "It's real now." Dad: "Mm." He tells her all of it. On the *OBSERVATION HAKI* page she makes a column per set: *3, 1, 1*. "It got tired." "Yes." "Did you?" "No." On the *REACH* page, under *USHIJIMA?*: *ARMS: did it.* *SHO 2*: he ticks the 1st half of *Arms. Enough to hold Bokuto's line. Then enough to hit it.* and leaves the 2nd. Under *Play all 3 sets. In a match that counts.*, below Saturday's date, he writes, small: *5.* Monday at Sakanoshita, Takeda reports what Washijo asked him at the officials' table: "Karasuno's 13. Where did he play in middle school?" "Nowhere, I told him." Ukai has a letter on the counter: the Miyagi 1st-year selection camp at Shiratorizawa. Tsukishima. Kiyose. Hinata, at the counter with a meat bun, hears it.
 - **Costs:** none taken; the open half of the arms line.
 - **Changes:** Power C to B (card); the magnet is on a real January.
 - **Eye / map:** none on court; Mio's columns.
@@ -590,7 +590,7 @@ Meta Vision: Field map (Lv1)
 | 32 | Pudding bet B (quit) | 58 | "Does it mean you stop?" "It means I stop jumping till Monday." |
 | 33 | The magnet | 62, 68, 71, 72 | 3 moves: fridge door, pocket, January |
 | 34 | Mio's THINGS HE DOES #9 | 56 or 58 | Head tilt toward sounds |
-| 35 | FAST-FORWARD page | 72 | Columns 3, 1, 1 |
+| 35 | OBSERVATION HAKI page | 72 | Columns 3, 1, 1 |
 | 36 | REACH page and garage wall | 51, 54, 56, 60, 61, 62, 68, 72 | 318, 318, 320, 321, (knee), 321, 323, 325, *USHIJIMA?*, *ARMS: did it* |
 | 40 | Dad watched in secret (Arc 2) | 67, 68 | In the stands openly; "The 1 where you shouted." |
 | 41 | Dad's string (never shown) | 60 (optional) | 1 line after the Nordics, or leave offstage |

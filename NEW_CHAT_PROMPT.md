@@ -37,7 +37,7 @@ Keep every plot beat and every fact a later chapter relies on: who knows what, t
 
 My decisions (Nov 22): **grounded tone**, no status cards, letter grades or named power stages anywhere in or after chapters; growth shows through training results, match performance and coach feedback. **The body earns what the mind knows**: visible, measurable weaknesses in strength, stamina under match conditions, landing mechanics and repeated jumping, fixed over time by training on the page (bible "Body").
 
-My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twice in ch 23 and Sho tools a block with Aone in it; the Nekoma practice match is 3 games; Sho plays the wing (outside hitter), never a hidden opposite; Seijoh plays 2 more matches the afternoon it beats Karasuno; the Inter-High final is 22-25, 23-25; "Observation Haki" is a thought only, never said aloud.
+My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twice in ch 23 and Sho tools a block with Aone in it; the Nekoma practice match is 3 games; Sho plays the wing (outside hitter), never a hidden opposite; Seijoh plays 2 more matches the afternoon it beats Karasuno; the Inter-High final is 22-25, 23-25; "Observation Haki" is a thought only for Sho, never said aloud by him (Dec 10: Mio says it once in ch 50, her own comparison "From One Piece", and it becomes her notebook name for the eye; it replaced "fast-forward").
 
 ## Story rules
 - Sho is an ACE (outside hitter) being built. Receive, defense and the eye are the all-rounder layer of an ace. At least 1 line of the ace in every chapter.
