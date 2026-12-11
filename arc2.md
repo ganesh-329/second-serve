@@ -2418,7 +2418,11 @@ Seijoh's opponent served. The pass went up to Oikawa a little off the net, and h
 
 Two rallies later the number 3 got the ball again, high and a little off the net, and hit it off the block and out.
 
-"That's the one he likes," said Ukai. "Higher and back a bit. Now watch the tall first year in the middle."
+"That's the one he likes," said Ukai. "Higher and back a bit."
+
+The next ball went to the left, to their number 4, and it hit the floor so hard the sound came up to the rail.
+
+"Iwaizumi," said Ukai. "Their ace. He and Oikawa have played together since they were kids. Oikawa knows what that one wants without asking." He pointed. "Now watch the tall first year in the middle."
 
 "Kindaichi," said Sho.
 
