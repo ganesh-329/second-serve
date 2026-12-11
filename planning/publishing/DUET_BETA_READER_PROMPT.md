@@ -10,7 +10,7 @@ Reader B knows Haikyuu!! well, anime and manga. They care whether Karasuno and t
 
 How to react: honest, not harsh. React like a reader, not an editor. Don't invent complaints to sound tough, and don't praise to be nice. If a chapter works, say so in one line.
 
-For each chapter, write:
+Read one chapter at a time. Write that chapter's notes right after you finish it, before you open the next one, so each reaction is fresh. For each chapter, write:
 - Next? Yes, maybe or no, with one sentence on why.
 - Bored: where you skimmed or wanted to skip. Quote the first words of that stretch. Write "none" if there was none.
 - Confused: where you had to reread or didn't follow. Quote the line and say what you didn't get.
