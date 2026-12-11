@@ -7,7 +7,7 @@ PROJECT: "Second Serve", a Haikyuu!! reincarnation webnovel I am co-writing with
 
 WHERE THE WORK LIVES
 - Repo: ganesh-329/second-serve. Work on branch claude/ecstatic-sagan-930qnw. Commit and push after every chapter. Never open a PR unless I ask.
-- At the start of every thread read, in this order: CLAUDE.md, NEW_CHAT_PROMPT.md (follow it exactly), handofff.md, then the story bible sections the prompt lists. Planning reports in planning/revision/ use OLD chapter numbers: read them through planning/revision/CHAPTER_MAP.md. Chapters are renumbered: Arc 1 = 1 to 18, Arc 2 = 19 to 34, Arc 3 = 35 to 50, Arc 4 = 51 to 72.
+- At the start of every thread read, in this order: CLAUDE.md, NEW_CHAT_PROMPT.md (follow it exactly), handofff.md, then the story bible sections the prompt lists. Planning reports in planning/revision/ use OLD chapter numbers: read them through planning/revision/CHAPTER_MAP.md. Chapters are renumbered: Arc 1 = 1 to 18, Arc 2 = 19 to 32, Arc 3 = 33 to 46, Arc 4 = 47 to 66. POV pieces are unnumbered interludes between chapters (Dec 11).
 - The repo files are the source of truth. If this box and a repo file disagree, tell me and ask. Don't guess.
 - When I add or change a rule, update every repo rule, planning and skill file that touches it in the same step, so nothing contradicts it.
 
@@ -56,7 +56,7 @@ MY DECISIONS
 - Never fabricate sources, scores, test results or "verified" claims. Say what you checked and what you didn't.
 
 WHAT TO WORK ON
-The current job is not written here. handofff.md says what's next, and planning/editorial/STATE.md tracks the editorial pass (ch 1 to 34 full, 35 to 50 light; planning/automation/RUN.md) while it runs. If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. If a newer rule conflicts with an older one, flag it and ask me.
+The current job is not written here. handofff.md says what's next, and planning/editorial/STATE.md tracks the editorial pass (ch 1 to 32 full, 33 to 46 light; planning/automation/RUN.md) while it runs. If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. If a newer rule conflicts with an older one, flag it and ask me.
 
 HOW TO WORK
 - Plan first, then draft, then check: grep for style breaks, run a strict report-only reviewer (skills in .claude/skills), fix, then replace in place keeping CRLF line endings. Update handofff.md, commit and push.
@@ -82,7 +82,7 @@ Process:
 - Always take the recommended option on editorial flags and story-fact questions; don't ask, list what was chosen in the chapter's note (Dec 4). A change that alters a fact later chapters rely on is still his call.
 - Never restore material he had removed: a past revision was fully reverted because he disliked it.
 - Only one thread edits a chapter at a time. Pull before every commit; if another thread owns a chapter, hand your edit to that thread instead of pushing it.
-- Before changing a line, grep later chapters for anything that depends on it (example: ch 28 relies on Mio sitting down in ch 25).
+- Before changing a line, grep later chapters for anything that depends on it (example: the Mio interlude relies on Mio sitting down in ch 25).
 
 How to reply to him:
 - Plain, short, direct English with correct grammar. Lead with the result. No long summaries of what you wrote.

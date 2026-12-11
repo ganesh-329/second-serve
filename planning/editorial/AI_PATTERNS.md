@@ -4,7 +4,7 @@ Ganesh, Dec 10: he keeps finding AI patterns in the chapters, and he also doesn'
 
 Scanner: `python3 -I planning/editorial/tools/aipatterns.py` (counts per chapter), `... show PATTERN [FIRST LAST]` (the lines), `... file PATH` (one draft). `lint.py` runs the same scan on a draft.
 
-**When it runs (Ganesh, Dec 10).** Every time a chapter is revised, for any reason, the maker runs the scan on the whole chapter and fixes the real hits, and the checker reviews every hit (editorial-review 9a). Chapters nobody is revising are not swept in bulk, because a full sweep costs too many tokens. The exceptions were the Dec 10 sweeps of ch 1 to 50: turns, flip lines, "anyway", and the most repeated phrases.
+**When it runs (Ganesh, Dec 10).** Every time a chapter is revised, for any reason, the maker runs the scan on the whole chapter and fixes the real hits, and the checker reviews every hit (editorial-review 9a). Chapters nobody is revising are not swept in bulk, because a full sweep costs too many tokens. The exceptions were the Dec 10 sweeps of ch 1 to 46: turns, flip lines, "anyway", and the most repeated phrases.
 
 ## Read this first: the balance
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Chapter tools for arc1.md (ch 1 to 18), arc2.md (19 to 34) and arc3.md (35 to 50).
+"""Chapter tools for arc1.md (ch 1 to 18), arc2.md (19 to 32) and arc3.md (33 to 46).
+Unnumbered interludes sit between chapters; a chapter ends where the next chapter or interlude starts.
 
   chapter.py stats [FIRST LAST]       prose words per chapter (default 1 to 13) and the total
   chapter.py extract N OUTDIR         writes OUTDIR/chNN_prose.md and OUTDIR/chNN_cont.md (LF)
@@ -19,14 +20,14 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-ARCS = ((1, 18, "arc1.md"), (19, 34, "arc2.md"), (35, 50, "arc3.md"))
+ARCS = ((1, 18, "arc1.md"), (19, 32, "arc2.md"), (33, 46, "arc3.md"))
 
 
 def arc_for(n):
     for first, last, name in ARCS:
         if first <= n <= last:
             return ROOT / name
-    raise SystemExit(f"chapter {n}: no arc file covers it (1 to 50)")
+    raise SystemExit(f"chapter {n}: no arc file covers it (1 to 46)")
 
 
 def read_arc(n):

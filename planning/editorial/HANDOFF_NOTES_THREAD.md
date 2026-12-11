@@ -13,13 +13,13 @@ Ganesh reads the book and sends line notes per chapter, through the coordinator 
 
 ## Where things stand (Dec 10, 07:30 UTC)
 - Line notes done and pushed: ch 1 and 2 (42e14b2), ch 3 (eee4858), ch 4 (7f41b47). Next: ch 5, when he sends it.
-- Ch 25 Mio line: Ganesh asked to cut "behind them Mio sat down". The timeline thread ("Rebuild the story timeline from the wiki") owns ch 24 to 26 and was asked to carry it as: "On the far side the girls screamed Oikawa's name." and later "The drums stopped. Mio was on her feet." (ch 28 says she sat down each time, so ch 25 just doesn't narrate it). Check that it landed when that thread pushes.
+- Ch 25 Mio line: Ganesh asked to cut "behind them Mio sat down". The timeline thread ("Rebuild the story timeline from the wiki") owns ch 24 to 26 and was asked to carry it as: "On the far side the girls screamed Oikawa's name." and later "The drums stopped. Mio was on her feet." (the Mio interlude says she sat down each time, so ch 25 just doesn't narrate it). Check that it landed when that thread pushes.
 - Other threads edit the same branch (timeline; "Align bible and plans with Ganesh's decisions"). Pull before every commit. Don't push a chapter another thread owns; message that thread instead.
 
-## The old editorial-pass drafts (ch 15 to 49): stale, not committed
-- Drafted, checked and fixed Dec 5, still awaiting Ganesh's OK. They exist only as uncommitted files in the old container and as copies in `/mnt/project-files/second-serve/`: `revised/chNN_revised.md` and `revised/chNN_changelog.md`, `pending/chNN_cont.md` and `pending/chNN_review.md`. The ledger with their rows and the "on approval" flags is `handoff/STATE_with_pending_drafts.md`. The committed STATE.md still says "queued" for ch 21 to 49.
+## The old editorial-pass drafts (ch 15 to 45): stale, not committed
+- Drafted, checked and fixed Dec 5, still awaiting Ganesh's OK. They exist only as uncommitted files in the old container and as copies in `/mnt/project-files/second-serve/`: `revised/chNN_revised.md` and `revised/chNN_changelog.md`, `pending/chNN_cont.md` and `pending/chNN_review.md`. The ledger with their rows and the "on approval" flags is `handoff/STATE_with_pending_drafts.md`. The committed STATE.md still says "queued" for ch 21 to 45.
 - Since Dec 5 the arc files changed a lot (around for direction, AI-pattern turn and flip sweeps, the "anyway" and repeated-phrase purges, Takeda-sensei, canon fixes, interludes). The drafts predate all of that. Never `chapter.py replace` one as it stands, or those fixes are lost. If Ganesh wants a draft, port its changes onto the current chapter text, or redo the chapter.
-- Ch 50's light pass was never started. Ganesh paused the pass ("Stop for now", Dec 5) and moved to his own line notes.
+- Ch 46's light pass was never started. Ganesh paused the pass ("Stop for now", Dec 5) and moved to his own line notes.
 
 ## Gotchas
 - `chapter.py` tools: `stats`, `extract N OUTDIR`, `replace N PROSE CONT`, `check 1 50`, `facts N PROSE`. `planning/editorial/tools/lint.py FILE` runs the dash, tic and AI-pattern scans ("---" scene breaks are false hits).
