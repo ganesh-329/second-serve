@@ -148,11 +148,11 @@ He picked it up.
 
 It was the most ordinary feeling in the world. A volleyball, 260 grams or so, soft, the leather slightly tacky. His fingers went to the seams by themselves, the way your feet find the stairs in the dark, and the moment they did, he wanted to play so badly that his palms hurt with it.
 
-Satoshi had loved volleyball carefully, from the edge of the room, for nine years. Now a fifteen-year-old body that had never wanted anything wanted this, all at once. Ten minutes ago he'd been thinking about nikuman.
+Ten minutes ago he'd been thinking about nikuman.
 
 He held on to the ball.
 
-The other half of his head had already run the last ten seconds back. A hard topspin serve, tossed a little in front, hit right on top of the ball so it dipped. A serious serve for a first year. The orange kid's elbows had bent as the ball arrived, and it had hit the soft inside of his left forearm, off the edge of the platform, and skidded off at whatever angle it liked. Feet set too late. Arms swinging up at it. Every beginner did it.
+The other half of his head had already run the last ten seconds back. A hard topspin serve, tossed a little in front, hit right on top of the ball so it dipped. A serious serve for a first year. The orange kid's elbows had bent as the ball arrived, and it had hit the soft inside of his left forearm, off the edge of the platform his arms were meant to make, and skidded off at whatever angle it liked. Feet set too late. Arms swinging up at it. Every beginner did it.
 
 "Oh no. Was that our ball?"
 
@@ -180,7 +180,7 @@ Hinata stood in front of him and couldn't keep still. He bounced on his toes, ma
 
 "One eighty-two."
 
-"One eighty-two!" Hinata looked up at him, and then up at the place one eighty-two would be if Sho stood, and his face did something complicated. "You'd be such a good middle. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
+"One eighty-two!" Hinata looked up at him, and then up at the place one eighty-two would be if Sho stood, and his face did something complicated. "You'd be such a good middle blocker. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
 
 "Okay," said Sho.
 
@@ -238,7 +238,7 @@ At ten to six, Kageyama walked to the net and tossed a ball straight up, high, f
 
 Hinata went after it.
 
-He ran from the three-meter line, three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe, and his hand went up past the tape, and past it, and his whole head came above the net, and at the top his hand came around and slapped the ball down into the floor on the other side with a bang that went around the roof.
+He ran in from the three-meter line, painted across the floor that far back from the net. Three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe, and his hand went up past the tape, and past it, and his whole head came above the net, and at the top his hand came around and slapped the ball down into the floor on the other side with a bang that went around the roof.
 
 Satoshi knew what a good jump looked like. Sho sat on the step with the tissues in his nose and tried to work out where that one had come from, and the numbers wouldn't add up.
 
@@ -268,7 +268,7 @@ Home was six minutes. He ran it in four.
 
 His legs wanted to, so he let them, and he went up the hill past the dry cleaner's and the shrine with the one stone fox and the house with the dog that barked at everybody, and he ran past it with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. He noticed that, and kept going.
 
-At the corner by the vending machine the streetlight had just come on. He stopped under it and looked at his hands again. Normal hands. A bit big. No calluses. If this were Naruto there'd be a fox sealed in his stomach, and if he concentrated hard enough it would start talking to him. He tried it. A cat came out from under a car and looked at him and went back under the car.
+At the corner by the vending machine the streetlight had just come on. He stopped under it and looked at his hands again. Normal hands. A bit big. No calluses.
 
 He walked the rest of the way.
 
@@ -396,7 +396,7 @@ Their mother watched her do it. Then she watched Sho, and Sho ate his curry.
 
 He went back to the news. He was eating slowly, the way he ate when he was thinking about work, and every so often his eyes came off the TV and went to Sho's nose.
 
-Sho put the edamame down and picked up his rice. His mother bought it from the same shop every time, from a man in Natori whose family grew it, and she always made too much. The bowl was warm in his hand.
+Sho put the edamame down and picked up his rice. The bowl was warm in his hand.
 
 "Is it bad?" his mother said. "Your nose?"
 
@@ -513,7 +513,7 @@ Then he folded the form in four and put it in his bag where he'd see it in the m
 - Revised Nov 13 (revision pass of ch 1 to 31). Status card removed Nov 22 (grounded tone). Old version's red-car bit is cut; ch 6 must drop "Red car still on?". Ch 11 must drop "I also wrote that I was 190" (the form has no height line).
 - Canon: Hinata and Kageyama clash at Karasuno on the 1st days of club recruitment (Hinata will beat Kageyama and be Karasuno's ace; "You can't even receive"); Kageyama's hard serve, Hinata's bad receive; Hinata is from Yukigaoka (3 1st years joined, 2 borrowed players, 1 official match in 3rd year, lost to Kitagawa Daiichi with Kageyama setting); Hinata's jump. Heights: Hinata about 163, Kageyama about 180.
 - Divergence (ours): the ball off Hinata's receive hits Sho in the face (in canon the ball comes off Hinata and knocks off the vice principal's wig; the fic moves the wig to ch 2, next morning). Only Sugawara is with them today; Daichi and Tanaka don't appear and nobody calls Kageyama "King" yet. Daichi named, not met. Suga: club starts properly once the forms are in.
-- Invented: the 1st Monday of recruitment week, early April; Sho looks in at about 4:15 and sits on the gym step watching till 6; cherry buds a week from opening. Sho in class 1-5 (Yachi's canon class; ch 34 and 38). Hinata 1-1. Sho quit soccer at 9 (friend Daisuke moved to Nagoya), swimming at 10, kendo at 11 for 4 months (a 13-year-old's hit to the wrist), in July, when Mio was 6. Mio's friend Kaho (brother 19, in a band). Dad hums while he shaves; Mio hides Sho's phone charger when she's losing an argument; the hot-pot burn mark on the table; Natori rice from the same shop; Dad's newspaper folded small.
+- Invented: the 1st Monday of recruitment week, early April; Sho looks in at about 4:15 and sits on the gym step watching till 6; cherry buds a week from opening. Sho in class 1-5 (Yachi's canon class; ch 34 and 38). Hinata 1-1. Sho quit soccer at 9 (friend Daisuke moved to Nagoya), swimming at 10, kendo at 11 for 4 months (a 13-year-old's hit to the wrist), in July, when Mio was 6. Mio's friend Kaho (brother 19, in a band). Dad hums while he shaves; Mio hides Sho's phone charger when she's losing an argument; the hot-pot burn mark on the table; Dad's newspaper folded small.
 - Satoshi's memory (every noun kept for later chapters): an Osaka university gym, floor wax, a setter shouting "Matsumoto!", the ball high and soft, the left knee at 20 (heard by the bench), crutches, "recreational level", 9 years as a tape analyst, 3 monitors, cold coffee, thumb on rewind, 3:14 a.m. on the middle screen, his heart. The cleaner came at 6. 12 years of playing.
 - Nosebleed: Sugawara's tissues, 2 plugs, head forward; Mio sees the tissue in his nose at the door (ch 30 relies on this). Mom: "What happened to your FACE?" Frozen edamame in a dish towel as the ice pack (the family habit; ch 3, ch 33). Mio: "Did a girl hit you?" (ch 30).
 - Sho says "Itadakimasu" properly for the 1st time; Mio stops with her spoon in the air (ch 30: the polite voice and *thank you for the food* started in April). Sho sees Dad about to speak before he speaks (ch 30: "the looking").
