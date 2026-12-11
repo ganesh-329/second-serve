@@ -2896,7 +2896,7 @@ So it came when something outran his head. He couldn't train it directly. Fine. 
 >
 > 1. **It shows the swing. The body has to get there.** Receiving: 300 wall passes a day. Footwork: last 2 steps, 100 reps. Before school and after.
 > 2. **Read without it.** Watch the setter's hands, then the hitters' shoulders and feet. Played the ball I could see at 22-19 and 16-19. Chart 1 hitter every practice.
-> 3. **Make the model faster,** so less outruns it. Old V.League recordings on the family PC. 10 minutes off every hour, for the eyes.
+> 3. **Make the model faster,** so less outruns it. Old V.League pro matches on the family PC. 10 minutes off every hour, for the eyes.
 > 4. **Recovery is training.** 8 hours of sleep. Eat. 1 rest day a week.
 > 5. **Approach.** Wait for the ball to stop. Count 1. 50 swings at the side wall every night.
 
@@ -3540,7 +3540,7 @@ The next two serves in his strip he passed, both of them. They were ugly, and th
 
 The rally that told him the most came at 7-17.
 
-Seijoh served deep to Daichi, and Daichi passed it, and Kageyama set Hinata's quick, and Seijoh's libero dug it. Their setter, a second year with neat hair if Sho had to guess, sent a quick to Kindaichi. Sho was on the left, and he jumped beside Hinata. That was one. The ball came off Kindaichi's arm over both of them, and Daichi dug it up from the floor behind them. Sho landed, turned, ran back out to the three-meter line for his approach, and Kageyama set him from the front row, high and wide to the left. He went up. That was two, and it came off the floor shorter than the first. He hit it hard down the line, and Seijoh's libero dug it.
+Seijoh served deep to Daichi, and Daichi passed it, and Kageyama set Hinata's quick, and Seijoh's libero dug it, the small one in the different-colored shirt who only came on to defend. Their setter, a second year with neat hair if Sho had to guess, sent a quick to Kindaichi. Sho was on the left, and he jumped beside Hinata. That was one. The ball came off Kindaichi's arm over both of them, and Daichi dug it up from the floor behind them. Sho landed, turned, ran back out to the three-meter line for his approach, and Kageyama set him from the front row, high and wide to the left. He went up. That was two, and it came off the floor shorter than the first. He hit it hard down the line, and Seijoh's libero dug it.
 
 Their setter put it to their tall opposite, the hitter who lines up across from the setter. He was on Seijoh's right, so he hit at Sho's side of the court. Sho went up to block. That was three, and he could feel the difference in it, his thighs pushing and getting less back. The ball went off his fingertips, high, and Tsukishima ran it down in the back row and bumped it up high. Kageyama got under it and set Sho again, because Sho was the one on the left, and there was nobody else.
 
@@ -4104,7 +4104,7 @@ So he couldn't hit over them. Seijoh's blockers were taller than him with his le
 
 At 9-8, Kageyama set him on the left, and Kindaichi and the blocker beside him went up together. Sho went up into the best jump he had, which wasn't much. The tape was somewhere around his eyes. In front of him were four hands, and the outside hand of the end blocker was a little apart from the rest, turned in.
 
-He hit the ball at that hand. Hard and flat, at the fingertips. It went off them sideways and out toward the scorer's table. Players called that tooling the block: hitting the ball off a blocker's hands on purpose, so it flew out and the point was yours.
+*Tool it,* said the older half of his head. Use the blocker's own hand. He hit the ball at that hand, hard and flat, at the fingertips, and it went off them sideways and out toward the scorer's table.
 
 10-8.
 
@@ -4190,7 +4190,7 @@ Oikawa landed a meter inside the court and was already smiling.
 
 On the bench, Sugawara said something to Ennoshita, and Sho, at the net, heard the end of it: "...stronger than Kageyama's. And he puts it where he wants."
 
-Sho kept his eyes on the net and ran it back at quarter speed, the way Satoshi would have. Satoshi had seen that serve from the best servers in the V.League, Japan's top professional league. He'd never seen a high school kid toss it that clean.
+Sho kept his eyes on the net and ran it back at quarter speed, the way Satoshi would have. Satoshi had seen that serve from the best servers in the V.League. He'd never seen a high school kid toss it that clean.
 
 Oikawa got the ball back and walked to the same spot. Four steps. Three bounces. He pointed at Tsukishima again.
 
@@ -4310,7 +4310,7 @@ Hinata started to glow.
 
 At the back of the group, Tsukishima put his headphones on.
 
-"If you don't fix that before the Inter-High prelims, there isn't much point turning up," said Oikawa, meaning the qualifiers for the big national summer tournament. He tipped his head toward the gym behind him. "And next time it's official, we'll be playing with everybody, from the very start. So."
+"If you don't fix that before the Inter-High prelims, there isn't much point turning up," said Oikawa. "One team from Miyagi goes to nationals in the summer. It won't be you." He tipped his head toward the gym behind him. "And next time it's official, we'll be playing with everybody, from the very start. So."
 
 Then he looked at Kageyama.
 
