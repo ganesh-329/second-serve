@@ -111,9 +111,9 @@ Dec 11, 12:02 UTC (Duet reviews thread):
 
 ## 3. Duet reader notes deferred to these passes
 
-Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 3 (Webnovel ch 21 to 30). Book chapter numbers, Webnovel numbers in brackets.
+Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 4 (Webnovel ch 31 to 40, book ch 16 to 23). Batch 4 full notes: `/mnt/project-files/second-serve/duet/reader-reviews/batch04_before_after.md`. Book chapter numbers, Webnovel numbers in brackets.
 
-Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet. Add to it after every batch. Book chapter numbers (Webnovel numbers in brackets).
+Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet.
 
 ### For the Sho depth pass
 
@@ -125,12 +125,19 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Ukai's running bun discount and "It's on your tab" (B, batch 3): "has now happened at every visit". Kept as a Continuity thread for now (the 40 yen stays owed); judge whether it needs thinning.
 - Ennoshita fades in ch 11 to 15 (B, batch 3): "Ennoshita mostly faded this batch, which I missed."
 - The past-life line to Ukai (ch 13, "From a past life.") gets waved off with "Smart-ass." (B wanted more weight on it). Both readers expect someone to push on it later.
+- Batch 4 (B): Sho has a quip ready for every adult ("ever thought about doing this professionally?").
+- Batch 4 (B): in ch 20 Sho out-scouts Ukai, coaches Tanaka and praises Yamaguchi's toss, all in one chapter; in ch 22 he gives Suga the bench lesson.
+- Batch 4 (B): every smart opponent (Kuroo, Kenma, Yaku, Oikawa) singles Sho out; even Hinata's Kenma moment turns toward Sho (ch 17).
+- Batch 4 (B): Yamaguchi's POV speech (ch 21) stops to admire Sho ("Kiyose sees things").
+- Batch 4 (B): nobody believes "past life" (Suga laughs it off, Ukai says "Smart-ass").
 
 ### For the eye pass
 
 - The eye didn't fire once in book ch 11 to 15 (both readers, batch 3); the notebook barely mentions it. A: "Waiting for: the eye." B: "hasn't come back once this batch (not complaining)."
 - Batch 1: B fears the eye turning into a power; the chapter keeps Sho missing and "play the ball you can see".
 - Batch 2: the ch 6 origin line is kept as it is for this pass (Ganesh: "a combination", grounded plus a light rebirth edge).
+- Batch 4 (A): the eye fired against Nekoma (ch 18) and froze his feet, the best use so far, but no physical cost was shown (burning eyes, flat depth).
+- Batch 4 (A): the hand going to the knee (bath, the dock) never pays off.
 
 ### Threads readers are waiting on (check they pay off)
 
@@ -139,6 +146,12 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Ukai's Wednesday answer about Sho's legs (B, batch 3).
 - The toss-and-catch count reaching twenty (B: at 11 by ch 15).
 - The vice principal and the vase came back only as a joke (A, batch 3).
+- Batch 4: Tsukishima's "Busy with what?" (ch 21).
+- Batch 4: Mio's bet moved to August.
+- Batch 4: Kuroo's "see you in Tokyo".
+- Batch 4: Oikawa's serve lesson (still waiting, as in batch 3).
+- Batch 4: the Ace question went quiet in ch 16 to 23.
+- Batch 4: Hinata and Kageyama got little room.
 
 ---
 
