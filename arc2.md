@@ -5314,7 +5314,7 @@ Takeda-sensei stood up. He did it with both hands on the edge of the table, as i
 
 He looked at Hinata, and at Kageyama, and at Daichi.
 
-"I think a loss is a thing that happens to you, the same as a win. What it means depends on what you do next. If you lie down where it happened and stay there, then it was proof. And I watched every one of you today do something you couldn't have done in April."
+"I think a loss only proves that if you lie down where it happened and stay there. And I watched every one of you today do something you couldn't have done in April."
 
 His voice had gone up at the end. He stopped and breathed.
 
