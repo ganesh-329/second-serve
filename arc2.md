@@ -70,7 +70,7 @@ Ukai lowered the marker. "Who told you that?"
 
 "...Television."
 
-"The local channel reran last year's prelims at 5 p.m. I taped it." Sho considered. "I also taped twenty minutes of a cooking show by accident." It had been about meat and potato stew. "Do you want to know how to make nikujaga?"
+"The local channel reran last year's prelims at 5 p.m. I taped it." Sho considered. "I also taped twenty minutes of a cooking show by accident. Do you want to know how to make nikujaga?"
 
 "Do I look like I want to know how to make..."
 
@@ -681,7 +681,7 @@ From the doorway, Hinata, who had been on his way home, stopped dead. "Wait. WAI
 
 "You have a ball."
 
-"I can't SET MYSELF, BAKAGEYAMA!" Baka was idiot, stuck on the front of Kageyama's name.
+"I can't SET MYSELF, BAKAGEYAMA!"
 
 Kageyama set him fifteen. Sho sat on the bench with his towel over his head and listened to the two of them argue about every single one.
 
@@ -884,7 +884,7 @@ He leaned over to see. "Is that katsu?"
 
 "It's pork."
 
-"It's katsu," said Mio. "Because *katsu*." The word for a pork cutlet sounded just like the word for win. "Mom, that's so embarrassing. Everybody's mom does that for exams."
+"It's katsu," said Mio. "Because *katsu*. Mom, that's so embarrassing. Everybody's mom does that for exams."
 
 "It was on sale."
 
@@ -936,7 +936,7 @@ He poured a glass of milk, drank it standing at the sink, and rinsed the glass. 
 
 Mio picked up the barley tea and drank the whole cup in one go, with her eyes on the window.
 
-His mother tied the bento into the blue furoshiki, the square of cloth she wrapped everything in. Then she wrapped a frozen bottle of barley tea in a hand towel and wedged it against the box.
+His mother tied the bento into the blue furoshiki. Then she wrapped a frozen bottle of barley tea in a hand towel and wedged it against the box.
 
 "The bottle keeps the katsu cold till lunch. Drink it when it melts."
 
@@ -6021,7 +6021,7 @@ Sho read it twice. Then he folded it back along Dad's creases and put it beside 
 
 "Yes. To Shiratorizawa."
 
-"Good," said Mio, and ate her natto, sticky fermented soybeans over rice.
+"Good," said Mio, and ate her natto.
 
 "Mio," said Mom, from the stove.
 
@@ -6099,7 +6099,7 @@ On Sunday the burning had come on the first serve he took at 18-20, before the l
 
 ---
 
-Outside the station there was a taiyaki stand with a striped awning and a man in a headband turning the molds for the little fish-shaped cakes over a flame. Mom stopped in front of it.
+Outside the station there was a taiyaki stand with a striped awning and a man in a headband turning the molds over a flame. Mom stopped in front of it.
 
 "Red bean?"
 
