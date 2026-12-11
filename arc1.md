@@ -4624,7 +4624,7 @@ The stranger showed up in the afternoon.
 
 Kageyama was practicing his aim. He'd put an empty water bottle on the floor on the far side of the net and was trying to hit it with his serve. Hinata kept wandering into the line of fire to watch, and Kageyama kept yelling at him to move.
 
-At the other end of the gym, Tanaka was hitting cross. Ennoshita stood at the net post and counted under his breath, and every time Tanaka's wrist turned over late and put the ball in the far corner, Ennoshita counted it out loud, and Tanaka said "AGAIN," and Narita set him another.
+At the other end of the gym, Tanaka was hitting cross. Ennoshita stood at the net post and counted under his breath, and every time Tanaka got the ball into the far corner, Ennoshita counted it out loud, and Tanaka said "AGAIN," and Narita set him another.
 
 "Fourteen," said Ennoshita.
 
@@ -4724,7 +4724,7 @@ Sho put his hand down and got in line.
 
 Daichi got up on a chair on the other side of the net to hit at the receivers, and Nishinoya went to the back court to show them how. Before he went to the line, Sho asked Sugawara for one set on the left. He wanted to see something first.
 
-Sugawara set him high. Sho's legs were still wood from yesterday, and the top of the net came up level with his eyes again, so he hit the one thing he could see, a hard cross, flat and heavy, with the whole hand on it, the best ball he'd hit since the cross Seijoh's libero had dug with a single step.
+Sugawara set him high. Sho's legs were still wood from yesterday, and the top of the net came up level with his eyes again, so he hit the one thing he could see, a hard cross, flat and heavy, with the whole hand on it, the best ball he'd hit since Seijoh, where their libero had dug one just like it with a single step.
 
 Nishinoya was already there.
 
@@ -4778,7 +4778,7 @@ Tanaka leaned over the notebook. "*Shu* means you get down low," he said. "Fast.
 
 Sho wrote that down too.
 
-They started. Daichi stood on his chair and hit, and Hinata and Sho and Tsukishima took turns. Tsukishima had come to the line without being told, which Sho hadn't expected, the day after the Great King had pointed at him in front of a balcony full of girls. He received with his face perfectly blank, one ball in three going up, and kept his mouth shut about all of it, and when Nishinoya shouted "GOOD!" at one of them, he looked at the far wall until Nishinoya stopped.
+They started. Daichi stood on his chair and hit, and Hinata and Sho and Tsukishima took turns. Tsukishima had come to the line without being told, which Sho hadn't expected, the day after the Great King had pointed at him in front of a balcony full of girls. He received with his face perfectly blank, one ball in three going up, and kept his mouth shut about all of it, and when Nishinoya shouted "GOOD!" at one of them, he looked away.
 
 Hinata wanted every ball. "Again! Daichi-san, again!" After the sixth shank in a row he stood in the middle of the court with his fists clenched.
 
@@ -4824,7 +4824,7 @@ Sho opened his mouth to explain why that was wrong, and closed it again.
 
 He'd just watched Nishinoya take thirty balls in a row off Daichi's hand. Nishinoya's feet moved before Daichi's hand touched the ball, every time. Before the hit. He was right almost every time, and when he was wrong he changed it in the middle of a step, a little shuffle, and was right by the time the ball got there.
 
-He was reading the hitter, and he did it faster than Sho could have put it into words.
+He was reading the hitter, faster than Sho could think it.
 
 And Sho thought about the three on three. About the eye. It had never once come while he stood there waiting for it. It had come in exactly the place Nishinoya lived all the time.
 
@@ -4964,7 +4964,7 @@ The door shut behind him.
 
 Sho stood by the door with the net cable in his hands.
 
-There had been a match at twenty, in Osaka, on a Saturday in a gym that smelled of floor wax, two months before the knee went. At 22-22, before the serve, the setter had looked across at him, the way he did when he was deciding who got the high ball, the way he'd shouted *Matsumoto!*, Satoshi's family name, a hundred times that season. And Satoshi had been looking at the floor, with his hand down at his side.
+There had been a match at twenty, in Osaka, on a Saturday in a gym that smelled of floor wax, two months before the knee went. At 22-22, before the serve, the setter had looked across at him, the way he did when he was deciding who got the high ball, the way he'd shouted Satoshi's name, *Matsumoto!*, a hundred times that season. And Satoshi had been looking at the floor, with his hand down at his side.
 
 The setter had given it to somebody else. After that, the setter had stopped looking his way.
 
@@ -5083,7 +5083,7 @@ Daichi climbed up on his chair on the other side of the net with the cart beside
 
 "There's an INVISIBLE chair! Sit on it!"
 
-Sho pushed his hips back. It was the first thing he'd have told any fifteen-year-old, and he'd needed a second year to tell him. His weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
+Sho pushed his hips back. He would have told any fifteen-year-old the same thing. His weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
 
 "Like that?"
 
@@ -5691,7 +5691,7 @@ Takeda-sensei wrote that down too.
 
 When his turn came, Kageyama set Sho on the left, high, and Sho went. The approach was fine. The jump was what it was, a tall boy's quick shallow jump, better rested than it had been at Seijoh. He hit cross, flat, into the floor inside the far line, and came down on his left foot alone with the knee giving inward, and caught himself.
 
-*Both feet.* He'd done it on purpose, every ball, since he'd decided to in set 2 at Seijoh. Two days off, and a coach watching, and his legs had forgotten.
+*Both feet.* He'd done it on every ball since set 2 at Seijoh, when he made up his mind to. Two days off, and a coach watching, and his legs had forgotten.
 
 "Oi."
 
@@ -5751,7 +5751,7 @@ Ukai looked at the two marks on the tape, a hand apart.
 
 Hinata jumped five times. The fifth was about as high as the first. He came down bouncing.
 
-Sho looked at the two marks with his name next to them, one above the other. On Tuesday night, after Seijoh, he'd written *Ask somebody who knows legs* at the bottom of a notebook page, because there hadn't been anybody.
+Sho looked at the two marks with his name next to them, one above the other. On Tuesday night, after Seijoh, he'd written *Ask somebody who knows legs* in his notebook, because there hadn't been anybody to ask.
 
 He went after Ukai.
 
@@ -6293,7 +6293,7 @@ The rotation brought Hinata to the end line, and Sho to the front row on the lef
 
 Sho's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. Two, he thought. Three, if one of them was small.
 
-Tanaka looked along the net at him, past Tsukishima. He put up both hands, flat, the way you'd hold them in a block, and nodded once. *Block him harder.* Then he turned back.
+Tanaka looked along the net at him, past Tsukishima. He held up both hands, flat, like a block, and mouthed, *Block him harder.* Then he turned back.
 
 Hinata served.
 
@@ -6450,7 +6450,7 @@ Then, a moment later, sounding personally offended: "Sensei. Why didn't anybody 
 
 "I did," said Takeda-sensei. "Several times."
 
-After 7-8 the Neighborhood side pulled away. Asahi called for the high balls now, and Sugawara set him.
+After 7-8 the Neighborhood side pulled away. Asahi called for every high ball now, and Sugawara kept setting him.
 
 Asahi hit a line shot past Sho's outside hand that Sho didn't even get a fingertip on. They traded points. Daichi hit one off Takinoue's block to make it 19-24.
 
@@ -6636,7 +6636,7 @@ He slapped Sho on the arm and went off to bother Asahi again.
 
 Shimada was changing his shoes by the door.
 
-Sho had prepared for this. He'd prepared for it since Shimada's second serve that nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
+Sho had prepared for this. He'd prepared for it since the second time Shimada served a ball nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
 
 He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
 
@@ -6730,7 +6730,7 @@ On the next page:
 
 He set the alarm for 4:15. He lay in the dark and listened to the house, his father's TV low through the floor, Mio's door, the water heater ticking.
 
-He thought about the gym in Osaka, and the setter, and his own hand down at his side. His hand stayed on the blanket this time, nowhere near his knee.
+He thought about the gym in Osaka, and the setter, and the ball he hadn't called for. This time his hand didn't go to his knee.
 
 He fell asleep thinking about Asahi calling for the ball.
 
