@@ -54,8 +54,6 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **-nee.** "Big sister," added to a name. Tanaka calls his sister Saeko-nee.
 
-**Nikujaga.** Meat and potato stew, a plain home dish.
-
 **Nikuman.** A steamed bun stuffed with pork, sold hot at convenience stores in the cold months.
 
 **Nori.** Thin sheets of dried seaweed, wrapped around rice balls.
@@ -73,8 +71,6 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 **Salonpas.** A brand of pain-relief patches. The smell fills any gym during a tournament.
 
 **-san.** The everyday polite name ending, like Mr. or Ms.
-
-**Sanzu River.** In Japanese folklore, the river the dead cross into the next world.
 
 **Sekihan.** Rice cooked with red beans, made for celebrations and good news.
 

@@ -127,7 +127,7 @@ STYLE
 - Short paragraphs, 1 to 3 sentences. Vary sentence length.
 - Volleyball action is concrete: who touched the ball, where, how.
 - No em or en dashes. No negative parallelisms in any form. No purple
-  prose. Plain English, Japanese words in the glossary (only Golden Week explained in the prose; Dec 11),
+  prose. Plain English, Japanese words in the glossary (only Golden Week explained in the prose; Dec 11; but dishes in plain English, a short clause for objects a reader can't picture, no footnote references; Dec 11 batch 4),
   numbers as words (full rules: NEW_CHAT_PROMPT.md).
 - All narration (every POV, Ukai's included) calls the advisor "Takeda-sensei", never bare
   "Takeda" (Dec 10).
