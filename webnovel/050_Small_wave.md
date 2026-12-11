@@ -30,7 +30,7 @@ Kunimi tipped a ball over Tanaka's block, so soft and late that Noya, who'd been
 
 15-15.
 
-Sho had stopped seeing the score as numbers somewhere around 12. He saw it as rotations. He'd been counting since the set began without meaning to, the way Satoshi used to count in the video room, and he knew where every Seijoh player was standing and where they'd be in two rotations. He knew Oikawa was in position two now, front right. He knew that 1 Seijoh side-out from now Oikawa would rotate to the back right corner and walk to the end line with the ball.
+Sho had stopped seeing the score as numbers somewhere around 12. He saw it as rotations. He'd been counting since the set began without meaning to, the way Satoshi used to count in the video room, and he knew where every Seijoh player was standing and where they'd be in two rotations. He knew Oikawa was in position two now, front right. He knew that the next time Seijoh won back the serve, Oikawa would rotate to the back right corner and walk to the end line with the ball.
 
 17-16 Karasuno. Then Iwaizumi hit a ball off the top of Tanaka's block, and Seijoh had it back. 17-17.
 

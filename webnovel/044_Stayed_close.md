@@ -172,15 +172,15 @@ In the hallway afterward the team stood around the vending machines in their tra
 
 "I'm the ace, but..." Asahi said. "Everyone out there was a hero. Really."
 
-Hinata turned around to Suga. "That was Suga-san's idea! The signal for the quick!"
+Hinata turned around to Suga. "That was Suga-san's idea! Holding the jump half a beat!"
 
-Suga was folding his towel. He smiled. "I'd have liked to win it with my own toss, though."
+Suga was folding his towel. He smiled. "I'd like to win one with my own toss someday, though."
 
 Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 
 "Yeah," said Suga, and pulled his jacket on.
 
-*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot. If I drew that in a manga, my editor would send it back.*
+*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot.*
 
 ---
 

@@ -134,7 +134,7 @@ Kageyama was standing at the net with his hands at his sides, opening and closin
 
 Before Tsukishima served, Sho saw Kageyama's right hand go behind his back. One finger. Hinata, at the net, nodded at nothing.
 
-Karasuno served first. Tsukishima put it in, a plain float, safe, at Seijoh's libero, and Seijoh's pass went up nicely to Oikawa. Oikawa set the left side to the number 3. Hanamaki hit cross, hard, and Daichi dug it. It came up a little off the net toward the 3-meter line, and Kageyama ran under it.
+Karasuno served first. Tsukishima put it in, a plain float, safe, at Seijoh's libero, and Seijoh's pass went up nicely to Oikawa. Oikawa set the left side to their number 3, Hanamaki, who hit cross, hard, and Daichi dug it. It came up a little off the net toward the 3-meter line, and Kageyama ran under it.
 
 Hinata's mouth stayed shut. All set 1 he'd yelled on his way in, and now there was just the squeak of his shoes. Hinata was already in the air on the right side when the ball left Kageyama's hands, fast and flat. Kindaichi was across from him. Kindaichi bent his knees to go, and then held, because he'd been waiting for a word that didn't come. When he went it was a quarter-beat late. Hinata's hand was already through the ball. It hit the floor behind Kindaichi's heels and went into the boards.
 
@@ -146,11 +146,7 @@ On the court Kindaichi was looking at Kageyama.
 
 Takeda-sensei bent down to him. "Ukai-kun. Was that the signal? The finger?"
 
-"Yeah." Ukai rubbed his mouth. "Okay, sensei. Here's what's going on. The quick's got two speeds. The fast one, Hinata jumps before Kageyama even touches the ball, and the ball goes where his hand already is. Nobody can read that. Only way to block it is to jump with Hinata and hope. The plain one's slower. Kageyama sets it, Hinata jumps after. That one you can read, if you wait."
-
-"So the tall boy jumps with him on the fast one, and waits on the plain one."
-
-"Right. Which means he has to know which is which before it happens. And he did, all of set 1, because Hinata was yelling it. Kageyama worked that out, and Suga's finger fixed it." He tipped his head toward the bench. "And that one brought me something for later."
+"Yeah." Ukai rubbed his mouth. "All of set 1, Hinata was yelling which quick was coming, and the tall boy listened. Kageyama worked that out, and Suga's finger fixed it." He tipped his head toward the bench. "And that one brought me something for later."
 
 Takeda-sensei turned all the way around on the bench and looked at Sho. Sho didn't know what to do with his face, so he kept it where it was.
 

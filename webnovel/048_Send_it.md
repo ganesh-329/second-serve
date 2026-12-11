@@ -52,7 +52,7 @@ Suga stepped out behind the bench and swung his arms in big circles, forward and
 
 "I know." He laughed a little through his nose and shook them out. "I've been sitting on them, maybe."
 
-Behind him the serve changed hands. Karasuno won one, Seijoh won one, Karasuno won another, and the scoreboard flipped to 19-11. On the court Kageyama stood at the net with his hands on his hips.
+Behind him Seijoh kept scoring, and by the time Suga had finished warming up, the scoreboard said 19-11 to Seijoh. On the court Kageyama stood at the net with his hands on his hips.
 
 "Kiyose," said Suga.
 

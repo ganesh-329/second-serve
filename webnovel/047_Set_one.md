@@ -120,7 +120,7 @@ Tanaka got low for it. It came off his forearms sideways, past the end of the be
 
 "SORRY!" Tanaka had both hands up. "Mine! That's mine!"
 
-"Don't mind!" Suga had his hands cupped around his mouth. It was what Japanese teams yelled after a mistake, and it meant shake it off. "Don't mind, Tanaka! Next one!"
+"Don't mind!" Suga had his hands cupped around his mouth. "Don't mind, Tanaka! Next one!"
 
 "Don't mind!" Yamaguchi called, a beat after him and not as loud.
 

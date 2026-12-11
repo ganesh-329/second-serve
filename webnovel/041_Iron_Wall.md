@@ -142,7 +142,7 @@ Half the green balcony had stopped chanting to watch him.
 
 Daichi pulled them into a circle at the end line. "We lost to these guys last year." He looked around the circle and smiled. "Let's win this one."
 
-"OSU!" they shouted back, the club's all-purpose yes.
+"OSU!" they shouted back.
 
 On his way to his spot he stopped at the bench. "Kiyose. Stay loose. Coach might want you later."
 
