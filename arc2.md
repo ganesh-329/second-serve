@@ -3509,27 +3509,29 @@ Ukai stood up and made the T before the ball stopped rolling.
 
 They came in. Asahi came in last. He took a bottle from Kiyoko and held it. Noya stood right next to him with his fists shut at his sides.
 
-"Okay," said Ukai. "He's going to keep serving that spot until somebody stops him. So we're going to stop him."
+"Okay," said Ukai. "He's going to keep serving that spot until somebody stops him."
 
-He looked down the bench, and Sho saw where he was going to look before he looked. He'd known since 17-18.
+He looked at Asahi. Asahi was holding the bottle in both hands and hadn't drunk any of it.
 
 "Asahi."
 
 Asahi straightened up. "Yes."
 
-"I'm taking you off. Just for his serve. Back row only. When you rotate to the front, you're coming back on." Ukai said it fast and plain. "This is about his serve and that spot. Your hitting's fine."
+"Sit down for his serve. Back row only. When you rotate to the front, you're coming back on." Ukai said it fast and plain. "I need your arm in two rotations, and he's spent three balls getting into your head. Let him spend a few on somebody else's."
 
 "...Yes." Asahi nodded, and kept nodding a bit too long. "Okay. Yes. That's... Okay."
+
+Ukai looked down the bench. His eyes went past Ennoshita and stopped on Sho.
 
 "Kiyose."
 
 Sho was already standing.
 
-"Your receive's the worst on this bench," said Ukai. "You've also watched this guy serve more than anybody in this building, Ennoshita included, and you've got that book." He jabbed a finger at Sho's back pocket. "Get it up. High, in the middle. Ugly's fine."
+"You know why it's you?" said Ukai. "Your receive's the worst on this bench, and he knows it. He watched you pass at the practice match. If I put Ennoshita on, Oikawa looks around for somebody else to pick on, and I don't know who. If I put you on, he serves you. Every ball. Then I know where it's going." He turned to Noya. "Noya. Cheat toward him before the toss. You take everything you can reach."
+
+"Kiyose, you just get a piece of it. Anything. Ugly's fine. Noya does the rest."
 
 "Yes."
-
-"Noya. You take everything you can reach. Kiyose takes what's left."
 
 "LEAVE IT TO ME!" Noya thumped his chest. Then he turned around and grabbed Sho's arm. "Kiyose! Low! Get low and don't swing your arms! Let it hit you!"
 
@@ -3563,11 +3565,9 @@ Sho got low.
 
 He put his feet a little wider than Noya had told him, and his weight on the front of them, and his hands loose in front of his knees. He could hear Daichi breathing next to him, on his right, and past Daichi the shuffle of Noya's shoes. Tanaka was in front of him at the net with his back to him. Hinata was in the middle, on his toes. Kageyama was at the right, front row, waiting to run to wherever the pass went.
 
-*He's going to serve me,* thought Sho.
+*He's going to serve me,* thought Sho. *That's the whole plan.*
 
-There was no question about it. He was the newest thing on the court. He'd come on cold, off a bench, with a reputation Oikawa had personally watched him earn: the first year who couldn't pass. Oikawa had spent three serves hunting Asahi because Asahi was the softest spot in Karasuno's receive. Now there was a softer one, standing exactly where Asahi had been.
-
-So he was the target. And if he was the target, then the only questions were where on him, and how fast.
+So the only questions were where on him, and how fast.
 
 He knew things about this serve. He'd written them down yesterday from the rail, and again this morning, and he could see the page without opening it. Oikawa tossed with his left hand, high and out in front. When the toss drifted right, the serve went cross. When he wanted the seam he looked at it, once, before he started his walk in, and then never again. He hit the top of the ball and it dove late, in the last three meters.
 
@@ -3598,6 +3598,8 @@ Kageyama was there. Hinata ran in, and Kindaichi went up with him, because now h
 18-20.
 
 The bench was on its feet. He could hear Tanaka yelling his name as if it were a curse word. Noya slammed into his back with both hands. "KIYOSE! THAT'S IT! THAT'S IT!"
+
+On the bench, Ukai was the only one still sitting. He was leaning forward with his elbows on his knees, looking at Sho as if he were trying to work something out. He'd sent Sho on to soak up a few serves and give Noya something to cover.
 
 Sho stood where he was with his arms still out, and his eyes were burning. It was the old feeling, the one from the three on three. Dry and hot, as if he'd been staring into a light. The eye was going. He could feel it slipping, that everything-at-once feeling, and the court was coming back to ordinary depth.
 
@@ -3891,7 +3893,7 @@ Sho took the towel off. The light came in like a slap, and he couldn't find her.
 - Oikawa saw Takeda turn around to Sho and waved 2 fingers at him at the 8-4 timeout. Seijoh's answer: Kindaichi commits on Hinata every time, and every server attacks the pass (seams, short, deep) so the quick can't start. Kunimi tipped over Tanaka's block when it got close (Ennoshita: "He's been doing that since it got close."). Kageyama asked Tanaka "Was that okay?"; Tanaka: "Kageyama's being *nice*. Asahi-san. What do I do."
 - Score path (invented): 8-4 Seijoh timeout; 12-12; 15-15; 17-16; 17-17 (Iwaizumi off Tanaka's block). Oikawa served from 17-17: ace in the Asahi/Daichi seam (17-18), Asahi's shank became an overpass Kindaichi killed (17-19), Noya's receive and Tanaka blocked by 3 (17-20). Karasuno timeout (their 1st of set 2).
 - Rotation at 17-20, Karasuno (bookkeeping): 1 Noya (for Tsukishima), 2 Kageyama, 3 Hinata, 4 Tanaka, 5 Sho (for Asahi), 6 Daichi. Seijoh: Oikawa serving from 1, Iwaizumi at 2 (blocks and hits on the right in this rotation), Iwaizumi to serve after the next Seijoh side-out. Set 2 starts with Seijoh serving (Karasuno served first in set 1); the full start and score path to 17-20 are in ch 28's block (`planning/editorial/revised/ch26_cont.md` until it is in the arc file).
-- Sho in for Asahi at 17-20 (back row, receive). Ukai: "I'm taking you off. Just for his serve... When you rotate to the front, you're coming back on." At 18-20 Ukai kept Sho on instead: "Not yet. Iwaizumi's on his side now. I want to see one more." Asahi twisted his towel and watched the rotation. Asahi: "Sorry. Thanks." Sho: "Please let me borrow it for a bit." Asahi came back on for set 3.
+- Sho in for Asahi at 17-20 (back row, receive). Ukai: "Sit down for his serve... When you rotate to the front, you're coming back on." Reason (Ganesh, Dec 11): rest Asahi's head, and Sho is bait: "Your receive's the worst on this bench, and he knows it... If I put you on, he serves you. Every ball. Then I know where it's going." Noya cheats toward Sho. Ukai didn't expect Sho to pass it (still sitting, leaning forward, after 18-20). At 18-20 Ukai kept Sho on instead: "Not yet. Iwaizumi's on his side now. I want to see one more." Asahi twisted his towel and watched the rotation. Asahi: "Sorry. Thanks." Sho: "Please let me borrow it for a bit." Asahi came back on for set 3.
 - The run: 18-20 Sho passes Oikawa's serve (the eye fires on its own; the read puts the serve at Sho's right hip), Kageyama's fist (plain quick), Kindaichi commits and is coming down when Hinata hits. Kageyama serves from 18-20 to the 21-21 rally. 19-20: Sho calls "Right side! Back set! The 4!", he and Hinata touch Iwaizumi's spike, Daichi digs, Sho hits line past Iwaizumi after baiting him with the chin look (Oikawa's sink lesson used against Seijoh). Tanaka: "You LOOKED at him!" 20-20: Sho calls Kunimi's tip early, Noya digs it, Tanaka kills. 21-20: Sho and Hinata block Iwaizumi's line shot ("WE BLOCKED HIM!"). 21-21: Sho misjudges a short free ball at the 3 m line (depth). 22-21: Iwaizumi's jump serve, Sho passes it off chest and arms with no eye, Hinata fast quick. 22-22: Hinata serves, Hanamaki hits cross past Sho's late block, Daichi's touch goes out. 23-22: Kageyama sets Tanaka high ('higher', as Tanaka asked) and Tanaka hits line. Tsukishima back on for Noya: "Your eyes are red." "It's the lights." 23-23: Tanaka serves, Matsukawa (#2) quick off Sho's fingertips. 24-23: Kageyama asks Sho what toss he wants ("Flat. Out to the antenna. Like Date Tech."); Oikawa, front-left, stays on the left to block Sho himself instead of switching to right front; Sho baits him with the chin, Oikawa holds his outside hand still to seal the line, Sho tools the outer edge of it. Oikawa: "Rude." 25-23: Sho serves (jump float, Yamaguchi's toss), Sho forces the eye on Iwaizumi's back-row attack and digs it standing still, Kageyama sets Daichi, Daichi kills past Oikawa's block.
 - Forced fusion (bible: power ladder note). The eye fired on its own once; Sho held it and put it inside his "map" (all 4 notebook lines plus rotations) and kept forcing it. Thoughts: "Byakugan. The discount version." and Kakashi falling over after the Sharingan. Pressure grew thumb, fist, nail. Depth went in and out from 21-20, doubled lines on the floor and net, faces "flat like a photo". After 25-23: nosebleed on the court floor, misses Ukai's bottle by a hand's width, can't count Ukai's fingers ("...Three. Or four."). Ukai: "You're done for today." "You knew. Out there. You knew it was costing you, and you kept going." Sho: "Yes." Ukai: "I saw you miss that one. And I left you on. So we're both going to talk about it. Later."
 - Sho's choice in his head: Satoshi's knee (3 months of pain, told nobody). *Three months is what took the knee. This is one set.* He told nobody. Tsukishima noticed first ("Your eyes are red."); Ukai unfolded his arms at 21-21 and left him on.
