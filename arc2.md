@@ -884,7 +884,7 @@ He leaned over to see. "Is that katsu?"
 
 "It's pork."
 
-"It's katsu," said Mio. "Because *katsu*. Mom, that's so embarrassing. Everybody's mom does that for exams."
+"It's katsu," said Mio. "Because *katsu*." The word for a pork cutlet sounded just like the word for win. "Mom, that's so embarrassing. Everybody's mom does that for exams."
 
 "It was on sale."
 
