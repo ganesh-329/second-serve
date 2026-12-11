@@ -6105,7 +6105,7 @@ Sho made himself go through it in order, the way he'd go back over a rally.
 
 Sho looked at the desk.
 
-On Sunday the burning had come on the first serve he took at 18-20, before the line shot, before the block, before he'd decided anything at all. He'd felt it, and held on, for eleven rallies.
+On Sunday the burning had come on the first serve he took at 17-20, before the line shot, before the block, before he'd decided anything at all. He'd felt it, and held on, for eleven rallies.
 
 "I understand," he said.
 
@@ -6219,7 +6219,7 @@ Ukai stood at the side with his clipboard against his chest.
 
 Sho stood at the back and did the sums, because he couldn't not.
 
-Spring High was the national tournament in January, the last one a third year could play. June to January. Seven months. Maybe two hundred practices, if nobody got sick. Three more tournaments' worth of third years on the court. Asahi staying meant the ace's spot was full until January, and Sho would keep coming in for him, for the same minutes as before. Suga staying meant a second setter who knew how to talk to people. Daichi staying meant the receive held.
+Spring High was in January, and it was the last tournament a third year could play. June to January. Seven months. Maybe two hundred practices, if nobody got sick. Three more tournaments' worth of third years on the court. Asahi staying meant the ace's spot was full until January, and Sho would keep coming in for him, for the same minutes as before. Suga staying meant a second setter who knew how to talk to people. Daichi staying meant the receive held.
 
 His hands were tight on the notebook.
 
@@ -6265,7 +6265,7 @@ He picked up the pen.
 
 *Listen.*
 
-He looked at the four lines. Then he thought about a hallway with a vending machine at the end of it, and a white and teal jacket walking backward, and a coffee can lifted at him like a toast. *Next time, Tall-kun, play all three sets. I want to see what you look like when you can see.*
+He looked at the four lines. Then he thought about a hallway with a vending machine at the end of it, and Oikawa walking backward down it in his white and teal jacket, lifting his coffee can at Sho like a toast. *Next time, Tall-kun, play all three sets. I want to see what you look like when you can see.*
 
 He'd played eleven rallies. Then he'd sat on the bench for a whole set, holding a cold pack.
 
