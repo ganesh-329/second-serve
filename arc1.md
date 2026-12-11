@@ -2708,7 +2708,7 @@ On the other side of the gym, Tanaka had Daichi and Sugawara cornered by the bal
 
 "And Kageyama took everything Hinata had and multiplied it." Daichi shook his head, smiling. "Ten times ten."
 
-Sho, wiping down a ball at the cart, heard it and did the sum without meaning to. Ten times ten was a hundred. He'd got one dig in set 1 that changed nothing, and one dig in set 2 that changed one point, and nobody had multiplied either of them.
+Sho, wiping down a ball at the cart, heard it and did the sum without meaning to. Ten times ten was a hundred. He'd got one dig in set 1 that changed nothing, and one dig in set 2 that changed one point.
 
 He put the ball in the cart.
 
