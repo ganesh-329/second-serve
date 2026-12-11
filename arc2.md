@@ -70,7 +70,7 @@ Ukai lowered the marker. "Who told you that?"
 
 "...Television."
 
-"The local channel reran last year's prelims at 5 p.m. I taped it." Sho considered. "I also taped twenty minutes of a cooking show by accident. Do you want to know how to make nikujaga?"
+"The local channel reran last year's prelims at 5 p.m. I taped it." Sho considered. "I also taped twenty minutes of a cooking show by accident. Do you want to know how to make meat and potato stew?"
 
 "Do I look like I want to know how to make..."
 
@@ -830,7 +830,7 @@ He tapped the pen in the middle of the box, once, and left a small dot.
 - Canon covered (between Nekoma and the prelims): Ukai becomes the official coach; the bracket (Tokonami, then Date Tech, then probably Seijoh; Shiratorizawa and Ushijima at the top); Ukai lays out Date Tech's Iron Wall; Hinata and Kageyama's endless racing; Yamaguchi secretly practicing his float serve (with Shimada on Sundays, per ch 15); Kiyoko's old "飛べ" (Fly) banner, mended, unrolled on the gym floor; Kiyoko's "Good luck"; Tanaka and Noya collapse crying.
 - Invented or unverified: banner and "Good luck" timing (last practice); the local channel's 5 p.m. rerun of last year's prelims; Kageyama's extra sets to Sho; Ukai's sandals and unlit cigarette.
 - Ukai goes official: "Don't." "I haven't said anything, Coach." "I was going to say congratulations." "Congratulations first. Then 'I told you so.' I have manners." Tanaka: "He has NO manners." Suga: "He just uses them as weapons." Daichi: "Twenty laps." "For manners?" "For timing." Hinata and Kageyama hijacked the laps into a race.
-- Sho's Date Tech read: "Read and commit... outside blockers close like a door... seam opens once a set, maybe twice." Source: "Television." Also taped twenty minutes of a cooking show (nikujaga); Takeda wants to know. Ukai: "Don't be good at things I didn't teach you." "Then teach me faster, Coach." Ukai: receive every day. Tsukishima: "Teacher's pet." "Pets get fed, Tsukishima-kun. It's strategy." Yamaguchi: "Sorry, Tsukki."
+- Sho's Date Tech read: "Read and commit... outside blockers close like a door... seam opens once a set, maybe twice." Source: "Television." Also taped twenty minutes of a cooking show (meat and potato stew); Takeda wants to know. Ukai: "Don't be good at things I didn't teach you." "Then teach me faster, Coach." Ukai: receive every day. Tsukishima: "Teacher's pet." "Pets get fed, Tsukishima-kun. It's strategy." Yamaguchi: "Sorry, Tsukki."
 - Asahi on Date Tech: "Y-yeah. Smash." (Sho: "That was not the voice of a man about to smash anything.")
 - Ennoshita feeds: "Shoulders." "Your shoulders are early." Narita reports, Kinoshita counts sins ("Somebody has to."). "That one was personal." "That one was a free ball. You'll get four of those against Date Tech." Eleven shanks. "Narita, you're my favorite." "I didn't do anything." "That's why." Ennoshita: "I watched you take my spot. You were stiff the whole first set." "I was. I wiped my hands on my shorts fourteen times." "Thirteen." "I had a lot of time on the bench. Eat more." Narita: "You sound like my mom." "Your mom's right too."
 - Tanaka's foot thing: "Your left foot is the liar... Foot says cross. Hand says line." Tanaka: "Foot lies. Hand tells the truth." ninth try down the line; "Did that count?" "IT COUNTS!" Tanaka at the gym before Sho every day ("I LIVE here now."). Tanaka blocked Sho four times ("You hit like a pancake." "A pancake doesn't have hands." "EXACTLY."). "Don't think I'm thanking you." "Thanks." "NOTHING." Tanaka's shirt: FIGHTING SPIRIT with a backwards letter.
@@ -936,7 +936,7 @@ He poured a glass of milk, drank it standing at the sink, and rinsed the glass. 
 
 Mio picked up the barley tea and drank the whole cup in one go, with her eyes on the window.
 
-His mother tied the bento into the blue furoshiki. Then she wrapped a frozen bottle of barley tea in a hand towel and wedged it against the box.
+His mother tied the bento into the blue furoshiki, the square of cloth she wrapped everything in. Then she wrapped a frozen bottle of barley tea in a hand towel and wedged it against the box.
 
 "The bottle keeps the katsu cold till lunch. Drink it when it melts."
 
