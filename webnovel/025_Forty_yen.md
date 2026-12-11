@@ -164,7 +164,7 @@ Takeda-sensei wrote that down too.
 
 When his turn came, Kageyama set Sho on the left, high, and Sho went. The approach was fine. The jump was what it was, a tall boy's quick shallow jump, better rested than it had been at Seijoh. He hit cross, flat, into the floor inside the far line, and came down on his left foot alone with the knee giving inward, and caught himself.
 
-*Both feet.* He'd done it on purpose, every ball, since he'd decided to in set 2 at Seijoh. Two days off, and a coach watching, and his legs had forgotten.
+*Both feet.* He'd done it on every ball since set 2 at Seijoh, when he made up his mind to. Two days off, and a coach watching, and his legs had forgotten.
 
 "Oi."
 

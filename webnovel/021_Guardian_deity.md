@@ -62,7 +62,7 @@ The stranger showed up in the afternoon.
 
 Kageyama was practicing his aim. He'd put an empty water bottle on the floor on the far side of the net and was trying to hit it with his serve. Hinata kept wandering into the line of fire to watch, and Kageyama kept yelling at him to move.
 
-At the other end of the gym, Tanaka was hitting cross. Ennoshita stood at the net post and counted under his breath, and every time Tanaka's wrist turned over late and put the ball in the far corner, Ennoshita counted it out loud, and Tanaka said "AGAIN," and Narita set him another.
+At the other end of the gym, Tanaka was hitting cross. Ennoshita stood at the net post and counted under his breath, and every time Tanaka got the ball into the far corner, Ennoshita counted it out loud, and Tanaka said "AGAIN," and Narita set him another.
 
 "Fourteen," said Ennoshita.
 
@@ -162,7 +162,7 @@ Sho put his hand down and got in line.
 
 Daichi got up on a chair on the other side of the net to hit at the receivers, and Nishinoya went to the back court to show them how. Before he went to the line, Sho asked Sugawara for one set on the left. He wanted to see something first.
 
-Sugawara set him high. Sho's legs were still wood from yesterday, and the top of the net came up level with his eyes again, so he hit the one thing he could see, a hard cross, flat and heavy, with the whole hand on it, the best ball he'd hit since the cross Seijoh's libero had dug with a single step.
+Sugawara set him high. Sho's legs were still wood from yesterday, and the top of the net came up level with his eyes again, so he hit the one thing he could see, a hard cross, flat and heavy, with the whole hand on it, the best ball he'd hit since Seijoh, where their libero had dug one just like it with a single step.
 
 Nishinoya was already there.
 

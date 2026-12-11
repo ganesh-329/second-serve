@@ -98,7 +98,7 @@ Then, a moment later, sounding personally offended: "Sensei. Why didn't anybody 
 
 "I did," said Takeda-sensei. "Several times."
 
-After 7-8 the Neighborhood side pulled away. Asahi called for the high balls now, and Sugawara set him.
+After 7-8 the Neighborhood side pulled away. Asahi called for every high ball now, and Sugawara kept setting him.
 
 Asahi hit a line shot past Sho's outside hand that Sho didn't even get a fingertip on. They traded points. Daichi hit one off Takinoue's block to make it 19-24.
 
