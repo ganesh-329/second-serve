@@ -374,7 +374,7 @@ Sho saw it from the far end of the gym, because he'd been waiting for it. Hinata
 
 Kageyama took the next ball out of the cart without a word, and tossed it, the old way, fast. Hinata looked at it go past him. Then he ran for the next one, eyes shut, and it landed.
 
-Yachi flinched at the crack. To her it had been two of the most beautiful things she'd ever seen and a third that went over the antenna, and she didn't know the difference yet.
+Yachi flinched at the crack. Then she clapped, the same as she'd clapped for the first two.
 
 Sho's turn came around. He went to the front of the line.
 
@@ -408,7 +408,7 @@ Sho held the ball he'd been about to put in the basket.
 
 He carried the basket off toward the cart.
 
-Oikawa had said it at the sink, after Seijoh. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, with Oikawa's serve coming at him and his whole head gone quiet.
+Oikawa had said it after Seijoh, in the hallway by the vending machines, while Sho held a cold can of melon soda against his eye. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, with Oikawa's serve coming at him and his whole head gone quiet.
 
 Today the eye hadn't fired. It had been an ordinary drill with ordinary floats, and he'd gone still every time, clearly enough for Ennoshita to see it from the side of the court.
 
@@ -432,11 +432,15 @@ On Friday, at lunch, Hinata came running down the first-year corridor shouting "
 
 Yachi went out into the corridor, pale, and the two of them stood by the window outside 1-5 for most of lunch: Hinata talking with both hands, Yachi listening with her hands clutched to her chest. Sho was at his desk at the back by the window, with his Classical book open and his bread, and Hinata's voice came through the open door the way it came through most walls. Mostly Sho heard the shape of it, rising and falling, very fast.
 
-Once a single word came through clearly, because Hinata shouted it.
+Once Hinata shouted, and a whole line came through clearly.
 
-"*VILLAGER!*"
+"*I was a VILLAGER too! At my junior high it was just me for ages!*"
 
-Sho knew it from games and school plays, where the extras at the back had letters for names, Villager A, Villager B, and one line each.
+Yachi said something too quiet to hear.
+
+"*So you GO anyway!*"
+
+*Villager B,* thought Sho. The extra at the back of the school play, with no name and one line. He'd been one himself for nine years, in a dark room, watching other people's matches.
 
 Sho closed his Classical book, picked up his bread, and went to the library.
 
@@ -603,7 +607,7 @@ Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. 
 - Next: Ch 39 "Flying falls" (trip 1, Fukurodani Academy, Tokyo; the morning without Hinata and Kageyama; Sho plays real minutes and gets read by Akaashi; the eye fires on Bokuto, a little soreness gone by the next game; penalty dives; Saeko drives Hinata and Kageyama, theirs).
 - **Saeko** named for the 1st time in Tanaka's shout, "Saeko-nee"; the narration adds "Saeko was his big sister." (-nee is in the glossary, Dec 11).
 - Editorial pass (Dec 4, light, RUN.md): numbers as words except clock times (4:14), marks (44, 47, 51, 94, 98, 58, 31, 34) and class labels (1-1 to 1-5); Suga's English practice scores are "eight out of ten, then nine". The notebook page is May, near the front (ch 35 and 36; was "turned to the back"). Kiyoko "nodded, very slightly" (was "inclined her head"). Hinata's voice, not Hinata, "came through the open door the way it came through most walls". Suga: "You're still guessing when the sentence doesn't say who." (was "when the subject slides"). Yachi "looked at him" (tic "for a while" cut). Checker fixes: ", the day of the strange one" cut from the Oikawa sentence (ch 32 callback too far back); the hook opens "Tomorrow, against Fukurodani" (was "Tomorrow morning"; the bus leaves at six for five hours and ch 39's first game is at 12).
-- Cultural and volleyball first uses (grepped arc1, arc2, arc3, revised/): Villager B and *-nee* explained here. Already explained earlier: melon bread (ch 10), school store, senpai, -kun, -san, -sensei, onigiri, the family seal (ch 36), the make-up test (ch 36), Classical Japanese, the quick, the antenna, float serves. *Mōsu* / *mōshikeru* glossed in the scene ("A humble verb, for speaking to someone above you").
+- Cultural and volleyball first uses (grepped arc1, arc2, arc3, revised/): Villager B carried by Hinata's shout ("I was a VILLAGER too!") and Sho's thought (Dec 11, reader batch 7); *-nee* is in the glossary. Already explained earlier: melon bread (ch 10), school store, senpai, -kun, -san, -sensei, onigiri, the family seal (ch 36), the make-up test (ch 36), Classical Japanese, the quick, the antenna, float serves. *Mōsu* / *mōshikeru* glossed in the scene ("A humble verb, for speaking to someone above you").
 - Ukai's setter line (ch 26 draft: "At the hitters. When all of them look good, that's him.") is not quoted in this chapter; the old "Not at him. At them." still stands in 10_ledger l.265 (old ch 20 = new 24) and planning/arc3 08_training l.240, whose "ch 36" is OLD numbering (old 36 = new 41, Saitama); neither line is in this chapter's text.
 - The eye (grounded rule): it does not fire. The one look at the far side and the pass off Ukai's square chest are ordinary reads with his eyes; going still is a habit of his body that Ennoshita can see, nothing more. No image, no "ghost".
 - No status card.
