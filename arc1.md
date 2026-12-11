@@ -7326,7 +7326,7 @@ He took out the notebook and wrote two lines.
 
 > Nekoma. Kuroo, captain. Caught me watching. Didn't mind.
 >
-> Kenma, setter. Watches like I do. That's 2, after Ennoshita.
+> Kenma, setter. Watches like I do. That's two, after Ennoshita.
 
 He closed it. On the court, Nekoma had started their warm-up, and their setter was putting the ball exactly where he wanted it, every time.
 
