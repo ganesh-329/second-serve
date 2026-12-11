@@ -10,7 +10,7 @@ Ukai came into the gym on the Monday after Nekoma in sandals, with a cigarette h
 
 "I'm staying. Coach. Officially. Through the prelims and after."
 
-Tanaka screamed. Nishinoya screamed on top of Tanaka. Takeda-sensei clasped his hands together and said "Ukai-kun..." in the voice of a man at his daughter's wedding.
+Tanaka screamed. Nishinoya screamed on top of Tanaka. Takeda-sensei clasped his hands together, said "Ukai-kun..." and had to take his glasses off.
 
 *Satoshi had watched forty-something head coaches sign contracts,* Sho thought. *Press conferences. Club scarves. Flash photography. Not one of them did it in sandals.*
 
@@ -56,7 +56,7 @@ It was the Inter-High bracket. The Inter-High was the big summer tournament for 
 
 "Y-yeah," said Asahi. "Smash."
 
-*Two syllables of hope,* Sho noted, *and about nine of stomachache.*
+*That was not the voice of a man about to smash anything,* Sho noted.
 
 Ukai pointed the marker at the Date Tech box. "Their middle's huge. 190-something. Blocks like..."
 
@@ -156,7 +156,7 @@ Ennoshita put the last ball in the basket. "I had a lot of time on the bench," h
 
 ---
 
-Sho got to the gym at 6:10 the morning after Nekoma to teach Tanaka the foot thing. Tanaka was already at the far net, alone, swinging at nothing, sweating through a shirt that said FIGHTING SPIRIT in English with one of the letters backwards.
+The morning after Nekoma, Sho had got to the gym at 6:10 to teach Tanaka the foot thing. Tanaka was already at the far net, alone, swinging at nothing, sweating through a shirt that said FIGHTING SPIRIT in English with one of the letters backwards.
 
 "You're late," said Tanaka.
 
@@ -518,7 +518,7 @@ Takinoue came down the alley at twenty past ten, under an umbrella, with a can o
 
 "I have a business," said Shimada.
 
-"You have a net in a parking lot." Takinoue looked at the two of them, wet through. "And kids. Does Keishin know you're doing this?"
+"You have a net in a parking lot." Takinoue looked at the two of them, wet through. "And kids. Does Kei-chan know you're doing this?"
 
 "Keishin knows I've got a lot."
 
@@ -616,7 +616,7 @@ They drank them under the dock roof while the truck unloaded, sitting on the con
 
 "I won't tell him," said Kiyose. "It's yours."
 
-He said it plainly, as if it were a fact about the weather. Yamaguchi turned the bottle around in his hands.
+He said it plainly, as if it were already settled. Yamaguchi turned the bottle around in his hands.
 
 On the way home the rain eased to almost nothing. At the bus stop Kiyose said "See you tomorrow," and went off toward the hill with his big umbrella closed and swinging, and Yamaguchi walked the rest of the way by himself.
 
@@ -644,7 +644,7 @@ Tsukki never asked what anybody was doing. Yamaguchi stood on the step and read 
 - Sho's toss goes to the fourteenth row and drifts back behind his head, so he arches (ch 25: "tossing the float behind you again"). Yamaguchi: "You're throwing it too hard... Like you're putting it on a shelf." Sho gets it to the eleventh row once. "Thank you," with a little bow, as to a senior. This is where Sho starts using Yamaguchi's toss (ch 20 "I'm going to steal it"; ch 23 "Use it right." "My toss."; ch 31 "You used my toss.").
 - **The umbrella** (pays ch 23's "I was there. I held the umbrella." "You held it over yourself."): Sho's big dark blue umbrella with a wooden handle, held over himself.
 - Sho from outside: watches the hand, the toss, the feet, then the ball; left hand on left knee on the dock, unaware (Mio's list, ch 41). Yamaguchi doesn't know what it means. Sho never asks why it's a secret. "I won't tell him. It's yours."
-- Takinoue: "So this is why you don't answer your phone on Sunday mornings. I thought you had a girlfriend." "I have a business." "Does Keishin know you're doing this?" "Keishin knows I've got a lot." Whether Ukai knows stays open.
+- Takinoue: "So this is why you don't answer your phone on Sunday mornings. I thought you had a girlfriend." "I have a business." "Does Kei-chan know you're doing this?" "Keishin knows I've got a lot." Whether Ukai knows stays open.
 - Shimada asks why. Yamaguchi: "Everybody's good at something... Kiyose sees things." Sho: "I'm good at asking." "I want one thing on the court that's mine. So that when they put me in, it's because they need it." "If I tell him and then I can't do it, then I'm the one who tried and couldn't, right in front of him." (Ch 6: "I'm not good at anything." Said here "the second time".)
 - **The pressure serve at "twenty-four all"**: perfect toss; the arm follows through ("the way you'd wave goodbye to somebody at a station"); the ball spins and flies dead straight with no wobble, so Sho passes it easily, clean and high toward the light pole. "It didn't wobble... That one was easy." Yamaguchi understands the serve failed (spin = easy to pass; first serve's dip is the contrast). Shimada: "You waved goodbye... Smack it and freeze, remember? Your arm didn't freeze." "Your hand got scared and tried to help... That's the part I can't teach you out here. Nerves only really come in a gym. When they come, remember what your arm just did." The tape stays ch 31's alone (ch 31's serve is a true float with no spin that hits the tape: a different failure).
 - Sports drinks out of date tomorrow. Sho: "See you tomorrow."
@@ -831,7 +831,7 @@ He tapped the pen in the middle of the box, once, and left a small dot.
 - Invented or unverified: banner and "Good luck" timing (last practice); the local channel's 5 p.m. rerun of last year's prelims; Kageyama's extra sets to Sho; Ukai's sandals and unlit cigarette.
 - Ukai goes official: "Don't." "I haven't said anything, Coach." "I was going to say congratulations." "Congratulations first. Then 'I told you so.' I have manners." Tanaka: "He has NO manners." Suga: "He just uses them as weapons." Daichi: "Twenty laps." "For manners?" "For timing." Hinata and Kageyama hijacked the laps into a race.
 - Sho's Date Tech read: "Read and commit... outside blockers close like a door... seam opens once a set, maybe twice." Source: "Television." Also taped twenty minutes of a cooking show (nikujaga); Takeda wants to know. Ukai: "Don't be good at things I didn't teach you." "Then teach me faster, Coach." Ukai: receive every day. Tsukishima: "Teacher's pet." "Pets get fed, Tsukishima-kun. It's strategy." Yamaguchi: "Sorry, Tsukki."
-- Asahi on Date Tech: "Y-yeah. Smash." (Sho: two syllables of hope, about nine of stomachache.)
+- Asahi on Date Tech: "Y-yeah. Smash." (Sho: "That was not the voice of a man about to smash anything.")
 - Ennoshita feeds: "Shoulders." "Your shoulders are early." Narita reports, Kinoshita counts sins ("Somebody has to."). "That one was personal." "That one was a free ball. You'll get four of those against Date Tech." Eleven shanks. "Narita, you're my favorite." "I didn't do anything." "That's why." Ennoshita: "I watched you take my spot. You were stiff the whole first set." "I was. I wiped my hands on my shorts fourteen times." "Thirteen." "I had a lot of time on the bench. Eat more." Narita: "You sound like my mom." "Your mom's right too."
 - Tanaka's foot thing: "Your left foot is the liar... Foot says cross. Hand says line." Tanaka: "Foot lies. Hand tells the truth." ninth try down the line; "Did that count?" "IT COUNTS!" Tanaka at the gym before Sho every day ("I LIVE here now."). Tanaka blocked Sho four times ("You hit like a pancake." "A pancake doesn't have hands." "EXACTLY."). "Don't think I'm thanking you." "Thanks." "NOTHING." Tanaka's shirt: FIGHTING SPIRIT with a backwards letter.
 - Asahi: cheese meat bun ("20 yen more. I want you to understand what you mean to me."). Asahi started to ask about being blocked; Sho told an invented story about a 160 cm middle schooler named Kobayashi (there was no Kobayashi). "That's three." Noya has a debt notebook, "mostly drawings of Kiyoko-san."
@@ -964,7 +964,7 @@ From the kitchen, Mio's voice followed him out. "If it rains and you slip and br
 
 Tanaka was already there.
 
-He sat on the concrete step outside the Second Gymnasium with the key around his finger and a face that said he'd been waiting since the Edo period.
+He sat on the concrete step outside the Second Gymnasium with the key around his finger and the face of somebody who'd been waiting an hour.
 
 "4:52," said Tanaka.
 
@@ -1016,7 +1016,7 @@ A cluster of blue-and-white jerseys stood in front of the schedule board. One of
 
 "Karasuno. First around. That's us?" He laughed. "The Fallen Champions. The Flightless Crows. We got lucky, guys."
 
-Tanaka's head turned so slowly it was like watching a gun turret. Nishinoya's turned with it. They walked over in perfect unison, chins up, and stood very close behind the blue-and-white boys until those boys noticed them and went quiet.
+Tanaka's head turned, very slowly. Nishinoya's turned with it. They walked over in perfect unison, chins up, and stood very close behind the blue-and-white boys until those boys noticed them and went quiet.
 
 "Hello," said Tanaka, with an enormous smile. "We're the flightless crows."
 
@@ -1064,17 +1064,17 @@ Asahi was still holding Nishinoya's collar. Sho looked at Asahi's hand. It was s
 
 *190 centimeters plus. Pointed at the guy he blocked last year,* Sho logged. *He only points at people he means to stop. That's a commit blocker with a hit list.*
 
-In the changing area, Hinata sat on the bench with his shoes half laced and his knees going like sewing machines.
+In the changing area, Hinata sat on the bench with his shoes half laced and both knees bouncing.
 
 Kageyama stared down at him. "Are you scared?"
 
-"No! I'm shaving!"
+"No! It's a warrior's tremble!"
 
-"...You're what?"
+"...A what?"
 
-"Shaving! Like, with excitement!"
+"A warrior's tremble! Like, from excitement!"
 
-"Shaking," said Tsukishima, from the corner, pulling his laces tight. "The word is shaking. Shaving is a different activity."
+"It's called being scared," said Tsukishima, from the corner, pulling his laces tight. "The warrior part is optional."
 
 Asahi crouched down in front of Hinata, his knees cracking, and told him to think about the scariest thing that had ever happened to him. If he could remember that, Asahi said, nothing today would be as scary.
 
@@ -1100,13 +1100,13 @@ Kageyama and Hinata scowled up at him in exactly the same way.
 
 Then Oikawa's eyes slid along the line, and stopped on Sho. "Ah. And Tall-kun."
 
-"Kiyose," said Sho, from the floor, stretching his calf. "I said I'd remind you."
+"Kiyose," said Sho, from the floor, stretching his calf. "I said I'd remind you at the prelims."
 
 Oikawa tilted his head. The smile stayed on.
 
 "Did you," he said. "I'll write it down this time."
 
-He walked away along the rail. Iwaizumi, behind him, gave Sho a short flat look that said *please don't encourage him*, and followed.
+Oikawa walked away along the rail. Iwaizumi, behind him, gave Sho a short flat look that said *please don't encourage him*, and followed.
 
 Ukai pulled them into a circle before the match.
 
@@ -1196,7 +1196,7 @@ Tokonami's next server walked back to the line, bounced the ball three times, an
 
 "Zone 5 again. Four for four. He only serves straight."
 
-Nishinoya was already standing in zone 5, the back left corner. The pass went up to Kageyama like it had been mailed.
+Nishinoya was already standing in zone 5, the back left corner. The pass went straight up to Kageyama.
 
 "Kiyose," said Ukai, his eyes on the court. "You're in my eyeline."
 
@@ -1244,7 +1244,7 @@ Sho went to refill the water bottles a second time, though nobody had asked.
 
 Set 2 was Kageyama's.
 
-Sho watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4 the way a man looks at a parking space, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
+Sho watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
 
 By 17-8 he'd put down five of them, every one in the same place.
 
@@ -1304,7 +1304,7 @@ Kageyama was standing at the net. He turned his head as Sho went by.
 
 The end line looked farther away than it did at Karasuno.
 
-Satoshi knew the court was nine meters by eighteen in every gym on earth. It was the ceiling that did it, three times higher than at school, with the lights hanging in rows up there like a second floor of suns.
+Satoshi knew the court was nine meters by eighteen in every gym on earth. It was the ceiling that did it, three times higher than at school, with the lights hanging in long rows way up there.
 
 Sho took three steps back behind the line. He bounced the ball once. The panels were damp under his fingers.
 
@@ -1396,7 +1396,7 @@ Ennoshita was writing on the back of somebody's tournament program.
 
 "Same as Seijoh," said Sho. "So I'm steady."
 
-"That's not the stat you think it is."
+"That's not the stat you think it is. It means you were just as nervous."
 
 "He has a column for you now," said Narita.
 
@@ -1422,7 +1422,7 @@ Tsukishima was already at the railing with his headphones around his neck. Sho l
 
 On the Date Tech court, the other team's outside hitter swung, and three green jerseys went up together. The ball dropped at the hitter's feet.
 
-"There," said Sho. "Watch the two outside blockers. They wait for the set, then slide in together and close like a door. And the big one in the middle." He pointed with the bottle. "He waits until the ball leaves the setter's hands and then goes. He's so fast it looks like guessing."
+"There," said Sho. "Watch the two outside blockers. They wait for the set, then slide in together and close like a door. And the big one in the middle." He pointed with the bottle. "He doesn't wait to see the set. He picks his hitter early and goes with him, and he's right so often it hardly looks like guessing."
 
 "You said all that in May."
 

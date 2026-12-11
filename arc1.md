@@ -6843,7 +6843,7 @@ Ball served. Check left. Check the net. Ball. It hit his shoulder and went into 
 
 "That's WORSE!"
 
-He got two clean passes in a row. Then he tried the checks again and shanked the next three, his eyes jumping around like a puppy in a room full of tennis balls.
+He got two clean passes in a row. Then he tried the checks again and shanked the next three, his eyes jumping all over the place.
 
 At the water break, he sat on the bench with the notebook.
 
@@ -6867,7 +6867,7 @@ Ukai pulled him out of the receive line one rep early on the second day.
 
 "Water."
 
-Ukai was looking at the far wall. Sho glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had told him what that meant, back at Seijoh: his left foot turned out when he was nervous about the ball coming to him. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Sho a minute to settle down without saying so in front of everyone.
+Ukai was looking at the far wall. Sho glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had taken it for nerves, back at Seijoh. Sho knew better now. It was the old habit from Osaka, the foot going soft to protect a knee this body had never hurt. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Sho a minute without saying so in front of everyone.
 
 He went and got water.
 
@@ -7132,7 +7132,7 @@ Ennoshita told it like a story about somebody else.
 
 "We came back," said Narita, from down the row. "Later."
 
-"We came back," Ennoshita agreed. "Because it turned out we still wanted to play. But by then he'd collapsed. He was gone. So we never got to tell him." He tucked the corner of the sheet under the futon. "We ran. Pathetic, right?"
+"We came back," Ennoshita agreed. "Because it turned out we still wanted to play. But by then he'd collapsed, and he'd stopped coaching. So we never got to tell him." He tucked the corner of the sheet under the futon. "We ran. Pathetic, right?"
 
 Nobody laughed.
 
@@ -7234,7 +7234,7 @@ Sho read it twice. Then he put the phone away and went to the gym.
 
 Nekoma arrived at nine.
 
-They came in wearing red jackets, and the first thing that happened was that a big guy with a buzz cut and a guard dog's face walked straight up to Hinata and loomed.
+They came in wearing red jackets, and the first thing that happened was that a big guy with a mohawk and a guard dog's face walked straight up to Hinata and loomed.
 
 "Oi. What're you looking at?"
 
@@ -7252,7 +7252,7 @@ Then Kiyoko walked past with a clipboard.
 
 The big Nekoma guy, Yamamoto, went the color of a tomato. He stared at her. Then he turned around and walked very fast out of the gym.
 
-Two Nekoma players behind him exchanged a look and a high five. Sho heard the words "yakisoba bread." Somebody had won a bet, and the prize was a fried-noodle roll.
+Two Nekoma players behind him exchanged a look and a high five. Sho heard the words "yakisoba bread." Somebody had won a bet.
 
 Hinata was staring past them.
 
@@ -7284,7 +7284,7 @@ The captains shook hands in the middle of the court.
 
 "Sawamura," said Daichi, smiling. "Looking forward to it."
 
-"Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a smile that was very friendly and very, very interested. "Me too."
+"Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a friendly smile that stayed on Sho a little too long. "Me too."
 
 They both kept shaking hands for slightly too long. Sho, watching from the end of the line, thought it looked like two men each checking whether the other's hand had a knife in it.
 
@@ -7314,7 +7314,7 @@ Sho sat down on the bench, stretched his calves, and kept his eyes off Kuroo.
 
 When he looked up, Kenma was looking at him. Hinata was three meters away, waving, and Kenma was looking at Sho.
 
-It lasted a second. A quiet, flat, careful look from under two-colored hair. It went over Sho the way a scanner goes over a barcode.
+It lasted a second. A quiet, flat, careful look from under two-colored hair. It went over Sho from head to foot and back.
 
 Then Kenma looked down at his game, as if Sho had been mildly interesting for exactly one second and he'd already finished with him.
 
@@ -7326,7 +7326,7 @@ He took out the notebook and wrote two lines.
 
 > Nekoma. Kuroo, captain. Caught me watching. Didn't mind.
 >
-> Kenma, setter. Watches like I do. That's 2.
+> Kenma, setter. Watches like I do. That's 2, after Ennoshita.
 
 He closed it. On the court, Nekoma had started their warm-up, and their setter was putting the ball exactly where he wanted it, every time.
 
@@ -7367,9 +7367,9 @@ Before the first whistle, a tall Nekoma first year with short spiky hair and a v
 
 On the bench, Takeda-sensei leaned over to Sho with the face of a man who'd done his reading.
 
-"Do you know what they call this match up? Karasuno and Nekoma. Crows and cats." He held up a finger. "The Battle at the Garbage Dump."
+"Crows and cats, Kiyose-kun." He held up a finger. "The Battle at the Garbage Dump. At last."
 
-"That's a terrible name, sensei."
+"It's still a terrible name, sensei."
 
 "Isn't it wonderful?"
 
@@ -7483,7 +7483,7 @@ The first ball came to him on the next rally. A float serve, wobbling, from Yama
 
 Before the toss, Sho looked everywhere. Setter. Middle. Kuroo's hands. Yaku's feet. Then the server hit it, and the ball was his until he passed it, and he kept his eyes on it.
 
-It went to Kageyama's hands like it had been mailed there.
+It went straight to Kageyama's hands.
 
 "NICE RECEIVE!" Nishinoya yelled from behind him.
 
@@ -7497,7 +7497,7 @@ Yamamoto served again. Sho passed again, clean, and this time Kageyama set him, 
 
 "Sit down," said Ukai.
 
-Karasuno rotated. Sho slid to the back left and breathed. His neck turned, left, right, left. Every look went into his memory, and his memory was filling up nicely.
+Karasuno rotated. Sho slid to the back left and breathed. His neck turned, left, right, left. Every look went into his memory.
 
 On the other side of the net, Kenma was looking at him.
 
@@ -7621,7 +7621,7 @@ Then 20 to 21. Then 22 to 24.
 
 Set point for Nekoma.
 
-At the net, Hinata said something to Kageyama, leaning in like the ball owed him money. Kageyama said something back.
+At the net, Hinata said something to Kageyama, leaning in close. Kageyama said something back.
 
 Kageyama gave him the next one.
 
@@ -7685,7 +7685,7 @@ He wrote one word in it.
 - Ukai: "Set 2. Same rotation. Same call. You go in when I say." Sho boxed "Kenma" in the notebook.
 - No status card this chapter (no rank change).
 - Next: Ch 19, sets 2 and rematches. Sho goes back in with 2 checks; Kuroo targets him; Nekoma wins 25-23 and every rematch; Ukai's "not a team yet"; promise of Nationals.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. The lines as the prose now gives them: Inuoka "I just noticed."; Takeda "The Battle at the Garbage Dump." "That's a terrible name, sensei." "Isn't it wonderful?"; Ennoshita "Their libero cheats left on his first step," "The short one. Third year." "Ennoshita-san," "you're a scout." "I'm bench." "We have time." (ch 19 repeats it); Tsukishima "He touched it. He's seen that spike once."; Suga "Your neck's going to be sore tomorrow," "Worth it, Suga-san." "Drink this anyway." (the neck "like a desk fan"; ch 40 Kenma: "like a fan"); Ukai "Tanaka's rotation. Receive first, then swing."; Kenma's look "a scanner over a barcode" (ch 17), "Every look went into his memory", "He'd been read. And now he'd been passed along." (ch 17's "already finished with him"); Kenma's sets "One beat. Maybe less."; "Twelve snapshots in about five seconds" (ch 36 quotes it); "Two pictures. Both of them his."; Yamamoto's kill two meters to Sho's right; "For exactly one breath", hands flat on knees (ch 40 Kenma); Takeda "I marked every touch in your rotations," "In case the notebook wants company."; Ennoshita "Your feet stopped before your eyes did." "You were looking at three things and your feet were waiting to be told."; "He'd done it himself, a hundred times, in a dark room."; Ukai "Set 2," "Same rotation. Same call. You go in when I say."; the notebook entries word for word (digits are counts). Kuroo's notebook line "Kuroo's hands at the net, open early, steering instead of stopping." stays as written (ch 44, arc3, quotes it word for word).
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. The lines as the prose now gives them: Inuoka "I just noticed."; Takeda "The Battle at the Garbage Dump. At last." "It's still a terrible name, sensei." "Isn't it wonderful?"; Ennoshita "Their libero cheats left on his first step," "The short one. Third year." "Ennoshita-san," "you're a scout." "I'm bench." "We have time." (ch 19 repeats it); Tsukishima "He touched it. He's seen that spike once."; Suga "Your neck's going to be sore tomorrow," "Worth it, Suga-san." "Drink this anyway." (the neck "like a desk fan"; ch 40 Kenma: "like a fan"); Ukai "Tanaka's rotation. Receive first, then swing."; Kenma's look "a scanner over a barcode" (ch 17), "Every look went into his memory", "He'd been read. And now he'd been passed along." (ch 17's "already finished with him"); Kenma's sets "One beat. Maybe less."; "Twelve snapshots in about five seconds" (ch 36 quotes it); "Two pictures. Both of them his."; Yamamoto's kill two meters to Sho's right; "For exactly one breath", hands flat on knees (ch 40 Kenma); Takeda "I marked every touch in your rotations," "In case the notebook wants company."; Ennoshita "Your feet stopped before your eyes did." "You were looking at three things and your feet were waiting to be told."; "He'd done it himself, a hundred times, in a dark room."; Ukai "Set 2," "Same rotation. Same call. You go in when I say."; the notebook entries word for word (digits are counts). Kuroo's notebook line "Kuroo's hands at the net, open early, steering instead of stopping." stays as written (ch 44, arc3, quotes it word for word).
 - Open, not changed here (for Ganesh): ch 45 (arc3, Ukai POV) says that in May "the kid had muttered on the bench about Nekoma's back row shifting a step every time their setter touched the ball, and Ukai had looked"; in this chapter Sho only writes it down. Ch 36 (arc2) says the "holds the ball for 1 beat" notebook line was "boxed twice"; here Sho boxes one line (the rule) and, on a fresh page, "Kenma.". By the score path Yamamoto served at 13-11 and 13-12 and Nekoma sided out at 14-13, so he is back row from 14-13 on (back right, then back middle at 14-14 and 14-15): his attacks there are back-row attacks, which the prose doesn't name.
 - Recommended fixes taken (Ganesh, Dec 4): Yamamoto's freeze-rally attack is a back-row attack "from behind the line on the left"; Inuoka has watched only Hinata "since the timeout".
 - Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): "the drawer" and "filed" replaced in ch 17 and here together; "He wrote down what had gone wrong."
@@ -7832,7 +7832,7 @@ He'd asked, and nothing came. Then it came when he didn't ask, and he'd still be
 
 Nekoma took the next one. At 20 to 22, Ukai brought Asahi back.
 
-Sho jogged off. Asahi slapped his hand going in, harder this time, without a word, which from Asahi was a speech.
+Sho jogged off. Asahi slapped his hand going in, harder this time, without a word.
 
 ---
 
@@ -8016,7 +8016,7 @@ Then, at the very bottom, he wrote one more word, and underlined it once.
 
 He turned off the lamp.
 
-Through the wall, very faintly, he could hear the clock in Mio's room ticking, and somewhere under it, the sound of a ball he'd already hit 10,000 times in another life, still bouncing.
+Through the wall, very faintly, he could hear the clock in Mio's room ticking, and under it, in his head, a ball bouncing on a gym floor in Osaka.
 
 **Continuity (ch 19, Arc 1 finale)**
 
