@@ -2947,7 +2947,7 @@ Tomorrow was Sunday. He set his alarm for 4:15, and looked at number 4 in the no
 
 ## Chapter 7: The sixth spot (Ennoshita)
 
-Ennoshita Chikara did the sum on Sunday, at his desk, with a page of English homework in front of him that he didn't finish.
+Ennoshita Chikara, second year, did the sum on Sunday, at his desk, with a page of English homework in front of him that he didn't finish.
 
 There were six places on the court. Kageyama would set, because Seijoh had asked for him by name, so that one was decided before anybody sat down to think. Hinata and Tsukishima would play in the middle, because on Saturday the two of them had turned the three on three into a different game. Daichi and Tanaka would take two of the wing spots.
 
