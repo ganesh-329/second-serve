@@ -2945,7 +2945,7 @@ Tanaka got low for it. It came off his forearms sideways, past the end of the be
 
 "SORRY!" Tanaka had both hands up. "Mine! That's mine!"
 
-"Don't mind!" Suga had his hands cupped around his mouth. It was what Japanese teams yelled after a mistake, and it meant shake it off. "Don't mind, Tanaka! Next one!"
+"Don't mind!" Suga had his hands cupped around his mouth. "Don't mind, Tanaka! Next one!"
 
 "Don't mind!" Yamaguchi called, a beat after him and not as loud.
 
@@ -3091,7 +3091,7 @@ Suga stepped out behind the bench and swung his arms in big circles, forward and
 
 "I know." He laughed a little through his nose and shook them out. "I've been sitting on them, maybe."
 
-Behind him the serve changed hands. Karasuno won one, Seijoh won one, Karasuno won another, and the scoreboard flipped to 19-11. On the court Kageyama stood at the net with his hands on his hips.
+Behind him Seijoh kept scoring, and by the time Suga had finished warming up, the scoreboard said 19-11 to Seijoh. On the court Kageyama stood at the net with his hands on his hips.
 
 "Kiyose," said Suga.
 
