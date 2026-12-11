@@ -32,7 +32,7 @@ Their mother watched her do it. Then she watched Sho, and Sho ate his curry.
 
 He went back to the news. He was eating slowly, the way he ate when he was thinking about work, and every so often his eyes came off the TV and went to Sho's nose.
 
-Sho put the edamame down and picked up his rice. His mother bought it from the same shop every time, from a man in Natori whose family grew it, and she always made too much. The bowl was warm in his hand.
+Sho put the edamame down and picked up his rice. The bowl was warm in his hand.
 
 "Is it bad?" his mother said. "Your nose?"
 

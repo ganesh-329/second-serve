@@ -74,7 +74,7 @@ Tanaka's ears went pink. He shoved the key into the lock with a lot more force t
 
 "I was joking." He kept his eyes on the lock. "...Mostly."
 
-He ate the first bun in three bites while he wrestled the door open. The second one he wrapped back up in its paper and put inside his jacket, against his chest, and zipped the jacket up over it, and Sho looked at the door.
+He ate the first bun in three bites while he wrestled the door open. The second one he wrapped back up in its paper and put inside his jacket, against his chest, and zipped the jacket up over it. Sho pretended not to see.
 
 
 ---
@@ -127,7 +127,7 @@ Tanaka coughed into his sleeve.
 
 "I wanted to feel your toss." Sho rubbed his wrist. For nine years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game. And now a first year had put one exactly where he wanted it, in a cold gym at five in the morning. "That's the best set anyone's ever given me."
 
-Red came up Kageyama's neck. He didn't seem to know what to do with praise.
+Red came up Kageyama's neck.
 
 "...Don't say weird stuff like that," he said, and went to get the ball.
 
@@ -255,4 +255,26 @@ A pause. A bird somewhere on the gym roof.
 
 The wind came around the corner and took some of what Sugawara said next. Sho caught the end of it.
 
-"...the person you most want to beat. Sometimes that's the same person who's going to make you strongest."
+"...then make him toss to you. Make him need you."
+
+Kageyama stood in front of the vending machine with the 100-yen coin in his fingers and didn't put it in.
+
+Sho put in 100 yen of his own and pressed the button for milk. The carton thumped into the tray. He took it out and held it out to Kageyama.
+
+Kageyama looked at it. "...What."
+
+"Milk. You were going to buy milk."
+
+"I have money."
+
+"I know. I just wanted to buy you one."
+
+He kept holding it out. After a bit Kageyama took it.
+
+"...You're a weird guy," he muttered, looking at the carton instead of at Sho.
+
+Sho didn't have an answer to that, so he didn't give one. They walked back around the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him with his elbows on his knees. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
+
+Then, still without looking at anybody: "Get up. We've got ten minutes."
+
+Hinata got up.

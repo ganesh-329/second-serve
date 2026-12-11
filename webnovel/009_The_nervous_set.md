@@ -24,7 +24,7 @@ Kageyama served again, at the corner. Tsukishima took it. Yamaguchi's set drifte
 
 "WATCH WHERE YOU'RE GOING!"
 
-Yamaguchi's careful underhand serve floated over the tape, Hinata passed it badly, and Tanaka hit Kageyama's tight set into Tsukishima's hands. 2-5. Yamaguchi's next serve went into the net. He stood at the end line looking at the net as if it had moved.
+Yamaguchi's careful underhand serve floated over the tape, Hinata passed it badly, and Tanaka hit Kageyama's tight set into Tsukishima's hands. Yamaguchi's next serve went into the net. He stood at the end line looking at the net as if it had moved.
 
 "Sorry," he said, to the gym. "Sorry, Tsukki."
 
@@ -32,7 +32,7 @@ Yamaguchi's careful underhand serve floated over the tape, Hinata passed it badl
 
 ---
 
-Tsukishima's first block on Hinata came at 3-6.
+Tsukishima's first block on Hinata came at 2-6.
 
 Hinata served from the end line, a plain overhand that came in high and slow, and Tsukishima passed it to Yamaguchi, and Yamaguchi set Sho, and Sho was early again and hit it off his own fingertips into Hinata's side, where Kageyama dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
 
@@ -42,7 +42,7 @@ Tsukishima stood there.
 
 He waited, tall and still, with his hands at his chest, and watched Hinata go up, and went up himself when Hinata was nearly at the top, late, unhurried, and put his hands out over the net. Hinata swung into them. The ball came straight back down on Hinata's side.
 
-4-6.
+3-6.
 
 "Amazing jump," Tsukishima said, landing. "Shame about the rest."
 
@@ -68,7 +68,7 @@ Sho was three meters from Kageyama. He saw Kageyama's face before Kageyama could
 
 ---
 
-Tsukishima blocked Hinata a third time at 9-9, and Hinata walked back to his spot with his fists clenched. Tanaka hit two off Yamaguchi's arms. At 10-10, Kageyama served an ace into the corner, and Sho, on the next one, got his feet there first and his arms flat and passed it, high, nearly to Yamaguchi. Yamaguchi set Tsukishima, and Tsukishima tipped it over Hinata's head into the empty middle. 11-11.
+Tsukishima blocked Hinata a third time at 9-9, and Hinata clenched his fists. Tanaka hit one off Yamaguchi's arms to tie it. At 10-10, Kageyama served an ace into the corner, and Sho, on the next one, got his feet there first and his arms flat and passed it, high, nearly to Yamaguchi. Yamaguchi set Tsukishima, and Tsukishima tipped it over Hinata's head into the empty middle. 11-11.
 
 Nobody cheered the pass.
 
@@ -170,7 +170,7 @@ Sho looked at him.
 
 ---
 
-Tsukishima kept serving. At 15-14 Hinata hit Kageyama's set into the net. At 16-14 Kageyama set Tanaka so fast that Tanaka was still turning around when it went past him.
+Tsukishima kept serving. Hinata hit Kageyama's set into the net, and on the next rally Kageyama set Tanaka so fast that Tanaka was still turning around when it went past him.
 
 The accident happened at 17-14.
 

@@ -6,7 +6,7 @@ The third time, he caught it right. He met it lower than he wanted, below the to
 
 It was about a meter out.
 
-Tanaka had stopped laughing. He was looking at the back wall, then at Sho, and his jaw had gone tight. Sho knew that look from a hundred locker rooms. It was the look of a hitter who wanted to hit one harder.
+Tanaka had stopped laughing. He was looking at the back wall, then at Sho, and his jaw had gone tight. It was the look of a hitter who wanted to hit one harder.
 
 "Sugawara-san," Tanaka said, already walking to the line. "Set me one."
 
@@ -122,7 +122,7 @@ The next ball didn't come right away. Sugawara was holding it.
 
 He threw the ball. Sho passed it, and it was good, and Sugawara caught it and threw again.
 
-"Your tosses are easy to pass," he said in the end. "They come down the same every time."
+"Your tosses are easy to pass," Sho said in the end. "They come down the same every time."
 
 Sugawara laughed. "That's throwing, Kiyose. Setting's harder."
 

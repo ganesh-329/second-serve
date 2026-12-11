@@ -14,11 +14,11 @@ It happened between one heartbeat and the next. The squeak of shoes, the second 
 
 And everything about Hinata reached him at once.
 
-The angle of his shoulder. His hips, already turned. His right arm coming through. His face, pointed at nothing. Sho took all of it in together, in about a second, and something in his gut put it together faster than he could think. Time seemed to slow down. And in that slow second, before the ball had even touched Hinata's hand, Sho knew where it was going.
+The angle of his shoulder. His hips, already turned. His right arm coming through. His face, pointed at nothing. Sho took all of it in together, and something in his gut put it together faster than he could think, and time seemed to slow down. In that slow second, before the ball had even touched Hinata's hand, Sho knew where it was going.
 
 Hinata was going to hit it hard, at an angle across the court, into the back corner on the far side from Sho. The one corner nobody was covering.
 
-It was like knowing the end of a sentence before someone finishes saying it. Nobody else in the gym noticed a thing.
+It was like knowing the end of a sentence before someone finishes saying it. Nobody else had heard the gym go quiet.
 
 Sho was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. His legs went before he told them to, sprinting left along the back line toward the empty corner.
 
@@ -96,7 +96,7 @@ Tsukishima watched him from the net. "How long are you going to keep trying that
 
 Hinata glared at him. Kageyama walked back to his spot, flexing his fingers, as if Tsukishima were weather.
 
-Sho was waiting for the eye.
+Sho was waiting for the quiet to come back.
 
 Nothing since. No silence, no second where everything came at once. Twice Hinata had gone up, and twice Sho had seen a small boy jumping too high, and nothing more.
 
@@ -138,7 +138,7 @@ Tanaka served it in, and Sho, from the back, watched Tsukishima's feet at the ne
 
 Sho saw the gap open on the left, where Tanaka was coming. He saw it a beat before Kageyama did. He had it in his mouth: *Tsukishima, left.*
 
-He kept it there.
+He kept it there. *Don't do that again,* Tsukishima had said.
 
 Kageyama saw it too. He went high and outside to Tanaka on the left, and Tanaka came in like a falling wardrobe and hit it into the open court where Tsukishima wasn't.
 

@@ -36,7 +36,7 @@ Sho had seen that face before, in a lot of university locker rooms, on second ye
 
 "You'd LIKE to be?"
 
-"Yes. Sorry. I wrote it." He looked at the shaved head, and the arms, which were a hitter's arms, ropy at the forearm and thick at the shoulder. An older student, then, and you called those senpai. "Are you the ace, senpai?"
+"Yes. Sorry. I wrote it." He looked at the shaved head, and the arms, which were a hitter's arms, ropy at the forearm and thick at the shoulder. "Are you the ace, senpai?"
 
 The face held. Then something went out of it.
 
@@ -106,7 +106,7 @@ Sho waited behind him. Kageyama pushed a button. A carton of milk dropped. He to
 
 "...Kiyose," he said. He said it carefully, like a word in a test.
 
-"Kageyama-kun," Sho said, with the polite -kun you put on a boy you don't know well yet.
+"Kageyama-kun," Sho said.
 
 Kageyama stood there with the milk. He didn't move out of the way of the machine, and he didn't go.
 
@@ -156,7 +156,7 @@ Hinata and Kageyama were there too, on the far side of the net, still arguing. T
 
 Daichi turned his head. "You two..."
 
-The side door opened. A short, balding man in a gray suit came in with his hands behind his back. Tanaka's whole body went straight. "Vice principal," he breathed. "He's been looking for a reason."
+The side door opened. A short, balding man in a gray suit came in with his hands behind his back. Tanaka's whole body went straight. "Vice principal," he breathed. "He's been looking for a reason to come down on us."
 
 Kageyama served.
 

@@ -32,7 +32,7 @@ At ten to six, Kageyama walked to the net and tossed a ball straight up, high, f
 
 Hinata went after it.
 
-He ran from the three-meter line, three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe, and his hand went up past the tape, and past it, and his whole head came above the net, and at the top his hand came around and slapped the ball down into the floor on the other side with a bang that went around the roof.
+He ran in from the three-meter line, painted across the floor that far back from the net. Three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe, and his hand went up past the tape, and past it, and his whole head came above the net, and at the top his hand came around and slapped the ball down into the floor on the other side with a bang that went around the roof.
 
 Satoshi knew what a good jump looked like. Sho sat on the step with the tissues in his nose and tried to work out where that one had come from, and the numbers wouldn't add up.
 
@@ -62,7 +62,7 @@ Home was six minutes. He ran it in four.
 
 His legs wanted to, so he let them, and he went up the hill past the dry cleaner's and the shrine with the one stone fox and the house with the dog that barked at everybody, and he ran past it with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. He noticed that, and kept going.
 
-At the corner by the vending machine the streetlight had just come on. He stopped under it and looked at his hands again. Normal hands. A bit big. No calluses. If this were Naruto there'd be a fox sealed in his stomach, and if he concentrated hard enough it would start talking to him. He tried it. A cat came out from under a car and looked at him and went back under the car.
+At the corner by the vending machine the streetlight had just come on. He stopped under it and looked at his hands again. Normal hands. A bit big. No calluses.
 
 He walked the rest of the way.
 

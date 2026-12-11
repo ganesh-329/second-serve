@@ -1,26 +1,4 @@
-# 100 yen
-
-Kageyama stood in front of the vending machine with the 100-yen coin in his fingers and didn't put it in.
-
-Sho put in 100 yen of his own and pressed the button for milk. The carton thumped into the tray. He took it out and held it out to Kageyama.
-
-Kageyama looked at it. "...What."
-
-"Milk. You were going to buy milk."
-
-"I have money."
-
-"I know. I just wanted to buy you one."
-
-He kept holding it out. After a bit Kageyama took it, carefully, as if nobody had ever bought him anything before.
-
-"...You're a weird guy," he muttered, looking at the carton instead of at Sho.
-
-Sho didn't have an answer to that, so he didn't give one. They walked back around the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him with his elbows on his knees. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
-
-Then, still without looking at anybody: "Get up. We've got ten minutes."
-
-Hinata got up.
+# Take my spot
 
 At 6:50 Sugawara stood up and clapped his hands.
 
@@ -92,9 +70,9 @@ Daichi looked past them, up the path, at the tall blond boy and the freckled one
 
 "You two are Tsukishima and Yamaguchi," he said. "You're on the forms."
 
-"Yes," said the blond one, and gave him the clipped hello that club kids give their seniors. "Chiwassu."
+"Yes," said the blond one.
 
-"Good. Then here's the match." Daichi turned back to the bowing pair. "Saturday. Three on three. You two and Tanaka, against these two new first years and one more. If you win, you're in. If you lose..." The smile didn't move. "You're in. And Kageyama doesn't play setter while I'm on this team."
+"Good. Then here's the match." Daichi turned back to the bowing pair. "Saturday. Three on three. You two and Tanaka, against these two new first years and one more. If you win, you're in. If you lose..." The smile didn't move. "You're still in. But Kageyama doesn't play setter while I'm on this team."
 
 Kageyama came up out of the bow. His jaw had gone tight. He looked at Daichi, and Daichi looked back, pleasant, and waited.
 
@@ -160,7 +138,7 @@ Sho was grinning and couldn't stop. One eighty-eight and a middle for three year
 
 "I like you," Sho said.
 
-Tsukishima's face did a small thing it hadn't decided to do. "...Please don't."
+Tsukishima blinked. "...Please don't."
 
 "We're on the same side on Saturday."
 

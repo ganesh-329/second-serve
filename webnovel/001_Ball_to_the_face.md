@@ -140,11 +140,11 @@ He picked it up.
 
 It was the most ordinary feeling in the world. A volleyball, 260 grams or so, soft, the leather slightly tacky. His fingers went to the seams by themselves, the way your feet find the stairs in the dark, and the moment they did, he wanted to play so badly that his palms hurt with it.
 
-Satoshi had loved volleyball carefully, from the edge of the room, for nine years. Now a fifteen-year-old body that had never wanted anything wanted this, all at once. Ten minutes ago he'd been thinking about nikuman.
+Ten minutes ago he'd been thinking about nikuman.
 
 He held on to the ball.
 
-The other half of his head had already run the last ten seconds back. A hard topspin serve, tossed a little in front, hit right on top of the ball so it dipped. A serious serve for a first year. The orange kid's elbows had bent as the ball arrived, and it had hit the soft inside of his left forearm, off the edge of the platform, and skidded off at whatever angle it liked. Feet set too late. Arms swinging up at it. Every beginner did it.
+The other half of his head had already run the last ten seconds back. A hard topspin serve, tossed a little in front, hit right on top of the ball so it dipped. A serious serve for a first year. The orange kid's elbows had bent as the ball arrived, and it had hit the soft inside of his left forearm, off the edge of the platform his arms were meant to make, and skidded off at whatever angle it liked. Feet set too late. Arms swinging up at it. Every beginner did it.
 
 "Oh no. Was that our ball?"
 
@@ -172,7 +172,7 @@ Hinata stood in front of him and couldn't keep still. He bounced on his toes, ma
 
 "One eighty-two."
 
-"One eighty-two!" Hinata looked up at him, and then up at the place one eighty-two would be if Sho stood, and his face did something complicated. "You'd be such a good middle. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
+"One eighty-two!" Hinata looked up at him, and then up at the place one eighty-two would be if Sho stood, and his face did something complicated. "You'd be such a good middle blocker. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
 
 "Okay," said Sho.
 

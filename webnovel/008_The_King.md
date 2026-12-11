@@ -64,7 +64,7 @@ Tsukishima was changing into his indoor shoes. He went on doing it. "It's a club
 
 "No." Tsukishima straightened up and looked down at him. "Why do you even care? You've been playing for a week."
 
-Sho thought about how to answer that. The true answers were ones he couldn't give at a shoe locker on a Thursday. He hadn't been playing for a week. In his other life he'd played for twelve years, until the knee, and then spent nine more in a dark room watching other teams' matches on a screen, until the night his heart stopped at his desk at 3:14 in the morning. For nine years every match had belonged to somebody else. This Saturday's was his, and he didn't want to waste it.
+Sho couldn't tell him the real reason at a shoe locker, or anywhere else.
 
 "I promised Hinata," he said. "That I'd try my hardest."
 
@@ -116,7 +116,7 @@ Yamaguchi looked behind himself, as if somebody else might be standing there.
 
 "Tsukishima's blocking. I'm hitting. That leaves you."
 
-"I'm a middle," said Yamaguchi. "Sort of. I've never... I've never set. Not in a match."
+"I'm a middle too," said Yamaguchi. "Sort of. I've never... I've never set. Not in a match."
 
 "You've got soft hands," said Sho. "In warm-ups yesterday, when a ball came off the cart, you caught it with your fingers, up in front of your face, like a setter."
 
@@ -224,7 +224,7 @@ Daichi let it sit. Then he picked up a ball and walked to the sideline. "Warm-up
 
 Then the dark-haired girl in glasses walked past the open doorway with a clipboard, the same one who'd sat at the side on Tuesday, and Tanaka forgot about Daichi completely. His whole body turned to follow her, like a sunflower.
 
-"Who's that?" Sho asked.
+"What's her name?" Sho asked.
 
 "Kiyoko-san," Tanaka breathed. "Shimizu Kiyoko. Our manager. Third year. Don't look directly at her."
 
@@ -252,7 +252,7 @@ Daichi blew the whistle. Tsukishima served first, an easy float, hit with no spi
 
 Tanaka passed it. Kageyama set him high on the left, and Tanaka came in fast and hard. Tsukishima went up to block, and Tanaka hit it straight down the line, past Tsukishima's outside hand, into the floor.
 
-0-1.
+0-1 to Hinata's side.
 
 Tanaka ripped his shirt over his head and swung it in circles. "HOW'S THAT, TSUKISHIMA?"
 
