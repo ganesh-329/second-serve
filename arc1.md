@@ -6660,17 +6660,19 @@ Sho stood in the doorway with his pitch half-finished and nothing to fight again
 
 Over Shimada's shoulder, he could see the bench. Yamaguchi was sitting there, still, staring at Shimada. He'd been staring at Shimada since the first of those serves.
 
-"Can Yamaguchi come too?" Sho said.
+Then Yamaguchi got up. He came across the floor fast, before he could talk himself out of it, and stopped in front of Shimada with his hands in fists at his sides.
 
-Shimada glanced back at the bench. Yamaguchi went red to the ears and looked at the floor very fast.
+"Shimada-san. Can I come too? I want to learn that serve."
+
+His ears were red. He kept his eyes on Shimada's face.
 
 "Sure," said Shimada again. "Bring whoever." And he went out the door, calling something rude to Takinoue.
 
-Sho walked over to the bench. Yamaguchi was still looking at the floor.
+Yamaguchi stood looking at the door, as if he couldn't believe he'd said it.
 
 "Sundays," said Sho. "Behind Shimada Mart. I'll come get you."
 
-Yamaguchi looked up. His face did three different things very quickly.
+Yamaguchi turned around. His face did three different things very quickly.
 
 "...Okay," he said.
 
@@ -6743,7 +6745,7 @@ He fell asleep thinking about Asahi calling for the ball.
 - Sho and Hinata: first to him with a towel after the face hit ("Nice receive. Wrong body part."), then stepped away for Kageyama's talk.
 - Sho and Noya: "We're even." "My block was prettier." "Your feet were LATE!"
 - Sho and Suga: Suga rubs his right fingertips after setting Asahi; Sho walked away to give him the moment.
-- Sho and Shimada: Sho's full pitch was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the lot behind Shimada Mart. Sho asked for Yamaguchi to come too (in canon, Yamaguchi later learns from Shimada; this keeps it his).
+- Sho and Shimada: Sho's full pitch was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the lot behind Shimada Mart. Yamaguchi walks up and asks Shimada himself: "Shimada-san. Can I come too? I want to learn that serve." (Ganesh, Dec 11: his own step, as in canon). Sho: "Sundays. Behind Shimada Mart. I'll come get you."
 - Sho and Asahi: the 2nd meat bun on the gym step. "You're not going to say anything about the game?" "You owe me two meat buns now. That's all I've got." Asahi never thanks Sho for the block. Noya came out and stole half Asahi's bun.
 - Family: lost 2-0 "against a bunch of twenty-six-year-olds". Mio silently put a pudding cup by Sho's plate. Nobody mentioned the bet.
 - Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues. Thinking of Osaka, his hand stays off his knee.
