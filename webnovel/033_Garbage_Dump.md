@@ -10,9 +10,9 @@ Before the first whistle, a tall Nekoma first year with short spiky hair and a v
 
 On the bench, Takeda-sensei leaned over to Sho with the face of a man who'd done his reading.
 
-"Do you know what they call this match up? Karasuno and Nekoma. Crows and cats." He held up a finger. "The Battle at the Garbage Dump."
+"Crows and cats, Kiyose-kun." He held up a finger. "The Battle at the Garbage Dump. At last."
 
-"That's a terrible name, sensei."
+"It's still a terrible name, sensei."
 
 "Isn't it wonderful?"
 
@@ -126,7 +126,7 @@ The first ball came to him on the next rally. A float serve, wobbling, from Yama
 
 Before the toss, Sho looked everywhere. Setter. Middle. Kuroo's hands. Yaku's feet. Then the server hit it, and the ball was his until he passed it, and he kept his eyes on it.
 
-It went to Kageyama's hands like it had been mailed there.
+It went straight to Kageyama's hands.
 
 "NICE RECEIVE!" Nishinoya yelled from behind him.
 
@@ -140,7 +140,7 @@ Yamamoto served again. Sho passed again, clean, and this time Kageyama set him, 
 
 "Sit down," said Ukai.
 
-Karasuno rotated. Sho slid to the back left and breathed. His neck turned, left, right, left. Every look went into his memory, and his memory was filling up nicely.
+Karasuno rotated. Sho slid to the back left and breathed. His neck turned, left, right, left. Every look went into his memory.
 
 On the other side of the net, Kenma was looking at him.
 
@@ -264,7 +264,7 @@ Then 20 to 21. Then 22 to 24.
 
 Set point for Nekoma.
 
-At the net, Hinata said something to Kageyama, leaning in like the ball owed him money. Kageyama said something back.
+At the net, Hinata said something to Kageyama, leaning in close. Kageyama said something back.
 
 Kageyama gave him the next one.
 

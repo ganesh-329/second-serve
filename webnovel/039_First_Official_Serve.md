@@ -1,6 +1,6 @@
 # First Official Serve
 
-He walked away along the rail. Iwaizumi, behind him, gave Sho a short flat look that said *please don't encourage him*, and followed.
+Oikawa walked away along the rail. Iwaizumi, behind him, gave Sho a short flat look that said *please don't encourage him*, and followed.
 
 Ukai pulled them into a circle before the match.
 
@@ -90,7 +90,7 @@ Tokonami's next server walked back to the line, bounced the ball three times, an
 
 "Zone 5 again. Four for four. He only serves straight."
 
-Nishinoya was already standing in zone 5, the back left corner. The pass went up to Kageyama like it had been mailed.
+Nishinoya was already standing in zone 5, the back left corner. The pass went straight up to Kageyama.
 
 "Kiyose," said Ukai, his eyes on the court. "You're in my eyeline."
 
@@ -138,7 +138,7 @@ Sho went to refill the water bottles a second time, though nobody had asked.
 
 Set 2 was Kageyama's.
 
-Sho watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4 the way a man looks at a parking space, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
+Sho watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
 
 By 17-8 he'd put down five of them, every one in the same place.
 
@@ -198,7 +198,7 @@ Kageyama was standing at the net. He turned his head as Sho went by.
 
 The end line looked farther away than it did at Karasuno.
 
-Satoshi knew the court was nine meters by eighteen in every gym on earth. It was the ceiling that did it, three times higher than at school, with the lights hanging in rows up there like a second floor of suns.
+Satoshi knew the court was nine meters by eighteen in every gym on earth. It was the ceiling that did it, three times higher than at school, with the lights hanging in long rows way up there.
 
 Sho took three steps back behind the line. He bounced the ball once. The panels were damp under his fingers.
 

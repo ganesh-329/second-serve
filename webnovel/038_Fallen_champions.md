@@ -114,7 +114,7 @@ From the kitchen, Mio's voice followed him out. "If it rains and you slip and br
 
 Tanaka was already there.
 
-He sat on the concrete step outside the Second Gymnasium with the key around his finger and a face that said he'd been waiting since the Edo period.
+He sat on the concrete step outside the Second Gymnasium with the key around his finger and the face of somebody who'd been waiting an hour.
 
 "4:52," said Tanaka.
 
@@ -166,7 +166,7 @@ A cluster of blue-and-white jerseys stood in front of the schedule board. One of
 
 "Karasuno. First around. That's us?" He laughed. "The Fallen Champions. The Flightless Crows. We got lucky, guys."
 
-Tanaka's head turned so slowly it was like watching a gun turret. Nishinoya's turned with it. They walked over in perfect unison, chins up, and stood very close behind the blue-and-white boys until those boys noticed them and went quiet.
+Tanaka's head turned, very slowly. Nishinoya's turned with it. They walked over in perfect unison, chins up, and stood very close behind the blue-and-white boys until those boys noticed them and went quiet.
 
 "Hello," said Tanaka, with an enormous smile. "We're the flightless crows."
 
@@ -214,17 +214,17 @@ Asahi was still holding Nishinoya's collar. Sho looked at Asahi's hand. It was s
 
 *190 centimeters plus. Pointed at the guy he blocked last year,* Sho logged. *He only points at people he means to stop. That's a commit blocker with a hit list.*
 
-In the changing area, Hinata sat on the bench with his shoes half laced and his knees going like sewing machines.
+In the changing area, Hinata sat on the bench with his shoes half laced and both knees bouncing.
 
 Kageyama stared down at him. "Are you scared?"
 
-"No! I'm shaving!"
+"No! It's a warrior's tremble!"
 
-"...You're what?"
+"...A what?"
 
-"Shaving! Like, with excitement!"
+"A warrior's tremble! Like, from excitement!"
 
-"Shaking," said Tsukishima, from the corner, pulling his laces tight. "The word is shaking. Shaving is a different activity."
+"It's called being scared," said Tsukishima, from the corner, pulling his laces tight. "The warrior part is optional."
 
 Asahi crouched down in front of Hinata, his knees cracking, and told him to think about the scariest thing that had ever happened to him. If he could remember that, Asahi said, nothing today would be as scary.
 
@@ -250,7 +250,7 @@ Kageyama and Hinata scowled up at him in exactly the same way.
 
 Then Oikawa's eyes slid along the line, and stopped on Sho. "Ah. And Tall-kun."
 
-"Kiyose," said Sho, from the floor, stretching his calf. "I said I'd remind you."
+"Kiyose," said Sho, from the floor, stretching his calf. "I said I'd remind you at the prelims."
 
 Oikawa tilted his head. The smile stayed on.
 

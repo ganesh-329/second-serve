@@ -198,7 +198,7 @@ Takinoue came down the alley at twenty past ten, under an umbrella, with a can o
 
 "I have a business," said Shimada.
 
-"You have a net in a parking lot." Takinoue looked at the two of them, wet through. "And kids. Does Keishin know you're doing this?"
+"You have a net in a parking lot." Takinoue looked at the two of them, wet through. "And kids. Does Kei-chan know you're doing this?"
 
 "Keishin knows I've got a lot."
 
@@ -296,7 +296,7 @@ They drank them under the dock roof while the truck unloaded, sitting on the con
 
 "I won't tell him," said Kiyose. "It's yours."
 
-He said it plainly, as if it were a fact about the weather. Yamaguchi turned the bottle around in his hands.
+He said it plainly, as if it were already settled. Yamaguchi turned the bottle around in his hands.
 
 On the way home the rain eased to almost nothing. At the bus stop Kiyose said "See you tomorrow," and went off toward the hill with his big umbrella closed and swinging, and Yamaguchi walked the rest of the way by himself.
 

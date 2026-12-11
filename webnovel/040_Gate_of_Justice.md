@@ -68,7 +68,7 @@ Ennoshita was writing on the back of somebody's tournament program.
 
 "Same as Seijoh," said Sho. "So I'm steady."
 
-"That's not the stat you think it is."
+"That's not the stat you think it is. It means you were just as nervous."
 
 "He has a column for you now," said Narita.
 
@@ -94,7 +94,7 @@ Tsukishima was already at the railing with his headphones around his neck. Sho l
 
 On the Date Tech court, the other team's outside hitter swung, and three green jerseys went up together. The ball dropped at the hitter's feet.
 
-"There," said Sho. "Watch the two outside blockers. They wait for the set, then slide in together and close like a door. And the big one in the middle." He pointed with the bottle. "He waits until the ball leaves the setter's hands and then goes. He's so fast it looks like guessing."
+"There," said Sho. "Watch the two outside blockers. They wait for the set, then slide in together and close like a door. And the big one in the middle." He pointed with the bottle. "He doesn't wait to see the set. He picks his hitter early and goes with him, and he's right so often it hardly looks like guessing."
 
 "You said all that in May."
 

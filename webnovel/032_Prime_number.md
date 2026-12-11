@@ -60,7 +60,7 @@ Ennoshita told it like a story about somebody else.
 
 "We came back," said Narita, from down the row. "Later."
 
-"We came back," Ennoshita agreed. "Because it turned out we still wanted to play. But by then he'd collapsed. He was gone. So we never got to tell him." He tucked the corner of the sheet under the futon. "We ran. Pathetic, right?"
+"We came back," Ennoshita agreed. "Because it turned out we still wanted to play. But by then he'd collapsed, and he'd stopped coaching. So we never got to tell him." He tucked the corner of the sheet under the futon. "We ran. Pathetic, right?"
 
 Nobody laughed.
 
@@ -162,7 +162,7 @@ Sho read it twice. Then he put the phone away and went to the gym.
 
 Nekoma arrived at nine.
 
-They came in wearing red jackets, and the first thing that happened was that a big guy with a buzz cut and a guard dog's face walked straight up to Hinata and loomed.
+They came in wearing red jackets, and the first thing that happened was that a big guy with a mohawk and a guard dog's face walked straight up to Hinata and loomed.
 
 "Oi. What're you looking at?"
 
@@ -180,7 +180,7 @@ Then Kiyoko walked past with a clipboard.
 
 The big Nekoma guy, Yamamoto, went the color of a tomato. He stared at her. Then he turned around and walked very fast out of the gym.
 
-Two Nekoma players behind him exchanged a look and a high five. Sho heard the words "yakisoba bread." Somebody had won a bet, and the prize was a fried-noodle roll.
+Two Nekoma players behind him exchanged a look and a high five. Sho heard the words "yakisoba bread." Somebody had won a bet.
 
 Hinata was staring past them.
 
@@ -212,7 +212,7 @@ The captains shook hands in the middle of the court.
 
 "Sawamura," said Daichi, smiling. "Looking forward to it."
 
-"Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a smile that was very friendly and very, very interested. "Me too."
+"Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a friendly smile that stayed on Sho a little too long. "Me too."
 
 They both kept shaking hands for slightly too long. Sho, watching from the end of the line, thought it looked like two men each checking whether the other's hand had a knife in it.
 
@@ -242,7 +242,7 @@ Sho sat down on the bench, stretched his calves, and kept his eyes off Kuroo.
 
 When he looked up, Kenma was looking at him. Hinata was three meters away, waving, and Kenma was looking at Sho.
 
-It lasted a second. A quiet, flat, careful look from under two-colored hair. It went over Sho the way a scanner goes over a barcode.
+It lasted a second. A quiet, flat, careful look from under two-colored hair. It went over Sho from head to foot and back.
 
 Then Kenma looked down at his game, as if Sho had been mildly interesting for exactly one second and he'd already finished with him.
 
@@ -254,6 +254,6 @@ He took out the notebook and wrote two lines.
 
 > Nekoma. Kuroo, captain. Caught me watching. Didn't mind.
 >
-> Kenma, setter. Watches like I do. That's 2.
+> Kenma, setter. Watches like I do. That's 2, after Ennoshita.
 
 He closed it. On the court, Nekoma had started their warm-up, and their setter was putting the ball exactly where he wanted it, every time.

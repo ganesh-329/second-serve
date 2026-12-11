@@ -86,7 +86,7 @@ Ball served. Check left. Check the net. Ball. It hit his shoulder and went into 
 
 "That's WORSE!"
 
-He got two clean passes in a row. Then he tried the checks again and shanked the next three, his eyes jumping around like a puppy in a room full of tennis balls.
+He got two clean passes in a row. Then he tried the checks again and shanked the next three, his eyes jumping all over the place.
 
 At the water break, he sat on the bench with the notebook.
 
@@ -110,7 +110,7 @@ Ukai pulled him out of the receive line one rep early on the second day.
 
 "Water."
 
-Ukai was looking at the far wall. Sho glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had told him what that meant, back at Seijoh: his left foot turned out when he was nervous about the ball coming to him. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Sho a minute to settle down without saying so in front of everyone.
+Ukai was looking at the far wall. Sho glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had taken it for nerves, back at Seijoh. Sho knew better now. It was the old habit from Osaka, the foot going soft to protect a knee this body had never hurt. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Sho a minute without saying so in front of everyone.
 
 He went and got water.
 

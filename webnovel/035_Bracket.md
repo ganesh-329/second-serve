@@ -6,7 +6,7 @@ Ukai came into the gym on the Monday after Nekoma in sandals, with a cigarette h
 
 "I'm staying. Coach. Officially. Through the prelims and after."
 
-Tanaka screamed. Nishinoya screamed on top of Tanaka. Takeda-sensei clasped his hands together and said "Ukai-kun..." in the voice of a man at his daughter's wedding.
+Tanaka screamed. Nishinoya screamed on top of Tanaka. Takeda-sensei clasped his hands together, said "Ukai-kun..." and had to take his glasses off.
 
 *Satoshi had watched forty-something head coaches sign contracts,* Sho thought. *Press conferences. Club scarves. Flash photography. Not one of them did it in sandals.*
 
@@ -52,7 +52,7 @@ It was the Inter-High bracket. The Inter-High was the big summer tournament for 
 
 "Y-yeah," said Asahi. "Smash."
 
-*Two syllables of hope,* Sho noted, *and about nine of stomachache.*
+*That was not the voice of a man about to smash anything,* Sho noted.
 
 Ukai pointed the marker at the Date Tech box. "Their middle's huge. 190-something. Blocks like..."
 
@@ -152,7 +152,7 @@ Ennoshita put the last ball in the basket. "I had a lot of time on the bench," h
 
 ---
 
-Sho got to the gym at 6:10 the morning after Nekoma to teach Tanaka the foot thing. Tanaka was already at the far net, alone, swinging at nothing, sweating through a shirt that said FIGHTING SPIRIT in English with one of the letters backwards.
+The morning after Nekoma, Sho had got to the gym at 6:10 to teach Tanaka the foot thing. Tanaka was already at the far net, alone, swinging at nothing, sweating through a shirt that said FIGHTING SPIRIT in English with one of the letters backwards.
 
 "You're late," said Tanaka.
 

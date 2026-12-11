@@ -140,7 +140,7 @@ He'd asked, and nothing came. Then it came when he didn't ask, and he'd still be
 
 Nekoma took the next one. At 20 to 22, Ukai brought Asahi back.
 
-Sho jogged off. Asahi slapped his hand going in, harder this time, without a word, which from Asahi was a speech.
+Sho jogged off. Asahi slapped his hand going in, harder this time, without a word.
 
 ---
 
@@ -324,4 +324,4 @@ Then, at the very bottom, he wrote one more word, and underlined it once.
 
 He turned off the lamp.
 
-Through the wall, very faintly, he could hear the clock in Mio's room ticking, and somewhere under it, the sound of a ball he'd already hit 10,000 times in another life, still bouncing.
+Through the wall, very faintly, he could hear the clock in Mio's room ticking, and under it, in his head, a ball bouncing on a gym floor in Osaka.
