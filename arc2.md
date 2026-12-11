@@ -964,7 +964,7 @@ From the kitchen, Mio's voice followed him out. "If it rains and you slip and br
 
 Tanaka was already there.
 
-He sat on the concrete step outside the Second Gymnasium with the key around his finger and a face that said he'd been waiting since the Edo period.
+He sat on the concrete step outside the Second Gymnasium with the key around his finger and the face of somebody who'd been waiting an hour.
 
 "4:52," said Tanaka.
 
@@ -1016,7 +1016,7 @@ A cluster of blue-and-white jerseys stood in front of the schedule board. One of
 
 "Karasuno. First around. That's us?" He laughed. "The Fallen Champions. The Flightless Crows. We got lucky, guys."
 
-Tanaka's head turned so slowly it was like watching a gun turret. Nishinoya's turned with it. They walked over in perfect unison, chins up, and stood very close behind the blue-and-white boys until those boys noticed them and went quiet.
+Tanaka's head turned, very slowly. Nishinoya's turned with it. They walked over in perfect unison, chins up, and stood very close behind the blue-and-white boys until those boys noticed them and went quiet.
 
 "Hello," said Tanaka, with an enormous smile. "We're the flightless crows."
 
@@ -1064,17 +1064,17 @@ Asahi was still holding Nishinoya's collar. Sho looked at Asahi's hand. It was s
 
 *190 centimeters plus. Pointed at the guy he blocked last year,* Sho logged. *He only points at people he means to stop. That's a commit blocker with a hit list.*
 
-In the changing area, Hinata sat on the bench with his shoes half laced and his knees going like sewing machines.
+In the changing area, Hinata sat on the bench with his shoes half laced and both knees bouncing.
 
 Kageyama stared down at him. "Are you scared?"
 
-"No! I'm shaving!"
+"No! It's a warrior's tremble!"
 
-"...You're what?"
+"...A what?"
 
-"Shaving! Like, with excitement!"
+"A warrior's tremble! Like, from excitement!"
 
-"Shaking," said Tsukishima, from the corner, pulling his laces tight. "The word is shaking. Shaving is a different activity."
+"It's called being scared," said Tsukishima, from the corner, pulling his laces tight. "The warrior part is optional."
 
 Asahi crouched down in front of Hinata, his knees cracking, and told him to think about the scariest thing that had ever happened to him. If he could remember that, Asahi said, nothing today would be as scary.
 
@@ -1100,13 +1100,13 @@ Kageyama and Hinata scowled up at him in exactly the same way.
 
 Then Oikawa's eyes slid along the line, and stopped on Sho. "Ah. And Tall-kun."
 
-"Kiyose," said Sho, from the floor, stretching his calf. "I said I'd remind you."
+"Kiyose," said Sho, from the floor, stretching his calf. "I said I'd remind you at the prelims."
 
 Oikawa tilted his head. The smile stayed on.
 
 "Did you," he said. "I'll write it down this time."
 
-He walked away along the rail. Iwaizumi, behind him, gave Sho a short flat look that said *please don't encourage him*, and followed.
+Oikawa walked away along the rail. Iwaizumi, behind him, gave Sho a short flat look that said *please don't encourage him*, and followed.
 
 Ukai pulled them into a circle before the match.
 
@@ -1196,7 +1196,7 @@ Tokonami's next server walked back to the line, bounced the ball three times, an
 
 "Zone 5 again. Four for four. He only serves straight."
 
-Nishinoya was already standing in zone 5, the back left corner. The pass went up to Kageyama like it had been mailed.
+Nishinoya was already standing in zone 5, the back left corner. The pass went straight up to Kageyama.
 
 "Kiyose," said Ukai, his eyes on the court. "You're in my eyeline."
 
@@ -1244,7 +1244,7 @@ Sho went to refill the water bottles a second time, though nobody had asked.
 
 Set 2 was Kageyama's.
 
-Sho watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4 the way a man looks at a parking space, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
+Sho watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
 
 By 17-8 he'd put down five of them, every one in the same place.
 
@@ -1304,7 +1304,7 @@ Kageyama was standing at the net. He turned his head as Sho went by.
 
 The end line looked farther away than it did at Karasuno.
 
-Satoshi knew the court was nine meters by eighteen in every gym on earth. It was the ceiling that did it, three times higher than at school, with the lights hanging in rows up there like a second floor of suns.
+Satoshi knew the court was nine meters by eighteen in every gym on earth. It was the ceiling that did it, three times higher than at school, with the lights hanging in long rows way up there.
 
 Sho took three steps back behind the line. He bounced the ball once. The panels were damp under his fingers.
 
@@ -1396,7 +1396,7 @@ Ennoshita was writing on the back of somebody's tournament program.
 
 "Same as Seijoh," said Sho. "So I'm steady."
 
-"That's not the stat you think it is."
+"That's not the stat you think it is. It means you were just as nervous."
 
 "He has a column for you now," said Narita.
 
@@ -1422,7 +1422,7 @@ Tsukishima was already at the railing with his headphones around his neck. Sho l
 
 On the Date Tech court, the other team's outside hitter swung, and three green jerseys went up together. The ball dropped at the hitter's feet.
 
-"There," said Sho. "Watch the two outside blockers. They wait for the set, then slide in together and close like a door. And the big one in the middle." He pointed with the bottle. "He waits until the ball leaves the setter's hands and then goes. He's so fast it looks like guessing."
+"There," said Sho. "Watch the two outside blockers. They wait for the set, then slide in together and close like a door. And the big one in the middle." He pointed with the bottle. "He doesn't wait to see the set. He picks his hitter early and goes with him, and he's right so often it hardly looks like guessing."
 
 "You said all that in May."
 
