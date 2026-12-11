@@ -66,6 +66,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Onigiri.** A rice ball, pressed by hand around a filling such as salmon or pickled plum and wrapped in seaweed.
 
+**Osu.** A short, loud "yes" or "hello" that club members shout to coaches and seniors.
+
 **Ramen.** Noodles in a hot broth.
 
 **Salonpas.** A brand of pain-relief patches. The smell fills any gym during a tournament.
@@ -117,6 +119,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 **Deuce.** At 24-24 or later, play goes on until one team is two points ahead.
 
 **Dig.** Saving a hard-hit ball before it touches the floor.
+
+**Don't mind.** Shouted to a teammate after a mistake: shake it off, forget it, next one.
 
 **Dump.** The setter tipping the ball over on the second touch instead of setting it.
 
