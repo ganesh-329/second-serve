@@ -1,6 +1,6 @@
 ---
 name: editorial-goal
-description: The persistent goal for the Second Serve editorial pass on chapters 1 to 13, written in the goal-loop 5-part contract. Use when the user asks to start, resume, check or restate the editorial goal. The paste-ready contract lives in planning/editorial/GOAL.md.
+description: The persistent goal for the Second Serve editorial pass on chapter 1 to 14, written in the goal-loop 5-part contract. Use when the user asks to start, resume, check or restate the editorial goal. The paste-ready contract lives in planning/editorial/GOAL.md.
 user_invocable: true
 ---
 

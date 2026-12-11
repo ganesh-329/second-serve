@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter tools for arc1.md (ch 1 to 18), arc2.md (19 to 32) and arc3.md (33 to 46).
-Unnumbered interludes sit between chapters; a chapter ends where the next chapter or interlude starts.
+"""Chapter tools for arc1.md (ch 1 to 19), arc2.md (20 to 36) and arc3.md (37 to 52).
 
   chapter.py stats [FIRST LAST]       prose words per chapter (default 1 to 13) and the total
   chapter.py extract N OUTDIR         writes OUTDIR/chNN_prose.md and OUTDIR/chNN_cont.md (LF)
@@ -20,14 +19,14 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-ARCS = ((1, 18, "arc1.md"), (19, 32, "arc2.md"), (33, 46, "arc3.md"))
+ARCS = ((1, 19, "arc1.md"), (20, 36, "arc2.md"), (37, 52, "arc3.md"))
 
 
 def arc_for(n):
     for first, last, name in ARCS:
         if first <= n <= last:
             return ROOT / name
-    raise SystemExit(f"chapter {n}: no arc file covers it (1 to 46)")
+    raise SystemExit(f"chapter {n}: no arc file covers it (1 to 52)")
 
 
 def read_arc(n):
@@ -46,7 +45,7 @@ def bounds(text, n):
     start = text.index(f"## Chapter {n}:")
     nxt = text.find(f"## Chapter {n + 1}:")
     end = len(text) if nxt == -1 else nxt
-    # An unnumbered interlude between chapters ends the chapter before it.
+    # An unnumbered interlude between chapters (none since Dec 11) would end the chapter before it.
     inter = text.find("## Interlude:", start)
     if inter != -1 and inter < end:
         end = inter

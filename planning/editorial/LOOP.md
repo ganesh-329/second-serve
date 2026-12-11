@@ -7,7 +7,7 @@ Skills used: `editorial-loop` (this procedure), `editorial-review` (the checker'
 ## Phase 1: assessment (one iteration, report-only)
 
 1. Read `loop-constraints.md` and `STATE.md`. If `paused: yes`, stop.
-2. Read `EDITORIAL_REVISION_PROMPT.md`, then every chapter 1 to 13 with its Continuity block, in order. Run `chapter.py stats`.
+2. Read `EDITORIAL_REVISION_PROMPT.md`, then every chapter 1 to 14 with its Continuity block, in order. Run `chapter.py stats`.
 3. Write `PHASE1_ASSESSMENT.md` with the 3 parts the user asked for: A overall diagnosis (honest, no generic praise, with quoted examples of each artificial pattern and where momentum is lost), B chapter-by-chapter (central purpose; what works; what feels prolonged or artificial; what to preserve; light edit, moderate condensation or structural change; whether a split would genuinely help), C proposed chapter map (what stays, what splits and where, why).
 4. Run the checker (a report-only agent with the `editorial-review` rubric) on the assessment itself: are the claims quoted, and does every proposed split have a real narrative reason?
 5. Update `STATE.md`, commit, push, tell the user, and STOP. Phase 2 does not begin until the user's own message approves the chapter map.
