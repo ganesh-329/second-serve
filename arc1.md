@@ -6450,6 +6450,8 @@ Then, a moment later, sounding personally offended: "Sensei. Why didn't anybody 
 
 "I did," said Takeda-sensei. "Several times."
 
+After 7-8 the Neighborhood side pulled away. Asahi called for the high balls now, and Sugawara set him.
+
 Asahi hit a line shot past Sho's outside hand that Sho didn't even get a fingertip on. They traded points. Daichi hit one off Takinoue's block to make it 19-24.
 
 On the last point of the set, Hinata went up to block Asahi alone.
@@ -6460,7 +6462,7 @@ He jumped higher than Sho's block, higher than he had any right to. Asahi hit it
 
 "Good jump," Asahi said to Hinata, through the net, quietly, as they changed sides.
 
-Hinata's face lit up so bright it was hard to look at.
+Hinata grinned the whole time they were changing sides.
 
 Ukai, on the bench, said, "He's built like a middle schooler, and he's blocking a grown man," and shook his head. "Why is that kid a middle blocker?"
 
@@ -6616,7 +6618,7 @@ Sho saw it. He turned around and went to fetch a stray ball from under the bleac
 
 Nishinoya came and stood in front of him while he was coiling the net.
 
-He was standing with his arms crossed and his feet apart, like a man who'd personally dragged an ace back from the wilderness.
+He was standing with his arms crossed and his feet apart, as if he'd brought Asahi back all by himself.
 
 "You blocked him," Nishinoya said. "I picked it up. We're even."
 
@@ -6634,9 +6636,9 @@ He slapped Sho on the arm and went off to bother Asahi again.
 
 Shimada was changing his shoes by the door.
 
-Sho had prepared for this. He'd prepared for it since Shimada's second ace. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
+Sho had prepared for this. He'd prepared for it since Shimada's second serve that nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
 
-He bowed. "Shimada-san. I have a proposal. I'm talented, I'm very cheap to feed, I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
+He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
 
 "Sure," said Shimada.
 
@@ -6726,9 +6728,9 @@ On the next page:
 
 He set the alarm for 4:15. He lay in the dark and listened to the house, his father's TV low through the floor, Mio's door, the water heater ticking.
 
-His left knee didn't hurt. It hadn't hurt all night.
+He thought about the gym in Osaka, and the setter, and his own hand down at his side. His hand stayed on the blanket this time, nowhere near his knee.
 
-He fell asleep before he could think about why that mattered.
+He fell asleep thinking about Asahi calling for the ball.
 
 **Continuity (ch 15)**
 
@@ -6744,7 +6746,7 @@ He fell asleep before he could think about why that mattered.
 - Sho and Shimada: Sho's full pitch was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the lot behind Shimada Mart. Sho asked for Yamaguchi to come too (in canon, Yamaguchi later learns from Shimada; this keeps it his).
 - Sho and Asahi: the 2nd meat bun on the gym step. "You're not going to say anything about the game?" "You owe me two meat buns now. That's all I've got." Asahi never thanks Sho for the block. Noya came out and stole half Asahi's bun.
 - Family: lost 2-0 "against a bunch of twenty-six-year-olds". Mio silently put a pudding cup by Sho's plate. Nobody mentioned the bet.
-- Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues. His left knee didn't hurt all night.
+- Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues. Thinking of Osaka, his hand stays off his knee.
 - No status card.
 - Editorial pass (Dec 4, 2026): the second triple block now matches ch 14's climax: Tanaka already on the line, Tsukishima beside him, Sho closing the gap on Tsukishima's left (so "with Sho front row at opposite" above is stale: Sho is on the left wing, Nov 13; the seam between Sho's right hand and Tsukishima's left is unchanged). Asahi's call comes "from across the net", from a voice Sho "had only ever heard low and soft and much too careful" (they spoke at the net post in ch 14, so the old stairwell line is gone). After the spike Asahi "hadn't moved from where he'd landed" (the third "staring at his own hand" dropped). Breakthrough score 7-8. Set 2 scores are all Karasuno first (18-20, 18-21, 18-22, 18-24, 18-25). Numbers follow the Dec 4 rule in the prose and in the quotes above; the notebook keeps its digits.
 - In the "Next" bullet below, "first status card rank-up" is stale: status cards are retired (Nov 22).
