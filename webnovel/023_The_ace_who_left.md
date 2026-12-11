@@ -20,7 +20,7 @@ Daichi climbed up on his chair on the other side of the net with the cart beside
 
 "There's an INVISIBLE chair! Sit on it!"
 
-Sho pushed his hips back, the way he'd have told any fifteen-year-old to do it, and his weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
+Sho pushed his hips back. It was the first thing he'd have told any fifteen-year-old, and he'd needed a second year to tell him. His weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
 
 "Like that?"
 

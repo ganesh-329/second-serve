@@ -22,7 +22,7 @@ Tanaka leaned over the notebook. "*Shu* means you get down low," he said. "Fast.
 
 Sho wrote that down too.
 
-They started. Daichi stood on his chair and hit, and Hinata and Sho and Tsukishima took turns. Tsukishima had come to the line without being told, which Sho hadn't expected, the day after the Great King had pointed at him in front of a balcony full of girls. He received with his face perfectly blank, one ball in three going up, and kept his mouth shut about all of it, and when Nishinoya shouted "GOOD!" at one of them, his ears went pink.
+They started. Daichi stood on his chair and hit, and Hinata and Sho and Tsukishima took turns. Tsukishima had come to the line without being told, which Sho hadn't expected, the day after the Great King had pointed at him in front of a balcony full of girls. He received with his face perfectly blank, one ball in three going up, and kept his mouth shut about all of it, and when Nishinoya shouted "GOOD!" at one of them, he looked at the far wall until Nishinoya stopped.
 
 Hinata wanted every ball. "Again! Daichi-san, again!" After the sixth shank in a row he stood in the middle of the court with his fists clenched.
 
@@ -68,7 +68,7 @@ Sho opened his mouth to explain why that was wrong, and closed it again.
 
 He'd just watched Nishinoya take thirty balls in a row off Daichi's hand. Nishinoya's feet moved before Daichi's hand touched the ball, every time. Before the hit. He was right almost every time, and when he was wrong he changed it in the middle of a step, a little shuffle, and was right by the time the ball got there.
 
-He was reading. He was reading faster than words.
+He was reading the hitter, and he did it faster than Sho could have put it into words.
 
 And Sho thought about the three on three. About the eye. It had never once come while he stood there waiting for it. It had come in exactly the place Nishinoya lived all the time.
 
@@ -154,7 +154,7 @@ Sugawara looked at his legs. "Three," he said. "Your knees are shaking from here
 
 He set three to the left side, high and outside, the set an ace gets.
 
-On the third one, his hands held the ball.
+On the third one, Sugawara's hands held the ball.
 
 It was tiny. A fraction of a beat at the top, the ball staying in his fingers a hair too long before it left them. The set still came out fine. Sho hit it, a short tired swing off a short tired jump, into the floor, and landed on both feet.
 
@@ -208,7 +208,7 @@ The door shut behind him.
 
 Sho stood by the door with the net cable in his hands.
 
-There had been a match at twenty, in Osaka, on a Saturday in a gym that smelled of floor wax, two months before the knee went. At 22-22, before the serve, the setter had looked across at him, the way he did when he was deciding who got the high ball, the way he'd shouted *Matsumoto!* a hundred times that season. And Satoshi had been looking at the floor, with his hand down at his side.
+There had been a match at twenty, in Osaka, on a Saturday in a gym that smelled of floor wax, two months before the knee went. At 22-22, before the serve, the setter had looked across at him, the way he did when he was deciding who got the high ball, the way he'd shouted *Matsumoto!*, Satoshi's family name, a hundred times that season. And Satoshi had been looking at the floor, with his hand down at his side.
 
 The setter had given it to somebody else. After that, the setter had stopped looking his way.
 
@@ -260,7 +260,7 @@ Kageyama's head turned. "Ha?"
 
 Kageyama looked at him for three steps. Then he looked at the road.
 
-"Boke," he said, with not much in it.
+"Boke," he said quietly.
 
 Sho walked on Kageyama's other side, with his legs aching all the way up the backs now as well as the fronts. Kageyama had come all this way for a man who wasn't there when he arrived. Nishinoya was coming in every day for a man who wasn't there either. Sho's ring finger throbbed inside its tape where his hand was on the strap of his bag.
 

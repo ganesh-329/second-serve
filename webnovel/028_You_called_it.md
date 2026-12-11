@@ -104,7 +104,7 @@ Nishinoya said something back. Even shorter.
 
 Then he slapped Asahi on the back, hard.
 
-Asahi turned around to face the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, and past it, at Sho in the back, and kept looking.
+Asahi turned around to face the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, at the block he'd have to beat, and kept looking.
 
 ---
 
@@ -136,7 +136,7 @@ The rotation brought Hinata to the end line, and Sho to the front row on the lef
 
 Sho's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. Two, he thought. Three, if one of them was small.
 
-Tanaka looked along the net at him, past Tsukishima. He put up his hands, both of them, flat, the way you show somebody what you're going to do with them, and turned back.
+Tanaka looked along the net at him, past Tsukishima. He put up both hands, flat, the way you'd hold them in a block, and nodded once. *Block him harder.* Then he turned back.
 
 Hinata served.
 

@@ -98,6 +98,8 @@ Then, a moment later, sounding personally offended: "Sensei. Why didn't anybody 
 
 "I did," said Takeda-sensei. "Several times."
 
+After 7-8 the Neighborhood side pulled away. Asahi called for the high balls now, and Sugawara set him.
+
 Asahi hit a line shot past Sho's outside hand that Sho didn't even get a fingertip on. They traded points. Daichi hit one off Takinoue's block to make it 19-24.
 
 On the last point of the set, Hinata went up to block Asahi alone.
@@ -108,7 +110,7 @@ He jumped higher than Sho's block, higher than he had any right to. Asahi hit it
 
 "Good jump," Asahi said to Hinata, through the net, quietly, as they changed sides.
 
-Hinata's face lit up so bright it was hard to look at.
+Hinata grinned the whole time they were changing sides.
 
 Ukai, on the bench, said, "He's built like a middle schooler, and he's blocking a grown man," and shook his head. "Why is that kid a middle blocker?"
 

@@ -44,7 +44,7 @@ Ukai looked at the two marks on the tape, a hand apart.
 
 Hinata jumped five times. The fifth was about as high as the first. He came down bouncing.
 
-Sho looked at the two marks with his name next to them, one above the other. On Tuesday night he'd written *Ask somebody who knows legs* at the bottom of a page, because there hadn't been anybody.
+Sho looked at the two marks with his name next to them, one above the other. On Tuesday night, after Seijoh, he'd written *Ask somebody who knows legs* at the bottom of a notebook page, because there hadn't been anybody.
 
 He went after Ukai.
 

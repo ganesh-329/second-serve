@@ -94,7 +94,7 @@ Sho saw it. He turned around and went to fetch a stray ball from under the bleac
 
 Nishinoya came and stood in front of him while he was coiling the net.
 
-He was standing with his arms crossed and his feet apart, like a man who'd personally dragged an ace back from the wilderness.
+He was standing with his arms crossed and his feet apart, as if he'd brought Asahi back all by himself.
 
 "You blocked him," Nishinoya said. "I picked it up. We're even."
 
@@ -112,9 +112,9 @@ He slapped Sho on the arm and went off to bother Asahi again.
 
 Shimada was changing his shoes by the door.
 
-Sho had prepared for this. He'd prepared for it since Shimada's second ace. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
+Sho had prepared for this. He'd prepared for it since Shimada's second serve that nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
 
-He bowed. "Shimada-san. I have a proposal. I'm talented, I'm very cheap to feed, I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
+He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
 
 "Sure," said Shimada.
 
@@ -204,6 +204,6 @@ On the next page:
 
 He set the alarm for 4:15. He lay in the dark and listened to the house, his father's TV low through the floor, Mio's door, the water heater ticking.
 
-His left knee didn't hurt. It hadn't hurt all night.
+He thought about the gym in Osaka, and the setter, and his own hand down at his side. His hand stayed on the blanket this time, nowhere near his knee.
 
-He fell asleep before he could think about why that mattered.
+He fell asleep thinking about Asahi calling for the ball.
