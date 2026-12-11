@@ -4104,7 +4104,7 @@ So he couldn't hit over them. Seijoh's blockers were taller than him with his le
 
 At 9-8, Kageyama set him on the left, and Kindaichi and the blocker beside him went up together. Sho went up into the best jump he had, which wasn't much. The tape was somewhere around his eyes. In front of him were four hands, and the outside hand of the end blocker was a little apart from the rest, turned in.
 
-*Tool it,* said the older half of his head. Use the blocker's own hand. He hit the ball at that hand, hard and flat, at the fingertips, and it went off them sideways and out toward the scorer's table.
+*Tool it,* said the older half of his head. *Hit it off the blocker's hands on purpose, so it flies out and the point is yours.* He hit the ball at that hand, hard and flat, at the fingertips, and it went off them sideways and out toward the scorer's table.
 
 10-8.
 
