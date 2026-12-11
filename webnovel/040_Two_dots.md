@@ -1,4 +1,4 @@
-# Gate of Justice
+# Two dots
 
 The ball went up and stopped at the top, exactly where Yamaguchi's always stopped.
 
@@ -168,8 +168,6 @@ He crossed out *read*.
 
 Then he went to Karasuno's box, the one that was empty except for one small dot, and he put a second dot next to the first. Exactly the same size.
 
-*Round two,* thought Sho. *Enies Lobby, and the big guy is the Gate of Justice. Fine. The Straw Hats got through it. They had a cyborg and a sniper.*
-
-*We have a decoy, a guy with a meat bun debt, and a senpai who brings three bags.*
+*Round two,* thought Sho. *The big guy is a wall. We have a decoy, a guy with a meat bun debt, and a senpai who brings three bags.*
 
 He put the notebook away and went down the stairs.

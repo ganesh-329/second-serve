@@ -208,7 +208,7 @@ Whistle.
 
 *Eight.*
 
-*Heart rate, estimated: 160-something. Resting is 58. I'm standing still and my heart is in Gear Second.*
+*Heart rate, estimated: 160-something. Resting is 58. And I'm standing still.*
 
 *Seven.* Wipe. *Ennoshita's on ten.* Wipe. *Eleven. Fine.*
 
