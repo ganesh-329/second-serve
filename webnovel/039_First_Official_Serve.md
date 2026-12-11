@@ -208,7 +208,7 @@ Whistle.
 
 *Eight.*
 
-*Heart rate, estimated: 160-something. Resting is 58. And I'm standing still.*
+*First serve in a real match. Just get it in, like Coach said.*
 
 *Seven.* Wipe. *Ennoshita's on ten.* Wipe. *Eleven. Fine.*
 
