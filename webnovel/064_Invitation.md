@@ -6,7 +6,7 @@ Takeda-sensei's message was long enough that Sho had to scroll it with his thumb
 
 *Nekomata-sensei, Nekoma's coach, called me this evening. He followed our results at the prefectural preliminaries. He said (I wrote it down): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now."*
 
-*Nekoma practices every summer with a group of strong schools from the Tokyo area, called the Fukurodani Academy Group: Fukurodani Academy, Ubugawa High School, Shinzen High School, and Nekoma. Nekomata-sensei asked them, and they have agreed to let us join them this summer!!*
+*Nekoma practices every summer with a group of strong schools from the Tokyo area. Nekomata-sensei asked them, and they have agreed to let us join them this summer!!*
 
 *In all, a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day! First a weekend of practice matches at Fukurodani Academy, after end-of-term exams. Then, a couple of weeks later, a full week's training camp at Shinzen High School, in Saitama, when the summer holidays start. Fukurodani's ace is one of the best in the country, Nekomata-sensei says.*
 
@@ -80,7 +80,7 @@ Tanaka stood in the doorway with the ball under his arm, looking out over the bi
 
 Tanaka turned around. "You're bad at something?"
 
-"Classical Japanese. I can't read it. The grammar goes backward." Satoshi had sat all of this once, long ago, and forgotten every word of it the day the last exam finished. The math had come back with everything else. The English had come back better than before, after nine years of reading scouting reports in it. Nobody in a V.League video room had ever needed the Tale of Genji, the thousand-year-old novel every Japanese student has to read bits of. "I got 41 on the last test."
+"Classical Japanese. I can't read it. The grammar goes backward." Satoshi had sat all of this once, long ago, and forgotten every word of it the day the last exam finished. The math had come back with everything else. The English had come back better than before, after nine years of reading scouting reports in it. Nobody in a V.League video room had ever needed to read a thousand-year-old novel. "I got 41 on the last test."
 
 Tanaka stared at him. Then a grin came up across his face, slowly, all teeth.
 

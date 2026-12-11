@@ -28,13 +28,13 @@ It was nearly five hours to Tokyo.
 
 Most of the bus slept for the first two. Tanaka slept with his mouth open and his head on Noya's shoulder, and Noya slept with his head on the window. Asahi slept sitting perfectly upright, like a monk. Tsukishima had his headphones on and his eyes shut, and Sho couldn't tell if he was asleep. Yamaguchi slept against Sho's arm, which Sho let him do.
 
-Sho looked out of the window. The motorway went south through Fukushima, and the hills on both sides gave way to rice paddies, forests and small towns with big shrines. Somewhere around Koriyama he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went. He'd sat by the window then, too. He'd watched the same hills go by, and thought about the match, and about his left knee, which had been sore for weeks by then, a little, nothing, nothing he was going to tell anybody about.
+Sho looked out of the window. Somewhere south of Fukushima he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went. He'd sat by the window then, too. He'd watched the same hills go by, and thought about the match, and about his left knee, which had been sore for weeks by then, a little, nothing, nothing he was going to tell anybody about.
 
 He looked down at his left knee now, Sho's knee, under his track pants. It was fine. It had always been fine.
 
 He took out the notebook and opened it on his knee, and turned to the two pages on Nekoma, and then to a blank one, and wrote at the top: *Fukurodani Academy Group. Day 1.* Then he sat with the pen and didn't write anything else, because he didn't know anything else yet.
 
-Past Utsunomiya the land flattened out. The buildings came closer together and got taller and grayer. Around ten the whole bus woke up at once. Tanaka sat up, wiped his mouth, looked out and said, "Is that Tokyo?"
+Around ten the whole bus woke up at once. Tanaka sat up, wiped his mouth, looked out and said, "Is that Tokyo?"
 
 "That's Saitama," said Ennoshita.
 
@@ -70,7 +70,7 @@ They changed, came back out and warmed up on the side of court 2 while Nekoma fi
 
 Their setter was a second year, or looked like it, with dark hair and a calm, almost sleepy face. He set every ball the same way, with quiet hands and a small pause at the top, and his face didn't change whether it was a good set or a bad one.
 
-He had *5* on his back, black on white, a little faded from washing. Half the teams in Japan had a 5 on somebody. Satoshi had worn 5, at university, for two years, navy on white, with his name stitched on the sleeve of the team jacket.
+He had *5* on his back, black on white, a little faded from washing. Satoshi had worn 5, at university, for two years, navy on white, with his name stitched on the sleeve of the team jacket.
 
 His hand had gone to his left knee. He found it there, resting on the kneecap, and took it away.
 
@@ -136,7 +136,7 @@ The second game was Fukurodani, at 12:50, on the near court.
 
 Ukai started Sho.
 
-He said it in the huddle without making anything of it, reading the lineup off his clipboard, and only paused when he got to the end. "Asahi, you're out this one. Kiyose, you're in. Same spot."
+He said it in the huddle without making anything of it, reading the lineup off his clipboard, and only paused when he got to the end. "Asahi, you're out this one. Sit by me and watch their 4, every swing. He's the best ace you'll see this summer, and I want you looking at him before you have to hit against him. Kiyose, you're in. Same spot."
 
 "Yes, Coach," said Asahi. Then, to Sho: "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line." He stopped, and added, "When he's happy."
 

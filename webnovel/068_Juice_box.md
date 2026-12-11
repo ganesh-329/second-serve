@@ -74,7 +74,7 @@ Sho saw it from the far end of the gym, because he'd been waiting for it. Hinata
 
 Kageyama took the next ball out of the cart without a word, and tossed it, the old way, fast. Hinata looked at it go past him. Then he ran for the next one, eyes shut, and it landed.
 
-Yachi flinched at the crack. To her it had been two of the most beautiful things she'd ever seen and a third that went over the antenna, and she didn't know the difference yet.
+Yachi flinched at the crack. Then she clapped, the same as she'd clapped for the first two.
 
 Sho's turn came around. He went to the front of the line.
 
@@ -108,7 +108,7 @@ Sho held the ball he'd been about to put in the basket.
 
 He carried the basket off toward the cart.
 
-Oikawa had said it at the sink, after Seijoh. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, with Oikawa's serve coming at him and his whole head gone quiet.
+Oikawa had said it after Seijoh, in the hallway by the vending machines, while Sho held a cold can of melon soda against his eye. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, with Oikawa's serve coming at him and his whole head gone quiet.
 
 Today the eye hadn't fired. It had been an ordinary drill with ordinary floats, and he'd gone still every time, clearly enough for Ennoshita to see it from the side of the court.
 

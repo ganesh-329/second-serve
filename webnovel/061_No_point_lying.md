@@ -8,6 +8,14 @@ Ukai's mouth opened, and nothing came out.
 
 "You told *Oikawa*," he said. "His own serve. The night before he plays Ushijima." He swore, once, under his breath, and put his hand over his eyes and held it there. "Unbelievable."
 
+He kept the hand where it was.
+
+"Spring High qualifiers are in August," he said, from behind it. "If we get far enough, we see Seijoh again. We see *him*. With a serve that hasn't got a tell anymore, because a first year off our own bench walked up to him at a sink and handed it over for a can of soda."
+
+"It was melon soda," said Sho. It came out before he could stop it.
+
+"*Melon.*" Ukai said it the way other people swore.
+
 "I'm sorry."
 
 "Stop saying sorry." Ukai took the hand away. He looked tired, more than angry. "Next time, me first. Before your notebook. Before anybody. Got it?"

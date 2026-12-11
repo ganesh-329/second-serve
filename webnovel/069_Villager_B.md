@@ -8,11 +8,15 @@ On Friday, at lunch, Hinata came running down the first-year corridor shouting "
 
 Yachi went out into the corridor, pale, and the two of them stood by the window outside 1-5 for most of lunch: Hinata talking with both hands, Yachi listening with her hands clutched to her chest. Sho was at his desk at the back by the window, with his Classical book open and his bread, and Hinata's voice came through the open door the way it came through most walls. Mostly Sho heard the shape of it, rising and falling, very fast.
 
-Once a single word came through clearly, because Hinata shouted it.
+Once Hinata shouted, and a whole line came through clearly.
 
-"*VILLAGER!*"
+"*I was a VILLAGER too! At my junior high it was just me for ages!*"
 
-Sho knew it from games and school plays, where the extras at the back had letters for names, Villager A, Villager B, and one line each.
+Yachi said something too quiet to hear.
+
+"*So you GO anyway!*"
+
+*Villager B,* thought Sho. The extra at the back of the school play, with no name and one line. He'd been one himself for nine years, in a dark room, watching other people's matches.
 
 Sho closed his Classical book, picked up his bread, and went to the library.
 

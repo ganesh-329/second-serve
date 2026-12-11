@@ -206,7 +206,7 @@ Dad put his chopsticks down and picked up the form and held it at arm's length a
 
 "Mm."
 
-Mom looked at the line for the bus, and then at the line for the meals. She took the form from Dad and got up and went to the drawer by the phone for the family seal, the little stamp with their name carved in it that went on anything official.
+Mom looked at the line for the bus, and then at the line for the meals. She took the form from Dad and got up and went to the drawer by the phone for the family seal, to stamp it.
 
 "I can pay some of it," said Sho. "I've got my New Year's money."
 
@@ -234,7 +234,7 @@ Mio had the supermarket flyer beside her bowl. She'd been looking at it on and o
 
 Mio nodded and went back to her fish.
 
-After the dishes, when Mom and Dad had gone through to the TV, Sho brought his notebook to the kitchen table and sat across from Mio, who was doing her kanji homework, rows of Japanese characters copied out in little squares, with her tongue between her teeth.
+After the dishes, when Mom and Dad had gone through to the TV, Sho brought his notebook to the kitchen table and sat across from Mio, who was doing her kanji homework with her tongue between her teeth.
 
 He opened it at the new page and turned back, past the Inter-High bracket, to May.
 

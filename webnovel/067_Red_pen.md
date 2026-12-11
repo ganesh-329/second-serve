@@ -56,7 +56,7 @@ Suga did the next one. He read the paragraph through once, quickly, with his pen
 
 "*Although*," said Sho, pointing. "It does the same job as *however*."
 
-Suga wrote it in the margin. *Although = however.* He did six more and got five right.
+Suga wrote it in the margin. *Although = however.* He did six more and got three right, then four of the next six.
 
 "I watch a lot of movies," said Sho, before Suga could ask.
 
@@ -94,7 +94,7 @@ Sho looked at it.
 
 "It's three lower than last time," said Suga. "This one's harder than the last test. But." He tapped the number with the back of the pen. "The line's 30. That's eight away."
 
-Eight points out of 100 stood between him and a make-up test on a Saturday morning in Miyagi, while a bus went south to Tokyo without him.
+Eight more marks wrong, and he'd be sitting a make-up test in Miyagi on the Saturday morning the bus left for Tokyo.
 
 He thought about the Nekoma page in his notebook. *What does he see now?* He thought about a gym he'd never been in, and Kenma in it, blank-faced, holding the ball one beat too long for somebody who wasn't going to be there to look. And Fukurodani's ace, one of the best in the country, hitting at somebody else.
 
