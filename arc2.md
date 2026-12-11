@@ -3953,7 +3953,7 @@ Sho was talking to the man with the hair band. He was holding the notebook out. 
 
 Dad watched. "That's the coach," he said.
 
-The man with the hair band looked at the notebook. Then he stood up and started pointing at people, and the gray-haired one put his hand behind his back and did something with his fingers, and the orange-haired one stuck his face right up close to the angry setter's face, and then the man gave the notebook back to Sho. They both held it for a bit. Then Sho walked back to the bench and sat down.
+The man with the hair band read the page. Then he gave the notebook back, and they both held it for a bit, and Sho walked back to the bench and sat down.
 
 Mio didn't know what had happened. She watched Sho's face. It was too far to see properly, but he sat up straight, with his hands on his knees, the way he sat at Grandma's at New Year's when he wanted to be allowed to leave.
 
@@ -3989,7 +3989,7 @@ Mio got down off her seat and sat. "Dad. The face one waved at Sho."
 
 "Mm." Dad had stopped reading. The square of newspaper was just sitting on his knee.
 
-After that it got bad. Mio didn't understand why. The other team started serving harder, or meaner, she couldn't tell which, and Sho's team kept getting the ball up wrong, and the orange-haired one ran around and didn't get the ball anymore. The girls cheered again. 10-9. 12-12. Mio stayed sitting down.
+After that it got bad. Mio didn't understand why. The other team started serving harder, or meaner, she couldn't tell which, and Sho's team kept getting the ball up wrong, and the orange-haired one ran around and didn't get the ball anymore. The girls started cheering again. Mio stayed sitting down.
 
 At 17-17 the boy with the face walked to the back to serve. The girls held up their fans and the drums went quiet, and he served three times and won three times. 17-20.
 
@@ -4375,7 +4375,7 @@ Sho put the cold pack back over his eyes. Through the wall something happened, a
 
 "I won't quit," he said.
 
-Mio looked at him. She'd said *on purpose*. He answered the question next to the question, the way he had about the 4 a.m. alarm, and about the umeboshi, when Mom asked. She waited for the real answer, and Sho lay there under the cold pack with his head turned toward the wall.
+Mio looked at him. She'd said *on purpose*. He answered the question next to the question, the way he did when Mom asked why his alarm went off at four in the morning. She waited for the real answer, and Sho lay there under the cold pack with his head turned toward the wall.
 
 ---
 
@@ -4422,8 +4422,6 @@ The scoreboard said 4-7. The other team had 7.
 Mio sat down with her knees together and her hands holding the edge of the seat on either side, and looked down.
 
 Sho was at the end of the bench. He had the cold pack across his eyes, held there with one hand, and his elbows on his knees. Every time the ball got hit, his head moved toward the sound. Every whistle, he turned.
-
-Sho was at the end of the bench. He had the cold pack across his eyes, held there with 1 hand. Every time the ball got hit, his head moved toward the sound. Every whistle, he turned.
 
 The boy with the face was serving. The girls on the other side were screaming. He served, and somebody on Sho's team got it, and it went over, and came back.
 
