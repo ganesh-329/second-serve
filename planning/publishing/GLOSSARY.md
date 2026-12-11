@@ -32,6 +32,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Ittekimasu / Itterasshai.** "I'm off" and "Go, and come back safe." Said by the one leaving home and the one staying.
 
+**Kanji.** The Chinese characters used in written Japanese. Schoolchildren copy them out in rows of little squares to learn them.
+
 **Karaage.** Japanese fried chicken.
 
 **Kata.** A set routine of moves practiced in martial arts.
