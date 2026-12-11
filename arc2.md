@@ -292,7 +292,7 @@ Yamaguchi saw him, and went red to the ears.
 
 "IT'S SHIMADA-SAN!"
 
-"I know. I'm the one who introduced you."
+"I know. I walk you there every week."
 
 "...Oh." Yamaguchi deflated. "Right. Sorry."
 
@@ -835,7 +835,7 @@ He tapped the pen in the middle of the box, once, and left a small dot.
 - Ennoshita feeds: "Shoulders." "Your shoulders are early." Narita reports, Kinoshita counts sins ("Somebody has to."). "That one was personal." "That one was a free ball. You'll get four of those against Date Tech." Eleven shanks. "Narita, you're my favorite." "I didn't do anything." "That's why." Ennoshita: "I watched you take my spot. You were stiff the whole first set." "I was. I wiped my hands on my shorts fourteen times." "Thirteen." "I had a lot of time on the bench. Eat more." Narita: "You sound like my mom." "Your mom's right too."
 - Tanaka's foot thing: "Your left foot is the liar... Foot says cross. Hand says line." Tanaka: "Foot lies. Hand tells the truth." ninth try down the line; "Did that count?" "IT COUNTS!" Tanaka at the gym before Sho every day ("I LIVE here now."). Tanaka blocked Sho four times ("You hit like a pancake." "A pancake doesn't have hands." "EXACTLY."). "Don't think I'm thanking you." "Thanks." "NOTHING." Tanaka's shirt: FIGHTING SPIRIT with a backwards letter.
 - Asahi: cheese meat bun ("20 yen more. I want you to understand what you mean to me."). Asahi started to ask about being blocked; Sho told an invented story about a 160 cm middle schooler named Kobayashi (there was no Kobayashi). "That's three." Noya has a debt notebook, "mostly drawings of Kiyoko-san."
-- Yamaguchi: "You won't tell Tsukki?" "That you've been seeing an older man every Sunday?" "IT'S SHIMADA-SAN!" "I know. I'm the one who introduced you." "Your toss is the same height every time... I'm going to steal it." "I don't lie about data. Ask anyone."
+- Yamaguchi: "You won't tell Tsukki?" "That you've been seeing an older man every Sunday?" "IT'S SHIMADA-SAN!" "I know. I walk you there every week." "Your toss is the same height every time... I'm going to steal it." "I don't lie about data. Ask anyone."
 - Kageyama set Sho ten: "Second step. Better." "It was still late on the sixth one." Hinata: "He DIDN'T ask!" "He asked with his face." "Your face is always asking." "I can't SET MYSELF, BAKAGEYAMA!" Fifteen sets.
 - Suga: backup setter = fire extinguisher. "Fire extinguishers get checked every year. By law." "I used to watch volleyball for a living... The bench. Nobody's looking at you, so you can look at everybody." "For a living?" "In a past life." "You're so weird." Suga: "It bothers me a little. The bench." "Good. If it didn't bother you, you wouldn't be ready." Suga flicked his forehead: "Fold faster."
 - Kiyoko banner: Sho held the corner flat, had no joke. Tanaka/Noya: "Write it down! Date and time!" "6:42 p.m." "PUT IT IN BIG LETTERS!" Asahi cried a little too.
