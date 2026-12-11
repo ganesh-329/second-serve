@@ -4,11 +4,9 @@ Sho got low.
 
 He put his feet a little wider than Noya had told him, and his weight on the front of them, and his hands loose in front of his knees. He could hear Daichi breathing next to him, on his right, and past Daichi the shuffle of Noya's shoes. Tanaka was in front of him at the net with his back to him. Hinata was in the middle, on his toes. Kageyama was at the right, front row, waiting to run to wherever the pass went.
 
-*He's going to serve me,* thought Sho.
+*He's going to serve me,* thought Sho. *That's the whole plan.*
 
-There was no question about it. He was the newest thing on the court. He'd come on cold, off a bench, with a reputation Oikawa had personally watched him earn: the first year who couldn't pass. Oikawa had spent three serves hunting Asahi because Asahi was the softest spot in Karasuno's receive. Now there was a softer one, standing exactly where Asahi had been.
-
-So he was the target. And if he was the target, then the only questions were where on him, and how fast.
+So the only questions were where on him, and how fast.
 
 He knew things about this serve. He'd written them down yesterday from the rail, and again this morning, and he could see the page without opening it. Oikawa tossed with his left hand, high and out in front. When the toss drifted right, the serve went cross. When he wanted the seam he looked at it, once, before he started his walk in, and then never again. He hit the top of the ball and it dove late, in the last three meters.
 
@@ -39,6 +37,8 @@ Kageyama was there. Hinata ran in, and Kindaichi went up with him, because now h
 18-20.
 
 The bench was on its feet. He could hear Tanaka yelling his name as if it were a curse word. Noya slammed into his back with both hands. "KIYOSE! THAT'S IT! THAT'S IT!"
+
+On the bench, Ukai was the only one still sitting. He was leaning forward with his elbows on his knees, looking at Sho as if he were trying to work something out. He'd sent Sho on to soak up a few serves and give Noya something to cover.
 
 Sho stood where he was with his arms still out, and his eyes were burning. It was the old feeling, the one from the three on three. Dry and hot, as if he'd been staring into a light. The eye was going. He could feel it slipping, that everything-at-once feeling, and the court was coming back to ordinary depth.
 

@@ -62,27 +62,29 @@ Ukai stood up and made the T before the ball stopped rolling.
 
 They came in. Asahi came in last. He took a bottle from Kiyoko and held it. Noya stood right next to him with his fists shut at his sides.
 
-"Okay," said Ukai. "He's going to keep serving that spot until somebody stops him. So we're going to stop him."
+"Okay," said Ukai. "He's going to keep serving that spot until somebody stops him."
 
-He looked down the bench, and Sho saw where he was going to look before he looked. He'd known since 17-18.
+He looked at Asahi. Asahi was holding the bottle in both hands and hadn't drunk any of it.
 
 "Asahi."
 
 Asahi straightened up. "Yes."
 
-"I'm taking you off. Just for his serve. Back row only. When you rotate to the front, you're coming back on." Ukai said it fast and plain. "This is about his serve and that spot. Your hitting's fine."
+"Sit down for his serve. Back row only. When you rotate to the front, you're coming back on." Ukai said it fast and plain. "I need your arm in two rotations, and he's spent three balls getting into your head. Let him spend a few on somebody else's."
 
 "...Yes." Asahi nodded, and kept nodding a bit too long. "Okay. Yes. That's... Okay."
+
+Ukai looked down the bench. His eyes went past Ennoshita and stopped on Sho.
 
 "Kiyose."
 
 Sho was already standing.
 
-"Your receive's the worst on this bench," said Ukai. "You've also watched this guy serve more than anybody in this building, Ennoshita included, and you've got that book." He jabbed a finger at Sho's back pocket. "Get it up. High, in the middle. Ugly's fine."
+"You know why it's you?" said Ukai. "Your receive's the worst on this bench, and he knows it. He watched you pass at the practice match. If I put Ennoshita on, Oikawa looks around for somebody else to pick on, and I don't know who. If I put you on, he serves you. Every ball. Then I know where it's going." He turned to Noya. "Noya. Cheat toward him before the toss. You take everything you can reach."
+
+"Kiyose, you just get a piece of it. Anything. Ugly's fine. Noya does the rest."
 
 "Yes."
-
-"Noya. You take everything you can reach. Kiyose takes what's left."
 
 "LEAVE IT TO ME!" Noya thumped his chest. Then he turned around and grabbed Sho's arm. "Kiyose! Low! Get low and don't swing your arms! Let it hit you!"
 
