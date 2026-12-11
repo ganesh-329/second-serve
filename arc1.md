@@ -3719,7 +3719,7 @@ Daichi was serving. Seijoh's attack came off Hinata's block hand, and Daichi dug
 
 "That's YOURS, Hinata!" Tanaka shouted, and Kageyama nodded.
 
-At 3-3, Sho served. He put a plain float in, deep, and Seijoh sided out on it, winning the rally and the serve back. On the next rally Hinata went again, with two blockers chasing him, and Tanaka came in behind the fake on the left and hit into a net with nobody standing at it. 4-4.
+At 3-3, Sho served a plain float in, deep, and Seijoh won the rally and the serve back. On the next rally Hinata went again, with two blockers chasing him, and Tanaka came in behind the fake on the left and hit into a net with nobody standing at it. 4-4.
 
 "HARDER THAN HIM!" Tanaka bellowed at Seijoh's number 4, who had nothing to do with that rally and looked faintly puzzled.
 
@@ -3817,7 +3817,7 @@ Daichi nodded. "Then pick your jumps. You're jumping with Hinata on their quick.
 
 Sho stood on the left and looked across the net at the pale boy, who was standing in his spot with his arms loose.
 
-*Stealing is learning,* he thought, and almost laughed.
+*I'm copying a first year,* he thought, and almost laughed.
 
 For the next four rallies he only jumped when he could reach. When Seijoh's quick went to the middle and Hinata was already up with the hitter, Sho stayed down and turned and got ready to dig. When the ball went to Seijoh's right side, where he could actually get his hands on it, he went. He felt the difference in his thighs almost straight away. There was a little more left in them each time he did go.
 
@@ -3895,9 +3895,9 @@ Sho drank. The water had gone warm.
 
 ---
 
-After the timeout Tanaka went back to serve and put two in a row deep into the corner, hard and flat and angry, and Seijoh passed both of them off the court. 21-16. He served the third into the net, 21-17, and stood at the end line with both hands on his head, saying something to himself that Daichi pretended not to hear.
+After the timeout Tanaka went back to serve and put two in a row deep into the corner, hard and flat and angry, and Seijoh passed both of them off the court. He served the third into the net, 21-17, and stood at the end line with both hands on his head, saying something to himself that Daichi pretended not to hear.
 
-Seijoh came back with two straight points off their right side, both over a block Sho got to late, with his hands still rising when the ball went past them. 21-19. Then Daichi got a high ball on the right and put it off the tape and down, 22-19, and Tsukishima went back to serve.
+Seijoh came back with two straight points off their right side, both over a block Sho got to late, with his hands still rising when the ball went past them. Then Daichi got a high ball on the right and put it off the tape and down, 22-19, and Tsukishima went back to serve.
 
 His first serve Seijoh passed badly, straight back over the net, and Hinata put the overpass down. 23-19. His second hit the tape, rolled along it, and fell on Seijoh's side, and Tsukishima looked at it as if it had embarrassed him. 24-19.
 
