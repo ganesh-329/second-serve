@@ -6450,7 +6450,7 @@ Then, a moment later, sounding personally offended: "Sensei. Why didn't anybody 
 
 "I did," said Takeda-sensei. "Several times."
 
-After 7-8 the Neighborhood side pulled away. Asahi called for the high balls now, and Sugawara set him.
+After 7-8 the Neighborhood side pulled away. Asahi called for every high ball now, and Sugawara kept setting him.
 
 Asahi hit a line shot past Sho's outside hand that Sho didn't even get a fingertip on. They traded points. Daichi hit one off Takinoue's block to make it 19-24.
 
@@ -6636,7 +6636,7 @@ He slapped Sho on the arm and went off to bother Asahi again.
 
 Shimada was changing his shoes by the door.
 
-Sho had prepared for this. He'd prepared for it since Shimada's second serve that nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
+Sho had prepared for this. He'd prepared for it since the second time Shimada served a ball nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
 
 He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
 
@@ -6730,7 +6730,7 @@ On the next page:
 
 He set the alarm for 4:15. He lay in the dark and listened to the house, his father's TV low through the floor, Mio's door, the water heater ticking.
 
-He thought about the gym in Osaka, and the setter, and his own hand down at his side. His hand stayed on the blanket this time, nowhere near his knee.
+He thought about the gym in Osaka, and the setter, and the ball he hadn't called for. This time his hand didn't go to his knee.
 
 He fell asleep thinking about Asahi calling for the ball.
 
