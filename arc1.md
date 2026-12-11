@@ -6293,7 +6293,7 @@ The rotation brought Hinata to the end line, and Sho to the front row on the lef
 
 Sho's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. Two, he thought. Three, if one of them was small.
 
-Tanaka looked along the net at him, past Tsukishima. He put up both hands, flat, the way you'd hold them in a block, and nodded once. *Block him harder.* Then he turned back.
+Tanaka looked along the net at him, past Tsukishima. He held up both hands, flat, like a block, and mouthed, *Block him harder.* Then he turned back.
 
 Hinata served.
 
