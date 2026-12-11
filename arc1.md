@@ -5497,7 +5497,7 @@ Sho stayed where he was, with the 40 yen in his hand now, and turned back to the
 
 Through the glass, the man behind the counter had put down his magazine. He'd bent down behind the register, out of sight, and come up again with a sheet of paper in his hand, one that had gone under the counter when the stack fell, that Sho had missed. It had a table on it in ruler lines, days across the top. Takeda-sensei's Golden Week sheet.
 
-Ukai held it up to the light from the drinks fridge and read it, top to bottom, slowly, with the unlit cigarette in the corner of his mouth. At the last column he stopped. The last day was the Nekoma match, and he read that box twice.
+Ukai held it up to the light from the drinks fridge and read it, top to bottom, slowly, with the unlit cigarette in the corner of his mouth. He stopped at the last day, the Nekoma match, and read it twice.
 
 Then he folded the sheet in half, and put it in the pocket of his apron, and picked his magazine back up, and stared at the same page, and left it open there.
 
