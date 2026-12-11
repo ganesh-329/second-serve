@@ -142,7 +142,7 @@ At the end of the drill Ukai got off the chair and came around the net with his 
 
 "I had you at four." Ukai tucked the clipboard under his arm. "Tomorrow, same. Ears and eyes. You hear it, you look where it tells you."
 
-He walked away across the court. Takeda-sensei had come in during the drill with a stack of papers, and Sho heard Ukai say quietly to him, "Kid reads servers like a book." Takeda-sensei said, "Is that good?" and Ukai said, "It's IQ. You can't teach it," and blew his whistle.
+He walked away across the court. Takeda-sensei had come in during the drill with a stack of papers, and Sho heard Ukai say quietly to him, "He's guessing from the sound, and he's right more than he's wrong." Takeda-sensei said, "Is that good?" and Ukai said, "It's IQ. Volleyball sense. You can't teach it," and blew his whistle.
 
 ---
 
@@ -222,7 +222,7 @@ Suga did the next one. He read the paragraph through once, quickly, with his pen
 
 "*Although*," said Sho, pointing. "It does the same job as *however*."
 
-Suga wrote it in the margin. *Although = however.* He did six more and got five right.
+Suga wrote it in the margin. *Although = however.* He did six more and got three right, then four of the next six.
 
 "I watch a lot of movies," said Sho, before Suga could ask.
 
@@ -260,7 +260,7 @@ Sho looked at it.
 
 "It's three lower than last time," said Suga. "This one's harder than the last test. But." He tapped the number with the back of the pen. "The line's 30. That's eight away."
 
-Eight points out of 100 stood between him and a make-up test on a Saturday morning in Miyagi, while a bus went south to Tokyo without him.
+Eight more marks wrong, and he'd be sitting a make-up test in Miyagi on the Saturday morning the bus left for Tokyo.
 
 He thought about the Nekoma page in his notebook. *What does he see now?* He thought about a gym he'd never been in, and Kenma in it, blank-faced, holding the ball one beat too long for somebody who wasn't going to be there to look. And Fukurodani's ace, one of the best in the country, hitting at somebody else.
 
