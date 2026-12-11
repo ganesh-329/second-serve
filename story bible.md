@@ -127,7 +127,7 @@ STYLE
 - Short paragraphs, 1 to 3 sentences. Vary sentence length.
 - Volleyball action is concrete: who touched the ball, where, how.
 - No em or en dashes. No negative parallelisms in any form. No purple
-  prose. Plain English, Japanese customs explained at first use,
+  prose. Plain English, Japanese words in the glossary (only Golden Week explained in the prose; Dec 11),
   numbers as words (full rules: NEW_CHAT_PROMPT.md).
 - All narration (every POV, Ukai's included) calls the advisor "Takeda-sensei", never bare
   "Takeda" (Dec 10).
@@ -1027,7 +1027,7 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 | Week | Dates | Weight | What happens | Chapter |
 | --- | --- | --- | --- | --- |
 | 0 | Mon Aug 5 to Sun Aug 11 | CW | Weight room opens (Ukai's "Monday. 7 in the morning"); garage wall 318 | 53 |
-| Obon | about Tue Aug 13 to Fri Aug 16 | rest | Obon, the mid-August holiday when families visit their ancestors' graves and the club takes a few days off (explain at first use) | (a line in 54) |
+| Obon | about Tue Aug 13 to Fri Aug 16 | rest | Obon, the mid-August holiday when families visit their ancestors' graves and the club takes a few days off (the word goes in the glossary, Dec 11) | (a line in 54) |
 | 1 | Mon Aug 19 to Sun Aug 25 | CW | Tanaka finds the room; Asahi's back; Dad's 40 box; Tanaka's pointing drill 6/10; light taper; **Sat Aug 24: Ougiminami, Kakugawa** (still summer holidays); Sun: 318 "same" | 54, 55, 56 |
 | 2 | Mon Aug 26 to Sun Sep 1 | 1L, then CW | 2nd term starts Mon 26 (1L) | (gap) |
 | 3 | Mon Sep 2 to Sun Sep 8 | CW | Jump float back (Tanaka's chalk 4/10); 10 bad balls 3/10; Sunday behind Shimada Mart | 57 |

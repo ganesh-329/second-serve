@@ -18,7 +18,7 @@ Sho bowed back. He took the flyer. He put it in the bin by the vending machines,
 
 He knew how clubs went. Soccer at nine, because his friend Daisuke did soccer, until Daisuke moved to Nagoya. Swimming at ten, until the coach started timing them. Kendo at eleven, for four months, until a thirteen-year-old hit him on the wrist so hard he couldn't hold chopsticks, and he understood that the older kids were allowed to do that, and would keep doing it, and that the point of kendo was to get better at being hit. He'd stopped going. Nobody had made a fuss. By twelve he'd stopped trying new ones, and by fifteen nobody asked anymore except his mother.
 
-She'd asked that morning, holding out his bento, the boxed lunch she packed him every day.
+She'd asked that morning, holding out his bento.
 
 "Just try one," she'd said. "One thing. Something you'd actually like."
 
@@ -34,7 +34,7 @@ Mio had looked up from her cereal. She was ten and still had her pajama top on o
 
 He hadn't had an answer to that. The entry form had come home in his bag on Friday, and it was in his blazer pocket now, folded in four, blank. Every first year got one. You were supposed to hand it in by the end of the month.
 
-He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini, the corner shop by the station, would still have steamed nikuman buns this late in the season.
+He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini by the station would still have nikuman this late in the season.
 
 Shouting came out of the second gym.
 
@@ -272,7 +272,7 @@ At the corner by the vending machine the streetlight had just come on. He stoppe
 
 He walked the rest of the way.
 
-"Tadaima," he called, to say he was home.
+"Tadaima," he called.
 
 His mother came out of the kitchen before he'd got his first shoe off. She was wiping her hands on a towel, and she stopped in the hallway when she saw him.
 
@@ -312,7 +312,7 @@ He put his hands together.
 
 "Itadakimasu," he said.
 
-He said it properly, the thanks you give before a meal: both hands, a little bow of the head, the whole word.
+He said it properly: both hands, a little bow of the head, the whole word.
 
 Across the table, Mio stopped with her spoon in the air.
 
@@ -623,7 +623,7 @@ But the twenty-nine-year-old in him hadn't sat in a high school classroom for el
 
 In math, the teacher wrote a quadratic on the board, and Sho looked at it with both lives' worth of school behind him and had no idea how to solve it.
 
-At lunch he opened his bento. His mother had made it at six with the edamame bag still on the counter: rice, a whole row of tamagoyaki, the rolled egg, karaage, fried chicken, a lot more rice under that, and a note on a strip of paper under the lid that said *eat all of it*. He ate all of it. He was hungry the way he hadn't been hungry in years, in either life.
+At lunch he opened his bento. His mother had made it at six with the edamame bag still on the counter: rice, a whole row of tamagoyaki, karaage, a lot more rice under that, and a note on a strip of paper under the lid that said *eat all of it*. He ate all of it. He was hungry the way he hadn't been hungry in years, in either life.
 
 Then he went down to the vending machines by the stairs, because he wanted a drink, and Kageyama was there.
 
@@ -1038,7 +1038,7 @@ He went downstairs in his socks with his bag over his shoulder, planning to be g
 
 His mother stood at the counter in her cardigan, pressing rice between her palms. Two onigiri already sat on a plate, wrapped in plastic. A third was taking shape.
 
-He looked at her hands before she said anything. They were pink from the hot rice, and they were turning the ball of it the way they did for salmon, with the dent pressed in the middle for the filling, and the little pot of flaked salmon was open on the counter beside the cutting board, and the jar of umeboshi, the sour pickled plums, was still in the fridge door with its lid on.
+He looked at her hands before she said anything. They were pink from the hot rice, and they were turning the ball of it the way they did for salmon, with the dent pressed in the middle for the filling, and the little pot of flaked salmon was open on the counter beside the cutting board, and the umeboshi jar was still in the fridge door with its lid on.
 
 "Mom. It's 4:40."
 
@@ -1052,9 +1052,9 @@ He did hate umeboshi. He had since he was four. The man in the other half of his
 
 She put all three onigiri in a cloth bundle and tied the corners and held it out.
 
-"Ittekimasu," he said at the door, to say he was going.
+"Ittekimasu," he said at the door.
 
-"Itterasshai," she said, to see him off. A pause. "Wear the jacket. It's cold."
+"Itterasshai," she said. A pause. "Wear the jacket. It's cold."
 
 It was six degrees. He wore the jacket.
 
@@ -1109,7 +1109,7 @@ He ate the first bun in three bites while he wrestled the door open. The second 
 
 ---
 
-Inside, the gym smelled of cold wood and somebody's old knee pads. Hinata bowed at the door and shouted "Onegaishimasu!" at the empty court, the please that players say to a gym on the way in. Kageyama bowed too, shorter and stiffer. Sho found himself bowing before he'd decided to. The older half of him had done it every morning for twelve years, and the habit had come back with everything else.
+Inside, the gym smelled of cold wood and somebody's old knee pads. Hinata bowed at the door and shouted "Onegaishimasu!" at the empty court. Kageyama bowed too, shorter and stiffer. Sho found himself bowing before he'd decided to. The older half of him had done it every morning for twelve years, and the habit had come back with everything else.
 
 They put the net up in the blue light from the high windows. Hinata stood on the post base to reach the top and nearly fell off. Kageyama fixed the antenna, the striped rod that marks the edge of the net, three times. Tanaka sat on the edge of the stage with his jacket zipped up to his chin and supervised, which mostly meant pointing.
 
@@ -1537,7 +1537,7 @@ His mother had gone to bed. A plate of ginger pork sat on the table under cling 
 
 Mio was on the sofa with the TV on low, pretending to be asleep. She opened one eye.
 
-"Okaeri," she said, to welcome him home.
+"Okaeri," she said.
 
 "Tadaima."
 
@@ -2610,7 +2610,7 @@ He stood there with his arms half out and looked at the ball rolling away toward
 
 ---
 
-They lined up at the net, bowed, and thanked each other for the match. "Arigatou gozaimashita!"
+They lined up at the net and bowed. "Arigatou gozaimashita!"
 
 Then Hinata ducked under the net and walked straight up to Tsukishima with his hand out.
 
@@ -3013,9 +3013,9 @@ He went up to class.
 
 ---
 
-At lunch Narita turned his chair around the way he always did and put his bento on the corner of Ennoshita's desk. Kinoshita came over from class 2-2, down the hall, with a carton of milk and a yakisoba bread, a soft roll stuffed with fried noodles. He pulled up a chair from the empty desk by the window.
+At lunch Narita turned his chair around the way he always did and put his bento on the corner of Ennoshita's desk. Kinoshita came over from class 2-2, down the hall, with a carton of milk and a yakisoba bread. He pulled up a chair from the empty desk by the window.
 
-Ennoshita had a melon bread, the round sweet kind with the sugar crust. He'd been eating it for a minute when Narita leaned over and looked.
+Ennoshita had a melon bread. He'd been eating it for a minute when Narita leaned over and looked.
 
 "You're eating it upside down."
 
@@ -4302,7 +4302,7 @@ He was leaning on the gatepost with his jacket over his shoulders, and when Kara
 
 "Hey, hey. Don't look at me like that," Oikawa said. "I came to say good game."
 
-He turned to Hinata, and used the -chan you'd put on a little kid's name. "Shrimpy-chan. That jump of yours. And the speed. And that quick." He shook his head, slowly. "Amazing. Really."
+He turned to Hinata. "Shrimpy-chan. That jump of yours. And the speed. And that quick." He shook his head, slowly. "Amazing. Really."
 
 Hinata started to glow.
 
@@ -4470,7 +4470,7 @@ Mio looked at his face. Then her eyes dropped, very fast, to his knees, and then
 
 "Definitely luck."
 
-He sat down on the step in the genkan, the sunken entry inside the front door, to take his shoes off, and it was a mistake. His thighs had decided that sitting was where they were staying. He got the first shoe off. He sat there holding it.
+He sat down on the step in the genkan to take his shoes off, and it was a mistake. His thighs had decided that sitting was where they were staying. He got the first shoe off. He sat there holding it.
 
 His mother came out of the kitchen, drying her hands, and looked at him sitting on the step with one shoe in his hand.
 
@@ -4478,7 +4478,7 @@ His mother came out of the kitchen, drying her hands, and looked at him sitting 
 
 "Practice match."
 
-"We'll have sekihan tomorrow," she said, the red bean rice she made for good news. She looked at his legs, and at the shoe, and held out her hand. He took it, and she pulled, and he came up off the step with a noise he hadn't meant to make. "Dinner first. Then the bath. A long one."
+"We'll have sekihan tomorrow," she said. She looked at his legs, and at the shoe, and held out her hand. He took it, and she pulled, and he came up off the step with a noise he hadn't meant to make. "Dinner first. Then the bath. A long one."
 
 She went back to the kitchen.
 
@@ -5016,7 +5016,7 @@ Kageyama's head turned. "Ha?"
 
 Kageyama looked at him for three steps. Then he looked at the road.
 
-"Boke," he said, calling him an idiot with not much in it.
+"Boke," he said, with not much in it.
 
 Sho walked on Kageyama's other side, with his legs aching all the way up the backs now as well as the fronts. Kageyama had come all this way for a man who wasn't there when he arrived. Nishinoya was coming in every day for a man who wasn't there either. Sho's ring finger throbbed inside its tape where his hand was on the strap of his bag.
 
@@ -5269,7 +5269,7 @@ Hinata thought about that, and seemed to decide it was a reason, and went up. Ka
 
 Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school, and listened.
 
-The third-year floor was louder than the first. He heard Hinata's "Shitsurei shimasu!" at a classroom door, the excuse-me you owe a senior's room, much too loud. He heard somebody in the room call, "Azumane! Some first years here for you!" He heard Sugawara's voice, surprised and warm, coming over to make introductions.
+The third-year floor was louder than the first. He heard Hinata's "Shitsurei shimasu!" at a classroom door, much too loud. He heard somebody in the room call, "Azumane! Some first years here for you!" He heard Sugawara's voice, surprised and warm, coming over to make introductions.
 
 Then he heard a voice he didn't know. Low and soft and a little careful, the voice of somebody big who'd spent years trying to take up less room.
 
@@ -6753,7 +6753,7 @@ He fell asleep before he could think about why that mattered.
 
 ## Chapter 16: Rice cooker
 
-The camp building smelled like old tatami, the straw mats on every floor, and somebody else's laundry detergent, and Hinata ran through every room of it in under two minutes.
+The camp building smelled like old tatami and somebody else's laundry detergent, and Hinata ran through every room of it in under two minutes.
 
 "There's a KITCHEN! There's a BATH! There's a room with a TV that doesn't work!"
 
@@ -6773,7 +6773,7 @@ The rules went up on the wall of the big room in Takeda-sensei's neat handwritin
 
 Kiyoko went home at night. Ukai went home to the shop, after informing them that if anyone broke anything he would personally break them.
 
-That left Takeda-sensei, the team, and a row of futon bedrolls on the tatami.
+That left Takeda-sensei, the team, and a row of futons on the tatami.
 
 Daichi held out his hand to Sho.
 
@@ -6887,7 +6887,7 @@ Asahi looked at it, scooped it into a bowl, and started a second pot. He measure
 
 "Itadakimasu!"
 
-They ate like animals. Ukai had said that eating was training, and nobody had needed to be told twice. Tanaka went back for seconds three times. Hinata went back four times and then lay on the tatami holding his stomach, announcing that he could see the Sanzu River, the one the dead cross.
+They ate like animals. Ukai had said that eating was training, and nobody had needed to be told twice. Tanaka went back for seconds three times. Hinata went back four times and then lay on the tatami holding his stomach, announcing that he could see the Sanzu River.
 
 "It's curry," said Kageyama.
 

@@ -234,7 +234,7 @@ Suga explained it with his hands. The verb endings changed if the sentence was a
 
 "This ending," said Suga, tapping it with his pencil, "means somebody important. So it's the emperor. It tells you who. You just have to hear it."
 
-Sho looked at the sentence. It began *Ima wa mukashi*, the old way of saying *long ago*. He read it again under his breath, listening to the endings.
+Sho looked at the sentence. It began *Ima wa mukashi*. He read it again under his breath, listening to the endings.
 
 "...The emperor's crying."
 
@@ -560,7 +560,7 @@ Half of 1-5 had turned around to look at him. In the front row Yachi had gone ri
 
 "Congratulations, senpai," said Sho.
 
-"Noya got 34 in English! We're BOTH going! Saeko-nee made us do it till two in the morning!" Saeko was his sister; *-nee* meant *big sister*. Tanaka picked his paper back up and held it at arm's length, beaming at it. "31. Beautiful. What'd you get?"
+"Noya got 34 in English! We're BOTH going! Saeko-nee made us do it till two in the morning!" Saeko was his big sister. Tanaka picked his paper back up and held it at arm's length, beaming at it. "31. Beautiful. What'd you get?"
 
 "58."
 
@@ -601,7 +601,7 @@ Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. 
 - **Canon kept:** Hinata and Kageyama failed (here: English; red, circled twice). In the corridor: "...English." "English." Bus to Tokyo at 6 a.m. Saturday; make-up test at 9 a.m.
 - Hook (Sho's read): tomorrow Suga sets, no quick, "Their blockers would have nothing to do but wait for the hitters on the wings, and Sho wanted to be one of those hitters." (the chapter's ace line); "two empty places in the lineup" that Ukai has to fill (Dec 4: was "on the court in the front row"; a setter and a middle are not both in the front row in every rotation).
 - Next: Ch 39 "Flying falls" (trip 1, Fukurodani Academy, Tokyo; the morning without Hinata and Kageyama; Sho plays real minutes and gets read by Akaashi; the eye fires on Bokuto, a little soreness gone by the next game; penalty dives; Saeko drives Hinata and Kageyama, theirs).
-- **Saeko** named for the 1st time in Tanaka's shout, "Saeko-nee"; the narration adds "Saeko was his sister; *-nee* meant *big sister*." (first use of -nee in the book; ch 39 uses "Saeko-nee" twice with no gloss needed).
+- **Saeko** named for the 1st time in Tanaka's shout, "Saeko-nee"; the narration adds "Saeko was his big sister." (-nee is in the glossary, Dec 11).
 - Editorial pass (Dec 4, light, RUN.md): numbers as words except clock times (4:14), marks (44, 47, 51, 94, 98, 58, 31, 34) and class labels (1-1 to 1-5); Suga's English practice scores are "eight out of ten, then nine". The notebook page is May, near the front (ch 35 and 36; was "turned to the back"). Kiyoko "nodded, very slightly" (was "inclined her head"). Hinata's voice, not Hinata, "came through the open door the way it came through most walls". Suga: "You're still guessing when the sentence doesn't say who." (was "when the subject slides"). Yachi "looked at him" (tic "for a while" cut). Checker fixes: ", the day of the strange one" cut from the Oikawa sentence (ch 32 callback too far back); the hook opens "Tomorrow, against Fukurodani" (was "Tomorrow morning"; the bus leaves at six for five hours and ch 39's first game is at 12).
 - Cultural and volleyball first uses (grepped arc1, arc2, arc3, revised/): Villager B and *-nee* explained here. Already explained earlier: melon bread (ch 10), school store, senpai, -kun, -san, -sensei, onigiri, the family seal (ch 36), the make-up test (ch 36), Classical Japanese, the quick, the antenna, float serves. *Mōsu* / *mōshikeru* glossed in the scene ("A humble verb, for speaking to someone above you").
 - Ukai's setter line (ch 26 draft: "At the hitters. When all of them look good, that's him.") is not quoted in this chapter; the old "Not at him. At them." still stands in 10_ledger l.265 (old ch 20 = new 24) and planning/arc3 08_training l.240, whose "ch 36" is OLD numbering (old 36 = new 41, Saitama); neither line is in this chapter's text.
