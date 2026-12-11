@@ -1672,7 +1672,7 @@ Half the green balcony had stopped chanting to watch him.
 
 Daichi pulled them into a circle at the end line. "We lost to these guys last year." He looked around the circle and smiled. "Let's win this one."
 
-"OSU!" they shouted back, the club's all-purpose yes.
+"OSU!" they shouted back.
 
 On his way to his spot he stopped at the bench. "Kiyose. Stay loose. Coach might want you later."
 
@@ -2285,15 +2285,15 @@ In the hallway afterward the team stood around the vending machines in their tra
 
 "I'm the ace, but..." Asahi said. "Everyone out there was a hero. Really."
 
-Hinata turned around to Suga. "That was Suga-san's idea! The signal for the quick!"
+Hinata turned around to Suga. "That was Suga-san's idea! Holding the jump half a beat!"
 
-Suga was folding his towel. He smiled. "I'd have liked to win it with my own toss, though."
+Suga was folding his towel. He smiled. "I'd like to win one with my own toss someday, though."
 
 Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 
 "Yeah," said Suga, and pulled his jacket on.
 
-*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot. If I drew that in a manga, my editor would send it back.*
+*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot.*
 
 ---
 
@@ -2371,7 +2371,7 @@ Tsukishima came and leaned on the rail on Yamaguchi's other side. Shimada starte
 
 **Continuity (ch 25)**
 
-- Canon covered (ch 44 to 48, ep 17 to 18): after Aone's clean block, Hinata is blocked again; Noya saves it; Daichi, Hinata and Tanaka all rush the net, Date Tech goes with Hinata, and Asahi's pipe from behind Hinata scores (he looks at the far court before he hits); Asahi thanks Kageyama, Hinata and Noya; Hinata: no score but exciting; Kageyama: the strongest decoy is as cool as any ace; Hinata's quick through 2 blockers; Asahi wins set 1 (25-19); Ukai's rotation change so Aone faces Hinata less (canon: a double rotation; here Ukai puts the same six in a new order, because set 1's order keeps Tanaka and Tsukishima opposite each other); Asahi: can't only rely on Hinata; Hinata: he'll score as the strongest decoy; Asahi to Tsukishima about facing the big one; Hinata: flashy is his job, Tsukishima just endures; Asahi envies Tsukishima; Tsukishima handles trouble from the back; Asahi and Tsukishima block Aone's quick; Moniwa misses a block on Asahi; Futakuchi's jump serves; Hinata switched back to the front rotation and scores; Kamasaki answers with a quick; Futakuchi teases Kamasaki, Kamasaki blocks Asahi; Hinata's quick falls between Aone and the net; Aone's frustration and his seniors reassuring him; 24-22, Hinata rotates out; Asahi blocked, Noya's foot save; Suga, Hinata, Noya call to Asahi; Kageyama hesitates; Suga and Asahi call to him; the high set; Takeda asks why high, Ukai says it's what the team needs; Asahi through the block, the ball clips the tape and drops; Futakuchi misses by a hair; Aone's handshake with Hinata; Asahi's "everyone's a hero"; Hinata credits Suga with the quick signal; Suga wishes he'd won it with his own toss; Daichi glad he still wants to fight; Seijoh's first match on the next court, Oikawa's serve and consecutive aces.
+- Canon covered (ch 44 to 48, ep 17 to 18): after Aone's clean block, Hinata is blocked again; Noya saves it; Daichi, Hinata and Tanaka all rush the net, Date Tech goes with Hinata, and Asahi's pipe from behind Hinata scores (he looks at the far court before he hits); Asahi thanks Kageyama, Hinata and Noya; Hinata: no score but exciting; Kageyama: the strongest decoy is as cool as any ace; Hinata's quick through 2 blockers; Asahi wins set 1 (25-19); Ukai's rotation change so Aone faces Hinata less (canon: a double rotation; here Ukai puts the same six in a new order, because set 1's order keeps Tanaka and Tsukishima opposite each other); Asahi: can't only rely on Hinata; Hinata: he'll score as the strongest decoy; Asahi to Tsukishima about facing the big one; Hinata: flashy is his job, Tsukishima just endures; Asahi envies Tsukishima; Tsukishima handles trouble from the back; Asahi and Tsukishima block Aone's quick; Moniwa misses a block on Asahi; Futakuchi's jump serves; Hinata switched back to the front rotation and scores; Kamasaki answers with a quick; Futakuchi teases Kamasaki, Kamasaki blocks Asahi; Hinata's quick falls between Aone and the net; Aone's frustration and his seniors reassuring him; 24-22, Hinata rotates out; Asahi blocked, Noya's foot save; Suga, Hinata, Noya call to Asahi; Kageyama hesitates; Suga and Asahi call to him; the high set; Takeda asks why high, Ukai says it's what the team needs; Asahi through the block, the ball clips the tape and drops; Futakuchi misses by a hair; Aone's handshake with Hinata; Asahi's "everyone's a hero"; Hinata credits Suga with the idea of holding the jump half a beat (ch 24's held jump); Suga, who sat the whole match, wants to win one with his own toss someday (Dec 11, Duet reader B: he never played here); Daichi glad he still wants to fight; Seijoh's first match on the next court, Oikawa's serve and consecutive aces.
 - Invented or unverified: 13-9 after the pipe; set 2 scores 13-13 to 15-16; 23-21 (Hinata's quick off Aone) and 23-22 (Hinata's serve lost) before 24-22; the final 25-22 (only 24-22 is on the wiki); the exact canon wording of every line (all paraphrased); Ukai's tactical reason for the sub; Hinata holding Sho's sleeve; Shimada and Yamaguchi at the railing; Shimada's comment on Sho's float toss.
 - Sho went in for Tanaka at 13-13 in set 2 (Ukai: Date Tech's right-side blocker had Tanaka's timing after a whole set; Sho's shorter run, higher contact and a flatter set to the antenna make him start over). Tanaka: "I don't like it." ... "I'm just saying it. Okay." (quote updated Dec 4 to match the prose) Then he told Sho the right-side blocker leaves his outside hand open when he's on time. Ukai's orders: don't hit into the big one, go off the outside hand or tip; stay on your hitter on the block.
 - On court: Sho went cross into the big one and got stuffed (13-14). Kageyama: "The right side was late. Why'd you go cross?" "Next time go at the late guy." Sho's short serve-receive went too far off the net; Kageyama set him high out of the corner, and Aone came across with the right-side blocker and stuffed him again (13-15). Then he tooled the outside hand of a two-man block, the right-side blocker with Aone right beside him (15-15). (Dec 4 editorial pass, Ganesh's Nov 13 decision: Aone stuffs Sho twice and Sho tools a block with Aone in it; arc3's Ukai POV, "after Aone had stuffed him twice", now holds. Before, 13-15 was Kageyama setting Asahi off the bad pass, a Date Tech block touch, Daichi's second-touch free ball put away.) Kageyama: "...That one was fine." Tanaka came back at 15-16: "Nice hand."
@@ -2418,7 +2418,11 @@ Seijoh's opponent served. The pass went up to Oikawa a little off the net, and h
 
 Two rallies later the number 3 got the ball again, high and a little off the net, and hit it off the block and out.
 
-"That's the one he likes," said Ukai. "Higher and back a bit. Now watch the tall first year in the middle."
+"That's the one he likes," said Ukai. "Higher and back a bit."
+
+The next ball went to the left, to their number 4, and it hit the floor so hard the sound came up to the rail.
+
+"Iwaizumi," said Ukai. "Their ace. He and Oikawa have played together since they were kids. Oikawa knows what that one wants without asking." He pointed. "Now watch the tall first year in the middle."
 
 "Kindaichi," said Sho.
 
@@ -2941,7 +2945,7 @@ Tanaka got low for it. It came off his forearms sideways, past the end of the be
 
 "SORRY!" Tanaka had both hands up. "Mine! That's mine!"
 
-"Don't mind!" Suga had his hands cupped around his mouth. It was what Japanese teams yelled after a mistake, and it meant shake it off. "Don't mind, Tanaka! Next one!"
+"Don't mind!" Suga had his hands cupped around his mouth. "Don't mind, Tanaka! Next one!"
 
 "Don't mind!" Yamaguchi called, a beat after him and not as loud.
 
@@ -3087,7 +3091,7 @@ Suga stepped out behind the bench and swung his arms in big circles, forward and
 
 "I know." He laughed a little through his nose and shook them out. "I've been sitting on them, maybe."
 
-Behind him the serve changed hands. Karasuno won one, Seijoh won one, Karasuno won another, and the scoreboard flipped to 19-11. On the court Kageyama stood at the net with his hands on his hips.
+Behind him Seijoh kept scoring, and by the time Suga had finished warming up, the scoreboard said 19-11 to Seijoh. On the court Kageyama stood at the net with his hands on his hips.
 
 "Kiyose," said Suga.
 
@@ -3395,7 +3399,7 @@ Kageyama was standing at the net with his hands at his sides, opening and closin
 
 Before Tsukishima served, Sho saw Kageyama's right hand go behind his back. One finger. Hinata, at the net, nodded at nothing.
 
-Karasuno served first. Tsukishima put it in, a plain float, safe, at Seijoh's libero, and Seijoh's pass went up nicely to Oikawa. Oikawa set the left side to the number 3. Hanamaki hit cross, hard, and Daichi dug it. It came up a little off the net toward the 3-meter line, and Kageyama ran under it.
+Karasuno served first. Tsukishima put it in, a plain float, safe, at Seijoh's libero, and Seijoh's pass went up nicely to Oikawa. Oikawa set the left side to their number 3, Hanamaki, who hit cross, hard, and Daichi dug it. It came up a little off the net toward the 3-meter line, and Kageyama ran under it.
 
 Hinata's mouth stayed shut. All set 1 he'd yelled on his way in, and now there was just the squeak of his shoes. Hinata was already in the air on the right side when the ball left Kageyama's hands, fast and flat. Kindaichi was across from him. Kindaichi bent his knees to go, and then held, because he'd been waiting for a word that didn't come. When he went it was a quarter-beat late. Hinata's hand was already through the ball. It hit the floor behind Kindaichi's heels and went into the boards.
 
@@ -3407,11 +3411,7 @@ On the court Kindaichi was looking at Kageyama.
 
 Takeda-sensei bent down to him. "Ukai-kun. Was that the signal? The finger?"
 
-"Yeah." Ukai rubbed his mouth. "Okay, sensei. Here's what's going on. The quick's got two speeds. The fast one, Hinata jumps before Kageyama even touches the ball, and the ball goes where his hand already is. Nobody can read that. Only way to block it is to jump with Hinata and hope. The plain one's slower. Kageyama sets it, Hinata jumps after. That one you can read, if you wait."
-
-"So the tall boy jumps with him on the fast one, and waits on the plain one."
-
-"Right. Which means he has to know which is which before it happens. And he did, all of set 1, because Hinata was yelling it. Kageyama worked that out, and Suga's finger fixed it." He tipped his head toward the bench. "And that one brought me something for later."
+"Yeah." Ukai rubbed his mouth. "All of set 1, Hinata was yelling which quick was coming, and the tall boy listened. Kageyama worked that out, and Suga's finger fixed it." He tipped his head toward the bench. "And that one brought me something for later."
 
 Takeda-sensei turned all the way around on the bench and looked at Sho. Sho didn't know what to do with his face, so he kept it where it was.
 
@@ -3477,7 +3477,7 @@ Kunimi tipped a ball over Tanaka's block, so soft and late that Noya, who'd been
 
 15-15.
 
-Sho had stopped seeing the score as numbers somewhere around 12. He saw it as rotations. He'd been counting since the set began without meaning to, the way Satoshi used to count in the video room, and he knew where every Seijoh player was standing and where they'd be in two rotations. He knew Oikawa was in position two now, front right. He knew that 1 Seijoh side-out from now Oikawa would rotate to the back right corner and walk to the end line with the ball.
+Sho had stopped seeing the score as numbers somewhere around 12. He saw it as rotations. He'd been counting since the set began without meaning to, the way Satoshi used to count in the video room, and he knew where every Seijoh player was standing and where they'd be in two rotations. He knew Oikawa was in position two now, front right. He knew that the next time Seijoh won back the serve, Oikawa would rotate to the back right corner and walk to the end line with the ball.
 
 17-16 Karasuno. Then Iwaizumi hit a ball off the top of Tanaka's block, and Seijoh had it back. 17-17.
 
