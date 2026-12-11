@@ -70,7 +70,7 @@ They walked the rest of the way with the bag between them. At the top of the hil
 
 "21 to 25. In the second set. We lost the first one too."
 
-"Mm. That's four." His father thought about it. "More than two."
+"Mm. Four points." His father thought about it. "You only need to win by two."
 
 "It is."
 
@@ -122,7 +122,7 @@ His heart went fast, once, hard, against his ribs. He let it.
 
 Then something older came up under it, from the analyst room at 2 a.m.: a pattern on the screen that nobody had noticed yet.
 
-*Okay,* he thought. *Weird. Weird is data nobody's logged yet.*
+*Okay,* he thought. *Weird. Then log it.*
 
 He opened the gray notebook and wrote the date at the top of the first page. Under it he started to write a name, and wrote it in the wrong characters, 日名田, because he'd only ever heard it shouted, and crossed it out and wrote it again in kana. Under that he drew Hinata's run-up in arrows, three of them, the last two almost on top of each other.
 
@@ -150,7 +150,7 @@ So it came when something outran his head. He couldn't train it directly. Fine. 
 
 He stopped at number 4 and looked at it.
 
-Satoshi's knee had gone at twenty. He'd trained through three months of a sore knee and told nobody, and did everything twice as hard and nothing twice as smart.
+Satoshi's knee had gone at twenty. He'd trained through three months of a sore knee, told nobody, and only ever trained harder.
 
 Sho underlined number 4. Twice.
 

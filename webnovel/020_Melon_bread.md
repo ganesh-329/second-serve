@@ -104,7 +104,7 @@ Number 4 came down the path, took Oikawa by the back of the collar without slowi
 
 "Iwa-chan! I was being nice!"
 
-"You were being you." Number 4 looked over his shoulder. His eyes went to Kageyama first, and stayed there a beat, and his mouth went hard. Then they went to Sho. "Great," he said. "There's two of them now."
+"You were being you." Number 4 looked over his shoulder. His eyes went to Kageyama first, and stayed there a beat, and his mouth went hard. Then they went to Sho. "Great," he said. "Now there's two of you he's going to be weird about."
 
 Then, to the rest of Karasuno, with a short real bow: "Sorry about him."
 

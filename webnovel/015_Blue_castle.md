@@ -90,7 +90,7 @@ Sho bowed. He didn't know what else to do with it.
 
 "Yes."
 
-"Don't play like you owe somebody. You'll swing tight." Daichi turned up the left-hand road. "Play like you did when you told me it was four."
+"Don't play like you owe somebody. You'll swing tight." Daichi turned up the left-hand road. "Play like you did when you told me your receive cost us four points."
 
 ---
 
@@ -170,7 +170,7 @@ Hinata spent most of the warm-up in the bathroom, so the hitting lines were shor
 
 Seijoh warmed up on the other half of the court. Sho waited at the back of the line and watched their number 4.
 
-He was a third year, Sho guessed, shorter than Kindaichi by a hand, with spiky dark hair and thick forearms. He took his turn in their line like everybody else. He went up without any hurry in it, the way somebody walks up the stairs in his own house, and at the top his arm came through, and the ball went into the floor and up into the wall pads with a sound that made a Karasuno head turn on every side of the court.
+He was a third year, Sho guessed, shorter than the first year who'd said *King* by a hand, with spiky dark hair and thick forearms. He took his turn in their line like everybody else. He went up without any hurry in it, the way somebody walks up the stairs in his own house, and at the top his arm came through, and the ball went into the floor and up into the wall pads with a sound that made a Karasuno head turn on every side of the court.
 
 "Oi," said Tanaka, beside him. "You're staring."
 
@@ -218,7 +218,7 @@ Hinata stopped moving altogether. His eyes had gone round and fixed. Four meters
 
 When they lined up at the net to bow, Sho was across from Kindaichi.
 
-Kindaichi looked him up and down: tall, new, a plain black practice shirt with no number on it. Nobody he knew. His eyes moved on along the line to Kageyama and stayed there. Next to him, a pale boy with half-closed eyes glanced at Sho and away again, as if Sho had been interesting for about as long as a blink.
+Kindaichi looked him up and down: tall, new, the only one in Karasuno's line in a plain black practice shirt with no number on it. Nobody he knew. His eyes moved on along the line to Kageyama and stayed there. Next to him, a pale boy with half-closed eyes glanced at Sho and away again, as if Sho had been interesting for about as long as a blink.
 
 "Onegaishimasu!"
 

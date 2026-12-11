@@ -16,7 +16,7 @@ Kageyama was reading too, and he was getting better every rally.
 
 Sho could see it from the back court. Each set to Hinata came a little cleaner than the last, the ball arriving right at the top of the jump. And by the middle of the set, Kageyama had started using him.
 
-Hinata's side took the next three, and at 10-13 Tsukishima stuffed a tired Tanaka, blocking his spike straight back down, and at 11-13 Tsukishima served. Tanaka passed it high. Hinata came in from the left at full speed, and Tsukishima and Yamaguchi went with him, both of them, because they'd seen what happened if they didn't, and they were up in the air in front of him with all four hands out before Kageyama had touched the ball. Kageyama turned his shoulders the other way and sent a high, easy set to the right, where Tanaka was coming in on his own with the whole court in front of him and nobody up to meet him. Tanaka hit it into the floor beside Sho's foot.
+Hinata's side took the next three. Then Tsukishima stuffed a tired Tanaka, blocking his spike straight back down, and then served. Tanaka passed it high. Hinata came in from the left at full speed, and Tsukishima and Yamaguchi went with him, both of them, because they'd seen what happened if they didn't, and they were up in the air in front of him with all four hands out before Kageyama had touched the ball. Kageyama turned his shoulders the other way and sent a high, easy set to the right, where Tanaka was coming in on his own with the whole court in front of him and nobody up to meet him. Tanaka hit it into the floor beside Sho's foot.
 
 11-14.
 
@@ -38,7 +38,7 @@ On the next rally Tsukishima planted himself in front of Tanaka's approach and l
 
 11-15.
 
-They went for Hinata, and Kageyama set Tanaka, and Tanaka hit it off the antenna. 12-15.
+They went for Hinata, and Kageyama set Tanaka, and Tanaka hit it into the antenna, which made it out. 12-15.
 
 Sho kept his mouth shut. He could see Tanaka's shoulders open or square from the back court as well as he'd seen them in set 1, and twice he had *line* in his mouth, and twice he kept it there. Tsukishima picked his own way. He got a stuff block on Tanaka at 14-17, both hands, straight down, and Yamaguchi yelped and then put his hand over his mouth.
 
@@ -100,7 +100,7 @@ Tsukishima shrugged. "I didn't really care. Losing to the King was the plan."
 
 Daichi smiled. "You got pretty serious out there, though."
 
-Tsukishima's mouth closed. He pushed his glasses up and looked at the far wall, and the tops of his ears went pink.
+Tsukishima's mouth closed, and he looked at the far wall.
 
 Then Daichi turned his head. "Kiyose."
 
@@ -108,7 +108,7 @@ Then Daichi turned his head. "Kiyose."
 
 "How about you?"
 
-The true answer had a dead man in it, and a room in Osaka, and something that happened behind his eyes that he couldn't explain to anybody. He gave Daichi the part of it he could.
+Sho gave him the part he could say.
 
 "I wanted to win," he said. "More than I thought I would."
 
@@ -164,13 +164,13 @@ On the other side of the gym, Tanaka had Daichi and Sugawara cornered by the bal
 
 "Did you know? Did you know they could do that? Was that the plan the whole time?"
 
-"No," said Daichi. "We hoped they'd learn to work together. Ten plus ten. Make twenty."
+"No," said Daichi. "We hoped they'd learn to work together."
 
 "And?"
 
-"And Kageyama took everything Hinata had and multiplied it." Daichi shook his head, smiling. "Ten times ten."
+"And Kageyama found a way to use everything Hinata has." Daichi shook his head, smiling. "Nobody planned that."
 
-Sho, wiping down a ball at the cart, heard it and did the sum without meaning to. Ten times ten was a hundred. He'd got one dig in set 1 that changed nothing, and one dig in set 2 that changed one point.
+Sho, wiping down a ball at the cart, heard it and counted his own share. He'd got one dig in set 1 that changed nothing, and one dig in set 2 that changed one point.
 
 He put the ball in the cart.
 
@@ -202,7 +202,7 @@ Hinata already had his on and was running laps of the gym with his arms out like
 
 The gym door banged open.
 
-A small man in glasses and a green track jacket over a shirt and tie came in at a near run, waving a sheet of paper. His hair was a mess. He was about Hinata's height and looked about twenty, though he was apparently a teacher.
+A small man in glasses and a cardigan over a shirt and tie came in at a near run, waving a sheet of paper. His hair was a mess. He was about Hinata's height and looked barely older than the third years, though he was apparently a teacher.
 
 "Everyone! I have news!"
 

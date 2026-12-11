@@ -68,7 +68,7 @@ Number 4 hit it straight into them. It came straight back down on Seijoh's side,
 
 The Seijoh bench groaned out loud. Kageyama landed and turned away. Tsukishima landed and walked back to his. Neither of them said a word about it, and Tanaka, between them, looked from one to the other as if he were waiting for a fight, and then grinned, because there wasn't one.
 
-After that the score went up in ones and twos. Kageyama served two points, the second a hard one their libero shanked into the stands, and then Seijoh sided out, 19-17. Tanaka put Karasuno back on serve with a cross into the open court, 20-17. Tanaka served one point, 21-17. Seijoh dug the next one, and number 4 hit it off Tsukishima's hands, 21-18, and scored twice more after that, 21-20. Daichi hit one off the block and out, 22-20.
+After that the score went up in ones and twos. Kageyama served two points, the second a hard one their libero shanked into the stands. Tanaka hit a cross into the open court and served a point after it. Then number 4 scored three in a row for Seijoh, the first off Tsukishima's hands, and it was 21-20 before Daichi hit one off the block and out, 22-20.
 
 Tsukishima's serve pulled their libero wide, and number 4's hit went straight into Daichi's hands at the net and back down on Seijoh's side. 23-20. Tsukishima served again, deep. Seijoh's pass went wide, their setter had to bump a high ball out to number 4, and Sho and Daichi jumped with him. Number 4 hit over both of them and long, past the end line.
 
@@ -174,4 +174,4 @@ Hinata was screaming with both arms up, and Tanaka was screaming with him, and K
 
 Sho looked across the net.
 
-Oikawa hadn't moved. He was standing where he'd come down after the dig he hadn't made, turned halfway toward the spot where the ball had hit the floor. He was smiling. It was small and sharp, a different thing from the face he gave the balcony, and it was pointed at Kageyama.
+Oikawa hadn't moved. He was standing where the ball had gone past him, turned halfway toward the spot where the ball had hit the floor. He was smiling. It was small and sharp, a different thing from the face he gave the balcony, and it was pointed at Kageyama.

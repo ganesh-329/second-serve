@@ -14,9 +14,9 @@ Sho drank. The water had gone warm.
 
 ---
 
-After the timeout Tanaka went back to serve and put two in a row deep into the corner, hard and flat and angry, and Seijoh passed both of them off the court. 21-16. He served the third into the net, 21-17, and stood at the end line with both hands on his head, saying something to himself that Daichi pretended not to hear.
+After the timeout Tanaka went back to serve and put two in a row deep into the corner, hard and flat and angry, and Seijoh passed both of them off the court. He served the third into the net, 21-17, and stood at the end line with both hands on his head, saying something to himself that Daichi pretended not to hear.
 
-Seijoh came back with two straight points off their right side, both over a block Sho got to late, with his hands still rising when the ball went past them. 21-19. Then Daichi got a high ball on the right and put it off the tape and down, 22-19, and Tsukishima went back to serve.
+Seijoh came back with two straight points off their right side, both over a block Sho got to late, with his hands still rising when the ball went past them. Then Daichi got a high ball on the right and put it off the tape and down, 22-19, and Tsukishima went back to serve.
 
 His first serve Seijoh passed badly, straight back over the net, and Hinata put the overpass down. 23-19. His second hit the tape, rolled along it, and fell on Seijoh's side, and Tsukishima looked at it as if it had embarrassed him. 24-19.
 

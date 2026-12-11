@@ -66,9 +66,9 @@ On the next dead ball he walked over again. Hinata, in the back row, had just ru
 
 "Kageyama-kun. Their tall middle. Does he watch you, or the hitter?"
 
-"Me." Kageyama answered before the question was over. "Kindaichi watches the setter. He always did. At Kitagawa Daiichi, in practice, he'd be across from me in six on six and watch my hands. Every day. For three years. He knows which way my wrists turn before I do. If I show him the direction early, he's there. He was the best blocker we had. He went up for everything, he never..."
+"Me." Kageyama answered before the question was over. "Kindaichi watches the setter. He always did. At Kitagawa Daiichi, in practice, he'd be across from me in six on six and watch my hands. Every day. For three years. If I show him the direction early, he's there. He went up for everything, he never..."
 
-He stopped. It was more words in a row than Sho had ever heard from him.
+He stopped.
 
 Kageyama looked across the net. Kindaichi was at the net post on their side, shaking out his hands, with his back to them.
 

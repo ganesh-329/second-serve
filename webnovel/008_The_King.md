@@ -248,7 +248,7 @@ On Sho's side of the net, Tsukishima stretched his arms over his head and looked
 
 Hinata could. His ears had gone red. Kageyama's shoulders had gone tight.
 
-Daichi blew the whistle. Tsukishima served first, an easy float, hit with no spin so it wobbled.
+Daichi blew the whistle. It was best of three sets, to 25. Tsukishima served first, an easy float, hit with no spin so it wobbled.
 
 Tanaka passed it. Kageyama set him high on the left, and Tanaka came in fast and hard. Tsukishima went up to block, and Tanaka hit it straight down the line, past Tsukishima's outside hand, into the floor.
 
