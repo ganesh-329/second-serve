@@ -86,7 +86,7 @@ He poured a glass of milk, drank it standing at the sink, and rinsed the glass. 
 
 Mio picked up the barley tea and drank the whole cup in one go, with her eyes on the window.
 
-His mother tied the bento into the blue furoshiki. Then she wrapped a frozen bottle of barley tea in a hand towel and wedged it against the box.
+His mother tied the bento into the blue furoshiki, the square of cloth she wrapped everything in. Then she wrapped a frozen bottle of barley tea in a hand towel and wedged it against the box.
 
 "The bottle keeps the katsu cold till lunch. Drink it when it melts."
 

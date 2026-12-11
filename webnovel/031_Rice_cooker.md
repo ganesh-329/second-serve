@@ -134,7 +134,7 @@ Asahi looked at it, scooped it into a bowl, and started a second pot. He measure
 
 "Itadakimasu!"
 
-They ate like animals. Ukai had said that eating was training, and nobody had needed to be told twice. Tanaka went back for seconds three times. Hinata went back four times and then lay on the tatami holding his stomach, announcing that he could see the Sanzu River.
+They ate like animals. Ukai had said that eating was training, and nobody had needed to be told twice. Tanaka went back for seconds three times. Hinata went back four times and then lay on the tatami holding his stomach, announcing that he was dying and it had been worth it.
 
 "It's curry," said Kageyama.
 
