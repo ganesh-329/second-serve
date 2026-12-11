@@ -70,7 +70,7 @@ He stood there with his arms half out and looked at the ball rolling away toward
 
 ---
 
-They lined up at the net, bowed, and thanked each other for the match. "Arigatou gozaimashita!"
+They lined up at the net and bowed. "Arigatou gozaimashita!"
 
 Then Hinata ducked under the net and walked straight up to Tsukishima with his hand out.
 

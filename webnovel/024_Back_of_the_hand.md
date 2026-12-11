@@ -56,7 +56,7 @@ Hinata thought about that, and seemed to decide it was a reason, and went up. Ka
 
 Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school, and listened.
 
-The third-year floor was louder than the first. He heard Hinata's "Shitsurei shimasu!" at a classroom door, the excuse-me you owe a senior's room, much too loud. He heard somebody in the room call, "Azumane! Some first years here for you!" He heard Sugawara's voice, surprised and warm, coming over to make introductions.
+The third-year floor was louder than the first. He heard Hinata's "Shitsurei shimasu!" at a classroom door, much too loud. He heard somebody in the room call, "Azumane! Some first years here for you!" He heard Sugawara's voice, surprised and warm, coming over to make introductions.
 
 Then he heard a voice he didn't know. Low and soft and a little careful, the voice of somebody big who'd spent years trying to take up less room.
 

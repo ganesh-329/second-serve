@@ -68,7 +68,7 @@ Suga explained it with his hands. The verb endings changed if the sentence was a
 
 "This ending," said Suga, tapping it with his pencil, "means somebody important. So it's the emperor. It tells you who. You just have to hear it."
 
-Sho looked at the sentence. It began *Ima wa mukashi*, the old way of saying *long ago*. He read it again under his breath, listening to the endings.
+Sho looked at the sentence. It began *Ima wa mukashi*. He read it again under his breath, listening to the endings.
 
 "...The emperor's crying."
 

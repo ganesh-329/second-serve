@@ -10,7 +10,7 @@ Sho bowed back. He took the flyer. He put it in the bin by the vending machines,
 
 He knew how clubs went. Soccer at nine, because his friend Daisuke did soccer, until Daisuke moved to Nagoya. Swimming at ten, until the coach started timing them. Kendo at eleven, for four months, until a thirteen-year-old hit him on the wrist so hard he couldn't hold chopsticks, and he understood that the older kids were allowed to do that, and would keep doing it, and that the point of kendo was to get better at being hit. He'd stopped going. Nobody had made a fuss. By twelve he'd stopped trying new ones, and by fifteen nobody asked anymore except his mother.
 
-She'd asked that morning, holding out his bento, the boxed lunch she packed him every day.
+She'd asked that morning, holding out his bento.
 
 "Just try one," she'd said. "One thing. Something you'd actually like."
 
@@ -26,7 +26,7 @@ Mio had looked up from her cereal. She was ten and still had her pajama top on o
 
 He hadn't had an answer to that. The entry form had come home in his bag on Friday, and it was in his blazer pocket now, folded in four, blank. Every first year got one. You were supposed to hand it in by the end of the month.
 
-He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini, the corner shop by the station, would still have steamed nikuman buns this late in the season.
+He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini by the station would still have nikuman this late in the season.
 
 Shouting came out of the second gym.
 

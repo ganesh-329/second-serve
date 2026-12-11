@@ -66,7 +66,7 @@ Ukai lowered the marker. "Who told you that?"
 
 "...Television."
 
-"The local channel reran last year's prelims at 5 p.m. I taped it." Sho considered. "I also taped twenty minutes of a cooking show by accident." It had been about meat and potato stew. "Do you want to know how to make nikujaga?"
+"The local channel reran last year's prelims at 5 p.m. I taped it." Sho considered. "I also taped twenty minutes of a cooking show by accident. Do you want to know how to make nikujaga?"
 
 "Do I look like I want to know how to make..."
 

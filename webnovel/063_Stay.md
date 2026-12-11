@@ -22,7 +22,7 @@ Sho read it twice. Then he folded it back along Dad's creases and put it beside 
 
 "Yes. To Shiratorizawa."
 
-"Good," said Mio, and ate her natto, sticky fermented soybeans over rice.
+"Good," said Mio, and ate her natto.
 
 "Mio," said Mom, from the stove.
 
@@ -100,7 +100,7 @@ On Sunday the burning had come on the first serve he took at 18-20, before the l
 
 ---
 
-Outside the station there was a taiyaki stand with a striped awning and a man in a headband turning the molds for the little fish-shaped cakes over a flame. Mom stopped in front of it.
+Outside the station there was a taiyaki stand with a striped awning and a man in a headband turning the molds over a flame. Mom stopped in front of it.
 
 "Red bean?"
 

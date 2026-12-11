@@ -96,7 +96,7 @@ But the twenty-nine-year-old in him hadn't sat in a high school classroom for el
 
 In math, the teacher wrote a quadratic on the board, and Sho looked at it with both lives' worth of school behind him and had no idea how to solve it.
 
-At lunch he opened his bento. His mother had made it at six with the edamame bag still on the counter: rice, a whole row of tamagoyaki, the rolled egg, karaage, fried chicken, a lot more rice under that, and a note on a strip of paper under the lid that said *eat all of it*. He ate all of it. He was hungry the way he hadn't been hungry in years, in either life.
+At lunch he opened his bento. His mother had made it at six with the edamame bag still on the counter: rice, a whole row of tamagoyaki, karaage, a lot more rice under that, and a note on a strip of paper under the lid that said *eat all of it*. He ate all of it. He was hungry the way he hadn't been hungry in years, in either life.
 
 Then he went down to the vending machines by the stairs, because he wanted a drink, and Kageyama was there.
 

@@ -228,7 +228,7 @@ His mother had gone to bed. A plate of ginger pork sat on the table under cling 
 
 Mio was on the sofa with the TV on low, pretending to be asleep. She opened one eye.
 
-"Okaeri," she said, to welcome him home.
+"Okaeri," she said.
 
 "Tadaima."
 

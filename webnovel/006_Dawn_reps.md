@@ -8,7 +8,7 @@ He went downstairs in his socks with his bag over his shoulder, planning to be g
 
 His mother stood at the counter in her cardigan, pressing rice between her palms. Two onigiri already sat on a plate, wrapped in plastic. A third was taking shape.
 
-He looked at her hands before she said anything. They were pink from the hot rice, and they were turning the ball of it the way they did for salmon, with the dent pressed in the middle for the filling, and the little pot of flaked salmon was open on the counter beside the cutting board, and the jar of umeboshi, the sour pickled plums, was still in the fridge door with its lid on.
+He looked at her hands before she said anything. They were pink from the hot rice, and they were turning the ball of it the way they did for salmon, with the dent pressed in the middle for the filling, and the little pot of flaked salmon was open on the counter beside the cutting board, and the umeboshi jar was still in the fridge door with its lid on.
 
 "Mom. It's 4:40."
 
@@ -22,9 +22,9 @@ He did hate umeboshi. He had since he was four. The man in the other half of his
 
 She put all three onigiri in a cloth bundle and tied the corners and held it out.
 
-"Ittekimasu," he said at the door, to say he was going.
+"Ittekimasu," he said at the door.
 
-"Itterasshai," she said, to see him off. A pause. "Wear the jacket. It's cold."
+"Itterasshai," she said. A pause. "Wear the jacket. It's cold."
 
 It was six degrees. He wore the jacket.
 
@@ -79,7 +79,7 @@ He ate the first bun in three bites while he wrestled the door open. The second 
 
 ---
 
-Inside, the gym smelled of cold wood and somebody's old knee pads. Hinata bowed at the door and shouted "Onegaishimasu!" at the empty court, the please that players say to a gym on the way in. Kageyama bowed too, shorter and stiffer. Sho found himself bowing before he'd decided to. The older half of him had done it every morning for twelve years, and the habit had come back with everything else.
+Inside, the gym smelled of cold wood and somebody's old knee pads. Hinata bowed at the door and shouted "Onegaishimasu!" at the empty court. Kageyama bowed too, shorter and stiffer. Sho found himself bowing before he'd decided to. The older half of him had done it every morning for twelve years, and the habit had come back with everything else.
 
 They put the net up in the blue light from the high windows. Hinata stood on the post base to reach the top and nearly fell off. Kageyama fixed the antenna, the striped rod that marks the edge of the net, three times. Tanaka sat on the edge of the stage with his jacket zipped up to his chin and supervised, which mostly meant pointing.
 

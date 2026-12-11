@@ -260,7 +260,7 @@ Kageyama's head turned. "Ha?"
 
 Kageyama looked at him for three steps. Then he looked at the road.
 
-"Boke," he said, calling him an idiot with not much in it.
+"Boke," he said, with not much in it.
 
 Sho walked on Kageyama's other side, with his legs aching all the way up the backs now as well as the fronts. Kageyama had come all this way for a man who wasn't there when he arrived. Nishinoya was coming in every day for a man who wasn't there either. Sho's ring finger throbbed inside its tape where his hand was on the strap of his bag.
 

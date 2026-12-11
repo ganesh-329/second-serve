@@ -48,7 +48,7 @@ He was leaning on the gatepost with his jacket over his shoulders, and when Kara
 
 "Hey, hey. Don't look at me like that," Oikawa said. "I came to say good game."
 
-He turned to Hinata, and used the -chan you'd put on a little kid's name. "Shrimpy-chan. That jump of yours. And the speed. And that quick." He shook his head, slowly. "Amazing. Really."
+He turned to Hinata. "Shrimpy-chan. That jump of yours. And the speed. And that quick." He shook his head, slowly. "Amazing. Really."
 
 Hinata started to glow.
 
@@ -216,7 +216,7 @@ Mio looked at his face. Then her eyes dropped, very fast, to his knees, and then
 
 "Definitely luck."
 
-He sat down on the step in the genkan, the sunken entry inside the front door, to take his shoes off, and it was a mistake. His thighs had decided that sitting was where they were staying. He got the first shoe off. He sat there holding it.
+He sat down on the step in the genkan to take his shoes off, and it was a mistake. His thighs had decided that sitting was where they were staying. He got the first shoe off. He sat there holding it.
 
 His mother came out of the kitchen, drying her hands, and looked at him sitting on the step with one shoe in his hand.
 
@@ -224,7 +224,7 @@ His mother came out of the kitchen, drying her hands, and looked at him sitting 
 
 "Practice match."
 
-"We'll have sekihan tomorrow," she said, the red bean rice she made for good news. She looked at his legs, and at the shoe, and held out her hand. He took it, and she pulled, and he came up off the step with a noise he hadn't meant to make. "Dinner first. Then the bath. A long one."
+"We'll have sekihan tomorrow," she said. She looked at his legs, and at the shoe, and held out her hand. He took it, and she pulled, and he came up off the step with a noise he hadn't meant to make. "Dinner first. Then the bath. A long one."
 
 She went back to the kitchen.
 

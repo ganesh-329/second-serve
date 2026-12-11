@@ -1,6 +1,6 @@
 # Rice cooker
 
-The camp building smelled like old tatami, the straw mats on every floor, and somebody else's laundry detergent, and Hinata ran through every room of it in under two minutes.
+The camp building smelled like old tatami and somebody else's laundry detergent, and Hinata ran through every room of it in under two minutes.
 
 "There's a KITCHEN! There's a BATH! There's a room with a TV that doesn't work!"
 
@@ -20,7 +20,7 @@ The rules went up on the wall of the big room in Takeda-sensei's neat handwritin
 
 Kiyoko went home at night. Ukai went home to the shop, after informing them that if anyone broke anything he would personally break them.
 
-That left Takeda-sensei, the team, and a row of futon bedrolls on the tatami.
+That left Takeda-sensei, the team, and a row of futons on the tatami.
 
 Daichi held out his hand to Sho.
 
@@ -134,7 +134,7 @@ Asahi looked at it, scooped it into a bowl, and started a second pot. He measure
 
 "Itadakimasu!"
 
-They ate like animals. Ukai had said that eating was training, and nobody had needed to be told twice. Tanaka went back for seconds three times. Hinata went back four times and then lay on the tatami holding his stomach, announcing that he could see the Sanzu River, the one the dead cross.
+They ate like animals. Ukai had said that eating was training, and nobody had needed to be told twice. Tanaka went back for seconds three times. Hinata went back four times and then lay on the tatami holding his stomach, announcing that he could see the Sanzu River.
 
 "It's curry," said Kageyama.
 

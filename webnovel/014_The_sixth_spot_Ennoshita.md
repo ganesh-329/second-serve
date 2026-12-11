@@ -66,9 +66,9 @@ He went up to class.
 
 ---
 
-At lunch Narita turned his chair around the way he always did and put his bento on the corner of Ennoshita's desk. Kinoshita came over from class 2-2, down the hall, with a carton of milk and a yakisoba bread, a soft roll stuffed with fried noodles. He pulled up a chair from the empty desk by the window.
+At lunch Narita turned his chair around the way he always did and put his bento on the corner of Ennoshita's desk. Kinoshita came over from class 2-2, down the hall, with a carton of milk and a yakisoba bread. He pulled up a chair from the empty desk by the window.
 
-Ennoshita had a melon bread, the round sweet kind with the sugar crust. He'd been eating it for a minute when Narita leaned over and looked.
+Ennoshita had a melon bread. He'd been eating it for a minute when Narita leaned over and looked.
 
 "You're eating it upside down."
 

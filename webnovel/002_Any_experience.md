@@ -66,7 +66,7 @@ At the corner by the vending machine the streetlight had just come on. He stoppe
 
 He walked the rest of the way.
 
-"Tadaima," he called, to say he was home.
+"Tadaima," he called.
 
 His mother came out of the kitchen before he'd got his first shoe off. She was wiping her hands on a towel, and she stopped in the hallway when she saw him.
 
@@ -106,7 +106,7 @@ He put his hands together.
 
 "Itadakimasu," he said.
 
-He said it properly, the thanks you give before a meal: both hands, a little bow of the head, the whole word.
+He said it properly: both hands, a little bow of the head, the whole word.
 
 Across the table, Mio stopped with her spoon in the air.
 
