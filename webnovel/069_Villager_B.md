@@ -1,0 +1,163 @@
+# Villager B
+
+He did Classical with Suga every day after that, in the library, at the window table, the way he'd asked.
+
+On Thursday it was 44. On Friday it was 47. Suga marked them in red and pushed them back across the table, and they did English for Suga after, every day, and Suga's practice scores went eight out of ten, then nine.
+
+On Friday, at lunch, Hinata came running down the first-year corridor shouting "YACHI-SAN!" at the top of his voice.
+
+Yachi went out into the corridor, pale, and the two of them stood by the window outside 1-5 for most of lunch: Hinata talking with both hands, Yachi listening with her hands clutched to her chest. Sho was at his desk at the back by the window, with his Classical book open and his bread, and Hinata's voice came through the open door the way it came through most walls. Mostly Sho heard the shape of it, rising and falling, very fast.
+
+Once a single word came through clearly, because Hinata shouted it.
+
+"*VILLAGER!*"
+
+Sho knew it from games and school plays, where the extras at the back had letters for names, Villager A, Villager B, and one line each.
+
+Sho closed his Classical book, picked up his bread, and went to the library.
+
+---
+
+On Monday morning there was a poster on the noticeboard in the main corridor.
+
+It was the size of two sheets of drawing paper side by side. A black crow with its wings wide, cut out of shadow against white, and behind it the outline of Karasuno's gym in thin lines, and along the bottom in neat block letters *KARASUNO HIGH SCHOOL VOLLEYBALL CLUB*, and under that, smaller: *Please support our journey.* There was a donation box by the office and a list of the dates of the two trips.
+
+People stopped to look at it all morning, teachers too. Sho stopped on his way to homeroom.
+
+Every feather in the crow's wings had its own edge. Somebody had sat up late with a sharp knife.
+
+In 1-5, Yachi was at her desk in the front row with her head down on her arms, and there was a small bandage on her left thumb. Her two friends were standing over her saying *Hitoka, everybody's looking at it, everybody*, and Yachi was saying into her arms, "Don't. Please. Thank you. Don't."
+
+At practice that afternoon she came in with Kiyoko in a tracksuit a size too big for her, holding a clipboard to her chest. Before the warm-up she went to Takeda-sensei, who was by the door with his own notebook, and held out a sheet of paper with both hands, bowing over it.
+
+It was the club registration form. At the bottom, in the box for a parent's seal, there was a red seal, pressed carefully, a little crooked.
+
+Takeda-sensei took it in both hands and bowed back.
+
+Then Daichi called everyone in and said, "This is Yachi Hitoka-san. She's going to be a manager," and Yachi bowed so low and so fast her clipboard hit her knees.
+
+"I'm Yachi! I'll do my best! Please take care of me! I don't know anything! Sorry!"
+
+Tanaka and Noya, side by side in the front row, looked at each other, then at Yachi, then at Kiyoko, standing beside her, and their eyes filled up together.
+
+"A second... manager..." said Noya.
+
+"Kiyoko-san brought us... a second manager..." said Tanaka.
+
+"Don't cry at her," said Daichi.
+
+---
+
+The exams started on Tuesday: three days of them, the first-semester end-of-term exams, two or three subjects every morning and then home at noon. The desks were pulled apart into rows, the blinds were half down against the July sun, and the gym was locked all week.
+
+On Tuesday Sho woke at 4:14. He lay in the dark and listened to the house, the water heater ticking, a car going past at the bottom of the street, and then got up and did thirty minutes of verb endings at his desk under the lamp. When he went downstairs his mother was already at the counter in her cardigan making onigiri, and there was a cup of tea poured and going cold at his place.
+
+Math and English were on Tuesday. He finished both early and went through them twice and put his pencil down and looked out at the hills behind the gym, dark green now that it was summer.
+
+Classical was Thursday, second period.
+
+On Wednesday the exams finished at noon, and at one o'clock Suga was at the window table in the library with the old paper-covered book. His own exams ran on the same days, with English on Thursday, the same day as Sho's Classical, and he'd come in on his own revision afternoon.
+
+"Last one," said Suga, and slid a practice paper across. "Then you go home and sleep, and I go home and cry over English."
+
+Sho did it in fifteen minutes. Suga marked it in red.
+
+*51.*
+
+"Better," said Suga. "You're still guessing when the sentence doesn't say who." He turned the paper around and tapped a sentence. "This one. Who's speaking?"
+
+Sho looked. "The monk."
+
+"The lady. Look at the verb."
+
+He looked at it. *Mōsu*. A humble verb, for speaking to someone above you.
+
+"She's speaking to him," said Sho slowly. "She's lower than him. So she uses the humble one."
+
+"So when the subject goes, look at the verb, and ask who's lower," said Suga. "Most of the time, the one using the humble word is the one doing it. Listen for who's bowing."
+
+Sho looked at the sentence a while longer.
+
+"Who's bowing," he said.
+
+"Who's bowing." Suga capped the red pen and pushed his own blue book across the table. "Now. Ten minutes. Make me pass English."
+
+---
+
+The Classical exam was in 1-5's own room, with Ishikawa-sensei at the front with the papers face down in a stack and the blinds down on the left side, so that the light came in long gold bars across the floor and the backs of the desks.
+
+Sho sat at the back by the window. In the front row by the door, Yachi had her pencil case open and three pencils lined up in a row, all sharpened to the same length, her bandaged thumb resting on the edge of the desk.
+
+"Begin."
+
+The papers turned over all around the room at once.
+
+He did the grammar section the way Suga had taught him, the way he'd learned to hear a pass. He read each one under his breath with his lips barely moving and listened to the shape of it, and most of the time the ending told him what it was. There were fifteen. He was sure of eleven and put a small dot beside the other four.
+
+The passage was long. A courtier from the capital travelling to a temple in the mountains in winter, snow on the pines, a conversation with an old priest. In the third sentence the subject slid away from him. Somebody was speaking to somebody, and the sentence didn't say who.
+
+He sat with his pencil over the paper.
+
+*Who's bowing.*
+
+He read the verb again under his breath. *Mōshikeru.* The humble one. Somebody lower, speaking to somebody higher. In the world of the passage the courtier was a man from the capital, and the priest was an old man in a hut on a mountain.
+
+So the priest was answering the courtier. He wrote it down.
+
+It went on like that for forty minutes. Sometimes he heard it, right there, the way he heard Daichi's passes, the same every time. Sometimes the subject went and he listened for who was bowing, and sometimes that told him and sometimes it didn't, and then he guessed, and put a dot, and went on.
+
+At forty minutes he went back to his dots and changed two of them.
+
+"Pencils down."
+
+The papers went forward along the rows, hand to hand. In the front row Yachi had already put her three pencils back in their case, side by side. She turned around in her chair and looked along the window row until she found him, and mouthed something.
+
+He couldn't read it from there. She turned back around and put her hands in her lap.
+
+---
+
+The results came back on Friday, the last day of term, the day before the bus.
+
+Math, 94. English, 98. Classical came last, after lunch. Ishikawa-sensei read out the names, and you went up and took yours and walked back to your desk with it folded so nobody could see the number.
+
+He sat down at his desk by the window and unfolded it.
+
+*58.* In red, in the top right corner, circled. And under it, in Ishikawa-sensei's small handwriting: *Subjects in the passage much improved.*
+
+Who's bowing.
+
+He folded it and put it in the inside pocket of his bag next to the permission form in its clear plastic folder, where Dad had zipped it shut nearly two weeks ago, and zipped the pocket shut again.
+
+At the end of the day the door of 1-5 banged open and Tanaka came in, which second years did not do, waving a test paper over his head.
+
+"KIYOSE! 31!" He slapped it down on Sho's desk. *31*, in red, circled. "CLASSICAL! 31! I PASSED!"
+
+Half of 1-5 had turned around to look at him. In the front row Yachi had gone rigid in her chair.
+
+"Congratulations, senpai," said Sho.
+
+"Noya got 34 in English! We're BOTH going! Saeko-nee made us do it till two in the morning!" Saeko was his sister; *-nee* meant *big sister*. Tanaka picked his paper back up and held it at arm's length, beaming at it. "31. Beautiful. What'd you get?"
+
+"58."
+
+Tanaka lowered the paper.
+
+"...That's private," he said, and turned around and walked out again.
+
+Sho picked up his bag and followed him out into the corridor. Tanaka was already gone, down the stairs, still yelling. The corridor was full of first years with their bags, the end-of-term noise, and Sho was at the stairs end of it when the sound started, from the doorway of 1-1, right beside him.
+
+It was Hinata, letting out a long wail that rose and fell like a siren going past. He was standing in the doorway holding a test paper by one corner, the way you'd hold something dead. There was a number in the top corner of it, small and red and circled twice.
+
+Further down the corridor, Kageyama came out of 1-3 with a paper in his hand, folded, held down by his side. He was walking slowly, and he saw Hinata in the doorway, and Hinata saw him.
+
+"...English," said Hinata.
+
+"English," said Kageyama.
+
+They stood there ten meters apart, holding their papers, while everybody else went past them toward the stairs.
+
+Sho stood at the top of the stairs with his bag on his shoulder and did the arithmetic, because he couldn't not.
+
+Tomorrow at six in the morning the bus left for Tokyo. Tomorrow at nine, in this building, Hinata and Kageyama would be sitting a make-up test.
+
+Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. There'd be no quick, and no Hinata pulling two blockers across the net every time he ran. Their blockers would have nothing to do but wait for the hitters on the wings, and Sho wanted to be one of those hitters. There'd be two empty places in the lineup, and Ukai would have to fill them with somebody.
