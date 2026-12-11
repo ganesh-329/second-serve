@@ -1312,7 +1312,7 @@ The first referee looked at him. Lifted his hand.
 
 Whistle.
 
-*Eight.*
+*Eight seconds to serve.*
 
 *First serve in a real match. Just get it in, like Coach said.*
 
