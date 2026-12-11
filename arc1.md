@@ -5083,7 +5083,7 @@ Daichi climbed up on his chair on the other side of the net with the cart beside
 
 "There's an INVISIBLE chair! Sit on it!"
 
-Sho pushed his hips back, the way he'd have told any fifteen-year-old to do it, and his weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
+Sho pushed his hips back. It was the first thing he'd have told any fifteen-year-old, and he'd needed a second year to tell him. His weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
 
 "Like that?"
 
@@ -5497,7 +5497,7 @@ Sho stayed where he was, with the 40 yen in his hand now, and turned back to the
 
 Through the glass, the man behind the counter had put down his magazine. He'd bent down behind the register, out of sight, and come up again with a sheet of paper in his hand, one that had gone under the counter when the stack fell, that Sho had missed. It had a table on it in ruler lines, days across the top. Takeda-sensei's Golden Week sheet.
 
-Ukai held it up to the light from the drinks fridge and read it, top to bottom, slowly, with the unlit cigarette in the corner of his mouth. At the bottom, he stopped. Whatever was written in the last box, he read it twice.
+Ukai held it up to the light from the drinks fridge and read it, top to bottom, slowly, with the unlit cigarette in the corner of his mouth. At the last column he stopped. The last day was the Nekoma match, and he read that box twice.
 
 Then he folded the sheet in half, and put it in the pocket of his apron, and picked his magazine back up, and stared at the same page, and left it open there.
 
