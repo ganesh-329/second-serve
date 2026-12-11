@@ -5625,7 +5625,7 @@ Every so often Ukai got down off the chair and went over to Takeda-sensei on the
 
 "Tsukishima. Arms are fine. Doesn't want it."
 
-"The small one. Hinata. Hopeless. Fast, though. Write down fast."
+"The small one. Hinata. Hopeless. But he's fast. Write that down."
 
 "Tanaka. Good. Loud."
 
