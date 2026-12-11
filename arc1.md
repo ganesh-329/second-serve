@@ -7367,9 +7367,9 @@ Before the first whistle, a tall Nekoma first year with short spiky hair and a v
 
 On the bench, Takeda-sensei leaned over to Sho with the face of a man who'd done his reading.
 
-"Do you know what they call this match up? Karasuno and Nekoma. Crows and cats." He held up a finger. "The Battle at the Garbage Dump."
+"Crows and cats, Kiyose-kun." He held up a finger. "The Battle at the Garbage Dump. At last."
 
-"That's a terrible name, sensei."
+"It's still a terrible name, sensei."
 
 "Isn't it wonderful?"
 
@@ -7483,7 +7483,7 @@ The first ball came to him on the next rally. A float serve, wobbling, from Yama
 
 Before the toss, Sho looked everywhere. Setter. Middle. Kuroo's hands. Yaku's feet. Then the server hit it, and the ball was his until he passed it, and he kept his eyes on it.
 
-It went to Kageyama's hands like it had been mailed there.
+It went straight to Kageyama's hands.
 
 "NICE RECEIVE!" Nishinoya yelled from behind him.
 
@@ -7497,7 +7497,7 @@ Yamamoto served again. Sho passed again, clean, and this time Kageyama set him, 
 
 "Sit down," said Ukai.
 
-Karasuno rotated. Sho slid to the back left and breathed. His neck turned, left, right, left. Every look went into his memory, and his memory was filling up nicely.
+Karasuno rotated. Sho slid to the back left and breathed. His neck turned, left, right, left. Every look went into his memory.
 
 On the other side of the net, Kenma was looking at him.
 
@@ -7621,7 +7621,7 @@ Then 20 to 21. Then 22 to 24.
 
 Set point for Nekoma.
 
-At the net, Hinata said something to Kageyama, leaning in like the ball owed him money. Kageyama said something back.
+At the net, Hinata said something to Kageyama, leaning in close. Kageyama said something back.
 
 Kageyama gave him the next one.
 
@@ -7685,7 +7685,7 @@ He wrote one word in it.
 - Ukai: "Set 2. Same rotation. Same call. You go in when I say." Sho boxed "Kenma" in the notebook.
 - No status card this chapter (no rank change).
 - Next: Ch 19, sets 2 and rematches. Sho goes back in with 2 checks; Kuroo targets him; Nekoma wins 25-23 and every rematch; Ukai's "not a team yet"; promise of Nationals.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. The lines as the prose now gives them: Inuoka "I just noticed."; Takeda "The Battle at the Garbage Dump." "That's a terrible name, sensei." "Isn't it wonderful?"; Ennoshita "Their libero cheats left on his first step," "The short one. Third year." "Ennoshita-san," "you're a scout." "I'm bench." "We have time." (ch 19 repeats it); Tsukishima "He touched it. He's seen that spike once."; Suga "Your neck's going to be sore tomorrow," "Worth it, Suga-san." "Drink this anyway." (the neck "like a desk fan"; ch 40 Kenma: "like a fan"); Ukai "Tanaka's rotation. Receive first, then swing."; Kenma's look "a scanner over a barcode" (ch 17), "Every look went into his memory", "He'd been read. And now he'd been passed along." (ch 17's "already finished with him"); Kenma's sets "One beat. Maybe less."; "Twelve snapshots in about five seconds" (ch 36 quotes it); "Two pictures. Both of them his."; Yamamoto's kill two meters to Sho's right; "For exactly one breath", hands flat on knees (ch 40 Kenma); Takeda "I marked every touch in your rotations," "In case the notebook wants company."; Ennoshita "Your feet stopped before your eyes did." "You were looking at three things and your feet were waiting to be told."; "He'd done it himself, a hundred times, in a dark room."; Ukai "Set 2," "Same rotation. Same call. You go in when I say."; the notebook entries word for word (digits are counts). Kuroo's notebook line "Kuroo's hands at the net, open early, steering instead of stopping." stays as written (ch 44, arc3, quotes it word for word).
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. The lines as the prose now gives them: Inuoka "I just noticed."; Takeda "The Battle at the Garbage Dump. At last." "It's still a terrible name, sensei." "Isn't it wonderful?"; Ennoshita "Their libero cheats left on his first step," "The short one. Third year." "Ennoshita-san," "you're a scout." "I'm bench." "We have time." (ch 19 repeats it); Tsukishima "He touched it. He's seen that spike once."; Suga "Your neck's going to be sore tomorrow," "Worth it, Suga-san." "Drink this anyway." (the neck "like a desk fan"; ch 40 Kenma: "like a fan"); Ukai "Tanaka's rotation. Receive first, then swing."; Kenma's look "a scanner over a barcode" (ch 17), "Every look went into his memory", "He'd been read. And now he'd been passed along." (ch 17's "already finished with him"); Kenma's sets "One beat. Maybe less."; "Twelve snapshots in about five seconds" (ch 36 quotes it); "Two pictures. Both of them his."; Yamamoto's kill two meters to Sho's right; "For exactly one breath", hands flat on knees (ch 40 Kenma); Takeda "I marked every touch in your rotations," "In case the notebook wants company."; Ennoshita "Your feet stopped before your eyes did." "You were looking at three things and your feet were waiting to be told."; "He'd done it himself, a hundred times, in a dark room."; Ukai "Set 2," "Same rotation. Same call. You go in when I say."; the notebook entries word for word (digits are counts). Kuroo's notebook line "Kuroo's hands at the net, open early, steering instead of stopping." stays as written (ch 44, arc3, quotes it word for word).
 - Open, not changed here (for Ganesh): ch 45 (arc3, Ukai POV) says that in May "the kid had muttered on the bench about Nekoma's back row shifting a step every time their setter touched the ball, and Ukai had looked"; in this chapter Sho only writes it down. Ch 36 (arc2) says the "holds the ball for 1 beat" notebook line was "boxed twice"; here Sho boxes one line (the rule) and, on a fresh page, "Kenma.". By the score path Yamamoto served at 13-11 and 13-12 and Nekoma sided out at 14-13, so he is back row from 14-13 on (back right, then back middle at 14-14 and 14-15): his attacks there are back-row attacks, which the prose doesn't name.
 - Recommended fixes taken (Ganesh, Dec 4): Yamamoto's freeze-rally attack is a back-row attack "from behind the line on the left"; Inuoka has watched only Hinata "since the timeout".
 - Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): "the drawer" and "filed" replaced in ch 17 and here together; "He wrote down what had gone wrong."
