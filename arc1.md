@@ -158,7 +158,7 @@ The other half of his head had already run the last ten seconds back. A hard top
 
 A third year had come around the side of the gym at a jog, carrying two more balls under his arm. He had soft gray hair and a beauty mark under one eye, and he took one look at Sho's face and winced.
 
-"That was my receive," said the orange kid, pointing at himself. "Mine. I'm sorry. Sugawara-san, I'm so sorry." He'd put *-san* on the older boy's name, the polite ending you add for someone older than you.
+"That was my receive," said the orange kid, pointing at himself. "Mine. I'm sorry. Sugawara-san, I'm so sorry."
 
 "Hinata. Okay. Breathe." The third year put the balls down and crouched in front of Sho. "Hi. Don't tip your head back. Forward. Like this." He put two fingers on the back of Sho's head and pushed it gently down. "Pinch here. The soft part. Hinata, there's tissues in my bag. Front pocket."
 
@@ -378,7 +378,7 @@ She thought about it, hard. He could see her doing it.
 
 "I won't."
 
-Mio got down from her chair. She went to the fridge, where the calendar hung on the door, the free one from the bank with the whole year on one sheet and a photo of Matsushima across the top. She took a magnet off the corner of it, around and red, with the bank's logo in white. She found May, and found Golden Week, and put the magnet on it, right in the middle, and pressed it flat with her thumb so it wouldn't slide.
+Mio got down from her chair. She went to the fridge, where the calendar hung on the door, the free one from the bank with the whole year on one sheet and a photo of Matsushima across the top. She took a magnet off the corner of it, round and red, with the bank's logo in white. She found May, and found Golden Week, and put the magnet on it, right in the middle, and pressed it flat with her thumb so it wouldn't slide.
 
 Then she came back and sat down and picked up her spoon and went on eating.
 
@@ -619,7 +619,7 @@ School was strange.
 
 It was the same school as yesterday: the same third-floor classroom, 1-5, the window row, at the back, with the radiator that knocked and a view of the hill behind the gyms. The same teacher, a woman in her fifties who said "Well then" before everything. The same boy in front of him, Okada, who slept through homeroom with his head on his arms. Sho knew all of it. He'd known it for a week.
 
-But the twenty-nine-year-old in him hadn't sat in a high school classroom for eleven years, and he kept noticing things. How small the desks were. The smell of chalk. How every one of the thirty people in the room was so young that it was almost hard to look at, their faces around and soft and worried about the math quiz, and how he was one of them, and his own hands on the desk were the same.
+But the twenty-nine-year-old in him hadn't sat in a high school classroom for eleven years, and he kept noticing things. How small the desks were. The smell of chalk. How every one of the thirty people in the room was so young that it was almost hard to look at, their faces round and soft and worried about the math quiz, and how he was one of them, and his own hands on the desk were the same.
 
 In math, the teacher wrote a quadratic on the board, and Sho looked at it with both lives' worth of school behind him and had no idea how to solve it.
 
@@ -847,7 +847,7 @@ Ennoshita was lying flat on his back on the stage steps with his arm over his ey
 
 Tanaka had gone to the back window, the high one over the fire door, and was standing on the bench under it with his hands on the sill, looking out at the dirt behind the gym. Sho could hear the ball from out there: a toss, a run, a slap, somebody falling.
 
-"MORNING PRACTICE IS AT seven," Tanaka said to the window, very loudly, to nobody. "NOBODY'S ALLOWED IN THIS GYM BEFORE seven. NOBODY."
+"MORNING PRACTICE IS AT SEVEN," Tanaka said to the window, very loudly, to nobody. "NOBODY'S ALLOWED IN THIS GYM BEFORE SEVEN. NOBODY."
 
 He got down off the bench.
 
@@ -1905,9 +1905,7 @@ Kageyama served again, at the corner. Tsukishima took it. Yamaguchi's set drifte
 
 "WATCH WHERE YOU'RE GOING!"
 
-Yamaguchi served, a careful underhand serve that floated over the tape. Hinata passed it badly, and Kageyama had to run, and his set went to Tanaka a little too tight, and Tanaka hit it into Tsukishima's hands. 2-5.
-
-Yamaguchi served again and put it in the net. He stood at the end line looking at the net as if it had moved.
+Yamaguchi's careful underhand serve floated over the tape, Hinata passed it badly, and Tanaka hit Kageyama's tight set into Tsukishima's hands. 2-5. Yamaguchi's next serve went into the net. He stood at the end line looking at the net as if it had moved.
 
 "Sorry," he said, to the gym. "Sorry, Tsukki."
 
@@ -1941,9 +1939,7 @@ Hinata looked at Kageyama.
 
 Kageyama's jaw was set. When he spoke, it came out low and flat.
 
-"It's true," he said. "I set it, and I turned around, and there was nobody. A toss to nobody." He looked at the floor. "Then I was on the bench."
-
-"That's what scares me," said Kageyama.
+"It's true," he said. "I set it, and I turned around, and there was nobody. A toss to nobody." He looked at the floor. "Then I was on the bench. That's what scares me."
 
 Hinata blinked at him. Then he shrugged.
 
@@ -1975,7 +1971,7 @@ The ball cracked off Tanaka's fingertips, spun sideways, and went out past the a
 
 12-11.
 
-It was the first ball he'd hit right in two lives that counted for anything. His palm stung. He could feel his heart in it.
+It was the first ball he'd hit right in this body. His palm stung. He could feel his heart in it.
 
 "Nice kill!" Yamaguchi yelled, and then looked startled that he'd yelled it.
 
@@ -3418,7 +3414,7 @@ Then Daichi came over and put a hand on Hinata's shoulder and told him that it w
 
 "We're counting on you," she said, and went on with the bottles.
 
-Hinata stopped moving altogether. His eyes had gone around and fixed. Four meters away, Tanaka had frozen too, staring at the shoulder Kiyoko had touched.
+Hinata stopped moving altogether. His eyes had gone round and fixed. Four meters away, Tanaka had frozen too, staring at the shoulder Kiyoko had touched.
 
 When they lined up at the net to bow, Sho was across from Kindaichi.
 
