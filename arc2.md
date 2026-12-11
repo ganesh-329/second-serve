@@ -518,7 +518,7 @@ Takinoue came down the alley at twenty past ten, under an umbrella, with a can o
 
 "I have a business," said Shimada.
 
-"You have a net in a parking lot." Takinoue looked at the two of them, wet through. "And kids. Does Keishin know you're doing this?"
+"You have a net in a parking lot." Takinoue looked at the two of them, wet through. "And kids. Does Kei-chan know you're doing this?"
 
 "Keishin knows I've got a lot."
 
@@ -616,7 +616,7 @@ They drank them under the dock roof while the truck unloaded, sitting on the con
 
 "I won't tell him," said Kiyose. "It's yours."
 
-He said it plainly, as if it were a fact about the weather. Yamaguchi turned the bottle around in his hands.
+He said it plainly, as if it were already settled. Yamaguchi turned the bottle around in his hands.
 
 On the way home the rain eased to almost nothing. At the bus stop Kiyose said "See you tomorrow," and went off toward the hill with his big umbrella closed and swinging, and Yamaguchi walked the rest of the way by himself.
 
@@ -644,7 +644,7 @@ Tsukki never asked what anybody was doing. Yamaguchi stood on the step and read 
 - Sho's toss goes to the fourteenth row and drifts back behind his head, so he arches (ch 25: "tossing the float behind you again"). Yamaguchi: "You're throwing it too hard... Like you're putting it on a shelf." Sho gets it to the eleventh row once. "Thank you," with a little bow, as to a senior. This is where Sho starts using Yamaguchi's toss (ch 20 "I'm going to steal it"; ch 23 "Use it right." "My toss."; ch 31 "You used my toss.").
 - **The umbrella** (pays ch 23's "I was there. I held the umbrella." "You held it over yourself."): Sho's big dark blue umbrella with a wooden handle, held over himself.
 - Sho from outside: watches the hand, the toss, the feet, then the ball; left hand on left knee on the dock, unaware (Mio's list, ch 41). Yamaguchi doesn't know what it means. Sho never asks why it's a secret. "I won't tell him. It's yours."
-- Takinoue: "So this is why you don't answer your phone on Sunday mornings. I thought you had a girlfriend." "I have a business." "Does Keishin know you're doing this?" "Keishin knows I've got a lot." Whether Ukai knows stays open.
+- Takinoue: "So this is why you don't answer your phone on Sunday mornings. I thought you had a girlfriend." "I have a business." "Does Kei-chan know you're doing this?" "Keishin knows I've got a lot." Whether Ukai knows stays open.
 - Shimada asks why. Yamaguchi: "Everybody's good at something... Kiyose sees things." Sho: "I'm good at asking." "I want one thing on the court that's mine. So that when they put me in, it's because they need it." "If I tell him and then I can't do it, then I'm the one who tried and couldn't, right in front of him." (Ch 6: "I'm not good at anything." Said here "the second time".)
 - **The pressure serve at "twenty-four all"**: perfect toss; the arm follows through ("the way you'd wave goodbye to somebody at a station"); the ball spins and flies dead straight with no wobble, so Sho passes it easily, clean and high toward the light pole. "It didn't wobble... That one was easy." Yamaguchi understands the serve failed (spin = easy to pass; first serve's dip is the contrast). Shimada: "You waved goodbye... Smack it and freeze, remember? Your arm didn't freeze." "Your hand got scared and tried to help... That's the part I can't teach you out here. Nerves only really come in a gym. When they come, remember what your arm just did." The tape stays ch 31's alone (ch 31's serve is a true float with no spin that hits the tape: a different failure).
 - Sports drinks out of date tomorrow. Sho: "See you tomorrow."
