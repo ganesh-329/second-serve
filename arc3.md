@@ -643,13 +643,13 @@ It was nearly five hours to Tokyo.
 
 Most of the bus slept for the first two. Tanaka slept with his mouth open and his head on Noya's shoulder, and Noya slept with his head on the window. Asahi slept sitting perfectly upright, like a monk. Tsukishima had his headphones on and his eyes shut, and Sho couldn't tell if he was asleep. Yamaguchi slept against Sho's arm, which Sho let him do.
 
-Sho looked out of the window. The motorway went south through Fukushima, and the hills on both sides gave way to rice paddies, forests and small towns with big shrines. Somewhere around Koriyama he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went. He'd sat by the window then, too. He'd watched the same hills go by, and thought about the match, and about his left knee, which had been sore for weeks by then, a little, nothing, nothing he was going to tell anybody about.
+Sho looked out of the window. Somewhere south of Fukushima he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went. He'd sat by the window then, too. He'd watched the same hills go by, and thought about the match, and about his left knee, which had been sore for weeks by then, a little, nothing, nothing he was going to tell anybody about.
 
 He looked down at his left knee now, Sho's knee, under his track pants. It was fine. It had always been fine.
 
 He took out the notebook and opened it on his knee, and turned to the two pages on Nekoma, and then to a blank one, and wrote at the top: *Fukurodani Academy Group. Day 1.* Then he sat with the pen and didn't write anything else, because he didn't know anything else yet.
 
-Past Utsunomiya the land flattened out. The buildings came closer together and got taller and grayer. Around ten the whole bus woke up at once. Tanaka sat up, wiped his mouth, looked out and said, "Is that Tokyo?"
+Around ten the whole bus woke up at once. Tanaka sat up, wiped his mouth, looked out and said, "Is that Tokyo?"
 
 "That's Saitama," said Ennoshita.
 
@@ -685,7 +685,7 @@ They changed, came back out and warmed up on the side of court 2 while Nekoma fi
 
 Their setter was a second year, or looked like it, with dark hair and a calm, almost sleepy face. He set every ball the same way, with quiet hands and a small pause at the top, and his face didn't change whether it was a good set or a bad one.
 
-He had *5* on his back, black on white, a little faded from washing. Half the teams in Japan had a 5 on somebody. Satoshi had worn 5, at university, for two years, navy on white, with his name stitched on the sleeve of the team jacket.
+He had *5* on his back, black on white, a little faded from washing. Satoshi had worn 5, at university, for two years, navy on white, with his name stitched on the sleeve of the team jacket.
 
 His hand had gone to his left knee. He found it there, resting on the kneecap, and took it away.
 
@@ -751,7 +751,7 @@ The second game was Fukurodani, at 12:50, on the near court.
 
 Ukai started Sho.
 
-He said it in the huddle without making anything of it, reading the lineup off his clipboard, and only paused when he got to the end. "Asahi, you're out this one. Kiyose, you're in. Same spot."
+He said it in the huddle without making anything of it, reading the lineup off his clipboard, and only paused when he got to the end. "Asahi, you're out this one. Sit by me and watch their 4, every swing. He's the best ace you'll see this summer, and I want you looking at him before you have to hit against him. Kiyose, you're in. Same spot."
 
 "Yes, Coach," said Asahi. Then, to Sho: "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line." He stopped, and added, "When he's happy."
 
@@ -958,7 +958,7 @@ There was a pause on the line while Mio worked that out.
 - **Akaashi #5** (Satoshi's university number, 2 years, navy on white). Sho's hand went to his left knee. Tsukishima: "You're staring at their setter." "He's good." "Should I get you his autograph?" Bokuto: "DID YOU SEE THAT, AKAASHI?" "I set it, Bokuto-san."
 - **Game 1, Shinzen, lost 19-25 (12:00):** Suga (S), Narita and Tsukishima (MB), Daichi, Asahi, Tanaka, Noya (L). Sho on the bench folding a towel ("the way he'd watched for nine years"). In at 14-18 for Asahi, back row. Asahi: "Um. Borrow it longer this time." (callback to ch 28 "Please let me borrow it for a bit"). 3 clean passes, 1 dig off the block, 1 back-row attack from the right blocked.
 - **Flying falls** (Takeda named them in ch 36 and Daichi explained them there): Yamaguchi "How many?" Daichi: "One length. Every time we lose." Order Daichi, Suga, Asahi (like a seal), Tanaka ("FLYING FALL!"), Noya (skimmed), Sho. **Sho laughed on the floor** on his 3rd dive. Tsukishima: "You're enjoying this." "Yes."
-- **Game 2, Fukurodani, lost 17-25 (12:50):** Ukai started Sho in Asahi's spot. Asahi (same year as Bokuto, no -san): "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line. When he's happy." Bokuto: "Kuroo says you've got a little one! A jumpy one!" Akaashi: "They're not here yet, Bokuto-san." **Eye fired on rally 1:** the read: wrist turning out, arm long: line, deep, back right (against Asahi's scouting); Sho put his arms "where he knew the ball would come" and dug it wild; Noya scooped it over ("NICE, KIYOSE! LEAVE THE REST TO ME!"); Fukurodani scored. Bokuto: "13! You GOT it! That was my best one!" "I saw, Bokuto-san." Akaashi looked at Sho across the net.
+- **Game 2, Fukurodani, lost 17-25 (12:50):** Ukai started Sho in Asahi's spot and sat Asahi beside him to watch Bokuto ("He's the best ace you'll see this summer..."; Dec 11, reader batch 7, so the ace sits for his own reason). Asahi (same year as Bokuto, no -san): "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line. When he's happy." Bokuto: "Kuroo says you've got a little one! A jumpy one!" Akaashi: "They're not here yet, Bokuto-san." **Eye fired on rally 1:** the read: wrist turning out, arm long: line, deep, back right (against Asahi's scouting); Sho put his arms "where he knew the ball would come" and dug it wild; Noya scooped it over ("NICE, KIYOSE! LEAVE THE REST TO ME!"); Fukurodani scored. Bokuto: "13! You GOT it! That was my best one!" "I saw, Bokuto-san." Akaashi looked at Sho across the net.
 - **Akaashi read Sho:** rally 4 cross at Noya; rally 6 free ball, middle quick; rally 9 Sho cheated toward cross, Bokuto rolled the line into the corner he'd left (1 hand, out). **Sho saw the mechanism** (analyst habit, watch the set): tight to the net and inside = cross; out to the antenna = line. Open question: *when* Akaashi decided.
 - **Timeout at 6-11 (Den Den Mushi):** Ukai: "How did you know line?" "His wrist turned out. And he had a lot of arm left." "Hm." Sho's 3 lines: tight = cross, out = line, watch the set. Ukai: "Tsukishima, you're on the set." "I was already on the set."
 - **Front row (right side vs Bokuto):** Sho read it right and jumped too early; Bokuto waited and hit off his fingertips ("He'd been right too early": seeds block timing). Next he waited and was hit over (Bokuto 2 years older, about 20 cm more jump); then Tsukishima stuffed Bokuto; Bokuto sulked 3 rallies, Akaashi said "Bokuto-san" twice. **Hawk-Eye calls** from the back row ("Short!", "Line!"); never calls Tsukishima's blocks.
