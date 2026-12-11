@@ -7,7 +7,7 @@ Read this first, then the story bible's "Canon and divergence", "Soul sheet", "P
 ## Where things live
 
 - Story bible (live doc): https://claude.ai/artifact/CzEHV4vyfey9WUYExLRVrK. Project copy: second-serve/story-bible.md
-- Arc 1 chapter 1 to 19 (live doc, finished): https://claude.ai/artifact/XR47XChbme3QjgaTLAuPAL. Project copy: second-serve/arc-1-chapters.md
+- Arc 1 chapters 1 to 19 (live doc, finished): https://claude.ai/artifact/XR47XChbme3QjgaTLAuPAL. Project copy: second-serve/arc-1-chapters.md
 - Arc 2 chapters from 19 (live doc): https://claude.ai/artifact/Vb8jKuNfrZmwMYVo927Uwv. Project copy: second-serve/arc-2-chapters.md
 - Claude Docs ids (if the Docs tools are available):
   - Bible: project 61121b59-5f7e-4fad-a7bb-d5c3acaa202c, node db0f0126-14f3, tab aad5aec2-3117

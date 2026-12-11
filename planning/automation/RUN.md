@@ -48,7 +48,7 @@ The main session only orchestrates. Chapter text never enters the main context; 
 
 ## Stop the whole run when
 
-- Every chapter 1 to 52 is `done` or `escalated`; or
+- Every chapters 1 to 52 is `done` or `escalated`; or
 - `paused: yes`; or
 - a fix would change a story fact (continuity, score, timeline, who knows what) and it blocks every remaining chapter; or
 - git push fails 4 times.

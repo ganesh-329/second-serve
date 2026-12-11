@@ -256,7 +256,7 @@ Long term, Sho becomes Karasuno's ace once Asahi graduates, with Tanaka as the w
  
 **Open question:** Sho wears #13. Whether a 13th player forces a roster cut for official tournaments couldn't be confirmed on the wiki. If it does, that's a ready-made conflict with Kinoshita or Yamaguchi.
  
-## Arc 1 outline (chapter 1 to 19)
+## Arc 1 outline (chapters 1 to 19)
  
 Arc 1 covers canon Ch 1 to 34 in 18 chapters and ends with the Nekoma loss. Sho knows nothing about Haikyuu's plot. He just loves volleyball, so every canon event is new to him. Chapter titles are working titles.
  

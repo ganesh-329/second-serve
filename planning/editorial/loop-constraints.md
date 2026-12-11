@@ -13,7 +13,7 @@ The `loop-constraints` skill reads this file at the start of every run. Every ru
 - A split or renumbering needs the user's OK on the list of affected files first.
 
 ## Paths
-- Edit only: chapter 1 to 14 in `arc1.md` (through `chapter.py replace`), `planning/editorial/**`, `handofff.md`, and the "Revised" / "Next" lines in `NEW_CHAT_PROMPT.md`.
+- Edit only: chapters 1 to 14 in `arc1.md` (through `chapter.py replace`), `planning/editorial/**`, `handofff.md`, and the "Revised" / "Next" lines in `NEW_CHAT_PROMPT.md`.
 - Do not touch chapter 15 and later, `arc2.md`, `arc3.md` or `story bible.md`, except cross-reference renumbering after an approved split.
 - Do not edit the planning reports in `planning/revision/` (they keep their old numbers) except by adding rows to `CHAPTER_MAP.md` after an approved split.
 

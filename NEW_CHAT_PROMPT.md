@@ -2,7 +2,7 @@ You're co-writing "Second Serve", my Haikyuu!! reincarnation webnovel, with me. 
 
 ## EDITORIAL PASS ON CH 1 TO 13 (Nov 23): read this before anything else
 
-The user wrote an editorial prompt for chapter 1 to 14 and wants it remembered. It is saved verbatim at `planning/editorial/EDITORIAL_REVISION_PROMPT.md`. Read it in full, then `planning/editorial/STATE.md` and `planning/editorial/loop-constraints.md`. The goal is `planning/editorial/GOAL.md`, the loop is `planning/editorial/LOOP.md`, and the skills are `editorial-goal`, `editorial-loop` and `editorial-review`.
+The user wrote an editorial prompt for chapters 1 to 14 and wants it remembered. It is saved verbatim at `planning/editorial/EDITORIAL_REVISION_PROMPT.md`. Read it in full, then `planning/editorial/STATE.md` and `planning/editorial/loop-constraints.md`. The goal is `planning/editorial/GOAL.md`, the loop is `planning/editorial/LOOP.md`, and the skills are `editorial-goal`, `editorial-loop` and `editorial-review`.
 
 - Phase 1 first: an honest assessment, chapter by chapter, and a proposed chapter map. Report only. Then STOP. Phase 2 (revising) starts only when the user's own message approves the map.
 - The prompt overrides the length target below for ch 1 to 14: the user wants somewhat more compact, natural, human-feeling prose (a modest 5 to 10% trim, not a quota). When a sentence works, leave it alone. Continuity is non-negotiable.
