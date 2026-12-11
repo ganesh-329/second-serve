@@ -2160,7 +2160,7 @@ The analyst in Sho, the one who'd rewound 10,000 rallies, looked at that run and
 - Divergence (ours): Sho plays in Daichi's spot; Tsukishima and Yamaguchi split receive to hide him; Yamaguchi sets for their side (he's never set). Kageyama's 1st toss to Hinata is Thursday (canon: the day before the match). The accidental 1st quick scores (canon: it goes out). Set scores are the fic's own.
 - Invented: Thursday 4:56, Tanaka 1st with the door open; Sho: "Early." Tanaka: "EARLIER THAN YOU." (the ritual starts; ch 16, ch 32, ch 35). 1 flat nikuman. Hinata's promise: "I promise. I'll try my hardest to make you lose." "GOOD!" Shoe lockers: "You've been playing for a week." "I promised Hinata." "That's worse." Friday: the cake (380 yen, bakery by the station): "...This is bribery." "Yes." Tsukishima stays 10 minutes: "You're the hole." "So hide me." "You want me to receive for you." "That's shameless." He places them; Yamaguchi sets. Sho and Yamaguchi stay till 7:10 practicing sets (30; Sho early and can't work out why); "Don't tell Tsukki we stayed." "I won't."
 - Friday dinner: Dad reads the rules off his phone (the winner of a rally serves, 25 by 2, the libero) until Mom says "Eat" (ch 28 relies on this). Mio: "Are you going to win?" "I'm going to try." "That means no." Dad: shoes after the game on Saturday, the shop by the station shuts at 7.
-- Match, set 1 (3 on 3, rally scoring). Servers: Sho's side Tsukishima, Yamaguchi, Sho; Hinata's side Kageyama, Hinata, Tanaka. Tsukishima serves 1st; 0-1 Tanaka line; Kageyama serves at Sho to 0-5 (the corner, then Tsukishima moves into it; Sho early on Yamaguchi's 1st set); the timing fix (Satoshi jumped 68 cm; wait, watch it stop, count 1). 1-5 side out; Yamaguchi serves 2-5, then into the net (2-6). Tsukishima's late blocks on Hinata at 3-6 (to 4-6), 6-7 and 9-9. The King story at 7-8 ("Then I was on the bench."). Kageyama's ace at 10-10; Sho's 1st good pass in the match, Tsukishima tips (11-11). 12-11: on Yamaguchi's serve, Sho tools Tanaka's right hand past the antenna (1st real kill in 2 lives; "You USED my hand." "I DID NOT TEACH YOU THAT."; Satoshi learned it at 19 from a grumpy setter in Osaka). 12-12; Hinata serves into the net, 13-12. Sho's 1st serve: a plain standing float (Satoshi's was a jump topspin). 13-13: Tanaka waits out Sho's early block, cross. Tanaka serves: 13-14, Sho says "Cross", Tsukishima ignores it; 14-14, Sho hits past Hinata. Tsukishima serves: 15-14, Sho says "Line", Tsukishima moves and stuffs Tanaka; "Don't do that again." "...Okay." (Sho never calls Tsukishima's blocks after this; ch 6 must drop "Sho called 'line' twice and 'cross' once"); 16-14, 17-14. 17-15: the accidental quick. Kageyama serves: 17-16; 18-16, the 1st failed fast set (side out). Yamaguchi serves: 19-16; Sugawara's and Kageyama's talks; 20-16 (Tsukishima stuffs Tanaka). Yamaguchi serves at 20-16; Hinata runs before Kageyama touches the ball, eyes shut.
+- Match, set 1 (3 on 3, rally scoring). Servers: Sho's side Tsukishima, Yamaguchi, Sho; Hinata's side Kageyama, Hinata, Tanaka. Tsukishima serves 1st; 0-1 Tanaka line; Kageyama serves at Sho to 0-5 (the corner, then Tsukishima moves into it; Sho early on Yamaguchi's 1st set); the timing fix (Satoshi jumped 68 cm; wait, watch it stop, count 1). 1-5 side out; Yamaguchi serves 2-5, then into the net (2-6). Tsukishima's late blocks on Hinata at 3-6 (to 4-6), 6-7 and 9-9. The King story at 7-8 ("Then I was on the bench."). Kageyama's ace at 10-10; Sho's 1st good pass in the match, Tsukishima tips (11-11). 12-11: on Yamaguchi's serve, Sho tools Tanaka's right hand past the antenna (1st real kill in this body; "You USED my hand." "I DID NOT TEACH YOU THAT."; Satoshi learned it at 19 from a grumpy setter in Osaka). 12-12; Hinata serves into the net, 13-12. Sho's 1st serve: a plain standing float (Satoshi's was a jump topspin). 13-13: Tanaka waits out Sho's early block, cross. Tanaka serves: 13-14, Sho says "Cross", Tsukishima ignores it; 14-14, Sho hits past Hinata. Tsukishima serves: 15-14, Sho says "Line", Tsukishima moves and stuffs Tanaka; "Don't do that again." "...Okay." (Sho never calls Tsukishima's blocks after this; ch 6 must drop "Sho called 'line' twice and 'cross' once"); 16-14, 17-14. 17-15: the accidental quick. Kageyama serves: 17-16; 18-16, the 1st failed fast set (side out). Yamaguchi serves: 19-16; Sugawara's and Kageyama's talks; 20-16 (Tsukishima stuffs Tanaka). Yamaguchi serves at 20-16; Hinata runs before Kageyama touches the ball, eyes shut.
 - Ch 5 servers from here: 20-17 Hinata; 21-17 and 22-17 Sho; 22-18 to 22-20 Tanaka; 23-20 Tsukishima; 23-21 onward Kageyama. Hinata's side serves 1st in set 2.
 - Ace line: the tool off Tanaka's hand; Sho's 1st serve.
 - Next: Ch 5, the freak quick; Emperor's Eye partially awakens.
@@ -2708,7 +2708,7 @@ On the other side of the gym, Tanaka had Daichi and Sugawara cornered by the bal
 
 "And Kageyama took everything Hinata had and multiplied it." Daichi shook his head, smiling. "Ten times ten."
 
-Sho, wiping down a ball at the cart, heard it and did the sum without meaning to. Ten times ten was a hundred. He'd got one dig in set 1 that changed nothing, and one dig in set 2 that changed one point, and both of them had been his own.
+Sho, wiping down a ball at the cart, heard it and did the sum without meaning to. Ten times ten was a hundred. He'd got one dig in set 1 that changed nothing, and one dig in set 2 that changed one point, and nobody had multiplied either of them.
 
 He put the ball in the cart.
 
@@ -3540,7 +3540,7 @@ The rally that told him the most came at 7-17.
 
 Seijoh served deep to Daichi, and Daichi passed it, and Kageyama set Hinata's quick, and Seijoh's libero dug it. Their setter, a second year with neat hair if Sho had to guess, sent a quick to Kindaichi. Sho was on the left, and he jumped beside Hinata. That was one. The ball came off Kindaichi's arm over both of them, and Daichi dug it up from the floor behind them. Sho landed, turned, ran back out to the three-meter line for his approach, and Kageyama set him from the front row, high and wide to the left. He went up. That was two, and it came off the floor shorter than the first. He hit it hard down the line, and Seijoh's libero dug it.
 
-Their setter put it on the right side, Sho's side, to their tall opposite, the hitter who lines up across from the setter. Sho went up to block. That was three, and he could feel the difference in it, his thighs pushing and getting less back. The ball went off his fingertips, high, and Tsukishima ran it down in the back row and bumped it up high. Kageyama got under it and set Sho again, because Sho was the one on the left, and there was nobody else.
+Their setter put it on Seijoh's right, to their tall opposite, the hitter who lines up across from the setter, and he hit it at Sho's side of the court. Sho went up to block. That was three, and he could feel the difference in it, his thighs pushing and getting less back. The ball went off his fingertips, high, and Tsukishima ran it down in the back row and bumped it up high. Kageyama got under it and set Sho again, because Sho was the one on the left, and there was nobody else.
 
 That was four. He went up a full hand lower than he'd gone on the first one. He hit it cross with everything he had left in his shoulder, a real swing, the best of the set.
 
@@ -4102,7 +4102,7 @@ So he couldn't hit over them. Seijoh's blockers were taller than him with his le
 
 At 9-8, Kageyama set him on the left, and Kindaichi and the blocker beside him went up together. Sho went up into the best jump he had, which wasn't much. The tape was somewhere around his eyes. In front of him were four hands, and the outside hand of the end blocker was a little apart from the rest, turned in.
 
-He hit the ball at that hand. Hard and flat, at the fingertips. It went off them sideways and out toward the scorer's table.
+He hit the ball at that hand. Hard and flat, at the fingertips. It went off them sideways and out toward the scorer's table. Players called that tooling the block: hitting the ball off a blocker's hands on purpose, so it flew out and the point was yours.
 
 10-8.
 
@@ -4142,9 +4142,9 @@ Number 4 hit it straight into them. It came straight back down on Seijoh's side,
 
 The Seijoh bench groaned out loud. Kageyama landed and turned away. Tsukishima landed and walked back to his. Neither of them said a word about it, and Tanaka, between them, looked from one to the other as if he were waiting for a fight, and then grinned, because there wasn't one.
 
-After that the score went up in ones and twos. Kageyama served two points, the second off the tape, and then Seijoh sided out, 19-17. Tanaka put Karasuno back on serve with a cross into the open court, 20-17. Tanaka served one point, 21-17, and put the next into the net, 21-18. Seijoh's number 4 scored twice in a row, 21-20. Daichi hit one off the block and out, 22-20.
+After that the score went up in ones and twos. Kageyama served two points, the second a hard one their libero shanked into the stands, and then Seijoh sided out, 19-17. Tanaka put Karasuno back on serve with a cross into the open court, 20-17. Tanaka served one point, 21-17. Seijoh dug the next one, and number 4 hit it off Tsukishima's hands, 21-18, and scored twice more after that, 21-20. Daichi hit one off the block and out, 22-20.
 
-On Tsukishima's serve, Seijoh's pass came straight back over, and Hinata, next to Sho at the net, jumped and hit it down. 23-20. Tsukishima served again, and this one clipped the tape and dropped in.
+Tsukishima's serve pulled their libero wide, and number 4's hit went straight into Daichi's hands at the net and back down on Seijoh's side. 23-20. Tsukishima served again, deep. Seijoh's pass went wide, their setter had to bump a high ball out to number 4, and Sho and Daichi jumped with him. Number 4 hit over both of them and long, past the end line.
 
 24-20.
 
@@ -4540,7 +4540,7 @@ He turned off the light and lay in the dark with his legs aching under the quilt
 
 - Revised Nov 22 (revision pass of ch 1 to 34). Old ch 8 "Grand King". No status card (cards retired Nov 22).
 - Canon: Oikawa's long warm-up while watching Karasuno's receive; Oikawa pinch-serves for Kunimi at match point; points at Tsukishima ("You can have all the attacking power in the world. But if the receive doesn't connect, it doesn't mean anything."); 2 jump-serve aces on Tsukishima (his canon serve is a powerful jump serve); Suga: stronger than Kageyama's, and he puts it where he wants; Hinata: "Great King! Aim at me instead!" and Tanaka's line repeated; Daichi spreads the receive; the softer serve, Tsukishima's free ball, Kindaichi's swing, Hinata's 1 touch, Tanaka's dig, the run across and the quick past Oikawa's left ear; Karasuno win 2-1; Oikawa smiles at Kageyama; Takeda's chemical-reaction speech; Oikawa at the gate (Hinata's jump, speed and quick praised; Hinata's and Tsukishima's receive terrible; fix it before the prelims; next time Seijoh plays its full team from the start; "Tobio-chan... I'll crush you properly"); Daichi's "Guardian Deity". Kageyama once asked Oikawa to teach him the jump serve and Oikawa nearly hit him; Iwaizumi stopped him (canon backstory; nobody says it here). Scores 24-21 to 25-23 are [memory, unverified]. Iwaizumi at the gate is the fic's.
-- Set 3 rotation: Seijoh serves 1st; Karasuno starts with Sho at P1 (P2 Hinata, P3 Kageyama, P4 Tanaka, P5 Tsukishima, P6 Daichi). Anchors: 3-4 Sho's strip pass (high, toward the net); 5-6 shanked into the scorer's table (Oikawa watches it); Sho's legs back "about halfway" after the break, gone again by 8-7; tools: 9-8 off the end blocker's turned-in outside hand ("The tape was somewhere around his eyes"), 10-8; 12-11 with Daichi serving, 13-11 (Ennoshita moves his feet); Daichi 14-11; 14-12; 14-13; 14-13 receiving with Daichi at P1, Tanaka's long pass, Kageyama off the net, the set low, Kindaichi's stiff outside hand, off his little finger into the balcony rail, 15-13; always both feet, half a beat late; Kindaichi looks at his hand; 16-all (Hinata at P1; front Kageyama, Tanaka, Tsukishima): Tanaka's cross dug, number 4 high and outside, Tsukishima closes all the way to Kageyama's shoulder this time, stuff, 17-16, no words, Tanaka grins; Kageyama 18-16, 19-16 (tape); 19-17; Tanaka's cross 20-17; Tanaka serves 21-17, nets 21-18; number 4 twice, 21-20; Daichi off the block 22-20; Tsukishima serves 23-20 (Hinata's overpass), 24-20 (tape); 24-21 tip behind Hinata; Oikawa on for Kunimi; Karasuno receive with Tsukishima at P1 (P2 Daichi, P3 Sho, P4 Hinata, P5 Kageyama, P6 Tanaka); 24-22, 24-23 aces; spread ("Hinata, Tsukishima, Tanaka, Kiyose. Wider. I'll take more court."); Daichi (P2, front row) slides over to cover the back only at Oikawa's contact with the serve (overlap rule); 25-23.
+- Set 3 rotation: Seijoh serves 1st; Karasuno starts with Sho at P1 (P2 Hinata, P3 Kageyama, P4 Tanaka, P5 Tsukishima, P6 Daichi). Anchors: 3-4 Sho's strip pass (high, toward the net); 5-6 shanked into the scorer's table (Oikawa watches it); Sho's legs back "about halfway" after the break, gone again by 8-7; tools: 9-8 off the end blocker's turned-in outside hand ("The tape was somewhere around his eyes"), 10-8; 12-11 with Daichi serving, 13-11 (Ennoshita moves his feet); Daichi 14-11; 14-12; 14-13; 14-13 receiving with Daichi at P1, Tanaka's long pass, Kageyama off the net, the set low, Kindaichi's stiff outside hand, off his little finger into the balcony rail, 15-13; always both feet, half a beat late; Kindaichi looks at his hand; 16-all (Hinata at P1; front Kageyama, Tanaka, Tsukishima): Tanaka's cross dug, number 4 high and outside, Tsukishima closes all the way to Kageyama's shoulder this time, stuff, 17-16, no words, Tanaka grins; Kageyama 18-16, 19-16 (libero shanks it); 19-17; Tanaka's cross 20-17; Tanaka serves 21-17; 21-18 number 4 off Tsukishima's hands; number 4 twice more, 21-20; Daichi off the block 22-20; Tsukishima serves 23-20 (Daichi blocks number 4), 24-20 (number 4 hits long over Sho and Daichi) (Ganesh, Dec 11: set 3's ending no longer copies set 2's); 24-21 tip behind Hinata; Oikawa on for Kunimi; Karasuno receive with Tsukishima at P1 (P2 Daichi, P3 Sho, P4 Hinata, P5 Kageyama, P6 Tanaka); 24-22, 24-23 aces; spread ("Hinata, Tsukishima, Tanaka, Kiyose. Wider. I'll take more court."); Daichi (P2, front row) slides over to cover the back only at Oikawa's contact with the serve (overlap rule); 25-23.
 - Sho expected to be the target and isn't: *He picked the one who'd mind most.* ("a little offended"). Sho keeps his eyes on the net. Oikawa says the line to Tsukishima. Daichi calls the spread 2 seconds before Sho would ("A captain had looked at his own team and known where the hole was.").
 - Oikawa's serve as Sho reads it: right-hand 1-hand toss, about 2 m, in front of the hitting shoulder; 4-step approach from 4 big steps back; contact at the top; lands about 1 m inside; 3 bounces; the same place every time "as if somebody had hung it there on a thread".
 - The last ball: Kageyama's eyes flick right once, "the way they always did" (Ennoshita's read).
@@ -5589,7 +5589,7 @@ Ukai walked past Sho toward the bench. He didn't stop.
 
 "You owe me 40 yen," he said, going past.
 
-"Thursday," said Sho. He had his hand in his pocket already. "I have it, Coach."
+"I've had it since Thursday, Coach," said Sho. He had his hand in his pocket already.
 
 "Put it away." Ukai dropped his bag on the bench. "It's on your tab."
 
@@ -5949,7 +5949,7 @@ Ukai's pencil stopped. His eyes went along the Karasuno side, and stopped, and h
 - Canon: Ukai Keishin agrees to coach "until the Nekoma match" (Nekomata's return is the lure; canon order kept); Hinata recognizes the shop guy; Ukai is old Coach Ukai's grandson (Kageyama came to Karasuno for the grandfather); Ukai's 1st practice; his awe at the quick ("What the hell was that"); the match that evening against his Neighborhood Association (4 Karasuno alumni after work); Suga goes to Ukai's side to set and tells Kageyama he was relieved not to have to set for Asahi after Date Tech, and wants to set to him again; Ukai recruits Noya as libero ("a game with my friends from the shopping street"); Hinata spots Asahi through the window; Ukai pulls him in as "tall guy". Unverified: 6:30; the exact wording.
 - Sunday rest (legs up the wall, the notebook twice). Monday 4:15: toss-and-catch best run **11**. Dawn with Tanaka ("Early." "EARLIER THAN YOU."), Hinata and Kageyama at 5:10; the 40 yen clinks in his track pants ("I owe it to somebody."); Tanaka: Takeda's 6th visit on Saturday, "Sensei always comes out smiling. That's what's scary about him."; Daichi at 7: "Mop that before sensei sees it."
 - Ukai arrives (black tracksuit, headband, cigarette behind the ear); Hinata: "THE SHOP GUY?!"; **Kageyama: "Ukai. Like... Coach Ukai?" "My grandfather." The deep bow. "Don't. I run a shop."**; "Until the Nekoma match... After that, we'll see."; the Golden Week sheet in his tracksuit pocket (ch 11); "Nekomata's coming out for this. The old cat himself."
-- **The tab: "You owe me 40 yen." "Thursday. I have it, Coach." "Put it away. It's on your tab."** (the 40 yen stays owed; a quiet Ukai-Sho thread).
+- **The tab: "You owe me 40 yen." "I've had it since Thursday, Coach." "Put it away. It's on your tab."** (the 40 yen stays owed; a quiet Ukai-Sho thread).
 - Receive (Ukai on the chair): "Elbows." x2 to Hinata; Noya in the line, Ukai hits him harder ("Hm."); **Yamaguchi: 1 into the bleachers, the next up, Ukai watches the 3rd too**; notes to Takeda ("Tsukishima. Arms are fine. Doesn't want it." / "Hinata. Hopeless. Fast, though. Put down fast." / "Tanaka. Good. Loud."); Sho: 1 up short of the setter's spot, 1 into the net, 1 up; **"Who taught you to cheat like that?" "Nishinoya-senpai." "Good. Keep cheating. You're guessing wrong half the time. Guess wrong faster."**
 - The quick; **Ukai to Takeda: "...the kid's in the air before the setter's even touched it. Eyes shut... If he's off by the width of a hand, the kid hits nothing, or gets it in the face... I've never seen anybody do that." "So it's trust." "It's a stupid kid and a scary kid. Write that."**
 - **The left foot:** Sho lands on 1 foot (2 days off, he'd done both feet since set 2 at Seijoh; was "all through Seijoh", corrected Dec 4 editorial pass, Phase 1 D2: ch 7 has 1-foot landings in set 1, ch 8 "You didn't, in set 1."); **"Your left foot. On your first step. Why are you babying it?"** (Satoshi at 20: the left foot set down soft on the 1st step for 2 months; never explained) **"Old injury. From a past life." "Tch. Smart-ass. Fix it. And you land like a bag of rice. On one leg. You've got two. Use both. Every time."** Retraining: straight foot "like writing with the wrong hand", better by the 4th.
@@ -6135,7 +6135,7 @@ On the fourth, he slowed down.
 
 It was tiny. A hitch on the last step, the speed going out of his legs as if he'd changed his mind halfway. His arm came up short. And at the top, his hand opened before it got to the ball.
 
-He knew how a hitch like that ended before Asahi's hand touched the ball.
+Sho knew how a hitch like that ended before Asahi's hand touched the ball.
 
 "TIP! SHORT!" he called, loud enough for the whole gym.
 
@@ -6460,7 +6460,7 @@ He jumped higher than Sho's block, higher than he had any right to. Asahi hit it
 
 Hinata's face lit up so bright it was hard to look at.
 
-Ukai, on the bench, said, "A middle schooler blocking an adult," and shook his head. "Why is that kid a middle blocker?"
+Ukai, on the bench, said, "He's built like a middle schooler, and he's blocking a grown man," and shook his head. "Why is that kid a middle blocker?"
 
 ---
 
@@ -6712,7 +6712,7 @@ Upstairs, he opened the notebook and turned back to the page from the walk home 
 
 > **Asahi.** Ace. Got blocked until he stopped asking for the ball.
 
-He picked up his pen and drew a single straight line through the last five words.
+He picked up his pen and drew a single straight line through *until he stopped asking for the ball*.
 
 Underneath it, he wrote:
 
@@ -7066,7 +7066,7 @@ Sho hung up. He stood in the hallway with his hand still on the receiver until t
 
 ## Chapter 16: Prime number
 
-On the last morning's run, Hinata raced Kageyama up the hill, took a wrong turn, and came back twenty minutes late, red-faced and full of news.
+On the morning run of the camp's last full day, Hinata raced Kageyama up the hill, took a wrong turn, and came back twenty minutes late, red-faced and full of news.
 
 "I met a guy! He was sitting by a fence playing a game! He plays volleyball! He's a SETTER!"
 
@@ -7148,7 +7148,7 @@ Ennoshita turned and looked at him.
 
 "Mm," Ennoshita said. "Fine."
 
-The next morning, there was a melon bread sitting at the head of Ennoshita's futon when he woke up. No note.
+The next morning, the day of the Nekoma match, there was a melon bread sitting at the head of Ennoshita's futon when he woke up. No note.
 
 Narita saw it and looked around the room. "Where's ours?"
 
@@ -7415,7 +7415,7 @@ Sugawara was watching Sho's neck, which was turning left, right, left, right, ev
 
 "Worth it, Suga-san."
 
-"Mm." Sugawara put a water bottle next to his foot. "Drink this. You've been sweating since the first set."
+"Mm." Sugawara put a water bottle next to his foot. "Drink this. You've been sweating since warm-up."
 
 Hinata missed a serve. Tanaka hit a ball past Yamamoto so hard that Yamamoto yelled at it. Karasuno went up 12 to 9, and the old man in Nekoma's chair raised a hand for a timeout.
 
@@ -7778,7 +7778,7 @@ The next time Kageyama set him, he took the same two looks. Setter's hands. Kuro
 
 Line again. Open door.
 
-This time he swung at the door, at Kuroo's outside hand, flat and hard, and wiped the ball off the tips of Kuroo's fingers toward the antenna. It went off his pinky into the stands. Players called that tooling the block: hitting the ball off a blocker's hands on purpose, so it flew out and the point was yours.
+This time he swung at the door, at Kuroo's outside hand, flat and hard, and wiped the ball off the tips of Kuroo's fingers toward the antenna. It went off his pinky into the stands.
 
 19 to 17.
 
@@ -7796,7 +7796,7 @@ Kuroo laughed, once, real. "Nice swing. Do it again so I can steal it."
 
 Nekoma didn't let it stay nice for long.
 
-They started sending everyone at once. Yamamoto, Kuroo and the quiet third year all ran at the net together, and the ball went to whoever Karasuno didn't jump with. Fukunaga came out of nowhere from the back row and hit one straight into Hinata's face. Kuroo ran a quick, then stopped halfway through his approach while all three of Karasuno's blockers went up in front of him, and then he went up alone and hit it into the floor.
+They started sending everyone at once. Yamamoto, Kuroo and Kai, their quiet third year, all ran at the net together, and the ball went to whoever Karasuno didn't jump with. Fukunaga, a second year, came out of nowhere from the back row and hit one straight into Hinata's face. Kuroo ran a quick, then stopped halfway through his approach while all three of Karasuno's blockers went up in front of him, and then he went up alone and hit it into the floor.
 
 Sho went up with the block and went for the fake like everyone else.
 
