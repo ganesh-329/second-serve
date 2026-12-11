@@ -5003,21 +5003,19 @@ Sho kept the can on his eye.
 
 "Now you'll be thinking about squinting. Every time you jump." Oikawa smiled at him over the can. "It's very hard to hit when you're thinking about squinting."
 
-It was the same trick he'd pulled this morning with the chin, and Sho knew he'd be thinking about squinting every time he jumped.
-
 Oikawa's eyes went to the back pocket where the notebook was. Then to Sho's face.
 
 "Whatever the strange one was, it cost you. You couldn't find your bench. You sat through set 3 holding a cold thing on your face. And you knew, and you kept going. How many rallies? Ten?"
 
 "Eleven."
 
-"Eleven." Oikawa nodded. Then he bent and pulled up the right leg of his track pants, to just above the knee.
+"Eleven." Oikawa nodded. Then he tapped his own right knee, twice, through his track pants.
 
-There was a brace on it. White, with a hole for the kneecap and straps above and below, worn soft at the edges. Sho had seen it before, at warm-ups, from the rail. Half the players in the building wore one. He hadn't written it down.
+Sho knew what was under there. A white brace, with a hole for the kneecap and straps above and below, worn soft at the edges. He'd seen it at warm-ups, from the rail. Half the players in the building wore one. He hadn't written it down.
 
-He looked at it now, close, with his bad eyes, and his own left knee went cold.
+He looked at the knee now, close, with his bad eyes, and his own left knee went cold.
 
-"Second year," said Oikawa. "I was very sure I'd be fine after." He let the leg of his pants drop.
+"Second year," said Oikawa. "I was very sure I'd be fine after." He took his hand away.
 
 The water in the pipe behind the sink ticked.
 
@@ -5029,7 +5027,7 @@ Oikawa smiled, the small one. "Somebody found out."
 
 "Oi. Shittykawa."
 
-Iwaizumi had come down the hallway. He'd been at the far end long enough to see the knee, and he looked at Oikawa's leg now, where the pants covered it again, and then at Sho, and at the can, and at Sho's eyes.
+Iwaizumi had come down the hallway. He'd been at the far end long enough to see that, and he looked at Oikawa's knee now, and then at Sho, and at the can, and at Sho's eyes.
 
 "Team meeting. Now. Coach is counting." He held out Oikawa's bag, and Oikawa took it. To Sho he said, "Don't take advice from him about that. He's the worst person in Miyagi to ask."
 
@@ -5043,9 +5041,9 @@ Then he stayed where he was, which Sho hadn't expected.
 
 He walked off up the hallway. Oikawa went after him, and stopped, and turned around and walked backward a few steps, the way he had at this same sink this morning.
 
-"We play two more today," he said. "Then Shiratorizawa. Ushiwaka-chan." He meant Ushijima, their ace.
+"We play two more today," he said. "Then Shiratorizawa. Ushiwaka-chan."
 
-"I know."
+"Ushijima," said Sho. "I know."
 
 "So I'll fix the looking thing tonight." He lifted the coffee can at Sho like a toast. "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
 
@@ -5105,7 +5103,7 @@ The doctor was a woman about Mom's age with short hair and reading glasses pushe
 
 Sho gave Mio the can to hold. She sat on the stool with it in her lap and her arms folded over it.
 
-The doctor did the ordinary things first. A chart on the wall, letters getting smaller, one eye and then the other. Sho read them all down to the bottom line, slowly. Then a machine he rested his chin on, while she looked into each eye with a light that turned the whole world white and purple, and said "Look up. Down. Left. At my ear." Then she held a small lens close to each eye and looked at the back of it. Then she held up a pen at arm's length and moved it toward his nose, and asked him to say when it went double.
+The doctor did the ordinary things first. A chart on the wall, letters getting smaller, one eye and then the other. Sho read them all down to the bottom line, slowly. Then a machine with a chin rest and a light that turned the whole world white and purple. Then she held up a pen at arm's length and moved it toward his nose, and asked him to say when it went double.
 
 It went double a long way out.
 
@@ -5217,7 +5215,7 @@ Dad was looking ahead, at the street, walking the way he always walked, a bit sl
 
 "In set 2," said Dad. "When you went on. You were good."
 
-Dad had looked up the libero rules on his phone in April and asked one question at dinner. He'd moved his fan to dry a jersey. He'd come to two days of matches and sat on the far side so he wouldn't be seen. Sho had never once heard him say what he thought of any of it.
+Dad had read the rules off his phone at dinner in April, until Mom told him to eat, and weeks later he'd asked one question, about the libero. He'd moved his fan to dry a jersey. He'd come to two days of matches and sat on the far side so he wouldn't be seen. Sho had never once heard him say what he thought of any of it.
 
 "Thanks, Dad."
 
@@ -5249,7 +5247,7 @@ Sho knew what she meant. The first aid room. *If you do it on purpose, it counts
 
 "I know," he said.
 
-"And it was four times. You never said. You said it only hurt when I poke it."
+"And it was four times. You never said. You said it only hurt when ten-year-olds poke it."
 
 "That was about my arms."
 
@@ -5277,9 +5275,9 @@ At the head of the table Ukai looked up and saw him in the doorway. He looked at
 - Sink: Oikawa stood up slowly with 2 cans and gave Sho a cold melon soda for his eyes. He called Sho "Tall-kun". He'd noticed Sho looking at his ear at the handshake, and that at 21 all in set 2 Sho stopped looking at people ("That's when I knew something was wrong with you."), and that Sho moved after the toss and before contact on the fourth serve at 17-20 ("Iwa-chan doesn't do that, and he's watched me serve for 12 years.").
 - Sho gave Oikawa his tell: before a serve at a seam, Oikawa looks at the gap once before he walks in, then never again (Sho saw it 6 times in Seijoh's day 1 match, in set 1 at Tanaka, at 17-17 in set 2). Sho realized he'd given it to the opponent before his own coach (at 17-17 he'd sat on it and Karasuno lost 3 serves). "Why would you tell me?" "Because I want something for it." "Ah. Of course you do."
 - What Oikawa told Sho: fresh, Sho scans everyone with only his eyes; in set 2 he'd also go still and look at 1 person just before they acted and already be moving ("That one's strange. I don't know what that one is." His smile went away while he said it, "the way a light goes off on a timer."); when it goes, Sho squints before he jumps and blocks too early; the 24-23 hit was "with your eyes half shut... Rude, but good." The needle: "Now you'll be thinking about squinting... It's very hard to hit when you're thinking about squinting." Oikawa knows something strange exists and has no name for it. The eye stays secret.
-- Oikawa's right knee brace [canon: a white brace on his right knee, from overwork; the year of the injury is unverified]: he showed it without explaining. (Dec 4: "Black" is now "White" to match canon, per the 05 audit.) "Second year. I was very sure I'd be fine after." "Did you tell anybody?" "Somebody found out." Sho's own left knee went cold (Satoshi's knee was the left). His thought: *Tape it tighter. Tell nobody. It's only pain.*, Osaka at twenty, and at 18-20 today *This is one set.* (ch 29's thought, word for word).
+- Oikawa's right knee brace [canon: a white brace on his right knee, from overwork; the year of the injury is unverified]: he tapped his right knee twice through his track pants without explaining (Dec 11, reader batch 6: he no longer pulls up the pant leg; canon Oikawa hides it from rivals); Sho knew the brace from warm-ups. (Dec 4: "Black" is now "White" to match canon, per the 05 audit.) "Second year. I was very sure I'd be fine after." "Did you tell anybody?" "Somebody found out." Sho's own left knee went cold (Satoshi's knee was the left). His thought: *Tape it tighter. Tell nobody. It's only pain.*, Osaka at twenty, and at 18-20 today *This is one set.* (ch 29's thought, word for word).
 - Iwaizumi watched from the far end of the hallway, saw the knee. "Team meeting. Now. Coach is counting." Then: "Don't take advice from him about that. He's the worst person in Miyagi to ask." On the set 2 line shot: "I fell for it... Next time you look at my hand, I'll leave it there." "Look after your eyes."
-- Oikawa leaving, walking backward (as at the sink this morning): "We play two more today. Then Shiratorizawa. Ushiwaka-chan." (narration: "He meant Ushijima, their ace.") (Dec 4: was "We play Ushiwaka next" and Iwaizumi's "Bus. Now."; the bible's Nov 13 canon fix: Seijoh plays two more matches that afternoon, and the final against Shiratorizawa is Monday, ch 35.) "So I'll fix the looking thing tonight." "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
+- Oikawa leaving, walking backward (as at the sink this morning): "We play two more today. Then Shiratorizawa. Ushiwaka-chan." Sho: "Ushijima. I know." (Dec 11: was the narration "He meant Ushijima, their ace.") (Dec 4: was "We play Ushiwaka next" and Iwaizumi's "Bus. Now."; the bible's Nov 13 canon fix: Seijoh plays two more matches that afternoon, and the final against Shiratorizawa is Monday, ch 35.) "So I'll fix the looking thing tonight." "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
 - Notebook, crooked, bottom of the Seijoh page: *Oikawa looks at the gap. Tell Coach.* and *I squint.*
 - Takeda gave Dad Sho's bag from the bench. Dad carried Kageyama's milk (straw still in it). Mio: "That was the face one. From the fans." Sho: "To talk about serves."
 - Clinic: 3rd floor beside Sendai Station, above a pharmacy. Doctor: woman about Mom's age, short hair, reading glasses on her head. Dad handed over the insurance card. Tests: chart (all lines, slowly), slit lamp, handheld lens at the back of each eye, pen-to-nose (double far out), Titmus fly (Sho pinched the flat page; Mio, with the glasses, pinched the air: "It's sticking up. Off the page."). Mio opened the melon can on the stool during the fly test; nobody turned around. Diagnosis: healthy eyes, exhausted convergence and focusing muscles (heavy-bag image). Head injury question: Dad: "A ball. In April. In the face."
@@ -5287,12 +5285,12 @@ At the head of the table Ukai looked up and saw him in the doorway. He looked at
 - Orders: no sports where things fly at your face for 3 days; no phone, TV or reading in bed; sleep; back on Wednesday after school for the fly test. If the depth isn't back by Wednesday, or it happens again and lasts as long: MRI at the university hospital ("With the ball in April, I'd want to see behind the eyes."). "I don't like *four times since April.*"
 - Train home, 25 minutes, standing; Sho kept his eyes shut (stations "like cards being dealt"); Mio held the bottom of Dad's jacket. Walk from their own station: Dad road side, Mio middle, Sho by the shop windows.
 - Dad: "Four times." "Your mother's going to ask you tonight. How many." "Tell her four." (Sho had planned to say *a couple of times*.) Outside an umbrella shop: "You were good. In set 2. When you went on." The 1st thing Sho has heard Dad say about his volleyball. "Thanks, Dad." "Mm."
-- The restaurant: corner across from Karasuno's back gate, red curtain, handwritten menu. Takeda texted Dad. Mio not allowed in ("It's his team."). Mio: "You didn't answer... it was four times. You never said. You said it only hurt when I poke it." "That was about my arms." "It's the same." "Answer at home. A proper one." Rain.
+- The restaurant: corner across from Karasuno's back gate, red curtain, handwritten menu. Takeda texted Dad. Mio not allowed in ("It's his team."). Mio: "You didn't answer... it was four times. You never said. You said it only hurt when ten-year-olds poke it." "That was about my arms." "It's the same." "Answer at home. A proper one." Rain.
 - Inside: twelve boys in black jackets, full plates, nobody eating; a gap on the bench between Tanaka and Suga with a plate and an untouched bowl of rice. Ukai: "Sit down. Eat first." (The talk he owes Sho comes after.)
 - Owed in ch 33 (Dec 4: was "ch 26", the old number): the dinner (Takeda's speech, the team crying over the food, canon); Ukai's talk; telling Mom "4" with his nose like that; Sho's real answer to Mio; telling Ukai about Oikawa's tell. Then 3 days off; Wednesday clinic.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Spoken lines changed: number words only ("fourth", "forty", "twelve", "two", "first", "six", "Three years", "one", "Ten?", "Eleven.", "Second year", "three sets", "Four", "three days", "four times", "Tell her four."), Sho's "Really hard, without a break." (was "For a long time."), and the two Seijoh schedule lines above. Numbers follow the Dec 4 rule; kept as digits: scores (21 all, 17-20, 17-17, 18-20, 24-23), "set 1", "set 2", "set 3" (ch 31's convention). Fixes: the clock wait (ch 30 review, decided); "Nobody was getting the eye." is now "The eye he'd keep to himself."; "with the notebook in his pocket" is now "with his pen out" (ch 28: "On the bench Sho's pen was out."); the tics "quiet for a while", "for a long time" (three times: the lens, Sho's answer to the doctor, the red light), "wrote for a while", "didn't say anything about that"; the shop simile is now "He looked at Sho, interested now."; "flatly" cut from Iwaizumi's line; "As if the number made it different." cut (it explained the Osaka parallel); "say the doctor said it was nothing" (grammar). Kept on purpose: "the way a light goes off on a timer" (ledger), "Rude, but good." (ledger), "like cards being dealt", "Sho didn't have anything to say to that, because it was."
 - The eye (grounded rule, Ganesh Dec 4): the eye does not fire in this chapter. Oikawa sees only behaviour anyone could see from across a net (scanning with the eyes, going still on one player and moving early, the squint, blocking too early); he has no name for it ("That one's strange."). Sho keeps the eye to himself. Costs stay physical: the ache behind the left eye, lost depth (the reach for the can, the fly flat on the page, the pen going double far out, the curb, the stations in flat slices).
-- Cultural references: yakitori explained at its first use ("chicken grilling on sticks"). -san, -kun, -chan, senpai, sensei, "Oi" and "Shittykawa" are earlier (ch 10, ch 26). The red curtain, insurance card, slid door, the MRI and the fly test are said in plain words. "Ushiwaka-chan" is Oikawa's canon name for Ushijima; first use in the book, explained in the same paragraph ("He meant Ushijima, their ace."). Ch 20 names "Shiratorizawa. Ushijima." only.
+- Cultural references: yakitori explained at its first use ("chicken grilling on sticks"). -san, -kun, -chan, senpai, sensei, "Oi" and "Shittykawa" are earlier (ch 10, ch 26). The red curtain, insurance card, slid door, the MRI and the fly test are said in plain words. "Ushiwaka-chan" is Oikawa's canon name for Ushijima; first use in the book, Sho names Ushijima in his answer. Ch 20 names "Shiratorizawa. Ushijima." only.
 - No status card.
 - Merge (Dec 10): before the clinic opened they waited three hours on a bench in the station (Dad bought Mio a sandwich; Sho didn't want one; ch 33: nothing since an onigiri at 10), then twenty more minutes inside.
 
