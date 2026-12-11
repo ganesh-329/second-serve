@@ -111,7 +111,7 @@ Dec 11, 12:02 UTC (Duet reviews thread):
 
 ## 3. Duet reader notes deferred to these passes
 
-Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 5 (Webnovel ch 41 to 50, book ch 24 to 28). Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
+Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 6 (Webnovel ch 51 to 60, book ch 29 to 33). Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
 
 Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet.
 
@@ -134,6 +134,8 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 5 (B): "Takeda-sensei asks, Ukai explains" happened three times this batch.
 - Batch 5 (B): the notebook comes out after almost every rally in ch 27; reads as a tic.
 - Batch 5 (B, balance): Sho earned a lot this batch (wrong about the wall, blocked twice by Aone, scored off a hand Tanaka told him about, told off for sitting on a note). Keep this kind of thing.
+- Batch 6 (B): the TV commentator memory in ch 31 feels invented for the scene. Seed his analyst years earlier.
+- Batch 6 (B): Oikawa is always the rival who sees through Sho (ch 26, 29 and 32); Seijoh keeps arranging itself around him.
 
 ### For the eye pass
 
@@ -144,6 +146,10 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 4 (A): the hand going to the knee (bath, the dock) never pays off.
 - Batch 5: the eye fired once (ch 24, against Aone) and gave him nothing. Both readers want it in the Oikawa receive.
 - Batch 5: the knee again got nothing (both readers).
+- Batch 6 (both): "The gym went silent." and "Time seemed to slow, and Sho knew where the serve was going." (ch 29) read as stock lines.
+- Batch 6 (B): in set 2 the eye calls four plays in a row; reads like a power-up after a batch of Sho being wrong and learning.
+- Batch 6 (B): the nosebleed in ch 29 to 33 reads as power-up anime. Ganesh (Dec 11): keep it for now; the eye pass weighs it together with the other eye costs (burning eyes, lost depth, headaches).
+- Batch 6: Ganesh resent his research on real anticipation vs the anime Emperor Eye with these notes (same text as in section 1: body cues, film study, peripheral scanning, balance to recover from a wrong guess, reaction drills, no future sight).
 
 ### Threads readers are waiting on (check they pay off)
 
