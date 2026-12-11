@@ -257,5 +257,3 @@ He looked at it. Across the table Mio rubbed something out, hard, and blew the e
 Under the question he wrote:
 
 *Find out. Before he does.*
-
-*End of Arc 2.*

@@ -165,3 +165,5 @@ Hinata landed and turned around, his nose still red, and Kageyama said, low, so 
 Hinata looked at him. Then he grinned.
 
 "Decoys aren't lame anymore," he said.
+
+On the bench, Yamaguchi had his chin in his hands, watching everything. Ennoshita sat next to him, watching too.

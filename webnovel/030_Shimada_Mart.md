@@ -1,9 +1,5 @@
 # Shimada Mart
 
-On the bench, Yamaguchi had his chin in his hands, watching everything. Ennoshita sat next to him, watching too.
-
----
-
 Then Shimada started serving.
 
 Karasuno was down 18-20. Shimada walked back to the end line in his SHIMADA MART polo, which he'd never changed out of, and bounced the ball twice, and looked across the net with a mild, friendly expression.
