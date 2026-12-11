@@ -1496,7 +1496,7 @@ He crossed out *read*.
 
 Then he went to Karasuno's box, the one that was empty except for one small dot, and he put a second dot next to the first. Exactly the same size.
 
-*Round two,* thought Sho. *The big guy is a wall. I want to see Asahi-san hit against him.*
+*Round two,* thought Sho. *The big guy has a face like a stone Buddha. I want to see Asahi-san hit against him.*
 
 He put the notebook away and went down the stairs.
 
@@ -1518,7 +1518,7 @@ He put the notebook away and went down the stairs.
 - Takeda: "An official match is a page that can never be erased." "Sensei, that's a lot of pressure for a guy who might serve once." "Then it's a short page!"
 - Tsukishima at the rail: asked whether Aone pushes his hands over (he does; wrists past the tape). "There's a draft." "Out of three. And they killed the last one." Yamaguchi brought 2 grape sodas, none for Sho ("Buy your own.").
 - Aone, after his match, looked up along the 2nd-floor railing and stopped on Karasuno's 飛べ banner.
-- Notebook: crossed out Tokonami; in Date Tech's box crossed out "read" from "read and commit"; added a 2nd dot to Karasuno's box. "*Round two. The big guy is a wall. I want to see Asahi-san hit against him.*" (Enies Lobby and Gear Second jokes cut, Ganesh, Dec 11, Duet readers.)
+- Notebook: crossed out Tokonami; in Date Tech's box crossed out "read" from "read and commit"; added a 2nd dot to Karasuno's box. "*Round two. The big guy has a face like a stone Buddha. I want to see Asahi-san hit against him.*" (Enies Lobby and Gear Second jokes cut, Ganesh, Dec 11, Duet readers.)
 - Ukai: round 2 in 30 minutes.
 - Next: Ch 24, Date Tech (Iron Wall). Aone reads Hinata; Asahi blocked again. Sho on the bench reading Aone; the eye won't touch a commit block.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every quoted line kept. Numbers follow the Dec 4 rule as in ch 20 and 22 (thirty-one wins, three puddings, "Seven," "Eight," "Nine." and "Eleven before the toss... Two after. Thirteen.", the countdown "*Eight.*" to "*One.*", "twenty-eight degrees", "round two", "three bags"). Kept as digits: clock times ("4:15", "4:52", "10.", "The train isn't till 8.", "At 4 in the morning?"), scores, jersey numbers (#4, #6), "Zone 5", "190 centimeters plus", the heart-rate stats, "100 percent", "It could be an 8" (a numeral Mio is reading).
