@@ -111,7 +111,7 @@ Dec 11, 12:02 UTC (Duet reviews thread):
 
 ## 3. Duet reader notes deferred to these passes
 
-Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 4 (Webnovel ch 31 to 40, book ch 16 to 23). Batch 4 full notes: `/mnt/project-files/second-serve/duet/reader-reviews/batch04_before_after.md`. Book chapter numbers, Webnovel numbers in brackets.
+Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 5 (Webnovel ch 41 to 50, book ch 24 to 28). Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
 
 Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet.
 
@@ -130,6 +130,10 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 4 (B): every smart opponent (Kuroo, Kenma, Yaku, Oikawa) singles Sho out; even Hinata's Kenma moment turns toward Sho (ch 17).
 - Batch 4 (B): Yamaguchi's POV speech (ch 21) stops to admire Sho ("Kiyose sees things").
 - Batch 4 (B): nobody believes "past life" (Suga laughs it off, Ukai says "Smart-ass").
+- Batch 5 (B): Oikawa, Takeda-sensei and Oikawa again turn to look at Sho at big moments: ch 26 vending machine ("I watched you too"), ch 28 Takeda-sensei turning around after "that one brought me something for later", ch 28 Oikawa's small wave stopping on Sho.
+- Batch 5 (B): "Takeda-sensei asks, Ukai explains" happened three times this batch.
+- Batch 5 (B): the notebook comes out after almost every rally in ch 27; reads as a tic.
+- Batch 5 (B, balance): Sho earned a lot this batch (wrong about the wall, blocked twice by Aone, scored off a hand Tanaka told him about, told off for sitting on a note). Keep this kind of thing.
 
 ### For the eye pass
 
@@ -138,6 +142,8 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 2: the ch 6 origin line is kept as it is for this pass (Ganesh: "a combination", grounded plus a light rebirth edge).
 - Batch 4 (A): the eye fired against Nekoma (ch 18) and froze his feet, the best use so far, but no physical cost was shown (burning eyes, flat depth).
 - Batch 4 (A): the hand going to the knee (bath, the dock) never pays off.
+- Batch 5: the eye fired once (ch 24, against Aone) and gave him nothing. Both readers want it in the Oikawa receive.
+- Batch 5: the knee again got nothing (both readers).
 
 ### Threads readers are waiting on (check they pay off)
 
@@ -152,6 +158,10 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 4: Oikawa's serve lesson (still waiting, as in batch 3).
 - Batch 4: the Ace question went quiet in ch 16 to 23.
 - Batch 4: Hinata and Kageyama got little room.
+- Batch 5: Sho telling anyone the truth.
+- Batch 5: the Ace question (still waiting).
+- Batch 5: Tsukishima learning about the Sundays.
+- Batch 5: Mio's "I'm not counting it".
 
 ---
 
