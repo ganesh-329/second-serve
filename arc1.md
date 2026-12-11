@@ -2395,7 +2395,7 @@ Sho looked at the spot. His head throbbed once, low and slow.
 
 It cost him the next three minutes.
 
-Kageyama served at him, of course. A plain, flat, ordinary serve, the kind Satoshi had read on tape by the 1,000.
+Kageyama served at him, of course. A plain, flat, ordinary serve, the kind Satoshi had watched thousands of on tape.
 
 Sho misread it.
 
@@ -2415,7 +2415,7 @@ He blinked hard. The gym stayed flat. The net was a gray stripe painted on the f
 
 Yamaguchi looked at him for a bit, as if he'd never heard of anybody being allergic to a gym.
 
-Kageyama served again, at him again. Tsukishima got there first this time. He came across from the left in two long steps and put himself in front of Sho, in the corner, the place he'd told Sho on Friday to stand and not move from, and passed it, flat and easy, and went back to his own spot.
+Kageyama served again, at him again. Tsukishima got there first this time. He came across from the left in two long steps and put himself in front of Sho, in the corner he'd put Sho in on Friday and told him not to leave, and passed it, flat and easy, and went back to his own spot.
 
 He kept his eyes front. Sho stood behind him, in the corner of a world gone flat as paper, and watched Tsukishima's back.
 
@@ -2481,11 +2481,11 @@ Under the towel, Sho's hands stopped on the bottle.
 
 Daichi waited. When nothing came, his footsteps went back toward the sideline.
 
-Sho sat in the dark under the towel and listened to his own heart. It had come twice and gone twice, and both times it had been on Hinata, and the four times he'd watched for it, it had stayed away. He thought about telling somebody. He thought about how that would go. *Excuse me, Captain. Sometimes I see Hinata's arm before it moves. Also I'm forty-four, sort of.*
+Sho sat in the dark under the towel and listened to his own heart. It had come twice, both times on Hinata, and every time he'd waited for it, it had stayed away. He thought about telling somebody. He thought about how that would go. *Excuse me, Captain. Sometimes I see Hinata's arm before it moves. Also I'm forty-four, sort of.*
 
 He kept the towel on.
 
-The bench creaked. Somebody long had sat down at the other end of it, and Sho knew who from the sigh.
+The bench creaked. Somebody tall had sat down at the other end of it, and Sho knew who from the sigh.
 
 "If you're going to faint," said Tsukishima, "do it on your side of the bench."
 
