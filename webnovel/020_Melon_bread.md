@@ -56,7 +56,7 @@ Hinata started to glow.
 
 At the back of the group, Tsukishima put his headphones on.
 
-"If you don't fix that before the Inter-High prelims, there isn't much point turning up," said Oikawa, meaning the qualifiers for the big national summer tournament. He tipped his head toward the gym behind him. "And next time it's official, we'll be playing with everybody, from the very start. So."
+"If you don't fix that before the Inter-High prelims, there isn't much point turning up," said Oikawa. "One team from Miyagi goes to nationals in the summer. It won't be you." He tipped his head toward the gym behind him. "And next time it's official, we'll be playing with everybody, from the very start. So."
 
 Then he looked at Kageyama.
 

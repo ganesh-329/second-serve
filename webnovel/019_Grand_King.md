@@ -28,7 +28,7 @@ So he couldn't hit over them. Seijoh's blockers were taller than him with his le
 
 At 9-8, Kageyama set him on the left, and Kindaichi and the blocker beside him went up together. Sho went up into the best jump he had, which wasn't much. The tape was somewhere around his eyes. In front of him were four hands, and the outside hand of the end blocker was a little apart from the rest, turned in.
 
-He hit the ball at that hand. Hard and flat, at the fingertips. It went off them sideways and out toward the scorer's table. Players called that tooling the block: hitting the ball off a blocker's hands on purpose, so it flew out and the point was yours.
+*Tool it,* said the older half of his head. Use the blocker's own hand. He hit the ball at that hand, hard and flat, at the fingertips, and it went off them sideways and out toward the scorer's table.
 
 10-8.
 
@@ -114,7 +114,7 @@ Oikawa landed a meter inside the court and was already smiling.
 
 On the bench, Sugawara said something to Ennoshita, and Sho, at the net, heard the end of it: "...stronger than Kageyama's. And he puts it where he wants."
 
-Sho kept his eyes on the net and ran it back at quarter speed, the way Satoshi would have. Satoshi had seen that serve from the best servers in the V.League, Japan's top professional league. He'd never seen a high school kid toss it that clean.
+Sho kept his eyes on the net and ran it back at quarter speed, the way Satoshi would have. Satoshi had seen that serve from the best servers in the V.League. He'd never seen a high school kid toss it that clean.
 
 Oikawa got the ball back and walked to the same spot. Four steps. Three bounces. He pointed at Tsukishima again.
 
