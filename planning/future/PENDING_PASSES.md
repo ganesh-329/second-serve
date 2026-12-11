@@ -148,7 +148,7 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 5: the knee again got nothing (both readers).
 - Batch 6 (both): "The gym went silent." and "Time seemed to slow, and Sho knew where the serve was going." (ch 29) read as stock lines.
 - Batch 6 (B): in set 2 the eye calls four plays in a row; reads like a power-up after a batch of Sho being wrong and learning.
-- Batch 6 (B): the nosebleed in ch 29 to 33 reads as power-up anime. The review thread asked Ganesh whether to keep it (check his answer there before the pass).
+- Batch 6 (B): the nosebleed in ch 29 to 33 reads as power-up anime. Ganesh (Dec 11): keep it for now; the eye pass weighs it together with the other eye costs (burning eyes, lost depth, headaches).
 - Batch 6: Ganesh resent his research on real anticipation vs the anime Emperor Eye with these notes (same text as in section 1: body cues, film study, peripheral scanning, balance to recover from a wrong guess, reaction drills, no future sight).
 
 ### Threads readers are waiting on (check they pay off)
