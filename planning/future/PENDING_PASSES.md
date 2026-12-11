@@ -1,0 +1,147 @@
+# Pending passes (logged Dec 11, 2026)
+
+Status: **logged, not started.** Do not start either pass until Ganesh or the coordinator says so. Nothing here changes any chapter yet. More items get appended below as they come up.
+
+Timing (Ganesh): fire each pass "at appropriate places, not wait for everything." For example, when the Duet reader-review thread ("Apply the Duet reader reviews") finishes the arc a fix belongs to, or combine both passes. "REMEMBER TO FIRE THEM."
+
+When a pass starts, its thread reads this file in full, then follows the normal repo rules (CLAUDE.md, NEW_CHAT_PROMPT.md, the hard rules, Continuity blocks, LONG_TERM_DIRECTION.md).
+
+---
+
+## 1. The eye pass
+
+### Summary
+
+- The eye matters, but following canon sidetracks it, so readers may forget it. Make it prominent across the book and make clear how it works.
+- It is a **combination**: mostly grounded, real anticipation, plus a light supernatural edge from the rebirth. "Not too much." Ganesh: "surprise me."
+- Grounded side, from his message: reading body cues (weight shifts, shoulder angles, footwork, rhythm); pattern recognition and game IQ from studying habits and tendencies (film study); peripheral scanning and court vision; footwork and balance so he can recover when he guesses wrong; reaction and pattern drills that train it.
+- Not allowed: future sight, Emperor Eye-style precision, reading every micro-movement like a supercomputer. Matches the existing hard rule "THE EYE IS GROUNDED" (no ghosts, lights, gridlines; only what he notices and knows).
+- Keep the ch 6 line "Maybe whatever had brought him back had done something to them too." It is the light supernatural edge.
+- Duet reader reviews will likely mention the eye; fold those notes in.
+
+### Ganesh's words (verbatim)
+
+Dec 11, 09:52 UTC (project chat):
+
+> actually after the duet reviews are over and we edit our chapters, we still need to do something about the eye. From my perspective, eye is an important part but since i also wanted to follow canon, it gets side tracked. But the development is good but readers might not actually remember it. in duet reviews it will be mentioned. so as a coordinator you need to emphasise the eyes and how it works
+>
+> make it as grounded as possible
+> The literal "Emperor Eye" from Kuroko's Basketball—which lets Seijūrō Akashi see the future and read every micro-movement with supernatural precision—isn't real, though high-level athletes train real-world anticipation that feels similar. [1, 2, 3]
+> What's Real vs. Anime
+> •	Literal future sight: Fictional. No human eye can predict the future with certainty or process every tiny physiological cue like a supercomputer. [1, 2, 3]
+> •	Anticipation and "reads": Real. Experienced athletes spot body cues—like weight shifts, shoulder angles, footwork, and rhythm—to guess where an opponent is going next. As several commenters on Quora note, elite players build strong anticipatory instincts even without magical powers. [1, 2]
+> •	Pattern recognition and game IQ: Real. Studying habits, tendencies, and spacing helps players predict plays before they unfold.
+> •	Heterochromia (different-colored eyes): Real as a physical trait, though it doesn't grant special vision or predictive abilities.
+> How People Train Similar Skills in Real Life
+> •	Film study: Watching opponents and teams to learn tendencies, favorite moves, and predictable patterns.
+> •	Peripheral awareness and court/field vision: Keeping your head up and scanning angles so you aren't tunnel-visioned on the ball.
+> •	Footwork and balance: Staying low and balanced so you can react fast even if you guess wrong.
+> •	Reaction and pattern drills: Practicing against live defenders or randomized cues to sharpen quick decision-making.
+>
+> so you need to fire this when the apporpriate time comes not now
+>
+> now i am going to continue the duet reviews applying. so wait
+
+Dec 11, 11:47 UTC (Duet reviews thread, quoting the ch 6 line):
+
+> Maybe whatever had brought him back had done something to them too.
+>
+> ACTUALLY IT IS A COMBINATION, SURPRISE ME I TOLD COORDNIATOR TO FIRE FOR EYE, TO BE MORE GROUNDED BUT SOME SUPERNATURAL ELEMENTS, BUT NOT TOO MUCH.
+
+(Note: his pasted research text contains em dashes; that's his source text, not book prose. The no-dash rule still applies to chapters.)
+
+---
+
+## 2. The Sho depth pass
+
+### Summary
+
+- Sho always had the skills; his body couldn't keep up. His mind, instincts and theory are ahead.
+- Show more of: his mental blocks (only lightly mentioned now); how deep his love of volleyball runs; his career after the injury (an analyst-type job that needed deep understanding of the game), sprinkled across the arcs; his solo weekend training and practice when alone; his care with nutrition; his body, which is decent from years at various clubs.
+- Make his knowledge visible to readers. They currently don't see how much he knows.
+- He is not a one-trick pony. If the eye fails one day, he still has other tools.
+- He is not a shonen hero powering up battle by battle.
+- Aim for Haikyuu's themes (his list below): the spark; nobody is chosen; the dream is small enough to be real; the wanting is allowed; the dream changes shape and survives; you can't hold the ball; losing matters; the small can fly; that one moment; no villains; real sport, no powers; a huge, likable cast.
+- Core of this book: as adults we all have something we want to redo, but life is cruel. Most people wouldn't change their ways even with a second life. Sho is actually trying.
+- Also deferred here: Duet Reader B (batch 3, Webnovel ch 21 to 30) felt Sho overhears too many private talks. The review thread left it for this pass.
+- Ganesh (Duet reviews thread, Dec 11): a change he skipped there "fits better in the Sho depth pass."
+
+### Ganesh's words (verbatim)
+
+Dec 11, 11:36 UTC (project chat):
+
+> some other things to add in the future :
+>  actually sho had the skills, but his body was not keeping up,
+>
+> sho is actually an interesting individual whose mental ability, instincts, theory and other aspects are ahead. there is only a small mention of his mental blocks, actually his love for volleyball is deep. There is also limited sayings of his career after his injury. His body through various clubs is actually decent. But he trains, in weekends alone. He practices when he is alone, takes care of his nutrition. He knowledge is deep about this things, but readers are not getting that he knows these things. Also he is not a one trick pony with the eyes. eventhough eyes are there. If someday eyes don't work, it doesn't mean he is helpless. His other job after injury needs significant understanding, some sprinkles should be introduced in the arcs
+> these should also wait just like the prev added appropriately. He is not a shonen hero who is powering up battle by battle.  The main theme of haikyuu is
+>
+> * The spark is one you've had: Hinata sees the Little Giant on a TV in a shop window and decides that's who he wants to be. Most people have a moment like that, watching someone and thinking "I want that."
+> * Nobody is chosen: they're ordinary kids in a school club with no powers and no destiny. The only thing that moves them forward is practice you can see, like receiving drills, a failed quick and a new serve.
+> * The dream is small enough to be real: going to nationals and standing on the orange court is the kind of goal a real person has, so you measure your own against it.
+> * The wanting is allowed: Hinata wants it badly and says so, without being embarrassed. The story never mocks that, which makes it easier to admit you want something too.
+> * The dream changes shape and survives: in the epilogue most of them don't end up where they pictured, yet the game is still part of their lives. It says keep going even when the dream changes.
+>
+> * You can't hold the ball: every touch has to go to someone else. Kageyama starts as the "King of the Court" who sets for himself, and his arc is learning to set for the hitter in front of him.
+> * Losing matters: Karasuno loses big matches, and the losing teams get full arcs and real grief. Oikawa never reaches nationals and is still one of the best characters.
+> * The small can fly: Hinata's height is the opening question. He answers it with a role he builds through work.
+> * That one moment: Tsukishima calls it "just a club" until one block hooks him. The series keeps asking what makes someone fall for the sport.
+>
+> Why it blew up, as I see it:
+>
+> * No villains: every rival is a person you end up rooting for, so every match hurts both ways.
+> * Real sport, no powers: Furudate played volleyball, and the tactics feel true. Readers learn the game while they watch it.
+> * Huge, likable cast: dozens of characters with inner lives gave fans endless favorites, fan art and fanfic.
+>
+> OUR FANFIC SHOULD STRIVE FOR THAT. NORMALLY WHEN WE ARE ADULTS, THERE WILL BE SOMETHING IN THE LIFE THAT WE WANT TO REDO. BUT LIFE IS CRUEL. AS AN AUTHOR,  IN MY LIFE I WANT TO DO SO MANY THINGS, WILL I CHANGE MY WAYS, EVEN IF THERE IS A SECOND LIFE I WON'T PROLLY WON'T DO IT. BUT SHO IS TRYING.
+>
+> so you need to fire this when the apporpriate time comes not now
+>
+> now i am going to continue the duet reviews applying. so wait
+>
+> AT APPROPRIATE PLACES NOT WAIT FOR EVERYTHING. REMEMBER TO FIRE THEM
+
+Dec 11, 12:02 UTC (Duet reviews thread):
+
+> I didn't change that here; it fits better in the Sho depth pass.
+>
+> then log everything somewhere so that it doesn't gets lost. create an idle thread for what i said then just log it.
+
+---
+
+## 3. Duet reader notes deferred to these passes
+
+Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 3 (Webnovel ch 21 to 30). Book chapter numbers, Webnovel numbers in brackets.
+
+Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet. Add to it after every batch. Book chapter numbers (Webnovel numbers in brackets).
+
+### For the Sho depth pass
+
+- Sho overhears too many private talks (Reader B, batch 3): Asahi's classroom visit heard from the stair landing (ch 12, WN 24), Suga and Asahi at the net post while Sho stands at the cart (ch 14, WN 26 to 27), Kageyama's decoy talk to Hinata heard in pieces (ch 15, WN 29). B: "it's the second/third time the book gets a key scene to him by eavesdropping."
+- Everybody confides in Sho (B, batch 3): Suga and Yamaguchi both open up to him within a page (ch 14). B: "everybody's confessor again."
+- Canon moments running through Sho (B, batch 3): Asahi's comeback and Yamaguchi meeting Shimada. Yamaguchi is fixed (he asks Shimada himself, Ganesh's choice, Dec 11); Asahi now looks at the block, not at Sho (ch 14). Check the rest of the Asahi arc in the pass.
+- Kageyama's decoy talk to Hinata (ch 15, WN 29): A found it a repeat of the Seijoh decoy beat (ch 9); B said one of canon's best scenes gets flattened into a secondhand summary. Decide: show it properly, or cut it to a line.
+- Senpai melting on cue (B, batch 3): Nishinoya's ears go red at Sho's bow, "same as everyone else he meets" (ch 11). Watch for repeated blush reactions to Sho.
+- Ukai's running bun discount and "It's on your tab" (B, batch 3): "has now happened at every visit". Kept as a Continuity thread for now (the 40 yen stays owed); judge whether it needs thinning.
+- Ennoshita fades in ch 11 to 15 (B, batch 3): "Ennoshita mostly faded this batch, which I missed."
+- The past-life line to Ukai (ch 13, "From a past life.") gets waved off with "Smart-ass." (B wanted more weight on it). Both readers expect someone to push on it later.
+
+### For the eye pass
+
+- The eye didn't fire once in book ch 11 to 15 (both readers, batch 3); the notebook barely mentions it. A: "Waiting for: the eye." B: "hasn't come back once this batch (not complaining)."
+- Batch 1: B fears the eye turning into a power; the chapter keeps Sho missing and "play the ball you can see".
+- Batch 2: the ch 6 origin line is kept as it is for this pass (Ganesh: "a combination", grounded plus a light rebirth edge).
+
+### Threads readers are waiting on (check they pay off)
+
+- Oikawa's "very, very close" serve lesson (A, batch 3).
+- The Little Giant got one line before ch 17 (A, batch 3).
+- Ukai's Wednesday answer about Sho's legs (B, batch 3).
+- The toss-and-catch count reaching twenty (B: at 11 by ch 15).
+- The vice principal and the vase came back only as a joke (A, batch 3).
+
+---
+
+## Appended items
+
+(None yet.)
