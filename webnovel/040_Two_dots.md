@@ -168,6 +168,6 @@ He crossed out *read*.
 
 Then he went to Karasuno's box, the one that was empty except for one small dot, and he put a second dot next to the first. Exactly the same size.
 
-*Round two,* thought Sho. *The big guy is a wall. I want to see Asahi-san hit against him.*
+*Round two,* thought Sho. *The big guy has a face like a stone Buddha. I want to see Asahi-san hit against him.*
 
 He put the notebook away and went down the stairs.
