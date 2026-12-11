@@ -146,7 +146,7 @@ On the court Kindaichi was looking at Kageyama.
 
 Takeda-sensei bent down to him. "Ukai-kun. Was that the signal? The finger?"
 
-"Yeah." Ukai rubbed his mouth. "Sensei, you ever watch baseball? Picture a pitcher who yells *fastball!* before every fastball. That was Hinata, all of set 1." He cupped a hand by his mouth and did Hinata's voice, loud enough that half the bench turned around. "*BRING IT! SEND IT!* The tall kid didn't have to read a thing. He just listened." He put one finger down by his hip, the way Suga had. "Kageyama worked it out, and Suga swapped all that shouting for this."
+"Yeah." Ukai rubbed his mouth. "Sensei, you ever watch baseball? Picture a pitcher who yells *fastball!* before every fastball. That was Hinata, all of set 1. *Bring it! Send it!* The tall kid didn't have to read a thing. He just listened." He put one finger down by his hip, the way Suga had. "Kageyama worked it out, and Suga swapped all that shouting for this."
 
 "A pitcher who announces his pitches." Takeda-sensei sounded delighted. He wrote it down.
 
