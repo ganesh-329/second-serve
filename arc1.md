@@ -1104,7 +1104,7 @@ Tanaka's ears went pink. He shoved the key into the lock with a lot more force t
 
 "I was joking." He kept his eyes on the lock. "...Mostly."
 
-He ate the first bun in three bites while he wrestled the door open. The second one he wrapped back up in its paper and put inside his jacket, against his chest, and zipped the jacket up over it, and Sho looked at the door.
+He ate the first bun in three bites while he wrestled the door open. The second one he wrapped back up in its paper and put inside his jacket, against his chest, and zipped the jacket up over it. Sho pretended not to see.
 
 
 ---
@@ -1157,7 +1157,7 @@ Tanaka coughed into his sleeve.
 
 "I wanted to feel your toss." Sho rubbed his wrist. For nine years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game. And now a first year had put one exactly where he wanted it, in a cold gym at five in the morning. "That's the best set anyone's ever given me."
 
-Red came up Kageyama's neck. He didn't seem to know what to do with praise.
+Red came up Kageyama's neck.
 
 "...Don't say weird stuff like that," he said, and went to get the ball.
 
@@ -1285,7 +1285,7 @@ A pause. A bird somewhere on the gym roof.
 
 The wind came around the corner and took some of what Sugawara said next. Sho caught the end of it.
 
-"...the person you most want to beat. Sometimes that's the same person who's going to make you strongest."
+"...then make him toss to you. Make him need you."
 
 Kageyama stood in front of the vending machine with the 100-yen coin in his fingers and didn't put it in.
 
@@ -1299,7 +1299,7 @@ Kageyama looked at it. "...What."
 
 "I know. I just wanted to buy you one."
 
-He kept holding it out. After a bit Kageyama took it, carefully, as if nobody had ever bought him anything before.
+He kept holding it out. After a bit Kageyama took it.
 
 "...You're a weird guy," he muttered, looking at the carton instead of at Sho.
 
@@ -1379,9 +1379,9 @@ Daichi looked past them, up the path, at the tall blond boy and the freckled one
 
 "You two are Tsukishima and Yamaguchi," he said. "You're on the forms."
 
-"Yes," said the blond one, and gave him the clipped hello that club kids give their seniors. "Chiwassu."
+"Yes," said the blond one.
 
-"Good. Then here's the match." Daichi turned back to the bowing pair. "Saturday. Three on three. You two and Tanaka, against these two new first years and one more. If you win, you're in. If you lose..." The smile didn't move. "You're in. And Kageyama doesn't play setter while I'm on this team."
+"Good. Then here's the match." Daichi turned back to the bowing pair. "Saturday. Three on three. You two and Tanaka, against these two new first years and one more. If you win, you're in. If you lose..." The smile didn't move. "You're still in. But Kageyama doesn't play setter while I'm on this team."
 
 Kageyama came up out of the bow. His jaw had gone tight. He looked at Daichi, and Daichi looked back, pleasant, and waited.
 
@@ -1447,7 +1447,7 @@ Sho was grinning and couldn't stop. One eighty-eight and a middle for three year
 
 "I like you," Sho said.
 
-Tsukishima's face did a small thing it hadn't decided to do. "...Please don't."
+Tsukishima blinked. "...Please don't."
 
 "We're on the same side on Saturday."
 
