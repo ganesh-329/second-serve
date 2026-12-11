@@ -5680,7 +5680,7 @@ He threw it at the wall hard, and it came back at him, and he got under it with 
 
 Set 1, nearly every serve, Oikawa had served him.
 
-Set 2, Kiyose had come on in Asahi-san's spot, and Oikawa had served Kiyose, because Kiyose was the new guy and everybody knew Kiyose couldn't pass. And Kiyose had passed it. Like he'd known where it was going before Oikawa hit it. And then the whole run: Kiyose shouting every ball before it happened, *The 4! Line! Tip!*, the block with Hinata, the line shot past Iwaizumi after looking right at his hand, the hit off Oikawa's fingers. Tanaka had grabbed him and shaken him and yelled *What was THAT?!* and meant every word of it.
+Set 2, Kiyose had come on in Asahi-san's spot, and Oikawa had served Kiyose, because everybody knew the new guy couldn't pass. And Kiyose had passed it, and then called every ball for the rest of the set. Tanaka had grabbed him and shaken him and yelled *What was THAT?!* and meant every word of it.
 
 Then set 3. Kiyose on the bench with a cold pack on his face. And the first serve Oikawa hit, he hit at Tanaka.
 
@@ -5840,7 +5840,7 @@ Tanaka watched him do it. He'd have bet his yakisoba bread that book had a whole
 
 "Yes."
 
-"You taught me the foot. Remember? Before Tokonami. And I made the words for it." Tanaka leaned his chin on his arms on the chair back. "So now teach me the face."
+"You taught me the foot thing. Remember? Six in the morning, the day after Nekoma. Foot says cross, hand says line. And I made the words for it." Tanaka leaned his chin on his arms on the chair back. "So now teach me the face."
 
 Kiyose looked at him with his eyes that were still a little wrong, as if Tanaka's face were further off than it was.
 
@@ -5914,7 +5914,7 @@ He went to the back of the line. When it came around, his first ball went sidewa
 
 His forearms were purple by five o'clock.
 
-At the water break the third years stood by the stage, the three of them, Daichi-san and Suga-san and Asahi-san, and talked low. Suga-san's bag was open on the stage beside them. Sticking out of the top of it was a thick book with a blue cover and a lot of colored tabs, and on the spine, in white letters, it said *Center Exam: English*. The Center Exam was the national university entrance test, in January, the one every third year who wanted university had to sit.
+At the water break the third years stood by the stage, the three of them, Daichi-san and Suga-san and Asahi-san, and talked low. Suga-san's bag was open on the stage beside them. Sticking out of the top of it was a thick book with a blue cover and a lot of colored tabs, and on the spine, in white letters, it said *Center Exam: English*. That was the big university entrance test, in January.
 
 When Tanaka came near with his bottle, the three of them stopped talking.
 
