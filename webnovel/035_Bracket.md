@@ -288,7 +288,7 @@ Yamaguchi saw him, and went red to the ears.
 
 "IT'S SHIMADA-SAN!"
 
-"I know. I'm the one who introduced you."
+"I know. I walk you there every week."
 
 "...Oh." Yamaguchi deflated. "Right. Sorry."
 

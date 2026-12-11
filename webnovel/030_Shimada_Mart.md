@@ -136,17 +136,19 @@ Sho stood in the doorway with his pitch half-finished and nothing to fight again
 
 Over Shimada's shoulder, he could see the bench. Yamaguchi was sitting there, still, staring at Shimada. He'd been staring at Shimada since the first of those serves.
 
-"Can Yamaguchi come too?" Sho said.
+Then Yamaguchi got up. He came across the floor fast, before he could talk himself out of it, and stopped in front of Shimada with his hands in fists at his sides.
 
-Shimada glanced back at the bench. Yamaguchi went red to the ears and looked at the floor very fast.
+"Shimada-san. Can I come too? I want to learn that serve."
+
+His ears were red. He kept his eyes on Shimada's face.
 
 "Sure," said Shimada again. "Bring whoever." And he went out the door, calling something rude to Takinoue.
 
-Sho walked over to the bench. Yamaguchi was still looking at the floor.
+Yamaguchi stood looking at the door, as if he couldn't believe he'd said it.
 
 "Sundays," said Sho. "Behind Shimada Mart. I'll come get you."
 
-Yamaguchi looked up. His face did three different things very quickly.
+Yamaguchi turned around. His face did three different things very quickly.
 
 "...Okay," he said.
 
