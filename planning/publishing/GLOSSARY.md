@@ -1,6 +1,8 @@
 # Glossary
 
-Japanese words used in *Second Serve*, in alphabetical order. You don't need this to follow the story, but it's here if a word stops you.
+Japanese words and volleyball terms used in *Second Serve*, in alphabetical order. You don't need this to follow the story, but it's here if a word stops you.
+
+## Japanese words
 
 **Arigatou gozaimashita.** "Thank you very much." Both teams shout it, bowing, when they line up at the net after a match.
 
@@ -93,3 +95,85 @@ Japanese words used in *Second Serve*, in alphabetical order. You don't need thi
 **Yakisoba bread.** A soft roll stuffed with fried noodles, a favorite at school stores.
 
 **Yakitori.** Chicken grilled on skewers.
+
+## Volleyball terms
+
+**Ace.** A team's best and most trusted hitter, the one who gets the ball when a point has to be won. Also a serve that scores without the other team touching it properly.
+
+**Antenna.** The striped rod standing up at each end of the net. A ball that touches it, or goes outside it, is out.
+
+**Back row.** The three players nearest the end line. They can't jump and hit from in front of the three-meter line.
+
+**Back set.** A set pushed backward over the setter's head, to a hitter behind him.
+
+**Back-row attack.** A hit by a back-row player who jumps from behind the three-meter line. A *pipe* is one up the middle.
+
+**Block.** Jumping at the net with your hands up to stop a hit. A *stuff* is a block that sends the ball straight down on the hitter's side. A *read block* waits to see where the set goes; a *commit block* jumps with one hitter before the set. A *triple block* is three blockers at once.
+
+**Block-out.** A hit off the blocker's hands that lands out, so it's the hitter's point. Hitting one on purpose is *tooling* the block.
+
+**Bump.** A pass off the forearms.
+
+**Chance ball / free ball.** An easy ball sent over without an attack, which the other side should turn into a point.
+
+**Cross / line.** A hit angled across the court (cross) or straight down the sideline (line).
+
+**Deuce.** At 24-24 or later, play goes on until one team is two points ahead.
+
+**Dig.** Saving a hard-hit ball before it touches the floor.
+
+**Dump.** The setter tipping the ball over on the second touch instead of setting it.
+
+**End line.** The back line of the court. Players serve from behind it.
+
+**Feint.** Swinging as if to hit hard, then tipping the ball softly at the last moment.
+
+**First tempo.** The fastest attack timing: the hitter jumps before or as the setter touches the ball. Hinata and Kageyama's quick is one.
+
+**Float serve.** A serve hit with no spin, so it wobbles and drops unpredictably. A *jump float* is hit from a small jump.
+
+**Jump serve.** A serve hit hard from a full run-up and jump, usually with topspin.
+
+**Kill.** A hit that scores.
+
+**Libero.** A defense-only player in a different-colored shirt. The libero can't attack the ball from above the net or serve, and can swap in and out for back-row players without it counting as a substitution, through the *libero replacement zone* by the bench.
+
+**Middle blocker.** The tall player at the center of the net who blocks the most and hits quick sets.
+
+**Opposite.** The hitter who lines up across the court from the setter, usually hitting from the right side.
+
+**Outside hitter / wing spiker.** A hitter who attacks from the left or right edge of the net and also passes in the back row. Sho's position.
+
+**Overpass.** A pass that goes straight over the net by mistake, easy for the other side to hit.
+
+**Platform.** The flat surface your two forearms make, thumbs together, to pass the ball.
+
+**Quick.** A low, fast set that the hitter meets the moment it leaves the setter's hands.
+
+**Receive.** Passing the other team's serve.
+
+**Roll shot.** A full swing that rolls the ball off the fingers at the last moment, soft and short, over the block.
+
+**Rotation.** When a team wins the serve back, everyone moves one spot clockwise. It decides who serves and who plays at the net.
+
+**Seam.** The gap between two blockers' hands, or between two passers.
+
+**Set point / match point.** One point from winning the set, or the match.
+
+**Setter.** The player who takes the second touch and sets the ball up for a hitter.
+
+**Shank.** A badly mis-hit pass that flies off in the wrong direction.
+
+**Side out.** Winning a rally on the other team's serve, which wins the serve back.
+
+**Tape.** The white band along the top of the net.
+
+**Three-meter line.** The line across the court three meters from the net. Back-row players must jump from behind it to hit.
+
+**Timeout.** A thirty-second break a coach can call, twice per set.
+
+**Tip.** A soft touch over or around the block instead of a hard hit.
+
+**Topspin.** Forward spin that makes a hit or serve dip down fast.
+
+**Zones.** The court is split into six numbered spots. Zone 1 is the back right, where the server stands; zone 5 is the back left.
