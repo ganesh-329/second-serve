@@ -6261,7 +6261,7 @@ Nishinoya said something back. Even shorter.
 
 Then he slapped Asahi on the back, hard.
 
-Asahi turned around to face the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, and past it, at Sho in the back, and kept looking.
+Asahi turned around to face the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, at the block he'd have to beat, and kept looking.
 
 ---
 
@@ -6293,7 +6293,7 @@ The rotation brought Hinata to the end line, and Sho to the front row on the lef
 
 Sho's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. Two, he thought. Three, if one of them was small.
 
-Tanaka looked along the net at him, past Tsukishima. He put up his hands, both of them, flat, the way you show somebody what you're going to do with them, and turned back.
+Tanaka looked along the net at him, past Tsukishima. He put up both hands, flat, the way you'd hold them in a block, and nodded once. *Block him harder.* Then he turned back.
 
 Hinata served.
 
@@ -6339,7 +6339,7 @@ Sugawara was about to set somebody else.
 - **Ukai: "How'd you know that?" Sho: "His last step slowed down. And his arm was short. And his hand opened early."** (replaces the old "He told me."). Ukai watches Asahi.
 - **The net post: Asahi picks up the ball: "...You called it." "Yes, senpai." "Um. Sorry. It was a... bad one."** Sho bows with the ball. Suga: "Asahi. Your spot."
 - **Tanaka's shirt grab** (unresolved): "Why'd you do that?" **"Because if I go easy, he'll know."** "Know what?" "That we think he's going to break... we're all being careful with him." "He's my senpai. He stayed late for me. Every day. When I was nothing." "I know." "You don't know anything. You've been here two weeks." "...Then block him harder. Damn it." Daichi: "Kiyose. Next time you see it, call it." Tanaka: "Daichi-san..." (no answer). Hinata: "Are you being mean to Asahi-san?" "I don't know." "I want to see him hit one. A real one." "Me too." Tanaka: "ASAHI-SAN! KEEP ASKING FOR THE BALL! YOU'RE THE ACE!"
-- Daichi serves: Asahi's 2nd tip, Tsukishima calls it from the back row ("Tip."), Tanaka into the floor, 5-5. **Tsukishima: "You didn't have to yell it. The first one." "...Yes."** 5-6 Takinoue. Asahi and Noya at the net (unheard); Asahi keeps his eyes up, looks at Sho in the back row. 6-6 Tanaka's cross; 6-7 Kageyama nets a serve; 7-7 Hinata's quick, Asahi jumps with it (touch, out; Hinata: "He JUMPED!"; Tsukishima: "That's our point."). Yamaguchi: "NICE RECEIVE, KIYOSE!" (pink; Ennoshita nearly smiling).
+- Daichi serves: Asahi's 2nd tip, Tsukishima calls it from the back row ("Tip."), Tanaka into the floor, 5-5. **Tsukishima: "You didn't have to yell it. The first one." "...Yes."** 5-6 Takinoue. Asahi and Noya at the net (unheard); Asahi keeps his eyes up, looks at Karasuno's block. 6-6 Tanaka's cross; 6-7 Kageyama nets a serve; 7-7 Hinata's quick, Asahi jumps with it (touch, out; Hinata: "He JUMPED!"; Tsukishima: "That's our point."). Yamaguchi: "NICE RECEIVE, KIYOSE!" (pink; Ennoshita nearly smiling).
 - **Climax at 7-7, Hinata serving; Karasuno front: Tanaka (right), Tsukishima (middle), Sho (left).** Sho's legs: "Two. Three, if one of them was small." Tanaka shows him both hands flat before the serve. Net-cord serve, Shimada's pass off the net from the back row, Uchizawa's desperate high set to the left; Asahi's full approach, the last step the fastest, hand behind his head; **Tanaka: "BLOCK!"**; Tanaka on the line, Tsukishima closes, **Sho's last step short and a beat late, up a beat after Tsukishima, on Tsukishima's left; his hands get there by reach and the early read** (ch 15 Ukai: "Your feet were late."); stuff block, the sting to the elbows; both feet; Noya's dive and save; "ASAHI-SAN! CALL FOR IT AGAIN!"; **ends on Suga's hands holding at the top, about to set somebody else.**
 - No eye events. Body (Nov 22): legs after Ukai's afternoon; fingertips only to the tape at 0-2; burning thighs in *shu*; the late last step at the block.
 - Ace line: the tool off Shimada; the block on the ace's full swing.
