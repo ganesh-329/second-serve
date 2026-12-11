@@ -72,7 +72,7 @@ Asahi's serve was a jump serve, all power. He took his run, and jumped, and hit 
 
 Asahi landed and stood with his hand over his mouth. Noya ran up behind him and hit him on the back with both hands. "Next one! Asahi-san! NEXT ONE!"
 
-Daichi sided out, off the right, his face completely calm. 30-30. Daichi served. Seijoh sided out, Iwaizumi, a hard cross that Tanaka got a hand on and couldn't keep in. 30-31. Hinata sided out on a broad attack: he started on the left and ran the whole width of the net before he jumped. 31-31.
+Daichi sided out, off the right, his face completely calm. 30-30. Daichi served. Seijoh sided out, Iwaizumi, a hard cross that Tanaka got a hand on and couldn't keep in. 30-31. Hinata sided out on the fast quick, gone before Kindaichi had left the floor. 31-31.
 
 Tsukishima went back to serve.
 
@@ -100,7 +100,7 @@ All match, their eyes had gone to Kageyama's hands. Now all three pairs were on 
 
 *When it matters most,* thought Sho, *Kageyama goes to Hinata.*
 
-Everybody in the building knew it. Oikawa knew it better than anyone, because Oikawa had watched Kageyama grow up. At match point, with everything on it, Kageyama was going to set the ball that had never let him down. And Oikawa had told his blockers to forget the other hitters, forget the setter, forget the ball. Jump with Hinata. All three of you. Don't look at anything else.
+Everybody in the building knew it. Oikawa knew it better than anyone, because Oikawa had been Kageyama's senpai at Kitagawa Daiichi and had watched him learn to set. At match point, with everything on it, Kageyama was going to set the ball that had never let him down. And Oikawa had told his blockers to forget the other hitters, forget the setter, forget the ball. Jump with Hinata. All three of you. Don't look at anything else.
 
 Seijoh served. Daichi passed it, high and soft and perfect.
 
@@ -134,13 +134,13 @@ Nobody on Karasuno's side moved, and then Daichi did. He walked to the end line 
 
 Suga stood up beside Sho. He held out the notebook and the pen. Sho took them, and put them in his back pocket without opening them.
 
-They lined up on the end line facing Seijoh, and bowed. Then the two teams went to the net and shook hands under it, one by one down the row, the way you did after every match, win or lose. Sho went down the line at the end with the bench players. His hands were empty. He shook hands with a Seijoh first year he didn't know, and Kindaichi, who was crying, and Kunimi, whose hand was hot and limp, and Iwaizumi, who looked at him and said "Your eyes okay?" and moved on before he could answer.
+They lined up on the end line facing Seijoh, and bowed. Then the two teams went to the net and shook hands under it, one by one down the row. Sho went down the line at the end with the bench players. His hands were empty. He shook hands with a Seijoh first year he didn't know, and Kindaichi, who was crying, and Kunimi, whose hand was hot and limp, and Iwaizumi, who looked at him and said "Your eyes okay?" and moved on before he could answer.
 
 Then Oikawa.
 
 Oikawa's hand was dry. He held on to Sho's hand a little longer than the others had.
 
-"Kiyose-kun," he said. His face was the smiling face, the one from the sink, the one for the girls on the balcony. His eyes were on Sho's eyes, the left and then the right, the way the nurse had looked at them.
+"Kiyose-kun," he said. His face was the smiling face, the one from the vending machines that morning, the one for the girls on the balcony. His eyes were on Sho's eyes, the left and then the right, the way the nurse had looked at them.
 
 Then he let go and went on down the line.
 
@@ -172,7 +172,7 @@ Takeda-sensei fell into step beside him.
 
 "Yes. Thank you, sensei."
 
-They came to the corner with the sink, the one with two taps where only one ran properly. Takeda-sensei stopped.
+They came to the corner with the sink, the one with two taps where only one ran properly, where Oikawa had found Sho filling bottles that morning. Takeda-sensei stopped.
 
 "Wait here. Drink something. I'll bring your father around from the entrance. Five minutes. Don't move from this spot." He looked at Sho over his glasses. "Please."
 

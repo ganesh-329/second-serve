@@ -206,7 +206,7 @@ Sho put the cold pack back over his eyes. Through the wall something happened, a
 
 "I won't quit," he said.
 
-Mio looked at him. She'd said *on purpose*. He answered the question next to the question, the way he had about the 4 a.m. alarm, and about the umeboshi, when Mom asked. She waited for the real answer, and Sho lay there under the cold pack with his head turned toward the wall.
+Mio looked at him. She'd said *on purpose*. He answered the question next to the question, the way he did when Mom asked why his alarm went off at four in the morning. She waited for the real answer, and Sho lay there under the cold pack with his head turned toward the wall.
 
 ---
 
@@ -253,8 +253,6 @@ The scoreboard said 4-7. The other team had 7.
 Mio sat down with her knees together and her hands holding the edge of the seat on either side, and looked down.
 
 Sho was at the end of the bench. He had the cold pack across his eyes, held there with one hand, and his elbows on his knees. Every time the ball got hit, his head moved toward the sound. Every whistle, he turned.
-
-Sho was at the end of the bench. He had the cold pack across his eyes, held there with 1 hand. Every time the ball got hit, his head moved toward the sound. Every whistle, he turned.
 
 The boy with the face was serving. The girls on the other side were screaming. He served, and somebody on Sho's team got it, and it went over, and came back.
 

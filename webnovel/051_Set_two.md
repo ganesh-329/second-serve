@@ -42,11 +42,9 @@ On the bench, Ukai was the only one still sitting. He was leaning forward with h
 
 Sho stood where he was with his arms still out, and his eyes were burning. It was the old feeling, the one from the three on three. Dry and hot, as if he'd been staring into a light. The eye was going. He could feel it slipping, that everything-at-once feeling, and the court was coming back to ordinary depth.
 
-He held on to it. He didn't know how. He just kept hold of it, the way you'd keep a tune in your head by humming it before it faded. He kept it there, faint and hot, the sense of everything at once, and then he did the other thing, the thing he'd been doing all day without the eye: he put the court together in his head, from above. Where every Seijoh player was. Who was front row. Who'd hit cross from which spot. Kindaichi always with Hinata. The end guy moving his outside hand when the hitter looked at it. Kunimi waking up when it was even. All four lines in the notebook and everything he hadn't written down. He laid the map out flat, and he put what was left of the eye inside it.
+He held on to it. He didn't know how. He just kept hold of it, the way you'd keep a tune in your head by humming it before it faded. He kept it there, faint and hot, the sense of everything at once, and then he did the other thing, the thing he'd been doing all day without the eye: he put the court together in his head, from above. Where every Seijoh player was. Who was front row. Who'd hit cross from which spot. Kindaichi always with Hinata. The end guy moving his outside hand when the hitter looked at it. Kunimi, the sleepy number 13, waking up when it was even. All four lines in the notebook and everything he hadn't written down. He laid the map out flat, and he put what was left of the eye inside it.
 
 It held. It hurt. A thumb pressed from inside his skull, right behind his eyes, and pushed.
-
-In Naruto there was an eye called the Byakugan that could see everything at once. *Byakugan,* thought Sho. *The discount version.*
 
 He knew what this was. He knew exactly what this was. A twenty-year-old in Osaka with a knee that clicked every time he landed, taping it tighter, telling nobody, playing through it for three months because the team needed him and it was only pain. In this life he'd sworn to train twice as hard and twice as smart. He'd meant it.
 
@@ -54,7 +52,7 @@ He knew what this was. He knew exactly what this was. A twenty-year-old in Osaka
 
 ---
 
-Karasuno rotated. Kageyama went back to serve, and Sho moved up to the front row on the left. That was the rule: when you won back the serve, everybody moved one spot clockwise, and the back-left player moved up to the front left. He was a hitter now. At the serve Tanaka was in the middle and Hinata on the right, and once the serve was over they'd switch, Tanaka out to the right side and Hinata into the middle.
+Karasuno rotated. Kageyama went back to serve, and Sho moved up to the front row on the left. That was the rule: when you won back the serve, everybody moved one spot clockwise, and the back-left player moved up to the front left. He was a hitter now, and once the serve was over, Hinata would be in the middle, right next to him.
 
 At the sideline Asahi was standing in the substitution zone. Ukai had said it: when you rotate to the front, you're coming back on. Sho saw Asahi look at Ukai, ready.
 
@@ -82,7 +80,7 @@ The set came out flat and quick to the left, out toward the antenna, the way Kag
 
 *When you look at the hand, they'll move it.*
 
-Oikawa had said it at the sink with a can in his hand. He'd meant it as a warning, or a joke, or a thing to get stuck in Sho's head. All three, probably.
+Oikawa had said it that morning, at the sink by the vending machines, with a can in his hand. He'd meant it as a warning, or a joke, or a thing to get stuck in Sho's head. All three, probably.
 
 Sho looked at the hand. He turned his chin to it, down and to the side, so that anyone watching his face would know where he wanted to hit.
 
@@ -124,7 +122,7 @@ Kageyama served. Seijoh passed. This time Oikawa set the right, to Iwaizumi agai
 
 "The 4! Line!"
 
-Hinata came across fast, faster than anybody Sho had ever seen move on a court, and they went up together on the line side. Sho knew where the ball was going and when, and he put his hands there and held them still, and the ball hit them and came straight down on Seijoh's side, between Iwaizumi's feet.
+Hinata came across from the middle at a sprint, and they went up together on the line side. Sho knew where the ball was going and when, and he put his hands there and held them still, and the ball hit them and came straight down on Seijoh's side, between Iwaizumi's feet.
 
 21-20.
 

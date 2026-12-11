@@ -76,21 +76,19 @@ Sho kept the can on his eye.
 
 "Now you'll be thinking about squinting. Every time you jump." Oikawa smiled at him over the can. "It's very hard to hit when you're thinking about squinting."
 
-It was the same trick he'd pulled this morning with the chin, and Sho knew he'd be thinking about squinting every time he jumped.
-
 Oikawa's eyes went to the back pocket where the notebook was. Then to Sho's face.
 
 "Whatever the strange one was, it cost you. You couldn't find your bench. You sat through set 3 holding a cold thing on your face. And you knew, and you kept going. How many rallies? Ten?"
 
 "Eleven."
 
-"Eleven." Oikawa nodded. Then he bent and pulled up the right leg of his track pants, to just above the knee.
+"Eleven." Oikawa nodded. Then he tapped his own right knee, twice, through his track pants.
 
-There was a brace on it. White, with a hole for the kneecap and straps above and below, worn soft at the edges. Sho had seen it before, at warm-ups, from the rail. Half the players in the building wore one. He hadn't written it down.
+Sho knew what was under there. A white brace, with a hole for the kneecap and straps above and below, worn soft at the edges. He'd seen it at warm-ups, from the rail. Half the players in the building wore one. He hadn't written it down.
 
-He looked at it now, close, with his bad eyes, and his own left knee went cold.
+He looked at the knee now, close, with his bad eyes, and his own left knee went cold.
 
-"Second year," said Oikawa. "I was very sure I'd be fine after." He let the leg of his pants drop.
+"Second year," said Oikawa. "I was very sure I'd be fine after." He took his hand away.
 
 The water in the pipe behind the sink ticked.
 
@@ -102,7 +100,7 @@ Oikawa smiled, the small one. "Somebody found out."
 
 "Oi. Shittykawa."
 
-Iwaizumi had come down the hallway. He'd been at the far end long enough to see the knee, and he looked at Oikawa's leg now, where the pants covered it again, and then at Sho, and at the can, and at Sho's eyes.
+Iwaizumi had come down the hallway. He'd been at the far end long enough to see that, and he looked at Oikawa's knee now, and then at Sho, and at the can, and at Sho's eyes.
 
 "Team meeting. Now. Coach is counting." He held out Oikawa's bag, and Oikawa took it. To Sho he said, "Don't take advice from him about that. He's the worst person in Miyagi to ask."
 
@@ -116,9 +114,9 @@ Then he stayed where he was, which Sho hadn't expected.
 
 He walked off up the hallway. Oikawa went after him, and stopped, and turned around and walked backward a few steps, the way he had at this same sink this morning.
 
-"We play two more today," he said. "Then Shiratorizawa. Ushiwaka-chan." He meant Ushijima, their ace.
+"We play two more today," he said. "Then Shiratorizawa. Ushiwaka-chan."
 
-"I know."
+"Ushijima," said Sho. "I know."
 
 "So I'll fix the looking thing tonight." He lifted the coffee can at Sho like a toast. "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
 

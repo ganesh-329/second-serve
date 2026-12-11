@@ -42,7 +42,7 @@ Sho looked at him. Kageyama's face was flat, and Sho was seeing him double.
 
 "Okay."
 
-Seijoh served. Daichi passed. Sho was on the right side now. Across the net Oikawa had rotated up to the front row, on the left. A setter in the front row usually ran over to the right side of the net as soon as his team served, to be ready to set. Oikawa stayed on the left, right in front of Sho, and swapped with his hitter for this one rally. He was standing across the net with his hands up, smiling again, and he was looking right at Sho's chin.
+Seijoh served. Daichi passed. Sho was on the right side now. Across the net Oikawa had rotated up to the front row, on the left. *He should be running over to the right side to set,* thought Sho. Oikawa stayed on the left, right in front of Sho, and swapped with his hitter for this one rally. He was standing across the net with his hands up, smiling again, and he was looking right at Sho's chin.
 
 *He knows the trick,* thought Sho. *It's his trick. So when I look at the hand, he'll hold it still and wait for me to hit the line.*
 
@@ -54,7 +54,9 @@ Oikawa's hand stayed where it was, out by the antenna with the palm turned in, s
 
 Sho hit the hand.
 
-He hit the outer edge of it, the fingertips nearest the antenna, hard, and the ball went off them sideways past the antenna and into the stands. The first referee pointed to Karasuno's side and brushed the fingers of one hand across the other. Touch. Karasuno's point.
+He hit the outer edge of it, the fingertips nearest the antenna, hard, and the ball went off them sideways past the antenna and into the stands. The first referee brushed the fingers of one hand across the other and pointed to Karasuno's side.
+
+"He touched it!" Tanaka yelled from the back row. "That's OURS!"
 
 24-23.
 

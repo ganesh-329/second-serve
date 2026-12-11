@@ -222,7 +222,7 @@ They came back.
 
 Sho saw it in pieces. His eyes were mending, slowly, the layers drifting closer together. The court was still flatter than it should have been, and he could follow a ball now if it went high. He watched with his hands empty. Yamaguchi still had the cold pack.
 
-Karasuno sided out first, at 18-20. Tsukishima came back on as the rotation brought his spot to the front row, and Noya ran off. One rally later he went in again for Hinata at the back. Tanaka went to serve. He served short at Seijoh's middle, a good serve, and Seijoh's attack came back soft, and Asahi hit it down the line so hard the libero stayed where he was. 19-20. Tanaka served again. Iwaizumi hit, Noya dug him flat on the floor, Iwaizumi hit again, Noya dug him again, and Daichi, with nothing better to do with it, put the ball over with his forearm into the empty middle of Seijoh's court. 20-20.
+Karasuno sided out first, at 18-20, and Tanaka went to serve. He served short at Seijoh's middle, a good serve, and Seijoh's attack came back soft, and Asahi hit it down the line so hard the libero stayed where he was. 19-20. Tanaka served again. Iwaizumi hit, Noya dug him flat on the floor, Iwaizumi hit again, Noya dug him again, and Daichi, with nothing better to do with it, put the ball over with his forearm into the empty middle of Seijoh's court. 20-20.
 
 Seijoh sided out on a Hanamaki tip, soft, over the block. 20-21. Sho saw Tsukishima watching Kunimi in the back row. Karasuno sided out on a Tsukishima quick, 21-21, and Asahi went back to serve. His jump serve hit a Seijoh player on the shoulder and flew off into the boards. 22-21. Karasuno ahead for the first time in the set.
 

@@ -44,7 +44,7 @@ The doctor was a woman about Mom's age with short hair and reading glasses pushe
 
 Sho gave Mio the can to hold. She sat on the stool with it in her lap and her arms folded over it.
 
-The doctor did the ordinary things first. A chart on the wall, letters getting smaller, one eye and then the other. Sho read them all down to the bottom line, slowly. Then a machine he rested his chin on, while she looked into each eye with a light that turned the whole world white and purple, and said "Look up. Down. Left. At my ear." Then she held a small lens close to each eye and looked at the back of it. Then she held up a pen at arm's length and moved it toward his nose, and asked him to say when it went double.
+The doctor did the ordinary things first. A chart on the wall, letters getting smaller, one eye and then the other. Sho read them all down to the bottom line, slowly. Then a machine with a chin rest and a light that turned the whole world white and purple. Then she held up a pen at arm's length and moved it toward his nose, and asked him to say when it went double.
 
 It went double a long way out.
 
@@ -156,7 +156,7 @@ Dad was looking ahead, at the street, walking the way he always walked, a bit sl
 
 "In set 2," said Dad. "When you went on. You were good."
 
-Dad had looked up the libero rules on his phone in April and asked one question at dinner. He'd moved his fan to dry a jersey. He'd come to two days of matches and sat on the far side so he wouldn't be seen. Sho had never once heard him say what he thought of any of it.
+Dad had read the rules off his phone at dinner in April, until Mom told him to eat, and weeks later he'd asked one question, about the libero. He'd moved his fan to dry a jersey. He'd come to two days of matches and sat on the far side so he wouldn't be seen. Sho had never once heard him say what he thought of any of it.
 
 "Thanks, Dad."
 
@@ -188,7 +188,7 @@ Sho knew what she meant. The first aid room. *If you do it on purpose, it counts
 
 "I know," he said.
 
-"And it was four times. You never said. You said it only hurt when I poke it."
+"And it was four times. You never said. You said it only hurt when ten-year-olds poke it."
 
 "That was about my arms."
 
