@@ -6712,7 +6712,7 @@ Upstairs, he opened the notebook and turned back to the page from the walk home 
 
 > **Asahi.** Ace. Got blocked until he stopped asking for the ball.
 
-He picked up his pen and drew a single straight line through *until he stopped asking for the ball*.
+He picked up his pen and crossed out the words *until he stopped asking for the ball*.
 
 Underneath it, he wrote:
 
