@@ -5691,7 +5691,7 @@ Takeda-sensei wrote that down too.
 
 When his turn came, Kageyama set Sho on the left, high, and Sho went. The approach was fine. The jump was what it was, a tall boy's quick shallow jump, better rested than it had been at Seijoh. He hit cross, flat, into the floor inside the far line, and came down on his left foot alone with the knee giving inward, and caught himself.
 
-*Both feet.* He'd done it on purpose, every ball, since he'd decided to in set 2 at Seijoh. Two days off, and a coach watching, and his legs had forgotten.
+*Both feet.* He'd done it on every ball since set 2 at Seijoh, when he made up his mind to. Two days off, and a coach watching, and his legs had forgotten.
 
 "Oi."
 
@@ -5751,7 +5751,7 @@ Ukai looked at the two marks on the tape, a hand apart.
 
 Hinata jumped five times. The fifth was about as high as the first. He came down bouncing.
 
-Sho looked at the two marks with his name next to them, one above the other. On Tuesday night, after Seijoh, he'd written *Ask somebody who knows legs* at the bottom of a notebook page, because there hadn't been anybody.
+Sho looked at the two marks with his name next to them, one above the other. On Tuesday night, after Seijoh, he'd written *Ask somebody who knows legs* in his notebook, because there hadn't been anybody to ask.
 
 He went after Ukai.
 
