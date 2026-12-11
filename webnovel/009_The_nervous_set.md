@@ -48,6 +48,8 @@ He waited, tall and still, with his hands at his chest, and watched Hinata go up
 
 Hinata glared up at him with his mouth shut tight.
 
+Sho served next. It was his first serve in a game in this body, and it went into the net. 3-7.
+
 He did it again at 6-7, the same way: Hinata up, Tsukishima waiting, Tsukishima late, the ball down. Sho watched it from the corner and saw what Tsukishima was doing. He was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit. It was cold and patient and very good.
 
 At 7-8, while Yamaguchi chased a stray ball into the corner, Tsukishima turned to Hinata at the net as if they'd been chatting.
@@ -108,7 +110,7 @@ Yamaguchi served again and lost the rally to a Tanaka spike off his forearm. 12-
 
 That made it Sho's serve.
 
-He went to the end line with the ball. His first serve in a game, in this body. Satoshi's serve had been a jump topspin, hard, the kind that came off a long toss and a full approach, and Sho's arms had no idea how to do it. So he stood still at the line and tossed it low and hit a plain float, flat-handed, the serve a junior high kid hits, and it went over the tape by a hand's width and dropped in front of Hinata, who passed it straight up in the air and screamed "MINE" at it on the way down.
+He went to the end line with the ball. His second serve in a game, and this one had to go in. Satoshi's serve had been a jump topspin, hard, the kind that came off a long toss and a full approach, and Sho's arms had no idea how to do it. So he stood still at the line and tossed it low and hit a plain float, flat-handed, the serve a junior high kid hits, and it went over the tape by a hand's width and dropped in front of Hinata, who passed it straight up in the air and screamed "MINE" at it on the way down.
 
 Kageyama set Tanaka on the left. Sho, at the net now, went up to block him, too early again, and Tanaka waited, actually waited, hanging there, until Sho's hands had started to come down. Then he hit a cross over them into the floor.
 
