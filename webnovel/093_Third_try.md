@@ -48,7 +48,7 @@ Karasuno's set point.
 
 The whole of Karasuno's bench was on its feet. Yamaguchi had both hands over his mouth. Takeda-sensei was gripping the clipboard so hard it bent. On the court Hinata couldn't keep still.
 
-*Karasuno never beats Nekoma.*
+*One point from beating Nekoma.*
 
 Sho stood in the middle of the back row and felt all of it: four weeks of losing to them, and May before that, and the whole of the Battle at the Garbage Dump before any of them were born, all riding on one point.
 
