@@ -4,7 +4,7 @@ Sho asked at 6:15, after the last hill, when everybody else was going to the bat
 
 Akaashi was in the corner of the main gym, alone, picking up stray balls and putting them in the basket, as he did every evening. Sho came across the empty court and picked up the ball nearest his feet and put it in the basket too.
 
-"Akaashi-san. Could you teach me hands? Setting hands. Twenty minutes, before the third gym." He bowed. "I'll pay."
+"Akaashi-san. Could you set for me? Twenty minutes, before the third gym. Only me, on the left." He bowed. "I'll pay."
 
 Akaashi straightened up with a ball in each hand. "Pay in what?"
 
@@ -38,39 +38,37 @@ Akaashi stood by the basket without moving, thinking back through old rallies.
 
 Akaashi picked up a ball from the basket and turned it over in his hands, as he had in the third gym, the night Bokuto sulked.
 
-"Show me your hands," he said.
+"Go and stand on the left," he said.
 
 ---
 
-Sho put them up.
+Sho went and stood on the left, at the three-meter line.
 
-"Too flat," said Akaashi. "And too late. You're making the shape when the ball arrives. Make it before." He came and stood beside Sho and put his own hands up above his forehead, fingers spread, thumbs and forefingers making a small window between them. "Like this. Before it comes. So the ball comes into a shape that's already there, and your hands close around it."
+"You know how to hit," said Akaashi. "I watched yesterday. Today, against us, you'd picked the line before you jumped. I saw it in your hips." He held the ball up above his forehead. "So I'll set you, and when you're at the top I'll say one word, *line* or *cross*. Hit where I say. If you've already decided, you won't be able to."
 
-Sho made the window.
+"And if you don't say anything?"
 
-"The ball touches here." Akaashi touched the pads of his own fingers, the top two joints. "The palm's for hitting. These are for setting. Thumbs under it."
+"Then hit where the block isn't."
 
-He tossed a ball over Sho's head.
+He'd hung a towel over the top of the net near the far antenna, where an outside blocker's hands would be. A ball that hit the towel was blocked.
 
-Sho set it. It went up, and forward, and came down a meter short of where he'd aimed.
+The first set was perfect, high and soft, coming down a forearm's length off the net exactly where Sho wanted it. He ran in and went up, and at the top, with his arm already back, Akaashi said, "Cross."
 
-"Your arms did all of it," said Akaashi. "Your arms are tired, you've been passing and hitting all day. Use your legs. Bend, and the ball comes down into your hands, and then you stand up, and the ball goes up because you stood up." He did it slowly, without a ball: knees, hips, then the trunk, arms last, then the wrists, a long smooth push from the floor to his fingertips. "It's like hitting. Upside down. Legs first, then the trunk, the arms last. The hands only finish it. You know how to hit."
+Sho hit it down the line, into the towel. His arm was already on its way there when the word arrived.
 
-Sho stood still.
+"You'd decided," said Akaashi. "Again."
 
-"I watched yesterday," said Akaashi. He tossed another ball. "Again."
+They did twenty, then twenty more, then a third twenty. Akaashi set and said one word at the top and very little else. "You decided." "Your shoulder told me." "Wait." "Better." Once, setting, he said quietly, "Bokuto-san decides at the top. Sometimes after it. That's why nobody can read him, and it's why he hits so many into the net."
 
-They did twenty sets, then twenty more, then a third twenty. Akaashi tossed and watched and said very little. "Earlier." "Legs." "Your left hand's lazy." "Better." He'd hung a towel on the antenna at the far end of the net, high, at the place where Bokuto liked to hit, and every set went to the towel.
+On the first twenty, six went where Akaashi said. On the second twenty, eleven. On the third, Sho counted for himself, and it was fourteen. Akaashi made him do one more, because the twentieth set had been a bad one, and on the twenty-first Akaashi said nothing, and Sho saw the towel at the top and hit around it. Fifteen.
 
-On the first twenty, six came down near enough for a hitter to hit them. On the second twenty, eleven. On the third, Sho counted for himself, and it was fourteen. Akaashi made him do one more, because the twentieth toss had been a bad one, and the twenty-first came down beside the towel. Fifteen.
+Akaashi caught the last ball as it came back off the wall and held it.
 
-Akaashi caught the last ball as it fell and held it.
-
-"That's enough for one day," he said. "Your fingers will hurt tomorrow. That's normal." He put the ball in the basket. "Your back set, the one behind your head, will be bad for a year. Your front set is ordinary now. For a hitter's second ball, ordinary is enough. Nobody expects anything from a hitter's second ball."
+"That's enough for one day," he said. "Your shoulder will hurt tomorrow. That's normal." He put the ball in the basket. "Your cross is ordinary now. Your line will be bad for a year, because you like it too much and you pick it too early. For somebody who was passing all summer, ordinary is enough."
 
 "Thank you, Akaashi-san."
 
-Akaashi took the towel down off the antenna and folded it in half and then in half again.
+Akaashi took the towel down off the net and folded it in half and then in half again.
 
 "*Here,*" he said quietly, half to himself. "Instead of *Akaashi.*" Then, to Sho: "How long have you been listening to hitters?"
 
@@ -104,7 +102,7 @@ Mio thought about it.
 
 "Good," said Mio. "And?"
 
-"And Akaashi-san taught me to set. With my fingers. My fingers hurt."
+"And Akaashi-san set for me. He said where to hit while I was already in the air. My shoulder hurts."
 
 "Is that good?"
 
@@ -230,6 +228,6 @@ The door of the third gym banged open, and Bokuto's voice came booming out into 
 
 Hinata turned and ran.
 
-Sho stayed on the bench, looking at the lit door. His fingertips ached.
+Sho stayed on the bench, looking at the lit door. His shoulder ached.
 
 Then he got up and went to watch.

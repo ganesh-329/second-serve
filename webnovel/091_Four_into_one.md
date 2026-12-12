@@ -46,23 +46,21 @@ Then the eye moved to the ace, and a blink early Sho knew what he would do. He w
 
 Sho was already there before the ace's hand touched the ball.
 
-The noise came back. The ball came off Tsukishima's fingertips, exactly where the map had said a ball off Tsukishima's fingertips would come, and dropped into Sho's arms, and he gave with it, soft, Yaku's give, and it went up, high and slow, toward the net.
+The noise came back. The ball came off Tsukishima's fingertips, exactly where the map had said a ball off Tsukishima's fingertips would come, and dropped into Sho's arms, and he gave with it, soft, Yaku's give, down onto one knee, and it went up, high and slow, toward the net.
 
 Toward Kageyama.
 
 Kageyama was landing from the block, off balance, on the wrong foot. He wasn't going to make it. Sho saw that from the back row, the way he'd seen everything in the last two seconds: Kageyama was a step and a half from the ball and falling, and the ball was coming down two meters off the net with nobody under it.
 
-Sho was already running.
+Sho was on one knee from the dig. From there he could see Daichi coming across from the left side of the back row, and Tanaka already backing off the net toward the left antenna.
 
-"MINE!"
+"DAICHI-SAN! HIGH! LEFT!"
 
-He got under it. His hands were up before it arrived, the small window between the thumbs and forefingers, the shape already there. He bent his knees and let the ball come down into the pads of his fingers, and stood up, and the ball went up because he stood up. Legs first, then the trunk, then the arms, the hands only finishing it, the way Akaashi had said, upside down, like hitting.
-
-It went high and outside to the left. It was an ordinary set, high enough and far enough off the net, a ball a hitter could hit.
+Daichi got there, under the ball with his forearms, and swung it up from his legs, high, out to the left, the ugliest set of the whole camp. It hung up there long enough for everybody in the gym to see where it was going. It was a bad ball, the kind Tanaka had said he'd finish.
 
 Tanaka was already coming in.
 
-He came in from the left with the big shouting approach he'd had since April, with Shinzen's two blockers lining up in front of him, and he went up into Sho's ordinary set as if it were the best set anybody had ever given him.
+He came in from the left with the big shouting approach he'd had since April, with Shinzen's two blockers lining up in front of him, and he went up into Daichi's ugly ball as if it were the best set anybody had ever given him.
 
 He hit it straight down past both of them, between their hands, into the floor.
 
@@ -76,13 +74,13 @@ Then Hinata screamed, high and enormous, with no words in it, and it went up int
 
 Tanaka had landed on the other side of the three-meter line and was standing with his arms straight out, both fists clenched, his head back, his mouth open. No sound was coming out of it. Then a sound came out of it, and it was the loudest sound Sho had ever heard a human being make.
 
-Sho stood in the middle of the back row and let his hands come down out of the shape of the window.
+Sho got up off his knee in the middle of the back row and let his arms come down.
 
 His right hand had stayed at his side all game. He noticed that, and said under his breath to the hand, the way Mio had told him to: "It's fine."
 
 Then Tanaka hit him.
 
-It was a hug, technically. It came in at full speed from the side and lifted Sho off his feet and swung him around, and Tanaka was shouting in his ear, "YOU SET ME! YOU SET ME THE BALL! I FINISHED IT! I SAID I'D FINISH IT!" and then Hinata hit them both from the other side and they all went down in a heap on the floor of Shinzen's main gym, with Noya landing on top, and Sho lay at the bottom with somebody's knee in his ribs and somebody's elbow in his ear, laughing so hard he couldn't breathe.
+It was a hug, technically. It came in at full speed from the side and lifted Sho off his feet and swung him around, and Tanaka was shouting in his ear, "YOU DUG IT! YOU DUG IT AND YOU YELLED AT THE CAPTAIN! I FINISHED IT! I SAID I'D FINISH IT!" and then Hinata hit them both from the other side and they all went down in a heap on the floor of Shinzen's main gym, with Noya landing on top, and Sho lay at the bottom with somebody's knee in his ribs and somebody's elbow in his ear, laughing so hard he couldn't breathe.
 
 ---
 

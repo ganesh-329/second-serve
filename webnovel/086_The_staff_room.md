@@ -44,7 +44,7 @@ Then the soft block, from the side. Sho watched himself wait at the net, a beat 
 
 "Nobody yet, sir. I'd jumped too early the time before."
 
-Nekomata gave a small, pleased laugh and let it run on: the second-ball set, the bad ball at the antenna and the triple block, the ball coming straight back down off their hands. Three rallies later, the ball went off the end blocker's little finger and away into the stands.
+Nekomata gave a small, pleased laugh and let it run on: the bad ball at the antenna and the triple block, the ball coming straight back down off their hands. Three rallies later, the ball went off the end blocker's little finger and away into the stands.
 
 He paused it there.
 
@@ -126,10 +126,12 @@ Sho played the wing for a whole set against Nekoma.
 
 It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried to set Asahi high and outside.
+In the third game, against Fukurodani, Kageyama set him high and outside, and Sho went up already knowing where the ball was going. He'd picked the line on his second step, because Akaashi, at the end of Fukurodani's block, was leaning in toward Hinata, and the line was open.
 
-It went too tight. Asahi had to reach for it, and Fukurodani's block was waiting for it.
+At the top, Akaashi slid one step back along the net and put both hands into the line.
 
-Sho looked at his own hands. They were a passer's hands, flat and stiff. They'd pushed the ball roughly the right way, a little too low and too close to the net.
+Sho hit the ball straight into them. It came back down at his feet before he'd landed.
+
+He stood and looked at the spot on the floor where it had hit. He'd made up his mind before he jumped, and it had shown all the way up, in his hips and his shoulders and the way his arm came through. Akaashi had read it in one step.
 
 On the other side of the net, Akaashi was looking at him.
