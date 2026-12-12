@@ -40,7 +40,7 @@ The WN field names the Webnovel file on duet/webnovel that holds the same Old te
 ## Apply order
 
 1. Ganesh has answered every question (design.md Part 4 and the Decisions log). Before the run he reads the drafts (`drafts/`, D029-08, D042-05, D051-03, D013-05's wording) and decides whether to skip the one optional fix, D004-03.
-2. Claude Code runs `apply/PROMPT.md`. The script `apply/apply_fixes.py` makes every edit in `apply/fixes.json` (202: 142 chapter fixes, 35 Continuity quotes, 23 bible lines, the ch 44 title in two planning files) in the book and the matching Webnovel files, then everything is checked. Nothing is committed.
+2. Claude Code runs `apply/PROMPT.md`. The script `apply/apply_fixes.py` makes every edit in `apply/fixes.json` (199: 142 chapter fixes, 35 Continuity quotes, 20 bible lines, the ch 44 title in two planning files) in the book and the matching Webnovel files, then everything is checked. Nothing is committed.
 3. Ganesh reviews both working trees and commits himself.
 4. TRACKER.md then gets "applied" (or "skipped") per finding.
 5. The planning files listed at the end of design.md Part 4 (Arc 4 plans) wait for a later pass.

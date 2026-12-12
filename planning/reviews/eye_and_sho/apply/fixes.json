@@ -2049,8 +2049,8 @@
    "ch": null,
    "wn": null,
    "Old": "Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See \"Eyes as a weapon\".",
-   "New": "Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See \"Eyes as a weapon\".\n\n**Ganesh, Dec 12:** the eye is a partial awakening that gives Sho an edge, a cut above the rest, never a superpower. When he asks for it, it comes, and it always depends on his stamina. The cost lessens through Arc 3, it comes more and more often in the qualifiers, and it fully awakens at nationals, where he can control it. In the Arc 4 qualifiers it comes in most matches and wins small things (a dig, a clean first pass off a scouted server, the read that sets up a point); the arms, the map or a teammate still finish the big points, and the five-set final keeps the stamina fade. At Inarizaki it fully awakens: Sho controls it and can read with it when he chooses, and its only cost is stamina, which overuse drains (Questions 1 and 2).",
-   "why": "his eye rule, Dec 12 (design.md E1 to E5; Q1, Q2)"
+   "New": "Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See \"Eyes as a weapon\".\n\n**Ganesh, Dec 12:** the eye is a partial awakening that gives Sho an edge, a cut above the rest, never a superpower. When he asks for it, it comes, and it always depends on his stamina. The cost lessens through Arc 3. What comes after Arc 3 is future planning, kept in `planning/reviews/eye_and_sho/design.md` under \"Future (after Arc 3)\".",
+   "why": "his eye rule, Dec 12 (design.md E1 to E5); after Arc 3 is future"
   },
   {
    "id": "B06",
@@ -2216,39 +2216,6 @@
    "Old": "rotation sub for Asahi and Tanaka,",
    "New": "rotation sub for Asahi and Tanaka (also Tsukishima or Hinata when needed, never Daichi or Kageyama),",
    "why": "Q21"
-  },
-  {
-   "id": "B21",
-   "kind": "file",
-   "arc": "bible",
-   "file": "story bible.md",
-   "ch": null,
-   "wn": null,
-   "Old": "**the 1st \"1 more\"**.",
-   "New": "**the 1st \"1 more\"**. He makes Karasuno's bench deeper than canon's, which gives them one more player for the five-set final (Dec 12).",
-   "why": "Q1"
-  },
-  {
-   "id": "B22",
-   "kind": "file",
-   "arc": "bible",
-   "file": "story bible.md",
-   "ch": null,
-   "wn": null,
-   "Old": "- The eye loses on the page in every match after Ougiminami. If a draft has the eye winning a big point, rewrite it so the arms win.",
-   "New": "- The eye comes in most matches and wins small things (a dig, a clean first pass off a scouted server, the read that sets up a point). The arms, the map or a teammate still finish the big points, and the five-set final keeps the stamina fade (Ganesh, Dec 12; replaces \"the eye loses on the page in every match after Ougiminami\").",
-   "why": "Q1"
-  },
-  {
-   "id": "B23",
-   "kind": "file",
-   "arc": "bible",
-   "file": "story bible.md",
-   "ch": null,
-   "wn": null,
-   "Old": "| Later (Nationals and after) | Grows only as far as training on the page earns. Planned in `planning/future/` when that work starts | Stays physical and limited; no power scaling |",
-   "New": "| Later (Nationals and after) | Fully awakens at Inarizaki: he controls it and can call it in a rally (Dec 12). Beyond that it grows only as far as training on the page earns. Planned in `planning/future/` when that work starts | Stamina only: overuse drains him (Dec 12). Stays physical; no power scaling |",
-   "why": "Q2"
   },
   {
    "id": "T01",

@@ -1,11 +1,13 @@
 # Summary
 
+**Scope (Ganesh, Dec 12):** the current pass covers chapters 1 to 52 (Arcs 1 to 3) only. Everything after Arc 3 is future: it is gathered in design.md under "Future (after Arc 3)" or tagged [FUTURE] where it sits, and none of it feeds the fixes or the Claude Code prompt.
+
 ## The design in ten lines
 
 1. The eye is real anticipation (body cues, nine years of tape, the map) with one light edge from the rebirth: sometimes it all arrives at once, the gym goes quiet and he reads one player a blink early. The ch 6 guess stays the only explanation.
 2. It reads a body, never a landing spot. Where the ball goes comes from the map or his tape memory.
 3. Ganesh's rule (Dec 12): the eye is a partial awakening, an edge and never a burden. The price is stamina. It is high in Arcs 1 and 2 (the ch 29 nosebleed is the top), falls through Arc 3 because training earns it (the ch 43 doctor), and late in a long day it comes slower and tires his eyes.
-4. When he asks, it comes (from Arc 3; in Arc 1 it isn't his yet). The drama is when he spends it. It comes more often in the qualifiers and fully awakens at nationals, under his control, still limited by stamina.
+4. When he asks, it comes (from Arc 3; in Arc 1 it isn't his yet). The drama is when he spends it. [FUTURE] It comes more often in the qualifiers and fully awakens at nationals, under his control, still limited by stamina.
 5. Its limits are real: one body, a blink early, fooled by a real decoy (ch 49), blind to blockers, gone when he is run down (ch 29 at 22-21). He still has his other tools, and the arms, the map or a teammate finish the big points.
 6. It grows through drills, film and losses, with no counts, levels or names on the page. "Observation Haki" is a kid's reference from One Piece, only in ch 5 and in Mio's mouth in ch 52, and Sho says it isn't really that.
 7. Satoshi gets one fact sheet (198 cm; the knee two months after Sendai; never played again; nine years as a V.League analyst), and his analyst years show up as small habits in Sho's head, never as a lecture. In ch 31 he is the man in the booth for once on the bench.
@@ -40,21 +42,21 @@ He answered all 21 questions. Each answer is under its question in design.md, Pa
 
 Drafts for his review: `drafts/ch44_tsukishima.md` (about 640 words), `drafts/ch45_second_thread.md` (about 1,050 words), and the full text in D029-08, D042-05 and D051-03.
 
-## Answered last: 1, 2 and 21
+## Answered last: 1, 2 and 21 [FUTURE, except the substitution rules]
 
 1. **Arc 4:** the eye comes in most matches and wins small things; the five-set final keeps the stamina fade; Sho makes Karasuno's bench deeper than canon's, one more player for the five-set final.
 2. **Control:** full awakening at Inarizaki. Sho controls it; the only cost is stamina, and overuse drains it.
 21. **Nationals:** Asahi stays the ace. Sho comes on for Asahi or Tanaka, sometimes Tsukishima or Hinata for a rest, only where a match needs it; never for Daichi or Kageyama. Every Sho sub has a reason on the page, and some matches have none.
 
-No chapter 1 to 52 finding depends on these three. The bible gets them (B05, B18 to B23 in `apply/fixes.json`); the Arc 4 planning files wait for a later pass (design.md Part 4). Chapters 1 to 52 were checked against the substitution rules, and none breaks one.
+No chapter 1 to 52 finding depends on these three. The substitution rules from Question 21 hold for chapters 1 to 52 now, so the bible gets them (B18 to B20 in `apply/fixes.json`). The Arc 4 and nationals parts are future: their bible lines are kept in design.md "Future (after Arc 3)" and are not in the apply, and the Arc 4 planning files wait for a later pass. Chapters 1 to 52 were checked against the substitution rules, and none breaks one.
 
 ## Decisions log
 
-design.md ends with a dated log of every decision Ganesh made on Dec 12 after the review was reported (twenty-one entries, 08:22 to 09:41 UTC), including the later-arc plans: Hinata's fever stays and costs Karasuno its quick, and Washijo invites Sho to the first-year camp and becomes his power coach, with proposed beats where Ikkei and Washijo each add to Sho's growth.
+design.md ends with a dated log of every decision Ganesh made on Dec 12 after the review was reported (twenty-three entries, 08:22 to 09:43 UTC), including the later-arc plans, all tagged [FUTURE]: Hinata's fever stays and costs Karasuno its quick, and Washijo invites Sho to the first-year camp and becomes his power coach, with proposed beats where Ikkei and Washijo each add to Sho's growth.
 
 ## Applying it
 
-`apply/` holds the whole edit list as exact Old and New text (`fixes.json`, 202 fixes) and the script that applies it to both branches and checks the result (`apply_fixes.py`). `apply/PROMPT.md` is the prompt for Claude Code, and `apply/DANGERS.md` lists what was checked to make that run safe.
+`apply/` holds the whole edit list as exact Old and New text (`fixes.json`, 199 fixes, nothing from the future) and the script that applies it to both branches and checks the result (`apply_fixes.py`). `apply/PROMPT.md` is the prompt for Claude Code, and `apply/DANGERS.md` lists what was checked to make that run safe.
 
 ## Totals
 

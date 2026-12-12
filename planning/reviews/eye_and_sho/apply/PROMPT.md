@@ -32,6 +32,7 @@ Apply (A = python3 -I planning/reviews/eye_and_sho/apply/apply_fixes.py --book .
 Rules
 - Don't edit any chapter, Continuity block, bible line or Webnovel file by hand. The script owns every edit. If something fails, stop and report; don't work around it.
 - Don't touch planning/reviews/ or any file the script doesn't change.
+- This run covers chapters 1 to 52 only. Anything design.md marks FUTURE or puts under "Future (after Arc 3)" is not part of it; don't act on it.
 - If a step fails twice, stop.
 
 Report, short:
