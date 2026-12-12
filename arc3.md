@@ -2322,7 +2322,7 @@ Mom read the two columns. Her thumb moved once along the edge of the magazine.
 
 "So he can play," she said. "At the camp. All week."
 
-"He can play. Same rule: if they hurt, he stops." The doctor looked at Sho over the top of her glasses. "You can have two hours of screens now. Still not before bed."
+"He can play. Same rule: if they hurt, he stops." The doctor looked at Sho over the top of her glasses. "You can have two hours of screen time a day now. Still not before bed."
 
 "Thank you very much," said Sho. Then, because he'd promised, he held up the back of his hand with the sticky note on it. "My sister asked me to ask. Is it better? And how much better, as a number?"
 
