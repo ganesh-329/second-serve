@@ -108,7 +108,7 @@ It was Nekomata, coming from the staff building in a cardigan with his hands beh
 
 "Ukai-kun. Takeda-sensei. Good evening." He beamed at them. "Your 13. The one who goes still and digs Bokuto-kun. I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape I'd like to show him."
 
-"His doctor gives him two hours of screens a day now," said Ukai. "Don't use them all."
+"His doctor gives him two hours of screen time a day now," said Ukai. "Don't use them all."
 
 "Half an hour," said Nekomata. "I promise." And he nodded to them both, and went on along the path toward the third gym, where the thud of the balls was still coming out into the dark.
 
