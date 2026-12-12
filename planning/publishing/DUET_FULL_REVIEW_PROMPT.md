@@ -1,0 +1,151 @@
+Open the GitHub repo ganesh-329/second-serve, branch claude/ecstatic-sagan-930qnw. It holds "Second Serve", a Haikyuu!! reincarnation webnovel. The lead, Kiyose Sho, is an original character who joins Karasuno. His family (his sister Mio, his mom and dad) are original too. Everyone else on the team is canon.
+
+The book was drafted by Claude and then improved over many passes. Mistakes have built up along the way, in the chapters and in the files that steer them. Your job is a full review in two parts:
+
+- Part A: every character in chapters 1 to 52. Canon characters are checked against the wiki. Original characters are checked against what the author meant them to be.
+- Part B: the story bible and the rule and planning files that steer the book and the coming arcs. Find old decisions that should have been replaced, rules that contradict each other, and plans that no longer match the chapters.
+
+Take your time. Use subagents for the readers below and work in parallel where you can. Save everything as Markdown files in the repo, as described under "Where to save", so the fixes can be made from them later. Don't paste reports into chat.
+
+## Why this review
+
+Haikyuu!! lives on its cast. Fans read for Tanaka, Noya, Tsukishima, Daichi and the rest as much as for the lead, so every canon character has to sound like themselves, keep a real place in the story, and never turn into a one-note joke.
+
+What started this: in chapter 48 Tanaka shouts "YOU DUG IT! YOU DUG IT AND YOU YELLED AT THE CAPTAIN!" It reads as cringe, not as Tanaka. A quick count found about 50 all-caps lines for Tanaka, 24 for Hinata, 21 for Bokuto and 13 for Noya, while Daichi, Asahi, Tsukishima and Kageyama have only a handful between them. Tanaka's catchphrases repeat ("FACE LIES!" five times, "THAT'S MY SPOT YOU'RE BEING GOOD IN!" twice). The likely cause is the story bible's voice table, which sums Tanaka up as "Shouting, faces, over-celebrates", and every draft read that as his whole voice. The wiki gives a fuller man: loud with Noya when he's excited, but at his core someone with huge mental fortitude, who knows he's average next to the gifted first years, keeps taking one more step anyway, and has game sense that Daichi notices. Look for the same kind of flattening in every character, and for the same kind of cause in the bible and rule files.
+
+Two more worries. Characters get a strong introduction and then fade (Tsukishima, for example, seems to get sidetracked). And the original characters may not show on the page what the author knows about them. The author knows Sho's dad is careful and caring; a reader only learns what the chapters show.
+
+## What to read
+
+- The chapters: arc1.md (chapters 1 to 19), arc2.md (20 to 36) and arc3.md (37 to 52). Use these chapter numbers in every finding. Each chapter ends with a Continuity block; it's a planning note, not story. Part A readers skip it. The Part B reader checks it.
+- The wiki: haikyuufandomcom-20200223-history.xml.7z in the repo root is a full dump of the Haikyuu!! fandom wiki with every page's history. Extract it with your code tools. The latest revision of many character pages is vandalized or cut down to a stub, so for each page use its largest revision. Episode pages hold detailed plots. If you can't open the dump, tell me and stop.
+- Part A readers also read these sections of "story bible.md": "The heart of the story", "Sho's place on the team", "Voice sheet (early series)", "How these people talk", "Soul sheet", "Noun KB: characters", "Original nouns: Sho and his eyes", "Canon and divergence" and "Canon voices (short notes)".
+- The Part B reader reads everything listed under Part B.
+- Never edit a chapter, the bible or any existing file. Only add new files in the review folder.
+
+## Protect the story's direction
+
+This is a fan fiction with its own lead and its own plan. The review must never pull the story back toward plain canon or shrink what the author built.
+
+- Never suggest cutting, shrinking or muting Sho or an original character to make room for a canon character. When a canon character has too little to do, the fix is to give that character more of their own.
+- Sho's place on the team, his rivalry with the other wing spikers, his eye and the slight changes he makes to matches are deliberate. Something that differs from canon on purpose isn't a finding.
+- A stolen moment means one of the canon reads, fixes or turning points that the bible says must stay with their owners. A moment that canon never had, written for Sho, isn't stolen.
+- Original characters are reviewed to make the author's intent clearer on the page, never to change who they are.
+- If you think something the author decided is hurting the book, put it in SUMMARY.md as a question for me, not as a fix.
+
+## Part A: the readers
+
+Run these readers as separate subagents. Each is a fan who knows their characters very well, reads the whole book in chapter order, one chapter at a time, and reads every conversation, not only the matches.
+
+1. Karasuno third years and staff: Daichi, Sugawara, Asahi, Kiyoko, Coach Ukai, Takeda-sensei.
+2. Karasuno second years: Tanaka, Nishinoya, Ennoshita, Kinoshita, Narita.
+3. Karasuno first years: Hinata, Kageyama, Tsukishima, Yamaguchi, Yachi.
+4. Other schools and canon side characters: everyone from Aoba Johsai, Nekoma, Fukurodani, Date Tech, Shiratorizawa and any other team, plus Saeko, Akiteru and the neighbourhood association.
+5. Original characters: Sho, Mio, Mom, Dad and anyone else who isn't in canon.
+6. The auditor: not a fan, a counter (see "Audit").
+
+### Cards first
+
+Before reading the book, readers 1 to 4 write a card for each of their characters from the wiki:
+- How they talk: sentence length, politeness, pet phrases, how loud and when.
+- What they call each person (Tanaka says "Daichi-san", Tsukishima calls Kageyama "King", and so on), and what each person calls them.
+- When they shout in canon, and when they go quiet.
+- Their core: what they want, what they fear, how they handle failure.
+- Their canon moments in the stretch the book covers (from the start of school through the Tokyo summer camp), which must stay with them.
+Quote the wiki for each point and name the page.
+
+Reader 5 writes a card for each original character from the bible instead: who the author says they are, what they want, how they talk, and what the reader should come to feel about them. Quote the bible section.
+
+### What readers 1 to 4 look for (canon characters)
+
+1. Out of voice: a line they'd never say, or would say differently.
+2. Over the top: shouting, all caps, exclamation stacks or mugging that's louder than the moment, or louder than canon. Canon characters do shout sometimes. Judge whether this shout fits this moment.
+3. Repeated: a catchphrase, gag or gesture reused until it's stale. List every chapter it appears in.
+4. Flattened: the character reduced to one trait. Say which trait is missing.
+5. Generic: a line any character could have said.
+6. Missing: the character is in a scene where canon would give them something to say or do, and they get nothing, or someone else gets their line.
+7. Faded: the character drops out for a stretch of chapters, or stops mattering after their introduction. Give the chapter range.
+8. Stolen moment: as defined above.
+9. Wrong fact: a canon fact, name, position, year, honorific or relationship that's wrong, or a line that knows something the character can't know yet at that point in the story.
+10. Relationship off: two characters talk to each other in a way canon doesn't support, such as too warm, too cold or the wrong pecking order.
+
+### What reader 5 looks for (original characters)
+
+1. Intent not on the page: a trait the bible gives them that a reader couldn't see yet, or sees too late. Say where a small moment could show it.
+2. Inconsistent: they act or talk against their card with no reason in the story.
+3. Voice drift: their way of talking changes across the book without a reason.
+4. Flat or generic: a scene uses them only as a device (to explain, to cheer, to worry) and they say nothing only they would say.
+5. Repeated: the same gesture, worry or joke used until it's stale.
+6. Too much: for Sho, moments where he's excessively competent, always right, overhears every private talk, or gets confided in by everybody. The bible says his mind is ahead of his body and his body has to earn it; flag where the page forgets his weaknesses. Sho never sets, in any game.
+7. Faded: an original character who drops out for long stretches.
+8. Wrong fact: a line that contradicts an earlier chapter or knows something it can't know yet.
+
+All readers also keep a "Keep" list: lines that nail the character. They protect good lines when the fixes are made. Each reader also writes, per arc, two or three sentences as a fan: does this character feel like themselves here, and what did you miss seeing from them?
+
+### Audit (reader 6)
+
+- Presence: for each character, canon and original, the number of spoken lines per chapter and per arc, as a table. Mark any stretch of five or more chapters where a character who's in the scenes speaks less than twice.
+- Caps and shouting: every all-caps line, by character, with chapter numbers. Totals per character per arc.
+- Catchphrases and repeated beats: every phrase or gesture used by the same character three or more times, with chapter numbers.
+- Honorifics and names: every case where a character addresses someone in a way that doesn't match their card or changes from scene to scene with no reason.
+
+## Part B: the rules, bible and plans (reader 7)
+
+One more reader, run as its own subagent, checks the files that steer the book. Read:
+- CLAUDE.md, NEW_CHAT_PROMPT.md, handofff.md, README.md and "story bible.md" (all of it).
+- Everything in planning/, except planning/editorial/revised/, planning/editorial/changelog/ and planning/editorial/tools/.
+- .claude/loop.md and every SKILL.md under .claude/skills/.
+- The Continuity block at the end of each chapter in arc1.md, arc2.md and arc3.md.
+
+Many rules carry a date, and newer decisions are meant to replace older ones. Some old ones were never cleaned up. Look for:
+1. Stale decision: an older rule or plan still standing after a newer, dated decision replaced it. Quote both, with their dates.
+2. Contradiction: two files, or two parts of one file, that say opposite things.
+3. Bible vs wiki: a bible voice, soul or canon entry that's wrong, thin or one-note against the wiki (Tanaka's "Shouting, faces, over-celebrates" is the model case).
+4. Bible vs chapters: the bible says something happened or is true, and chapters 1 to 52 show something else.
+5. Plan vs chapters: the Arc 4 outline, planning/arc4/ or planning/future/ rely on something chapters 1 to 52 don't set up, or contradict them.
+6. Plan vs long-term direction: anything that conflicts with planning/future/LONG_TERM_DIRECTION.md.
+7. Continuity block wrong: a Continuity block states a fact, score or chapter number that its chapter or a later one contradicts.
+8. Dead weight: retired systems (status cards, named power stages, old chapter numbers) still described as live, or rules repeated in several files that have drifted apart.
+
+For each Part B finding, say which version looks current and why. When you can't tell, mark it "Question for Ganesh" and don't guess.
+
+## How to write a finding
+
+One finding per line, beat or rule, in this shape:
+
+- V048-03 | Ch 48 'Chapter title' | Tanaka | Over the top | High
+  Line: "YOU DUG IT! YOU DUG IT AND YOU YELLED AT THE CAPTAIN!"
+  Why: one or two plain sentences on what's wrong.
+  Evidence: wiki page name and a short quote (canon), or bible section and a short quote (original characters).
+  Direction: one sentence on what the fixed line should do (for example "a short, proud line to Sho, said at normal volume"). Don't write the new line.
+
+Part B findings use this shape:
+
+- R017 | Stale decision | High
+  File: path, section heading, and the exact text.
+  Conflicts with: path, section heading, and the exact text.
+  Dates: the dates on each, if any.
+  Current: which one looks current and why, or "Question for Ganesh".
+  Direction: one sentence on what the fix should do. Don't rewrite the file.
+
+IDs: Part A findings use V, the three-digit chapter number, and a running number within that chapter (V048-01, V048-02). Part B findings use R and a running number (R001). No two findings may share an ID, so give each reader its own block of numbers or renumber at the end. If a finding is one case of a wider pattern, add "Pattern: P03" (see patterns.md below).
+
+Quote lines and rules exactly; never paraphrase. Severity: High means a fan would notice and wince, or a rule would steer future chapters wrong. Medium means something feels off. Low means polish.
+
+## Where to save
+
+Save everything in a new folder, planning/reviews/full_review/, on the same branch, claude/ecstatic-sagan-930qnw. Don't create a new branch.
+
+- cards/<name>.md: one card per character, canon and original.
+- findings/<name>.md: one file per character, findings in chapter order, then the Keep list and the per-arc fan notes. Canon characters with very few lines can share findings/minor_characters.md.
+- by_chapter/chNN.md (ch01.md to ch52.md): every Part A finding for that chapter from every reader, in the order the lines appear, with the full finding text, plus that chapter's Keep lines. This is the work list the fixes will run from, one chapter at a time, so it must hold every finding, not only the big ones. A chapter with no findings still gets a file that says so.
+- rules_audit.md: every Part B finding, grouped by file.
+- audit.md: the auditor's tables and lists.
+- patterns.md: problems that run across many chapters or files, such as Tanaka's shouting, a catchphrase reused book-wide, or a bible line that caused it. Give each an ID (P01, P02...), say what the pattern is and what it should be instead (with evidence), and list every finding ID that belongs to it. Patterns are fixed as a group, so one decision covers all the lines. Where a pattern comes from a bible or rule line, link that R finding.
+- TRACKER.md: one table row per finding, V and R alike, with columns ID | Chapter or file | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update it (fixed, kept, or asked), so nothing gets lost.
+- SUMMARY.md, written last: the patterns ranked by how much they hurt the book; the twenty single findings that matter most, ranked, by ID; totals by severity; the characters who fade, with chapter ranges; every "Question for Ganesh"; and anything the readers disagreed on.
+- README.md: what each file is, and this order for applying the fixes: first the Part B fixes to the bible and rules (so the cause is fixed before the chapters), then the patterns, then every remaining finding, chapter by chapter from 1 to 52 through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
+
+Only add files inside planning/reviews/full_review/. Touch nothing else. Pull before each push, because other work happens on this branch. Commit and push after each reader finishes, with a plain commit message. If you can't push, tell me and stop.
+
+When everything is pushed, send me one short message: where the files are, the five worst problems in a line each, the characters who fade most, and how many questions are waiting for me.
