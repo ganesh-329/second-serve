@@ -4,15 +4,13 @@ It came up off his side, flat, the way the rule said, and stopped about halfway 
 
 Ukai was on his feet before he'd decided to be.
 
-He'd made that rule in June, after Seijoh, because he'd already left this kid on court too long once.
-
-*Right hand, flat, to shoulder height. You come off. No argument, and I don't ask you anything in front of anybody.*
+He'd made that rule in June, after Seijoh, because he'd already left this kid on court too long once. A hand all the way up meant off, no questions.
 
 All week he'd been ready for the hand to come up at the worst possible moment, at set point or at deuce, and he'd decided he would keep the rule then most of all.
 
 Tanaka was already up off the bench, already at the substitution zone with the paddle in his hand, his face set. He'd said, back in June, *I'll be watching for it.* He had been.
 
-But the rule was shoulder height, and the hand had stopped halfway.
+But the hand had stopped halfway.
 
 Ukai went to the line and stood there, close to the court, and said it low, so only the kid could hear.
 
