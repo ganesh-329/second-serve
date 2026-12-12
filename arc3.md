@@ -5111,7 +5111,7 @@ He turned his whole body, as he had on the first day in Tokyo and again and agai
 
 The ball came straight at Sho.
 
-He was there, and he'd been there for a whole second. His feet and his hips were right, and his arms were together, low in front of him, and the ball came down the line at the exact place where his arms were, and hit them.
+He was already there. His feet and his hips were right, and his arms were together, low in front of him, and the ball came down the line at the exact place where his arms were, and hit them.
 
 It was heavier than anything Bokuto had hit in the third gym, heavier than anything he'd ever had on his arms in this life. It hit his platform like a car door shutting, and his arms gave, the right one more than the left. It was only a few degrees.
 
