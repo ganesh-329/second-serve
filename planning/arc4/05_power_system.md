@@ -34,7 +34,7 @@ Every eye use from ch 30 to 45 (from the Continuity blocks):
 | 36 | Ubugawa #1, 2 rallies in a row | On its own, held | Cross (ruled out line and tip), then line | 1 dug, Asahi scored; 1 dug wild, lost | **No sting.** "Used, and warm, and ready for more" |
 | 37 | Bokuto, ball after 16, night 5 | **Invited, 1st time** ("*If you'd like to come, now would be a good time.*") | Bokuto's turn and high wrist; memory of ball 16 supplied the corner | Perfect dig | None. Eyes "clear and wide" |
 | 38 | (Ukai POV) | | The stop, 2 steps early | Hand halfway up, "Burning?" "...No." "Then stay on." | None |
-| 41 | Shinzen's setter, then ace | On its own, agreeing with the map | Setter's ghost to the ace; ace's ghost off Tsukishima's outside edge | Dig, Sho set Tanaka, 25-23 | None |
+| 41 | Shinzen's setter, then ace | On its own, agreeing with the map | Setter's ghost to the ace; ace's ghost off Tsukishima's outside edge | Dig, Sho calls Daichi, Daichi sets Tanaka, 25-23 | None |
 | 42 | Yamamoto (Kenma's bait) | Invited, last rally | Full real cross swing | Kenma dumped into the 1 spot the map ruled out, 24-26 | None |
 | 43 | none on the bad ball | | "Map only (the eye shows hitters and setters)" | Kill through the seam, 25-23 | |
 | 44 | Akaashi, between serves | Invited, came easily | Wrists pushed out late (line) | Dug Konoha's line, 9-10 | "Used, and fine" |
