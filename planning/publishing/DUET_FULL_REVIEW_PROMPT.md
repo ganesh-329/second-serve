@@ -166,7 +166,7 @@ Severity: High means a fan would notice and wince, or a rule would steer future 
 
 ## Webnovel map
 
-The fixes land in the book first and are copied to the Webnovel files later. So for every Part A finding, search the webnovel/ folder on duet/webnovel for the quoted line and give the file name in "WN". If the line isn't found word for word (the Webnovel copy may already have been changed), write "WN: not found" and the file it most likely sits in. Also save webnovel_map.md: a table of book chapter to Webnovel files (for example "Ch 48 | 094, 095, 096"), built from where each chapter's first and last lines appear.
+The fixes go into the book only; the Webnovel files are rebuilt from the book by a script, so never draft a fix for a Webnovel file. The WN file name is there so the editor can see which published chapter a fix touches. So for every Part A finding, search the webnovel/ folder on duet/webnovel for the quoted line and give the file name in "WN". If the line isn't found word for word (the Webnovel copy may already have been changed), write "WN: not found" and the file it most likely sits in. Also save webnovel_map.md: a table of book chapter to Webnovel files (for example "Ch 48 | 094, 095, 096"), built from where each chapter's first and last lines appear.
 
 ## Where to save
 
