@@ -76,7 +76,6 @@ Tanaka's ears went pink. He shoved the key into the lock with a lot more force t
 
 He ate the first bun in three bites while he wrestled the door open. The second one he wrapped back up in its paper and put inside his jacket, against his chest, and zipped the jacket up over it. Sho pretended not to see.
 
-
 ---
 
 Inside, the gym smelled of cold wood and somebody's old knee pads. Hinata bowed at the door and shouted "Onegaishimasu!" at the empty court. Kageyama bowed too, shorter and stiffer. Sho found himself bowing before he'd decided to. The older half of him had done it every morning for twelve years, and the habit had come back with everything else.
