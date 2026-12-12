@@ -158,7 +158,7 @@ Ubugawa were the jump serve school. You could tell from the sound of their warm-
 
 Sho watched their warm-up from the bench with his eyes half shut.
 
-Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, but he'd learned in Tokyo how to pick out one sound if he sat still and wanted it enough. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
+Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, and in Tokyo he'd found out his ears were no good for a whole court in a gym like this. One sound, from one player, was different. He could still pick that out if he sat still, shut his eyes and listened for nothing else. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
 
 Their #9 was a second year, by his face, a little stocky. When the ball came off his arms it made a thicker sound, a *thud*, with something soft in it, as if it had hit him a fraction too far down on the wrists, a fraction late. It happened about one time in three, and the other five passers never made that sound at all.
 

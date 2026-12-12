@@ -20,7 +20,7 @@ Kenma went on looking at the screen. Kuroo was the only person who could find th
 
 "I'm thinking."
 
-"About Shoyo?"
+"About Chibi-chan?"
 
 "No."
 
@@ -36,7 +36,7 @@ Kenma moved the juice off the screen.
 
 "It was a penalty."
 
-"Some people like it." Kuroo drank. "Your little Shoyo likes it."
+"Some people like it." Kuroo drank. "Your little Chibi-chan likes it."
 
 "Shoyo's different."
 
@@ -44,7 +44,7 @@ Kenma moved the juice off the screen.
 
 Kenma thought about not answering. It was easier to answer Kuroo than to have Kuroo keep asking. It had always been easier.
 
-"In May he looked at everything," he said. "His head went around like a fan. So I waited at the top and let him look, and put the ball where he'd just looked away from. Twice. Three with the freeze. Then he stopped looking."
+"In May he looked at everything," he said. "His head went around like a fan. So I waited at the top and let him look, and put the ball where he'd just looked away from. Twice. Three, if you count the time he froze in the middle of a rally. Then he stopped looking."
 
 Kuroo grinned into his juice. He remembered May, Kenma knew, and the walk to the station afterward, and how quiet Kenma had been on it.
 
@@ -94,7 +94,7 @@ Shoyo wanted to see more. Kenma could understand wanting that. Wanting it as bad
 
 He looked along Karasuno's line for 13.
 
-13 was at the end of it, near the wall, doing hamstring stretches with his eyes on court 1, where Fukurodani's setter, Akaashi, was warming up. 13 was watching Akaashi's hands on every set. When Akaashi turned to set backward, 13's head tilted a tiny bit, the way a cat's does at a noise in a wall.
+13 was at the end of it, near the wall, doing hamstring stretches with his eyes on court 1, where Fukurodani's setter, Akaashi, was warming up. 13 was watching Akaashi's hands on every set. When Akaashi turned to set backward, 13's head tilted a tiny bit, every time.
 
 He studied setters. Kenma had known that since May. He'd watched 13 write in that notebook from the bench, small fast writing with his eyes still on the court, and he'd known, the way you know when somebody behind you on the train is reading your screen, that some of it was about him.
 
@@ -122,7 +122,7 @@ Nekomata didn't say much in the huddle. He never did. He was old and small, and 
 
 "Mm," said Nekomata, still smiling. "Then let's see it."
 
-Coach Naoi read the lineup. Kenma, Kuroo, Lev, Yamamoto, Fukunaga, Kai, and Yaku in for whichever middle was in the back. Kenma heard his own name and went where he was supposed to stand.
+Coach Naoi read the lineup, with Yaku in for whichever middle was in the back. Kenma heard his own name and went where he was supposed to stand.
 
 Across the net, Karasuno's six were in: the scary setter, Shoyo, the tall blond one with glasses, the captain, the big ace with the bun, the shaved one. Their libero tapped in for the blond one at the back. 13 was on the bench at the end, sitting very straight, with a towel over his knees and a pencil behind his ear.
 

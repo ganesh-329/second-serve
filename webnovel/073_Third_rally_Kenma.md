@@ -36,7 +36,7 @@ Kenma wished, a little, that it was more fun to watch.
 
 13 came in at 12-8, to serve.
 
-Karasuno had just won a rally, and their rotation had brought the big ace around to the back, and Kenma saw the paddle go up at Karasuno's bench and the ace walk off. 13 walked on. The ace touched his shoulder on the way past, and 13 nodded to him. The pencil was gone from behind his ear.
+Karasuno had just won a rally, and their rotation had brought the big ace around to the back, and Kenma saw the paddle go up at Karasuno's bench and the ace walk off. Kenma had watched the ace serve yesterday. His serves were big, and about half of them went into the net. Karasuno wanted a ball that went in. 13 walked on. The ace touched his shoulder on the way past, and 13 nodded to him. The pencil was gone from behind his ear.
 
 Kenma had decided at 7:40 in the corner how he'd start: with the May trick. Wait at the top for one beat, let 13 look around, put the ball where he'd just looked away from. He didn't really think it would work anymore. He wanted to see it not work with his own eyes.
 
@@ -72,7 +72,7 @@ Then he went, before Tora hit it. Two steps back and to the left and down, into 
 
 He was looking at 13, getting up off the floor. 13 blinked twice, hard. He put his thumb in the corner of his right eye, pressed once, and took it away.
 
-There'd been something like that in May too, after the freeze. 13 had sat on the bench with his hands flat on his knees, looking at nothing, and Kenma had decided then that whatever 13 did came with a cost. A skill with a cooldown. You use it, it goes gray, and you're ordinary until it comes back. Every game had skills like that. You learned how long the cooldown was, and then you hit the player inside it.
+There'd been something like that in May too, after 13 froze in the middle of a rally. 13 had sat on the bench with his hands flat on his knees, looking at nothing, and Kenma had decided then that whatever 13 did came with a cost. A skill with a cooldown. You use it, it goes gray, and you're ordinary until it comes back. Every game had skills like that. You learned how long the cooldown was, and then you hit the player inside it.
 
 So when the next ball came to him from Yaku, Kenma set Tora again, and Tora hit it into the middle of the back row, straight at 13, inside his cooldown.
 

@@ -48,7 +48,7 @@ Mio was on the sofa, asleep on her side under the brown blanket, one arm hanging
 
 Sho picked it up.
 
-It was the cheap kind with a pale blue cover that every primary school child in Miyagi had a stack of. The first two pages had been torn out roughly, and the stubs still stuck out of the spine. On the front, in marker pen, in big careful letters, Mio had written:
+It was the cheap kind with a pale blue cover, the kind Mio used for school. The first two pages had been torn out roughly, and the stubs still stuck out of the spine. On the front, in marker pen, in big careful letters, Mio had written:
 
 *SHO*
 

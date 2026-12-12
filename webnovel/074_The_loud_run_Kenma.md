@@ -20,7 +20,7 @@ Kenma turned back to the net.
 
 It worked again on the next serve. Tora loud, 13 still, and this time the set went back to Kai, a pipe from the back row up the middle, and 13 was two steps the wrong way again, reaching for it with one hand, too late. 17-10.
 
-It worked a third time on the serve after that, and this time Kenma didn't set it at all. He let 13 go still on Tora, and then he jumped and pushed the ball over the net with two fingers into the front of Karasuno's court, the dump, the oldest trick he had. It dropped in front of Kageyama and Shoyo while both of them were turning to block Tora. Yesterday, against Fukurodani, 13 had called the short ones from the back row; Kenma had heard him across the gym. This one he didn't call. He was two steps deep, in Tora's corner, by then.
+It worked a third time on the serve after that, and this time Kenma didn't set it at all. He let 13 go still on Tora, and then he jumped and pushed the ball over the net with two fingers into the front of Karasuno's court, the dump. He'd been doing that one since he was nine. It dropped in front of Kageyama and Shoyo while both of them were turning to block Tora. Yesterday, against Fukurodani, 13 had called the short ones from the back row; Kenma had heard him across the gym. This one he didn't call. He was two steps deep, in Tora's corner, by then.
 
 18-10.
 
@@ -31,8 +31,6 @@ On the next rally 13 never stopped moving. He kept his feet going the whole time
 He'd felt it, then, that he was being read through something, and he'd guessed what, or nearly. Kenma was a bit impressed by that.
 
 But you couldn't see what 13 saw and move like a guesser at the same time. When Tora hit a plain cross straight at him, no trick at all, 13 was rocking back on his heels as the ball came, and got to it a beat late, and it went off his arms into the bench. 19-10.
-
-The stillness was what let him move early. He couldn't throw away one without the other.
 
 13 looked down at his own feet.
 
@@ -68,7 +66,7 @@ Kenma drank. It took as long as he could make it take.
 
 "When did you see it?" said 13.
 
-His voice was polite and a little amused, the way it had been in May when he'd said *Mostly*. Up close he was tall, nearly as tall as Kuroo, and he stood very easily, the way Nekomata stood.
+His voice was polite and a little amused, the way it had been in May, in the handshake line, when Kenma told him he'd stopped looking and he'd said *Mostly*. Up close he was a lot taller than Kenma, and he stood very easily, the way Nekomata stood.
 
 Kenma straightened up. 13 looked ready to stand there until he got an answer.
 

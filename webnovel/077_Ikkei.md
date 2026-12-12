@@ -66,7 +66,7 @@ Kageyama kept looking at him, his eyebrows pulling together the way they did whe
 
 "Tch," said Kageyama, to nobody, and went back to the court.
 
-Ukai blew the whistle, and Sho got up. On the way past the bench he saw Yachi on it, cross-legged, with the camcorder on her knee, and she gave him a small serious thumbs up, like somebody signaling from a submarine.
+Ukai blew the whistle, and Sho got up. On the way past the bench he saw Yachi on it, cross-legged, with the camcorder on her knee, and she gave him a small, very serious thumbs up.
 
 At 6:10, in the middle of a serve drill, Ukai said, "Kiyose. Get changed," the way he'd said it to Hinata on Tuesday, and went out to the van.
 

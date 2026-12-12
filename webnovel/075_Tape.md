@@ -100,7 +100,7 @@ He hadn't known anybody watched him in the yard.
 
 "Our manager filmed me," said Sho. "Yachi-san. All day. I'm going to watch it on the bus."
 
-"The doctor said an hour."
+"The doctor said an hour of screens."
 
 "I haven't used any today."
 
@@ -164,7 +164,7 @@ Then him.
 
 He was on the bench, at the end, with the towel on his knees and the pencil behind his ear. The picture rocked a little with Yachi's breathing. He watched himself watch the game: a tall boy sitting very straight, younger than he felt, with Satoshi's old habit of keeping a pencil behind the ear.
 
-The last tape of himself he'd ever watched was a university semifinal, the spring he was twenty, and he'd turned it off halfway through. He'd watched other people every day after that, for nine years. Something over 10,000 hours of them. He'd known what Kenma did with his hands at the top of a set before he'd ever met Kenma, because he'd known what fifty setters like Kenma did with theirs.
+The last tape of himself he'd ever watched was a university semifinal, the spring he was twenty, and he'd turned it off halfway through. He'd watched other people every day after that, for nine years. He'd known what Kenma did with his hands at the top of a set before he'd ever met Kenma, because he'd known what fifty setters like Kenma did with theirs.
 
 He fast-forwarded to 12-8, where the paddle went up and Asahi walked off and he walked on.
 
@@ -196,7 +196,7 @@ He watched it four times. Then he wrote:
 
 *Kenma waits at the top for my heels.*
 
-Then he found the rocking. On the tiny screen the figure with 13 on its back bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, like a boy outside the headmaster's office who needed the toilet. When Yamamoto's plain cross came, the figure was going back onto its heels at the wrong moment, and got to it late, and the ball went off its arms into the bench.
+Then he found the rocking. On the tiny screen the figure with 13 on its back bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, and never once stood still. When Yamamoto's plain cross came, the figure was going back onto its heels at the wrong moment, and got to it late, and the ball went off its arms into the bench.
 
 The third time through he had to put his hand over his mouth to keep from laughing out loud.
 

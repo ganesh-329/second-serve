@@ -14,6 +14,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **-chan.** A name ending for little kids, close friends and cute things. Oikawa's "Shrimpy-chan" and "Tobio-chan" are teasing.
 
+**Chibi-chan.** "Shorty." Kuroo's teasing name for Hinata.
+
 **Edamame.** Young green soybeans in the pod. A frozen bag works as an ice pack.
 
 **Furoshiki.** A square of cloth that you knot around a lunch box or a present to carry it.
