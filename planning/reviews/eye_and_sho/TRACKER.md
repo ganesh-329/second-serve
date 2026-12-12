@@ -6,9 +6,13 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 |---|---|---|---|---|---|---|---|
 | D001-01 | 1 | 001_Ball_to_the_face.md | depth | Continuity: Satoshi place | Medium | D2 | open |
 | D001-03 | 1 | 001_Ball_to_the_face.md | depth | Continuity: Satoshi's job | Low | D2 | open |
+| D001-04 | 1 | 001_Ball_to_the_face.md | depth | Continuity: Satoshi's years | Low | D12 | open |
+| D001-05 | 1 | 002_Any_experience.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D001-02 | 1 | 002_Any_experience.md | depth | Body: Earned | Low | D10 | open |
+| D001-06 | 1 | 002_Any_experience.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D002-01 | 2 | 004_The_wig.md | depth | Nutrition: Trying | Low | D10 | open |
 | D002-02 | 2 | 005_Half_the_lights.md | depth | Body: Earned | Low | D10 | open |
+| D003-03 | 3 | 006_Dawn_reps.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D003-01 | 3 | 006_Dawn_reps.md | depth | Body: Gives answer | Low | D10 | open |
 | D003-02 | 3 | 006_Dawn_reps.md | depth | Body: Gives answer | Low | D10 | open |
 | D004-03 | 4 | 009_The_nervous_set.md | depth | Continuity: Satoshi | Low | D2 | open |
@@ -16,6 +20,8 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D004-02 | 4 | 009_The_nervous_set.md | depth | Canon routed | Medium | D7 | open |
 | E005-01 | 5 | 010_Eyes_closed.md | eye | Gives answer | Medium | E1 | open |
 | D005-02 | 5 | 010_Eyes_closed.md | depth | Canon routed | Low | D7 | open |
+| D005-03 | 5 | 011_Something_new.md | depth | Continuity: Satoshi's years | Low | D12 | open |
+| D006-02 | 6 | 013_Top_four.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D006-01 | 6 | 013_Top_four.md | depth | Nutrition: Knowledge | Low | D10 | open |
 | D010-01 | 10 | 019_Grand_King.md | depth | Canon routed | Low | D7 | open |
 | D010-02 | 10 | 019_Grand_King.md | depth | Canon routed | Low | D7 | open |
@@ -25,6 +31,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D011-01 | 11 | 021_Guardian_deity.md | depth | Melting | Low | D4 | open |
 | D012-01 | 12 | 024_Back_of_the_hand.md | depth | Overheard | Medium | D5 | open |
 | D012-02 | 12 | 024_Back_of_the_hand.md | depth | Overheard | Medium | D5 | open |
+| D012-03 | 12 | 024_Back_of_the_hand.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D013-05 | 13 | 025_Forty_yen.md | depth | Near-truth | Medium | D11 | open |
 | D013-01 | 13 | 026_Bag_of_rice.md | depth | Knowledge: Continuity | Medium | D10 | open |
 | D013-02 | 13 | 026_Bag_of_rice.md | depth | Knowledge: Trying | Medium | D10 | open |
@@ -41,6 +48,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D017-02 | 17 | 032_Prime_number.md | depth | Clocking | Low | D4 | open |
 | D017-03 | 17 | 032_Prime_number.md | depth | Clocking | Medium | D4 | open |
 | D017-04 | 17 | 032_Prime_number.md | depth | Continuity: Count | Low | D12 | open |
+| D018-05 | 18 | 033_Garbage_Dump.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D018-01 | 18 | 033_Garbage_Dump.md | depth | Clocking | Low | D4 | open |
 | E018-02 | 18 | 033_Garbage_Dump.md | eye | Vague | Medium | E9 | open |
 | E018-03 | 18 | 033_Garbage_Dump.md | eye | Cost | Low | E2 | open |
@@ -72,6 +80,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D027-01 | 27 | 047_Set_one.md | depth | Takeda asks, Ukai explains | Low | D8 | open |
 | D027-02 | 27 | 047_Set_one.md | depth | Takeda asks, Ukai explains | Low | D8 | open |
 | D027-03 | 27 | 047_Set_one.md | depth | Ace / Weakness: Honest about his arms | Low | D9 | open |
+| D028-06 | 28 | 049_One_finger.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D028-01 | 28 | 049_One_finger.md | depth | Continuity: Satoshi's job | Low | D2 | open |
 | D028-02 | 28 | 049_One_finger.md | depth | Clocking | Medium | D4 | open |
 | D028-03 | 28 | 049_One_finger.md | depth | Clocking | Medium | D4 | open |
@@ -86,6 +95,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D029-09 | 29 | 052_Jump_serve.md | depth | Continuity: Sho's float | Low | D12 | open |
 | E029-05 | 29 | 052_Jump_serve.md | eye | Called on command | none | E3 | withdrawn Dec 12 (no change) |
 | E029-06 | 29 | 052_Jump_serve.md | eye | Vague | Medium | E9 | open |
+| D029-10 | 29 | 052_Jump_serve.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D030-01 | 30 | 053_The_rail_Mio.md | depth | Clocking | Medium | D4 | open |
 | D030-02 | 30 | 053_The_rail_Mio.md | depth | Clocking | Low | D4 | open |
 | D030-03 | 30 | 053_The_rail_Mio.md | depth | Clocking | Medium | D4 | open |
@@ -106,16 +116,23 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | E035-01 | 35 | 063_Stay.md | eye | Named like a power | Low | E6 | open |
 | D035-03 | 35 | 063_Stay.md | depth | Near-truth | Low | D11 | open |
 | D035-02 | 35 | 063_Stay.md | depth | Near-truth | Low | D11 | open |
+| D036-02 | 36 | 064_Invitation.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | E036-01 | 36 | 065_Dad_on_the_step.md | eye | Ears: Power-up | Medium | E7 | open |
 | D037-01 | 37 | 066_Whos_in_trouble.md | depth | Overheard | Low | D5 | open |
+| D038-01 | 38 | 069_Villager_B.md | depth | Continuity: Satoshi's years | Low | D12 | open |
+| D039-04 | 39 | 070_Flying_falls.md | depth | Continuity: Satoshi's years | Low | D12 | open |
+| D039-05 | 39 | 070_Flying_falls.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | E039-01 | 39 | 071_The_silence.md | eye | Cost | Medium | E2 | open |
+| D039-06 | 39 | 071_The_silence.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D039-02 | 39 | 071_The_silence.md | depth | Clocking | Low | D4 | open |
 | D039-03 | 39 | 071_The_silence.md | depth | Canon moment routed through Sho | Medium | D7 | open |
+| D041-02 | 41 | 075_Tape.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D041-01 | 41 | 075_Tape.md | depth | Ace: Ace line | Low | D9 | open |
 | D042-05 | 42 | 077_Ikkei.md | depth | Canon moment routed through Sho | Medium | D7 | open |
 | D042-01 | 42 | 077_Ikkei.md | depth | Canon moment routed through Sho | Medium | D7 | open |
 | D042-02 | 42 | 077_Ikkei.md | depth | Continuity: Satoshi's room | Low | D2 | open |
 | D042-03 | 42 | 078_The_whole_notebook.md | depth | Clocking | Low | D4 | open |
+| D042-06 | 42 | 078_The_whole_notebook.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D042-04 | 42 | 078_The_whole_notebook.md | depth | Clocking | Medium | D4 | open |
 | D043-01 | 43 | 079_Saitama.md | depth | Thread: The MRI | Low | D2 | open |
 | E043-02 | 43 | 079_Saitama.md | eye | Power-up | Medium | E5 | open |
@@ -137,6 +154,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D045-06 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Continuity | Low | D12 | open |
 | D045-03 | 45 | 085_Hand_up_Ukai.md | depth | Second thread | Medium | D6 | open |
 | D045-04 | 45 | 085_Hand_up_Ukai.md | depth | Second thread | Medium | D6 | open |
+| D046-03 | 46 | 086_The_staff_room.md | depth | Continuity: Satoshi's years | Low | D12 | open |
 | D046-01 | 46 | 087_All_of_it.md | depth | Canon moment routed through Sho | Medium | D7 | open |
 | D046-02 | 46 | 087_All_of_it.md | depth | Near-truth | Low | D11 | open |
 | E047-01 | 47 | 089_Three_against_three.md | eye | Map: Counted | Medium | E5 | open |

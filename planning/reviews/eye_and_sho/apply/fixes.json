@@ -25,6 +25,28 @@
    "sev": "Low"
   },
   {
+   "id": "D001-04",
+   "kind": "book",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 1,
+   "wn": "001_Ball_to_the_face.md",
+   "Old": "For nine years he'd sat in that room studying other teams' matches, a whole league of them, playing each rally, rewinding it and playing it again, often at a quarter of the normal speed.",
+   "New": "For eight years he'd sat in that room studying other teams' matches, a whole league of them, playing each rally, rewinding it and playing it again, often at a quarter of the normal speed.",
+   "sev": "Low"
+  },
+  {
+   "id": "D001-05",
+   "kind": "book",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 1,
+   "wn": "002_Any_experience.md",
+   "Old": "A university team in Osaka, a knee that gave, and nine years of tape.",
+   "New": "A university team in Osaka, a knee that gave, and eight years of tape.",
+   "sev": "Low"
+  },
+  {
    "id": "D001-02",
    "kind": "book",
    "arc": 1,
@@ -36,6 +58,17 @@
    "sev": "Low"
   },
   {
+   "id": "D001-06",
+   "kind": "book",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 1,
+   "wn": "002_Any_experience.md",
+   "Old": "Satoshi had eaten alone for nine years.",
+   "New": "Satoshi had eaten alone for eight years.",
+   "sev": "Low"
+  },
+  {
    "id": "D002-01",
    "kind": "book",
    "arc": 1,
@@ -43,7 +76,7 @@
    "ch": 2,
    "wn": "004_The_wig.md",
    "Old": "Sho bought a bottle of water. When he turned around Kageyama had gone",
-   "New": "Sho bought a bottle of water, and after a look at the row of sweet canned coffee he'd lived on for nine years, a carton of milk as well. When he turned around Kageyama had gone",
+   "New": "Sho bought a bottle of water, and after a look at the row of sweet canned coffee he'd lived on for eight years, a carton of milk as well. When he turned around Kageyama had gone",
    "sev": "Low"
   },
   {
@@ -54,7 +87,18 @@
    "ch": 2,
    "wn": "005_Half_the_lights.md",
    "Old": "Satoshi's half of his head was already making the list: no base under any of it, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Lungs. Landing.",
-   "New": "Satoshi's half of his head was already making the list: no volleyball in any of it, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Landing.",
+   "New": "Satoshi's half of his head was already making the list: no volleyball, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Landing.",
+   "sev": "Low"
+  },
+  {
+   "id": "D003-03",
+   "kind": "book",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 3,
+   "wn": "006_Dawn_reps.md",
+   "Old": "For nine years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game.",
+   "New": "For eight years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game.",
    "sev": "Low"
   },
   {
@@ -120,7 +164,7 @@
    "ch": 5,
    "wn": "010_Eyes_closed.md",
    "Old": "In that slow second, before the ball had even touched Hinata's hand, Sho knew where it was going.",
-   "New": "In that slow second, before the ball had even touched Hinata's hand, Sho knew what that arm was about to do, and nine years of tape told him where a swing like that went.",
+   "New": "In that slow second, before the ball had even touched Hinata's hand, Sho knew what that arm was about to do, and eight years of tape told him where a swing like that went.",
    "sev": "Medium"
   },
   {
@@ -132,6 +176,28 @@
    "wn": "010_Eyes_closed.md",
    "Old": "Hinata had landed. He was staring at his right hand as if it belonged to somebody else. And Sho, who'd been watching his face come up past the net, said it before he could stop himself.\n\n\"His eyes were closed.\"",
    "New": "Hinata had landed. He was staring at his right hand as if it belonged to somebody else.\n\n\"His eyes were closed,\" Daichi said from the sideline, as if he didn't believe it himself.\n\nSho had been watching Hinata's face come up past the net, and he'd seen it too.",
+   "sev": "Low"
+  },
+  {
+   "id": "D005-03",
+   "kind": "book",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 5,
+   "wn": "011_Something_new.md",
+   "Old": "Sho had watched swings like that on tape for nine years.",
+   "New": "Sho had watched swings like that on tape for eight years.",
+   "sev": "Low"
+  },
+  {
+   "id": "D006-02",
+   "kind": "book",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 6,
+   "wn": "013_Top_four.md",
+   "Old": "Nine years of watching film had made them better, and maybe all that work had changed something behind them.",
+   "New": "Eight years of watching film had made them better, and maybe all that work had changed something behind them.",
    "sev": "Low"
   },
   {
@@ -234,6 +300,17 @@
    "sev": "Medium"
   },
   {
+   "id": "D012-03",
+   "kind": "book",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 12,
+   "wn": "024_Back_of_the_hand.md",
+   "Old": "Satoshi had worked nine years under coaches who knew volleyball.",
+   "New": "Satoshi had worked eight years under coaches who knew volleyball.",
+   "sev": "Low"
+  },
+  {
    "id": "D013-05",
    "kind": "book",
    "arc": 1,
@@ -286,7 +363,7 @@
    "ch": 13,
    "wn": "026_Bag_of_rice.md",
    "Old": "He saw Sugawara see him, and see what he'd heard, and then remember the extra sets on Wednesday.",
-   "New": "He saw Sugawara see him there with the cart jammed against the post, and work out what he'd heard, and then remember the extra sets on Wednesday.",
+   "New": "He saw Sugawara see him there, still beside the post with the cart, and work out what he'd heard, and then remember the extra sets on Wednesday.",
    "sev": "Low"
   },
   {
@@ -308,7 +385,7 @@
    "ch": 14,
    "wn": "027_Neighborhood.md",
    "Old": "Sho knew how a hitch like that ended before Asahi's hand touched the ball.",
-   "New": "The gym stayed loud, and nine years of tape did the work. Sho knew how a hitch like that ended before Asahi's hand touched the ball.",
+   "New": "The gym stayed loud, and eight years of tape did the work. Sho knew how a hitch like that ended before Asahi's hand touched the ball.",
    "sev": "Low"
   },
   {
@@ -411,6 +488,17 @@
    "sev": "Low"
   },
   {
+   "id": "D018-05",
+   "kind": "book",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 18,
+   "wn": "033_Garbage_Dump.md",
+   "Old": "He'd spent nine years watching volleyball from above, and the bench was the closest thing to the camera booth this life had given him.",
+   "New": "He'd spent eight years watching volleyball from above, and the bench was the closest thing to the camera booth this life had given him.",
+   "sev": "Low"
+  },
+  {
    "id": "D018-01",
    "kind": "book",
    "arc": 1,
@@ -506,7 +594,7 @@
    "ch": 20,
    "wn": "035_Bracket.md",
    "Old": "*Satoshi had watched forty-something head coaches sign contracts,* Sho thought. *Press conferences. Club scarves. Flash photography. Not one of them did it in sandals.*",
-   "New": "*Satoshi had sat through four new head coaches in nine years,* Sho thought. *Press conferences. New club jackets. Flash photography. Not one of them did it in sandals.*",
+   "New": "*Satoshi had sat through four new head coaches in eight years,* Sho thought. *Press conferences. New club jackets. Flash photography. Not one of them did it in sandals.*",
    "sev": "Low"
   },
   {
@@ -752,6 +840,17 @@
    "sev": "Low"
   },
   {
+   "id": "D028-06",
+   "kind": "book",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 28,
+   "wn": "049_One_finger.md",
+   "Old": "For nine years that had been the job.",
+   "New": "For eight years that had been the job.",
+   "sev": "Low"
+  },
+  {
    "id": "D028-01",
    "kind": "book",
    "arc": 2,
@@ -759,7 +858,7 @@
    "ch": 28,
    "wn": "049_One_finger.md",
    "Old": "He'd seen coaches do it on tape: the half-second where a man decides whether something a 15-year-old said is real.",
-   "New": "He'd seen coaches do it in meeting rooms for nine years: the half-second where a man decides whether something the video guy said is real.",
+   "New": "He'd seen coaches do it in meeting rooms for eight years: the half-second where a man decides whether something the video guy said is real.",
    "sev": "Low"
   },
   {
@@ -886,6 +985,17 @@
    "sev": "Medium"
   },
   {
+   "id": "D029-10",
+   "kind": "book",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 29,
+   "wn": "052_Jump_serve.md",
+   "Old": "For nine years he had sat in a dark room watching other people play.",
+   "New": "For eight years he had sat in a dark room watching other people play.",
+   "sev": "Low"
+  },
+  {
    "id": "D030-01",
    "kind": "book",
    "arc": 2,
@@ -948,7 +1058,7 @@
    "ch": 31,
    "wn": "056_Set_three.md",
    "Old": "Sho had done this once in the other life, for three matches, as a TV commentator's second voice when the regular one had the flu. He'd been bad at it. He'd talked about rotations while the crowd went mad over a dig. Suga was much better. Suga said who, and where, and what it meant.",
-   "New": "Satoshi had done this for nine years from the other end, up in the camera booth, calling down to a coach who couldn't see what he could. He'd never once been the one on the bench in the dark. Suga was better at it than he'd been. Up in the booth Satoshi had mostly given the coach percentages. Suga said who, and where, and what it meant.",
+   "New": "Satoshi had done this for eight years from the other end, up in the camera booth, calling down to a coach who couldn't see what he could. He'd never once been the one on the bench in the dark. Suga was better at it than he'd been. Up in the booth Satoshi had mostly given the coach percentages. Suga said who, and where, and what it meant.",
    "sev": "Medium"
   },
   {
@@ -1013,8 +1123,8 @@
    "file": "arc2.md",
    "ch": 32,
    "wn": "059_Thirty_centimeters.md",
-   "Old": "Nekoma, at the end of the camp, twice, no cost he'd noticed.",
-   "New": "Nekoma, at the end of the camp, twice, and a sting he'd blinked away.",
+   "Old": "Nekoma, at the end of the camp, twice, no cost he'd noticed. Date Tech, once. Today. So the eye had come on four days. Twice it had taken something back.",
+   "New": "Nekoma, at the end of the camp, twice, and a sting he'd blinked away. Date Tech, once. Today. So the eye had come on four days. Three times it had taken something back. Before today, only April had been worse than a sting.",
    "sev": "Low"
   },
   {
@@ -1106,6 +1216,17 @@
    "sev": "Low"
   },
   {
+   "id": "D036-02",
+   "kind": "book",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 36,
+   "wn": "064_Invitation.md",
+   "Old": "The English had come back better than before, after nine years of reading scouting reports in it.",
+   "New": "The English had come back better than before, after eight years of reading scouting reports in it.",
+   "sev": "Low"
+  },
+  {
    "id": "E036-01",
    "kind": "book",
    "arc": 2,
@@ -1128,6 +1249,39 @@
    "sev": "Low"
   },
   {
+   "id": "D038-01",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 38,
+   "wn": "069_Villager_B.md",
+   "Old": "He'd been one himself for nine years, in a dark room, watching other people's matches.",
+   "New": "He'd been one himself for eight years, in a dark room, watching other people's matches.",
+   "sev": "Low"
+  },
+  {
+   "id": "D039-04",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 39,
+   "wn": "070_Flying_falls.md",
+   "Old": "Sho watched it from the bench, the way he'd watched for nine years, seeing everything and touching none of it.",
+   "New": "Sho watched it from the bench, the way he'd watched for eight years, seeing everything and touching none of it.",
+   "sev": "Low"
+  },
+  {
+   "id": "D039-05",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 39,
+   "wn": "070_Flying_falls.md",
+   "Old": "Satoshi had sat in a room with the lights off for nine years and watched other people lose, and never once got to lie on the floor afterward with his face against the boards because he'd been out there.",
+   "New": "Satoshi had sat in a room with the lights off for eight years and watched other people lose, and never once got to lie on the floor afterward with his face against the boards because he'd been out there.",
+   "sev": "Low"
+  },
+  {
    "id": "E039-01",
    "kind": "book",
    "arc": 3,
@@ -1137,6 +1291,17 @@
    "Old": "*Stinging,* he thought. *The rule says burning.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.",
    "New": "*Stinging,* he thought. *The rule says burning. One read. At Seijoh I held it for eleven rallies.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.",
    "sev": "Medium"
+  },
+  {
+   "id": "D039-06",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 39,
+   "wn": "071_The_silence.md",
+   "Old": "It was a nine-year habit, from the room with the monitors.",
+   "New": "It was an eight-year habit, from the room with the monitors.",
+   "sev": "Low"
   },
   {
    "id": "D039-02",
@@ -1159,6 +1324,17 @@
    "Old": "He watched Hinata, the way everybody did, and then, for a few rallies, he watched Sho on the bench.\n\nSho felt it the way he'd felt Akaashi's look in the second game. He looked up and across, and Kenma's eyes had already gone down, the way they had in May in the handshake line, to Sho's feet, and stayed there a while, and went back to the game.",
    "New": "He watched Hinata, the way everybody did.\n\nSho looked back at him once. Kenma's eyes went up with every one of Hinata's jumps and came down with him. They didn't come anywhere near the Karasuno bench.",
    "sev": "Medium"
+  },
+  {
+   "id": "D041-02",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 41,
+   "wn": "075_Tape.md",
+   "Old": "He'd watched other people every day after that, for nine years.",
+   "New": "He'd watched other people every day after that, for eight years.",
+   "sev": "Low"
   },
   {
    "id": "D041-01",
@@ -1202,7 +1378,7 @@
    "ch": 42,
    "wn": "077_Ikkei.md",
    "Old": "he'd gone and found a room with no windows and stayed in it for nine years.",
-   "New": "he'd gone and found a room with the blinds shut and stayed in it for nine years.",
+   "New": "he'd gone and found a room with the blinds shut and stayed in it for eight years.",
    "sev": "Low"
   },
   {
@@ -1214,6 +1390,17 @@
    "wn": "078_The_whole_notebook.md",
    "Old": "Ikkei grunted, and looked at him over the top of the notebook longer than he'd looked at anything else in it. Then he tapped *Then what?* with one finger.",
    "New": "Ikkei grunted. \"Listen to your sister,\" he said, and tapped *Then what?* with one finger.",
+   "sev": "Low"
+  },
+  {
+   "id": "D042-06",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 42,
+   "wn": "078_The_whole_notebook.md",
+   "Old": "He'd crossed things out for nine years, on paper: *never sets the pipe from rotation 4*, *never serves short to the libero*.",
+   "New": "He'd crossed things out for eight years, on paper: *never sets the pipe from rotation 4*, *never serves short to the libero*.",
    "sev": "Low"
   },
   {
@@ -1351,7 +1538,7 @@
    "ch": 45,
    "wn": "084_The_ball_nobody_wanted_Ukai.md",
    "Old": "And now there was a first year who saw things on a court before he did.",
-   "New": "And now there was a first year who saw some things on a court before he did, and still needed Nekoma's libero to tell him his own feet were late.",
+   "New": "And now there was a first year who saw some things on a court before he did, and whose feet were still late. Ukai had told him that months ago, and Nekoma's libero had needed to tell him again.",
    "sev": "Low"
   },
   {
@@ -1421,6 +1608,17 @@
    "New": "In the second game, against Shinzen, Ukai noticed Tsukishima.\n\nHe'd stopped jumping with the hitters. He waited, hands raised, watched the setter, and went late, and twice his hands were already where the ball went. The third time, Shinzen's wing hit straight into them and the ball came down on Shinzen's side. Tsukishima landed as if it had been any other point.\n\n\"Sensei,\" said Ukai. \"Where was Tsukishima last night?\"\n\nTakeda-sensei turned back a page in his notebook. \"With Kuroo-kun, I think. In the old gym at the back, until late.\"\n\nSo Nekoma's captain was teaching Karasuno's middle blocker to block. Ukai should have been doing it himself. He wrote *Tsukishima* on the clipboard under *Tanaka*. The list was getting long, and every name on it was something he should have seen in April.\n\nAt 8-12, after Hinata's fourth eyes-open swing of the game had gone into the net and Kageyama had looked at the ceiling, Ukai called a timeout.\n\nHe'd argued with himself about the new quick all through lunch. If he banned it, they'd have the old one back by the weekend, the one that already won games. If he let it run, they'd lose games here that he could have won, in front of every coach in Tokyo.",
    "sev": "Medium",
    "draft": true
+  },
+  {
+   "id": "D046-03",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 46,
+   "wn": "086_The_staff_room.md",
+   "Old": "Enjoying it the way he'd enjoyed it for nine years, alone, at night, with a cold coffee going colder beside the keyboard.",
+   "New": "Enjoying it the way he'd enjoyed it for eight years, alone, at night, with a cold coffee going colder beside the keyboard.",
+   "sev": "Low"
   },
   {
    "id": "D046-01",
@@ -1563,7 +1761,13 @@
    "wn": "095_Either_life.md",
    "Old": "The second set was the best volleyball Sho had ever played in either life.\n\nHe knew it while it was happening, which was rare for him. In the other life he'd only known afterward, in the dark, watching it back.",
    "New": "Early in the second set, waiting at the net for Bokuto's run-up, Sho caught himself grinning. That was rare for him in the middle of a set. In the other life he'd only ever found out he'd enjoyed a match afterward, in the dark, watching it back.",
-   "sev": "Medium"
+   "sev": "Medium",
+   "wn_rename": [
+    "095_Either_life.md",
+    "095_The_next_bad_one.md",
+    "# Either life",
+    "# The next bad one"
+   ]
   },
   {
    "id": "D050-04",
@@ -2216,6 +2420,90 @@
    "with": "D049-05"
   },
   {
+   "id": "C032-03",
+   "kind": "continuity",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 32,
+   "wn": null,
+   "Old": "Twice it took something back (the three on three, about three minutes of lost depth; today).",
+   "New": "Three times it took something back (the three on three, about three minutes of lost depth; the sting at Nekoma; today). Prose: \"Before today, only April had been worse than a sting.\" (Dec 12)",
+   "why": "count changed by E032-03",
+   "with": "E032-03"
+  },
+  {
+   "id": "C001-09",
+   "kind": "continuity",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 1,
+   "wn": null,
+   "Old": "\"recreational level\", 9 years as a tape analyst,",
+   "New": "\"recreational level\", 8 years as a tape analyst (Dec 12: was 9; knee at 20, a year of rehab, 8 years, dead at 29),",
+   "why": "analyst years changed to eight",
+   "with": "D001-04"
+  },
+  {
+   "id": "C036-03",
+   "kind": "continuity",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 36,
+   "wn": null,
+   "Old": "English better from nine years of scouting reports;",
+   "New": "English better from eight years of scouting reports;",
+   "why": "analyst years changed to eight",
+   "with": "D036-02"
+  },
+  {
+   "id": "C039-03",
+   "kind": "continuity",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 39,
+   "wn": null,
+   "Old": "(\"the way he'd watched for nine years\")",
+   "New": "(\"the way he'd watched for eight years\")",
+   "why": "analyst years changed to eight",
+   "with": "D039-04"
+  },
+  {
+   "id": "C041-03",
+   "kind": "continuity",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 41,
+   "wn": null,
+   "Old": "Nine years of other people",
+   "New": "Eight years of other people",
+   "why": "analyst years changed to eight",
+   "with": "D041-02"
+  },
+  {
+   "id": "C042-06",
+   "kind": "continuity",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 42,
+   "wn": null,
+   "Old": "\" for 9 years.",
+   "New": "\" for 8 years.",
+   "why": "analyst years changed to eight",
+   "with": "D042-02"
+  },
+  {
+   "id": "C042-07",
+   "kind": "continuity",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 42,
+   "wn": null,
+   "Old": "(crossed things out on paper for 9 years,",
+   "New": "(crossed things out on paper for 8 years,",
+   "why": "analyst years changed to eight",
+   "with": "D042-06"
+  },
+  {
    "id": "B01",
    "kind": "file",
    "arc": "bible",
@@ -2511,6 +2799,61 @@
    "Old": "\"Tomorrow. 1st game. He starts. Whole set.\"",
    "New": "\"Tomorrow. 1st game. Tanaka gets a rest. This one starts in his spot. Whole set.\"",
    "why": "D044-03: the handoff quoted the old line"
+  },
+  {
+   "id": "B26",
+   "kind": "file",
+   "arc": "bible",
+   "file": "story bible.md",
+   "ch": null,
+   "wn": null,
+   "Old": "ACL tear at 20, then 9 years as a V.League video analyst.",
+   "New": "ACL tear at 20, a year of rehab, then 8 years as a V.League video analyst (Dec 12).",
+   "why": "Satoshi's analyst years: eight (Ganesh, Dec 12)"
+  },
+  {
+   "id": "B27",
+   "kind": "file",
+   "arc": "bible",
+   "file": "story bible.md",
+   "ch": null,
+   "wn": null,
+   "Old": "Satoshi spent 9 years watching other people play",
+   "New": "Satoshi spent 8 years watching other people play",
+   "why": "Satoshi's analyst years: eight"
+  },
+  {
+   "id": "B28",
+   "kind": "file",
+   "arc": "bible",
+   "file": "story bible.md",
+   "ch": null,
+   "wn": null,
+   "Old": "from the inside for 9 years.",
+   "New": "from the inside for 8 years.",
+   "why": "Satoshi's analyst years: eight"
+  },
+  {
+   "id": "B29",
+   "kind": "file",
+   "arc": "bible",
+   "file": "story bible.md",
+   "ch": null,
+   "wn": null,
+   "Old": "Satoshi lost his playing life at 20 and watched for 9 years.",
+   "New": "Satoshi lost his playing life at 20 and watched for 8 years.",
+   "why": "Satoshi's analyst years: eight"
+  },
+  {
+   "id": "T06",
+   "kind": "file",
+   "arc": 1,
+   "file": "handofff.md",
+   "ch": null,
+   "wn": null,
+   "Old": "the man who watched from behind a monitor for 9 years",
+   "New": "the man who watched from behind a monitor for 8 years",
+   "why": "Satoshi's analyst years: eight"
   }
  ]
 }

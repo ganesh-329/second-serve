@@ -7,7 +7,7 @@
 BOOK  a checkout of claude/ecstatic-sagan-930qnw (has arc1.md)
 WN    a checkout of duet/webnovel (has webnovel/)
 PART  arc1, arc2, arc3, bible or all. arc1/arc2/arc3 = that arc's chapter fixes and Continuity quotes
-      (arc3 also renames Webnovel 083 and fixes the ch 44 title in handofff.md and CHAPTER_MAP.md);
+      (arc3 also renames Webnovel 083 and 095 and fixes the ch 44 title in handofff.md and CHAPTER_MAP.md);
       bible = the eye and decision lines in "story bible.md".
 --skip  comma-separated fix IDs to leave out (for example D013-05,D004-03). A Continuity fix tied to a
         skipped ID (its "with" field) is skipped with it.

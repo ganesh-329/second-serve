@@ -4,13 +4,13 @@
 
 ## The design in ten lines
 
-1. The eye is real anticipation (body cues, nine years of tape, the map) with one light edge from the rebirth: sometimes it all arrives at once, the gym goes quiet and he reads one player a blink early. The ch 6 guess stays the only explanation.
+1. The eye is real anticipation (body cues, eight years of tape, the map) with one light edge from the rebirth: sometimes it all arrives at once, the gym goes quiet and he reads one player a blink early. The ch 6 guess stays the only explanation.
 2. It reads a body, never a landing spot. Where the ball goes comes from the map or his tape memory.
 3. Ganesh's rule (Dec 12): the eye is a partial awakening, an edge and never a burden. The price is stamina. It is high in Arcs 1 and 2 (the ch 29 nosebleed is the top), falls through Arc 3 because training earns it (the ch 43 doctor), and late in a long day it comes slower and tires his eyes.
 4. When he asks, it comes (from Arc 3; in Arc 1 it isn't his yet). The drama is when he spends it. [FUTURE] It comes more often in the qualifiers and fully awakens at nationals, under his control, still limited by stamina.
 5. Its limits are real: one body, a blink early, fooled by a real decoy (ch 49), blind to blockers, gone when he is run down (ch 29 at 22-21). He still has his other tools, and the arms, the map or a teammate finish the big points.
 6. It grows through drills, film and losses, with no counts, levels or names on the page. "Observation Haki" is a kid's reference from One Piece, only in ch 5 and in Mio's mouth in ch 52, and Sho says it isn't really that.
-7. Satoshi gets one fact sheet (198 cm; the knee two months after Sendai; never played again; nine years as a V.League analyst), and his analyst years show up as small habits in Sho's head, never as a lecture. In ch 31 he is the man in the booth for once on the bench.
+7. Satoshi gets one fact sheet (198 cm; the knee two months after Sendai; never played again; eight years as a V.League analyst; Dec 12), and his analyst years show up as small habits in Sho's head, never as a lecture. In ch 31 he is the man in the booth for once on the bench.
 8. Sho is the main character and stays central (Ganesh, Dec 12); what goes back to the cast is only what Sho took from them: one special read of Sho per person per arc, overheard talks put on the page in their owners' voices, every benching given the sitter's own reason, and no near-truths: nobody ever suspects the other life.
 9. Canon moments stay with their owners, and Sho's part is what he is good at.
 10. Sho's depth comes from one-line moments: he chooses his food, knows the knee list and won't do it alone, drills his arm in the yard, keeps wanting to be the ace, and admits the bench bothers him too.
@@ -21,7 +21,7 @@
 2. **Sho's player identity** (D014-03, D044-04, and D9). Approved by Ganesh on Dec 12: the receiving ace who is already there at first-year nationals, training hard for power and the full serve toolkit, the perfect ace by the end of his third year, and he never sets.
 3. **No power bar** (E047-01, E048-01, E043-02, E043-03, and the name in E019-04, E024-02, E035-01). Counts, a level-up score and a power name are the shonen shape Ganesh ruled out.
 4. **Overheard talks go on the page** (D012-01, D012-02, D013-03, D013-04, D015-01 to D015-03). Three canon scenes reach the reader through Sho's ears; now they belong to Hinata, Kageyama, Suga and Asahi.
-5. **The ch 31 booth** (D031-01, with D024-01, D025-02, D026-01). The job that arrived from nowhere becomes the one he did for nine years, and the scene turns on it.
+5. **The ch 31 booth** (D031-01, with D024-01, D025-02, D026-01). The job that arrived from nowhere becomes the one he did for eight years, and the scene turns on it.
 
 ## Ganesh's answers, Dec 12
 
@@ -56,11 +56,11 @@ design.md ends with a dated log of every decision Ganesh made on Dec 12 after th
 
 ## Applying it
 
-`apply/` holds the whole edit list as exact Old and New text (`fixes.json`, 223 fixes, nothing from the future) and the script that applies it to both branches and checks the result (`apply_fixes.py`). `apply/PROMPT.md` is the prompt for Claude Code, and `apply/DANGERS.md` lists what was checked to make that run safe.
+`apply/` holds the whole edit list as exact Old and New text (`fixes.json`, 253 fixes, nothing from the future) and the script that applies it to both branches and checks the result (`apply_fixes.py`). `apply/PROMPT.md` is the prompt for Claude Code, and `apply/DANGERS.md` lists what was checked to make that run safe.
 
 ## Totals
 
-142 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04). Ganesh's answers on Dec 12 added 15 more: D002-02, D004-03, D021-02, D023-02, D023-03, D023-04, D029-07, D029-08, D035-02, D042-05, D044-05, D045-03, D046-02, D051-03 and E052-05. Five more carry the rest of his answers into the text: D001-03 (Satoshi's path to the analyst's room), D013-05 and D035-03 (the near-truths), D044-06 (the ch 44 title) and D045-04 (the second half of the ch 45 thread). D044-05, D045-03 and D045-04 now hold their scenes in full. After the independent review (Dec 12, 10:01) D044-05 moved to the future and 8 fixes were added for flags no fix touched (D022-02, D029-09, E032-03, D043-07, D045-05, D045-06, D045-07, E047-02), so 149 are open.
+142 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04). Ganesh's answers on Dec 12 added 15 more: D002-02, D004-03, D021-02, D023-02, D023-03, D023-04, D029-07, D029-08, D035-02, D042-05, D044-05, D045-03, D046-02, D051-03 and E052-05. Five more carry the rest of his answers into the text: D001-03 (Satoshi's path to the analyst's room), D013-05 and D035-03 (the near-truths), D044-06 (the ch 44 title) and D045-04 (the second half of the ch 45 thread). D044-05, D045-03 and D045-04 now hold their scenes in full. After the independent review (Dec 12, 10:01) D044-05 moved to the future and 8 fixes were added for flags no fix touched (D022-02, D029-09, E032-03, D043-07, D045-05, D045-06, D045-07, E047-02), so 149 are open. Ganesh's last calls (10:23 and 10:24) added 18 for Satoshi's eight analyst years (167 open).
 
 | | High | Medium | Low | All |
 |---|---|---|---|---|

@@ -33,14 +33,14 @@ E is the eye pass, D is the depth pass, then the three-digit chapter, then a run
 
 ## Old and New
 
-Old is copied from the arc file and appears exactly once in its chapter (checked against all 149 open findings, except D044-06, whose Old is the chapter heading in arc3.md). The arc files use Windows (CRLF) line endings, so compare against the text with line endings converted. Old and New that run over more than one paragraph are in text blocks. For an addition, Old is the line it goes after, and New is that line plus the addition. D045-03 and D045-04 hold their new scenes in full (D044-05 moved after Arc 3); the drafts/ files keep the same text with notes.
+Old is copied from the arc file and appears exactly once in its chapter (checked against all 167 open findings, except D044-06, whose Old is the chapter heading in arc3.md). The arc files use Windows (CRLF) line endings, so compare against the text with line endings converted. Old and New that run over more than one paragraph are in text blocks. For an addition, Old is the line it goes after, and New is that line plus the addition. D045-03 and D045-04 hold their new scenes in full (D044-05 moved after Arc 3); the drafts/ files keep the same text with notes.
 
 The WN field names the Webnovel file on duet/webnovel that holds the same Old text (found by search, all 142 matched; D044-06 also renames the Webnovel file, see its note). Copy each applied fix into that file as CLAUDE.md's "Book and Webnovel stay in step" rule says.
 
 ## Apply order
 
 1. Ganesh has answered every question (design.md Part 4 and the Decisions log). Before the run he reads the drafts (`drafts/`, D029-08, D042-05, D051-03, D013-05's wording). There is no optional fix.
-2. Claude Code runs `apply/PROMPT.md`. The script `apply/apply_fixes.py` makes every edit in `apply/fixes.json` (223: 149 chapter fixes, 47 Continuity quotes, 22 bible lines, 3 handoff lines, the ch 44 title in two planning files) in the book and the matching Webnovel files, then everything is checked. Nothing is committed.
+2. Claude Code runs `apply/PROMPT.md`. The script `apply/apply_fixes.py` makes every edit in `apply/fixes.json` (253: 167 chapter fixes, 54 Continuity quotes, 26 bible lines, 4 handoff lines, the ch 44 title in two planning files) in the book and the matching Webnovel files, then everything is checked. Nothing is committed.
 3. Ganesh reviews both working trees and commits himself.
 4. TRACKER.md then gets "applied" (or "skipped") per finding.
 5. The planning files listed at the end of design.md Part 4 (Arc 4 plans) wait for a later pass.
