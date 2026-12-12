@@ -95,7 +95,7 @@ All readers also keep a "Keep" list: lines that nail the character. They protect
 
 ### Recurring patterns (every reader)
 
-All readers, and the auditor most of all, watch for anything that keeps coming back and would strike a reader as cringe, awkward or fishy: a sentence shape, a way of ending a scene, a joke formula, a reaction everyone has, a phrase or gesture in the narration, a way characters praise or explain things, a beat that every match repeats. One use is rarely the problem; the same move every few pages is. Note each one with every chapter it appears in and quote two or three examples. These go into patterns.md with the character patterns.
+All readers, and the auditor most of all, watch for anything that keeps coming back and would strike a reader as cringe, awkward or fishy: a sentence shape, a way of ending a scene, a joke formula, a reaction everyone has, a phrase or gesture in the narration, a way characters praise or explain things, a beat that every match repeats, or overlong sentences that chain clause after clause with "and", "because" and commas until the reader loses track. Flag every such long sentence, not only the repeated kinds, and draft it as two or more shorter sentences. One use is rarely the problem; the same move every few pages is. Note each one with every chapter it appears in and quote two or three examples. These go into patterns.md with the character patterns.
 
 ## Part B: the rules, bible and plans (reader 7)
 
