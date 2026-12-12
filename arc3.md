@@ -5311,7 +5311,7 @@ The coaches had built the grills out of oil drums cut in half, four of them in a
 
 There was no wind, and the smoke went straight up past the gym roof into a sky that was still light at the top and going dark at the edges, and the smell of pork fat and soy and onions hung over the whole school. Five schools stood around the drums in their camp T-shirts with paper plates, pushing.
 
-Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about when to turn things. Ukai was at the second, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece as if he were receiving a diploma.
+Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about when to turn things. Ukai was at the second, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece.
 
 Sho got a plate and went to the third drum, where the line was shortest, and found out why. Bokuto was cooking.
 
@@ -5361,7 +5361,7 @@ The way he said it, flat, with all the bounce gone out of him, made Bokuto stop 
 
 Sho knew the name. He'd seen it in June, in a square of newspaper Dad had folded small and left beside his bowl: a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn all the way back. Shiratorizawa had beaten Seijoh in the final. Oikawa's team. Oikawa, who'd beaten Karasuno in three sets and smiled about it at the sink. And somebody had beaten Oikawa.
 
-The other two names, a boy in Kyushu and a boy in Tokyo, meant nothing to him yet. Lists like that got written again every year. He wanted to stand across a net from all three of them, find out how high they reached, and then reach higher.
+The other two names, a boy in Kyushu and a boy in Tokyo, meant nothing to him yet. Lists like that got written again every year. He wanted to play all three of them, one day, and find out.
 
 He looked down at the purple edge of the patch on his right forearm and closed his hand.
 
@@ -5401,7 +5401,7 @@ Sho stopped with his hand on the cooler lid.
 
 Sho laughed out loud.
 
-Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play," and Sho said, "Everybody says that," and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
+Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play." He was the only one who called Hinata by his first name. Sho said, and Sho said, "Everybody says that," and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
 
 ---
 
@@ -5515,7 +5515,7 @@ She touched the edge of it with one finger, very lightly. Then she let go of his
 
 "Okay," said Mio, and let go, and he held up the bag, and she looked at it and then at him.
 
-"Four," said Sho.
+"Four," said Sho. "You said telling you today counted a bit."
 
 From the kitchen, Mom said, "Dinner before the bath," without coming out, and then she did come out, wiping her hands on a cloth, and looked him over from head to foot, the way she always did. Her eyes stopped on his arm, and then on his face.
 
@@ -5537,7 +5537,7 @@ Mio put the four puddings in a row on the kitchen table and counted them with he
 
 So he told her.
 
-He told her about Shinzen first, and Tanaka-senpai finishing it, and Nekoma, and the dump he'd crossed out, and Ubugawa. Then the final. He told her about the bad ball in set two, and Hinata running past it and leaving it for him. He told her about set three: Bokuto blocking him and shouting about it, the ball he'd wiped off Bokuto's little finger into the chairs, Daichi-san's hand on his back, Tsukishima at 23-23. He told her about the last ball in order, the way he'd tell it to Coach: where everybody was, why it had to be Bokuto, why it had to be the line, where he'd stood. He told her the ball had come right to where he'd been standing, and his arms had been where they had to be, and it had gone into the bench.
+He told her the games in order, and then the final. He told her about the bad ball in set two, and Hinata running past it and leaving it for him. He told her about set three: Bokuto blocking him and shouting about it, the ball he'd wiped off Bokuto's little finger into the chairs, Daichi-san's hand on his back, Tsukishima at 23-23. He told her about the last ball in order, the way he'd tell it to Coach: where everybody was, why it had to be Bokuto, why it had to be the line, where he'd stood. He told her the ball had come right to where he'd been standing, and his arms had been where they had to be, and it had gone into the bench.
 
 Mio listened with the spoon in her mouth. When he got to the bench, she took it out.
 
@@ -5690,8 +5690,8 @@ Downstairs the television was on, low, and Mom was saying something to Dad. Outs
 **Continuity (ch 52)**
 
 - Sho POV. **End of Arc 3.** The last night of the Shinzen camp (barbecue), then home the next day. Status card removed Nov 22 (grounded tone). Growth is on the page across the arc (serve, block, the eye settling, the map); height 182 to 183 (Dad's pencil).
-- **Barbecue (canon: the coaches host a barbecue at the end of the camp; managers; Nekoma has no manager; Daichi makes Tsukishima eat [memory]).** Fic: 5 schools; 4 oil-drum grills; Nekomata and Fukurodani's coach arguing over turning; Ukai turning things whenever; Takeda receiving each piece "as if he were receiving a diploma"; Yamamoto in tears about managers; Lev on his 3rd plate. **Bokuto at the 3rd drum: 5 pieces on Sho's plate, "For your arms." "You need about a thousand more of those."** Akaashi rescuing burnt meat.
-- **The aces talk (canon: Bokuto on rivals around the country; top 3 Ushijima, Kiryu, Sakusa, Bokuto "top 5" [memory; speaker unconfirmed, fic: Kuroo pokes, Bokuto answers]):** "TOP 3 IS JUST 3 GUYS! 5 is MORE guys!" **Hinata: "He's who we have to beat to get to Tokyo."** Sho: the June newspaper photo of Ushijima (left arm drawn back; arc 2); "somebody had beaten Oikawa"; Sho's want (an ace's): stand across a net from all 3, reach higher; lists like that "got written again every year." **Asahi (ice pack, cabbage): "You want to be on that." "Yes." "Me too."** (ace to ace; ears pink).
+- **Barbecue (canon: the coaches host a barbecue at the end of the camp; managers; Nekoma has no manager; Daichi makes Tsukishima eat [memory]).** Fic: 5 schools; 4 oil-drum grills; Nekomata and Fukurodani's coach arguing over turning; Ukai turning things whenever; Takeda holding out a plate for each piece; Yamamoto in tears about managers; Lev on his 3rd plate. **Bokuto at the 3rd drum: 5 pieces on Sho's plate, "For your arms." "You need about a thousand more of those."** Akaashi rescuing burnt meat.
+- **The aces talk (canon: Bokuto on rivals around the country; top 3 Ushijima, Kiryu, Sakusa, Bokuto "top 5" [memory; speaker unconfirmed, fic: Kuroo pokes, Bokuto answers]):** "TOP 3 IS JUST 3 GUYS! 5 is MORE guys!" **Hinata: "He's who we have to beat to get to Tokyo."** Sho: the June newspaper photo of Ushijima (left arm drawn back; arc 2); "somebody had beaten Oikawa"; Sho's want (an ace's): "play all three of them, one day, and find out"; lists like that "got written again every year." **Asahi (ice pack, cabbage): "You want to be on that." "Yes." "Me too."** (ace to ace; ears pink).
 - **Kenma at the cooler: "Next time I'll watch your ears." "How did you know?" "You turned your head... The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved... You still do it."** (fic: Sho tilts his head toward a sound.) "Shoyo's more fun to play." "Everybody says that."
 - **The Little Giant (user approved, used once):** on the step, yakisoba. "Tonight. You said." "I know." **"Matsumoto. Number 5." "Matsumoto who?" "Nobody's heard of him." "Was he good?" "He was good at nineteen... He wanted the bad ball... put his hand up and shout for it." "Like you did." "Where does he play now?" "He doesn't." "Why?" "His knee." "Where did you see him?" "In a gym in Sendai. A long time ago." "I'll remember him."** Sho had never said the name aloud in this life. **His left hand on his left knee (Mio's #3); he left it there.** Never explained.
 - **Home (next day):** bus 9 a.m., Karasuno a little after 3. **Sakanoshita: 4 custard puddings; "I owe them to my sister... I told her everything. Except once." Ukai: "Monday. 7 in the morning. The room under the old gym. Bring shoes you don't care about."** Meat bun still 120 ("I've lost a lot of weight. For the team." "It's 120, Kiyose."); bought 1.
