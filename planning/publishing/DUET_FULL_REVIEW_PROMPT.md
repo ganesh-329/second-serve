@@ -95,7 +95,9 @@ All readers also keep a "Keep" list: lines that nail the character. They protect
 
 ### Recurring patterns (every reader)
 
-All readers, and the auditor most of all, watch for anything that keeps coming back and would strike a reader as cringe, awkward or fishy: a sentence shape, a way of ending a scene, a joke formula, a reaction everyone has, a phrase or gesture in the narration, a way characters praise or explain things, a beat that every match repeats, or overlong sentences that chain clause after clause with "and", "because" and commas until the reader loses track. Flag every such long sentence, not only the repeated kinds, and draft it as two or more shorter sentences. One use is rarely the problem; the same move every few pages is. Note each one with every chapter it appears in and quote two or three examples. These go into patterns.md with the character patterns.
+All readers, and the auditor most of all, watch for anything that keeps coming back and would strike a reader as cringe, awkward or fishy: a sentence shape, a way of ending a scene, a joke formula, a reaction everyone has, a phrase or gesture in the narration, a way characters praise or explain things, a beat that every match repeats, or sentences a reader loses track of. One use is rarely the problem; the same move every few pages is. Note each one with every chapter it appears in and quote two or three examples. These go into patterns.md with the character patterns.
+
+Sentence length: the test is whether a reader follows the sentence easily on the first read, never its length. A long sentence that flows, carries one line of thought and reads well aloud stays long. A sentence that piles up clauses with "and", "because" and commas until the reader loses track gets split, at its natural joins, into sentences that still flow. Flag every hard-to-follow sentence wherever it is, not only the repeated kinds. Never chop prose into a run of short, choppy sentences; that's as hard to read as the tangle. Everything serves one goal: the reader reads smoothly, without stopping to work out what a line means.
 
 ## Part B: the rules, bible and plans (reader 7)
 
