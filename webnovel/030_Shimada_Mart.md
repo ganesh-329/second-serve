@@ -206,6 +206,6 @@ On the next page:
 
 He set the alarm for 4:15. He lay in the dark and listened to the house, his father's TV low through the floor, Mio's door, the water heater ticking.
 
-He thought about the gym in Osaka, and the setter, and the ball he hadn't called for. This time his hand didn't go to his knee.
+He thought about the gym in Sendai, and the setter, and the ball he hadn't called for. This time his hand didn't go to his knee.
 
 He fell asleep thinking about Asahi calling for the ball.

@@ -208,7 +208,7 @@ The door shut behind him.
 
 Sho stood by the door with the net cable in his hands.
 
-There had been a match at twenty, in Osaka, on a Saturday in a gym that smelled of floor wax, two months before the knee went. At 22-22, before the serve, the setter had looked across at him, the way he did when he was deciding who got the high ball, the way he'd shouted Satoshi's name, *Matsumoto!*, a hundred times that season. And Satoshi had been looking at the floor, with his hand down at his side.
+There had been a match at twenty, at a tournament in Sendai, on a Saturday in a gym that smelled of floor wax, two months before the knee went. At 22-22, before the serve, the setter had looked across at him, the way he did when he was deciding who got the high ball, the way he'd shouted Satoshi's name, *Matsumoto!*, a hundred times that season. And Satoshi had been looking at the floor, with his hand down at his side.
 
 The setter had given it to somebody else. After that, the setter had stopped looking his way.
 

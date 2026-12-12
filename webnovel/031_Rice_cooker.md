@@ -110,7 +110,7 @@ Ukai pulled him out of the receive line one rep early on the second day.
 
 "Water."
 
-Ukai was looking at the far wall. Sho glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had taken it for nerves, back at Seijoh. Sho knew better now. It was the old habit from Osaka, the foot going soft to protect a knee this body had never hurt. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Sho a minute without saying so in front of everyone.
+Ukai was looking at the far wall. Sho glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had taken it for nerves, back at Seijoh. Sho knew better now. It was the old habit from the other life, the foot going soft to protect a knee this body had never hurt. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Sho a minute without saying so in front of everyone.
 
 He went and got water.
 

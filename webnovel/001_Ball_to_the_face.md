@@ -70,7 +70,7 @@ It hit him in the face.
 
 White.
 
-Then a gym. Bigger, with a curved roof and windows high up full of gray Osaka sky, and the floor wax smell so strong it was almost a taste. A setter's voice, a man's voice, shouting "Matsumoto!" and the ball going up over the net, high and soft, hanging at the top of its climb right where he wanted it, the way it hung when the setter had looked at you and decided you were the one. His own arm going back. His own hand.
+Then a gym. Bigger, with a curved roof and windows high up full of gray Sendai sky, and the floor wax smell so strong it was almost a taste. A setter's voice, a man's voice, shouting "Matsumoto!" and the ball going up over the net, high and soft, hanging at the top of its climb right where he wanted it, the way it hung when the setter had looked at you and decided you were the one. His own arm going back. His own hand.
 
 A sound came from his left knee, like somebody snapping a pencil. It was so loud that even the people on the bench heard it.
 

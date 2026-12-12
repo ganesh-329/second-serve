@@ -86,13 +86,13 @@ Oikawa's eyes went to the back pocket where the notebook was. Then to Sho's face
 
 Sho knew what was under there. A white brace, with a hole for the kneecap and straps above and below, worn soft at the edges. Yesterday, from the rail, he'd watched Oikawa pull it on before warm-ups and tighten the top strap twice, as if once had never been enough. Half the players in the building wore one. He hadn't written it down, because he'd thought it was the same as everybody else's.
 
-He looked at the knee now, close, with his bad eyes, and his own left knee went cold. Satoshi's knee. The one that had clicked every time he landed, for three months in Osaka, until it stopped clicking and gave.
+He looked at the knee now, close, with his bad eyes, and his own left knee went cold. Satoshi's knee. The one that had clicked every time he landed, for three months, until it stopped clicking and gave.
 
 "Second year," said Oikawa. "Two practices a day, and a third one at night that nobody knew about. I was very sure I'd be fine after." He smiled down at the knee, the ordinary smile, like it was a story he'd told a lot of times and didn't much like. "The girls upstairs think it's a fashion choice." He took his hand away.
 
 The water in the pipe behind the sink ticked.
 
-*Tape it tighter,* thought Sho. *Tell nobody. It's only pain.* He'd thought that in Osaka, at twenty. He'd thought something very like it at 18-20 today, with his eyes burning: *This is one set.*
+*Tape it tighter,* thought Sho. *Tell nobody. It's only pain.* He'd thought that at twenty. He'd thought something very like it at 18-20 today, with his eyes burning: *This is one set.*
 
 "Did you tell anybody?" said Sho. "In your second year."
 

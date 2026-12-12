@@ -48,7 +48,7 @@ He didn't turn around to look at where the ball had gone. His left hand went dow
 
 His hand stayed there a beat too long, pressing on a joint that had never hurt once in this body.
 
-A gym in Osaka. Floor wax. A setter calling his name and him not raising his hand.
+A gym in Sendai. Floor wax. A setter calling his name and him not raising his hand.
 
 He took his hand off his knee.
 

@@ -4,7 +4,7 @@ Sugawara looked at him properly.
 
 "Do you have any experience?"
 
-Sho thought about how to answer that. Yes. Twelve years. A university gym in Osaka and a knee and nine years of tape. And no, none. This body had touched a volleyball in PE, badly, and once more just now, with its face.
+Sho thought about how to answer that. Yes. Twelve years. A university team in Osaka, a knee that gave, and nine years of tape. And no, none. This body had touched a volleyball in PE, badly, and once more just now, with its face.
 
 "Some," he said.
 

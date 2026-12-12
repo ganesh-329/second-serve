@@ -104,7 +104,7 @@ Tanaka shook his hand out and stared at it. Then he looked at Sho through the ne
 
 "I DID NOT TEACH YOU THAT."
 
-Satoshi had learned it at nineteen from a grumpy setter in Osaka, who'd said *if you can't get around the wall, hit the wall.* Sho bowed to Tanaka.
+Satoshi had learned it at nineteen from a grumpy setter on his university team, who'd said *if you can't get around the wall, hit the wall.* Sho bowed to Tanaka.
 
 Yamaguchi served again and lost the rally to a Tanaka spike off his forearm. 12-12. Hinata served into the net. 13-12.
 

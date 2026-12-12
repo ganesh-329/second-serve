@@ -174,7 +174,7 @@ He opened his mouth and closed it again.
 
 "Your eyes are fine," said Mio. "The doctor said 120. It didn't hurt. So it's your hand. Your hand's scared it'll burn again, so it goes up in case."
 
-He sat on the bench, with the moon going white over the hill, and thought about a gym in Osaka, and floor wax, and a setter calling his name.
+He sat on the bench, with the moon going white over the hill, and thought about a gym in Sendai, and floor wax, and a setter calling his name.
 
 "Maybe," he said.
 

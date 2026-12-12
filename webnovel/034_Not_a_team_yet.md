@@ -324,4 +324,4 @@ Then, at the very bottom, he wrote one more word, and underlined it once.
 
 He turned off the lamp.
 
-Through the wall, very faintly, he could hear the clock in Mio's room ticking, and under it, in his head, a ball bouncing on a gym floor in Osaka.
+Through the wall, very faintly, he could hear the clock in Mio's room ticking, and under it, in his head, a ball bouncing on a gym floor in Sendai.
