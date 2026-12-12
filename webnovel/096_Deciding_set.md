@@ -4,7 +4,7 @@ The whistle went for the third set, and Bokuto came to the net and pointed at hi
 
 "13!" he said. "I'M BLOCKING YOU!"
 
-Bokuto said it to the whole gym, and Konoha, beside him, put his face in his hand.
+Half the gym turned to look. Konoha, beside him, put his face in his hand.
 
 "Please go easy on me, Bokuto-san," said Sho.
 
