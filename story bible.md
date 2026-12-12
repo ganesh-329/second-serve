@@ -793,7 +793,7 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 ### Nishinoya Yu, Tsukishima Kei, Yamaguchi Tadashi, Ennoshita Chikara (canon, short)
 
 - **Noya:** wants to be the guardian behind everyone. Loud certainty is how he keeps people steady.
-- **Tsukishima:** won't care too much because his brother cared and got hurt. Plays smart, gives the minimum on purpose, and finds open effort annoying. Notices Sho noticing. At the Tokyo camp he starts to care, through Yamaguchi, Bokuto and Kuroo (the moonrise night, ch 44, is his); Sho is never the reason.
+- **Tsukishima:** won't care too much because his brother cared and got hurt. Plays smart, gives the minimum on purpose, and finds open effort annoying. Notices Sho noticing. At the Tokyo camp he starts to care, through Yamaguchi, Bokuto and Kuroo (the moonrise night is his, told in his later POV chapter); Sho is never the reason.
 - **Yamaguchi:** wants to matter on court before Tsukki notices he's trying. His float is a secret. Canon makes him captain in his 3rd year; in the fic Sho is captain (Ganesh, Dec 10), so Yamaguchi's growth needs a path of its own (planning/future).
 - **Ennoshita:** ran from practice once and came back, and still feels it. Watches everything. Says little to the third years, and he's the one who makes Tanaka and Noya settle down.
 
