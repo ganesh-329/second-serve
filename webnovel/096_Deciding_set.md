@@ -104,7 +104,7 @@ The huddle was hot. Kiyoko handed around the bottles. Ukai crouched in the middl
 
 "I wasn't planning to change it," said Tsukishima.
 
-"Good. Kageyama, the new one, use it when you want. If you want. I'm not going to tell you no." Ukai stood up. "That's it. Drink."
+"Good. Kageyama, the new one. Keep going with it." Ukai stood up. "That's it. Drink."
 
 They drank. Sho stood at the edge of the knot, between Tanaka and Daichi, with his bottle, and felt Daichi's hand land flat on his back, between the shoulder blades, and stay there.
 

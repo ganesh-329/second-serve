@@ -42,15 +42,15 @@ It was Hinata's ball, and nobody's fault, and they went up the hill.
 
 ---
 
-In the second game, against Shinzen, at 8-12, after Hinata's fourth eyes-open swing of the game had gone into the net and Kageyama had looked at the ceiling, Ukai called a timeout and banned the new quick.
+In the second game, against Shinzen, at 8-12, after Hinata's fourth eyes-open swing of the game had gone into the net and Kageyama had looked at the ceiling, Ukai called a timeout.
 
 He did it standing in the middle of the huddle, and he did it properly.
 
-"Listen. The new quick. The one where he's got his eyes open and you're trying to stop it at the top." He looked at Kageyama, then at Hinata. "It's not ready. You both know it's not ready. In practice, every night, as much as you like. In a game, no. Not until it works in practice seven times out of ten."
+"Listen. The new quick. The one where he's got his eyes open and you're trying to stop it at the top." He looked at Kageyama, then at Hinata. "It's not ready. You both know it's not ready."
 
-Hinata opened his mouth.
+Hinata opened his mouth, ready to argue.
 
-"You'll get it back," said Ukai, before he could. "When you've earned it. Until then, in games, normal quicks. First tempo. Hinata, you jump when the ball's in Kageyama's hands, the way you used to. Kageyama, you set it where he is. That still works. It worked in May." He pointed at the court. "You lose a game here, you run a hill. You lose a game at the Spring High, you go home. I'd rather you ran the hill."
+"So keep using it," said Ukai, before he could. "In this game, in every game this week. It'll go in the net. We'll lose." He pointed at the court. "You lose a game here, you run a hill. You lose a game at the Spring High, you go home. I'd rather you ran the hill. And every night, in practice, you count it. Out of ten. Kageyama, you tell me the number."
 
 Hinata shut his mouth.
 

@@ -26,7 +26,7 @@ Hinata stopped chewing.
 
 Ukai looked at them both, the two of them who'd spent every evening of the camp in a corner of the main gym shouting at each other over a ball that wouldn't stop.
 
-"Then you can use it," said Ukai.
+"Up from two on the first night," said Ukai. "Then today, when it misses, nobody looks at the bench."
 
 Hinata made a noise like a kettle.
 

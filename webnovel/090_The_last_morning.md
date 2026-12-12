@@ -32,7 +32,7 @@ Shinzen was plain.
 
 That was the word Sho had for them, after a week. Nekoma read you. Fukurodani overpowered you. Ubugawa served you off the court. Shinzen did the ordinary things, receive and set and hit and block and cover, very well, every time, in the same order, without fuss, and waited for you to make a mistake. Against a team that was trying a lot of new things at once, which Karasuno was, that was usually enough.
 
-They'd beaten Karasuno twice already that week. On the sixth day Ukai had banned the new quick in the middle of one of those games, and Shinzen had seen the old one often enough by now that their middle had started guessing it.
+They'd beaten Karasuno twice already that week, mostly while Hinata and Kageyama hit the new quick into the net.
 
 Sho had watched their setter on Nekomata's tape and from the bench all week. He was a third year with tidy hands and a calm face, who set the ball the same way every time and liked to set his ace on the left when he was in trouble. The ace was tall and hit flat and hard. The right-side hitter was smaller and smarter. The libero was quick and cheated toward the ace, a step, every time the ace was in the front row.
 
@@ -70,7 +70,7 @@ Sho served at 6-7 and sent his float at Shinzen's right-side hitter, the smaller
 
 Tsukishima pushed his glasses up, and on the bench Yamaguchi's whole face went bright.
 
-A few rallies later Kageyama set Hinata, the normal quick, the one Coach still allowed, and Hinata hit it, eyes shut, the old way, and it went in. Hinata landed scowling at his own hand, and then grinning at it.
+A few rallies later Kageyama tried the new quick, and it hit the tape and fell back on their side. On the next rally he set the old one, and Hinata hit it eyes shut and it went in. Hinata landed scowling at his own hand, and then grinning at it.
 
 9-9.
 

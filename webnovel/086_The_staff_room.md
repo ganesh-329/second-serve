@@ -120,7 +120,7 @@ Sho turned around.
 
 Karasuno played four games that afternoon and lost all four, two of them by only two points, and on the hill afterward Tanaka yelled the whole way up for the first time since the first day.
 
-Hinata and Kageyama ran the old quick in games, the way Coach had said, and it went in, a lot. Every time it did, Hinata looked pleased and unhappy at once. In the evening, before dinner, the two of them went off to a corner of the main gym to run the new one, eyes open, and it went into the net, and they shouted at each other, and ran it again.
+Hinata and Kageyama ran the new quick in games, the way Coach had said, and it went into the net, a lot. In the evening, before dinner, the two of them went off to a corner of the main gym to run it again, eyes open, and counted out loud, and shouted at each other, and ran it again.
 
 Sho played the wing for a whole set against Nekoma.
 
