@@ -4,7 +4,7 @@ It came up off his side, flat, the way the rule said, and stopped about halfway 
 
 Ukai was on his feet before he'd decided to be.
 
-He'd made that rule in June, under the awning at the dinner after Seijoh. He'd left a boy on court whose eyes had stopped working together. It had been his call, and he'd got it wrong. Years before that, when Ukai played for his grandfather, a teammate of his had played the last two sets of a match on a broken ankle. Nobody had said a word. Under the old man, you didn't. Ukai's rule was different, and it was his own.
+He'd made that rule in June, after Seijoh, because he'd already left this kid on court too long once.
 
 *Right hand, flat, to shoulder height. You come off. No argument, and I don't ask you anything in front of anybody.*
 
