@@ -126,9 +126,9 @@ Sho played the wing for a whole set against Nekoma.
 
 It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried for the high ball outside to Asahi that he'd missed yesterday.
+In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried to set Asahi high and outside.
 
-It went too tight again. Asahi had to reach for it, and Fukurodani's block was waiting for it.
+It went too tight. Asahi had to reach for it, and Fukurodani's block was waiting for it.
 
 Sho looked at his own hands. They were a passer's hands, flat and stiff. They'd pushed the ball roughly the right way, a little too low and too close to the net.
 

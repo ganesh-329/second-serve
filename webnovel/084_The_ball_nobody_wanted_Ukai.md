@@ -136,18 +136,6 @@ The next time he didn't need to. The kid stood at the net with his knees bent an
 
 On the bench Tanaka said, "Huh," under his breath.
 
-At 11-13 Kageyama dug a ball flat out on the floor, and it went up off his arms, and Karasuno had no setter. Ukai was on his feet. The ball was coming down between Daichi and Kiyose.
-
-"MINE!" said Kiyose.
-
-He got under it. His hands came up too late and too flat, and the ball came off them spinning, tight to the net, nowhere near where he'd meant it to go. Asahi had to reach for it, and instead of hitting he pushed it over the block with his fingertips. It dropped in. 12-13.
-
-Ukai sat down. Takeda-sensei was looking at him.
-
-"I didn't know he could set," said Takeda-sensei.
-
-"He can't," said Ukai, and grinned.
-
 ---
 
 At 15-18 came the ball nobody wanted.
