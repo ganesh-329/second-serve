@@ -11,8 +11,9 @@ edit made in the book lands in the Webnovel files too and can't be missed.
 
 Run from the repo root of the main branch. WN_DIR is the webnovel/ folder of a duet/webnovel checkout.
 webnovel_map.tsv (next to this script) lists each Webnovel file, its book chapter and the opening words
-of its first paragraph. If an edit changes the opening of a paragraph where a Webnovel chapter starts,
-build stops and names it: update that row's anchor, then build again.
+of its first and last paragraphs. The cuts between Webnovel chapters matter (each one ends on a hook), so
+build never moves a cut and stops whenever an edit touches the first or last paragraph of a Webnovel
+chapter: someone checks that cut and its hook, updates the row, then builds again.
 """
 import os, re, sys, glob
 
@@ -66,10 +67,10 @@ def cmd_map(wn_dir):
                 ch, pos = ch + 1, 0
                 if ch > max(book):
                     sys.exit(f"map: can't find the start of {os.path.basename(f)} in the book")
-        rows.append((os.path.basename(f), str(ch), title, first[:ANCHOR_LEN]))
+        rows.append((os.path.basename(f), str(ch), title, first[:ANCHOR_LEN], ps[-1][:ANCHOR_LEN]))
         pos = i + 1
     with open(MAP, "w", encoding="utf-8", newline="\n") as fh:
-        fh.write("file\tchapter\ttitle\tanchor\n")
+        fh.write("file\tchapter\ttitle\tanchor\tending\n")
         for r in rows:
             fh.write("\t".join(x.replace("\t", " ") for x in r) + "\n")
     print(f"wrote {len(rows)} rows to {MAP}")
@@ -78,8 +79,8 @@ def cmd_map(wn_dir):
 def load_map():
     rows = []
     for line in open(MAP, encoding="utf-8").read().splitlines()[1:]:
-        f, ch, title, anchor = line.split("\t")
-        rows.append((f, int(ch), title, anchor))
+        f, ch, title, anchor, ending = line.split("\t")
+        rows.append((f, int(ch), title, anchor, ending))
     return rows
 
 
@@ -95,7 +96,7 @@ def render():
             errors.append(f"chapter {ch} not found in the book")
             continue
         starts = []
-        for f, _, title, anchor in parts:
+        for f, _, title, anchor, _ in parts:
             hits = [i for i, p in enumerate(ps) if p.startswith(anchor)]
             if len(hits) != 1:
                 errors.append(f"{f}: anchor found {len(hits)} times in chapter {ch}: {anchor!r}")
@@ -107,13 +108,18 @@ def render():
         if starts[0] != 0 or starts != sorted(starts):
             errors.append(f"chapter {ch}: Webnovel starts are out of order or don't begin at the top")
             continue
-        for k, (f, _, title, _) in enumerate(parts):
+        for k, (f, _, title, _, ending) in enumerate(parts):
             end = starts[k + 1] if k + 1 < len(parts) else len(ps)
             chunk = ps[starts[k]:end]
             while chunk and chunk[0] == "---":
                 chunk = chunk[1:]
             while chunk and chunk[-1] == "---":
                 chunk = chunk[:-1]
+            if not chunk or not chunk[-1].startswith(ending):
+                errors.append(f"{f}: its last paragraph changed, so the cut and its hook need a look. "
+                              f"Expected it to start {ending!r}, found {(chunk[-1][:ANCHOR_LEN] if chunk else '')!r}. "
+                              f"Check where this Webnovel chapter ends, then update its 'ending' (and the next file's 'anchor' if the cut moves) in webnovel_map.tsv.")
+                continue
             out[f] = "# " + title + "\n\n" + "\n\n".join(chunk) + "\n"
     if errors:
         sys.exit("\n".join(errors))
