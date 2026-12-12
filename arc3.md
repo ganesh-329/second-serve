@@ -3815,7 +3815,7 @@ Tsukishima stood at the net beside Kuroo with his hands loose at his sides, as i
 
 "Don't call me that," said Tsukishima.
 
-Sho went and sat on the edge of the stage with his legs hanging over, beside the dusty red curtain with the dent in it. He'd left the notebook in the classroom, in his bag, under his towel. His fingertips ached from Akaashi's sets.
+Sho went and sat on the edge of the stage with his legs hanging over, beside the dusty red curtain with the dent in it. He'd left the notebook in the classroom, in his bag, under his towel. His shoulder ached from Akaashi's sets.
 
 ---
 
