@@ -64,6 +64,18 @@ HOW TO WORK
 - Nobody can know what hasn't happened yet: check every line against the in-story clock. Callbacks must be on the page. Recompute every score and server.
 ```
 
+## Fix with a story beat, not a patch (Ganesh, Dec 12)
+
+Ganesh loves fixes that solve a problem with a fresh, specific beat instead of a bland patch, and he wants this done on our own, without being asked, in every draft, every revision and every Arc 4 chapter:
+1. Turn a cut into a gain. When a skill or a beat goes, replace it with something that gives the story more, such as a flaw that lasts or a lesson (ch 46: Sho no longer learns to set; Akaashi sets for him and finds he decides too early: "Your line will be bad for a year").
+2. Give the moment to whoever owns it. Use the canon character's real strength (ch 48: Daichi's ugly forearm set, Tanaka finishing the bad ball he promised to finish). Sho's part is what he is actually good at, such as the dig, seeing the court and calling it.
+3. Pay off what's already on the page: a promise, a bet or a line the reader has seen (Tanaka's "If it comes to me, I'm finishing it" comes back as a quiet "Told you. If it came to me."; Mio's magnet sits on August, "as far as she'd bet he would last").
+4. Contrast beats volume. A quiet line after a roar lands harder, and comic anger beats plain anger (ch 33: Ukai counting the trade on his fingers, "A melon soda.").
+5. Show the body, not the label (ch 30: Oikawa tapping his knee and tightening the strap instead of showing the brace).
+6. Clear first. The creative version must still read at once. If a reader could stop and ask "what is this?", say it plainly ("Coach. Can I tell you something quickly?", "All three sets").
+7. Small and specific: one concrete beat, never added explanation, extra detail or a reference that overreaches.
+When planning a chapter or fixing a flagged line, think of two or three options, pick the one that is surprising and true to the character, and say in the note which one was chosen and why.
+
 ## Working with Ganesh: likes, dislikes and process (Ganesh, Dec 10)
 
 Collected from his notes and corrections, Dec 4 to 10. They apply in every thread.

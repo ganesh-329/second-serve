@@ -67,6 +67,18 @@ How it is run:
 ## Book and Webnovel stay in step (Ganesh, Dec 12)
 The book (arc1.md, arc2.md, arc3.md here) is edited first; every edit is then copied by hand into the matching Webnovel file (webnovel/ on branch duet/webnovel), so no edit lands in one and misses the other. `python3 -I planning/publishing/tools/webnovel.py check <checkout>/webnovel` never changes a file: it lists every paragraph where a Webnovel file differs from the book ("Webnovel now" and "Book says"), so the copy needs no rereading. After every push that changes chapter text, merge this branch into duet/webnovel, copy the edits the report lists, run `check` again until it reports 0 files, and commit and push duet/webnovel. The cuts between Webnovel chapters matter (each ends on a hook): when the report says CUT, or that a first paragraph changed, read that cut and decide where the chapter should end or start before copying, then run `map` to record the new cut. It also notes a changed Webnovel chapter that falls outside 1,200 to 2,600 words. Same idea for drafts: if a chapter has a pending draft copy anywhere (a revised/ folder, project files), an edit goes into the draft too, or the reply says plainly that it didn't.
 
+## Fix with a story beat, not a patch (Ganesh, Dec 12)
+
+Ganesh loves fixes that solve a problem with a fresh, specific beat instead of a bland patch, and he wants this done on our own, without being asked, in every draft, every revision and every Arc 4 chapter:
+1. Turn a cut into a gain. When a skill or a beat goes, replace it with something that gives the story more, such as a flaw that lasts or a lesson (ch 46: Sho no longer learns to set; Akaashi sets for him and finds he decides too early: "Your line will be bad for a year").
+2. Give the moment to whoever owns it. Use the canon character's real strength (ch 48: Daichi's ugly forearm set, Tanaka finishing the bad ball he promised to finish). Sho's part is what he is actually good at, such as the dig, seeing the court and calling it.
+3. Pay off what's already on the page: a promise, a bet or a line the reader has seen (Tanaka's "If it comes to me, I'm finishing it" comes back as a quiet "Told you. If it came to me."; Mio's magnet sits on August, "as far as she'd bet he would last").
+4. Contrast beats volume. A quiet line after a roar lands harder, and comic anger beats plain anger (ch 33: Ukai counting the trade on his fingers, "A melon soda.").
+5. Show the body, not the label (ch 30: Oikawa tapping his knee and tightening the strap instead of showing the brace).
+6. Clear first. The creative version must still read at once. If a reader could stop and ask "what is this?", say it plainly ("Coach. Can I tell you something quickly?", "All three sets").
+7. Small and specific: one concrete beat, never added explanation, extra detail or a reference that overreaches.
+When planning a chapter or fixing a flagged line, think of two or three options, pick the one that is surprising and true to the character, and say in the note which one was chosen and why.
+
 ## Skills in this repo
 
 `.claude/skills/`: `editorial-review`, `editorial-goal` and `editorial-loop` (the editorial pass above), `systematic-debugging` (obra/superpowers), `goal-loop` (sickn33/antigravity-awesome-skills, from davidondrej/skills), and the loop skills from cobusgreyling/loop-engineering (`loop-verifier` is the maker/checker reviewer pattern). Use them when they fit: the strict report-only reviewer on every chapter is the checker.

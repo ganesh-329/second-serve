@@ -35,6 +35,8 @@ Matsumoto Satoshi: college ace (outside hitter, #5), left ACL at 20 after traini
 - Soul over spectacle: characters act from what they want (Soul sheet). Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror in prose.
 - POV chapters: rare surprises, 1 character each, never 2 in a row.
 - Golden rule (author, most important): chapters are slow and stretched out but must NEVER lag; every scene earns its length; nothing artificial; every chapter has soul; the end hook comes out of someone's soul.
+- Fix with a story beat, not a patch (Ganesh, Dec 12; full rule in CLAUDE.md): turn a cut into a gain, give the moment to whoever owns it, pay off what's already on the page, contrast over volume, show the body not the label, clear first, small and specific. For every scene beat and every problem, weigh two or three options and pick the surprising one that is true to the character.
+- Sho never sets, in any game (Ganesh, Dec 12): Kageyama is the setter, Noya's setting is Noya's story, and Sho is not good at everything.
 
 ## Output format for every agent
 - Write your FULL report to the file path your task gives you (markdown). Be concrete: names, numbers, scores, scene ideas, lines of dialogue as SAMPLES (plain, real-sounding, no quips), and why.
