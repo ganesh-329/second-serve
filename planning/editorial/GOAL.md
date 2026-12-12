@@ -44,3 +44,5 @@ How to reply to him:
 - Plain, short, direct English with correct grammar. Lead with the result. No long summaries of what you wrote.
 - Numbers as words in replies too ("one", never "1" as a word).
 - When he asks for a judgement, give advantages and disadvantages, a TLDR and your own conclusion, reached on the evidence and never just because he suggested it.
+
+- Fix with a story beat, not a patch (Ganesh, Dec 12): turn a cut into a gain, give the moment to whoever owns it, pay off what's on the page, contrast over volume, show the body, clear first, small and specific; weigh two or three options and pick the surprising one true to the character. Full rule in CLAUDE.md.
