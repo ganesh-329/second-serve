@@ -8,17 +8,29 @@ Ukai's mouth opened, and nothing came out.
 
 "You told *Oikawa*," he said. "His own serve. The night before he plays Ushijima." He swore, once, under his breath, and put his hand over his eyes and held it there. "Unbelievable."
 
-He kept the hand where it was.
+Then he took the hand away and held up one finger.
 
-"Spring High qualifiers are in August," he said, from behind it. "If we get far enough, we see Seijoh again. We see *him*. With a serve that hasn't got a tell anymore, because a first year off our own bench walked up to him at a sink and handed it over for a can of soda."
+"Let me get this straight. You found the one bad habit the best server in Miyagi has got." A second finger. "You sat next to me with it for a whole set." A third. "And then you walked up to him in a hallway and gave it to him."
 
-"It was melon soda," said Sho. It came out before he could stop it.
+"He told me what he'd seen in me. It was a trade."
 
-"*Melon.*" Ukai said it the way other people swore.
+"Oh, good. A trade." Ukai threw both hands up. "And what else did you get for it? His autograph?"
+
+Sho looked at the wet concrete.
+
+"...A melon soda."
+
+Ukai stared at him.
+
+"A melon soda," he said.
+
+"It was cold. For my eyes."
+
+"For your *eyes*." Ukai turned all the way around on the wet concrete, as if he wanted somebody else to hear this. Down the awning, Tanaka had stopped talking and was listening with his mouth open. Ukai turned back. "Spring High qualifiers are in August. If we get far enough, we see that serve again, and it won't have a tell anymore, because a first year off my own bench sold it for a can of *melon soda*."
 
 "I'm sorry."
 
-"Stop saying sorry." Ukai took the hand away. He looked tired, more than angry. "Next time, me first. Before your notebook. Before anybody. Got it?"
+"Stop saying sorry." Ukai rubbed his face with both hands. When he took them away he looked tired, more than angry. "Next time, me first. Before your notebook. Before anybody. Got it?"
 
 "Yes."
 
