@@ -2556,7 +2556,7 @@ He bounced the ball twice and looked at #9, standing easy in the middle of Ubuga
 
 He tossed it and hit it at #9's left hip.
 
-It went over the net slowly, a ball a good passer would have eaten for breakfast, and #9 put his arms out and the ball came off his wrists with the soft wrong *thud* and shot sideways into the bench.
+It went over the net slowly, an easy ball for any decent passer, and #9 put his arms out and the ball came off his wrists with the soft wrong *thud* and shot sideways into the bench.
 
 Ace. 15-17.
 
@@ -2692,7 +2692,7 @@ Sho was coming back from the bathhouse with his towel around his neck when the s
 
 Sho stopped.
 
-"Come here! Come here! Akaashi, it's him! The digger!" Bokuto was waving both arms over his head as if he was flagging down a plane. "We need a digger! Kuroo's useless at it and your tall blond one won't stay! Come and dig! You stood in the wrong place three times on the first day, I saw! I'll give you my best one again! I'll give you fifty of them!"
+"Come here! Come here! Akaashi, it's him! The digger!" Bokuto was waving both arms over his head as if he was flagging down a plane. "We need a digger! Kuroo's useless at it and your tall blond one with the glasses won't stay! Come and dig! You stood in the wrong place three times on the first day, I saw! I'll give you my best one again! I'll give you fifty of them!"
 
 Akaashi appeared at his shoulder in the lit doorway and looked across the grass at Sho with the same plain look as in Tokyo.
 
@@ -2719,7 +2719,7 @@ He went.
 - **Ubugawa, day 2 afternoon (canon: jump-serve school; captain: "a hundred serves each after practice. Every day."):** Sho heard #9 (2nd year, stocky) "thud" about 1 in 3. **In at 14-17 for Tanaka (legs gone from the hill), serving on entry (Sogeking debut): ace off #9 (15-17); 2nd serve a meter long (15-18).** **Counter: Ubugawa served the new sub: shank into the net (15-19), high off the net (15-20; Noya: "Feet!"), then a pass to Kageyama (16-20).** **The eye: 19-22, #1 (3rd year ace) cross; Sho ruled out line and tip; the eye read cross and Sho read the depth from the arm; dug; Asahi scored 20-22; no sting. Karasuno served; Ubugawa set #1 again; the eye was still on #1 ("faint, the gym still a little quieter than it should be"); line; Sho dug it wild; Noya kept it; Ubugawa scored 20-23. No sting: "used, and warm, and ready for more."** Ubugawa won 25-21; Tanaka back for the last points. Ukai: "Who told you to serve at number 9?" "His platform sounds wrong in warm-up." "Sounds." "Hm. Keep doing it. And get your feet sorted. They found you in two serves." Sho smiling up the hill.
 - **Day 2 call (9:30, bench outside the dining hall, moths):** 5 games, 5 lost, 5 hills. Lev's old-man line made Mio laugh. **"It stayed for 2 rallies. On its own. It's never done 2 on its own."** (ch 29's forced 11 rallies were forced.) "Where did it hurt?" **"Nowhere."** Mio: *Eyes: 2 rallies. Hurt: 0.* (a big circle around the 0).
 - **Day 3, 6:05: Yaku's 10 complete** (feet first; heels down when already there; the 9th the hardest serve of the week at his chest; the 10th rolled half a step off the tape). Lev: "WHAT? In a ROW?" **Yaku: "Again tomorrow. Or it was luck."**
-- **Night 3, the 3rd gym (canon venue; Kuroo mentioned it at the gate as bait):** Bokuto: "HEY! YOU! 13!... The one who got my best one in Tokyo!... We need a digger! Kuroo's useless at it and your tall blond one won't stay!... You stood in the wrong place three times on the first day, I saw!... I'll give you fifty of them!" Akaashi: "Bokuto-san. He's just had a bath." "He can have another one!" **Sho went.**
+- **Night 3, the 3rd gym (canon venue; Kuroo mentioned it at the gate as bait):** Bokuto: "HEY! YOU! 13!... The one who got my best one in Tokyo!... We need a digger! Kuroo's useless at it and your tall blond one with the glasses won't stay!... You stood in the wrong place three times on the first day, I saw!... I'll give you fifty of them!" Akaashi: "Bokuto-san. He's just had a bath." "He can have another one!" **Sho went.**
 - Bible note: Kagemane (Kuroo's "stand in my shadow") now debuts in ch 44.
 - Editorial pass (Dec 5, light, RUN.md ch 37 to 52): numbers as words in prose under the Dec 4 rule (clock times, scores, jersey numbers, 194 centimeters, 300 meters, the doctor's 100 and 120, Mio's sticky note and both notebook lines keep their digits; Yaku's spoken count is now words, "One" to "Ten"). Ukai's talk loses a negative parallelism ("Every team in this gym does things better than we do. Lots of things.", was "...something better... Not 1 thing. Lots of things."). "Kageyama was there, ten meters from Hinata, standing still." (was "not bouncing"). Plain English: "right for two different balls" (ch 42's wording); "Who told you to serve at number 9?"; the Ubugawa serve "came straight at Sho, hard" (was "like something fired out of a pipe"); the third pass "went up, well off the tape, a pass Yaku wouldn't have counted, and it reached Kageyama" (was "not to the tape... but up"); "Sho breathed out."; "because" added to the two crossings-out at 19-22; "About a hundred receivers. He'd paused the video on each of them" (the "on tape" tic cut). Score path: "It happened a few rallies later" (was "4 rallies later"; from 16-20 to the 19-22 rally is six rallies). Old line "Not at him. At them." is not in this chapter (ch 26 changed it to "At the hitters.").
 - The eye is grounded (Dec 4 rule): one firing, held over two rallies (19-22 cross, short of the deep corner, one step; 20-22 line, two steps right, dug wild). Each time the gym goes quiet, he takes in #1's shoulder, elbow, wrist, hip and hand at once and knows a blink early where the ball goes. No image. The usual cost is now "the warm sting behind his eyes, the dull hot ache that followed it" (was "the dull hot weight of having looked at something too bright"), and it doesn't come. Asahi's serve: "Sho could cross out the whole front half of the court before Asahi had even left the ground" (was "half of the court went dark"): what he knows, nothing he sees. Nobody notices the eye; Yaku sees only that Sho "knows where it's going" and that his feet are late.
@@ -2765,7 +2765,7 @@ On the third, he crossed out the line, and Bokuto turned in the air, the way he 
 
 "I'm counting the GOOD thing!"
 
-By the twentieth ball Sho had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it.
+By the twentieth ball Sho had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's at Seijoh, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it.
 
 He tried Ikkei's way, crossing out, and it was too slow. He tried Yaku's way, feet first, and it was better, and still too slow. Bokuto decided in the air. That was the trouble with him. A spiker who decides in the air gives you nothing to cross out until he's chosen, and by then the ball is on the floor.
 
@@ -3130,7 +3130,7 @@ This time he watched the arm.
 
 The approach was raw, a hair slow on the last two steps, so he had to reach a little for Kageyama's set. But the plant was clean, both feet down together, and the left knee bent straight over the toe, which most boys his age didn't manage. He went up. Both arms came up high together, and then the left stayed up, pointing, while the right went back, elbow high, shoulders turned, a bow drawn all the way. Then the hips came around, and the trunk, and the shoulder, and the arm last, in that order, and he met the ball at the very top of his reach in front of his right shoulder and snapped it.
 
-He hit it cross, into the floor, and it made a sound like a door slamming in an empty house.
+He hit it cross, into the floor, with a heavy bang that turned heads on the other court.
 
 Kiyose landed softly on both feet and jogged around to the back of the line.
 
@@ -3216,13 +3216,13 @@ At 11-13 Kageyama dug a ball flat out on the floor, and it went up off his arms,
 
 "MINE!" said Kiyose.
 
-He got under it. His hands came up square and steady, and he put the ball up high and outside to the right, to Asahi, where Ubugawa's block was smallest. It was high enough that Asahi had all the time in the world, and Asahi used it. 12-13.
+He got under it. His hands came up too late and too flat, and the ball came off them spinning, tight to the net, nowhere near where he'd meant it to go. Asahi had to reach for it, and instead of hitting he pushed it over the block with his fingertips. It dropped in. 12-13.
 
 Ukai sat down. Takeda-sensei was looking at him.
 
 "I didn't know he could set," said Takeda-sensei.
 
-"Neither did I," said Ukai.
+"He can't," said Ukai, and grinned.
 
 ---
 
@@ -3252,7 +3252,7 @@ Karasuno's point.
 
 Ukai sat still.
 
-He'd seen the kid tool a block before. Against Date Tech, after Aone had stuffed him twice. Off Oikawa's hand, at 24-23 at Seijoh. Both times Ukai had thought of it as clever. This time the kid had done it three rallies after a triple block put him on the floor, with a full swing and no fear in his face at all.
+He'd seen the kid tool a block before. Against Date Tech, after Aone, their big blocker, had stuffed him twice. Off Oikawa's hand, at 24-23 at Seijoh. Both times Ukai had thought of it as clever. This time the kid had done it three rallies after a triple block put him on the floor, with a full swing and no fear in his face at all.
 
 ---
 
@@ -3268,7 +3268,7 @@ It came up off his side, flat, the way the rule said, and stopped about halfway 
 
 Ukai was on his feet before he'd decided to be.
 
-He'd made that rule in June, standing under the awning by the drainpipe at the dinner after Seijoh, in the rain, with a boy whose eyes had stopped working together. He'd made it because of 21-20 in the second set, when he'd seen the kid miss a free ball he'd have eaten in his sleep, and blink at it, and he'd left him on for the rest of the set, because they were winning and Ukai had wanted it. *It was mine,* he'd told the kid, *and I got it wrong.* He'd had a teammate once, under his grandfather, who'd played the last two sets of a match on a broken ankle, and nobody had said a word, because under the old man you didn't. Ukai had made a different rule, his own.
+He'd made that rule in June, under the awning at the dinner after Seijoh, because he'd left a boy on court with eyes that had stopped working together, and it had been his call, and he'd got it wrong. He'd had a teammate once, under his grandfather, who'd played the last two sets of a match on a broken ankle, and nobody had said a word, because under the old man you didn't. Ukai had made a different rule, his own.
 
 *Right hand, flat, to shoulder height. You come off. No argument, and I don't ask you anything in front of anybody.*
 
@@ -3286,7 +3286,7 @@ The kid looked at him. His hand was still halfway up. His face was doing that po
 
 "Burning?" said Ukai.
 
-The kid didn't answer straight away. Ukai watched him check. His eyes went a little inward, out of focus, the way Ukai's own did at the end of the night when he was counting the till and wanted to be sure. Ukai had never seen anybody check so honestly whether something hurt.
+The kid didn't answer straight away. Ukai watched him check. His eyes went a little inward, out of focus, the way Ukai's own did at the end of the night when he was counting the till and wanted to be sure.
 
 "...No," said Kiyose.
 
@@ -3350,7 +3350,7 @@ He smoked half the cigarette. Takeda-sensei waited.
 
 "An arm?"
 
-"I've been using him as a passer who can serve. Back row, receive, defense. He's good at all of it, so I kept using him for it." He tapped ash into the tin by the machine. "He's a wing spiker, sensei. He's an ace. You should've seen him in hitting lines this morning, when he wasn't being careful. I know what an ace's arm looks like. That's one."
+"I've been using him as a passer who can serve. Back row, receive, defense. He's good at all of it, so I kept using him for it." He tapped ash into the tin by the machine. "He's a wing spiker, sensei. I've had him in the wrong box all summer. You should've seen him in hitting lines this morning, when he wasn't being careful. I know what a real hitter's arm looks like. That's one."
 
 Takeda-sensei was quiet.
 
@@ -3374,7 +3374,7 @@ It was Nekomata, coming from the staff building in a cardigan with his hands beh
 
 "Ukai-kun. Takeda-sensei. Good evening." He beamed at them. "Your 13. The one who goes still and digs Bokuto-kun. I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape I'd like to show him."
 
-"His doctor gives him two hours of screens a day," said Ukai. "Don't use them all."
+"His doctor gives him two hours of screens a day now," said Ukai. "Don't use them all."
 
 "Half an hour," said Nekomata. "I promise." And he nodded to them both, and went on along the path toward the third gym, where the thud of the balls was still coming out into the dark.
 
@@ -3405,11 +3405,11 @@ He'd tell the kid himself, when they got home, at Karasuno, in a room under the 
 - **Breakfast: Hinata and Kageyama shouting again, the 1st time in 3 weeks (canon ch 90, back in action; wording invented).**
 - **Hitting lines (the ace seed, from Ukai's eyes):** approach a hair slow on the last 2 steps; clean plant, left knee straight over the toe; both arms up, the bow, hips-trunk-shoulder-arm, contact at the top in front of the right shoulder; cross kill "like a door slamming in an empty house"; 1 into the net (ran under it). **About 70% all week; Ukai had been "too busy looking at what the kid could see to look at what he could do."** Never asked his middle-school position. "Asahi was graduating in March." **"Is there a weight room at Karasuno?" "There's a room with some weights in it. Under the old gym. The baseball club used it, I think, before they moved." "Find out. When we get home."**
 - **Game 1, day 6 vs Ubugawa: lost 23-25.** Kiyose on the wing in Tanaka's spot, whole set. Tanaka: 2 seconds of quiet, the grin, the slap: "Don't be bad." "I'll try not to, senpai." "If you're bad I'm going in." Rule: "Hand up, you come off."
-- **What Ukai saw:** Ubugawa hid #9 near the net. **Sho served their ace #1 (deep on the left of the passing line) to make him pass; late out to the antenna; setter went middle; Tsukishima blocked.** Ukai explains: "If the ace passes, he's late to hit, or he's tired when he hits... your first serve at a team you don't know, you go at the guy who's going to hit next." "I didn't teach him that." **Back row: off the outside edge of Tsukishima's block; 2 balls off Tsukishima's hands came to him. Front row vs Ubugawa's right side: early once (hit over), then waited a beat and a half; soft block up to Noya ("NICE TOUCH!").** **11-13: "MINE!", set high outside right to Asahi (smallest block); 12-13.** "I didn't know he could set." "Neither did I." **15-18: Noya's blind save to the left antenna; full swing into a triple block, stuffed (15-19); looked at the blockers; 3 rallies later, a good high ball: tooled off the end blocker's little finger.** Tanaka: "THAT'S MY SPOT YOU'RE BEING GOOD IN!" Ukai remembers earlier tools (Date Tech after Aone's stuffs; Oikawa at 24-23). (The out-of-system KILL stays for ch 50-51.)
+- **What Ukai saw:** Ubugawa hid #9 near the net. **Sho served their ace #1 (deep on the left of the passing line) to make him pass; late out to the antenna; setter went middle; Tsukishima blocked.** Ukai explains: "If the ace passes, he's late to hit, or he's tired when he hits... your first serve at a team you don't know, you go at the guy who's going to hit next." "I didn't teach him that." **Back row: off the outside edge of Tsukishima's block; 2 balls off Tsukishima's hands came to him. Front row vs Ubugawa's right side: early once (hit over), then waited a beat and a half; soft block up to Noya ("NICE TOUCH!").** **11-13: "MINE!", a bad set, too flat and tight to the net; Asahi pushed it over with his fingertips; 12-13.** "I didn't know he could set." "He can't," said Ukai, and grinned. (Dec 12, reader batch 9: was a clean set to Asahi; readers felt Sho was suddenly good at everything.) **15-18: Noya's blind save to the left antenna; full swing into a triple block, stuffed (15-19); looked at the blockers; 3 rallies later, a good high ball: tooled off the end blocker's little finger.** Tanaka: "THAT'S MY SPOT YOU'RE BEING GOOD IN!" Ukai remembers earlier tools (Date Tech after Aone's stuffs; Oikawa at 24-23). (The out-of-system KILL stays for ch 50-51.)
 - **21-22:** the stop (heels down), 2 steps before #1 hit, perfect dig; long rally lost, 21-23. **Sho's right hand came up halfway and hung.** Tanaka already at the sub zone with the paddle ("I'll be watching for it", June). **"But the rule was shoulder height, and the hand had stopped halfway."** Ukai at the line, low so only Sho heard: **"Oi. Kiyose... Burning?"** Sho checked honestly (counting the till). **"...No." (surprised at his own hand) "Then stay on."** Tanaka sat back down. Ukai's hand not steady with the cigarette.
 - End: 21-23, 21-24, then 23-24 (Asahi swing off Sho's pass on the 21-24 serve receive, 22-24; Tsukishima block on Karasuno's serve, 23-24), Karasuno serving at 23-24; Ubugawa's #1 hit the last ball at Sho, hard; good dig to Kageyama; Hinata (eyes open) into the block: 23-25. Up the hill.
 - **Game 2 vs Shinzen: at 8-12, Ukai's timeout bans the new quick (canon decision; wording invented):** "It's not ready... In practice, every night... In a game, no. Not until it works in practice seven times out of ten... normal quicks. First tempo. Hinata, you jump when the ball's in Kageyama's hands... You lose a game here, you run a hill. You lose a game at the Spring High, you go home. I'd rather you ran the hill." "Yes, Coach" together, glaring. **Lost 20-25** (Karasuno still winless at camp; the 1st win is ch 48).
-- **Night, vending machines, Takeda:** "It's IQ." ... **"And an arm... He's a wing spiker, sensei. He's an ace... He needs five kilos... Legs, shoulders. A year of somebody putting bad balls up for him. And the weight room."** "I'll find the key." "That's on me." Ikkei's line ("*That one sees the hit before the hitter does*"), worked on for 3 weeks: "He'd have seen the arm too, from the door."
+- **Night, vending machines, Takeda:** "It's IQ." ... **"And an arm... He's a wing spiker, sensei. I've had him in the wrong box all summer... (Dec 12, reader batch 9: "He's an ace" cut so the word stays Sho's own in ch 47)... He needs five kilos... Legs, shoulders. A year of somebody putting bad balls up for him. And the weight room."** "I'll find the key." "That's on me." Ikkei's line ("*That one sees the hit before the hitter does*"), worked on for 3 weeks: "He'd have seen the arm too, from the door."
 - **Nekomata (cardigan):** "I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape." Ukai: "His doctor gives him two hours of screens a day. Don't use them all." "Half an hour. I promise." Nekomata stood in the 3rd gym doorway watching, like Ikkei. Ukai stayed put. **He'll tell Sho at home, in the room under the old gym, with the key: "*You're a wing spiker. Act like it.*"** "The key. Don't forget." "I won't."
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (3:40, 5:30, 9:20), scores and jersey numbers (#1, #9, 13). Line edits: "the kid had pointed from the bench at Nekoma's back row" (was "muttered on the bench about"; ch 17 has no spoken line); "because of 21-20 in the second set" (was "21 all in the 2nd set"; ch 29 and ch 33); "First tempo. Hinata, you jump when the ball's in Kageyama's hands" (first use of the term; Ukai's own sentence explains it; was "you go when"); the 23-24 rally: Karasuno had won the point before, so it served, and Ubugawa's #1 "hit the last ball at Kiyose, hard. He dug it, a good dig, to Kageyama" (was "Ubugawa served the last ball at Kiyose, a big jump serve. He passed it"); "But the rule was shoulder height, and the hand had stopped halfway." (negative parallelism); "looked at the three blockers, the way he'd looked" (tic "for a second" cut); "went completely still, heels down, the way the notebook said he did. Nekoma's setter had spotted it in Tokyo." (was "for a piece of a second" and "the way Nekoma's setter had read in Tokyo"); "Nekomata stayed in the doorway, the way old coaches did." (was "He didn't go in. He just stood there"); the recalled rule ends "No argument, and I don't ask you anything in front of anybody." (ch 33's words).
 - The eye is grounded (Dec 4 rule): Ukai POV, so the eye stays invisible. Ukai sees only the outside of it: the stop (heels down), two steps before #1 hit, the dig. No image, no "ghost". Sho's own account of the eye firing in this game is ch 46's (to Mio).
@@ -3518,7 +3518,7 @@ In the corner, Kenma's console made a small chiming sound and stopped, as if he'
 
 Nekomata looked at him a little longer. Then he smiled, all his wrinkles at once, and pressed the button, and the screen went blue.
 
-"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I said lookers get tired. Watching takes it out of you." He glanced at Sho's face, at his eyes, the way a doctor does. "You don't look tired."
+"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I told my boys that lookers get tired. Watching takes it out of you." He glanced at Sho's face, at his eyes, the way a doctor does. "You don't look tired."
 
 "I'm not, sir."
 
@@ -3530,7 +3530,7 @@ Sho stood up and bowed. At the door he heard Kenma's voice from the corner, flat
 
 Sho turned around.
 
-"It used to be a dot," said Kenma. "Now it's a circle." He pressed a button. "It's annoying."
+"It used to be a dot," said Kenma. "Now it's a circle. I know you'll stop somewhere in it. I don't know where." He pressed a button. "It's annoying."
 
 "Thank you," said Sho.
 
@@ -3546,9 +3546,9 @@ Sho played the wing for a whole set against Nekoma.
 
 It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and set Asahi the same high ball outside he'd set yesterday.
+In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried for the high ball outside to Asahi that he'd missed yesterday.
 
-This one went too tight. Asahi had to reach for it, and Fukurodani's block was waiting for it.
+It went too tight again. Asahi had to reach for it, and Fukurodani's block was waiting for it.
 
 Sho looked at his own hands. They were a passer's hands, flat and stiff. They'd pushed the ball roughly the right way, a little too low and too close to the net.
 
@@ -3582,9 +3582,13 @@ Akaashi nodded, once.
 
 The gym was very quiet. Outside, Tanaka was yelling about the bath.
 
+"I knew he did that," said Akaashi. "I thought it was only some of the time."
+
+"Every time I counted."
+
 Akaashi stood by the basket without moving, thinking back through old rallies.
 
-"I didn't know that one," he said at last.
+"Every time," he said at last.
 
 "Then I've paid."
 
@@ -3710,7 +3714,7 @@ He heard her breathing.
 
 "Yes."
 
-"You said all of it." Her voice had gone very small and very fierce. "You promised. After counts, if you tell me after. All of it. Or I win."
+"You said all of it." Her voice had gone very small and very fierce. "You promised. After counts, if you tell me after. All of it. Or I win, and you owe me five puddings."
 
 "I know," said Sho. "You win. Five puddings."
 
@@ -3790,9 +3794,9 @@ Then he got up and went to watch.
 
 - Sho POV, day 7 of the 8-day Shinzen camp. Status card removed Nov 22 (grounded tone). Growth on the page: Akaashi's sets to the towel, 6/20, 11/20, 14/20 plus a redo = 15; "Your front set is ordinary now". No eye that day.
 - **Lunch:** Ukai: "Nekomata-sensei wants you. Half an hour... He's got tape... Then you come back to me." Tanaka: "Nekoma's coach? What did you DO?"
-- **Staff room (air conditioning; TV on a trolley; camcorder; Kenma in the corner):** Tape 1: Karasuno vs Ubugawa, day 6, filmed from the gallery by a Nekoma 1st year (Nekoma has no manager). "Why him?" "So he has to pass. Then he's late to hit." The soft block ("Who taught you to wait?" "Nobody yet, sir. I'd jumped too early the time before."). The 2nd-ball set; the triple block; the tool. **Nekomata: "I watched you swing at that triple block... that boy is either stupid or an ace... Then I watched this one."** (undecided aloud). Tape 2: **Fukurodani vs Shinzen, day 3 (a game Sho didn't play):** "Well?" calls with the ball paused: middle (Akaashi's hips), Shinzen #4 sulking gets an easy one, Bokuto tip (low elbow), line ("their libero's leaning that way"); right, right, once wrong, right. **Sho's thumb made the rewind motion; he sat back, hands flat.** **"You'd make a fine analyst." "Thank you, sir. I'd rather play."** "Good. So would I, at your age." **"In Tokyo I said lookers get tired... You don't look tired." "I'm not, sir." "Hm."** **Kenma: "Your stop's different... It used to be a dot. Now it's a circle. It's annoying." "Thank you." "You say that a lot."**
+- **Staff room (air conditioning; TV on a trolley; camcorder; Kenma in the corner):** Tape 1: Karasuno vs Ubugawa, day 6, filmed from the gallery by a Nekoma 1st year (Nekoma has no manager). "Why him?" "So he has to pass. Then he's late to hit." The soft block ("Who taught you to wait?" "Nobody yet, sir. I'd jumped too early the time before."). The 2nd-ball set; the triple block; the tool. **Nekomata: "I watched you swing at that triple block... that boy is either stupid or an ace... Then I watched this one."** (undecided aloud). Tape 2: **Fukurodani vs Shinzen, day 3 (a game Sho didn't play):** "Well?" calls with the ball paused: middle (Akaashi's hips), Shinzen #4 sulking gets an easy one, Bokuto tip (low elbow), line ("their libero's leaning that way"); right, right, once wrong, right. **Sho's thumb made the rewind motion; he sat back, hands flat.** **"You'd make a fine analyst." "Thank you, sir. I'd rather play."** "Good. So would I, at your age." **"In Tokyo I told my boys that lookers get tired... You don't look tired." "I'm not, sir." "Hm."** **Kenma: "Your stop's different... It used to be a dot. Now it's a circle. It's annoying." "Thank you." "You say that a lot."**
 - **Day 7 games:** 4 lost, 2 by 2 points; Tanaka yelled up the hill. Hinata and Kageyama ran the old quick in games (worked) and the new one in a corner before dinner (theirs). **Sho on the wing a whole set vs Nekoma (his 2nd on the wing): 9 swings, 3 kills, 2 dug by Yaku, 2 blocked, 2 out (swung harder than the set deserved); served Kuroo to make him pass ("Notebook").** Kenma never sent a ball into his corner on purpose, or anywhere Sho had crossed out (Ikkei's tool). **Vs Fukurodani: 2nd-ball set to Asahi too tight; stuffed.** Akaashi watched.
-- **Akaashi, 6:15 (picks up balls every evening):** "Could you teach me hands?... I'll pay." "Pay in what?" "Bokuto-san." Tells: shorter approach ("I know that one"); left hand to the hair (a nod); **"*Here!*" instead of "*Akaashi!*" the rally before he goes quiet (vs Ubugawa day 6; 2nd night in the 3rd gym; day 1 vs Karasuno). "I didn't know that one." "Then I've paid."**
+- **Akaashi, 6:15 (picks up balls every evening):** "Could you teach me hands?... I'll pay." "Pay in what?" "Bokuto-san." Tells: shorter approach ("I know that one"); (Dec 12, reader batch 9: Akaashi already knew the *Here!* tell but thought it was only sometimes; Sho's count, "every time", is the payment) left hand to the hair (a nod); **"*Here!*" instead of "*Akaashi!*" the rally before he goes quiet (vs Ubugawa day 6; 2nd night in the 3rd gym; day 1 vs Karasuno). "I didn't know that one." "Then I've paid."**
 - **Akaashi's hands:** make the shape before the ball arrives (small window between thumbs and forefingers; hands close around the ball); pads of the top 2 joints ("The palm's for hitting. These are for setting."); thumbs under; legs first ("It's like hitting. Upside down... You know how to hit." "I watched yesterday."); "Earlier." "Legs." "Your left hand's lazy." Towel on the far antenna where Bokuto hits. "Your fingers will hurt tomorrow... Your back set will be bad for a year. Your front set is ordinary now... Nobody expects anything from a hitter's 2nd ball." **"*Here.* Instead of *Akaashi.* How long have you been listening to hitters?" "A long time."**
 - **9:30 call, "All of it":** scores; Nekomata ("You already do that." "Is it bad?" "It's a good job. You can do it till you're eighty... I said I'd rather play." "Good."); Akaashi ("ordinary"). Eyes: "Not today." **"Yesterday something happened that I didn't tell you":** the wing ("It's where I want to be. It's where I'm supposed to be... passing all summer because I'm good at passing" / Mio: "That's not a reason... You're good at maths. You don't do maths club."); stuffed then tooled; today 9 swings, 3 in. **The hand halfway up: "You told me the eye. Yesterday. You didn't tell me the hand... You promised... Or I win." "I know. You win. Five puddings."** (ch 33 terms.) "*Then stay on.*" **Mio: "So your hand's scared... Then tell it it's fine... And if it's not fine, put it all the way up." "Promise." "I promise."** Osaka image (gym, floor wax, a setter calling his name). **Notebook: *8. Hand goes up when he's scared. (GOOD)*** Sho laughed (moth in the face). **"Four puddings... Because you told me today. Today counts a bit."** "That's all of it."
 - **Hook:** Hinata (asked Bokuto himself at dinner; canon ch 91: Hinata goes to Bokuto; Bokuto's lessons to Hinata are Hinata's): "I asked him to teach me how to fight in the air, and he said YES!... three on three!" Bokuto: "HEY HEY HEY! KARASUNO'S 10! YOU CAME!" Sho's fingertips ached; he went to watch.
@@ -4009,7 +4013,7 @@ He stood in the doorway with the corridor light behind him, the way he stood at 
 
 "Lights out," said Daichi, "was at ten."
 
-"Captain!" Hinata ran at him. "Captain! I did a feint! A real one! Over Tsukishima!"
+"Daichi-san!" Hinata ran at him. "Daichi-san! I did a feint! A real one! Over Tsukishima!"
 
 "Tell me tomorrow," said Daichi. "Bed." His eyes went past Hinata to Sho on the floor. "You too, Kiyose."
 
@@ -4160,7 +4164,7 @@ All game he'd been taking a step toward the ace's side whenever the ace was in t
 
 Sho looked at Ukai, on the bench.
 
-Ukai was already looking at him. He lifted two fingers off his folded arm, very slightly, and lowered them again.
+Ukai was already looking at him. He lifted two fingers off his folded arm, pointed them at his own eyes and then, very slightly, at Shinzen's libero, and folded his arm again. *I saw it too.*
 
 Sho nodded back.
 
