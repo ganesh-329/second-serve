@@ -4,9 +4,9 @@
 
 1. The eye is real anticipation (body cues, nine years of tape, the map) with one light edge from the rebirth: sometimes it all arrives at once, the gym goes quiet and he reads one player a blink early. The ch 6 guess stays the only explanation.
 2. It reads a body, never a landing spot. Where the ball goes comes from the map or his tape memory.
-3. One cost rule: every firing costs something small and physical, a held or forced one costs more, and the cost adds up over a day. Training makes it smaller and later, never zero in Arcs 1 to 3.
-4. Asking makes it likelier, never certain. Every ask and scene stays; only the arrival changes.
-5. It fails at moments that matter (ch 6, 19, 29, 40, 49), and he still has his other tools. The arms win the big points.
+3. Ganesh's rule (Dec 12): the eye is a partial awakening, an edge and never a burden. The price is stamina. It is high in Arcs 1 and 2 (the ch 29 nosebleed is the top), falls through Arc 3 because training earns it (the ch 43 doctor), and late in a long day it comes slower and tires his eyes.
+4. When he asks, it comes (from Arc 3; in Arc 1 it isn't his yet). The drama is when he spends it. It comes more often in the qualifiers and fully awakens at nationals, under his control, still limited by stamina.
+5. Its limits are real: one body, a blink early, fooled by a real decoy (ch 49), blind to blockers, gone when he is run down (ch 29 at 22-21). He still has his other tools, and the arms, the map or a teammate finish the big points.
 6. It grows through drills, film and losses, with no counts, levels or names on the page. "Observation Haki" appears only in ch 5 and in Mio's mouth in ch 52.
 7. Satoshi gets one fact sheet, and his analyst years show up as small habits in Sho's head, never as a lecture. In ch 31 he is the man in the booth for once on the bench.
 8. The spotlight goes back to the cast: one special read of Sho per person per arc, overheard talks put on the page in their owners' voices, and every benching given the sitter's own reason.
@@ -15,18 +15,18 @@
 
 ## The five most important changes
 
-1. **The eye stops coming on command** (E029-05, E044-02, E049-03, E051-01, E052-03, E052-04). The biggest risk in the book, which both Duet readers named: by ch 52 the page says he can summon it.
-2. **The eye keeps a cost** (E018-03, E043-05, E051-02, E039-01). Without one, the hand-up rule and Mio's Hurt column lose their reason, and the eye becomes free.
-3. **No power bar** (E029-02, E047-01, E048-01, E043-02, E043-03, and the name in E019-04, E024-02, E035-01). Counts, a level-up score and a power name are the shonen shape Ganesh ruled out.
+1. **The eye comes on request, and stamina pays for it** (E051-01, E051-02, E052-03, E039-01, E043-02). Both Duet readers named the eye coming "on request" at no cost. Ganesh wants it to come; these lines show the price instead, in words, never a number.
+2. **Sho's player identity** (D014-03, D044-04, and D9). Approved by Ganesh on Dec 12: the receiving ace who is already there at first-year nationals, training hard for power and the full serve toolkit, the perfect ace by the end of his third year, and he never sets.
+3. **No power bar** (E047-01, E048-01, E043-02, E043-03, and the name in E019-04, E024-02, E035-01). Counts, a level-up score and a power name are the shonen shape Ganesh ruled out.
 4. **Overheard talks go on the page** (D012-01, D012-02, D013-03, D013-04, D015-01 to D015-03). Three canon scenes reach the reader through Sho's ears; now they belong to Hinata, Kageyama, Suga and Asahi.
 5. **The ch 31 booth** (D031-01, with D024-01, D025-02, D026-01). The job that arrived from nowhere becomes the one he did for nine years, and the scene turns on it.
 
-## Questions for Ganesh (20)
+## Questions for Ganesh (21)
 
 Each is answered with a recommendation in design.md, Part 4.
 
-1. The cost rule: a small cost to the end of Arc 3, and "rarely hurts" in Arc 4?
-2. Asking: likelier, never certain?
+1. Arc 4: let the eye come in most matches and win small things, and change the plan's "about one eye moment per match" and "loses every match"?
+2. Control at the first-year Spring High (Inarizaki), as the plan says, with "3 clean reads per set" kept off the page?
 3. The name: ch 5 and ch 52 only, change the protected ch 19 notebook line, and let Sho's "It doesn't need a name" win in Arc 4?
 4. The nosebleed: keep once in ch 29?
 5. Landing spots: the eye reads the body; the place comes from tape and the map?
@@ -45,17 +45,18 @@ Each is answered with a recommendation in design.md, Part 4.
 18. Ch 23: keep Sho's float before Yamaguchi's?
 19. Tanaka wanting the ace spot back: Arc 3 or Arc 4?
 20. Ch 45 Ukai POV: add a second thread that isn't Sho?
+21. First-year nationals: Asahi keeps the ace title and Sho is an ace in how he plays, or is Sho the first option by then?
 
 ## Totals
 
-126 findings (the four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes).
+122 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04).
 
 | | High | Medium | Low | All |
 |---|---|---|---|---|
-| Eye | 7 | 15 | 7 | 29 |
-| Depth | 0 | 41 | 56 | 97 |
-| All | 7 | 56 | 63 | 126 |
+| Eye | 0 | 13 | 10 | 23 |
+| Depth | 0 | 41 | 58 | 99 |
+| All | 0 | 54 | 68 | 122 |
 
-Chapters with no findings: 7, 8, 9, 33, 38, 40.
+Chapters with no open findings: 7, 8, 9, 33, 38, 40.
 
-Design changes to past plan decisions: 26 (design.md, Part 3).
+Design changes to past plan decisions: 27 (design.md, Part 3). After Ganesh's Dec 12 rule, items 1 to 4 and 8 now say keep, and 9 keeps the event and timing.

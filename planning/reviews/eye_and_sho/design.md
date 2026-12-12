@@ -1,8 +1,24 @@
 # Design: the eye pass and the Sho depth pass
 
-One plan for both passes. Every point below is **Proposed**: nothing changes until Ganesh approves it. The findings in `by_chapter/` follow these points, and each finding names the point it follows (E1 to E9 for the eye, D1 to D12 for depth). Where a point needs Ganesh's own answer, it says so and points to a numbered question at the end.
+One plan for both passes. Every point below is **Proposed**: nothing changes until Ganesh approves it. The findings in `by_chapter/` follow these points and Sho's player identity (approved by Ganesh, Dec 12), and each finding names the point it follows (E1 to E9 for the eye, D1 to D12 for depth). Where a point needs Ganesh's own answer, it says so and points to a numbered question at the end.
 
-Sources: Ganesh's own words in `planning/future/PENDING_PASSES.md` (the brief), the four reader files in `readers/`, CLAUDE.md, the bible and the Arc 4 plans. The reader files hold the evidence; this file holds the decisions.
+**Revised Dec 12** after Ganesh's two notes on the eye (a partial awakening that helps Sho; when he asks, it comes; the price is stamina and falls through Arc 3; more often in the qualifiers; full control at nationals). Changed: E2, E3, E4, E5, E8, D9, Part 3 items 1 to 4, 8, 9 and the new 27, and Questions 1 and 2. Added: Sho's player identity (target) and Question 21. Six eye findings are withdrawn and stay in `by_chapter/` marked so, so the IDs don't move.
+
+Sources: Ganesh's own words in `planning/future/PENDING_PASSES.md` (the brief) and his Dec 12 notes on the eye, the four reader files in `readers/`, CLAUDE.md, the bible and the Arc 4 plans. The reader files hold the evidence; this file holds the decisions.
+
+---
+
+## Sho's player identity (target). Approved by Ganesh, Dec 12
+
+Both passes steer toward this. It is where Sho is going; chapters 1 to 52 only plant it.
+
+- **First-year nationals:** the ace who's already there. A receiving outside hitter who wins with reads, serve receive and defense, kills the bad ball out of system, and has the eye on call for one player at a key moment, at a stamina cost. He isn't as powerful as Bokuto, but he trains hard for power, so the strength work and the progress are on the page.
+- **Second year:** his power has grown enough that blockers have to respect his swing, not just his timing.
+- **End of third year:** the perfect ace, with the reads, the defense and the power together.
+- **Serve:** by the end he has the whole ace toolkit, the jump serve, the float and every weapon a top ace has, and his serve is a real strength he knows he can lean on (Ganesh: "He will be good, very good"). Bible order: a float he aims now, his own jump float in Arc 4, a jump spin serve in his second year. Asahi's jump spin serve and Yamaguchi's float stay theirs while they are on the team.
+- **He never sets.**
+
+**What it means for ch 1 to 52 (seeds only).** Ace training (strength, jump, arm swing) shows on the page beside the reads, one concrete thing at a time, as the bible's ace path asks: one exercise, one number, one person counting, never a montage. Heavy strength work waits for the weight room after ch 52, because he won't load the knee without somebody watching (D010-04). The serve seeds are already on the page: the failed first serves (D003-01, D003-02), the toss he has thrown a thousand times and Shimada's lot (ch 21), the first float (ch 23) and "Who told you to serve at number 9?" (ch 43). See D9 for where the ace shows and Question 21 for the one conflict.
 
 ---
 
@@ -20,50 +36,58 @@ The eye is a real skill with a light edge from the rebirth, "a combination, not 
 
 Findings: E005-01, E019-02, E029-01, E029-04. Landing-spot wording is Question 5.
 
-### E2. One cost rule (Proposed)
+### E2. Cost and stamina (Proposed, revised Dec 12)
 
-**The rule: every firing costs something small and physical, a held or forced firing costs more, and the cost adds up over a long day. Training makes it smaller and later. It never reaches zero in Arcs 1 to 3.** The reader always gets a body reason for the hand-up rule.
+**Ganesh's rule (Dec 12):** the eye is a partial awakening. It is an edge that puts Sho a cut above the rest, never a burden and never a superpower. When he asks for it, it comes. What it costs is stamina, and that cost gets smaller through Arc 3. In the qualifiers it comes more and more often. At nationals it fully awakens and he can control it, and it still depends on his stamina.
+
+**How the page shows it:**
+
+- **Arcs 1 and 2: the price is high.** It is new and wild. It mostly comes on its own, and when he forces it the body pays at once: burning, lost depth, the fist and the nail behind the eyes. Ch 29 is the top of that ladder: he holds it all set and pulls it once more at set point, it comes, and the nosebleed is the bill.
+- **Arc 3: the price falls, and the page earns it.** The doctor's "They've adapted. Like any muscle you train." (ch 43) is the reason, with drills, rest and the cost he paid in Tokyo behind it. Fresh, one read costs almost nothing. What is left is stamina: by the third ask of a long day it comes slower and leaves his eyes tired and warm at the corners (ch 51). He spends it, and the choice is when.
+- **When he is run down, it gives out.** It comes later, thinner, or not at all (ch 29 at 22-21). That is the body running out, never the eye refusing him at random.
+- **Arc 4: more often, same price in kind.** The plan's cost already fits: no pain, and in a long match the read comes later and less sure as the eyes tire (the five-set final).
+- **Nationals: full awakening.** He can call it mid-rally and it comes on time; stamina is still the limit.
+- **Never a number on the page.** No counts of reads, no levels, no "Hurt: 0" from the narrator. Mio's columns stay hers.
 
 | Cost on the page | Where | Keep or drop |
 |---|---|---|
-| Burning or stinging at the corners of the eyes | ch 5, 18 (added), 29, 39, 43 (added), 51 (added) | Keep. The base cost |
+| Burning or stinging at the corners of the eyes | ch 5, 18 (added), 29, 39 | Keep. The early price |
 | Lost depth, flat faces, doubled tape | ch 5, 29 | Keep. It costs points, which is the best kind of cost |
-| The nail behind the eyes, headaches | ch 29, 32 | Keep for forced or held firings only |
-| Thumb pressure, fist, the missed bottle | ch 29 | Keep |
-| The read coming later and less sure when he is worn out | ch 29, Arc 4 plan | Keep. The cost that carries into Arc 4 |
-| The gym going quiet costs his ears | ch 49 | Keep. Real and grounded: the eye took the sound he needed at match point |
-| The nosebleed | ch 29, seen again ch 30 to 33 | Keep once, in ch 29 only, as the top of a ladder the reader has watched climb. Ch 30 earns it through Mio. It should never come back in Arc 3 or 4 (Question 4) |
-| Zero cost ("ready for more", "Hurt: 0", "used, and fine") | ch 43, 51 | Drop. Replace with a small, late cost (E043-05, E051-02) |
+| The fist and the nail behind the eyes, headaches | ch 29, 32 | Keep for forced or held firings in Arc 2 |
+| The nosebleed | ch 29, seen again ch 30 to 33 | Keep once, in ch 29, as the top of the ladder. Never again (Question 4) |
+| Almost nothing when fresh ("ready for more", "clear and wide") | ch 37, 43, 44 | Keep. The doctor's line earns it (ch 43) |
+| Slower and tired late in a long day | ch 51 (E051-01, E051-02), ch 52 (E052-03) | Add. The stamina price, in words, never a number |
+| The read coming later and less sure when he is worn out | ch 29, Arc 4 plan | Keep. The cost that carries into Arc 4 and nationals |
+| The gym going quiet costs his ears | ch 49 | Keep. The eye took the sound he needed at match point |
 
-Mio's "Hurt" column in ch 43 and ch 52 stays word for word. It becomes her number, from his answer, and the reader knows from her own list ("*5. Says 'nothing' when it's something.*") that it is not quite true.
+Findings: E018-03, E039-01, E043-02, E051-01, E051-02, E052-03. Withdrawn Dec 12: E043-05.
 
-Findings: E018-03, E039-01, E043-05, E051-02. Question 1.
+### E3. Asking, and how it grows into control (Proposed, revised Dec 12)
 
-### E3. Asking for it (Proposed)
+**When he asks, it comes.** Asking is spending: each ask draws on his stamina, so the drama is in when he asks and when he holds it back, never in whether it obeys. Every ask and scene stays, including Mio's "ask it nicely".
 
-**Asking makes it likelier. It never makes it certain, and it never arrives on command.** Every ask and every scene stays, including Mio's "ask it nicely", which is too good to lose. What changes is the arrival: it comes after a breath, or on its own, or not at all, and Sho is honestly unsure whether the asking did it.
+- **Arc 1 (ch 6, 19):** it isn't his yet. It comes on its own or not at all, and asking does nothing ("So the eye didn't take requests." "Don't ask it. Be ready for both."). Keep: this is the partial awakening before he learns how.
+- **Arc 2 (ch 29):** he can force it, at a high price. At 22-21 he is run down and nothing comes; at set point he pulls, it comes, and the nail and the nosebleed pay for it. Keep as written.
+- **Arc 3 (ch 37, 42, 44, 49, 51, 52):** he asks between rallies and it comes, cheaper each time. Ch 44 shows the choice ("He didn't ask again."). Ch 49 shows the limit that matters: it came, and it went to the loudest body on the court, the decoy. Ch 51's third ask of the day comes slower (E051-01). Ch 52 keeps "on purpose" and adds the tired end of the day (E052-03).
+- **Arc 4 (qualifiers):** it comes more and more often, still between rallies; an on-time ask in the middle of a rally stays out of reach (05_power_system's one late mid-rally ask in the final is the near miss).
+- **Nationals:** full awakening. He can call it in a rally and it comes on time, for as long as his stamina lasts.
 
-- Ch 6, 19, 29 (22-21): asks that fail. Keep.
-- Ch 29 (set point): "pulled... It came" becomes it coming on its own through the nail (E029-05).
-- Ch 44: keep the ask; add one beat of doubt about the cause (E044-02).
-- Ch 49: nothing comes; he remembers "Don't ask it", lets go, and then it comes and reads the decoy (E049-03).
-- Ch 51: nothing for a breath, then on its own; "easily" goes (E051-01).
-- Ch 52: "The other two times I asked, and it came. I don't know if the asking did it." Mio's ledger says "2 asked" (E052-03, E052-04).
+Withdrawn Dec 12: E029-05, E044-02, E049-03, E052-04. Question 1 (Arc 4 frequency) and Question 2 (when control arrives).
 
-Question 2.
+### E4. Its limits, and what Sho does then (Proposed, revised Dec 12)
 
-### E4. When it fails, and what Sho does then (Proposed)
+The eye is an edge, and its limits are real: it reads one body a blink early, it never shows a landing spot, a decoy who really swings fools it, it can't read blockers, and it gives out when he is run down. The book already shows Sho surviving those limits; the plan keeps that.
 
-It has to fail at moments that matter, and Sho has to survive it. The book already does this well; the plan keeps it and adds to it.
-
-- **Where it fails:** ch 6 match point, ch 18 (it clashes with his scan and freezes his feet), ch 19 on request, ch 29 at 22-21 and on some rallies of set 2 (E029-02, E029-03), ch 40 (Kenma uses the stop against him), ch 49 match point (it reads Yamamoto, the decoy, and Kenma dumps).
+- **Where the limits show:** ch 6 match point and ch 19 (Arc 1, not his yet), ch 18 (it clashes with his scan and freezes his feet), ch 29 at 22-21 (run down), ch 40 (Kenma uses the stop against him), ch 49 match point (it reads Yamamoto, the decoy, and Kenma dumps).
 - **What he does then:** the old tools. Tape memory, the map, the plain read ("the old way, the film-room way" in ch 29), his voice calling the court, serve targeting, the fake stop (ch 49), Yaku's feet, the block's shadow. Ch 50's kill and ch 51's last ball are won or lost without the eye, which is right.
-- **Rule kept from the plan:** "The eye loses on the page in every match after Ougiminami. If a draft has the eye winning a big point, rewrite it so the arms win."
-- Tanaka's memory in ch 34 must not undo the ch 29 softening (E034-01).
+- **Big points:** the eye can set up a big point, and the arms, the map or a teammate still finish it. The Arc 4 plan's "The eye loses on the page in every match after Ougiminami" conflicts with "comes more and more often in the qualifiers": Question 1.
+- Tanaka's memory in ch 34 must not turn set 2 into a perfect run (E034-01).
 
-### E5. How it grows (Proposed)
+Withdrawn Dec 12: E029-02.
 
-It grows through drills, film and losses, never through counts, levels or names. What grows is how often it comes when he is calm, how long it holds, and how small and late the cost is. What never grows on the page is a number.
+### E5. How it grows (Proposed, revised Dec 12)
+
+It grows through drills, film, rest and losses, never through counts, levels or names. What grows is how cheap it is, how long it holds, and (from Arc 4) how often it comes, until it fully awakens at nationals (E2, E3). What never grows on the page is a number.
 
 | On the page now | Replacement |
 |---|---|
@@ -71,8 +95,10 @@ It grows through drills, film and losses, never through counts, levels or names.
 | "all six... three more than he'd held last night" (ch 48) | "because he'd watched them for a week" (E048-01) |
 | Doctor: "Like any muscle you train." (ch 43) | Keep, plus "And like any muscle, they can still be pushed too far." (E043-02) |
 | Doctor: "if June was 100, today's about 120" (ch 43) | Keep, framed as a number she makes up for Mio (E043-03) |
-| "2 on purpose" in Mio's ledger (ch 52) | "2 asked" (E052-04) |
+| "2 on purpose" in Mio's ledger (ch 52) | Keep. Ch 52 adds that the last one came slower (E052-03) |
 | "Observation Haki" as his working name | See E6 |
+
+The doctor's extra line (E043-02) ties what is left of the cost to stamina, which is the same rule as E2.
 
 Bible "training markers: players held in 1 look (4, then 6, then 8)" stays a planning note only.
 
@@ -93,13 +119,13 @@ The ears stay a separate, capped tool: 11 out of 20 (ch 36), useless in a loud g
 
 ### E8. Where the eye appears, ch 1 to 52 (Proposed)
 
-"Fire" means the gym goes quiet on a player. "Fail" means he asks or needs it and it doesn't come or misleads him. "Mention" means one line that keeps the eye in the reader's mind.
+"Fire" means the gym goes quiet on a player. "Fail" means it misleads him, or he needs it and it doesn't come (Arc 1, before it is his, or when he is run down). "Mention" means one line that keeps the eye in the reader's mind.
 
 | Ch | Eye | Ch | Eye |
 |---|---|---|---|
 | 1 to 4 | Quiet. Film brain and plain reads lay the floor | 27 | Mention ("He hadn't asked it.") |
 | 5 | Fire twice and fail; burning, lost depth | 28 | Quiet. The plain read he sat on |
-| 6 | Fail at match point; the one guess at its cause | 29 | Fire held with the map, some rallies only; fails at 22-21; comes on its own at set point through the nail; nosebleed once |
+| 6 | Fail at match point; the one guess at its cause | 29 | Fire held with the map every rally while the cost climbs; gives out at 22-21, run down; he forces it at set point and it comes; nosebleed once |
 | 7 | Quiet (Ennoshita) | 30 to 34 | Mention: the cost, seen by Mio, the doctor, Ukai, Tanaka |
 | 8 | Optional mention (checking his eyes after ch 5 and 6) | 35 | Mention: recovery, the rules, "Build the map so I don't need the eye" |
 | 9 | Mention as is | 36, 37 | Quiet (ears) |
@@ -107,16 +133,16 @@ The ears stay a separate, capped tool: 11 out of 20 (ch 36), useless in a loud g
 | 11 | Mention as is | 39 | Fire on Bokuto; small cost with a reason |
 | 12, 13 | Quiet | 40 | Fire (Kenma's side) and fail: the tell used against him |
 | 14 | Mention: he reads Asahi with tape alone (E014-01) | 41, 42 | Mention (the tape; Ikkei's "the other thing") |
-| 15 | Quiet (Asahi's moment) | 43 | Fire, holds two rallies, small cost |
-| 16 | Mention as is | 44 | Fire after an ask, cause unclear |
+| 15 | Quiet (Asahi's moment) | 43 | Fire, holds two rallies; almost free, earned by the doctor |
+| 16 | Mention as is | 44 | Fire on his ask; he chooses not to ask again |
 | 17 | Quiet | 45 | Fire (Ukai's side), the hand-up test |
 | 18 | Fire with body cues; clash with the scan; small sting | 46 | Mention ("Not today") |
-| 19 | Fail on request, then fire uninvited, with body cues | 47 | Quiet ("He left the eye alone.") |
+| 19 | Asking does nothing yet (Arc 1); then it fires uninvited, with body cues | 47 | Quiet ("He left the eye alone.") |
 | 20 to 23 | Quiet | 48 | Fire uninvited at match point, with the map |
-| 24 | Fire on Aone; gives him nothing | 49 | Ask, nothing, then it comes and reads the decoy: fail |
+| 24 | Fire on Aone; gives him nothing | 49 | Fire on his ask; it reads the decoy: fail |
 | 25, 26 | Quiet | 50 | Quiet. The map and the arm win |
-| | | 51 | Fire after a breath, small cost; quiet at match point |
-| | | 52 | Mention: his own small description; Mio's name |
+| | | 51 | Fire on his third ask of the day, slower; tired eyes; quiet at match point |
+| | | 52 | Mention: his own small description, the tired end of the day; Mio's name |
 
 ### E9. Every firing shows a body (Proposed)
 
@@ -197,9 +223,9 @@ Canon reads, fixes and turning points stay with their owners, and Sho's part is 
 
 The pattern stays at most once an arc. Takeda works "the path" out himself (D027-01, D027-02). In ch 45 Tanaka asks the serve question, so Ukai's answer becomes coaching Tanaka can use (D045-02).
 
-### D9. The ace line (Proposed)
+### D9. The ace line (Proposed, revised Dec 12)
 
-One short line in each receive-only chapter where the ace path goes quiet: ch 16 (D016-01), ch 17 (D017-01), ch 27 (D027-03), ch 41 (D041-01). From ch 45 on it is strong. The competition should also be visible from Tanaka's side (Question 19).
+Steered to Sho's player identity (above). Every chapter keeps at least one line of the ace, and the ace work on the page is the real kind: a reach test somebody writes down (ch 14, D014-03), Kageyama's ten sets and "Second step. Better." (ch 22), the arm drill in the yard (ch 30, D030-05), the gap between his arms and Bokuto's, and the want to close it (ch 44, D044-04), Ukai seeing the arm swing (ch 45), the high bad ball on the last day (ch 50) and his back-row swing at match point (ch 51) and the weight room from Monday (ch 52). Where a receive chapter goes quiet, one short line keeps him an outside hitter who means to score: ch 16 (D016-01), ch 17 (D017-01), ch 27 (D027-03), ch 41 (D041-01). The competition should also be visible from Tanaka's side (Question 19).
 
 ### D10. Body, food and solo work (Proposed)
 
@@ -231,16 +257,13 @@ Kenma is "three, after Oikawa and Ennoshita" (D017-04). The ch 52 copy slip "Sho
 Past decisions aren't automatically right. Each item: the quote, the damage, the recommendation.
 
 1. **Bible, Oct 30:** "it works like any muscle... as his body and training catch up it becomes his to control. The early burning is a body meeting a new demand, and it fades."
-   Damage: every summoning in Arc 3 grows from "his to control".
-   Recommendation: change. Keep "pure talent, not a debuff" and "it adapts". Drop "becomes his to control". "It fades" becomes "it gets smaller and comes later in the day".
+   Revised Dec 12: keep. This is Ganesh's rule: the burning fades through Arc 3 and it becomes his to control at nationals. Add one line: "It always depends on his stamina."
 2. **Bible doctrine:** "In Arc 3... by the end he can invite it." Growth table: "he can invite it in calm moments".
-   Damage: the eye on request (ch 44, 49, 51, 52).
-   Recommendation: change to "by the end he knows what makes it more likely, and he asks. Sometimes it comes."
+   Revised Dec 12: keep. When he asks, it comes (ch 37, 44, 49, 51). Add: "Each ask draws on his stamina; late in a long day it comes slower."
 3. **Bible, Conditioned stage:** "it often comes | Tired eyes after a long day... Nothing more".
-   Recommendation: keep the cost; "often" becomes "sometimes".
+   Revised Dec 12: keep as written. It matches the stamina rule.
 4. **Arc 3 outline, ch 43:** "The eye holds 2 rallies without soreness for the 1st time." Growth table: "Soreness that fades, then stops."
-   Damage: zero cost in the same chapter as the first long hold is the shape of a level-up.
-   Recommendation: "with less soreness than ever"; "fades, then is small and late".
+   Revised Dec 12: keep. The doctor's line in the same chapter earns it, and E043-02 adds that a muscle can still be pushed too far. The old finding against it (E043-05) is withdrawn.
 5. **Bible, training markers:** "players held in 1 look (4, then 6, then 8)".
    Damage: on the page it reads as a capacity stat (ch 47, 48).
    Recommendation: keep as a planning note, never in prose.
@@ -250,11 +273,10 @@ Past decisions aren't automatically right. Each item: the quote, the damage, the
 7. **Weapons tables (Arc 3 and Arc 4) and the Arc 4 rule "each used once in prose".**
    Damage: none yet in the prose. A named technique in Sho's head would be a power name.
    Recommendation: keep the names as planning labels only; drop "each used once in prose".
-8. **Arc 4 power rules:** "It never hurts."
-   Damage: ends the hand-up rule and Mio's Hurt column.
-   Recommendation: "It rarely hurts now; after a long day it leaves tired eyes, and the hand still goes up if it burns." Keep the time cost and "the eye loses on the page in every match after Ougiminami" (Question 1).
-9. **planning/arc4/05_power_system.md, section 5:** "Full awakening Lv1 = on command, mid-rally".
-   Recommendation: drop "on command". The file's old event table is out of date with the chapters.
+8. **Arc 4 power rules:** "It never hurts. In a long match its cost is time."
+   Revised Dec 12: keep. Time and tired eyes are the stamina price. The same file's "The eye loses on the page in every match after Ougiminami" and "about 1 eye moment per match, often 0" conflict with "comes more and more often in the qualifiers" (Question 1).
+9. **planning/arc4/05_power_system.md, section 5:** "Full awakening Lv1 = on command, mid-rally, 1 player, about 0.5 s ahead; cost: about 3 clean reads per set before it blurs", set up in Arc 4 and spent at Inarizaki (Arc 5).
+   Revised Dec 12: keep the event and the timing, which match "fully awakens at nationals and he can control it". Drop the "Lv1" label (levels are retired) and keep "3 clean reads per set" as a planning note only, never a count on the page (Question 2). The file's old event table is out of date with the chapters.
 10. **Bible, "Who reads Sho, and what they think it is".**
     Damage: nine people whose Arc 3 job is reading Sho; Kenma, Bokuto and Oikawa lose their canon focus.
     Recommendation: keep the table; add "What they still look at first"; cap one special read per person per arc (D4).
@@ -309,8 +331,8 @@ Past decisions aren't automatically right. Each item: the quote, the damage, the
 
 Each one has a recommended answer. The findings that depend on an answer say so in their notes.
 
-1. **The cost rule.** Does the eye keep a small body cost to the end of Arc 3 (my pick), or is it free from ch 43 on as the plan says? And should Arc 4's "It never hurts" become "rarely hurts; tired eyes after a long day"?
-2. **Asking.** Asking makes it likelier and never certain; every ask and scene stays, only the arrival changes (ch 29, 44, 49, 51, 52). Is that the line you want?
+1. **Arc 4: how often the eye comes.** The Arc 4 plan keeps it small: about one eye moment per match, often none, losing on the page in every match after Ougiminami, and fading in the final. You said it comes more and more often in the qualifiers. My pick: it comes in most matches and wins small things (a dig, a clean first pass off a scouted server, the read that sets up a point); the arms, the map or a teammate still finish the big points; the five-set final keeps the stamina fade. Should `planning/arc4/05_power_system.md` change to that?
+2. **When control arrives.** The plan keeps every Arc 4 ask between rallies, with one ask in the middle of a rally in the final that comes too late, and gives Sho the first on-time call in a rally at Inarizaki, at the first-year Spring High (Arc 5). Is that the nationals you mean (my pick)? And should the plan's "about 3 clean reads per set" stay a planning note, never a count on the page (my pick)?
 3. **The name.** "Observation Haki" only in ch 5 and ch 52, with the ch 19 notebook entry changed even though its Continuity block protects it? And should Mio's box carry into Arc 4, or should Sho's "It doesn't need a name" win? My pick: change ch 19, 24 and 35; let Sho's line win.
 4. **The nosebleed.** Keep it once in ch 29 (my pick), or cut to the depth loss alone?
 5. **Landing spots.** The Dec 4 sweep kept "knows where the ball is going"; this design says the eye reads the body and the place comes from tape and the map. Which wins? It decides E005-01, E029-01 and E029-04.
@@ -329,3 +351,4 @@ Each one has a recommended answer. The findings that depend on an answer say so 
 18. **Ch 23, the first float.** Sho's first official float serve comes before Yamaguchi's. My pick: keep it; Sho's is visibly worse.
 19. **Tanaka's side of the ace path.** One beat where Tanaka wants the spot back, in Arc 3 or saved for Arc 4?
 20. **Ch 45, Ukai's POV.** New material: a second thread that isn't Sho (Hinata and Kageyama's quick, or Asahi's jump serve), about a third of the chapter. Add it?
+21. **Sho's role at first-year nationals** (added Dec 12). The approved target calls him "the ace who's already there" at first-year nationals. The bible's ace path calls him "sub ace who matters" at Arc 5, and in canon Asahi is Karasuno's ace at that Spring High, with Tanaka beside him; canon changes only slightly. My pick: Asahi keeps the title and his canon moments, and Sho is the receiving outside hitter who wins rallies and scores the bad ball, an ace in how he plays, with his minutes and his big points shared with Asahi and Tanaka (Arc 4's "Tanaka gets his own answer every time Sho comes off"). Does that match what you mean, or should Sho be the team's first option by then?

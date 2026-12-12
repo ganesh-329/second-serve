@@ -1,6 +1,6 @@
 # Tracker
 
-One row per finding. Mark Status as each finding is applied, changed or declined (for example "applied", "applied, changed", "declined: reason"). Every finding gets handled.
+One row per finding. Mark Status as each finding is applied, changed or declined (for example "applied", "applied, changed", "declined: reason"). Every open finding gets handled. Withdrawn rows need nothing.
 
 | ID | Chapter | WN file | Pass | Category | Severity | Design point | Status |
 |---|---|---|---|---|---|---|---|
@@ -26,6 +26,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D013-02 | 13 | 026_Bag_of_rice.md | depth | Knowledge: Trying | Medium | D10 | open |
 | D013-03 | 13 | 026_Bag_of_rice.md | depth | Overheard | Medium | D5 | open |
 | D013-04 | 13 | 026_Bag_of_rice.md | depth | Overheard | Low | D5 | open |
+| D014-03 | 14 | 027_Neighborhood.md | depth | Ace: Target | Low | D9 | open |
 | E014-01 | 14 | 027_Neighborhood.md | eye | Vanishes | Low | E8 | open |
 | D014-02 | 14 | 028_You_called_it.md | depth | Canon routed | Low | D7 | open |
 | D015-01 | 15 | 029_Call_for_the_ball.md | depth | Overheard | Medium | D5 | open |
@@ -38,7 +39,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D017-04 | 17 | 032_Prime_number.md | depth | Continuity: Count | Low | D12 | open |
 | D018-01 | 18 | 033_Garbage_Dump.md | depth | Clocking | Low | D4 | open |
 | E018-02 | 18 | 033_Garbage_Dump.md | eye | Vague | Medium | E9 | open |
-| E018-03 | 18 | 033_Garbage_Dump.md | eye | Cost | Medium | E2 | open |
+| E018-03 | 18 | 033_Garbage_Dump.md | eye | Cost | Low | E2 | open |
 | D018-04 | 18 | 033_Garbage_Dump.md | depth | Canon routed | Medium | D7 | open |
 | D019-01 | 19 | 034_Not_a_team_yet.md | depth | Quip | Low | D4 | open |
 | E019-02 | 19 | 034_Not_a_team_yet.md | eye | Gives answer | Low | E1 | open |
@@ -68,10 +69,10 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D028-04 | 28 | 050_Small_wave.md | depth | Clocking | Medium | D4 | open |
 | D028-05 | 28 | 050_Small_wave.md | depth | Clocking | Medium | D4 | open |
 | E029-01 | 29 | 051_Set_two.md | eye | Stock line | Medium | E1 | open |
-| E029-02 | 29 | 051_Set_two.md | eye | Power-up | High | E4 | open |
-| E029-03 | 29 | 051_Set_two.md | eye | Vague | Medium | E4 | open |
+| E029-02 | 29 | 051_Set_two.md | eye | Power-up | none | E4 | withdrawn Dec 12 (no change) |
+| E029-03 | 29 | 051_Set_two.md | eye | Vague | Low | E9 | open |
 | E029-04 | 29 | 051_Set_two.md | eye | Vague | Low | E1 | open |
-| E029-05 | 29 | 052_Jump_serve.md | eye | Called on command | High | E3 | open |
+| E029-05 | 29 | 052_Jump_serve.md | eye | Called on command | none | E3 | withdrawn Dec 12 (no change) |
 | E029-06 | 29 | 052_Jump_serve.md | eye | Vague | Medium | E9 | open |
 | D030-01 | 30 | 053_The_rail_Mio.md | depth | Clocking | Medium | D4 | open |
 | D030-02 | 30 | 053_The_rail_Mio.md | depth | Clocking | Low | D4 | open |
@@ -104,10 +105,11 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | E043-02 | 43 | 079_Saitama.md | eye | Power-up | Medium | E5 | open |
 | E043-03 | 43 | 079_Saitama.md | eye | Counted | Low | E5 | open |
 | D043-04 | 43 | 079_Saitama.md | depth | Clocking | Low | D4 | open |
-| E043-05 | 43 | 081_The_wrong_sound.md | eye | Cost | High | E2 | open |
+| E043-05 | 43 | 081_The_wrong_sound.md | eye | Cost | none | E2 | withdrawn Dec 12 (no change) |
 | D043-06 | 43 | 081_The_wrong_sound.md | depth | Canon moment routed through Sho | Low | D7 | open |
+| D044-04 | 44 | 082_The_third_gym.md | depth | Ace: Target | Low | D9 | open |
 | D044-01 | 44 | 082_The_third_gym.md | depth | Clocking | Low | D4 | open |
-| E044-02 | 44 | 083_Moonrise.md | eye | Called on command | High | E3 | open |
+| E044-02 | 44 | 083_Moonrise.md | eye | Called on command | none | E3 | withdrawn Dec 12 (no change) |
 | D044-03 | 44 | 083_Moonrise.md | depth | Benching for Sho | Medium | D6 | open |
 | D045-01 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Clocking | Low | D4 | open |
 | D045-02 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Takeda asks / Ukai explains | Medium | D8 | open |
@@ -117,16 +119,16 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D048-02 | 48 | 091_Four_into_one.md | depth | Clocking | Low | D4 | open |
 | D049-01 | 49 | 092_The_lie.md | depth | Canon moment routed through Sho | Medium | D7 | open |
 | D049-02 | 49 | 092_The_lie.md | depth | Clocking | Low | D4 | open |
-| E049-03 | 49 | 093_Third_try.md | eye | Called on command | High | E3 | open |
+| E049-03 | 49 | 093_Third_try.md | eye | Called on command | none | E3 | withdrawn Dec 12 (no change) |
 | D049-04 | 49 | 093_Third_try.md | depth | Canon moment routed through Sho | Medium | D7 | open |
 | D049-05 | 49 | 093_Third_try.md | depth | Clocking | Low | D4 | open |
 | D050-01 | 50 | 094_The_last_game.md | depth | Quip | Low | D7 | open |
 | D050-02 | 50 | 094_The_last_game.md | depth | Overheard talk | Low | D5 | open |
 | D050-03 | 50 | 095_Either_life.md | depth | Clocking | Medium | D4 | open |
 | D050-04 | 50 | 095_Either_life.md | depth | Clocking | Low | D4 | open |
-| E051-01 | 51 | 096_Deciding_set.md | eye | Called on command | High | E3 | open |
+| E051-01 | 51 | 096_Deciding_set.md | eye | Cost | Medium | E2 | open |
 | E051-02 | 51 | 096_Deciding_set.md | eye | Cost | Medium | E2 | open |
 | D052-01 | 52 | 098_Barbecue.md | depth | Typo: Doubled "Sho said" | Low | D12 | open |
 | D052-02 | 52 | 099_Four_puddings.md | depth | Nutrition: He knows what the week cost | Low | D10 | open |
-| E052-03 | 52 | 099_Four_puddings.md | eye | Called on command | High | E3 | open |
-| E052-04 | 52 | 099_Four_puddings.md | eye | Counted | Medium | E5 | open |
+| E052-03 | 52 | 099_Four_puddings.md | eye | Cost | Low | E2 | open |
+| E052-04 | 52 | 099_Four_puddings.md | eye | Counted | none | E5 | withdrawn Dec 12 (no change) |
