@@ -7,6 +7,8 @@ The book was drafted by Claude and then improved over many passes. Mistakes have
 
 Take your time. Use subagents for the readers below and work in parallel where you can. Save everything as Markdown files in the repo, as described under "Where to save", so the fixes can be made from them later. Don't paste reports into chat.
 
+You do most of the work. After you, a Claude Code session will check each fix and apply it. Its time is limited, so you draft every fix ready to apply, and it acts as the editor: it accepts, adjusts or rejects. Draft with care, because a weak draft costs more to fix than no draft.
+
 ## Why this review
 
 Haikyuu!! lives on its cast. Fans read for Tanaka, Noya, Tsukishima, Daichi and the rest as much as for the lead, so every canon character has to sound like themselves, keep a real place in the story, and never turn into a one-note joke.
@@ -21,6 +23,8 @@ Two more worries. Characters get a strong introduction and then fade (Tsukishima
 - The wiki: haikyuufandomcom-20200223-history.xml.7z in the repo root is a full dump of the Haikyuu!! fandom wiki with every page's history. Extract it with your code tools. The latest revision of many character pages is vandalized or cut down to a stub, so for each page use its largest revision. Episode pages hold detailed plots. If you can't open the dump, tell me and stop.
 - Part A readers also read these sections of "story bible.md": "The heart of the story", "Sho's place on the team", "Voice sheet (early series)", "How these people talk", "Soul sheet", "Noun KB: characters", "Original nouns: Sho and his eyes", "Canon and divergence" and "Canon voices (short notes)".
 - The Part B reader reads everything listed under Part B.
+- The Webnovel split: branch duet/webnovel, folder webnovel/ (files 001 to 099). The book's chapters were split into shorter Webnovel chapters there, with the prose copied word for word. Use it only to map each finding to its Webnovel file (see "Webnovel map").
+- Before drafting any fix, read the style rules: the sections "Plain English", "Japanese words", "Style rules", "Lessons from my corrections" and "Working with Ganesh" in NEW_CHAT_PROMPT.md, and all of planning/editorial/AI_PATTERNS.md. Every line you draft must follow them.
 - Never edit a chapter, the bible or any existing file. Only add new files in the review folder.
 
 ## Protect the story's direction
@@ -117,7 +121,10 @@ One finding per line, beat or rule, in this shape:
   Line: "YOU DUG IT! YOU DUG IT AND YOU YELLED AT THE CAPTAIN!"
   Why: one or two plain sentences on what's wrong.
   Evidence: wiki page name and a short quote (canon), or bible section and a short quote (original characters).
-  Direction: one sentence on what the fixed line should do (for example "a short, proud line to Sho, said at normal volume"). Don't write the new line.
+  WN: 094_Some_title.md
+  Old: the exact text to replace, copied from arc3.md, long enough to be unique in that file.
+  New: your drafted replacement.
+  Note: anything the editor should know (optional).
 
 Part B findings use this shape:
 
@@ -126,11 +133,25 @@ Part B findings use this shape:
   Conflicts with: path, section heading, and the exact text.
   Dates: the dates on each, if any.
   Current: which one looks current and why, or "Question for Ganesh".
-  Direction: one sentence on what the fix should do. Don't rewrite the file.
+  Old: the exact text to replace.
+  New: your drafted replacement, or "Question for Ganesh" with the options.
 
 IDs: Part A findings use V, the three-digit chapter number, and a running number within that chapter (V048-01, V048-02). Part B findings use R and a running number (R001). No two findings may share an ID, so give each reader its own block of numbers or renumber at the end. If a finding is one case of a wider pattern, add "Pattern: P03" (see patterns.md below).
 
-Quote lines and rules exactly; never paraphrase. Severity: High means a fan would notice and wince, or a rule would steer future chapters wrong. Medium means something feels off. Low means polish.
+Quote lines and rules exactly; never paraphrase. "Old" must match the file character for character (copy it, don't retype it), so the fix can be found and applied with a search. For a missing line or a moment that needs adding, "Old" is the line it goes after and "New" is that line plus the addition.
+
+## Drafting fixes
+
+- Make the smallest natural fix. Change only what the finding needs; keep the rest of the sentence, the plot beat, the score and every fact a later chapter relies on (the chapter's Continuity block lists them).
+- Never cut dialogue to fix it. Rewrite it into a fuller line in the character's voice.
+- Write in plain, everyday English that reads well aloud. No em dashes or en dashes, no "not X but Y" shapes, numbers as words except scores, times, money and jersey numbers.
+- Keep fixes in a pattern consistent with each other and with the pattern's decision in patterns.md.
+- Additions stay short: a line or a small beat, never a new scene. If a finding needs a new scene, mark it "Question for Ganesh" and describe the scene in two sentences.
+- Never draft a fix that changes a plot fact, a score, a canon outcome or a decision Ganesh made. Mark those "Question for Ganesh".
+
+## Webnovel map
+
+The fixes land in the book first and are copied to the Webnovel files later. So for every Part A finding, search the webnovel/ folder on duet/webnovel for the quoted line and give the file name in "WN". If the line isn't found word for word (the Webnovel copy may already have been changed), write "WN: not found" and the file it most likely sits in. Also save webnovel_map.md: a table of book chapter to Webnovel files (for example "Ch 48 | 094, 095, 096"), built from where each chapter's first and last lines appear. Severity: High means a fan would notice and wince, or a rule would steer future chapters wrong. Medium means something feels off. Low means polish.
 
 ## Where to save
 
@@ -142,7 +163,7 @@ Save everything in a new folder, planning/reviews/full_review/, on the same bran
 - rules_audit.md: every Part B finding, grouped by file.
 - audit.md: the auditor's tables and lists.
 - patterns.md: problems that run across many chapters or files, such as Tanaka's shouting, a catchphrase reused book-wide, or a bible line that caused it. Give each an ID (P01, P02...), say what the pattern is and what it should be instead (with evidence), and list every finding ID that belongs to it. Patterns are fixed as a group, so one decision covers all the lines. Where a pattern comes from a bible or rule line, link that R finding.
-- TRACKER.md: one table row per finding, V and R alike, with columns ID | Chapter or file | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update it (fixed, kept, or asked), so nothing gets lost.
+- TRACKER.md: one table row per finding, V and R alike, with columns ID | Chapter or file | WN file | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update it (fixed, kept, or asked), so nothing gets lost.
 - SUMMARY.md, written last: the patterns ranked by how much they hurt the book; the twenty single findings that matter most, ranked, by ID; totals by severity; the characters who fade, with chapter ranges; every "Question for Ganesh"; and anything the readers disagreed on.
 - README.md: what each file is, and this order for applying the fixes: first the Part B fixes to the bible and rules (so the cause is fixed before the chapters), then the patterns, then every remaining finding, chapter by chapter from 1 to 52 through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
 
