@@ -172,9 +172,9 @@ In the hallway afterward the team stood around the vending machines in their tra
 
 "I'm the ace, but..." Asahi said. "Everyone out there was a hero. Really."
 
-Hinata turned around to Suga. "That was Suga-san's idea! Holding the jump half a beat!"
+Hinata turned around to Suga. "That was Suga-san's idea! He told us before the match! Hold the jump half a beat and they go up too early!"
 
-Suga was folding his towel. He smiled. "I'd like to win one with my own toss someday, though."
+Suga was folding his towel. He smiled at Hinata, then looked back at the court they had just left. "Someday I'd like to win one out there. With my own toss."
 
 Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 

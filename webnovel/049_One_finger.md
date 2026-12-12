@@ -134,7 +134,7 @@ Kageyama was standing at the net with his hands at his sides, opening and closin
 
 Before Tsukishima served, Sho saw Kageyama's right hand go behind his back. One finger. Hinata, at the net, nodded at nothing.
 
-Karasuno served first. Tsukishima put it in, a plain float, safe, at Seijoh's libero, and Seijoh's pass went up nicely to Oikawa. Oikawa set the left side to their number 3, Hanamaki, who hit cross, hard, and Daichi dug it. It came up a little off the net toward the 3-meter line, and Kageyama ran under it.
+Karasuno served first. Tsukishima put it in, a plain float, safe, at Seijoh's libero, and Seijoh's pass went up nicely to Oikawa. Oikawa set the left side to their number 3, Hanamaki, their other wing spiker, who hit cross, hard, and Daichi dug it. It came up a little off the net toward the 3-meter line, and Kageyama ran under it.
 
 Hinata's mouth stayed shut. All set 1 he'd yelled on his way in, and now there was just the squeak of his shoes. Hinata was already in the air on the right side when the ball left Kageyama's hands, fast and flat. Kindaichi was across from him. Kindaichi bent his knees to go, and then held, because he'd been waiting for a word that didn't come. When he went it was a quarter-beat late. Hinata's hand was already through the ball. It hit the floor behind Kindaichi's heels and went into the boards.
 
