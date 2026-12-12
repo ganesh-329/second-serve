@@ -1590,13 +1590,13 @@ These change Ganesh's rules, so he approves them before anything else (see READM
 - One nosebleed, ch 29 (Dec 12): no rule file plans another.
 - Calendar, "Monday Ukai names in ch 52": ch 52:180 "Monday. Seven in the morning" agrees.
 - Exam pass line 30, Nekoma practice match of 3 games, Inter-High final 22-25, 23-25, Sho on the wing never a hidden opposite (Nov 13): no conflicts found.
-- No status cards, letter grades or named stages (Nov 22): rule files agree; only handofff's "Serve still D." (R010) and the ch 17 card kept as history remain.
+- No status cards, letter grades or named stages (Nov 22): rule files agree; only handofff's "Serve still D." (R028) and the ch 17 card kept as history remain.
 - Takeda-sensei in all narration (Dec 10), "around" for direction (Dec 7), numbers as words (Dec 4), Japanese words in the glossary (Dec 11): consistent across CLAUDE.md, NEW_CHAT_PROMPT.md, PROJECT_INSTRUCTIONS.md and editorial-review.
 - How these people talk, rules 1 to 10 (Oct 30): sound; the problems come from outline rows and thread lists that quote lines (P20), and from the missing volume rule (P02).
 - Fix with a story beat, not a patch (Dec 12): present in CLAUDE.md, NEW_CHAT_PROMPT.md, PROJECT_INSTRUCTIONS.md, loop-constraints, GOAL.md and both skills.
 - Book and Webnovel stay in step (Dec 12): present in CLAUDE.md, handofff.md, loop-constraints.
 - Conditioned stage "Tired eyes after a long day, like tired legs. Nothing more": design item 3 keeps it, and it fits the stamina rule.
-- POV rules (one character, close third, never two in a row, no interludes, Dec 11): sound; only the "first POV" pointers are stale (R035, R021, R027, R041).
+- POV rules (one character, close third, never two in a row, no interludes, Dec 11): sound; only the "first POV" pointers are stale (R010, R036, R006, R016).
 - Protected canon moments with their owners (Dec 10): the bible's Guardrails and Who reads Sho agree with design.md.
 
 ### Arc plans (reader 7b)
@@ -1611,7 +1611,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
 - The knee told before practice (ch 60) pays SHO 2's "*Knees: anything hurts, hand up. Tell Coach 1st. Same day.*" and ch 33's hand-up rule.
 - The eye never reads a blocker in Arc 4: fits E1 and E4 (one body, a blink early) and ch 51, where Sho leaves the eye alone at match point.
 - Washijo's hook (ch 72 nod, ch 74 letter): matches design.md's "Washijo and Sho" without changing it.
-- Arc 4 minutes table: every Sho entry has a reason a reader can repeat, and Tanaka gets his answer each time (fits Q21's "reason on the page"); only the "some matches with none" part is open (R009).
+- Arc 4 minutes table: every Sho entry has a reason a reader can repeat, and Tanaka gets his answer each time (fits Q21's "reason on the page"); only the "some matches with none" part is open (R045).
 - Arc 3 outline rows 44, 45, 48, 51 and 52 match the chapters after the Dec 12 apply (first invite in ch 44, Ukai's "Burning?" in ch 45 and 46, Daichi's set in ch 48, Tanaka at match point in ch 51, "It's not really that" in ch 52).
 - Meat bun price in ch 74's plan (120 yen) matches ch 8 and ch 12.
 - Ch 64's thumb on the rewind, stopped at 9:00, is a ritual image used once; it isn't the "catch" design.md retires from 06_soul.
@@ -1622,24 +1622,24 @@ These change Ganesh's rules, so he approves them before anything else (see READM
 
 ### Rule files and the bible (reader 7a)
 
-1. Weapons names: design item 7 recommends "planning labels only, never in prose" for the Arc 3 and Arc 4 weapons lists. The chapters already never use them. Make it the rule (R038)?
+1. Weapons names: design item 7 recommends "planning labels only, never in prose" for the Arc 3 and Arc 4 weapons lists. The chapters already never use them. Make it the rule (R013)?
 2. Who reads Sho: design item 10 recommends a column "What they still look at first" and one special read per person per arc. Add it to the bible table?
 3. Design item 11 recommends a line "Ukai is right first at least as often as Sho." Add it to the bible's "Sho's place on the team"?
 4. Design item 17 recommends giving Bokuto's loudest attention back to Hinata (the ace path line "with Sho it's just "1 more!""). Yes or no?
-5. Tanaka's face lie: keep "Tanaka owns the face lie" in the weapons table as his beat, with the ch 49 row trimmed to one claim in his own words (R037)? Or drop the claim from ch 49 entirely?
-6. NEW_CHAT_PROMPT.md "The heart of it (my words)" holds the pointer "(the 1st is ch 15, Suga)". Did you write it, or may the editor fix the pointer (R006)?
+5. Tanaka's face lie: keep "Tanaka owns the face lie" in the weapons table as his beat, with the ch 49 row trimmed to one claim in his own words (R012)? Or drop the claim from ch 49 entirely?
+6. NEW_CHAT_PROMPT.md "The heart of it (my words)" holds the pointer "(the 1st is ch 15, Suga)". Did you write it, or may the editor fix the pointer (R024)?
 
 ### Arc plans (reader 7b)
 
-1. Kageyama's ch 58 beat (R012, R022): rebase it on ch 51's decoy run ("They believed it." "Next time I'm setting it."), on ch 50's kill, or add a back-row swing to Arc 3?
-2. The bible's Arc 4 rule "The eye loses on the page in every match after Ougiminami" (R008): add a one-line pointer to your Dec 12 answer now, or leave it until the Arc 4 pass?
-3. Which prelim match passes with no Sho at all (R009)? Recommended: Kakugawa.
-4. Ch 57's Shimada Sunday (R017): an ordinary short Sunday where the new thing is the jump, or the first Sunday back after a lapse?
-5. Ikkei's "old teammate on a broken ankle" (R014): drop the claim, or plant it in Arc 4 first?
+1. Kageyama's ch 58 beat (R052, R050): rebase it on ch 51's decoy run ("They believed it." "Next time I'm setting it."), on ch 50's kill, or add a back-row swing to Arc 3?
+2. The bible's Arc 4 rule "The eye loses on the page in every match after Ougiminami" (R044): add a one-line pointer to your Dec 12 answer now, or leave it until the Arc 4 pass?
+3. Which prelim match passes with no Sho at all (R045)? Recommended: Kakugawa.
+4. Ch 57's Shimada Sunday (R057): an ordinary short Sunday where the new thing is the jump, or the first Sunday back after a lapse?
+5. Ikkei's "old teammate on a broken ankle" (R054): drop the claim, or plant it in Arc 4 first?
 6. Map stages: the banners retire "Field map Lv1", and LONG_TERM C5 says the levels are gone, but the bible's "Eyes as a weapon" still has a named Meta Vision ladder (Scanning, Sound layer, Wide gaze, Half map, Full map) and the Arc 4 spine says "**Field map forms (Kagura Shingan)**" and "Field map down to Half map". Are "Half map" and "Field map" retired stage names, or planning labels that may stay?
-7. The weapon-name tables (R006, R007): planning labels only, or keep the one-use licence?
+7. The weapon-name tables (R038, R043): planning labels only, or keep the one-use licence?
 
 ### Continuity blocks (readers 7c)
 
-- Ch 17 and ch 49: is "the Little Giant's team never beat Nekoma" canon? Ch 49 (Dec 12) says it isn't, ch 17 still says it. The ch 17 block findings wait on this (see the arc1.md Continuity findings for ch 17).
-- Ch 2 and ch 52: the door-frame mark reads "Sho four." in ch 2 and "Sho 4" in ch 52 and the block. The finding goes with the digit; say so if you prefer the word.
+- Ch 17 and ch 49: is "the Little Giant's team never beat Nekoma" canon? Ch 49 (Dec 12) says it isn't, ch 17 still says it. The ch 17 block findings wait on this (R098, R099).
+- Ch 2 and ch 52: the door-frame mark reads "Sho four." in ch 2 and "Sho 4" in ch 52 and the block. R078 goes with the digit; say so if you prefer the word.
