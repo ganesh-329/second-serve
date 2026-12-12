@@ -74,7 +74,7 @@ Ukai's marker stopped on the whiteboard, and he lowered it. "Who told you that?"
 
 "I'd like to know," said Takeda-sensei, sincerely.
 
-"Sensei, NO," said Ukai.
+"Sensei, no," said Ukai.
 
 He turned back to Sho and narrowed his eyes.
 
@@ -92,7 +92,7 @@ Ukai jabbed the marker at him. "You. Receive. After practice, every day until th
 
 "Teacher's pet," Tsukishima murmured, from the back.
 
-"Pets get fed, Tsukishima-kun," Sho said. "It's strategy."
+"Yes," said Sho. "Coach, can I start tonight?"
 
 Yamaguchi snorted, then clapped a hand over his mouth. "Sorry, Tsukki."
 
@@ -112,7 +112,7 @@ Sho passed it. "My shoulders are perfect."
 
 "Kinoshita-san," said Sho, between balls, "are you counting my sins?"
 
-"Somebody has to."
+"Somebody has to. I had fourteen yesterday."
 
 "Ennoshita told us to count," said Narita.
 
@@ -126,7 +126,7 @@ They did it for twenty minutes. By the end, Kinoshita had stopped counting out l
 
 "Eleven," Kinoshita said.
 
-"Narita," said Sho, wiping his face on his shirt, "you're my favorite."
+"Narita-san," said Sho, wiping his face on his shirt, "you're my favorite."
 
 "I didn't do anything," said Narita.
 
@@ -212,11 +212,11 @@ On Friday, Tanaka decided it was his turn. He set up on the other side of the ne
 
 "Senpai," said Sho, picking himself up, "you're being mean."
 
-"I'm TEACHING. Get your hands up. You hit like a pancake."
+"I'm TEACHING. I watched your shoulders the whole time. They tell me where it's going."
 
-"A pancake doesn't have hands."
+"What do I do about it?"
 
-"EXACTLY."
+"Figure it out. AGAIN."
 
 On the walk to the club room afterward, Tanaka slung his towel over his shoulder and said, to the hallway ceiling, "Don't think I'm thanking you for the foot thing."
 
@@ -266,7 +266,7 @@ Sho turned around. "You're counting too?"
 
 "Noya says debts are sacred." Asahi rubbed the back of his neck. "He has a notebook."
 
-"Noya-senpai has a NOTEBOOK?"
+"Noya-san has a *notebook*?"
 
 "It's mostly drawings of Kiyoko-san."
 
@@ -310,13 +310,13 @@ Yamaguchi laughed, a startled little sound, and picked up another ball. Sho dran
 
 **Continuity (ch 20, 1st half)**
 
-- Split Nov 14 (Option B) from old ch 16; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in the 2nd half's old block below.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every spoken line kept. This half's facts and quotes still sit in ch 22's block (old ch 16's block). The prose now writes its counts as words (Dec 4 numbers rule): "Twenty laps.", "Two syllables of hope... nine of stomachache", "thirty times", "Nine shanks," "four of those against Date Tech", "Eleven," "fourteen times." "Thirteen.", the ninth try, "four times in a row", "six times in a row", "That's three."; ch 22's block keeps the old digits until ch 22's pass updates its quotes. Kept as digits: "190-something", "5 p.m.", "6:10", "6:00", "20 yen", "160 centimeters".
+- Split Nov 14 (Option B) from old ch 16; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in ch 22's block (the 2nd half's old block; ch 21's Yamaguchi chapter has sat between them since Dec 11).
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every spoken line kept. This half's facts and quotes still sit in ch 22's block (old ch 16's block). The prose now writes its counts as words (Dec 4 numbers rule): "Twenty laps.", (the Asahi stomachache count is gone from the page), "thirty times", "Nine shanks," "four of those against Date Tech", "Eleven," "fourteen times." "Thirteen.", the ninth try, "four times in a row", "six times in a row", "That's three."; ch 22's block keeps the old digits until ch 22's pass updates its quotes. Kept as digits: "190-something", "5 p.m.", "6:10", "6:00", "20 yen", "160 centimeters".
 - Tanaka's first foot-thing lesson is at 6:10 the morning after Nekoma (was "on Wednesday"; no weekday named), so it keeps ch 19's "Show me the foot thing." "Tomorrow, senpai." (match day May 6). On the bible's year shape (Mon Aug 19) May 6 is a Monday, so the lesson is Tuesday May 7 and "the Monday after Nekoma" is May 13; the chapter runs thread by thread. The next day Sho came at 6:00; Tanaka blocked him on Friday; Asahi and Yamaguchi are both Thursday.
 - The local channel's 5 p.m. rerun is of "last year's prelims" (the prose no longer says "highlights"; same fact, ch 22's block still says "prelim highlights").
-- Lines later chapters call back, all on the page here: "Foot lies. Hand tells the truth." (ch 25; ch 34 "Face lies if you make it."; ch 49 "FACE LIES!"); the FIGHTING SPIRIT shirt with the backward letter (ch 37); Sho's Date Tech read ("I think he guesses early"; ch 23's notebook keeps it as read and commit) and "Television." (ch 23, ch 24); Asahi's "nine of stomachache" and Ennoshita's count of the hand wipes (ch 22); "That's three." (the meat-bun count from ch 15's "You owe me 2 meat buns now."); Yamaguchi's float with Shimada on Sundays, which Sho set up in ch 15, and the toss height Sho means to steal (ch 23 "It's my height. I made it."); Tanaka at the gym before Sho every morning (ch 23); Ukai's unlit cigarette (ch 45); "At Golden Week you asked if I'd ever thought about doing this professionally." (ch 16).
+- Lines later chapters call back, all on the page here: "Foot lies. Hand tells the truth." (ch 25; ch 34 "Face lies if you make it."; ch 49 "FACE LIES!"); the FIGHTING SPIRIT shirt with the backward letter (ch 37); Sho's Date Tech read ("I think he guesses early"; ch 23's notebook keeps it as read and commit) and "Television." (ch 23, ch 24); Asahi's "Y-yeah. Smash." and Sho's *That was not the voice of a man about to smash anything* (ch 22's "Asahi's stomachache about Date Tech" calls back to this beat; the old "nine of stomachache" line is gone) and Ennoshita's count of the hand wipes (ch 22); "That's three." (the meat-bun count from ch 15's "You owe me two meat buns now."); Yamaguchi's float with Shimada on Sundays, which Sho set up in ch 15, and the toss height Sho means to steal (ch 23 "It's my height. I made it."); Tanaka at the gym before Sho every morning (ch 23); Ukai's unlit cigarette (ch 45); "At Golden Week you asked if I'd ever thought about doing this professionally." (ch 16).
 - Recommended fixes taken (Ganesh, Dec 4): Sho's "I don't lie about data. I lie about everything else." is now "I don't lie about data," said Sho. "Ask anyone." (negative-parallelism rule; ch 22's pass updates its block quote). Ukai: "Congratulations first. Then 'I told you so.'" (topper "In that order." cut). Ukai "narrowed his eyes" (van comparison cut). For ch 23's pass: "last week" for the bracket talk becomes "in May" in all three lines, and "2 sources" becomes "Two sources".
-- Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): Tanaka's "kata" is now "like it was a secret technique".
+- Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): Tanaka's "kata" became "like it was a secret technique" on Dec 4, and went back to "like it was a kata" under the Dec 11 glossary rule (Kata is in planning/publishing/GLOSSARY.md).
 
 ## Chapter 21: Don't wave goodbye (Yamaguchi)
 
@@ -665,15 +665,15 @@ He set him ten in a row on the left. High, perfect, the kind of set Satoshi used
 
 "Thank you, Kageyama-kun."
 
-From the doorway, Hinata, who had been on his way home, stopped dead. "Wait. WAIT. You're setting HIM extra?"
+From the doorway, Hinata, who had been on his way home, stopped dead. "Wait. Wait! You're setting *him* extra?"
 
 "He asked," said Kageyama.
 
-"He DIDN'T ask, I was RIGHT THERE!"
+"He didn't ask! I was right there!"
 
 "He asked with his face."
 
-"I have a face! I'm asking with my face RIGHT NOW!"
+"I have a face! I'm asking with my face right now!"
 
 "Your face is always asking."
 
@@ -689,7 +689,7 @@ Kageyama set him fifteen. Sho sat on the bench with his towel over his head and 
 
 Sugawara caught him in the club room afterward, folding practice bibs into the bin.
 
-"Same lineup as Nekoma," Sugawara said. "Ukai told me."
+"Same lineup as Nekoma," Sugawara said. "Coach told me."
 
 He said it like he was reading the lunch menu. He folded a bib into a perfect square.
 
@@ -773,6 +773,10 @@ He wrote it in big letters.
 
 Daichi pinched the bridge of his nose. Sugawara laughed so hard he had to hold onto Asahi, who was also crying a little and pretending he had something in his eye.
 
+Ennoshita stepped around the two of them to roll up his end of the banner. "Get up, Tanaka," he said, in his ordinary voice. "If you're still on the floor tomorrow, I'll have your spot."
+
+Tanaka got up so fast he nearly took Nishinoya with him.
+
 ---
 
 At home, Mio was crossing out June on the fridge calendar in red marker. Every day. Including the ones that hadn't happened yet. Her magnet sat on August like a flag.
@@ -846,7 +850,7 @@ He tapped the pen in the middle of the box, once, and left a small dot.
 - Home: Mio crosses out June; magnet stays on August. "The solstice is June 21st." "Teacher says July." "Are you going to win?" "Probably not all of it." "Then quit." "I'm helping him." Dad: "10 a.m.?" "10, Dad." "Mm." Dad tapes the sports page to the fridge under the fish magnet after dinner, Karasuno's match circled once in his pen (ch 23: "Dad's prelim schedule", "Dad's circle"). Mom: "It's one bento. It's just ambitious."
 - Notebook: bracket with notes (Oikawa starred, "dangerous" underlined twice); Karasuno's box left empty except one dot. "Shut up, Satoshi."
 - No status card.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every spoken line kept except one cut sentence (below). This block also holds ch 20's facts (old ch 16's block); its quotes now follow ch 20's revised prose ("Twenty laps.", "twenty minutes", "about nine of stomachache", "four of those", "Eleven", "fourteen times." "Thirteen.", the ninth try, "four times", "That's three.", "prelims" for "prelim highlights", "I don't lie about data. Ask anyone.") and this chapter's number words ("Second step.", "sixth one", ten and fifteen sets, "one bento", "one dot"). Kept as digits: "6:42 p.m.", "10 a.m.?" "10, Dad." (clock), "June 21st" (date, as ch 16's "May 2nd"), "4:15", "20 yen", "160 cm". Yamaguchi's Sundays with Shimada were set up in ch 15 (old ch 12).
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every spoken line kept except one cut sentence (below). This block also holds ch 20's facts (old ch 16's block); its quotes now follow ch 20's revised prose ("Twenty laps.", "twenty minutes", "That was not the voice of a man about to smash anything" (the stomachache count is gone from ch 20), "four of those", "Eleven", "fourteen times." "Thirteen.", the ninth try, "four times", "That's three.", "prelims" for "prelim highlights", "I don't lie about data. Ask anyone.") and this chapter's number words ("Second step.", "sixth one", ten and fifteen sets, "one bento", "one dot"). Kept as digits: "6:42 p.m.", "10 a.m.?" "10, Dad." (clock), "June 21st" (date, as ch 16's "May 2nd"), "4:15", "20 yen", "160 cm". Yamaguchi's Sundays with Shimada were set up in ch 15 (old ch 12).
 - Dad tapes the sports page to the fridge "after dinner" the night before the prelims (was "at 4:15 the next morning"), and Mom sets out the bigger bento box "for the morning" (was "handed him his bento"). Same facts (fish magnet, the schedule in tiny print, Karasuno's first match circled once in pen, "Is this two bentos, Mom?" "It's one bento. It's just ambitious."); it removes the flash-forward before "That night" and the second prelim morning, so ch 23's 4:15 kitchen (the katsu, the bento tied into the blue furoshiki, the tape that "overnight" curled at one corner) is the only one.
 - Sho's line to Suga is now "Sorry. That came out wrong... It bothers me too.", and Suga makes the point himself: "If it didn't bother me, I wouldn't be ready, would I." (Dec 12; "You'd just be sitting." stays cut, a negative parallelism.) Tanaka's shirt in the bracket notes is "Tanaka's shirt with the backwards letter" (was "backwards T-shirt"; the shirt is worn the right way, ch 20, ch 37).
 - Next: Ch 23, Tokonami. Sho's first official serve.
@@ -858,7 +862,7 @@ He tapped the pen in the middle of the box, once, and left a small dot.
 
 At 4:15 the sky behind the house was the gray of dishwater.
 
-Sendai got its sunrise early in June and its rain late, and the rainy season, the month of June rain that the weather service announces every year, hadn't been declared yet. The air coming through the kitchen window screen was mild and wet and smelled like asphalt that had been rained on in the night. Overnight, the tape holding Dad's prelim schedule to the fridge had curled up at one corner, right next to Mio's magnet, still parked on August, and the fish magnet had slid down two centimeters.
+Sendai got its sunrise early in June and its rain late. The weather service hadn't announced the start of the rainy season yet. The air coming through the kitchen window screen was mild and wet and smelled like asphalt that had been rained on in the night. Overnight, the tape holding Dad's prelim schedule to the fridge had curled up at one corner. Mio's magnet was right next to it, still parked on August, and the fish magnet had slid down two centimeters.
 
 Sho came down the stairs with his bag on his shoulder and his shoes in his hand. The plan was out the door by 4:30 and at the gym by 4:50, because Tanaka had beaten him there six mornings in a row, and on prelim day that streak was going to end.
 
@@ -906,17 +910,17 @@ Mio watched him chew. "So if you lose today. Does it count?"
 
 "Quitting. Losing is quitting, except the other team does it for you."
 
-"The bet says quit. Losing is a separate category. Read the contract."
+"The bet says quit. Losing isn't quitting."
 
-"There's no contract."
+"It is if you cry."
 
-"Then the terms are whatever I remember."
+"I won't cry."
 
-"Then I remember three puddings."
+"Then I want three puddings."
 
 "It was two."
 
-"It's interest." She finally drank some of the barley tea, made a face at how warm it had gone, and set it down. "What time do you even play? I can't read Dad's circle. It's too small. It could be an 8."
+"It's three now." She finally drank some of the barley tea, made a face at how warm it had gone, and set it down. "What time do you even play? I can't read Dad's circle. It's too small. It could be an 8."
 
 "10. At the City Gymnasium."
 
@@ -1080,7 +1084,7 @@ Kageyama stared down at him. "Are you scared?"
 
 "It's called being scared," said Tsukishima, from the corner, pulling his laces tight. "The warrior part is optional."
 
-Asahi crouched down in front of Hinata, his knees cracking, and told him to think about the scariest thing that had ever happened to him. If he could remember that, Asahi said, nothing today would be as scary.
+Asahi crouched down in front of Hinata, his knees cracking. "Um. What I do is, I think about the scariest thing that ever happened to me," he said. "Really think about it. Then nothing today is as scary as that." He scratched his beard. "It mostly works."
 
 Hinata closed his eyes and thought.
 
@@ -1286,13 +1290,13 @@ Sho was standing before his name finished.
 
 Tanaka had seen it. He was standing at the end line with the ball under his arm, looking at Sho walking toward the substitution zone with the face of a man watching his own bicycle get stolen.
 
-"WHY ME?"
+"Why me?"
 
 "Your rotation, senpai."
 
-"If you miss," said Tanaka, handing him the ball, "you owe me the serve. Retroactive."
+"If you miss," said Tanaka, handing him the ball, "you owe me a serve. I'm keeping count."
 
-"How do I owe a serve retroactively?"
+"How do I pay back a serve, senpai?"
 
 "YOU'LL FIGURE IT OUT."
 
@@ -1348,9 +1352,9 @@ Kageyama didn't even have to set. Hinata was in the air already, at the net, and
 
 A ball boy rolled the ball back to Sho, which meant he was still serving.
 
-He bounced it once. Somewhere on the bench, he could hear Tanaka yelling "THAT'S MY SERVE, THAT'S MY RETROACTIVE SERVE," and Ukai telling him to sit down.
+He bounced it once. Somewhere on the bench, he could hear Tanaka yelling "THAT'S MY SERVE! HE'S SERVING MY SERVES!" and Ukai telling him to sit down.
 
-Second serve. Same toss, same jump, same freeze. This one went deep, to zone 1, in the back right, and their libero passed it clean, and Tokonami's setter went to the #4, and the #4 hit it with everything he had into Daichi's arms. Daichi dug it straight up. Kageyama set Asahi, coming from the back row. Asahi hit it so hard the Tokonami bench flinched.
+Second serve. Same toss, same jump, same freeze. This one went deep, into the back right corner. Their libero passed it clean, Tokonami's setter went to the #4, and the #4 hit it with everything he had into Daichi's arms. Daichi dug it straight up. Kageyama set Asahi, coming from the back row. Asahi hit it so hard the Tokonami bench flinched.
 
 24-13. Match point.
 
@@ -1360,7 +1364,7 @@ The third serve was the best of the three. Flat, low, aimed right at the seam be
 
 24-14.
 
-"OI!" Nishinoya yelled at the floor, at the ball, at the sky. "WHY NOW?!"
+"Oi! Why now?!" Nishinoya yelled at the floor, at the ball, at the sky. "That was the best one!"
 
 "We'll get the next one," said Daichi, and smiled at Nishinoya until Nishinoya stopped yelling.
 
@@ -1368,7 +1372,7 @@ The third serve was the best of the three. Flat, low, aimed right at the seam be
 
 At the sideline, Ukai lifted the number paddle. Tanaka was already off the bench, sprinting.
 
-"MY SPOT," said Tanaka, slapping Sho's hand on the way past. "Retroactively."
+"MY SPOT," said Tanaka, slapping Sho's hand on the way past. "And my serves."
 
 Sho sat down on the bench next to Ennoshita.
 
@@ -1438,7 +1442,7 @@ On the Date Tech court, the other team's outside hitter swung, and three green j
 
 "That's copying."
 
-"Copying correctly is an underrated skill, Tsukishima-kun."
+"Yes," said Sho. "I copy everything. You've watched me do it all spring."
 
 Down on the court, the big middle blocked again. A different hitter, the same result, the ball on the floor. He walked back to his spot with no expression at all.
 
@@ -1509,7 +1513,7 @@ He put the notebook away and went down the stairs.
 - Canon covered (ch 37 to 41, ep 14 to 16): Kageyama and Hinata's race to the gym (Kageyama claims 31 wins, 30 losses, 1 draw; Hinata says 32); Tanaka's bag for Hinata on the bus; Tokonami reading the board and calling Karasuno the Fallen Champions / Flightless Crows; Tanaka and Noya looming; Ikejiri (#4) spotting Daichi, Daichi walking on; the Salonpas smell; Date Tech in the hallway: Aone points at Asahi, Noya steps in, Asahi holds him back, captain Moniwa apologizes, Futakuchi pushes Aone away and says "be ready for the rematch"; Suga calls Asahi brave; Hinata's "shaving" for "shaking"; Asahi's scariest-experience advice and Hinata remembering Kageyama's face; Seijoh's arrival, Iwaizumi hitting Oikawa with a ball, Oikawa's cheerful greeting; Ukai's "who gets over nerves first"; Takeda's "flightless crows back in the air"; Tanaka scores first, the referee warns Daichi over Tanaka and Noya's yelling; Asahi through a 3-man block; the quick silences the arena; Hinata serves at 23-12, Ikejiri can't pass it (24-12), then Daichi and Tsukishima block Ikejiri for 25-12; set 2 at 17-8 with Kageyama's 5 aces; Tokonami's 2nd timeout at 21-12; 24-13 match point, Tokonami's quick for 24-14, Noya angry, Daichi "we'll get the next one"; Daichi's right-side spike for 25-14; Ikejiri asks Daichi to win for them (seen from a distance); Hinata staring at his hand.
 - Invented or unverified: Tokonami's 3-bounce server who only serves straight; 15-10 and 16-10 in set 1; 21-13 and 22-13 in set 2; Sho's pinch serves (22-13 to 24-14) and Tanaka's return at 24-14; Futakuchi's "See you in round two"; Date Tech playing their round 1 on a far court between rounds; Aone looking up at Karasuno's banner; Oikawa at the rail above Karasuno's court; Mio and Dad in the stands. Skipped canon: the Asahi rumors and "wild image" exchange, Hinata's "shallot-head", Michimiya's girls' team.
 - Names: Sho only knows "the Tokonami #4", "the big one" (Aone) and "the captain with the band" (Moniwa). None of them have been named to him.
-- Sho's first official serves: Ukai sent him in to pinch serve for Tanaka at 22-13 ("Get it in. Don't get cute." "Define cute." "Anything that makes me stand up. Go, brat."). 3 serves, all jump floats, all in. Serve 1 overpassed by Tokonami's #6, Hinata killed it (23-13). Serve 2 passed clean, Asahi killed it (24-13). Serve 3 was the best one, perfectly passed, Tokonami side-out on the quick (24-14). Ukai then sent Tanaka back in for the last rally (pinch-server rule): "MY SPOT. Retroactively." Kageyama's scouting: "Their #6 can't pass a float. Serve him." Toss stolen from Yamaguchi's height. Serve stays D. No status card.
+- Sho's first official serves: Ukai sent him in to pinch serve for Tanaka at 22-13 ("Get it in. Don't get cute." "Define cute." "Anything that makes me stand up. Go, brat."). 3 serves, all jump floats, all in. Serve 1 overpassed by Tokonami's #6, Hinata killed it (23-13). Serve 2 passed clean, Asahi killed it (24-13). Serve 3 was the best one, perfectly passed, Tokonami side-out on the quick (24-14). Ukai then sent Tanaka back in for the last rally (pinch-server rule): "MY SPOT. Retroactively." Kageyama's scouting: "Their #6 can't pass a float. Serve him." Toss stolen from Yamaguchi's height. His float goes where he sends it and hardly moves; Yamaguchi's moves (Dec 12, D023-02 to D023-04). No status card.
 - The eye did not fire this chapter. Sho didn't ask.
 - Tanaka on the swap: "WHY ME?" "If you miss, you owe me the serve. Retroactive." "How do I owe a serve retroactively?" "YOU'LL FIGURE IT OUT." He brought 3 bags for Hinata ("Seijoh taught me things"); Hinata returned 1 folded; Tanaka checked inside.
 - Mio's bet: she now claims 3 puddings ("It's interest."). Sho hasn't agreed.
@@ -1528,8 +1532,8 @@ He put the notebook away and went down the stairs.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every quoted line kept. Numbers follow the Dec 4 rule as in ch 20 and 22 (thirty-one wins, three puddings, "Seven," "Eight," "Nine." and "Eleven before the toss... Two after. Thirteen.", the countdown "*Eight.*" to "*One.*", "twenty-eight degrees", "round two", "three bags"). Kept as digits: clock times ("4:15", "4:52", "10.", "The train isn't till 8.", "At 4 in the morning?"), scores, jersey numbers (#4, #6), "Zone 5", "190 centimeters plus", the heart-rate stats, "100 percent", "It could be an 8" (a numeral Mio is reading).
 - The bracket talk at the rail is "in May" (was "last week" in three lines): "You said all that in May." "In May it was television. This is live. Two sources." "And Coach Ukai drew it on a whiteboard." Ch 20's talk is the week after Nekoma, about four weeks before the prelims.
 - The jump float is on the page: after the toss Sho "took two steps and jumped low" (serve 2: "Same toss, same jump, same freeze."). This makes the block's "all jump floats" and ch 29's "the way he'd stolen it from Yamaguchi at Tokonami, took 2 steps, jumped low" true of ch 23's prose. "Three steps back behind the line" is where he stands, not the approach.
-- Rotation (bookkeeping, not in the text). Set 1 serving order: Tanaka, Hinata, Daichi, Asahi, Tsukishima, Kageyama. Tokonami serves first; Karasuno receives with Kageyama at 1 and Tanaka, Hinata, Daichi in front (Tanaka's first point), then Tanaka serves with Hinata, Daichi, Asahi in front (Daichi and Hinata on the #4, Noya in for Tsukishima, Asahi through three, Hinata's quick). At 23-12 Hinata serves with Daichi, Asahi, Tsukishima in front (the Daichi and Tsukishima block for 25-12). Set 2 serving order (new line-up sheet): Tanaka, Daichi, Tsukishima, Hinata, Kageyama, Asahi. Asahi serves at 21-12 (Tanaka, Daichi, Tsukishima in front: Tsukishima's touch for 21-13, Daichi scores for 22-13); then Sho serves for Tanaka with Daichi, Tsukishima, Hinata in front and Kageyama and Asahi in the back row. So Hinata kills the overpass at the net, Asahi's kill for 24-13 is a back-row attack ("Asahi came in from the back row, and Kageyama set him."), Tsukishima blocks the quick at 24-14, and Daichi hits from the right for 25-14. Noya is off court in that rotation (no middle in the back row). Ch 24 to 31 use their own orders (ch 25 "Same lineup, different start"; ch 27 to 31 serving order Tsukishima, Kageyama, Hinata, Tanaka, Asahi, Daichi); a team may change its order between sets and matches.
-- Plain English (Ganesh, Dec 4): "Sendai got its sunrise early in June, and the rainy season hadn't started yet."; Hinata on the bus "was white and sweating" (was "looked like a boiled egg"); Tanaka "still on his phone" (was "without looking up"); "*He only points at people he means to stop.*"; "Kageyama gave him the set."; "*Three blockers... And none of them even got off the floor.*" (was the shadow-clone line, which had the blockers jumping when the prose says the middle hadn't finished bending his knees); "Set 1 went on like that, all the way to 23-12."; "Daichi scored on the next one." (was "sided out"); "It was the ceiling that did it"; "*Kageyama said to serve him.*"; "*Ennoshita's on ten.* Wipe. *Eleven. Fine.*" (cut "He likes round numbers.").
+- Rotation (bookkeeping, not in the text). Set 1 serving order: Tanaka, Hinata, Daichi, Asahi, Tsukishima, Kageyama. Tokonami serves first; Karasuno receives with Kageyama at 1 and Tanaka, Hinata, Daichi in front (Tanaka's first point), then Tanaka serves with Hinata, Daichi, Asahi in front (Daichi and Hinata on the #4, Noya in for Tsukishima, Asahi through three, Hinata's quick). At 23-12 Hinata serves with Daichi, Asahi, Tsukishima in front (the Daichi and Tsukishima block for 25-12). Set 2 serving order (new line-up sheet): Tanaka, Daichi, Tsukishima, Hinata, Kageyama, Asahi. Asahi serves at 21-12 (Tanaka, Daichi, Tsukishima in front: Tsukishima's touch for 21-13, Daichi scores for 22-13); then Sho serves for Tanaka with Daichi, Tsukishima, Hinata in front and Kageyama and Asahi in the back row. So Hinata kills the overpass at the net, Asahi's kill for 24-13 is a back-row attack ("Kageyama set Asahi, coming from the back row."), Tokonami's quick goes off Tsukishima's block for 24-14, and Daichi hits from the right for 25-14. Noya is off court in that rotation (no middle in the back row). Ch 24 to 31 use their own orders (ch 25 "Same guys, new order."; ch 27 to 31 serving order Tsukishima, Kageyama, Hinata, Tanaka, Asahi, Daichi); a team may change its order between sets and matches.
+- Plain English (Ganesh, Dec 4, since reworded): "Sendai got its sunrise early in June and its rain late, and the rainy season, the month of June rain that the weather service announces every year, hadn't been declared yet."; Hinata on the bus "was white and sweating" (was "looked like a boiled egg"); Tanaka "still on his phone" (was "without looking up"); "*He only points at people he means to stop.*"; "Kageyama gave him the set."; "*Three blockers... And none of them even got off the floor.*" (was the shadow-clone line, which had the blockers jumping when the prose says the middle hadn't finished bending his knees); "Set 1 went on like that, all the way to 23-12."; "Daichi scored on the next one." (was "sided out"); "It was the ceiling that did it"; "*Kageyama said to serve him.*"; "*Ennoshita's on ten.* Wipe. *Eleven. Fine.*" (cut "He likes round numbers.").
 - Bible rule 7 (no adult or analyst words in teenage mouths) and the Plain English rule (Dec 4): "That's inflation, Mio." is now "It was two." (ch 9's bet was two puddings; Mio's "It's interest." stays); "That's peer review." is now "Then I agreed with a professional. On my own."; the in-rate and sample-size run is now "All three went in. That's a perfect record." "Out of three. And they killed the last one."; "Consistency." is now "So I'm steady."; Ukai: "So it comes down to who gets over them first."; "Kageyama set Asahi, coming from the back row."
 
 ## Chapter 24: Iron Wall
@@ -1550,13 +1554,13 @@ He had one strip in his mouth when Tanaka came down from the landing and sat on 
 
 Sho held the box up. Tanaka took a strip with his fingers and ate half of it in one bite.
 
-"OH." He chewed with his eyes shut. "Oh, that's GOOD. Tell your mom. Tell her Tanaka said so."
+"Oh." He chewed with his eyes shut. "Oh, that's good. Tell your mom. Tell her Tanaka said so."
 
 "I'll tell her, senpai."
 
 Hinata came around the corner with a convenience store onigiri in each hand. He was eating the left one and pulling the wrapper off the right one with his teeth. Kageyama came behind him with a carton of milk, the straw already in, and a second carton making a square in the pocket of his track jacket.
 
-"Kiyose! Tanaka-san! You're eating? We're eating too!"
+"Kiyose! Tanaka-senpai! You're eating? We're eating too!"
 
 "Don't eat both," said Kageyama.
 
@@ -1564,7 +1568,7 @@ Hinata came around the corner with a convenience store onigiri in each hand. He 
 
 "You'll throw up."
 
-"I won't! I only threw up once!" Hinata looked at Tanaka. "...On Tanaka-san."
+"I won't! I only threw up once!" Hinata looked at Tanaka. "...On Tanaka-senpai."
 
 "Don't remind me," said Tanaka.
 
@@ -1604,7 +1608,7 @@ Tanaka had his face ready: chin down, eyes wide, mouth pulled to one side. He ke
 
 "I KNOW he's gone." Tanaka twisted around. "Oi. Hinata. Get off."
 
-"Sorry! Sorry, Tanaka-san!" Hinata let go. Rice grains were stuck to the back of Tanaka's jersey in the shape of a hand.
+"Sorry! Sorry, Tanaka-senpai!" Hinata let go. Rice grains were stuck to the back of Tanaka's jersey in the shape of a hand.
 
 "He looked right at me," said Hinata. "Why does he keep looking at me?"
 
@@ -1656,7 +1660,7 @@ Takeda-sensei stood at the end of the bench with the entry form rolled up in one
 
 "Don't stare at it, Sensei," said Ukai. "The kids'll stare too."
 
-"Ah. Yes. Of course." Takeda-sensei brought his eyes down to the court and kept them there. His ears had gone red.
+"Ah. Yes. Of course." Takeda-sensei brought his eyes down to the court and kept them there, sitting very straight on the end of the bench.
 
 Nishinoya went after a warm-up ball nobody else would have chased, threw himself sideways, rolled over his shoulder and came up on one knee.
 
@@ -1942,7 +1946,7 @@ He put the notebook away. On the far side, the big one crouched in the middle wi
 - Names: Sho still knows only "the big one" (Aone), "the number 6" (Futakuchi) and "the captain with the band" (Moniwa).
 - Bento: 5 strips of pork cutlet, rice, broccoli, an umeboshi (Sho hates it, ate it anyway). Tanaka asked for a strip ("Tell your mom. Tell her Tanaka said so."). Rice on Tanaka's back from Hinata's hand.
 - Sho said "He's committing"; Ukai corrected him ("He's reading." "Watch that guy's feet and nothing else."). Sho watched the feet and saw Aone wait for the set. Ukai explained read vs commit blocking to Takeda. Sho wrote "read" back into the notebook.
-- The eye fired once, on Aone, as he blocked Tsukishima's quick. Aone moved at the same moment Sho knew it, so it gave Sho nothing. (The only firing on a blocker; kept on purpose, see the ledger, the 08 plan and ch 27's "Date Tech, once".)
+- The eye fired once, on Aone, as he blocked Tsukishima's quick. Aone moved at the same moment Sho knew it, so it gave Sho nothing. (The only firing on a blocker; kept on purpose, see the ledger, the 08 plan, ch 29's "once more against Date Tech" and ch 32's "Date Tech, once.")
 - Ukai refused to sub Sho for Asahi: "I pull Asahi now, against these guys, after that? He doesn't come back from that. He stays on. And your block's still bad. Sit."
 - Suga told Sho he set every ball Asahi got blocked on last year ("I kept giving it to him. I thought he'd get through."). Sho handed him a water bottle. Suga: "Thanks."
 - Kageyama asked Sho about the big one at Date Tech's timeout. Sho: he goes with Hinata every time; their blocker on our left side is slow when Hinata goes right ("maybe", seen twice upstairs, once in this set); to Ukai: "The blocker across from Asahi-san closes late when Hinata goes right. I can hit that." Kageyama: "Dunno." He used Hinata as decoy and set Asahi into the gap.
@@ -1952,7 +1956,7 @@ He put the notebook away. On the far side, the big one crouched in the middle wi
 - Next: Ch 25 "Ace". Hinata and Kageyama answer the block; Asahi's pipe behind the decoy; set 1 to 25-19; Ukai changes the rotation for set 2; Noya's foot save at 24-22; Kageyama's high set; Asahi through the wall for 25-22. Sho subs for Tanaka to change pace at some point. Asahi's moment stays his.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every quoted line kept. Numbers follow the Dec 4 rule as in ch 20 to 23 (five strips, three pieces of broccoli, "Just the two of you.", "two or three guys", "all six of them", "Make all three of them come with you.", six bottles, "since he was four"). Kept as digits: scores, jersey numbers ("the number 6", "*Number 10.*").
 - The blocker Sho means (Plain English and volleyball, Dec 4): Date Tech's blocker on Karasuno's left, the one across from Asahi and Tanaka, closes late when Hinata runs right. This is the same man ch 25 calls Date Tech's right-side blocker (he has Tanaka's timing; Sho tools his outside hand). The prose used to say "their left side", which pointed at the wrong end of the net.
-- Plain English and first-use explanations (Ganesh, Dec 4): the eye is "for a second everything about the big one reached Sho at once" (grounded eye, Ganesh Dec 4 hard rule) (was "a pale overlay ... a ghost of the next 0.2 seconds"; the blink matches ch 5); "until he was around the corner" (was "until the corner took him"); "after the green jerseys were gone"; "the drum started pounding" (was "went off like a firework"); "His hands came over the tape right in front of Hinata's hand" (was "closed the whole space above Hinata's palm"); cut the tic "for a while" from the umeboshi. First use in the book, explained in the scene: "OSU!" ("they shouted back, the club's all-purpose yes"); the net touch ("Touching the net was a fault").
+- Plain English and first-use explanations (Ganesh, Dec 4): the eye is "for a second everything about the big one reached Sho at once" (grounded eye, Ganesh Dec 4 hard rule) (was "a pale overlay ... a ghost of the next 0.2 seconds"; the blink matches ch 5); "until he was around the corner" (was "until the corner took him"); "after the green jerseys were gone"; "the drum started pounding" (was "went off like a firework"); "His hands came over the tape right in front of Hinata's hand" (was "closed the whole space above Hinata's palm"); cut the tic "for a while" from the umeboshi. First use in the book: "OSU!" (no gloss in the prose since the Dec 11 glossary rule; Osu is in planning/publishing/GLOSSARY.md); the net touch, explained in the scene ("Touching the net was a fault").
 - Score path (bookkeeping, not in the text; Dec 4 fix): serving order Kageyama, Tanaka, Hinata, Daichi, Tsukishima, Asahi; Asahi serves first-around rotation 1 (Kageyama, Tanaka, Hinata in front). 3-2 in Tanaka's serving rotation (Hinata front right). Fingertip side-out 4-2; Hinata serves; eye rally on Tsukishima's quick 4-3; 5-3; Asahi blocked from the front row 5-4 (Noya in for Hinata); 6-4, 6-5, 7-5; Asahi serves with Kageyama, Tanaka, Hinata in front: decoys 8-5, 9-5, 10-5; timeout 10-5; 11-5, 11-6; Asahi's back-row kill 12-6 sides out to Kageyama's serve (Tanaka, Hinata, Daichi in front, Noya in for Tsukishima); 12-7, 12-8, 12-9. Ch 25's first rally (Date Tech serves, Asahi's pipe from the back middle) is legal in that rotation.
 
 ## Chapter 25: Ace
@@ -2099,7 +2103,7 @@ Tanaka stood there holding the bottle. Then he turned to Sho.
 
 "Oi," said Ukai.
 
-"Sorry, Coach!" Tanaka grabbed the back of his own head and squeezed. "I'm just saying it. Okay." He let out a breath through his nose. "Oi, Kiyose. That right-side guy. When he's on time, he puts his feet on the line and leaves the outside hand open. I got him off it once, near the end. You saw?"
+"Sorry, Coach!" Tanaka grabbed the back of his own head and squeezed. "I'm just saying it. Okay." He let go of his head. "Oi, Kiyose. That right-side guy. When he's on time, he puts his feet on the line and leaves the outside hand open. I got him off it once, near the end. You saw?"
 
 "I saw."
 
@@ -2127,7 +2131,7 @@ The captain with the band went up to block Asahi early in the set and missed by 
 
 At 13-13, after the number 6 put one past Daichi's hip, Ukai said, "Kiyose. Now."
 
-Sho went to the substitution zone. The buzzer went, and Tanaka came off at a jog and slapped his hand hard enough to sting.
+Sho went to the substitution zone. The buzzer went. Tanaka came off at a jog, caught Sho's hand on the way past and squeezed it once.
 
 "Go."
 
@@ -2299,7 +2303,7 @@ Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 
 "Yeah," said Suga, and pulled his jacket on.
 
-*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
+*His foot,* thought Sho. *Match point, and Noya-san kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
 
 ---
 
@@ -2327,7 +2331,7 @@ Down on the court Seijoh's girls had started up before the first serve. "OIKAWA-
 
 "He's got fans," said Shimada.
 
-Oikawa bounced the ball twice. He held it out in front of him with both hands and stood there. The row of girls went quiet without anyone telling them to, and then most of the building did.
+Oikawa bounced the ball three times. He held it out in front of him with both hands and stood there. The row of girls went quiet without anyone telling them to, and then most of the building did.
 
 He tossed it. It went up high and out in front of him, spinning, and he went after it in four long steps. He hit it at the very top of his jump, and the ball crossed the net, hit the receiver's forearms and went off them into the second-floor seats on the far side.
 
@@ -2345,7 +2349,7 @@ Yamaguchi hadn't moved. "It's the same," he said.
 
 "Yeah. Watch the next one."
 
-Oikawa got the ball back from the ball boy and walked back to the end line. Two bounces. Both hands. Toss.
+Oikawa got the ball back from the ball boy and walked back to the end line. Three bounces. Both hands. Toss.
 
 "Look at his feet," said Shimada. "The ball comes down where he's already going. If it's off even a bit, he has to reach, and then it's just a hard ball. Still hard. But they can get it." The ball hit the floor inside the end line before anyone on the other side moved. "That one they can't."
 
@@ -2373,7 +2377,7 @@ Yamaguchi nodded. Then he looked down the rail past Sho, to the stairs. Tsukishi
 
 "There was a line."
 
-Tsukishima came and leaned on the rail on Yamaguchi's other side. Shimada started telling Sho where Takinoue had probably gone to eat and how long he'd be. Down on the court Oikawa had the ball again, and he bounced it twice.
+Tsukishima came and leaned on the rail on Yamaguchi's other side. Shimada started telling Sho where Takinoue had probably gone to eat and how long he'd be. Down on the court Oikawa had the ball again, and he bounced it three times.
 
 **Continuity (ch 25)**
 
@@ -2383,12 +2387,12 @@ Tsukishima came and leaned on the rail on Yamaguchi's other side. Shimada starte
 - On court: Sho went cross into the big one and got stuffed (13-14). Kageyama: "The right side was late. Why'd you go cross?" "Next time go at the late guy." Sho's short serve-receive went too far off the net; Kageyama set him high out of the corner, and Aone came across with the right-side blocker and stuffed him again (13-15). Then he tooled the outside hand of a two-man block, the right-side blocker with Aone right beside him (15-15). (Dec 4 editorial pass, Ganesh's Nov 13 decision: Aone stuffs Sho twice and Sho tools a block with Aone in it; arc3's Ukai POV, "after Aone had stuffed him twice", now holds. Before, 13-15 was Kageyama setting Asahi off the bad pass, a Date Tech block touch, Daichi's second-touch free ball put away.) Kageyama: "...That one was fine." Tanaka came back at 15-16: "Nice hand."
 - Bench after: Suga ("How was it? Up close." "Fast. Faster than from upstairs."), Ennoshita ("That was a nice one off the hand.").
 - Sho's inner line on being stuffed: "You see the hands, and then you're on the floor."
-- Railing: Shimada told Sho he's tossing the float behind him ("Toss it where you're going to hit it."). Yamaguchi noticed Oikawa's toss lands in the same place every time and asked Shimada to spend Sunday only on the toss ("Bring the ball. Mine's flat."). Tsukishima came back with tea; the secret holds. Oikawa's "I'll show you my serve. From very close." (ch 9) is in Sho's head.
+- Railing: Shimada told Sho he's tossing the float behind him ("Toss it where you're going to hit it."). Yamaguchi noticed Oikawa's toss lands in the same place every time and asked Shimada to spend Sunday only on the toss ("Bring the ball. Mine's flat."). Tsukishima came back with tea; the secret holds. Oikawa's "I'll show you my serve. From very close." is in Sho's head (ch 10, where Oikawa said "From very, very close.").
 - The eye did not fire this chapter.
 - No status card.
 - Next: Ch 26 "Scouting Seijoh" (canon ch 48 to 50): end of day 1 (home? dinner? Mio and Dad, who were in the stands), day 2, Seijoh. Sho and Oikawa, 2 people who watch the same way.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (three green jerseys, four long steps, one by one, two rows of six circles, twenty-five points, "Two more things.", second floor, thirty meters, "The whole two hours?"). Kept as digits: scores, jersey numbers ("the number 6", "the number 1"), set labels ("set 1", "set 2").
-- Plain English and style (Dec 4): cut the tic "for a while" (first line) and "for a fraction of a second" (Kageyama's hands now "stop at the top, a beat too long"); negative parallelisms reworded: Tanaka's "It's not your fault! It's Coach's!" is now "Blame Coach!", Ukai's "Not now. When I say." is now "this set, when I say.", "Nishinoya didn't reach for it." and "Except the ball didn't hit the floor." cut, Shimada's "He doesn't chase it." cut. The Satoshi aside after 25-22 ("At the club I'd have clipped that rally for the Monday meeting...") cut; the manga-editor line after the hallway stays (the one Satoshi joke in the chapter).
+- Plain English and style (Dec 4): cut the tic "for a while" (first line) and "for a fraction of a second" (Kageyama's hands now "stop at the top, a beat too long"); negative parallelisms reworded: Tanaka's "It's not your fault! It's Coach's!" is now "Blame Coach!", Ukai's "Not now. When I say." is now "this set, when I say.", "Nishinoya didn't reach for it." and "Except the ball didn't hit the floor." cut, Shimada's "He doesn't chase it." cut. The Satoshi aside after 25-22 ("At the club I'd have clipped that rally for the Monday meeting...") was cut Dec 4; on Dec 12 (D025-02) a new one came back after the hallway, on Noya's foot save: "Satoshi would have cut that rally out for the Tuesday meeting and played it twice." It is the one Satoshi aside in the chapter (Tuesday, as in ch 28's meetings). No manga-editor line is on the page.
 - First use in the book, explained in the scene (Ganesh, Dec 4): "pipe" ("taking off behind the three-meter line for a pipe, the back-row hit up the middle"); the line judge's touch signal ("the sign that the ball had come off a blocker on its way out").
 - Set 2 lineup (Dec 4, volleyball fix): Ukai says "Same guys, new order." and moves the magnets around (was "Same lineup, different start ... He moved 2 magnets ... So we shift 1 spot."). Set 1's serving order (ch 24) has Tanaka opposite Tsukishima, so no shift of it can put Sho (in for Tanaka) at left front with Tsukishima in the middle, as set 2 needs.
 - Score path (bookkeeping, not in the text; Dec 4): Set 1 continues ch 24's path: Date Tech serves at 12-9 into Kageyama's serving rotation (Tanaka, Hinata, Daichi in front; Noya in for Tsukishima); Asahi's pipe from the back middle sides out, 13-9, Tanaka serves. 25-19 is legal, e.g. with seven side-outs, so Hinata is serving at 24-19 and Asahi is front left. Daichi and Tanaka "running in from the right / left" is after the serve, when front-row players may switch. Set 2 (Karasuno serves first): serving order Kageyama, Hinata, Daichi, Tsukishima, Tanaka, Asahi; one legal start is Kageyama serving. At 13-13 Date Tech serves; Karasuno has Hinata in the serving spot (Noya in for him), Daichi, Tsukishima and Tanaka (Sho, left front) in front, Asahi and Kageyama behind. 13-14, 13-15 (Aone's two stuffs); Tsukishima's tip sides out 14-15, Daichi serves (Tsukishima, Sho, Asahi in front; Sho slides left); tool 15-15; 15-16; Tanaka back in. Tanaka's cross 16-16 (Tsukishima serves); 17-16; Asahi blocked 17-17; 18-17 (Tanaka serves; Asahi, Kageyama, Hinata in front, Noya in for Tsukishima); Hinata's quick 19-17; the number 1's quick 19-18; 20-18 (Asahi serves), 21-18; Asahi's back-row hit stuffed 21-19; 22-19 (Kageyama serves); 22-20, 22-21; Hinata's quick off Aone 23-21 (Hinata serves); 23-22; 24-22 (Daichi serves; Tsukishima, Tanaka, Asahi in front, Noya in for Hinata); Noya's foot, Asahi through the block, 25-22. Every rally is legal.
@@ -2472,7 +2476,7 @@ Kageyama was watching Oikawa walk back to the end line. "I asked him to teach me
 
 "He said no."
 
-Hinata waited for the rest. Oikawa bounced the ball twice, held it out in both hands, and the building went quiet again.
+Hinata waited for the rest. Oikawa bounced the ball three times, held it out in both hands, and the building went quiet again.
 
 Sho took the notebook out of his back pocket. Seijoh's box had the star next to Oikawa's name and *dangerous* underlined twice. Under it he wrote *watch the hitters*, small, and put the notebook away.
 
@@ -2722,9 +2726,9 @@ Iwaizumi was at the end of the hallway in the same jacket, with a ball under his
 
 "Warm-up. Now."
 
-"Iwa-chan. I was being friendly."
+"Iwa-chan. He started it."
 
-"You were being a pain." Iwaizumi came down the hallway, took a handful of the back of Oikawa's jacket and started walking with it. He looked at Sho on the way past. "Ignore him."
+"He's filling bottles." Iwaizumi came down the hallway, took a handful of the back of Oikawa's jacket and started walking with it. He looked at Sho on the way past. "Ignore him."
 
 "Rude," said Oikawa, going backward. He lifted the can at Sho. "Today's from very close, Kiyose-kun. Like I said."
 
@@ -2768,13 +2772,13 @@ Then Karasuno got a pass up, and Hinata, Asahi and Tanaka all ran in for it at o
 
 He landed and looked across the net at Oikawa, and his face didn't move.
 
-On the bench, Suga let out a laugh through his nose. "He's copying."
+On the bench, Suga grinned. "He's copying."
 
 Kageyama went back to serve after that. He bounced the ball, looked at Oikawa again, and hit it with everything he had. It went long by a meter. He stood at the end line with his hand still up.
 
 "Don't," said Ukai, under his breath. "Don't play his game."
 
-Seijoh sided out on the next rally, and a few rallies after that it was Oikawa's turn to serve. He bounced the ball twice, held it out in both hands, and the gym went quiet the way it had the day before.
+Seijoh sided out on the next rally, and a few rallies after that it was Oikawa's turn to serve. He bounced the ball three times, held it out in both hands, and the gym went quiet the way it had the day before.
 
 He hit it at Nishinoya.
 
@@ -2784,9 +2788,9 @@ Oikawa was watching Hinata land.
 
 Hinata always yelled when he ran in. *Bring it* meant the fast quick, the one he jumped for before the ball was even set. *Send it* meant a slower ball, one that might go to him or to somebody else. He'd done it since April, every morning, at full volume, and Sho had stopped hearing it weeks ago.
 
-"Why'd he serve it at Noya?" said Takeda-sensei. "Noya's our best receiver. Was that a mistake?"
+"He served it at Noya on purpose," said Takeda-sensei slowly. "Our best receiver. If he gets an ace off Noya-kun, all of us feel it."
 
-"Nope," said Ukai. "On purpose. If he gets an ace off our libero, the whole team feels it. Worth trying."
+Ukai looked at him sideways. "Yeah. That's it exactly, Sensei. Worth trying, from his side."
 
 Takeda-sensei wrote it down.
 
@@ -2819,7 +2823,7 @@ Sho noticed too. He watched the hitters, the way Ukai had said. Kindaichi, Iwaiz
 - Canon covered (ch 47 to 50, ep 18 to 19): Seijoh's first match on the next court, Oikawa's consecutive aces unnerving Karasuno, realising they know little about Oikawa as a setter; Ukai's conductor comparison (paraphrased); the team returns to the gym for a meeting; Ukai: the quick is less effective now that Seijoh has seen it, focus on stopping Seijoh, a new receive formation; Kageyama quiet, Hinata declares they'll beat Seijoh; day 2: Oikawa and Daichi shake hands; Oikawa tells Kageyama he looks forward to beating him; Hinata cuts in; Oikawa's 2nd-ball attack and challenge; Iwaizumi scores; Kageyama dumps after Hinata, Asahi and Tanaka all run in; Kageyama's serve goes out; Oikawa serves hard at Noya on purpose (Ukai explains); Hinata's quick past Kindaichi; Oikawa talks to Kindaichi and Kindaichi jumps higher; Hinata calls for the ball and Kageyama sets someone else (here: Asahi, off Oikawa's forearms in the back row); Oikawa watches Hinata, smiles, and calls an early timeout (wiki, ep 20: Oikawa has decoded Hinata's spoken calls). Hinata's calls are on the page: "Bring it!" for the fast quick, "Send it!" for a slower ball that may go to him or someone else. Kageyama notices the huddle looking at Hinata.
 - Invented or unverified: Oikawa's ace count in Seijoh's first match (Seijoh beat Oomisaki 25-14, 25-12 per the results pages; the opponent isn't named in the chapter); Ukai's exact words on the setter; Kageyama saying he once asked Oikawa to teach him his serve (canon shows it later as a flashback); the bus beats; the meeting details; Ukai's pre-match words; Seijoh's early-timeout huddle as Sho sees it; scores are left vague on purpose.
 - Fic differs from canon: Yamaguchi has trained with Shimada on Sundays since ch 15 (canon says about a week). The TV crew scene and Oikawa's all-night DVD study aren't shown (Sho isn't there).
-- Ukai to Sho on scouting a setter: "Not at him. At them. When all of them look good, that's him." Sho wrote *watch the hitters* under Oikawa in the notebook.
+- Ukai to Sho on scouting a setter: "At the hitters. When all of them look good, that's him." Sho wrote *watch the hitters* under Oikawa in the notebook.
 - Kageyama: "I asked him to teach me his serve once." "He said no." On the bus: Kindaichi and Kunimi know his sets. "...Dunno."
 - Dinner: Mio's sneakers kicked off in the genkan. Sho passed on Tanaka's katsu compliment; Mio asked "The loud one with no hair?" (she has never been told what Tanaka looks like). "He has hair. It's short." Mom: "Mio. Eat your rice." "Tell him thank you. From me." Mio: "If you lose tomorrow, I'm not counting it... Only if you quit. I said fair." Still 3 puddings. Dad: "Tomorrow. What time?" "Bus is at 7." Dad moved his fan to dry Sho's jersey. Nobody mentioned the gym.
 - Day 1 evening: back at school after 4, meeting and receive drills in the Second Gymnasium until the light went orange, home nearly 8. Day 2: Mio's sneakers lined up at the door again; Sho took the umbrella. Mio and Dad back in the stands, across the court behind the Seijoh girls. Sho told Tanaka his mom said thank you ("Oh. Okay. That's. Okay.").
@@ -2943,13 +2947,13 @@ The two teams traded side-outs for a few rallies, and then it was Kageyama's tur
 
 Seijoh sided out. Oikawa took the ball from the ball boy.
 
-The gym went quiet around him. The drums on the balcony stopped. Across the court, behind the Seijoh girls, Mio was standing on her seat with both hands on the rail. Dad had the newspaper folded small on his knee. Oikawa bounced the ball twice and held it out in front of him.
+The gym went quiet around him. The drums on the balcony stopped. Across the court, behind the Seijoh girls, Mio was standing on her seat with both hands on the rail. Dad had the newspaper folded small on his knee. Oikawa bounced the ball three times and held it out in front of him.
 
 The serve went at Tanaka.
 
 Tanaka got low for it. It came off his forearms sideways, past the end of the bench, and into the boards beside Yamaguchi's knees. Yamaguchi pulled his legs in.
 
-"SORRY!" Tanaka had both hands up. "Mine! That's mine!"
+"Sorry!" Tanaka had both hands up. "Mine! That's mine!"
 
 "Don't mind!" Suga had his hands cupped around his mouth. "Don't mind, Tanaka! Next one!"
 
@@ -3065,7 +3069,7 @@ Sho took out his notebook and wrote it under Seijoh. *Kindaichi: jumps with H on
 
 Kageyama's sets got faster.
 
-Sho could see it from the bench. The ball left Kageyama's hands a little sooner every time, a little flatter, and Hinata got to it a little later. Karasuno served, and when the ball came back over, Hinata swung at nothing, and the ball went past his hand and out over the end line.
+Sho could see it from the bench. Every set left Kageyama's hands sooner and flatter than the one before, and Hinata got to each one later. Karasuno served, and when the ball came back over, Hinata swung at nothing, and the ball went past his hand and out over the end line.
 
 "Faster!" Kageyama was at the net with his hands open. "You're late! Get up faster!"
 
@@ -3097,7 +3101,7 @@ Suga stepped out behind the bench and swung his arms in big circles, forward and
 
 "It's hot in here, though."
 
-"I know." He laughed a little through his nose and shook them out. "I've been sitting on them, maybe."
+"I know." He gave a short laugh and shook them out. "I've been sitting on them, maybe."
 
 Behind him Seijoh kept scoring, and by the time Suga had finished warming up, the scoreboard said 19-11 to Seijoh. On the court Kageyama stood at the net with his hands on his hips.
 
@@ -3185,9 +3189,9 @@ They watched the next rally. Seijoh won it, and the girls on the second floor st
 
 Kageyama looked at the bottle in his hands. After a while he picked the towel up off the bench and wiped his face with it, and kept it in his lap.
 
-Karasuno got the next one. Suga went back to serve. Kageyama sat forward a little. It was a plain float, a good one, and Seijoh took it and Oikawa set the left, and Iwaizumi put it into the floor. The scoreboard said 22-15.
+Karasuno got the next one. Suga went back to serve. Kageyama sat forward. It was a plain float, a good one, and Seijoh took it and Oikawa set the left, and Iwaizumi put it into the floor. The scoreboard said 22-15.
 
-The drums stopped. Mio was on her feet. Oikawa bounced the ball twice and held it out in front of him with both hands.
+The drums stopped. Mio was on her feet. Oikawa bounced the ball three times and held it out in front of him with both hands.
 
 The first one went into the space between Nishinoya and Tanaka. "Mine!" "Mine!" They both said it, and neither of them touched it. It hit the floor behind them and bounced up into the boards.
 
@@ -3262,7 +3266,7 @@ Sho closed the notebook and put it away.
 - Canon covered (ch 49 to 55, ep 19 to 21), checked against fetched wiki pages: Seijoh's early timeout; Noya and Tanaka teasing Kageyama's face, Tanaka telling him his sets help, Noya recalling a junior-high serve that was Oikawa's (the exact words are invented); Hinata serving first after the timeout and Seijoh's number 3 (Hanamaki) hitting it down; Kindaichi's 2 serves at Asahi aimed at the gap Kageyama crosses; Kageyama's blocked dump; Tanaka scoring a cross; Kindaichi waiting on Hinata's "send it" and read-blocking it (here moved later in the set, when Hinata is back in the front row); Kageyama's near-foul serve hit with the base of the palm and the soft return to him; Oikawa serving at Tanaka; Karasuno's first timeout (Ukai tells Kageyama to calm down and play with the team); more bad Tanaka receives and a spike blocked out; Karasuno's second timeout (Tanaka slaps his face, says he wasn't playing properly; Ukai impressed); Tanaka's chest receive and straight spike; the setter joust and Kageyama's bad toss at 20-11; Suga for Kageyama; Hinata shouting at Kageyama; Ukai telling him to watch and learn from a 3rd year; Suga touching teammates and telling Daichi he's been quiet; Suga's first 3 rallies (Daichi's receive, parallel toss to Tanaka, Tsukishima swapping in to block Iwaizumi; Tsukishima serving; Hinata blocking the other tall middle; Suga's hand signal to Hinata, and Seijoh waiting for a call Hinata only makes for Kageyama); Oikawa's final 3 serves (the gap between Noya and Tanaka, the front court, then a rally ending with Hinata's block going out); 25-15; Ukai praising the team and promising better receive; Kageyama comparing notes with Suga on Seijoh's read (canon: Hinata only uses the spoken signals with Kageyama), Suga admitting he was scared, that they compete for the same spot and he won't give it up, and that having Kageyama on the team helps against strong opponents; Hinata asking if Kageyama is depressed and Kageyama's promise; Oikawa sitting apart from his team.
 - Invented or unverified: every score except 20-11 (sub) and 25-15 (final); the rally order between the timeout and 20-11 (built to satisfy rotation, see below); the bench dialogue (Tanaka/Hinata exchange, Ukai's lines on Kindaichi going up with Hinata and on "the path", Ukai's lines to Kageyama and Tanaka, Yamaguchi/Ennoshita/Suga's bench lines, Shimada's "Hang on!", Kiyoko's towels); Suga's exact words to Kageyama at the sub (unheard); Kageyama sitting in Suga's seat next to Sho; Kageyama (not Hinata or Daichi) setting the ball Tanaka gets blocked on; Mio's cameo; Sho holding Suga's jacket; Sho's notebook entries; Tanaka's straight spike landing in the corner (the wiki page ends before the result).
 - Rotation bookkeeping (not in the text), for later chapters: at Seijoh's timeout the score was 3-3 and Oikawa was in position 6 (back row, consistent with ch 26: he served Noya, then Seijoh sided out once). Between the timeout and 20-11 Karasuno won 8 rallies and Seijoh 17 (9 Seijoh side-outs, so Oikawa came back to serve after Kageyama's lost serve and was in the front row for the joust). After the sub, Suga takes Kageyama's rotation spot; Hanamaki serves at 20-11, Tsukishima serves the next 3 rallies, Suga serves at 21-15, Oikawa serves at 22-15 and wins the last 3 points. Karasuno: Hinata served after the timeout (he was in position 1); Kageyama served once (back-row setter, needed 4 side-outs).
-- "Bring it" and "send it" (fixed Dec 10 against the wiki, ep 20 and 21): Hinata shouts them as he runs in. "Bring it" = the fast quick; "send it" = a slower ball that may go to him or someone else (echoing his "Bring it to me again" in ch 24; Asahi's "Bring it!" for a high set in ch 25 is a separate ordinary use). Oikawa decoded them before his early timeout (ch 26) and let Karasuno see it; Kageyama said so at the timeout ("They know your calls"); Ukai: "You can't change your calls in the middle of a set." Kageyama's sets sped up to beat the read (Sho: *He's trying to beat the word*). Hinata never calls for Suga; he watches Suga's finger, so Seijoh's middle was late. Sho noticed none of this first; Kageyama did.
+- "Bring it" and "send it" (fixed Dec 10 against the wiki, ep 20 and 21): Hinata shouts them as he runs in. "Bring it" = the fast quick; "send it" = a slower ball that may go to him or someone else (echoing his "Bring it to me again" in ch 24; Asahi's "Bring it!" for a high set in ch 25 is a separate ordinary use). Oikawa decoded them before his early timeout (ch 26) and let Karasuno see it; Kageyama said so at the timeout ("They know your calls"); Ukai: "You can't change your calls in the middle of a set." Kageyama's sets sped up to beat the read (Sho: *He's trying to beat the call*). Hinata never calls for Suga; he watches Suga's finger, so Seijoh's middle was late. Sho noticed none of this first; Kageyama did.
 - Sho: the eye stayed silent the whole set; he didn't ask it. He caught his chin turning toward a hand he wasn't hitting while watching Asahi. Notebook under Seijoh: *watch the hitters* (ch 26), *end guy moves the outside hand late. After the hitter looks.*, *Kindaichi: jumps with H on "bring it." Waits on "send it."*, *Suga: finger. H says nothing. Their middle late.*
 - Mio and Dad in the stands behind the Seijoh girls: Mio stood on her seat, and was on her feet for his last run (her sitting down when the girls scream is ch 30's, not narrated here; Ganesh's note). Nobody mentioned it.
 - Timeouts in set 1: Seijoh 1 (early), Karasuno 2 (both used). Substitutions: Suga for Kageyama (1). Kageyama can return only for Suga and only once; the set 2 line-up resets.
@@ -3311,7 +3315,7 @@ The pencil stopped. Ukai looked up.
 
 "Say that again."
 
-Sho held out the notebook, open, though nobody could read it upside down at that size. "The one at the end of their block, across from Asahi-san and Tanaka-san. He leaves his outside hand open by the antenna, and when the hitter looks at it, he turns it in. Asahi-san looked, and hit into the block." He turned a page back without needing to. "If the hitter doesn't look, the line's there."
+Sho held out the notebook, open, though nobody could read it upside down at that size. "The one at the end of their block, across from Asahi-san and Tanaka-senpai. He leaves his outside hand open by the antenna, and when the hitter looks at it, he turns it in. Asahi-san looked, and hit into the block." He turned a page back without needing to. "If the hitter doesn't look, the line's there."
 
 Ukai took the notebook out of his hand. He read it, though there was nothing in there that Sho hadn't just said. He looked across at Seijoh's huddle, at Oikawa, who'd taken the towel off his head and was talking with his hands, and then over at Asahi and Tanaka by the water. Sho watched him work it through. He'd seen coaches do it in meeting rooms for eight years: the half-second where a man decides whether something the video guy said is real. Ukai's jaw moved to the side and back.
 
@@ -3393,7 +3397,7 @@ Tsukishima looked at him. He looked over at the bench, at Suga, and then back. "
 
 Suga let go of Sho's sleeve. He'd held it so tight there were creases.
 
-"Sorry," he said. He was still watching Kageyama. "He's never done that. Not once since he came." He put his hands back in his lap, and then he laughed a little, out of his nose, and wiped one eye with his thumb.
+"Sorry," he said. He was still watching Kageyama. "He's never done that. Not once since he came." He put his hands back in his lap, and then he laughed and wiped one eye with his thumb.
 
 Ennoshita, on Sho's other side, said, "He looks like he's going to be sick."
 
@@ -3417,7 +3421,7 @@ On the court Kindaichi was looking at Kageyama.
 
 "Hah," said Ukai, and sat back on the bench.
 
-Takeda-sensei bent down to him. "Ukai-kun. Was that the signal? The finger?"
+Takeda-sensei bent down to him. "That was the finger, wasn't it, Ukai-kun? Hinata-kun didn't shout, so the tall boy had nothing to listen to."
 
 "Yeah." Ukai rubbed his mouth. "Sensei, you ever watch baseball? Picture a pitcher who yells *fastball!* before every fastball. That was Hinata, all of set 1.
 
@@ -3497,7 +3501,7 @@ Sho had stopped seeing the score as numbers somewhere around 12. He saw it as ro
 
 17-16 Karasuno. Then Iwaizumi hit a ball off the top of Tanaka's block, and Seijoh had it back. 17-17.
 
-Oikawa rotated back. A ball boy bounced him the ball. He caught it and walked to the end line and put his toes six big steps behind it, the way he had all day, and the girls on the second floor went quiet before the drums did.
+Oikawa rotated back. A ball boy bounced him the ball. He caught it and walked to the end line and put his toes four big steps behind it, the way he had all day, and the girls on the second floor went quiet before the drums did.
 
 On the bench Sho's pen was out. He didn't remember taking it out.
 
@@ -3507,7 +3511,7 @@ The first one went at the seam between Asahi and Daichi. Asahi was in the back r
 
 17-18.
 
-"Don't mind!" Suga had his hands cupped around his mouth. "Don't mind, Asahi! Daichi!"
+"Don't mind!" Suga was halfway off the bench. "Don't mind, Asahi! Daichi!"
 
 The second went at Asahi. He got his arms on it. It came up off them low and too fast, and went straight back over the net, a free ball for Seijoh. Kindaichi barely had to jump. He swatted it down into the middle of Karasuno's court where nobody was standing.
 
@@ -3573,7 +3577,7 @@ Across the net, behind the end line, Oikawa was bouncing the ball. He watched Sh
 
 **Continuity (ch 28, 1st half)**
 
-- Split Nov 14 (Option B) from old ch 22; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in the 2nd half's old block below.
+- Split Nov 14 (Option B) from old ch 22; this half still needs its full Continuity block. Its facts sit in ch 29's block: the "Set break" bullet (Sho's notebook read, Ukai's "Not now... Keep it.", Suga's hand signals, "...Good eye."), the 8-4 timeout bullet (Oikawa's two-finger wave, Takeda and "something for later"), the score path to 17-20, and Ukai's reasons for sending Sho in for Asahi. The rotation from the start of set 2 to 17-20 is not recorded anywhere (see ch 29's block).
 
 ## Chapter 29: Set 2
 
@@ -3585,7 +3589,7 @@ He put his feet a little wider than Noya had told him, and his weight on the fro
 
 So the only questions were where on him, and how fast.
 
-He knew things about this serve. He'd written them down yesterday from the rail, and again this morning, and he could see the page without opening it. Oikawa tossed with his left hand, high and out in front. When the toss drifted right, the serve went cross. When he wanted the seam he looked at it, once, before he started his walk in, and then never again. He hit the top of the ball and it dove late, in the last three meters.
+He knew things about this serve. He'd written them down yesterday from the rail, and again this morning, and he could see the page without opening it. Oikawa tossed with his right hand, high and out in front. When the toss drifted right, the serve went cross. When he wanted the seam he looked at it, once, before he started his walk in, and then never again. He hit the top of the ball and it dove late, in the last three meters.
 
 At the net, Kageyama's right hand went behind his back and closed. A fist. The plain one.
 
@@ -3671,6 +3675,8 @@ It went past the edge of Iwaizumi's hand without touching it and landed on the s
 
 Iwaizumi came down and looked at his own hand. Then he looked at Oikawa. Oikawa was standing in the back row with his hands on his hips, and his smile had gone. He was looking at Sho the way Sho had been looking at him all day.
 
+"Oi. Shittykawa," said Iwaizumi. "Quit staring at him. Play the whole team."
+
 "WHAT WAS THAT?!" Tanaka grabbed Sho by both shoulders and shook him. "You LOOKED at him! You looked right at the hand and then you hit somewhere else! What was THAT?!" He slapped Sho's back hard enough to rattle his teeth and ran back to his spot, still yelling it.
 
 ---
@@ -3681,7 +3687,7 @@ The pressure behind Sho's eyes had gone from a thumb to a fist. He let it. He ke
 
 Seijoh passed. Oikawa set the left, to Kunimi. Sho was blocking on the far side from him, too far to get there, but the eye took in Kunimi as he went up, all of him at once, and his arm was slowing. Sho knew before Kunimi touched the ball that he would stop his swing early and tip the ball over Tanaka's block, short and soft, into the empty floor just behind it.
 
-"TIP!" Sho yelled, while Kunimi was still in the air. "Short! Behind Tanaka-san!"
+"TIP!" Sho yelled, while Kunimi was still in the air. "Short! Behind Tanaka-senpai!"
 
 Noya was already running when Kunimi's fingers touched it. He got there with his whole body flat out on the floor, and his hand slid under the ball, palm down, and the ball popped up. Kageyama put it up to Tanaka on the right. Tanaka hit it so hard into the middle of Seijoh's court that the libero ducked.
 
@@ -3713,7 +3719,7 @@ He thought of Kakashi, the ninja in Naruto with the special eye. *Kakashi always
 
 At the sideline Asahi was on his feet again at the end of the bench, with his eyes on Ukai.
 
-"Coach," said Takeda-sensei. "Kiyose-kun's in the front row now. Isn't Azumane-kun going back on?"
+"Ukai-kun," said Takeda-sensei. "Kiyose-kun's in the front row now. Isn't Azumane-kun going back on?"
 
 "If he goes on now, he goes on for Kiyose, and Kiyose's done for the set. That's the rule." Ukai kept his eyes on the court. Sho was at the left end of the net, close enough to the bench to hear it. "I told Asahi front rotation, and I meant it when I said it. But we've just taken three in a row off them, Sensei, and if I change one thing, I'm scared the whole run goes with it." He let out a breath. "Asahi starts the next set."
 
@@ -3759,7 +3765,7 @@ Karasuno rotated again. Tanaka went back to serve, and Sho moved from the middle
 
 Tsukishima looked at him a little longer than he looked at most things. Then he went to his spot.
 
-Tanaka served. Seijoh passed, and Oikawa set their other middle, the number 2, on a quick right in front of Sho. Sho jumped. The ball was closer than it looked, and he got there late, and it went off his fingertips and out past the end line.
+Tanaka served. Seijoh passed, and Oikawa set their other middle, Matsukawa, the number 2, on a quick right in front of Sho. Sho jumped. The ball was closer than it looked, and he got there late, and it went off his fingertips and out past the end line.
 
 23-23.
 
@@ -3829,7 +3835,7 @@ Sho was already there, standing where the ball was going to be, low, with his ar
 
 It went up. High, clean, in the middle of the court.
 
-"NICE!" That was Noya, from somewhere. "NICE KIYOSE!"
+"Nice!" That was Noya, from somewhere. "Nice, Kiyose!"
 
 Kageyama got under it. He was in the front row on the right, and Daichi was on the left side, front row, coming in. Kageyama set Daichi, a plain, honest ball that sat up for him. Daichi hit it as hard as Sho had ever seen him hit anything, down past the end of Oikawa's block and into the floor.
 
@@ -3839,7 +3845,7 @@ The whistle went.
 
 ---
 
-The noise came back first. Then the bench, all of it, on the court at once. Hinata's voice cracked on whatever he was yelling. Tanaka was crying already, openly, with his arms around Daichi's neck. Noya jumped on Asahi's back, and Asahi, who'd come off the bench with everybody else, staggered and held him up.
+The noise came back first. Then the bench, all of it, on the court at once. Hinata's voice cracked on whatever he was yelling. Tanaka had both arms around Daichi's neck and was yelling into his ear. Noya jumped on Asahi's back, and Asahi, who'd come off the bench with everybody else, staggered and held him up.
 
 Sho was still standing in the back right corner. His arms were still together in front of him.
 
@@ -3856,6 +3862,8 @@ He touched it, and his fingers came away red. A drop fell past his hand and hit 
 "No."
 
 The second referee had blown a whistle and was pointing at the floor. Somebody ran over with a towel and a mop. Kiyoko was there. She held tissues in front of his face and he took them and pressed them under his nose and tipped his head forward, the way his mother had taught him when he was six, and the blood soaked through the first tissue in a second. She gave him another.
+
+"Keep your head down," said Kiyoko. "Don't swallow it."
 
 Ukai walked across the court and stood in front of Sho, and he held out a bottle.
 
@@ -3913,13 +3921,13 @@ Sho took the towel off. The light came in like a slap, and he couldn't find her.
 
 - First chapter under the Oct 30 divergence rules (bible: "Canon and divergence"). Set 2 is the fic's own: every score and rally except the final 25-23 is invented, and the match now runs differently from canon because of Sho.
 - Canon kept: Kageyama starts set 2 after watching Suga and asks his hitters what they want from his sets, Tsukishima first (canon, ep 22 "Evolution"; the exact words are invented). Tsukishima's answer ("A little further off the net. On the quick.") is invented. Karasuno takes set 2, 25-23.
-- Set break (fixed Dec 10 against the wiki): Seijoh's read of Hinata's spoken calls was already known (Kageyama, ch 27). Sho told Ukai the end blocker's late outside hand ("He waits for the look... If the hitter doesn't look, the hand stays open. The line's there."). Ukai: "Not now... Keep it. If I put you in, you use it." Ukai then switched Karasuno to Suga's hand signals: 1 finger = fast quick, fist = slow (plain) quick, behind the back before the serve, low by the hip in a rally; no calls out loud. Hinata: "I can't not yell." Suga: "You don't yell for me." Ukai to Sho: "Next time you see something, you tell me right then... You don't sit on it." "...Good eye." Ennoshita to Kageyama before set 2 (canon, ep 21): "Do you do that for anybody else?" At 8-4 Ukai told Takeda-sensei the story of the calls and, with his eyes on the court, "I've got something for later, too"; Takeda-sensei waited for the rest and didn't get it (Dec 12).
+- Set break (fixed Dec 10 against the wiki): Seijoh's read of Hinata's spoken calls was already known (Kageyama, ch 27). Sho told Ukai the end blocker's late outside hand ("He leaves his outside hand open by the antenna, and when the hitter looks at it, he turns it in... If the hitter doesn't look, the line's there."; this beat is on ch 28's page). Ukai: "Not now... Keep it. If I put you in, you use it." Ukai then switched Karasuno to Suga's hand signals: 1 finger = fast quick, fist = slow (plain) quick, behind the back before the serve, low by the hip in a rally; no calls out loud. Hinata: "I can't not yell." Suga: "You don't yell for me." Ukai to Sho: "Next time you see something, you tell me right then... You don't sit on it." "...Good eye." Ennoshita to Kageyama before set 2 (canon, ep 21): "Do you do that for anybody else?" At 8-4 Ukai told Takeda-sensei the story of the calls and, with his eyes on the court, "I've got something for later, too"; Takeda-sensei waited for the rest and didn't get it (Dec 12).
 - At the 8-4 timeout Oikawa's eyes went along Karasuno's bench and stopped on Suga, and he waved 2 fingers (Dec 12). Sho: *He knows who did that to him in set 1, and it wasn't Kageyama.* Suga didn't wave back. Seijoh's answer: Kindaichi commits on Hinata every time, and every server attacks the pass (seams, short, deep) so the quick can't start. Kunimi tipped over Tanaka's block when it got close (Ennoshita: "He's been doing that since it got close."). Kageyama asked Tanaka "Was that okay?"; Tanaka: "Kageyama's being *nice*. Asahi-san. What do I do."
 - Score path (invented): 8-4 Seijoh timeout; 12-12; 15-15; 17-16; 17-17 (Iwaizumi off Tanaka's block). Oikawa served from 17-17: ace in the Asahi/Daichi seam (17-18), Asahi's shank became an overpass Kindaichi killed (17-19), Noya's receive and Tanaka blocked by 3 (17-20). Karasuno timeout (their 1st of set 2).
-- Rotation at 17-20, Karasuno (bookkeeping): 1 Noya (for Tsukishima), 2 Kageyama, 3 Hinata, 4 Tanaka, 5 Sho (for Asahi), 6 Daichi. Seijoh: Oikawa serving from 1, Iwaizumi at 2 (blocks and hits on the right in this rotation), Iwaizumi to serve after the next Seijoh side-out. Set 2 starts with Seijoh serving (Karasuno served first in set 1); the full start and score path to 17-20 are in ch 28's block (`planning/editorial/revised/ch26_cont.md` until it is in the arc file).
+- Rotation at 17-20, Karasuno (bookkeeping): 1 Noya (for Tsukishima), 2 Kageyama, 3 Hinata, 4 Tanaka, 5 Sho (for Asahi), 6 Daichi. Seijoh: Oikawa serving from 1, Iwaizumi at 2 (blocks and hits on the right in this rotation), Iwaizumi to serve after the next Seijoh side-out. Set 2 starts with Seijoh serving (Karasuno served first in set 1); the start of set 2 and its full rotation path to 17-20 are not recorded anywhere yet: ch 28's block is still the Nov 14 stub, and the file it once pointed to (planning/editorial/revised/ch26_cont.md) does not exist. The scores on ch 28's page are 8-4 (Seijoh timeout), 8-5, 8-6, 10-8, 10-9, 12-11, 12-12, 15-15, 17-16, 17-17, 17-18, 17-19, 17-20; rebuild the rotation from them before any fix touches a set 2 score.
 - Sho in for Asahi at 17-20 (back row, receive). Ukai: "Sit down for his serve... When you rotate to the front, you're coming back on." Reason (Ganesh, Dec 11): rest Asahi's head, and Sho is bait: "Your receive's the worst on this bench, and he knows it... If I put you on, he serves you. Every ball. Then I know where it's going." Noya cheats toward Sho. Ukai didn't expect Sho to pass it (still sitting, leaning forward, after 18-20). At 18-20 Ukai kept Sho on instead: "Not yet. Iwaizumi's on his side now. I want to see one more." Asahi sat on the front edge of the bench, towel over one knee, ready to stand (Dec 12). At 21-20 Takeda-sensei asked why Asahi wasn't going back on; Ukai: if he goes on now it's for Kiyose, who's done for the set (the rule), and after three in a row he's scared a change ends the run; Asahi starts set 3. Asahi, who heard it: "Then win it, Coach." Sho heard it from the left end of the net. Asahi: "Sorry. Thanks." Sho: "Please let me borrow it for a bit." Asahi came back on for set 3.
 - The run: 18-20 Sho passes Oikawa's serve (the eye fires on its own; the read puts the serve at Sho's right hip), Kageyama's fist (plain quick), Kindaichi commits and is coming down when Hinata hits. Kageyama serves from 18-20 to the 21-21 rally. 19-20: Sho calls "Right side! Back set! The 4!", he and Hinata touch Iwaizumi's spike, Daichi digs, Sho hits line past Iwaizumi after baiting him with the chin look (Oikawa's sink lesson used against Seijoh). Tanaka: "You LOOKED at him!" 20-20: Sho calls Kunimi's tip early, Noya digs it, Tanaka kills. 21-20: Sho and Hinata block Iwaizumi's line shot ("WE BLOCKED HIM!"). 21-21: Sho misjudges a short free ball at the 3 m line (depth). 22-21: Iwaizumi's jump serve, Sho passes it off chest and arms with no eye, Hinata fast quick. 22-22: Hinata serves, Hanamaki hits cross past Sho's late block, Daichi's touch goes out. 23-22: Kageyama sets Tanaka high ('higher', as Tanaka asked) and Tanaka hits line. Tsukishima back on for Noya: "Your eyes are red." "It's the lights." 23-23: Tanaka serves, Matsukawa (#2) quick off Sho's fingertips. 24-23: Kageyama asks Sho what toss he wants ("Flat. Out to the antenna. Like Date Tech."); Oikawa, front-left, stays on the left to block Sho himself instead of switching to right front; Sho baits him with the chin, Oikawa holds his outside hand still to seal the line, Sho tools the outer edge of it. Oikawa: "Rude." 25-23: Sho serves (jump float, Yamaguchi's toss), Sho forces the eye on Iwaizumi's back-row attack and digs it standing still, Kageyama sets Daichi, Daichi kills past Oikawa's block.
-- Forced fusion (bible: power ladder note). The eye fired on its own once; Sho held it and put it inside his "map" (all 4 notebook lines plus rotations) and kept forcing it. Thought: Kakashi falling over afterwards (the Byakugan line was cut, Dec 11, reader batch 6). Pressure grew thumb, fist, nail. Depth went in and out from 21-20, doubled lines on the floor and net, faces "flat like a photo". After 25-23: nosebleed on the court floor, misses Ukai's bottle by a hand's width, can't count Ukai's fingers ("...Three. Or four."). Ukai: "You're done for today." "You knew. Out there. You knew it was costing you, and you kept going." Sho: "Yes." Ukai: "I saw you miss that one. And I left you on. So we're both going to talk about it. Later."
+- Forced fusion (bible: "Forced fusion, once", under "Meta Vision: how the map grows"; the old power ladder is retired). The eye fired on its own once; Sho held it and put it inside his "map" (all 4 notebook lines plus rotations) and kept forcing it. Thought: Kakashi falling over afterwards (the Byakugan line was cut, Dec 11, reader batch 6). Pressure grew thumb, fist, nail. Depth went in and out from 21-20, doubled lines on the floor and net, faces "flat like a photo". After 25-23: nosebleed on the court floor, misses Ukai's bottle by a hand's width, can't count Ukai's fingers ("...Three. Or four."). Ukai: "You're done for today." "You knew. Out there. You knew it was costing you, and you kept going." Sho: "Yes." Ukai: "I saw you miss that one. And I left you on. So we're both going to talk about it. Later."
 - Sho's choice in his head: Satoshi's knee (3 months of pain, told nobody). *Three months is what took the knee. This is one set.* He told nobody. Tsukishima noticed first ("Your eyes are red."); Ukai unfolded his arms at 21-21 and left him on.
 - Set break before set 3: Sho at the end of the bench with a cold towel over his eyes and ice on his neck. Hinata stood in front of him without talking and left. Kageyama put a carton of milk with the straw in it on his knee: "Drink it."
 - Mio stood on a seat on the 2nd floor across the court, behind the Seijoh girls, during set point. By the end of the break she had come all the way around to the rail above Karasuno's bench and shouted "SHO!" (her voice cracked); Dad: "Mio. Mio, wait." She ran down the concrete stairs. Sho couldn't see her. First time anyone in the family has acknowledged being there.
@@ -3927,9 +3935,9 @@ Sho took the towel off. The light came in like a slap, and he couldn't find her.
 - Rotation 18-20 to 25-23 (bookkeeping, not in the text; recomputed Dec 4 from ch 28's draft path, and every rally on the page fits it). Karasuno sides out at 18-20: Kageyama 1, Hinata 2, Tanaka 3, Sho 4, Daichi 5, Noya 6 (for Tsukishima); Kageyama serves 18-20 to 21-21, Seijoh's Iwaizumi at 2 (right front) across from Sho. Seijoh sides out at 21-21: Iwaizumi 1, Kindaichi 2, Kunimi 3, Hanamaki 4, Matsukawa 5, Oikawa 6; Iwaizumi serves. Karasuno 22-21: Hinata 1, Tanaka 2, Sho 3, Daichi 4, Noya 5, Kageyama 6; Hinata serves. Seijoh 22-22: Kindaichi serves (Kunimi 2, Hanamaki 3, Matsukawa 4, Oikawa 5, Iwaizumi 6). Karasuno 23-22: Tanaka 1, Sho 2, Daichi 3, Tsukishima 4 (back on for Noya), Kageyama 5, Hinata 6; Tanaka serves. Seijoh 23-23: Kunimi serves (Hanamaki 2, Matsukawa 3, Oikawa 4, front left, Iwaizumi 5, Kindaichi 6). Karasuno 24-23: Sho 1, Daichi 2, Tsukishima 3, Kageyama 4, Hinata 5, Tanaka 6; Sho serves the set point. At 25-23 Iwaizumi attacks from 5 (back row), Kageyama, switched to the right after Sho's serve, sets Daichi on the left, past Oikawa, who set from Seijoh's right; Kindaichi is back row, so the quick decoy on that rally is the number 2 (Matsukawa). No timeouts after 17-20.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every spoken line kept except the numbers in "...Three. Or four." Numbers follow the Dec 4 rule (first year, three serves, three meters, one step, two, three-meter line, four lines, twenty-year-old, three months, one set, one spot, one arm, all three, two meters, ten years old, first and second referee, one hand, second try, two rows, second floor, two steps, six, ten years). Kept as digits: scores, the jersey calls ("The 4!", "the number 2"), "set 2", "set 3". The 3v3 is "the three on three", as ch 3 and 4 say it. Volleyball fix: at 25-23 "Kindaichi going with a fake" is now "Their number 2 jumping for a quick." (Kindaichi is back row on that rally). Ch 30 seam: Kiyoko's half-line added (see the Mio bullet). Tic and pattern fixes: "for a while", "For 9 years", "His eyes went to ... went to nothing", the second "before Kunimi touched the ball", "without taking his eyes off the court", and the similes "like a lid", "like it had been posted there" (Noya's in ch 13) and "photograph-thin".
 - First uses in the book, explained in the scene (Ganesh, Dec 4): Kakashi ("the ninja in Naruto with the special eye"). Naruto itself is named in ch 1. Already explained or plain earlier: libero, float, jump float, free ball, tip, the plain quick and one-finger signal (ch 28), three-meter line, antenna, seam, platform (ch 1), the substitution zone (ch 23).
-- The eye (grounded rule, Ganesh Dec 4): every firing in this chapter is the gym noise dropping away, everything about one player at once, and Sho knowing a blink early where the ball or set is going (the Dec 4 sweep's wording, kept). The doubled lines, the second tape, the flat "photo" faces and the depth going in and out are his real depth loss, a physical cost, as the sweep decided. No "ghost". "where the read had said" is now "where he knew the ball would come" (no analyst word in the narration). The ledger's old note that the Golden Week and Date Tech firings had no silence is overtaken by the grounded rule (every firing drops the noise; ch 24: "The gym noise thinned out").
+- The eye (grounded rule, Ganesh Dec 4): every firing in this chapter is the gym noise dropping away, everything about one player at once, and a blink early what that player's body is about to do; Sho gets the place by laying that read over his rail notes and his tape memory (Dec 12, design E1; E029-01, E029-03, E029-04 and E029-06 changed the Dec 4 wording so every read names the body and none names a landing spot by itself). The doubled lines, the second tape, the flat "photo" faces and the depth going in and out are his real depth loss, a physical cost, as the sweep decided. No "ghost". "where the read had said" is now "where he knew the ball would come" (no analyst word in the narration). The ledger's old note that the Golden Week and Date Tech firings had no silence is overtaken by the grounded rule (every firing drops the noise; ch 24: "The gym noise thinned out").
 - Next: Ch 30 "The rail" (Mio POV): set 2 from the stands through the blood, the break, Dad, and the start of set 3.
-- No status card. The fusion was a one-time spike; no rank changed.
+- No status card. The fusion was a one-time spike; afterward the eye goes back to firing on its own, and the depth comes back only by the Wednesday clinic (ch 35).
 
 ## Chapter 30: The rail (Mio)
 
@@ -3953,7 +3961,7 @@ The water boy, Mio had thought, around eleven o'clock. She'd thought it a few ti
 
 He had his notebook out, too. The gray one. Mio knew that notebook. It lived in his back pocket, and once, in May, she'd picked it up off the kitchen table to see what was in it, and he'd taken it out of her hands so fast she only remembered to yell about it at dinner. It was full of tiny writing and arrows. He didn't show it to anybody.
 
-So when set 1 finished and everybody walked around and swapped sides, and the man with the hair band crouched down in front of two of the players with a piece of paper, and Sho stood up and walked over to him with the notebook open, Mio leaned on the rail to see better.
+So when set 1 finished, everybody walked around and swapped sides. The man with the hair band crouched down in front of two of the players with a piece of paper, and Sho stood up and walked over to him with the notebook open, and Mio leaned on the rail to see better.
 
 "What's he doing," she said.
 
@@ -4151,7 +4159,7 @@ The second floor went all the way around. Mio had seen it when they came in: a w
 
 She went around.
 
-It was further than it looked. There were people in the way, standing up and clapping and talking about the match, grown-ups with towels around their necks and a group of boys in black tracksuits who didn't move until she pushed between them. A man said "Oi" at her. She didn't stop. At the corner there was a door to the stairs, and she went past it, and kept going, and the noise of the drums got louder because she was getting closer to them.
+It was further than it looked. There were people in the way, standing up and clapping and talking about the match. There were grown-ups with towels around their necks, and a group of boys in black tracksuits who didn't move until she pushed between them. A man said "Oi" at her. She didn't stop. At the corner there was a door to the stairs, and she went past it, and kept going, and the noise of the drums got louder because she was getting closer to them.
 
 Behind her she could hear Dad saying "Sorry, sorry, excuse me" to everybody she'd pushed past.
 
@@ -4475,7 +4483,7 @@ On the court the ball went up, and came down, and everybody shouted. At the end 
 - Sho asked Dad not to tell Mom; Dad: "You can tell her yourself. At dinner. With your nose like that." Owed in ch 33 (Dec 4: was "ch 26", the old number; CHAPTER_MAP.md, grepped). The eye doctor visit after the match is owed too: ch 31 ends with Takeda's note about the eye clinic near the station and ch 32 has the clinic (Dec 4: was "ch 24 end or ch 26", the old numbers).
 - Dad and Mio moved to front-row seats near Karasuno's bench (old man with a towel on his head and rice crackers, a lady with a sleeping boy). Set 3 at 4-7 Seijoh when they sat (invented). Sho took the cold pack off against the nurse's rule, held the notebook against his nose and wrote. Mio: "That's on purpose." Dad didn't deny it. Mio stood on her seat at the rail right above him, where he could find her if he looked up.
 - Next: Ch 31 "Set 3" (Sho), from 4-7: back on the bench, half blind, writing anyway, with Mio standing above him. Ukai's "talk" is owed. Yamaguchi's pinch serve, deuce, 31-33, the final quick blocked.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added; every spoken line kept except the number words in "It's only one set." and "You said it about four times.". Numbers follow the Dec 4 rule (three girls, two halves, one article, ten and eleven o'clock, second floor, two of the players, twenty-five points, win by two, three times, all three, six more points, three or four times, a hundred times, one hand, two taps, three steps, first match, one finger, ten minutes, the three of them, one set, four times, eight minutes, two empty seats). Kept as digits: scores, the jersey number 13, "set 1", "set 2", "4 a.m.". Tics and negative parallelisms fixed: "without looking", "Not really.", "for a while" (twice), "She didn't watch the ball for those. She watched him." (now "For those she only watched him."), "The girls didn't see any of that." (now "missed all of that"), "Sho wasn't with them. He was still in the corner" (now "Sho was still in the corner ..., away from them"), "She didn't stand on her seat. She sat on it" (now "This time she sat on her seat"). Seam with ch 29: Kageyama sits next to Sho with the milk, then gets up (was "standing in front of Sho").
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added; every spoken line kept except the number words in "It's only one set." and "You said it about four times.". Numbers follow the Dec 4 rule (three girls, two halves, one article, ten and eleven o'clock, second floor, two of the players, twenty-five points, win by two, three times, all three, six more points, three or four times, a hundred times, one hand, two taps, three steps, first match, one finger, ten minutes, the three of them, one set, four times, eight minutes, two empty seats). Kept as digits: scores, the jersey number 13, "set 1", "set 2", "4 a.m.". Tics and negative parallelisms fixed: "without looking", "Not really.", "for a while" (twice), "The girls didn't see any of that." (now "missed all of that"), "Sho wasn't with them. He was still in the corner" (now "Sho was still in the corner ..., away from them"), "She didn't stand on her seat. She sat on it" (now "Mio got down off her seat and sat."). Not on the page: "For those she only watched him."; the prose still reads "She didn't watch the ball for those. She watched him." (open: apply the fix in the chapter or drop it). Seam with ch 29: Kageyama sits next to Sho with the milk, then gets up (was "standing in front of Sho").
 - The eye (grounded rule, Ganesh Dec 4): Mio sees only what is there (Sho rubbing his eyes with his wrist, blinking hard, a hand out toward the net, landing hand-first, the squint, his eyes landing beside her). No eye image anywhere in the chapter; the costs stay physical (red eyes, lost depth, the eyes going out instead of in on the finger test, the headache, the nosebleed).
 - Cultural references: nothing new needs a clause here. *thank you for the food* (Itadakimasu, ch 1), umeboshi (ch 3), katsu (ch 23), -san and -kun (ch 1), sensei (ch 11 and 12), pudding cups (ch 1), New Year's at Grandma's, rice crackers and grape soda are explained earlier or plain. "tooled" is shown by the sentence before it (the ball off Oikawa's hands into the seats) and by ch 29's tool; its first use in the book is ch 10's notebook ("Tooled 3.").
 - No status card.
@@ -4627,7 +4635,7 @@ Tsukishima was off the court. Karasuno had rotated him into the back row, and No
 
 Yamaguchi looked at the side of his face. Then up, behind the bench, at the second floor, at the rail where Shimada and Takinoue stood with their konbini bags. Shimada had both hands on the rail. Sho, squinting, saw him nod once, down at Yamaguchi.
 
-The buzzer went. Hinata came off at a run and slapped Yamaguchi's hand as they passed, so hard it made a sound. "GO, YAMAGUCHI!" Yamaguchi flinched, and then laughed, a little, and went on.
+The buzzer went. Hinata came off at a run and slapped Yamaguchi's hand as they passed, so hard it made a sound. "GO, YAMAGUCHI!" Yamaguchi flinched, then laughed, and went on.
 
 Hinata stopped in front of the bench and stayed on his feet, bent over with his hands on his knees and his whole body pointed at the end line.
 
@@ -4659,7 +4667,7 @@ Yamaguchi stood at the end line with his hand still out in front of him.
 
 "DON'T MIND!" Hinata's voice cracked in half.
 
-On the court Tanaka turned all the way around and pointed at Yamaguchi with both arms. "NEXT ONE! You've got the next one, Yamaguchi! NEXT TIME!"
+On the court Tanaka turned all the way around and pointed at Yamaguchi with both arms. "You've got the next one, Yamaguchi! You hear me? Next time!"
 
 Yamaguchi nodded. He walked to his spot in the back row as if the floor were wet.
 
@@ -4787,9 +4795,9 @@ Tanaka went to serve. He bounced the ball three times, the way he always did, an
 
 28-29.
 
-Tanaka stood at the end line looking at his own right hand. Then he put both hands on his head. "SORRY! That's mine! SORRY!"
+Tanaka stood at the end line looking at his own right hand. Then he put both hands on his head. "Sorry! That's mine! I'll get it back!"
 
-"NEXT ONE!" Noya, from the sideline. "We get the next one!"
+"Next one!" Noya, from the sideline. "We get the next one!"
 
 Tsukishima sided out for them, a quick off Kageyama's hands, a little further off the net, the way he'd asked for in set 2. 29-29. Asahi went to serve.
 
@@ -4798,6 +4806,8 @@ Asahi's serve was a jump serve, all power. He took his run, and jumped, and hit 
 29-30.
 
 Asahi landed and stood with his hand over his mouth. Noya ran up behind him and hit him on the back with both hands. "Next one! Asahi-san! NEXT ONE!"
+
+"Sorry," said Asahi, through his hand. Then he took the hand away. "Sorry. I'll get it in next time."
 
 Daichi sided out, off the right, his face completely calm. 30-30. Daichi served. Seijoh sided out, Iwaizumi, a hard cross that Tanaka got a hand on and couldn't keep in. 30-31. Hinata sided out on the fast quick, gone before Kindaichi had left the floor. 31-31.
 
@@ -4926,7 +4936,7 @@ Sho stood with his back against the sink and his hand on the cold edge of it.
 - Set 3, Sho POV, from 4-7 Seijoh to the end of the match. Canon kept (via web search; the wiki is blocked here): Yamaguchi's pinch serve for Hinata hits the net and falls on Karasuno's side; deuce; 31-33; Karasuno's last ball is Hinata's fast quick, stuffed by Seijoh's block and landing behind Hinata, who turns to look at it; Oikawa setting Iwaizumi from off the court in deuce [memory, consistent with canon]. The exact blockers on the last ball aren't named. Everything else in set 3 is invented.
 - Karasuno set 3 rotation (bookkeeping, not in text). Serving order as in set 2: Tsukishima, Kageyama, Hinata, Tanaka, Asahi, Daichi. At 5-7 Kageyama serves next. 8 Karasuno side-outs from 5-7 to 17-19 put Hinata at serve. At Hinata's serve: 1 Hinata/Yamaguchi, 2 Tanaka, 3 Asahi, 4 Daichi, 5 Tsukishima (Noya in), 6 Kageyama. Tsukishima watched Yamaguchi's serve from the libero replacement zone. Karasuno side-outs then: 18-20 (Tanaka serves; Tsukishima to front left and Noya off; Noya back in for Hinata one rally later, after 19-20, since a libero needs a completed rally between two replacements), 21-21 (Asahi serves), 23-22 (Daichi serves; Tsukishima front right, blocks Kunimi at 23-24), 24-24 (Tsukishima serves), 25-25 (Kageyama), 26-26 (Hinata), 28-28 (Tanaka), 29-29 (Asahi), 30-30 (Daichi), 31-31 (Tsukishima). Final rally: 1 Tsukishima, 2 Kageyama, 3 Hinata, 4 Tanaka, 5 Asahi, 6 Daichi (Noya in for Tsukishima).
 - Seijoh: Oikawa served at 4-7; Iwaizumi served at 5-8 (at Tanaka). Kunimi #13 (same as Sho).
-- Score path: 4-7, 5-7 Tanaka, 5-8, 6-8 Tanaka cross, 8-10 (Kindaichi, then Tanaka), 11-12, 12-13 Karasuno timeout 1, 13-14, 15-15 Daichi off the boards and Asahi, 16-17, 17-19 Tanaka; Yamaguchi's serve 17-20; 18-20 side-out, 19-20 Asahi line, 20-20 Daichi's forearm after 2 Noya digs on Iwaizumi, 20-21 Hanamaki tip (Tsukishima watching Kunimi in the back row), 21-21 Tsukishima quick, 22-21 Asahi's serve off a shoulder (Karasuno's 1st lead of the set), 22-22 Iwaizumi, 23-22 Daichi, 23-23, 23-24 Seijoh serve on the end line (match point 1), Karasuno timeout 2 (Ukai: "Get it up. Anything." and "13." Tsukishima: "Him."), 24-24 Tsukishima stuffs Kunimi's 1st full-power spike, 24-25 Kunimi cross from the left, 25-25 Hinata plain quick, 25-26 Iwaizumi line, 26-26 Asahi, 27-26 Tanaka cross after 8 touches (Karasuno's only set point), Seijoh timeout, 27-27 Oikawa's off-court set to Iwaizumi (a back-row hit), 27-28 Kunimi's serve off Tanaka's arms ("awake now"), 28-28 Asahi, 28-29 Tanaka serves into the net, 29-29 Tsukishima quick, 29-30 Asahi's jump serve long, 30-30 Daichi, 30-31 Iwaizumi cross off Tanaka's hand, 31-31 Hinata broad, 31-32 Iwaizumi tools Tanaka's block past the antenna (the same shot Sho used on Oikawa at 24-23 in set 2), 31-33 Hinata's fast quick (Kageyama's 1 finger) stuffed by 3 blockers.
+- Score path: 4-7, 5-7 Tanaka, 5-8, 6-8 Tanaka cross, 8-10 (Kindaichi, then Tanaka), 11-12, 12-13 Karasuno timeout 1, 13-14, 15-15 Daichi off the boards and Asahi, 16-17, 17-19 Tanaka; Yamaguchi's serve 17-20; 18-20 side-out, 19-20 Asahi line, 20-20 Daichi's forearm after 2 Noya digs on Iwaizumi, 20-21 Hanamaki tip (Tsukishima watching Kunimi in the back row), 21-21 Tsukishima quick, 22-21 Asahi's serve off a shoulder (Karasuno's 1st lead of the set), 22-22 Iwaizumi, 23-22 Daichi, 23-23, 23-24 Seijoh serve on the end line (match point 1), Karasuno timeout 2 (Ukai: "Get it up. Anything." and "13." Tsukishima: "Him."), 24-24 Tsukishima stuffs Kunimi's 1st full-power spike, 24-25 Kunimi cross from the left, 25-25 Hinata plain quick, 25-26 Iwaizumi line, 26-26 Asahi, 27-26 Tanaka cross after 8 touches (Karasuno's only set point), Seijoh timeout, 27-27 Oikawa's off-court set to Iwaizumi (a back-row hit), 27-28 Kunimi's serve off Tanaka's arms ("awake now"), 28-28 Asahi, 28-29 Tanaka serves into the net, 29-29 Tsukishima quick, 29-30 Asahi's jump serve long, 30-30 Daichi, 30-31 Iwaizumi cross off Tanaka's hand, 31-31 Hinata fast quick, 31-32 Iwaizumi tools Tanaka's block past the antenna (the same shot Sho used on Oikawa at 24-23 in set 2), 31-33 Hinata's fast quick (Kageyama's 1 finger) stuffed by 3 blockers.
 - Suga took the pen and the notebook and wrote for Sho so he could keep the cold pack on ("I won't get in trouble with your sister."; Mio "looking at the back of your head for five minutes"). New notebook lines in Suga's round handwriting: Seijoh's plan is unchanged (break the pass, serve Tanaka); *13 is saving it for the end. Told Coach straight away.*; *The sleepy one jumped.* At 31-32 Suga stopped talking and sat with both hands over his mouth. After 31-33 he gave the notebook back; Sho put it in his back pocket unopened.
 - Kunimi: Sho remembered his own unwritten warm-up thought from ch 26 (*Kunimi's saving it. I'd like to know what for.*) and Ennoshita's set 2 line. He told Ukai at once, "the way Ukai had told him to, right then" ("13. Kunimi... I think Oikawa's saving him for the end."). Ukai: "I know. I've had my eye on him since the timeout... All match, though? You're sure?" (Dec 12), then checked with Ennoshita ("I haven't seen him jump all the way. No."), watched 2 rallies, "Okay. Sit down." Daichi passed it to the front row.
 - Yamaguchi's moment: he looked at Tsukishima (libero zone, arms folded, then unfolded as the whistle went, then hands in pockets, eyes on Yamaguchi) and at Shimada (2nd floor behind the bench, a nod). Counted his steps with his lips. His toss "built with Shimada on Sunday mornings". Sho heard the tape; Suga: "It's on the net. It's on top of the..." Shimada, low: "Don't mind. Don't mind, Yamaguchi." Tanaka: "NEXT TIME!" On the bench: cold pack ("It's cold."), "I'm going to get it in. Next time." Later: "You used my toss. Last set." "...Is it a good toss?" "It's a good toss. It's the best thing about my serve."
@@ -4936,7 +4946,7 @@ Sho stood with his back against the sink and his hand on the cold edge of it.
 - Eye clinic near the station, open Sundays until 6 (Dad found it; Takeda wrote the school's details). Takeda: "open on Sunday afternoons, from 4 until 6. It's the only one open today." (Dec 4: the match ends around half past twelve, so the family waits for the clinic; ch 32's maker adds the wait in the station, per the ch 30 review.) Takeda left Sho at the sink to fetch Dad from the entrance ("Five minutes. Don't move from this spot.").
 - Ends at the sink with 2 taps: Oikawa crouched at the vending machine, waiting. Sho speaks first: "Oikawa-san." Ch 32 (Sho POV) picks up there (Dec 4: was "Ch 25 (Oikawa POV)", the old number and a wrong POV; CHAPTER_MAP.md, grepped). Every time before, Oikawa had spoken first: at Seijoh's gate (ch 10), at the sink (ch 26), across the net.
 - Seijoh set 3 rotation (bookkeeping, not in the text; Dec 4 editorial pass). Seijoh's set 3 serving order is new for the set: Oikawa, Iwaizumi, Kunimi, Kindaichi, Hanamaki, Matsukawa (the prose fixes Oikawa then Iwaizumi at 4-7 and 5-8; Kunimi has to be front left for the 24-24 stuff and Kindaichi front for the 5-8 quick and the 25-25 block). One opening path that fits ch 30 and this chapter: Seijoh serves first (deciding set, new toss), starting Matsukawa 1, Oikawa 2, Iwaizumi 3, Kunimi 4, Kindaichi 5, Hanamaki 6; Karasuno Daichi 1, Tsukishima 2, Kageyama 3, Hinata 4, Tanaka 5, Asahi 6. Matsukawa 0-1, 0-2; Karasuno side-out 1-2, Tsukishima 2-2, 3-2, 4-2; Seijoh side-out 4-3, Oikawa 4-4 to 4-7 (his first serve of the set goes at Tanaka, as ch 34 remembers; still serving when Mio sits down, ch 30); 5-7 Tanaka. One middle path that fits every rally on the page (scores between the named ones are free; server, then the scores of the rallies he serves): Kageyama 5-8 (Kindaichi's quick); Iwaizumi 6-8; Hinata 7-8, 7-9; Kunimi 7-10 (Kindaichi, front, off a bad pass), 8-10 (Tanaka: Hinata is back row from 6-8 until Daichi's serve); Tanaka 9-10, 10-10, 10-11; Kindaichi 10-12, 11-12 (Asahi, front); Asahi 11-13; Hanamaki 12-13 (Karasuno timeout 1, with Kunimi at 5, back row); Daichi 12-14 (Kunimi, still back row, lets a ball go); Matsukawa 13-14 (Kunimi, now front left, tips); Tsukishima 13-15; Oikawa 14-15; Kageyama 15-15 (Daichi's dig off the boards from the back row, Asahi front), 16-15, 16-16; Iwaizumi 16-17, 16-18, 16-19, 17-19 (Tanaka). After 17-19 the Seijoh servers are Kunimi (17-20), Kindaichi (20-21), Hanamaki (22-22), Matsukawa (23-23, the 23-24 ace on the end line), Oikawa (24-25), Iwaizumi (25-26), Kunimi (27-27, his 27-28 serve), Kindaichi (28-29), Hanamaki (29-30), Matsukawa (30-31), Oikawa (31-32; he serves the last ball). Front rows on the page: 20-20 and 20-21 Kindaichi, Hanamaki, Matsukawa (Iwaizumi's two swings are back-row hits); 22-22 Iwaizumi hits from the back row; 24-24 and 24-25 Oikawa right, Iwaizumi middle, Kunimi left (Tsukishima, right front, blocks him); 25-25 and 25-26 Iwaizumi right (his line), Kunimi, Kindaichi (on Hinata's quick); 27-27 Iwaizumi in the right back, so the off-court set goes to a back-row hit; 30-31 Iwaizumi left front, cross to Tanaka in Karasuno's left back; 31-32 Oikawa right, Iwaizumi middle, hitting on the right at Tanaka's left-front block; last ball Iwaizumi, Kunimi, Kindaichi on Hinata. Noya (in for Tsukishima or Hinata in the back row only, never on a middle's serve) is off court at 23-22 to 24-25, at 28-28 to 28-29 ("from the sideline") and at 30-30 to 31-32; on at the final ball (for Tsukishima). Volleyball fixes (Dec 4; no score, server or result changed): 8-10 Hinata is now Tanaka; 20-21 Kunimi's tip is now Hanamaki's (Kunimi was serving); 24-25 Hanamaki (back row) is now Kunimi; 27-28 Kunimi's hit is now his serve; 30-31 Kunimi's cross (back row) is now Iwaizumi's, off Tanaka's hand (Noya was off court); the off-court set loses "to the left side"; Noya back in for Hinata one rally after 18-20; Noya "from the sideline" at 28-29; Oikawa "with the ball under his arm" when he speaks to his blockers before the last serve.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added; every spoken line kept except the number word in Takeda's "Five minutes." and his clinic line (the clock hand-off from ch 30's review). Numbers follow the Dec 4 rule (second floor, five minutes, one of them, four and two, three matches, four times, eleven rallies, first timeout, one swing, thirty seconds, seventy and sixty percent, one place, third set, four people, two more rallies, one hand, one arm, two small jumps, three steps, one to four, two steps, first time, second timeout, two things, two blockers, two days, two in a row, eight touches, the eighth, thirty seconds, two-handed, ten meters, one meter, three times, one finger, all three, three white jerseys, one second, two teams, one by one, first year, two taps, one ran). Kept as digits: scores, the jersey number 13 (and Suga's notebook line), "set 1", "set 2", clock times "4 until 6". Fixes: the tic "for a while" (Tsukishima at Kunimi); "He couldn't make out a face." is now "The face was a blur."; the block sound "like a hand on a table" is now "flat and dull" (the table slap stays for the tape); "The whole gym held its breath around it." is now "The whole gym went quiet."; the parking-lot simile cut (Shimada's nod stays); "*Right then.*" is now "the way Ukai had told him to, right then" (the setup is in ch 28); "Sho had the old way and nothing else" is now "Sho had nothing but the old way, reading bodies"; "All set, all match" is now "All match"; one of two "as if" clauses on Hinata cut; "At his school's gate" is now "At Seijoh's gate"; the broad described in the sentence ("he started on the left and ran the whole width of the net before he jumped"). Kunimi's warm-up thought now matches ch 26 word for word.
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added; every spoken line kept except the number word in Takeda's "Five minutes." and his clinic line (the clock hand-off from ch 30's review). Numbers follow the Dec 4 rule (second floor, five minutes, one of them, four and two, three matches, four times, eleven rallies, first timeout, one swing, thirty seconds, seventy and sixty percent, one place, third set, four people, two more rallies, one hand, one arm, two small jumps, three steps, one to four, two steps, first time, second timeout, two things, two blockers, two days, two in a row, eight touches, the eighth, thirty seconds, two-handed, ten meters, one meter, three times, one finger, all three, three white jerseys, one second, two teams, one by one, first year, two taps, one ran). Kept as digits: scores, the jersey number 13 (and Suga's notebook line), "set 1", "set 2", clock times "4 until 6". Fixes: the tic "for a while" (Tsukishima at Kunimi); "He couldn't make out a face." is now "The face was a blur."; the block sound "like a hand on a table" is now "flat and dull" (the table slap stays for the tape); "The whole gym held its breath around it." is now "The whole gym went quiet."; the parking-lot simile cut (Shimada's nod stays); "*Right then.*" is now "the way Ukai had told him to, right then" (the setup is in ch 28); "Sho had the old way and nothing else" is now "Sho had nothing but the old way, reading bodies"; "All set, all match" is now "All match"; one of two "as if" clauses on Hinata cut; "At his school's gate" is now "At Seijoh's gate"; the broad described in the sentence (Dec 4; gone since Dec 11, when Hinata's 31-31 point became the fast quick: "gone before Kindaichi had left the floor"). Kunimi's warm-up thought now matches ch 26 word for word.
 - The eye (grounded rule, Ganesh Dec 4): the eye does not fire in set 3. Sho reads Kunimi and the last ball the old way, from bodies (shoulders, hips, where the blockers look), and is a second late. No image anywhere; the flat "layers" and faces coming "too close and then too far" are his real depth loss. Costs stay physical: burning eyes, the ache in the bone behind them, lost depth, squinting, one hand on the wall.
 - Cultural references: nothing new needs a clause. "Don't mind" (ch 27), konbini (ch 1), -san, -kun and sensei, bowing to the supporters (shown), libero and the libero replacement zone (explained here in the sentence), deuce (explained here: "After 24-24 you needed two in a row to win"), the T for a timeout (ch 30), the tape (ch 1). Hinata's 31-31 point is the fast quick (Dec 11, reader batch 6: was the broad attack, which canon Hinata learns later).
 - No status card.
@@ -5041,7 +5051,7 @@ The water in the pipe behind the sink ticked.
 
 Oikawa smiled, the small one. "Somebody found out."
 
-"Oi. Shittykawa."
+"Oikawa."
 
 Iwaizumi had come down the hallway. He'd been at the far end long enough to see that, and he looked at Oikawa's knee now, and then at Sho, and at the can, and at Sho's eyes.
 
@@ -5183,7 +5193,7 @@ She wrote it down. Then she put the pen down and folded her hands on the desk, a
 
 "No sports where things fly at your face for three days. No phone, no TV, no reading in bed. Sleep. Come back on Wednesday after school and we'll do the fly again. If the depth isn't back by Wednesday, or if this happens again and lasts as long as today, I'm going to send you for a scan. An MRI, at the university hospital." She looked at Dad. "With the ball in April, I'd want to see behind the eyes. Just to be sure."
 
-"Mm," said Dad.
+"Wednesday," said Dad. "After school."
 
 "It's probably nothing. It's probably a boy who looked too hard at a volleyball game." The doctor picked her pen back up. "But I don't like *four times since April.*"
 
@@ -5304,7 +5314,7 @@ At the head of the table Ukai looked up and saw him in the doorway. He looked at
 - The restaurant: corner across from Karasuno's back gate, red curtain, handwritten menu. Takeda texted Dad. Mio not allowed in ("It's his team."). Mio: "You didn't answer... it was four times. You never said. You said it only hurt when ten-year-olds poke it." "That was about my arms." "It's the same." "Answer at home. A proper one." Rain.
 - Inside: twelve boys in black jackets, full plates, nobody eating; a gap on the bench between Tanaka and Suga with a plate and an untouched bowl of rice. Ukai: "Sit down. Eat first." (The talk he owes Sho comes after.)
 - Owed in ch 33 (Dec 4: was "ch 26", the old number): the dinner (Takeda's speech, the team crying over the food, canon); Ukai's talk; telling Mom "4" with his nose like that; Sho's real answer to Mio; telling Ukai about Oikawa's tell. Then 3 days off; Wednesday clinic.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Spoken lines changed: number words only ("fourth", "forty", "twelve", "two", "first", "six", "Three years", "one", "Ten?", "Eleven.", "Second year", "three sets", "Four", "three days", "four times", "Tell her four."), Sho's "Really hard, without a break." (was "For a long time."), and the two Seijoh schedule lines above. Numbers follow the Dec 4 rule; kept as digits: scores (21 all, 17-20, 17-17, 18-20, 24-23), "set 1", "set 2", "set 3" (ch 31's convention). Fixes: the clock wait (ch 30 review, decided); "Nobody was getting the eye." is now "The eye he'd keep to himself."; "with the notebook in his pocket" is now "with his pen out" (ch 28: "On the bench Sho's pen was out."); the tics "quiet for a while", "for a long time" (three times: the lens, Sho's answer to the doctor, the red light), "wrote for a while", "didn't say anything about that"; the shop simile is now "He looked at Sho, interested now."; "flatly" cut from Iwaizumi's line; "As if the number made it different." cut (it explained the Satoshi parallel); "say the doctor said it was nothing" (grammar). Kept on purpose: "the way a light goes off on a timer" (ledger), "Rude, but good." (ledger), "like cards being dealt", "Sho didn't have anything to say to that, because it was."
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Spoken lines changed: number words only ("fourth", "forty", "twelve", "two", "first", "six", "Three years", "one", "Ten?", "Eleven.", "Second year", "three sets", "Four", "three days", "four times", "Tell her four."), Sho's "Really hard, without a break." (was "For a long time."), and the two Seijoh schedule lines above. Numbers follow the Dec 4 rule; kept as digits: scores (21 all, 17-20, 17-17, 18-20, 24-23), "set 1", "set 2", "set 3" (ch 31's convention). Fixes: the clock wait (ch 30 review, decided); "Nobody was getting the eye." is now "The eye he'd keep to himself."; "with the notebook in his pocket" is now "with his pen out" (ch 28: "On the bench Sho's pen was out."); the tics "quiet for a while", "for a long time" (three times: the lens, Sho's answer to the doctor, the red light), "wrote for a while", "didn't say anything about that"; the shop simile is now "He looked at Sho, interested now."; "flatly" cut from Iwaizumi's line; "As if the number made it different." cut (it explained the Satoshi parallel); "say the doctor said it was nothing" (grammar). Kept on purpose: "the way a light goes off on a timer" (ledger), "Rude, but good." (ledger), "like cards being dealt" (the line "Sho didn't have anything to say to that, because it was." is no longer on the page)
 - The eye (grounded rule, Ganesh Dec 4): the eye does not fire in this chapter. Oikawa sees only behaviour anyone could see from across a net (scanning with the eyes, going still on one player and moving early, the squint, blocking too early); he has no name for it ("That one's strange."). Sho keeps the eye to himself. Costs stay physical: the ache behind the left eye, lost depth (the reach for the can, the fly flat on the page, the pen going double far out, the curb, the stations in flat slices).
 - Cultural references: yakitori explained at its first use ("chicken grilling on sticks"). -san, -kun, -chan, senpai, sensei, "Oi" and "Shittykawa" are earlier (ch 10, ch 26). The red curtain, insurance card, slid door, the MRI and the fly test are said in plain words. "Ushiwaka-chan" is Oikawa's canon name for Ushijima; first use in the book, Sho names Ushijima in his answer. Ch 20 names "Shiratorizawa. Ushijima." only.
 - No status card.
@@ -5669,9 +5679,9 @@ It was the hardest thing he'd done all weekend.
 - **Mio's terms:** Sho can't promise never; Coach's hand-up rule and Mom's promise. Mio: "If you put your hand up, you come off. So you can't do it." "...Unless I put it up after." "After still counts. If you tell me after. All of it. What it was like, and how long, and where it hurt." If he doesn't tell: Mio wins 5 puddings (prose: "Then I win. Five puddings."). Pudding cup on his head like a crown; "That's for holding. Put it back in the fridge." "Go to bed. You smell like a restaurant." Mio was on the stairs when he told Mom.
 - Sho turned off the 4:15 alarm for the 1st time since April. At 4:14 his eyes opened by themselves; he thought of Tanaka unlocking the gym and turning around on the step to see who was coming; he stayed in bed: "It was the hardest thing he'd done all weekend."
 - Owed: Monday at school (3 days no sports, no screens); Wednesday clinic with Mom; Kageyama and Hinata and the quick; the 3rd years' decision; Seijoh vs Shiratorizawa result.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Spoken lines changed: number words only ("One second before.", "Three days, no sports, no screens.", "You're fifteen.", "his three serves", "me first", "the second set", "three days", "four times", "Four.", "Five puddings."), Ukai's "Eat" line (canon shape, above) and Mom's "You can keep playing." Kept as digits: scores (21-20, 17-17), "set 2", clock times (4:15, 4:14). Narration: Takeda's stand trimmed (his hands once, not three times); "the way rain goes quiet without quite stopping" is "the crying had died down"; "the rain making a curtain" is "the rain falling"; "coming down properly now" (ch 32's words) is "heavier now"; "a ligament to make a sound" is "a ligament in his knee to snap"; the plastic stars no longer "smell"; Hinata is "Beside him" (was "Across from him", which pointed at Kageyama) and "in their indoor shoes" is cut (gym shoes at a restaurant); the tics "Nothing came out of it for a while" and "Mio was quiet for a while"; "After a while he picked up" is "Then he picked up"; "Across town, Tanaka would be walking" is "In half an hour" (at 4:14 Tanaka isn't out yet; ch 34 has him on the step at 4:51). Kept on purpose: "Nobody had bought him dinner. Nobody had told him to eat." (ledger), "that free ball at 21-20" (Dec 4: was "at 21 all"; ch 29 plays the free ball at 21-20; ch 45 flagged by the coordinator), "like a crown", "It was going off anyway.", "You smell like a restaurant.", "It was the hardest thing he'd done all weekend." (ledger).
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Spoken lines changed: number words only ("One second before.", "Three days, no sports, no screens.", "You're fifteen.", "his three serves", "me first", "the second set", "three days", "four times", "Four.", "Five puddings."), Ukai's "Eat" line (canon shape, above) and Mom's "You can keep playing." Kept as digits: scores (21-20, 17-17), "set 2", clock times (4:15, 4:14). Narration: Takeda's stand trimmed (his hands once, not three times); "the way rain goes quiet without quite stopping" is "the crying had died down"; "the rain making a curtain" is "the rain falling"; "coming down properly now" (ch 32's words) is "heavier now"; "a ligament to make a sound" is "a ligament in his knee to snap"; the plastic stars no longer "smell"; Hinata is "Beside him" (was "Across from him", which pointed at Kageyama) and "in their indoor shoes" is cut (gym shoes at a restaurant); the tics "Nothing came out of it for a while" and "Mio was quiet for a while"; "After a while he picked up" is "Then he picked up"; "Across town, Tanaka would be walking" was to become "In half an hour" (at 4:14 Tanaka isn't out yet; ch 34 has him on the step at 4:51); the fix is not on the page, and the prose still says "Across town, Tanaka would be walking up the path" (open: apply it in the chapter). "It was going off anyway." (kept below) is not on the page either. Kept on purpose: "Nobody had bought him dinner. Nobody had told him to eat." (ledger), "that free ball at 21-20" (Dec 4: was "at 21 all"; ch 29 plays the free ball at 21-20; ch 45 flagged by the coordinator), "like a crown", "It was going off anyway.", "You smell like a restaurant.", "It was the hardest thing he'd done all weekend." (ledger).
 - The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. "One second before. Too late to say." is Sho seeing Seijoh's blockers turn to Hinata's feet from the bench (ch 31); no image. Costs stay physical: eyes not pointing together, the phone and notebook held close to read, Mom and Mio a blur, the edamame on his eyes.
-- Cultural references (grepped arc1, arc2, revised/): genkan (ch 10, "the sunken entry inside the front door"), "Tadaima" / "Okaeri" (ch 1, ch 3), konbini, onigiri, edamame, miso, barley tea, pudding cups, senpai, -san, "Oi" are explained earlier. Ginger pork, pickles, tofu, the red curtain, the awning, chopsticks, "free ball" (ch 28, ch 29), the MRI are plain in the sentence. Nothing new needs a clause.
+- Cultural references (grepped arc1, arc2, revised/): genkan (ch 10; glossed in planning/publishing/GLOSSARY.md since the Dec 11 rule, not in the prose), "Tadaima" / "Okaeri" (ch 1, ch 3), konbini, onigiri, edamame, miso, barley tea, pudding cups, senpai, -san, "Oi" are explained earlier. Ginger pork, pickles, tofu, the red curtain, the awning, chopsticks, "free ball" (ch 28, ch 29), the MRI are plain in the sentence. Nothing new needs a clause.
 - No status card.
 
 ## Chapter 34: The key (Tanaka)
@@ -6022,7 +6032,7 @@ He went and got the ball.
 - Tanaka's ritual since April: unlock, turn around on the step, look down the path; Sho arrives later ("Early." "EARLIER THAN YOU."). The key is on a red string. A crow on the gym roof.
 - **Ukai texted the team at 10:40 p.m. Sunday:** *Kiyose's out till Thursday. Eyes. Doctor's orders. Nobody throw anything at his face.* (That's how Tanaka and the others know.)
 - Tanaka alone: receive practice off the wall (14 of 20 good). Remembered: Oikawa served him in set 1, served Sho in set 2, served Tanaka with his 1st serve in set 3; his 28-28 serve into the net.
-- **Hinata and Kageyama (canon conflict begins, theirs):** Hinata: "I didn't even see them. I was up there and I didn't see anything... I want to see... On the fast one. I want to keep my eyes open." Kageyama: "No... The fast one works because you don't look. You look, you're late." "Not the last ball." "One ball." (Dec 4 number rule; was "1 ball.") "The *LAST* ball!" Hinata ran in with his eyes open; Kageyama kept the ball (Dec 4: was "Kageyama didn't set. The ball stayed in Kageyama's hands."; same event). "I'm not setting it." "Then I'll make you." "How?" "I don't know yet!" They went back to the old quick, eyes shut, Hinata silent between balls. At afternoon practice they were in the far corner, not talking, running the old quick. [memory: in canon the eyes-open request comes later, around the Tokyo camp; here it starts early because of Sho's dinner observation, but the fight and its resolution stay theirs.]
+- **Hinata and Kageyama (canon conflict begins, theirs):** Hinata: "I didn't even see them. I was up there and I didn't see anything... I want to see... On the fast one. I want to keep my eyes open." Kageyama: "No... The fast one works because you don't look. You look, you're late." "Not the last ball." "One ball." (Dec 4 number rule; was "1 ball.") "The *LAST* ball!" Hinata ran in with his eyes open; Kageyama kept the ball (prose: "Kageyama didn't set. The ball stayed in Kageyama's hands."; the Dec 4 rewording to "Kageyama kept the ball." never landed). "I'm not setting it." "Then I'll make you." "How?" "I don't know yet!" They went back to the old quick, eyes shut, Hinata silent between balls. At afternoon practice they were in the far corner, not talking, running the old quick. [memory: in canon the eyes-open request comes later, around the Tokyo camp; here it starts early because of Sho's dinner observation, but the fight and its resolution stay theirs.]
 - Lunch: Sho is in class 1-5 (desk at the back by the window). Tanaka brought a yakisoba bread (6th in line). Sho's eyes "less flat"; can read close; "The doctor said to rest them." Tanaka: "You scared the crap out of me. With the nose... Don't do that again." Sho: "I'll put my hand up." Tanaka: "Put it up. I'll be watching for it." Sho held back on the quick (put the onigiri down, ate it, said nothing about it).
 - **The face lesson** (Tanaka asked: "You taught me the foot... And I made the words for it. So now teach me the face."): blockers watch your face; look at the hand on purpose; the good ones move it; the line opens. Tanaka: "Foot lies. Hand tells the truth. Face lies if you make it." "That's longer." "Shut up, I'll fix it." Works only on good blockers, "once or twice" (Dec 4: was "only 1 or 2 times"); then hit the hand (Sho did it to Oikawa at 24-23). Tanaka's own: "And if they don't buy any of it, I just hit it harder." "Yes. That works too."
 - Monday practice: Ukai on a chair serving floats for an hour; Tanaka's 3rd ball went straight to Suga ("That one. What'd you do different?" "I... don't know." "Find out."); Tanaka stayed at the front of the line till Daichi moved him. Forearms purple by five o'clock.
@@ -6032,9 +6042,9 @@ He went and got the ball.
 - **Ending:** Tanaka's 1st pass went off sideways. Sho, eyes shut: "That one sounded different... Flatter. Like it hit something hard. The good ones don't sound like that... I don't know which arm. I can't see." Tanaka finds it himself: the bruise on his left arm is a hand lower than the one on the right. (New: Sho reading a pass by sound; Dec 12, Tanaka finds the arm.)
 - Note: class 1-5 is Yachi's canon class [memory]; keep in mind for her recruitment in the Tokyo arc.
 - Owed: Wednesday clinic with Mom (fly test); Thursday watching depends on it; the 3rd years' decision; Seijoh vs Shiratorizawa; Hinata and Kageyama's fight (theirs).
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (one finger, first year, one arm, one line, four times, two-person job, twenty, fourteen, six, first serve, one side, three-meter line, one working light, one eye, "One ball.", first-year floor, four minutes, sixth in line, two, first years, two rows up, three of them, "once or twice", two of them, one at a time, three balls, first, second, third, five, third years, three of them, one of his outdoor shoes). Kept as digits: clock times (4:51, 4:55, 4:58, 5:00, 5:12, 10:40, 6:15, 4:52, 4:53), scores (28-28, 24-23), "Set 1", "set 2", "set 3" (ch 31 to 33's convention), "Class 1-5". Narration fixes: "a tall first year built like a door" is "a tall first year, all arms and legs" (bible "Body": 182 cm, nothing trained under it); "Kageyama didn't set. The ball stayed in Kageyama's hands." is "Kageyama kept the ball." (negative-parallelism rule; Kageyama's hands were already named twice in the beat); "He stood there with the ball in his hands." cut after "Tanaka had stopped throwing at the wall."; Sho's eyes named shut once, not twice, at the lunch window; two of six onigiri moves cut (put down before the face lesson, picked up after "almost smiled"; the speaker is now named, "said Kiyose"); "Kiyose looked at him a while." is "Kiyose looked at him."; Ukai's floats "not hard, but every one of them dipping" is "slow ones that dipped at the last second" (negative parallelism); "He didn't come in. He stood at the very edge of the court, bowed, and stayed in the doorway." is "He stood in the doorway, at the very edge of the court, and bowed." (same); "with his breath fogging" cut on Tuesday (a June morning; the April memory keeps it). Checker fixes (Dec 4, attempt 1): "Hinata didn't move. He was standing where he'd landed" is "Hinata stayed where he'd landed"; "opened his mouth to say it, and didn't" / "he said instead" is "opened his mouth for EARLIER THAN YOU, and shut it again" / "he said" (negative-parallelism rule, same beat); "He wasn't eating." cut (the tied-up bento shows it); Tanaka's "After the last point." is "When we won set 2." (Sho was on the bench at the match's last point); "purple by five" is "purple by five o'clock"; "His face was still tipped up at the sky." and "Neither of them looked at Tanaka." cut. Kept on purpose: "Not the last ball." (Hinata contradicting, not a parallelism), the slogan exchange "That's longer." "Shut up, I'll fix it." (ledger KEEP; a3 "FACE LIES!"), "the color of weak tea" (paid off on Tuesday), "Yes," he said. "That works too." (ledger; the facts tool reads it as one line).
-- The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. Tanaka sees only what anyone sees: Sho passing Oikawa's serve "like he'd known where it was going", calling balls early, his eyes "still a little wrong" (depth), finding Tanaka's face a little to the left, walking the middle of the path carefully. Tuesday's "Left arm" is hearing, not the eye. No image, no "ghost".
-- Cultural references (grepped arc1, arc2, arc3, revised/): "Onegaishimasu" (ch 3), senpai, -san, bento, onigiri, tamagoyaki (ch 2), yakisoba bread (ch 17, "a fried-noodle roll"), indoor and outdoor shoes (ch 3 shoe lockers), the shrine, the school store, class 1-5 (ch 1) are earlier or plain. The Center Exam is new and explained here (above).
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (one finger, first year, one arm, one line, four times, two-person job, twenty, fourteen, six, first serve, one side, three-meter line, one working light, one eye, "One ball.", first-year floor, four minutes, sixth in line, two, first years, two rows up, three of them, "once or twice", two of them, one at a time, three balls, first, second, third, five, third years, three of them, one of his outdoor shoes). Kept as digits: clock times (4:51, 4:55, 4:58, 5:00, 5:12, 10:40, 6:15, 4:52, 4:53), scores (28-28, 24-23), "Set 1", "set 2", "set 3" (ch 31 to 33's convention), "Class 1-5". Narration fixes: "a tall first year built like a door" was to become "a tall first year, all arms and legs", and "Kageyama didn't set. The ball stayed in Kageyama's hands." was to become "Kageyama kept the ball." (negative-parallelism rule); neither fix is on the page (open: apply in the chapter; for the body, Ganesh's Dec 12 call is "decent, not untrained", so "built like a door" may stay); "He stood there with the ball in his hands." cut after "Tanaka had stopped throwing at the wall."; Sho's eyes named shut once, not twice, at the lunch window; two of six onigiri moves cut (put down before the face lesson, picked up after "almost smiled"; the speaker is now named, "said Kiyose"); "Kiyose looked at him a while." is "Kiyose looked at him."; Ukai's floats "not hard, but every one of them dipping" is "slow ones that dipped at the last second" (negative parallelism); "He didn't come in. He stood at the very edge of the court, bowed, and stayed in the doorway." is "He stood in the doorway, at the very edge of the court, and bowed." (same); "with his breath fogging" cut on Tuesday (a June morning; the April memory keeps it). Checker fixes (Dec 4, attempt 1): "Hinata didn't move. He was standing where he'd landed" is "Hinata stayed where he'd landed"; "opened his mouth to say it, and didn't" / "he said instead" is "opened his mouth for EARLIER THAN YOU, and shut it again" / "he said" (negative-parallelism rule, same beat); "He wasn't eating." cut (the tied-up bento shows it); Tanaka's "After the last point." is "When we won set 2." (Sho was on the bench at the match's last point); "purple by five" is "purple by five o'clock"; "His face was still tipped up at the sky." and "Neither of them looked at Tanaka." cut. Kept on purpose: "Not the last ball." (Hinata contradicting, not a parallelism), the slogan exchange "That's longer." "Shut up, I'll fix it." (ledger KEEP; a3 "FACE LIES!"), "the color of weak tea" (paid off on Tuesday), "Yes," he said. "That works too." (ledger; the facts tool reads it as one line).
+- The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. Tanaka sees only what anyone sees: Sho passing Oikawa's serve "like he'd known where it was going", calling balls early, his eyes "still a little wrong" (depth), finding Tanaka's face a little to the left, walking the middle of the path carefully. Tuesday's "That one sounded different" is hearing, not the eye; Sho can't tell which arm, and Tanaka finds the low left arm himself (Dec 12). Tanaka's memory of set 2 is "called ball after ball for the rest of the set, until he couldn't" (the earlier "like he'd known where it was going" is gone). No image, no "ghost".
+- Cultural references (grepped arc1, arc2, arc3, revised/): "Onegaishimasu" (ch 3), senpai, -san, bento, onigiri, tamagoyaki (ch 2), yakisoba bread (ch 17; glossed in planning/publishing/GLOSSARY.md, not in the prose), indoor and outdoor shoes (ch 3 shoe lockers), the shrine, the school store, class 1-5 (ch 1) are earlier or plain. The Center Exam is new and explained here (above).
 - No status card.
 
 ## Chapter 35: Stay
@@ -6239,6 +6249,8 @@ Beside Sho, Yamaguchi had stopped breathing.
 
 "Karasuno went to Nationals once," said Daichi. "Before any of us were here. We're going back." He looked at Suga, and at Asahi, and over his shoulder at Kiyoko. "We're staying. All of us. Through Spring High."
 
+Beside him Asahi had gone red. "Um. And the ace's spot stays mine," he said. "Till January."
+
 Tanaka made a sound like a kettle and grabbed Noya, and Noya grabbed him back, and both of them burst into tears and hung off each other like two coats on one hook. Hinata yelled "YES!" so loud it came back off the far wall.
 
 Ukai stood at the side with his clipboard against his chest.
@@ -6263,7 +6275,7 @@ Suga looked at him. "You're a first year."
 
 "...Since when?"
 
-"Since April," said Sho.
+"Since you need it," said Sho.
 
 Suga laughed, and shook his head, and let it go.
 
@@ -6323,19 +6335,19 @@ Then he looked at the phone again, at *several sets a day*, and read it over and
 - Wednesday breakfast: Dad kept Tuesday's paper, folded to the article: Shiratorizawa beat Aoba Johsai in Monday's Miyagi Inter-High final; grainy photo of Ushijima Wakatoshi (third year), left arm back; one line for Aoba Johsai: *led by captain and setter Oikawa Toru, lost 22-25, 23-25.* (Dec 4: was "pushed the 1st set to deuce"; the bible's Nov 13 canon fix: the final is 22-25, 23-25 with no deuce, "(ch 33)".) Whether Oikawa fixed his tell is unknown. Mio: "Good." (natto) "He gave me a can of melon soda afterward." "I know. I drank it." Sho: "Thanks, Dad. For keeping it." "Mm."
 - Mom works an office job (navy cardigan, white blouse, ID lanyard); met Sho at the ticket gate at 3:58, watched his feet, turned for the gate.
 - Clinic, Wednesday 4:30: chart to the bottom line; near point much closer; **the fly stood up off the page**. Depth back; the muscles that turn the eyes inward "still a bit weak" (Dec 4: was "Convergence is still a bit weak"; plain words, ch 32's own phrase); **no MRI for now** (same-day scan if it happens like Sunday again). **Cleared:** light practice from Monday; nothing hard till the end of next week; screens one hour a day, not before bed. Doctor: "Your husband and the little one were very good."
-- **Warning sign:** burning, then pressure, then depth. Doctor: "Stop at the burning. Every time." Sho: the burning came on the first serve he took at 18-20 (before the line shot, before the block); he held on eleven rallies (17-20 to 25-23, ch 29).
+- **Warning sign:** burning, then pressure, then depth. Doctor: "Stop at the burning. Every time." Sho: the burning came on the first serve he took at 17-20 (Oikawa's, which he passed for 18-20; before the line shot, before the block); he held on eleven rallies (17-20 to 25-23, ch 29).
 - Taiyaki (red bean, two). Mom: "The burning," and waited. Sho: "I'll put my hand up at it... So I'll stop at it." Mom folded the paper small like Dad. Mio will come to watch Saturday practice.
 - Sho texted Ukai from the train (depth back, no scan, light practice from Monday, stop at the burning, hand up at the burning). Ukai: *Good. Watch Thursday. Stage only.*
 - Thursday: stage only. Sho begged Ukai for soft tosses ("Five. Underhand." "Three?"); Ukai: "Stage." *Best eyes in the gym. Benched.* Hinata and Kageyama still not speaking, running the old quick.
 - 4:50: Takeda fetched Daichi, Suga, Asahi and Kiyoko out of practice. Sho listened with his eyes shut, heard Tanaka's left arm, and told Ukai straight away ("Tell Coach first"); Ukai: "I know. Working on it." and called "Tanaka. Left arm. Up."
 - **Canon kept (via search; wording invented):** Takeda talked to the third years about after summer; they stay. Daichi at 5:40, in uniform: "Sensei asked us what we're doing after summer... Most third years quit after Inter-High." "Karasuno went to Nationals once. Before any of us were here. We're going back... We're staying. All of us. Through Spring High." (Kiyoko included.) Tanaka and Noya cried on each other; Hinata "YES!" Ukai: "Then we've got till January. Clean up. Nets down."
-- Sho's sums: Spring High is the national tournament in January, the last one a third year can play (first use in the book, explained in the scene, Dec 4); June to January, seven months, about two hundred practices; Asahi staying keeps Sho's minutes the same; "His hands had gone tight on the notebook anyway."
+- Sho's sums: Spring High is the national tournament in January, the last one a third year can play (first use in the book, explained in the scene, Dec 4); June to January, seven months, about two hundred practices; Asahi staying keeps Sho's minutes the same; "His hands were tight on the notebook."
 - Suga: "English is going to kill me first." Sho offered to help with English ("Since April."). Suga: "Wednesdays. After practice. If you're so good." Suga's handwriting stays in the notebook ("Leave it in.").
 - **The notebook's new first page** (thirty-one pages left), written at his desk that night: *Hand up at the burning. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.* (underlined once; notebook lines word for word, digits kept). Satoshi's last first-page goal, at twenty in hospital, leg braced hip to ankle: *Back on court by spring.*
-- Hook: Takeda's group-chat message at 10:52 p.m.: *Everyone! I have just got off the phone with Nekoma High School!* ... "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day". Sho had used half of his hour of screen time (ch 36: "half the hour"). Details (dates, the exam condition) come in ch 36. (Dec 4: was "ch 29", the old number; CHAPTER_MAP.md: old 29 = new 34 "Invitation".)
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (one article, first try, third year, one sentence, twice, four o'clock "at four", first, eleven rallies, two, one thumb, two stations, first time, twenty meters, first water break, "Five.", "Three?", three of them, a hundred, first, two passes, third years, two coats on one hook, seven months, two hundred, three more, second setter, first year, thirty-one pages, three on three, first blank page, twenty, four lines, "play all three sets" (ch 32's draft), second, third, fourth). Kept as digits: clock times (4:30, 3:58, 4:50, 5:40, 10:52), scores (18-20, 22-25, 23-25), "120 yen", the notebook lines (*13 is saving it for the end.*, *Tell Coach 1st.*, *Play all 3 sets.*). Fixes: the tics "for a while" (Hinata and Kageyama's quick) and "for a long time" (the last line); "the way he'd go through a rally on tape" is "the way he'd go back over a rally" (the "on tape" tic); "before the block, before the line shot" is "before the line shot, before the block" (ch 29's order: line at 19-20, block at 21-20); the concession pivot "And none of that was why he was standing there with his hands gone tight on the notebook." is "His hands had gone tight on the notebook anyway."; "which was true, in its way" is "which was true" (narrator wink, 05 audit); Asahi's sums line in plain words; "waiting where she'd been put" is "right above the bench" (ch 30: Mio chose the spot so he could find her); "sat behind glass" is "sat on the bench" (ch 29's draft dropped the glass setup); "20 minutes of his hour" is "half of his hour" (ch 36's "half the hour", 05 audit).
+- Hook: Takeda's group-chat message at 10:52 p.m.: *Everyone! I have just got off the phone with Nekoma High School!* ... "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day". Sho had used half of his hour of screen time (ch 36: "half the hour"). Details (dates, the exam condition) come in ch 36. (Dec 4: was "ch 29", the old number; CHAPTER_MAP.md: old 29 = Nov 14 ch 34 = current ch 36 "Invitation".)
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (one article, first try, third year, one sentence, twice, four o'clock "at four", first, eleven rallies, two, one thumb, two stations, first time, twenty meters, first water break, "Five.", "Three?", three of them, a hundred, first, two passes, third years, two coats on one hook, seven months, two hundred, three more, second setter, first year, thirty-one pages, three on three, first blank page, twenty, four lines, "play all three sets" (ch 32's draft), second, third, fourth). Kept as digits: clock times (4:30, 3:58, 4:50, 5:40, 10:52), scores (18-20, 22-25, 23-25), "120 yen", the notebook lines (*13 is saving it for the end.*, *Tell Coach 1st.*, *Play all 3 sets.*). Fixes: the tics "for a while" (Hinata and Kageyama's quick) and "for a long time" (the last line); "the way he'd go through a rally on tape" is "the way he'd go back over a rally" (the "on tape" tic); "before the block, before the line shot" is "before the line shot, before the block" (ch 29's order: line at 19-20, block at 21-20); the concession pivot "And none of that was why he was standing there with his hands gone tight on the notebook." is "His hands were tight on the notebook."; "which was true, in its way" was cut to "which was true" (05 audit), and on Dec 12 cut entirely (D035-03, no near-truths: Suga just lets "Since April" go); Asahi's sums line in plain words; "waiting where she'd been put" is "right above the bench" (ch 30: Mio chose the spot so he could find her); "sat behind glass" is "sat on the bench" (ch 29's draft dropped the glass setup); "20 minutes of his hour" is "half of his hour" (ch 36's "half the hour", 05 audit).
 - The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. The costs stay physical: the fly test, depth back, eye muscles still weak, burning, pressure, then depth; screens limited. Thursday's Tanaka read is hearing. The notebook line *Build the map so I don't need the eye.* No image, no "ghost".
-- Cultural references (grepped arc1, arc2, arc3, revised/): natto ("sticky fermented soybeans over rice"), taiyaki ("the little fish-shaped cakes", red bean) and Spring High are first uses in the book, explained in the scene (Dec 4). Earlier or plain: konbini (ch 1), Inter-High (ch 10), the three on three (ch 3), Observation Haki and One Piece (ch 5), the MRI (ch 32, "a scan"), the Center Exam book (ch 34), senpai, -san, sensei, the platform (ch 1 and 2), the old quick, the group chat, melon soda.
+- Cultural references (grepped arc1, arc2, arc3, revised/): natto and taiyaki are first uses in the book, glossed in planning/publishing/GLOSSARY.md and not in the prose (Dec 11 rule); Spring High is a first use, explained in the scene (Dec 4). Observation Haki no longer appears in this chapter (Dec 12, E035-01: "Best eyes in the gym"). Earlier or plain: konbini (ch 1), Inter-High (ch 10), the three on three (ch 3), Observation Haki and One Piece (ch 5), the MRI (ch 32, "a scan"), the Center Exam book (ch 34), senpai, -san, sensei, the platform (ch 1 and 2), the old quick, the group chat, melon soda.
 - No status card.
 
 ## Chapter 36: Invitation
@@ -6412,7 +6424,7 @@ The next ball came off the wall and Tanaka missed it, and it hit him on the shou
 
 Tanaka stood in the doorway with the ball under his arm, looking out over the bike racks at the morning coming up gray and soft.
 
-"Math's okay," he said. "I'm okay at math. English is..." He made a noise like a bicycle tire going down. "And Classical. Classical's the worst. Who cares what some guy in a hat wrote a thousand years ago?"
+"Math's okay," he said. "I'm okay at math. English is..." He blew out his cheeks and shook his head. "And Classical. Classical's the worst. Who cares what some guy in a hat wrote a thousand years ago?"
 
 "I'm bad at Classical too."
 
@@ -6542,7 +6554,7 @@ Practice started. They bowed, and warmed up, and the noise came up off the floor
 
 "Which one's the loud one with no hair?"
 
-Sho pointed with his chin. Tanaka was in the receive line, yelling "COME ON! COME ON!" at Ennoshita, who was serving to him and hadn't said a word.
+Sho pointed with his chin. Tanaka was in the receive line, yelling "Come on! Harder! Put it right at me!" at Ennoshita, who was serving to him and hadn't said a word.
 
 Mio looked at Tanaka.
 
@@ -6781,18 +6793,18 @@ Under the question he wrote:
 **Continuity (ch 36)**
 
 - Sho POV, Thursday 11 p.m. to Saturday night. The last chapter of Arc 2; no status card (see bible "Eyes as a weapon").
-- **Takeda's message** (quoted in full, minus the list of group schools, cut Dec 11 reader batch 7; matches ch 30's 1st line and the 4th-line clause "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day"): Nekomata (invented quote): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now." The Fukurodani Academy Group: Fukurodani Academy, Ubugawa, Shinzen, Nekoma. A weekend of practice matches at Fukurodani after end-of-term exams; then, a couple of weeks later, a full week's camp at Shinzen High, Saitama, when the summer holidays start (canon: "in two weeks", official timeline: July; fixed Dec 10). Money: "I am working on it!" Group replies: Hinata 11 times (TOKYO, a cat picture); Tanaka *TOKYOOOOOOO* then *wait are there girls' teams at camp*; Noya *RYU*; Kageyama *Understood.*; Ennoshita *Sensei, it's 11 at night.*; Yamaguchi a thumbs-up; Tsukishima nothing; Daichi *Everyone sleep.* Sho put the phone down (not before bed).
+- **Takeda's message** (quoted in full, minus the list of group schools, cut Dec 11 reader batch 7; matches ch 35's 1st line and the 4th-line clause "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day"): Nekomata (invented quote): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now." The Fukurodani Academy Group: Fukurodani Academy, Ubugawa, Shinzen, Nekoma. A weekend of practice matches at Fukurodani after end-of-term exams; then, a couple of weeks later, a full week's camp at Shinzen High, Saitama, when the summer holidays start (canon: "in two weeks", official timeline: July; fixed Dec 10). Money: "I am working on it!" Group replies: Hinata 11 times (TOKYO, a cat picture); Tanaka *TOKYOOOOOOO* then *wait are there girls' teams at camp*; Noya *RYU*; Kageyama *Understood.*; Ennoshita *Sensei, it's 11 at night.*; Yamaguchi a thumbs-up; Tsukishima nothing; Daichi *Everyone sleep.* Sho put the phone down (not before bed).
 - Sho's memory of Nekoma (ch 18 to 19; Dec 4: was "ch 14 to 15", the old numbers, CHAPTER_MAP.md): Kuroo's door-left-open line; Yaku's half step to his left before every serve (ch 18's wording); Kenma's one-beat hold, dumping where Sho stopped looking, four rallies by Sho's count ("By Sho's count afterward, it had taken Kenma four rallies."); in the handshake line Kenma "stayed one step too long" (ch 19); "You stopped looking."; Kuroo: "Win your prelims, notebook. We'll see you in Tokyo."
-- Friday 4:55 on the step: Tanaka predicted "a part about exams" ("Sensei's going to stand there after practice with his hands together, all happy, and then he's going to say *but*."; Dec 4: was "tomorrow", which on Friday morning meant Saturday); sound calls ("Left."). **Sho's weak subject: Classical Japanese, 41 on the last test** (Satoshi forgot it; math and English came back, English better from eight years of scouting reports; the Tale of Genji explained at first use). Tanaka didn't say his own score.
+- Friday 4:55 on the step: Tanaka predicted "a part about exams" ("Sensei's going to stand there after practice with his hands together, all happy, and then he's going to say *but*."; Dec 4: was "tomorrow", which on Friday morning meant Saturday); sound calls ("Left."). **Sho's weak subject: Classical Japanese, 41 on the last test** (Satoshi forgot it; math and English came back, English better from eight years of scouting reports; Classical Japanese is carried by Tanaka's "some guy in a hat" line, and the Tale of Genji is not named). Tanaka didn't say his own score.
 - **Friday after practice (canon kept, wording invented):** Bokuto Kotaro, third year, top five in the country (per Nekomata); Sho's ace line: "He wanted to be on the court when that ace was on the other side of the net." (Dec 4, bible guardrail: one line of the ace per chapter); camp matches one set each, loser does a *flying fall* the length of the court; the condition: end-of-term exams the week before trip 1; failing (below 30 in any subject, invented threshold) means a make-up test on the departure Saturday and no Tokyo (vice principal). Hinata and Kageyama "would rather not say" their English scores. Ukai: "Anybody who thinks he might fail something, I want to know by Monday... Sort out who you're studying with." Hinata and Kageyama both looked at Tsukishima, who looked at the ceiling (the asking is theirs, in ch 37; Dec 4: was "ch 30", the old number). Ukai to Sho: "It's eleven more than 30. Don't let it get closer." Light practice Monday, back of the court. "Everybody plays. Everybody."
 - **Hinata and Kageyama are still not speaking** (since ch 34; Dec 4: was "ch 27", the old number): Hinata looked toward Kageyama and away; at the stage Hinata left the long way when Kageyama came over; Kageyama watched Hinata's back.
 - **Saturday:** Dad walked Mio to the door holding her hand, then sat on the step with the same paper. Mio (two bunches, white sneakers, a supermarket flyer and pencil). "He has hair. It's just short." **The sound game, private:** Sho eyes shut, called 20 passes; Mio checked on the back of the flyer (*SHO* / *REAL*): **11 out of 20** (four Asahi/Narita mix-ups: both pass with straight arms; three called clean that went short, heard only from the setter's feet; two wrong person). Noya's passes almost silent; Daichi's solid; Tanaka's left flat and hard. Mio wrote something private at the bottom.
 - **Ukai noticed on his own** and came to the stage at the water break, following up Thursday's left-arm call (ch 35): "You had your eyes shut for most of that drill... Thursday it was Tanaka's arm. Today you were saying names." (Dec 4: "Thursday it was Tanaka's arm." added; ch 35 already had Sho tell him about the arm by sound) Mio showed the score (11). Ukai: "Ears like a bat... That's useful. You hear a bad pass before you see it, so you know what the setter's got to work with before he's touched it. Monday, back row, light. You call the passes for me. Out loud. Who, and whether it's good... And keep your eyes open on Monday. I want you to see it too... 11's not bad. For a bat." (Ukai reads it as a skill: IQ.)
 - Mio met Hinata ("You're the orange one.") and Kageyama (brought her water: "It's hot in here." "You're the angry setter." "I'm not angry." "Thank you." "...Un."). Mio: "They're fighting... That's a stupid thing to fight about." Sho: "It's not stupid to them."
 - **Saturday dinner:** the permission form (handwritten, photocopied crooked; two dates; *own towel (2)* underlined; bus, meals, name, seal). Dad read every line: "Tokyo." Mom stamped the family seal ("for the family seal, to stamp it"; Dec 11 reader batch 7: the longer gloss was cut; red, a little crooked); refused Sho's New Year's money ("Eat your rice, Sho."). Dad signed and zipped the form, in a clear insurance-papers folder, into the inside pocket of Sho's bag. **Mio's terms:** call every night in Tokyo; all of it: who, whether he won, what his eyes did, his score ("I'm keeping score." "Even if it's bad?" "Even if it's bad." "Okay."; Dec 4: Sho's line is a question, so the reply doesn't just mirror it).
-- After dinner, at the kitchen table across from Mio's kanji homework: Sho opened it at the new page and turned back, past the Inter-High bracket, to May (Dec 4: was "all the way to the back"; ch 35 puts April, May and the bracket at the front of the notebook). The May Nekoma page (verbatim line, near the bottom: *Kenma saw the checks and set into them. He holds the ball for 1 beat to make me look.*; Dec 4: was "at the bottom, boxed twice"; in ch 18 only the rule line is boxed). In May: twelve snapshots in about five seconds; since Golden Week eyes-only; since Tuesday some by ear. New lines, under the box around *Kenma* (ch 18; a3 L423, L2093, L5682): *What does he see now?* / *Find out. Before he does.*
+- After dinner, at the kitchen table across from Mio's kanji homework: Sho opened it at the new page and turned back, past the Inter-High bracket, to May (Dec 4: was "all the way to the back"; ch 35 puts April, May and the bracket at the front of the notebook). The May Nekoma page (verbatim line, near the bottom: *Kenma saw the checks and set into them. He holds the ball for 1 beat to make me look.*; Dec 4: was "at the bottom, boxed twice"; in ch 18 only the rule line is boxed). In May: twelve snapshots in about five seconds; since Golden Week eyes-only; since Tuesday some by ear. New lines, under the box around *Kenma* (ch 18; called back in ch 37 and ch 38): *What does he see now?* / *Find out. Before he does.*
 - Next: Arc 3, ch 37 "Red pen" (Dec 4: was "ch 30", the old number) (exams; Classical; Hinata and Kageyama ask Tsukishima themselves, theirs; Suga's English Wednesdays; Monday light practice with Sho calling passes for Ukai). See bible "Arc 3 outline".
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (four times, eleven times, one elbow, one beat, four rallies, one step, first ball, a thousand years, nine years, two trips, third year, top five, one set, one condition, first trip, two bunches, three steps, twenty passes, two columns, four, three, two, nine crosses, two of them, two dates, first page, two pages, twelve snapshots, five seconds). Kept as digits: clock times (4:55, 4:58, 9:58, "11 at night" in Ennoshita's text), test marks and tallies as scores ("41", "Out of 100", "Below 30", "It's eleven more than 30.", "11... Out of 20.", "11's not bad."), *own towel (2)*, and the notebook line (*1 beat*). Fixes: the tics "a long while", "for a while" (three), "for a long time"; "said a word" (twice); "Not Tuesday. Monday." (negative parallelism in Ukai's mouth) is "First thing Monday."; "He didn't turn around. He said..." is "Hinata heard him coming, said..."; "It was true, and it was a strange kind of true." cut (narrator wink); "the way you'd look at people you were about to hurt" cut; "gone off like a string of firecrackers" is "filled up"; "stopped nowhere" is "without stopping on anyone"; "from the far side of a big gym ... behind the girls with fans" is "from the far side of the gym ... past the girls with their fans" (ch 30 L189's own words; she reached the rail only late in set 3); "Kuroo's paused quick" is "Kuroo stopping halfway through his quick" (ch 19).
+- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (four times, eleven times, one elbow, one beat, four rallies, one step, first ball, a thousand years, eight years (was nine; Dec 12, Satoshi's analyst years), two trips, third year, top five, one set, one condition, first trip, two bunches, three steps, twenty passes, two columns, four, three, two, nine crosses, two of them, two dates, first page, two pages, twelve snapshots, five seconds). Kept as digits: clock times (4:55, 4:58, 9:58, "11 at night" in Ennoshita's text), test marks and tallies as scores ("41", "Out of 100", "Below 30", "It's eleven more than 30.", "11... Out of 20.", "11's not bad."), *own towel (2)*, and the notebook line (*1 beat*). Fixes: the tics "a long while", "for a while" (three), "for a long time"; "said a word" (twice); "Not Tuesday. Monday." (negative parallelism in Ukai's mouth) is "First thing Monday."; "He didn't turn around. He said..." is "Hinata heard him coming, said..."; "It was true, and it was a strange kind of true." cut (narrator wink); "the way you'd look at people you were about to hurt" cut; "gone off like a string of firecrackers" is "filled up"; "stopped nowhere" is "without stopping on anyone"; "from the far side of a big gym ... behind the girls with fans" is "from the far side of the gym ... past the girls with their fans" (ch 30 L189's own words; she reached the rail only late in set 3); "Kuroo's paused quick" is "Kuroo stopping halfway through his quick" (ch 19).
 - The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. Sho's reads are by sound (eyes shut on the step and on the stage); the depth is back when he opens his eyes. No image, no "ghost". "Observation Haki" doesn't appear.
-- Cultural references (grepped arc1, arc2, arc3, revised/): Saitama ("just north of Tokyo"), Dec 11 (reader batch 7): the Tale of Genji is now "a thousand-year-old novel"; the family seal is "to stamp it"; kanji goes to the glossary. Classical Japanese is carried by Tanaka's "some guy in a hat ... a thousand years ago" and Sho's "I can't read it. The grammar goes backward." The flying fall is explained by Daichi ("A dive... slide on your chest."). Earlier or plain: V.League (ch 11), Golden Week (ch 16), Nekoma as the cats (ch 13 and 18), "Un" (ch 27), senpai, -san, sensei, New Year's money (ch 6), konbini, the group chat, bento.
+- Cultural references (grepped arc1, arc2, arc3, revised/): Saitama (named plainly, no gloss on the page), Dec 11 (reader batch 7): the Tale of Genji is gone from the page (it was "a thousand-year-old novel" for a time); the family seal is "to stamp it"; kanji goes to the glossary. Classical Japanese is carried by Tanaka's "some guy in a hat ... a thousand years ago" and Sho's "I can't read it. The grammar goes backward." The flying fall is explained by Daichi ("A dive... slide on your chest."). Earlier or plain: V.League (ch 11), Golden Week (ch 16), Nekoma as the cats (ch 13 and 18), "Un" (ch 27), senpai, -san, sensei, New Year's money (ch 6), konbini, the group chat, bento.
 - No status card.
