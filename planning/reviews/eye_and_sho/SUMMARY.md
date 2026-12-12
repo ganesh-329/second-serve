@@ -23,38 +23,48 @@
 
 ## Ganesh's answers, Dec 12
 
-He answered Questions 3 to 20. Each answer is under its question in design.md, Part 4, and the points and findings follow it.
+He answered all 21 questions. Each answer is under its question in design.md, Part 4, and the points and findings follow it.
 
 - **3, the name:** a kid's reference only, in ch 5 and ch 52; the characters say it isn't really that. Ch 19, 24 and 35 change, and ch 52 gets "It's not really that" (E052-05).
 - **4, the nosebleed:** once, in ch 29; afterward Sho is careful and builds his stamina.
 - **5, landing spots:** the eye reads the body; tape and the map give the place; his analyst years put them together.
 - **6, the starting body:** decent, from soccer, swimming and kendo; ch 2 softens to match (D002-02).
 - **7, weekends:** Sunday is rest, Shimada's Sundays are short (D021-02), Saturday is solo practice.
-- **8 to 11, Satoshi:** the knee in an unnamed gym; 198 cm with a reach of about 330 (D004-03); the booth, never TV; never played again, scouted as an analyst.
-- **12, near-truths:** none, ever. Two lines of narration get softer (D035-02, D046-02).
-- **13, 14, 15:** approved and drafted for his review: Tsukishima's night in ch 44 with the new title "Kuroo's hands" (D044-05), Hinata's "tempo" at the gym door (D042-05), and Tanaka hitting at the ch 51 match point (D051-03).
+- **8 to 11, Satoshi:** the knee in an unnamed gym; 198 cm with a reach of about 330 (D004-03); the booth, never TV; never played again, scouted as an analyst; ch 1 gets one sentence for it (D001-03).
+- **12, near-truths:** none, ever. Ch 13's "From a past life" becomes a plain joke (D013-05, drafted); ch 35 and ch 46 lose their winks (D035-02, D035-03, D046-02).
+- **13, 14, 15:** approved and drafted for his review: Tsukishima's night in ch 44 with the new title "Kuroo's hands" (D044-05, D044-06), Hinata's "tempo" at the gym door (D042-05), and Tanaka hitting at the ch 51 match point (D051-03).
 - **16:** ch 50's set 2 stays.
 - **17, ch 29:** Sho stays on. Ukai's reason, the substitution rule and Asahi's answer go on the page at 21-20 (D029-07, D029-08, drafted). Ch 28 and 29 break no substitution rule.
 - **18, the float:** the order stays; Sho's float goes where he sends it and hardly moves, Yamaguchi's moves and is his weapon (D023-02 to D023-04).
-- **19 and 20, ch 45:** Tanaka wants the spot back, one step at a time; Asahi is the ace this year; about a third of Ukai's chapter goes to the team and to his own dilemmas (D045-03, drafted).
+- **19 and 20, ch 45:** Tanaka wants the spot back, one step at a time; Asahi is the ace this year; about a third of Ukai's chapter goes to the team and to his own dilemmas (D045-03 and D045-04, drafted).
 
 Drafts for his review: `drafts/ch44_tsukishima.md` (about 640 words), `drafts/ch45_second_thread.md` (about 1,050 words), and the full text in D029-08, D042-05 and D051-03.
 
-## Still open (3)
+## Answered last: 1, 2 and 21
 
-1. Arc 4: let the eye come in most matches and win small things, and change the plan's "about one eye moment per match" and "loses every match"?
-2. Control at the first-year Spring High (Inarizaki), as the plan says, with "3 clean reads per set" kept off the page?
-21. First-year nationals: his answer to 19 settles that Asahi is the ace in the first year. Open: how big Sho's role is at those nationals.
+1. **Arc 4:** the eye comes in most matches and wins small things; the five-set final keeps the stamina fade; Sho makes Karasuno's bench deeper than canon's, one more player for the five-set final.
+2. **Control:** full awakening at Inarizaki. Sho controls it; the only cost is stamina, and overuse drains it.
+21. **Nationals:** Asahi stays the ace. Sho comes on for Asahi or Tanaka, sometimes Tsukishima or Hinata for a rest, only where a match needs it; never for Daichi or Kageyama. Every Sho sub has a reason on the page, and some matches have none.
+
+No chapter 1 to 52 finding depends on these three. The bible gets them (B05, B18 to B23 in `apply/fixes.json`); the Arc 4 planning files wait for a later pass (design.md Part 4). Chapters 1 to 52 were checked against the substitution rules, and none breaks one.
+
+## Decisions log
+
+design.md ends with a dated log of every decision Ganesh made on Dec 12 after the review was reported (eighteen entries, 08:22 to 09:29 UTC), including the later-arc plans: Hinata's fever stays and costs Karasuno its quick, and Washijo invites Sho to the first-year camp.
+
+## Applying it
+
+`apply/` holds the whole edit list as exact Old and New text (`fixes.json`, 202 fixes) and the script that applies it to both branches and checks the result (`apply_fixes.py`). `apply/PROMPT.md` is the prompt for Claude Code, and `apply/DANGERS.md` lists what was checked to make that run safe.
 
 ## Totals
 
-137 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04). Ganesh's answers on Dec 12 added 15 more: D002-02, D004-03, D021-02, D023-02, D023-03, D023-04, D029-07, D029-08, D035-02, D042-05, D044-05, D045-03, D046-02, D051-03 and E052-05.
+142 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04). Ganesh's answers on Dec 12 added 15 more: D002-02, D004-03, D021-02, D023-02, D023-03, D023-04, D029-07, D029-08, D035-02, D042-05, D044-05, D045-03, D046-02, D051-03 and E052-05. Five more carry the rest of his answers into the text: D001-03 (Satoshi's path to the analyst's room), D013-05 and D035-03 (the near-truths), D044-06 (the ch 44 title) and D045-04 (the second half of the ch 45 thread). D044-05, D045-03 and D045-04 now hold their scenes in full.
 
 | | High | Medium | Low | All |
 |---|---|---|---|---|
 | Eye | 0 | 13 | 11 | 24 |
-| Depth | 0 | 47 | 66 | 113 |
-| All | 0 | 60 | 77 | 137 |
+| Depth | 0 | 49 | 69 | 118 |
+| All | 0 | 62 | 80 | 142 |
 
 Chapters with no open findings: 7, 8, 9, 33, 38, 40.
 

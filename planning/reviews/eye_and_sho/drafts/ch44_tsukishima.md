@@ -6,7 +6,7 @@ Question 13 (approved Dec 12): a short Tsukishima scene inside ch 44, so the moo
 
 **Why this shape:** the guardrail says the night is Tsukishima's, so the scene is his, from inside his head, and Sho is gone from it. Kuroo's one mention of "Notebook" is the only tie to Sho, and it hands Tsukishima the spot Sho just left, which is true to the night (the digger goes home at 9:30, the blocker stays). Canon's beats stay with their owners and are paraphrased, never copied: Yamaguchi's challenge at dinner, Tsukishima's question, Bokuto's answer, Kuroo's offer. Nothing here changes canon.
 
-**Title:** ch 44 becomes "Kuroo's hands" in arc3.md, and Webnovel 083 becomes 083_Kuroo's_hands.md (082 "The third gym" stays). It is the chapter's own discovery, and Mio's "Whose hands?" on the phone pays it off. "Moonrise" is canon's name for Tsukishima's night, so the book gives it back.
+**Title:** ch 44 becomes "Kuroo's hands" in arc3.md, and Webnovel 083 becomes 083_Kuroos_hands.md (Webnovel file names drop apostrophes) (082 "The third gym" stays). It is the chapter's own discovery, and Mio's "Whose hands?" on the phone pays it off. Findings D044-05 (the scene) and D044-06 (the title) carry it for the apply. "Moonrise" is canon's name for Tsukishima's night, so the book gives it back.
 
 **Words:** about 640.
 

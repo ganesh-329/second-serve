@@ -5,6 +5,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | ID | Chapter | WN file | Pass | Category | Severity | Design point | Status |
 |---|---|---|---|---|---|---|---|
 | D001-01 | 1 | 001_Ball_to_the_face.md | depth | Continuity: Satoshi place | Medium | D2 | open |
+| D001-03 | 1 | 001_Ball_to_the_face.md | depth | Continuity: Satoshi's job | Low | D2 | open |
 | D001-02 | 1 | 002_Any_experience.md | depth | Body: Earned | Low | D10 | open |
 | D002-01 | 2 | 004_The_wig.md | depth | Nutrition: Trying | Low | D10 | open |
 | D002-02 | 2 | 005_Half_the_lights.md | depth | Body: Earned | Low | D10 | open |
@@ -24,6 +25,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D011-01 | 11 | 021_Guardian_deity.md | depth | Melting | Low | D4 | open |
 | D012-01 | 12 | 024_Back_of_the_hand.md | depth | Overheard | Medium | D5 | open |
 | D012-02 | 12 | 024_Back_of_the_hand.md | depth | Overheard | Medium | D5 | open |
+| D013-05 | 13 | 025_Forty_yen.md | depth | Near-truth | Medium | D11 | open |
 | D013-01 | 13 | 026_Bag_of_rice.md | depth | Knowledge: Continuity | Medium | D10 | open |
 | D013-02 | 13 | 026_Bag_of_rice.md | depth | Knowledge: Trying | Medium | D10 | open |
 | D013-03 | 13 | 026_Bag_of_rice.md | depth | Overheard | Medium | D5 | open |
@@ -99,6 +101,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D034-04 | 34 | 062_The_key_Tanaka.md | depth | Clocking | Low | D7 | open |
 | D034-05 | 34 | 062_The_key_Tanaka.md | depth | Clocking | Low | D7 | open |
 | E035-01 | 35 | 063_Stay.md | eye | Named like a power | Low | E6 | open |
+| D035-03 | 35 | 063_Stay.md | depth | Near-truth | Low | D11 | open |
 | D035-02 | 35 | 063_Stay.md | depth | Near-truth | Low | D11 | open |
 | E036-01 | 36 | 065_Dad_on_the_step.md | eye | Ears: Power-up | Medium | E7 | open |
 | D037-01 | 37 | 066_Whos_in_trouble.md | depth | Overheard | Low | D5 | open |
@@ -117,6 +120,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D043-04 | 43 | 079_Saitama.md | depth | Clocking | Low | D4 | open |
 | E043-05 | 43 | 081_The_wrong_sound.md | eye | Cost | none | E2 | withdrawn Dec 12 (no change) |
 | D043-06 | 43 | 081_The_wrong_sound.md | depth | Canon moment routed through Sho | Low | D7 | open |
+| D044-06 | 44 | 083_Moonrise.md | depth | Title | Low | D7 | open |
 | D044-04 | 44 | 082_The_third_gym.md | depth | Ace: Target | Low | D9 | open |
 | D044-01 | 44 | 082_The_third_gym.md | depth | Clocking | Low | D4 | open |
 | E044-02 | 44 | 083_Moonrise.md | eye | Called on command | none | E3 | withdrawn Dec 12 (no change) |
@@ -125,6 +129,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D045-01 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Clocking | Low | D4 | open |
 | D045-02 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Takeda asks / Ukai explains | Medium | D8 | open |
 | D045-03 | 45 | 085_Hand_up_Ukai.md | depth | Second thread | Medium | D6 | open |
+| D045-04 | 45 | 085_Hand_up_Ukai.md | depth | Second thread | Medium | D6 | open |
 | D046-01 | 46 | 087_All_of_it.md | depth | Canon moment routed through Sho | Medium | D7 | open |
 | D046-02 | 46 | 087_All_of_it.md | depth | Near-truth | Low | D11 | open |
 | E047-01 | 47 | 089_Three_against_three.md | eye | Map: Counted | Medium | E5 | open |
