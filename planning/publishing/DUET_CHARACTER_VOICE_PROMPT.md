@@ -72,11 +72,13 @@ Also keep a short "Keep" list: lines that nail the character. They protect good 
 
 One finding per line or beat, in this shape:
 
-- Ch 48 'Chapter title' | Tanaka | Over the top | High
+- V048-03 | Ch 48 'Chapter title' | Tanaka | Over the top | High
   Line: "YOU DUG IT! YOU DUG IT AND YOU YELLED AT THE CAPTAIN!"
   Why: one or two plain sentences on what's wrong.
   Wiki: page name, and a short quote that backs it up.
   Direction: one sentence on what the fixed line should do (for example "a short, proud line to Sho, said at normal volume"). Don't write the new line.
+
+Every finding gets an ID: V, the three-digit chapter number, and a running number within that chapter (V048-01, V048-02 and so on). Readers share the numbering, so give each reader its own block of numbers per chapter or renumber at the end; no two findings may share an ID. If a finding is one case of a wider pattern, add "Pattern: P03" (see below).
 
 Quote lines exactly; never paraphrase. Severity: High means a fan would notice and wince, Medium means a fan would feel something's off, Low means polish.
 
@@ -90,7 +92,11 @@ Save everything as Markdown files in a new folder, planning/reviews/character_vo
 - findings/<name>.md: one file per canon character, findings in chapter order, then the Keep list and the per-arc fan notes. Characters with very few lines can share findings/minor_characters.md.
 - audit.md: the auditor's tables and lists.
 - bible_vs_wiki.md: the bible check.
-- SUMMARY.md, written last: the twenty fixes that matter most, ranked, each pointing to its finding; the characters who fade, with chapter ranges; and anything the readers disagreed on.
+- by_chapter/chNN.md (ch01.md to ch52.md): every finding for that chapter from every reader, in the order the lines appear, with the full finding text, plus that chapter's Keep lines. This is the work list the fixes will run from, one chapter at a time, so it must hold every finding, not only the big ones. A chapter with no findings still gets a file that says so.
+- patterns.md: problems that run across many chapters, such as Tanaka's shouting or a catchphrase reused book-wide. Give each an ID (P01, P02...), say what the pattern is, what the character should sound like instead (with wiki quotes), and list every finding ID that belongs to it. These are fixed as a group, so one consistent decision covers all the lines.
+- TRACKER.md: one table row per finding, in chapter order, with columns ID | Chapter | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update this column (fixed, kept, or asked), so nothing gets lost.
+- SUMMARY.md, written last: the patterns ranked by how much they hurt the book, then the twenty single findings that matter most, ranked, each pointing to its ID; the totals by severity; the characters who fade, with chapter ranges; and anything the readers disagreed on.
+- README.md: what each file is, and this order for applying the fixes: first the patterns (one decision per pattern, then every line in it), then every remaining finding, chapter by chapter from 1 to 52, through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
 
 Only add files inside planning/reviews/character_voice/. Touch nothing else. Pull before each push, because other work happens on this branch. Commit and push after each reader finishes, with a plain commit message. If you can't push, tell me and post the files in the chat instead.
 
