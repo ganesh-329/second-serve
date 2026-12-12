@@ -2285,9 +2285,9 @@ In the hallway afterward the team stood around the vending machines in their tra
 
 "I'm the ace, but..." Asahi said. "Everyone out there was a hero. Really."
 
-Hinata turned around to Suga. "That was Suga-san's idea! Holding the jump half a beat!"
+Hinata turned around to Suga. "That was Suga-san's idea! He told us before the match! Hold the jump half a beat and they go up too early!"
 
-Suga was folding his towel. He smiled. "I'd like to win one with my own toss someday, though."
+Suga was folding his towel. He smiled at Hinata, then looked back at the court they had just left. "Someday I'd like to win one out there. With my own toss."
 
 Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 
@@ -3399,7 +3399,7 @@ Kageyama was standing at the net with his hands at his sides, opening and closin
 
 Before Tsukishima served, Sho saw Kageyama's right hand go behind his back. One finger. Hinata, at the net, nodded at nothing.
 
-Karasuno served first. Tsukishima put it in, a plain float, safe, at Seijoh's libero, and Seijoh's pass went up nicely to Oikawa. Oikawa set the left side to their number 3, Hanamaki, who hit cross, hard, and Daichi dug it. It came up a little off the net toward the 3-meter line, and Kageyama ran under it.
+Karasuno served first. Tsukishima put it in, a plain float, safe, at Seijoh's libero, and Seijoh's pass went up nicely to Oikawa. Oikawa set the left side to their number 3, Hanamaki, their other wing spiker, who hit cross, hard, and Daichi dug it. It came up a little off the net toward the 3-meter line, and Kageyama ran under it.
 
 Hinata's mouth stayed shut. All set 1 he'd yelled on his way in, and now there was just the squeak of his shoes. Hinata was already in the air on the right side when the ball left Kageyama's hands, fast and flat. Kindaichi was across from him. Kindaichi bent his knees to go, and then held, because he'd been waiting for a word that didn't come. When he went it was a quarter-beat late. Hinata's hand was already through the ball. It hit the floor behind Kindaichi's heels and went into the boards.
 
@@ -6326,13 +6326,11 @@ Then he looked at the phone again, at *several sets a day*, and read it over and
 
 Takeda-sensei's message was long enough that Sho had to scroll it with his thumb four times.
 
-*Everyone! I have just got off the phone with Nekoma High School!*
-
 *Nekomata-sensei, Nekoma's coach, called me this evening. He followed our results at the prefectural preliminaries. He said (I wrote it down): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now."*
 
 *Nekoma practices every summer with a group of strong schools from the Tokyo area. Nekomata-sensei asked them, and they have agreed to let us join them this summer!!*
 
-*In all, a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day! First a weekend of practice matches at Fukurodani Academy, after end-of-term exams. Then, a couple of weeks later, a full week's training camp at Shinzen High School, in Saitama, when the summer holidays start. Fukurodani's ace is one of the best in the country, Nekomata-sensei says.*
+*First a weekend of practice matches at Fukurodani Academy, after end-of-term exams. Then, a couple of weeks later, a full week's training camp at Shinzen High School, in Saitama, when the summer holidays start. Fukurodani's ace is one of the best in the country, Nekomata-sensei says.*
 
 *I know some of you will be thinking about money. I am working on it! Please don't worry yet.*
 
