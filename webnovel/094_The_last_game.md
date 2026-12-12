@@ -56,7 +56,7 @@ On the other side of the net, landing from his serve, Bokuto pointed at him.
 
 Fukurodani were better, and they played like it: Akaashi's sets disguised, Bokuto hitting everything, Komi, their libero, digging balls that should have been in the floor. Karasuno hung on. Asahi hit two jump serves in, which made Tanaka scream so loud a Shinzen player on the next court dropped a ball. Tsukishima blocked Bokuto once, a clean stuff, and Bokuto stood at the net staring at his own hands, and Tsukishima pushed his glasses up and turned away before anybody could see his face, and Kuroo, watching from the side with the rest of Nekoma, laughed out loud.
 
-"Kuroo-san is going to be unbearable at dinner," said Tsukishima, to nobody.
+"Kuroo-san will talk about that all through dinner," said Tsukishima, to nobody.
 
 Hinata and Kageyama tried the new quick six times in the first set.
 

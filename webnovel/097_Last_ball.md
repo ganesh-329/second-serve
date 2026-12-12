@@ -86,7 +86,7 @@ Bokuto got to him and grabbed his hand in both of his and pulled Sho half over t
 
 "Yes."
 
-"And it still went through you!" Bokuto said it like the best news he'd had all summer. He let go of Sho's hand and grabbed both his forearms instead and turned them over and looked at the red patches. "Ha! Look! That's me! That's my ball!" He let go and pointed at Sho with his whole arm. "Kiyose!" It was the first time all week he'd used the name and not the number. "Get bigger arms! Then come to Nationals and dig that! And then I'll hit a better one!"
+"And it still went through you!" Bokuto said it like the best news he'd had all summer. He let go of Sho's hand and grabbed both his forearms instead and turned them over and looked at the red patches. "Ha! Look! That's me! That's my ball!" He let go and pointed at Sho with his whole arm. "Kiyose!" He'd used the name once, the night he asked for it, and the number ever since. "Get bigger arms! Then come to Nationals and dig that! And then I'll hit a better one!"
 
 "Bokuto-san," said Akaashi, from further down the line. "Shake hands with the rest of them."
 
@@ -108,7 +108,7 @@ Akaashi thought about how to say it. Then he said, "Thank you for the match, Kiy
 
 Takeda-sensei got them together in front of the bench before anybody could go anywhere. He had his notebook shut in both hands, and his glasses had fogged up, and he didn't wipe them.
 
-"Everything you brought here works," he said. "The new quick works, and so do the serves. Every one of you used something this week that you didn't have on the bus." He stopped and swallowed. "It isn't national level yet. Fukurodani just showed you that, and you all know it. So please don't stop where you are."
+"Everything you brought here works," he said. "The new quick works, and so do the serves. Every one of you used something this week that you didn't have last week." He stopped and swallowed. "It isn't national level yet. Fukurodani just showed you that, and you all know it. So please don't stop where you are."
 
 "Yes, sensei!"
 

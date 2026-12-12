@@ -18,7 +18,7 @@ Tanaka was standing beside Sho with his chin up. He'd started every game all wee
 
 "Same team today," said Tanaka. His eyes stayed on Shinzen, warming up across the net. "We've never beaten them."
 
-"Not even once, senpai?"
+"Hinata told me, senpai."
 
 "Not once. Not in the whole history of the whole camp. Ennoshita asked their coach."
 

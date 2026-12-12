@@ -188,7 +188,7 @@ At 4:14 his eyes opened by themselves.
 
 The house was quiet. Through the wall, Mio's clock ticked. Outside, the rain had stopped, and a bird somewhere was starting, early and alone. His body was already awake in the way it was every morning now, legs ready, the floor of the Second Gymnasium already in his head, cold under his feet, the blue light coming through the high windows.
 
-Across town, Tanaka would be walking up the path with the key on one finger. He'd unlock the door. He'd turn around on the step, the way he did every morning, to see who was coming up behind him.
+Soon, across town, Tanaka would be walking up the path with the key on one finger. He'd unlock the door. He'd turn around on the step, the way he did every morning, to see who was coming up behind him.
 
 Sho stayed in bed.
 

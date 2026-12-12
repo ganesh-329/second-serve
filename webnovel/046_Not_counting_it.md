@@ -184,7 +184,7 @@ Hinata always yelled when he ran in. *Bring it* meant the fast quick, the one he
 
 "He served it at Noya on purpose," said Takeda-sensei slowly. "Our best receiver. If he gets an ace off Noya-kun, all of us feel it."
 
-Ukai looked at him sideways. "Yeah. That's it exactly, Sensei. Worth trying, from his side."
+Ukai glanced at him. "Yeah. That's it exactly, Sensei. Worth trying, from his side."
 
 Takeda-sensei wrote it down.
 

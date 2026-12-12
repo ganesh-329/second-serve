@@ -124,7 +124,7 @@ Nekomata didn't say much in the huddle. He never did. He was old and small, and 
 
 Coach Naoi read the lineup, with Yaku in for whichever middle was in the back. Kenma heard his own name and went where he was supposed to stand.
 
-Across the net, Karasuno's six were in: the scary setter, Shoyo, the tall blond one with glasses, the captain, the big ace with the bun, the shaved one. Their libero tapped in for the blond one at the back. 13 was on the bench at the end, sitting very straight, with a towel over his knees and a pencil behind his ear.
+Across the net, Karasuno's six were in: the scary setter, Shoyo, the tall blond one with glasses, the captain, the big ace with the long hair, the shaved one. Their libero tapped in for the blond one at the back. 13 was on the bench at the end, sitting very straight, with a towel over his knees and a pencil behind his ear.
 
 Next to him sat a small blond girl in a Karasuno tracksuit, who hadn't been there in May. She had a big silver camcorder in both hands, an old-fashioned one, and she was pointing it at the court with her elbows tucked in and her tongue between her teeth, as if it might jump out of her hands and run away.
 

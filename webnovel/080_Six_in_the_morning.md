@@ -50,7 +50,7 @@ Sho stood in his strip, in what was left, and looked at the ball rolling away in
 
 Bokuto did it twice more before the rotation came around. Sho crossed out the line correctly both times, by every rule there was, and both times Bokuto decided in the air to be somebody else.
 
-They lost 25-17. Sho went up the hill six times that day, and by the third time everybody was too busy trying not to be sick to talk.
+They lost 25-17. Sho went up the hill six times that day, and by the last time nobody had the breath to talk.
 
 ---
 

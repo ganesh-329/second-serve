@@ -38,7 +38,7 @@ He stopped. He'd gone pink to the ears.
 
 "No, that was good, sensei," said Hinata, who had understood maybe half of it.
 
-Yamaguchi stood at the end of the line with the ball bag over his shoulder. He'd carried it in, and he'd sat on the bench all afternoon with a towel he never used, and now he was carrying it out. When Takeda-sensei said *team*, he looked along the line at the other four first years, still red from the court, and then down at his own shirt, which was dry.
+Yamaguchi stood at the end of the line with the bottle crate in his arms. He'd carried it in, and he'd sat on the bench all afternoon with a towel he never used, and now he was carrying it out. When Takeda-sensei said *team*, he looked along the line at the other four first years, still red from the court, and then down at his own shirt, which was dry.
 
 Before Takeda-sensei closed the notebook, Sho saw a word on the open page, underlined twice. *Coach.*
 

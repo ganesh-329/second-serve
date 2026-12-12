@@ -66,7 +66,7 @@ Bokuto looked at him, and then at the clock over the stage, and then back at him
 
 On the fourth morning, at 6:05, he passed Yaku's ten again. It took him two tries. Yaku counted it out loud to the end, and said, "Hm," and turned around and served at Lev.
 
-The games that day went badly, though less badly than the first day. Hinata and Kageyama weren't speaking. Hinata jumped with his eyes open and got up off the floor every time with his jaw clenched to go again, and Kageyama couldn't make the ball stop at the top. Sho played his pieces, a rotation here and a rotation there, and passed Ubugawa's servers, and some of his passes went to the setter now. When Ubugawa's #9 came on to serve, he looked at Sho first, and then away.
+The games that day went badly, though less badly than the first day. Hinata and Kageyama weren't speaking. Hinata jumped with his eyes open and got up off the floor every time with his jaw clenched, and went again, and Kageyama couldn't make the ball stop at the top. Sho played his pieces, a rotation here and a rotation there, and passed Ubugawa's servers, and some of his passes went to the setter now. When Ubugawa's #9 came on to serve, he looked at Sho first, and then away.
 
 At 7:40 Sho went back to the third gym.
 
@@ -152,7 +152,7 @@ Sho had sulked like that, once. At nineteen, in a white shirt with a navy 5 on i
 
 Kuroo got up off the floor, dusting his shorts, and went back to the net.
 
-Twenty balls later Bokuto hit one so hard through Lev's hands that he lay down flat on the floor afterward with his arms out, grinning up at the lights. Lev asked him why he never tipped, when tipping was so much easier.
+Twenty balls later Bokuto hit one through Lev's hands so hard, and afterward lay down flat on the floor with his arms out, grinning up at the lights. Lev asked him why he never tipped, when tipping was so much easier.
 
 "I tip when it's boring," said Bokuto, to the lights. "The big one, you hit. That's the whole point of the big one."
 

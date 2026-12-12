@@ -36,7 +36,7 @@ Hinata wanted every ball. "Again! Daichi-san, again!" After the sixth shank in a
 
 "So I'm FIXING it," Hinata said, and got back in line.
 
-"Good!" Nishinoya pointed at him from the back court with his whole arm. "And don't go thinking I'm a libero because I'm short, Shoyo. If I was two meters tall, I'd still be a libero. Nobody else on the court gets to be the one who keeps it off the floor."
+"Good!" Nishinoya pointed at him from the back court. "And don't go thinking I'm a libero because I'm short, Hinata. If I was two meters tall, I'd still be a libero. Nobody else on the court gets to be the one who keeps it off the floor."
 
 Hinata stared at him as if he'd been handed something. "...Cool," he breathed, and Nishinoya grinned up at the lights.
 

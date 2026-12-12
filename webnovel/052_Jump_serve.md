@@ -104,7 +104,7 @@ The whistle went.
 
 ---
 
-The noise came back first. Then the bench, all of it, on the court at once. Hinata's voice cracked on whatever he was yelling. Tanaka had both arms around Daichi's neck and was yelling into his ear. Noya jumped on Asahi's back, and Asahi, who'd come off the bench with everybody else, staggered and held him up.
+The noise came back first. Then the bench, all of it, on the court at once. Hinata's voice cracked on whatever he was yelling. Tanaka had both arms around Daichi's neck and was shouting into his ear. Noya jumped on Asahi's back, and Asahi, who'd come off the bench with everybody else, staggered and held him up.
 
 Sho was still standing in the back right corner. His arms were still together in front of him.
 

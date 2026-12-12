@@ -146,7 +146,7 @@ On the court Kindaichi was looking at Kageyama. "What did you change?" he said t
 
 Takeda-sensei bent down to him. "That was the finger, wasn't it, Ukai-kun? Hinata-kun didn't shout, so the tall boy had nothing to listen to."
 
-"Yeah." Ukai rubbed his mouth. "Sensei, you ever watch baseball? Picture a pitcher who yells *fastball!* before every fastball. That was Hinata, all of set 1.
+"Yeah. That's it." Ukai rubbed his mouth. "You ever watch baseball, Sensei? Picture a pitcher who yells *fastball!* before every fastball. That was Hinata, all of set 1.
 
 "*Bring it! Send it!*
 

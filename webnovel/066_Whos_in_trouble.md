@@ -72,7 +72,7 @@ Somebody down the half circle made a small sound. Tanaka's head came around towa
 
 "Oi, nobody asked you..."
 
-"I'm asking," said Ennoshita. "We're not going to Tokyo without you two." Next to him, Kinoshita and Narita nodded.
+"I'm asking," said Ennoshita. "We're not going to Tokyo without you." Next to him, Kinoshita and Narita nodded.
 
 "Fine. And you two." Ukai looked at Hinata and Kageyama, a few places apart, both staring at the floor. "Who are you studying with?"
 
@@ -102,7 +102,7 @@ Tanaka. The ball came off his arms, and Sho heard it go wrong before he saw it, 
 
 Suga had to take a step in for it.
 
-"I know," said Tanaka, and lifted his left arm level with his right for the next one.
+"I know," said Tanaka.
 
 "Keep calling," said Ukai, from the chair.
 

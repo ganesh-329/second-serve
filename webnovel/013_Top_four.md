@@ -72,7 +72,7 @@ They walked the rest of the way with the bag between them. At the top of the hil
 
 "Mm. Four points." His father thought about it. "You only need to win by two."
 
-"It is."
+"I know."
 
 "Mm."
 

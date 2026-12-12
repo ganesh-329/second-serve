@@ -108,7 +108,7 @@ Sho passed it. "My shoulders are perfect."
 
 "Kinoshita-san," said Sho, between balls, "are you counting my sins?"
 
-"Somebody has to. I had fourteen yesterday."
+"Somebody has to. I had twelve yesterday."
 
 "Ennoshita told us to count," said Narita.
 

@@ -42,7 +42,7 @@ Sho waited. Kageyama was one of those people you had to wait for.
 
 Tuesday, the evening Hinata had gone off in the van. Sho kept his face straight. He could tell there was more to it from how stiffly Kageyama was holding the bottle.
 
-"I asked him how to do it. He laughed. So I bowed." Kageyama's hand tightened on the bottle. "I kept bowing until he stopped laughing. He took a picture." He said the next part fast. "He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.' Then he asked about you."
+"I asked him how to do it. He laughed. So I bowed." Kageyama's hand tightened on the bottle. "I kept bowing until he stopped laughing. He took a picture." "He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.' Then he asked about you."
 
 "About me?"
 

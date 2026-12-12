@@ -78,7 +78,7 @@ Tanaka stood in the doorway with the ball under his arm, looking out over the bi
 
 Tanaka turned around. "You're bad at something?"
 
-"Classical Japanese. I can't read it. The grammar goes backward." Satoshi had sat all of this once, long ago, and forgotten every word of it the day the last exam finished. The math had come back with everything else. The English had come back better than before, after eight years of reading scouting reports in it. Nobody in a V.League video room had ever needed to read a thousand-year-old novel. "I got 41 on the last test."
+"Classical Japanese. I can't read it. The grammar goes backward." Satoshi had sat all of this once, long ago, and forgotten every word of it the day the last exam finished. The math had come back with everything else. The English had come back better than before, after eight years of reading scouting reports in it. "I got 41 on the last test."
 
 Tanaka stared at him. Then a grin came up across his face, slowly, all teeth.
 

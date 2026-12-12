@@ -2,7 +2,7 @@
 
 He played six more points after that. Mio counted them on her fingers against the rail, and watched only him.
 
-She didn't watch the ball for those. She watched him. Between points he blinked hard, three or four times, and once he put his hand out toward the net as if he was checking it was there. When the angry setter walked up to him and said something, Sho stared at the angry setter's face before he answered, the way you look at a word you can't read. When he jumped, he jumped higher than anyone on his side, with the arms he did in the yard after dinner, both up and then one pulled back like a bow. When he landed, he put his hand down on the floor first.
+Between points he blinked hard, three or four times, and once he put his hand out toward the net as if he was checking it was there. When the angry setter walked up to him and said something, Sho stared at the angry setter's face before he answered, the way you look at a word you can't read. When he jumped, he jumped higher than anyone on his side, with the arms he did in the yard after dinner, both up and then one pulled back like a bow. When he landed, he put his hand down on the floor first.
 
 The girls missed all of that. They saw the ball go off the hands of the boy with the face and into the seats on the other side.
 
@@ -28,7 +28,7 @@ The whistle went.
 
 25-23.
 
-Everybody on Sho's side of the building jumped up and screamed. The players all ran together in the middle of the court, all of them, even the ones from the bench, and jumped on each other, and the loud one was crying, and the big one with the bun had the short one in the different shirt on his back.
+Everybody on Sho's side of the building jumped up and screamed. The players all ran together in the middle of the court, all of them, even the ones from the bench, and jumped on each other, and the loud one was shouting, and the big one with the bun had the short one in the different shirt on his back.
 
 Sho was still in the corner where he'd got the last ball, away from them, with his arms out in front of him. Mio watched him lift one hand to his face, and look at it.
 

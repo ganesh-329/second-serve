@@ -26,7 +26,7 @@ He did it again. Same toss. Same pop. This time it went at the seam between Hina
 
 On the sideline, Takeda-sensei leaned over. "It isn't spinning, Ukai-kun. Look at it. It drifts like a paper airplane."
 
-"No spin," said Ukai. "Ball doesn't know where it's going. So the passer doesn't either."
+"Right," said Ukai. "Ball doesn't know where it's going. So the passer doesn't either."
 
 Sho, in the front row, was watching Shimada instead of the ball.
 

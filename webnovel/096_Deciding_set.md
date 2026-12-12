@@ -60,7 +60,7 @@ He was moving before Akaashi's hands touched it. Two steps to his right, toward 
 
 8-10.
 
-"Kiyose!" Tanaka swung around with his fist up. "You were there before he hit it! Nice!"
+"Kiyose!" Tanaka swung around with his fist up. "Where did you come from? Nice!"
 
 The quiet went, and the eye let go of Akaashi. Sho blinked twice. His eyes felt used, the way his legs did after the hill, and warm at the corners.
 

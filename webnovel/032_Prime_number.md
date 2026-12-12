@@ -224,7 +224,7 @@ Kuroo had caught him at it.
 
 "Hey, Sawamura," Kuroo said, still smiling, tilting his head at Sho. "Your team's got a guy taking notes."
 
-Daichi glanced back. "He does that to all of us," he said, still smiling. "You get used to it."
+Daichi glanced back. "He does that to all of us," he said. "You get used to it."
 
 Sho met Kuroo's eyes and smiled pleasantly.
 

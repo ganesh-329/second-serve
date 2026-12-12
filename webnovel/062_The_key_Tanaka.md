@@ -102,7 +102,7 @@ Tanaka had stopped throwing at the wall.
 
 Kageyama's hands had gone tight on the ball. Hinata was standing very straight with his fists at his sides.
 
-Hinata ran in with his eyes wide open and jumped. Kageyama didn't set. The ball stayed in Kageyama's hands. Hinata came down with his hand still up in the air over nothing.
+Hinata ran in with his eyes wide open and jumped. Kageyama kept the ball. Hinata came down with his hand still up in the air over nothing.
 
 "I'm not setting it," said Kageyama.
 

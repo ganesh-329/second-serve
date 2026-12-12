@@ -216,7 +216,7 @@ Kenma and Hinata ended up at the end line together while everyone was packing.
 
 Hinata was talking. Of course he was. Kenma said something short, and Hinata went very still. Then he said something back, much louder, with his whole body, loud enough for half the gym.
 
-"Next time, we'll make you play with everything you've got! And when we win, you have to say something about it! Anything except 'not really'!"
+"Next time, we'll make you play with everything you've got! And when we win, you have to say it was fun!"
 
 Kenma looked at the floor in a way that, on Kenma, might have been a smile.
 

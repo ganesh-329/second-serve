@@ -6,7 +6,7 @@ It was Tuesday's paper. Dad had kept it, and folded it the way he folded everyth
 
 Sho picked up the square and held it close. The print was small, and it stood still on the first try, which it hadn't on Monday.
 
-*SHIRATORIZAWA TAKE MIYAGI INTER-HIGH TITLE. Shiratorizawa Academy beat Aoba Johsai in Monday's prefectural final to win the Miyagi Inter-High preliminaries and advance to the national tournament this summer.* There was a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn back, and the caption said *Ushijima Wakatoshi (third year)*. Further down there was one sentence for Aoba Johsai: *Aoba Johsai, led by captain and setter Oikawa Toru, pushed the 1st set to deuce.*
+*SHIRATORIZAWA TAKE MIYAGI INTER-HIGH TITLE. Shiratorizawa Academy beat Aoba Johsai in Monday's prefectural final to win the Miyagi Inter-High preliminaries and advance to the national tournament this summer.* There was a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn back, and the caption said *Ushijima Wakatoshi (third year)*. Further down there was one sentence for Aoba Johsai: *Aoba Johsai, led by captain and setter Oikawa Toru, lost 22-25, 23-25.*
 
 The article moved on to the girls' final.
 
@@ -210,7 +210,7 @@ Ukai stood at the side with his clipboard against his chest.
 
 Sho stood at the back and did the sums, because he couldn't not.
 
-Spring High was in January, and it was the last tournament a third year could play. June to January. Seven months. Maybe two hundred practices, if nobody got sick. Three more tournaments' worth of third years on the court. Asahi staying meant the ace's spot was full until January, and Sho would keep coming in for him, for the same minutes as before. Suga staying meant a second setter who knew how to talk to people. Daichi staying meant the receive held.
+Spring High was in January, and it was the last tournament a third year could play. June to January. Seven months. Maybe two hundred practices, if nobody got sick. Three more tournaments' worth of third years on the court. Asahi meant it, and Sho would keep coming in for him, for the same minutes as before. Suga staying meant a second setter who knew how to talk to people. Daichi staying meant the receive held.
 
 His hands were tight on the notebook.
 

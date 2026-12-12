@@ -182,7 +182,7 @@ Nishinoya turned his head and looked at him. "Did he eat it?"
 
 Nishinoya thought about that. Then he nodded.
 
-"He'll have eaten it," he said. "He eats when he's sad. He eats everything." He looked down at his own forearms. "After Date Tech I told him half of those were mine. The ones that came back off the wall. I should've had them, and I didn't. He got mad at me for saying it. He said they were all his." He bounced on his toes, once, twice, and dropped into *shu*. "Get down. Chair. You're up next. And if you stand up on me again I'm telling Daichi-san."
+"He'll have eaten it," he said. "He eats when he's sad. He eats everything." He looked down at his own forearms. "After Date Tech I told him half of those blocks were mine. The ones that came back off the wall. I should've had them, and I didn't. He got mad at me for saying it. He said they were all his." He bounced on his toes, once, twice, and dropped into *shu*. "Get down. Chair. You're up next. And if you stand up on me again I'm telling Daichi-san."
 
 Sho got down onto the invisible chair. His legs were better than Thursday. He held it for six.
 

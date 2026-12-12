@@ -20,7 +20,7 @@ The water boy, Mio had thought, around eleven o'clock. She'd thought it a few ti
 
 He had his notebook out, too. The gray one. Mio knew that notebook. It lived in his back pocket, and once, in May, she'd picked it up off the kitchen table to see what was in it, and he'd taken it out of her hands so fast she only remembered to yell about it at dinner. It was full of tiny writing and arrows. He didn't show it to anybody.
 
-So when set 1 finished, everybody walked around and swapped sides. The man with the hair band crouched down in front of two of the players with a piece of paper, and Sho stood up and walked over to him with the notebook open, and Mio leaned on the rail to see better.
+When set 1 finished, everybody walked around and swapped sides. The man with the hair band crouched down in front of two of the players with a piece of paper, and Sho stood up and walked over to him with the notebook open, so Mio leaned on the rail to see better.
 
 "What's he doing," she said.
 

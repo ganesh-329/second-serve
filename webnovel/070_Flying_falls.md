@@ -132,7 +132,7 @@ At the far end Tsukishima was standing up from his last one, brushing off his ch
 
 "Yes," said Sho.
 
-Tsukishima looked at him a while longer. "It's a practice game," he said. "In a club. You'll still be in a club tomorrow, whether you dive or not." Then he went to get water.
+Tsukishima looked at him a while longer. "It's a practice game," he said. "In a club. You'll still be in a club tomorrow, whether you enjoy it or not." Then he went to get water.
 
 ---
 

@@ -122,7 +122,7 @@ Takeda-sensei stood at the end of the bench with the entry form rolled up in one
 
 "Don't stare at it, Sensei," said Ukai. "The kids'll stare too."
 
-"Ah. Yes. Of course." Takeda-sensei brought his eyes down to the court and kept them there, sitting very straight on the end of the bench.
+"Ah. Yes. Of course." Takeda-sensei brought his eyes down to the court and kept them there, standing very straight at the end of the bench.
 
 Nishinoya went after a warm-up ball nobody else would have chased, threw himself sideways, rolled over his shoulder and came up on one knee.
 

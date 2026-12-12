@@ -66,7 +66,7 @@ He looked up, at the second floor, without meaning to.
 
 Near the back of the stands, behind the Seijoh girls, a man in a gray jacket was folding a newspaper into a very small square. Next to him, a small person with her hair flattened on one side was standing on her seat to see over the railing, and the man pulled her down by the back of her shirt without taking his eyes off the newspaper.
 
-Then he turned the cart around and took it out the door. It pulled left the whole way.
+Then Sho turned the cart around and took it out the door. It pulled left the whole way.
 
 ---
 

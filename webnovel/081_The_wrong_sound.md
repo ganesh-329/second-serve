@@ -66,7 +66,7 @@ Ukai looked across the court at #9, who was shaking his arms out at his sides as
 
 "Hm," said Ukai. "Keep doing it. And get your feet sorted. They found you in two serves."
 
-Karasuno went up the hill. Halfway up, out of breath, with his legs gone heavy, Sho was muttering his footwork for the next serve under his breath, step by step, and Tanaka, beside him, gasping, looked at him as if he'd gone mad.
+Karasuno went up the hill. Halfway up, out of breath, with his legs gone heavy, Sho was muttering his receive footwork for the next serve under his breath, step by step, and Tanaka, beside him, gasping, looked at him as if he'd gone mad.
 
 ---
 
@@ -132,7 +132,7 @@ That night, after the bath, the lights were on in the third gymnasium, the old o
 
 Kuroo had mentioned it at the gate on the first morning, the way he mentioned everything, like bait: Fukurodani's captain practiced there every night after dinner until somebody dragged him out. You could hear it from the corridor, the long roaring approach, the crack of the hand on the ball, and a voice, enormous, delighted, shouting into the dark.
 
-Halfway back from the bathhouse Tsukishima passed him going the other way, with his headphones in his hand. He tipped his head at the lit gym. "They're at it again," he said. "Walk fast."
+On the path Tsukishima passed him going the other way, with his headphones in his hand. He tipped his head at the lit gym. "They're at it again," he said. "Walk fast."
 
 Sho was coming back from the bathhouse with his towel around his neck when the side door of the third gym banged open and a figure filled it, backlit, hair sticking up in two gray and black points like horns.
 

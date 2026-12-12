@@ -146,7 +146,7 @@ Karasuno rotated. Sho slid to the back left and breathed. His neck turned, left,
 
 On the other side of the net, Kenma was looking at him.
 
-It was the same look as before the match. Flat, quiet, a scanner over a barcode. Only this time it didn't move on.
+It was the same flat look as before the match. Only this time it didn't move on.
 
 ---
 
