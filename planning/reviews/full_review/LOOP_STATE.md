@@ -1,0 +1,32 @@
+# Loop state: full review
+
+Read this first on every resume, then check it against `git log` on claude/ecstatic-sagan-930qnw.
+
+## Goal
+Every file Ganesh's prompt lists under "Where to save" (cards/, findings/, by_chapter/ch01-ch52, rules_audit.md, audit.md, patterns.md, TRACKER.md, webnovel_map.md, SUMMARY.md, README.md) written in this folder, merged, and pushed. Then one short message to Ganesh.
+
+Made against: claude/ecstatic-sagan-930qnw b28d5c6, duet/webnovel d79734a (see README.md).
+
+## Definition of done
+- Reader 1-5: cards and findings files for every character, each findings file ending with Keep and Fan notes by arc; check_old.py reports 0 problems.
+- Auditor (split in three by arc): presence, caps, repeats, honorifics per arc.
+- Part B (split: 7a rules and bible, 7b arc plans, 7c1-7c3 Continuity blocks): findings in the Part B shape, check_old.py 0 problems.
+- Merge: real IDs (V/R/P), duplicate lines combined into one fix, WN filled by script, by_chapter for all 52 chapters, TRACKER.md with every finding "open", patterns.md, audit.md, rules_audit.md, webnovel_map.md, SUMMARY.md, README.md. check_old.py 0 problems on by_chapter and rules_audit.md.
+
+## Status (Dec 12, 2026)
+- Reader 1 (third years, staff): done
+- Reader 2 (second years): done, pushed 5e109b2
+- Reader 3 (first years): done, pushed 5e66b85
+- Reader 4 (other schools): done
+- Reader 5 (original characters): done, pushed 4ab416d
+- Auditor arcs 1-3: done (raw output, not yet merged)
+- Part B 7a, 7b, 7c1, 7c2, 7c3: done (raw output, not yet merged)
+- Merge: not started
+
+Raw reader outputs that aren't in the repo yet (notes, audit tables, Part B findings, tools) are kept in /mnt/project-files/full_review_work/ so a new session can resume.
+
+## Next step
+Merge: run the ID and WN script over findings/ and the raw Part B files, combine duplicates, then write by_chapter/, TRACKER.md, rules_audit.md, audit.md, patterns.md, webnovel_map.md, SUMMARY.md and README.md.
+
+## Lessons
+- Dec 12, 11:00 UTC: four readers stopped on a usage limit mid-run. Their files on disk survived; finishing agents picked up from each notes file's progress line. Keep progress lines in every notes file.
