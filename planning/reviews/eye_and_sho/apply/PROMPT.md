@@ -27,7 +27,7 @@ Apply (A = python3 -I planning/reviews/eye_and_sho/apply/apply_fixes.py --book .
 7. python3 -I planning/editorial/tools/chapter.py check 1 52 must say "round trip OK".
 8. $A --verify --skip "$SKIP" must say "0 with problems".
 9. python3 -I planning/editorial/tools/aipatterns.py 1 52. Expected new hits compared with before: ch 15 negpar (Kageyama's "Not once. Not on my sets.") and ch 27 old_tic ("He didn't look at Ukai."). Both are kept on purpose. Don't fix them; report any other new hit.
-10. git status and git diff --stat in both folders. Expected in this folder: arc1.md, arc2.md, arc3.md, story bible.md, handofff.md, planning/revision/CHAPTER_MAP.md, planning/publishing/tools/webnovel_map.tsv (and the __pycache__ file). Expected in ../ss-webnovel: about 67 files in webnovel/, with 083_Moonrise.md and 095_Either_life.md deleted and 083_Kuroos_hands.md and 095_The_next_bad_one.md new. Run file arc1.md "story bible.md" handofff.md: all three must still say CRLF.
+10. git status and git diff --stat in both folders. Expected in this folder: arc1.md, arc2.md, arc3.md, story bible.md, handofff.md, planning/revision/CHAPTER_MAP.md, planning/publishing/tools/webnovel_map.tsv (and the __pycache__ file). Expected in ../ss-webnovel: about 71 changed files in webnovel/, plus 083_Moonrise.md and 095_Either_life.md deleted and 083_Kuroos_hands.md and 095_The_next_bad_one.md new. Run file arc1.md "story bible.md" handofff.md: all three must still say CRLF.
 
 Rules
 - Don't edit any chapter, Continuity block, bible line or Webnovel file by hand. The script owns every edit. If something fails, stop and report; don't work around it.
@@ -46,7 +46,7 @@ Report, short:
 ## What Ganesh decides before or after the run
 
 - **SKIP:** normally empty. Every fix is meant to go in.
-- **Drafts to read before committing:** D013-05 (ch 13, "It's shy, Coach. It doesn't like first steps."), D029-07 and D029-08 (ch 29, Ukai's beat at 21-20), D042-05 (Hinata's tempo) D045-03 and D045-04 (the ch 45 third), D051-03 (Tanaka at match point). A draft he wants changed can be edited by hand after the run; then copy the same edit into the Webnovel file and rerun `webnovel.py check` until it says 0.
+- **Drafts to read before committing:** D013-05 (ch 13, "It's shy, Coach. It doesn't like first steps."), D029-07 and D029-08 (ch 29, Ukai's beat at 21-20), D042-05 (Hinata's tempo), D045-03 and D045-04 (the ch 45 third), D051-03 (Tanaka at match point). A draft he wants changed can be edited by hand after the run; then copy the same edit into the Webnovel file and rerun `webnovel.py check` until it says 0.
 - **Webnovel 095:** D050-03 renames it to "The next bad one" (Ganesh, Dec 12), file and first line. Step 6's map records the new name.
 - **Webnovel 025 "Forty yen":** its last line, the hook, becomes the new ch 13 joke.
 - **After committing:** CLAUDE.md's "Book and Webnovel stay in step" says to merge claude/ecstatic-sagan-930qnw into duet/webnovel after a push that changes chapter text. The Webnovel files are already done, so the merge should only bring the arc and planning files across.
