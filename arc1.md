@@ -78,7 +78,7 @@ It hit him in the face.
 
 White.
 
-Then a gym. Bigger, with a curved roof and windows high up full of gray Osaka sky, and the floor wax smell so strong it was almost a taste. A setter's voice, a man's voice, shouting "Matsumoto!" and the ball going up over the net, high and soft, hanging at the top of its climb right where he wanted it, the way it hung when the setter had looked at you and decided you were the one. His own arm going back. His own hand.
+Then a gym. Bigger, with a curved roof and windows high up full of gray Sendai sky, and the floor wax smell so strong it was almost a taste. A setter's voice, a man's voice, shouting "Matsumoto!" and the ball going up over the net, high and soft, hanging at the top of its climb right where he wanted it, the way it hung when the setter had looked at you and decided you were the one. His own arm going back. His own hand.
 
 A sound came from his left knee, like somebody snapping a pencil. It was so loud that even the people on the bench heard it.
 
@@ -210,7 +210,7 @@ Sugawara looked at him properly.
 
 "Do you have any experience?"
 
-Sho thought about how to answer that. Yes. Twelve years. A university gym in Osaka and a knee and nine years of tape. And no, none. This body had touched a volleyball in PE, badly, and once more just now, with its face.
+Sho thought about how to answer that. Yes. Twelve years. A university team in Osaka, a knee that gave, and nine years of tape. And no, none. This body had touched a volleyball in PE, badly, and once more just now, with its face.
 
 "Some," he said.
 
@@ -514,7 +514,7 @@ Then he folded the form in four and put it in his bag where he'd see it in the m
 - Canon: Hinata and Kageyama clash at Karasuno on the 1st days of club recruitment (Hinata will beat Kageyama and be Karasuno's ace; "You can't even receive"); Kageyama's hard serve, Hinata's bad receive; Hinata is from Yukigaoka (3 1st years joined, 2 borrowed players, 1 official match in 3rd year, lost to Kitagawa Daiichi with Kageyama setting); Hinata's jump. Heights: Hinata about 163, Kageyama about 180.
 - Divergence (ours): the ball off Hinata's receive hits Sho in the face (in canon the ball comes off Hinata and knocks off the vice principal's wig; the fic moves the wig to ch 2, next morning). Only Sugawara is with them today; Daichi and Tanaka don't appear and nobody calls Kageyama "King" yet. Daichi named, not met. Suga: club starts properly once the forms are in.
 - Invented: the 1st Monday of recruitment week, early April; Sho looks in at about 4:15 and sits on the gym step watching till 6; cherry buds a week from opening. Sho in class 1-5 (Yachi's canon class; ch 34 and 38). Hinata 1-1. Sho quit soccer at 9 (friend Daisuke moved to Nagoya), swimming at 10, kendo at 11 for 4 months (a 13-year-old's hit to the wrist), in July, when Mio was 6. Mio's friend Kaho (brother 19, in a band). Dad hums while he shaves; Mio hides Sho's phone charger when she's losing an argument; the hot-pot burn mark on the table; Dad's newspaper folded small.
-- Satoshi's memory (every noun kept for later chapters): an Osaka university gym, floor wax, a setter shouting "Matsumoto!", the ball high and soft, the left knee at 20 (heard by the bench), crutches, "recreational level", 9 years as a tape analyst, 3 monitors, cold coffee, thumb on rewind, 3:14 a.m. on the middle screen, his heart. The cleaner came at 6. 12 years of playing.
+- Satoshi's memory (every noun kept for later chapters): a gym in Sendai (an away tournament; his home and university team were in Osaka; Dec 12), floor wax, a setter shouting "Matsumoto!", the ball high and soft, the left knee at 20 (heard by the bench), crutches, "recreational level", 9 years as a tape analyst, 3 monitors, cold coffee, thumb on rewind, 3:14 a.m. on the middle screen, his heart. The cleaner came at 6. 12 years of playing.
 - Nosebleed: Sugawara's tissues, 2 plugs, head forward; Mio sees the tissue in his nose at the door (ch 30 relies on this). Mom: "What happened to your FACE?" Frozen edamame in a dish towel as the ice pack (the family habit; ch 3, ch 33). Mio: "Did a girl hit you?" (ch 30).
 - Sho says "Itadakimasu" properly for the 1st time; Mio stops with her spoon in the air (ch 30: the polite voice and *thank you for the food* started in April). Sho sees Dad about to speak before he speaks (ch 30: "the looking").
 - The bet (kept wording): "Bet." / "Your pudding cups... All of them." / "Deal. And if you quit, I get your room." Sho wins her 4 caramel pudding cups if he's still going after Golden Week. Mio puts the bank's round red magnet on Golden Week on the fridge calendar: the free bank calendar, whole year on 1 sheet, Matsushima photo (ch 16: "a magnet on Golden Week. Since April."; ch 51: "the round red 1 from the bank"; ch 52 moves it below December).
