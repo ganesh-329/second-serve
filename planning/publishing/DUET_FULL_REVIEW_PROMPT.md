@@ -5,7 +5,7 @@ The book was drafted by Claude and then improved over many passes. Mistakes have
 - Part A: every character in chapters 1 to 52. Canon characters are checked against the wiki. Original characters are checked against what the author meant them to be.
 - Part B: the story bible and the rule and planning files that steer the book and the coming arcs. Find old decisions that should have been replaced, rules that contradict each other, and plans that no longer match the chapters.
 
-Before you start, note the latest commit on claude/ecstatic-sagan-930qnw and on duet/webnovel, and write both in README.md. The book is still being edited in other sessions, so the editor needs to know which version your findings were made against.
+Before you start, note the latest commit on claude/ecstatic-sagan-930qnw and on duet/webnovel, and write both in README.md. The fixes will be applied over several sessions, so the editor needs to know which version your findings were made against.
 
 Take your time. Use subagents for the readers below and work in parallel where you can. Save everything as Markdown files in the repo, as described under "Where to save", so the fixes can be made from them later. Don't paste reports into chat.
 
@@ -27,6 +27,7 @@ Two more worries. Characters get a strong introduction and then fade (Tsukishima
 - The Part B reader reads everything listed under Part B.
 - The Webnovel split: branch duet/webnovel, folder webnovel/ (files 001 to 099). The book's chapters were split into shorter Webnovel chapters there, with the prose copied word for word. Use it only to map each finding to its Webnovel file (see "Webnovel map").
 - Before drafting any fix, read the style rules: the sections "Plain English", "Japanese words", "Style rules", "Lessons from my corrections" and "Working with Ganesh" in NEW_CHAT_PROMPT.md, and all of planning/editorial/AI_PATTERNS.md. Every line you draft must follow them.
+- Decisions already made: read handofff.md and planning/future/PENDING_PASSES.md before you start. Anything they record as decided or kept on purpose isn't a finding. Sho's eye and the depth of Sho himself have their own planned passes (PENDING_PASSES.md), so for those write a note for that pass, never a drafted fix.
 - Never edit a chapter, the bible or any existing file. Only add new files in the review folder.
 
 ## Protect the story's direction
@@ -69,7 +70,7 @@ Reader 5 writes a card for each original character from the bible instead: who t
 3. Repeated: a catchphrase, gag or gesture reused until it's stale. List every chapter it appears in.
 4. Flattened: the character reduced to one trait. Say which trait is missing.
 5. Generic: a line any character could have said.
-6. Missing: the character is in a scene where canon would give them something to say or do, and they get nothing, or someone else gets their line.
+6. Missing: the character is in a scene on the page where canon would give them something to say or do, and they get nothing, or someone else gets their line. The book follows Sho, apart from a few chapters told by another character, so canon scenes Sho isn't at are left out on purpose; don't ask for them.
 7. Faded: the character drops out for a stretch of chapters, or stops mattering after their introduction. Give the chapter range.
 8. Stolen moment: as defined above.
 9. Wrong fact: a canon fact, name, position, year, honorific or relationship that's wrong, or a line that knows something the character can't know yet at that point in the story.
@@ -150,9 +151,9 @@ IDs: Part A findings use V, the three-digit chapter number, and a running number
 
 Flag what a reader would notice or what would steer the book wrong. Don't pad the lists with taste-level nitpicks to look thorough; every finding costs the editor time.
 
-Quote lines and rules exactly; never paraphrase. "Old" must match the file character for character (copy it, don't retype it), so the fix can be found and applied with a search.
+Quote lines and rules exactly; never paraphrase. "Old" must match the file character for character (copy it, don't retype it), so the fix can be found and applied with a search. For a missing line or a moment that needs adding, "Old" is the line it goes after and "New" is that line plus the addition.
 
-Severity: High means a fan would notice and wince, or a rule would steer future chapters wrong. Medium means something feels off. Low means polish. For a missing line or a moment that needs adding, "Old" is the line it goes after and "New" is that line plus the addition.
+Severity: High means a fan would notice and wince, or a rule would steer future chapters wrong. Medium means something feels off. Low means polish.
 
 ## Drafting fixes
 
@@ -166,7 +167,7 @@ Severity: High means a fan would notice and wince, or a rule would steer future 
 
 ## Webnovel map
 
-The fixes go into the book first and are then copied into the Webnovel files, with a script that shows where each one goes. So draft fixes against the book text only. The WN file name is there so the editor can see which published chapter a fix touches. So for every Part A finding, search the webnovel/ folder on duet/webnovel for the quoted line and give the file name in "WN". If the line isn't found word for word (the Webnovel copy may already have been changed), write "WN: not found" and the file it most likely sits in. Also save webnovel_map.md: a table of book chapter to Webnovel files (for example "Ch 48 | 094, 095, 096"), built from where each chapter's first and last lines appear.
+The fixes go into the book first and are then copied into the Webnovel files, with a script that shows where each one goes. So draft fixes against the book text only. The WN file name shows the editor which published chapter a fix touches. For every Part A finding, search the webnovel/ folder on duet/webnovel for the quoted line and give the file name in "WN". If the line isn't found word for word (the Webnovel copy may already have been changed), write "WN: not found" and the file it most likely sits in. Also save webnovel_map.md: a table of book chapter to Webnovel files (for example "Ch 48 | 094, 095, 096"), built from where each chapter's first and last lines appear.
 
 ## Where to save
 
@@ -180,10 +181,10 @@ Save everything in a new folder, planning/reviews/full_review/, on the same bran
 - patterns.md: problems that run across many chapters or files, such as Tanaka's shouting, a catchphrase reused book-wide, a recurring shape in the narration, or a bible line that caused it. Give each an ID (P01, P02...), say what the pattern is and what it should be instead (with evidence), and list every finding ID that belongs to it. Patterns are fixed as a group, so one decision covers all the lines. Where a pattern comes from a bible or rule line, link that R finding.
 - TRACKER.md: one table row per finding, V and R alike, with columns ID | Chapter or file | WN file | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update it (fixed, kept, or asked), so nothing gets lost.
 - SUMMARY.md, written last: the patterns ranked by how much they hurt the book; the twenty single findings that matter most, ranked, by ID; totals by severity; the characters who fade, with chapter ranges; every "Question for Ganesh"; and anything the readers disagreed on.
-- README.md: what each file is, and this order for applying the fixes: first the Part B fixes to the bible and rules (so the cause is fixed before the chapters), then the patterns, then every remaining finding, chapter by chapter from 1 to 52 through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
+- README.md: what each file is, and this order for applying the fixes: first the Part B fixes to the bible and rules (so the cause is fixed before the chapters; these change Ganesh's own rules, so he approves them before they're applied), then the patterns, then every remaining finding, chapter by chapter from 1 to 52 through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
 
 Each reader subagent writes only its own files (its cards and findings files, or audit.md, or rules_audit.md), so parallel readers never overwrite each other. When all readers are done, one final merge step, run alone, assigns the real IDs and builds by_chapter/, patterns.md, TRACKER.md, webnovel_map.md, SUMMARY.md and README.md. In the merge, when two readers flag the same line, combine them into one finding with one drafted fix, so the editor never gets two clashing fixes for one line.
 
-Only add files inside planning/reviews/full_review/. Touch nothing else. Pull before each push, because other work happens on this branch. Commit and push after each reader finishes, with a plain commit message. If you can't push, tell me right away, before doing more work, and ask how I want the files.
+Only add files inside planning/reviews/full_review/. Touch nothing else. Never force-push, rebase, reset, revert, merge or delete anything, and never push to any other branch, including duet/webnovel. If git asks you to do any of those to get a push through, stop and tell me. Pull before each push, because other work happens on this branch. Commit and push after each reader finishes, with a plain commit message. If you can't push, tell me right away, before doing more work, and ask how I want the files.
 
 When everything is pushed, send me one short message: where the files are, the five worst problems in a line each, the characters who fade most, and how many questions are waiting for me.
