@@ -111,7 +111,7 @@ Dec 11, 12:02 UTC (Duet reviews thread):
 
 ## 3. Duet reader notes deferred to these passes
 
-Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 9 (book ch 43 to 48). Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
+Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 10 (Webnovel ch 91 to 99, book ch 48 to 52). Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
 
 Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet.
 
@@ -140,6 +140,8 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 7: adults keep announcing Sho's gift, for example Ukai's "you know where the set's going before the setter does" (ch 36).
 - Batch 8 (B): in ch 42 Ikkei sizes Sho up "head to feet" and says "That one sees the hit before the hitter does". One more legend clocking Sho.
 - Batch 9: Akaashi's "How long have you been listening to hitters?" / "A long time" (ch 46) is the closest anyone gets to the truth, and nobody follows it up.
+- Batch 10 (B): ch 50 tells "the best volleyball Sho had ever played in either life" up front; "a lot of crown in one chapter".
+- Batch 10 (B): nobody knows the whole truth yet; Hinata only has a name and a knee.
 
 ### For the eye pass
 
@@ -159,6 +161,10 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 8: ch 39 now has Sho decide a sting isn't "the burning" ("*Stinging. The rule says burning.*") and play on. The eye pass can make that cost him, the same pattern as Satoshi's knee.
 - **Batch 9, most important so far (both readers, B strongly): the eye is turning into "a power bar".** Ch 43: it holds two rallies with no pain (Mio's "Hurt: 0"). Ch 44: it comes when he asks it to. It gets counts: "Three people. He could hold three." (ch 47) and "all six... three more than he'd held last night" (ch 48).
 - Batch 9 (A): in ch 45 (Ukai's POV) the hand goes up halfway with no burning; A wanted Sho's side of that moment.
+- Batch 10 (both): the eye comes on request ("If you'd like to come") three times in one day with no cost.
+- Batch 10 (A): the map and the eye repeat each other at the ch 48 match point.
+- Batch 10 (B): Sho's ears read Kenma's dump the way the eye reads; "now his ears do what his eye does".
+- Batch 10 (B, A mildly): Mio's "Observation Haki" box reads as a shonen power name.
 
 ### Canon notes
 
@@ -193,6 +199,10 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 9: the left knee (a week of hills and it never comes up).
 - Batch 9: the weight room.
 - Batch 9: the MRI.
+- Batch 10: Yamaguchi's own beat.
+- Batch 10: Shimada and the Sundays (still waiting).
+- Batch 10: Hinata's "Suga-san's idea!" (ch 22).
+- Batch 10: the Oikawa sink scene, only recalled, never shown (Reader A also flagged it three times in batch 6).
 
 ---
 
