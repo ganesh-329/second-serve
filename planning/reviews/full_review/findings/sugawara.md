@@ -10,6 +10,7 @@ IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
   Old: "Chikara's tougher than he looks," he said, low.
   New: "Ennoshita's tougher than he looks," he said, low.
   Note: Same slip again in ch 10 (V010-04). These are the only two first-name uses for Ennoshita in the book outside ch 7's narration.
+  Pattern: P16
   Status: open
 - V010-04 | Ch 10 'Grand King' | Sugawara | Wrong fact | Medium
   Line: "Don't make that face at Chikara," Sugawara said, low.
@@ -19,6 +20,7 @@ IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
   Old: "Don't make that face at Chikara," Sugawara said, low.
   New: "Don't make that face at Ennoshita," Sugawara said, low.
   Note: Pairs with V008-01.
+  Pattern: P16
   Status: open
 - V022-02 | Ch 22 'Fly' | Sugawara | Wrong fact | Low
   Line: "Same lineup as Nekoma," Sugawara said. "Ukai told me."

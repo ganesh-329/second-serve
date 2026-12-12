@@ -18,6 +18,7 @@
   He was looking across the net, past Bokuto, at the pile on Karasuno's floor
   ```
   Note: Akaashi is a second year, so "Washio-san". The ch 39 and ch 44 uses can stay.
+  Pattern: P15
   Status: open
 - V052-02 | Ch 52 'Barbecue' | Akaashi | Repeated | Low
   Line: "Bokuto-san," said Akaashi, ... "Other people are waiting."

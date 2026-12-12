@@ -9,6 +9,7 @@ Made against claude/ecstatic-sagan-930qnw at b28d5c6. Card: ../cards/narita.md. 
   WN: 035_Bracket.md
   Old: "Narita," said Sho, wiping his face on his shirt, "you're my favorite."
   New: "Narita-san," said Sho, wiping his face on his shirt, "you're my favorite."
+  Pattern: P16
   Status: open
 - V039-04 | Ch 39 'Flying falls' | Narita | Faded | Medium
   Line: "Suga set. Narita took Hinata's place in the middle."

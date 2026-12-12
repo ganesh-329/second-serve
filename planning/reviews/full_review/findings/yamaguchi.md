@@ -13,6 +13,7 @@
   Yamaguchi stood at the end of the line with the ball bag over his shoulder. He'd carried it in, and he'd sat on the bench all afternoon with a towel he never used, and now he was carrying it out. When Takeda-sensei said *team*, he looked along the line at the other four first years, still red from the court, and then down at his own shirt, which was dry.
   ```
   Note: The dry towel echoes ch 6 ("holding his towel in both hands, dry"). Sho can see the line, so the POV holds.
+  Pattern: P03
   Status: open
 - V012-03 | Ch 12 'The ace who left' | Yamaguchi | Faded | Low
   Line: "Even Tsukishima, a little apart, with his back against the wall."

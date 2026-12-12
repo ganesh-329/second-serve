@@ -191,7 +191,7 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 | V005-03 | Ch 5 | 011_Something_new.md | Hinata | Over the top | Low | P02 | open |
 | V006-01 | Ch 6 | 012_Jackets.md | Tanaka | Repeated | Low | P01 | open |
 | V006-02 | Ch 6 | 012_Jackets.md | Hinata | Repeated | Low | P13 | open |
-| V008-01 | Ch 8 | 015_Blue_castle.md | Sugawara | Wrong fact | Medium | - | open |
+| V008-01 | Ch 8 | 015_Blue_castle.md | Sugawara | Wrong fact | Medium | P16 | open |
 | V008-02 | Ch 8 | 016_Three_seconds.md | Narration | Repeated | Medium | P11 | open |
 | V009-01 | Ch 9 | 017_Bottle_cap.md | Narration | Repeated | Medium | P11 | open |
 | V009-02 | Ch 9 | 017_Bottle_cap.md | Narration | Repeated | Low | P11 | open |
@@ -199,8 +199,8 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 | V010-01 | Ch 10 | 019_Grand_King.md | Narration | Repeated | Low | P14 | open |
 | V010-02 | Ch 10 | 019_Grand_King.md | Narration | Repeated | Low | P14 | open |
 | V010-03 | Ch 10 | 019_Grand_King.md | Narration | Repeated | Low | P14 | open |
-| V010-04 | Ch 10 | 020_Melon_bread.md | Sugawara | Wrong fact | Medium | - | open |
-| V010-05 | Ch 10 | 020_Melon_bread.md | Yamaguchi | Missing | Medium | - | open |
+| V010-04 | Ch 10 | 020_Melon_bread.md | Sugawara | Wrong fact | Medium | P16 | open |
+| V010-05 | Ch 10 | 020_Melon_bread.md | Yamaguchi | Missing | Medium | P03 | open |
 | V011-01 | Ch 11 | 021_Guardian_deity.md | Tanaka | Over the top | Low | P01 | open |
 | V011-02 | Ch 11 | 021_Guardian_deity.md | Narration | Hard to follow | Medium | P11 | open |
 | V011-03 | Ch 11 | 021_Guardian_deity.md | Nishinoya | Repeated | Low | P13 | open |
@@ -212,24 +212,24 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 | V012-04 | Ch 12 | 024_Back_of_the_hand.md | Nishinoya | Flattened | Medium | - | open |
 | V014-01 | Ch 14 | 028_You_called_it.md | Tanaka | Repeated | Medium | P01 | open |
 | V015-01 | Ch 15 | 029_Call_for_the_ball.md | Tsukishima | Flattened | Low | - | open |
-| V015-02 | Ch 15 | 029_Call_for_the_ball.md | Kageyama | Repeated | Low | - | open |
+| V015-02 | Ch 15 | 029_Call_for_the_ball.md | Kageyama | Repeated | Low | P12 | open |
 | V015-03 | Ch 15 | 030_Shimada_Mart.md | Takeda | Repeated | Low | P09 | open |
 | V016-01 | Ch 16 | 031_Rice_cooker.md | Daichi | Wrong fact | Low | P16 | open |
 | V016-02 | Ch 16 | 031_Rice_cooker.md | Ukai | Over the top | Low | P02 | open |
 | V017-01 | Ch 17 | 032_Prime_number.md | Daichi | Missing | Low | - | open |
 | V018-01 | Ch 18 | 033_Garbage_Dump.md | Tanaka | Over the top | Low | P01 | open |
 | V018-02 | Ch 18 | 033_Garbage_Dump.md | Sho | Repeated | Medium | P06 | open |
-| V018-03 | Ch 18 | 033_Garbage_Dump.md | Nishinoya | Missing | Medium | - | open |
+| V018-03 | Ch 18 | 033_Garbage_Dump.md | Nishinoya | Missing | Medium | P03 | open |
 | V019-01 | Ch 19 | 034_Not_a_team_yet.md | Ennoshita | Repeated | Medium | P04 | open |
 | V019-02 | Ch 19 | 034_Not_a_team_yet.md | Ukai | Missing | Medium | - | open |
-| V019-03 | Ch 19 | 034_Not_a_team_yet.md | Kuroo | Repeated | Low | - | open |
+| V019-03 | Ch 19 | 034_Not_a_team_yet.md | Kuroo | Repeated | Low | P12 | open |
 | V019-04 | Ch 19 | 034_Not_a_team_yet.md | Sho | Repeated | Medium | P06 | open |
 | V019-05 | Ch 19 | 034_Not_a_team_yet.md | Hinata | Missing | Medium | P08 | open |
 | V020-01 | Ch 20 | 035_Bracket.md | Ukai | Over the top | Low | P02 | open |
 | V020-02 | Ch 20 | 035_Bracket.md | Sho | Repeated | Medium | P06 | open |
 | V020-03 | Ch 20 | 035_Bracket.md | Kinoshita | Flattened | Medium | P04 | open |
-| V020-04 | Ch 20 | 035_Bracket.md | Narita | Relationship off | Low | - | open |
-| V020-05 | Ch 20 | 035_Bracket.md | Tanaka | Generic | Medium | - | open |
+| V020-04 | Ch 20 | 035_Bracket.md | Narita | Relationship off | Low | P16 | open |
+| V020-05 | Ch 20 | 035_Bracket.md | Tanaka | Generic | Medium | P05 | open |
 | V020-06 | Ch 20 | 035_Bracket.md | Sho | Wrong fact | Medium | P16 | open |
 | V022-01 | Ch 22 | 037_Fly.md | Hinata | Over the top | Medium | P02 | open |
 | V022-02 | Ch 22 | 037_Fly.md | Sugawara | Wrong fact | Low | P16 | open |
@@ -240,11 +240,11 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 | V023-04 | Ch 23 | 038_Fallen_champions.md | Asahi | Missing | Low | - | open |
 | V023-05 | Ch 23 | 039_First_Official_Serve.md | Ennoshita | Flattened | Medium | P04 | open |
 | V023-06 | Ch 23 | 039_First_Official_Serve.md | Tanaka | Over the top | Low | P01 | open |
-| V023-07 | Ch 23 | 039_First_Official_Serve.md | Tanaka | Out of voice | Medium | P01 | open |
-| V023-08 | Ch 23 | 040_Two_dots.md | Tanaka | Repeated | Medium | P01 | open |
+| V023-07 | Ch 23 | 039_First_Official_Serve.md | Tanaka | Out of voice | Medium | P05 | open |
+| V023-08 | Ch 23 | 040_Two_dots.md | Tanaka | Repeated | Medium | P05 | open |
 | V023-09 | Ch 23 | 040_Two_dots.md | Narration | Repeated | Low | P11 | open |
 | V023-10 | Ch 23 | 040_Two_dots.md | Nishinoya | Over the top | Low | P02 | open |
-| V023-11 | Ch 23 | 040_Two_dots.md | Tanaka | Repeated | Low | P01 | open |
+| V023-11 | Ch 23 | 040_Two_dots.md | Tanaka | Repeated | Low | P05 | open |
 | V023-12 | Ch 23 | 040_Two_dots.md | Sho | Repeated | Medium | P06 | open |
 | V024-01 | Ch 24 | 041_Iron_Wall.md | Tanaka | Over the top | Low | P01 | open |
 | V024-02 | Ch 24 | 041_Iron_Wall.md | Hinata | Wrong fact | Medium | P16 | open |
@@ -278,10 +278,10 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 | V029-01 | Ch 29 | 051_Set_two.md | Oikawa | Wrong fact | Medium | P17 | open |
 | V029-02 | Ch 29 | 051_Set_two.md | Iwaizumi | Faded | Low | P03 | open |
 | V029-03 | Ch 29 | 051_Set_two.md | Sho | Wrong fact | Low | P16 | open |
-| V029-04 | Ch 29 | 051_Set_two.md | Takeda | Wrong fact | Low | - | open |
+| V029-04 | Ch 29 | 051_Set_two.md | Takeda | Wrong fact | Low | P16 | open |
 | V029-05 | Ch 29 | 052_Jump_serve.md | Matsukawa | Faded | Low | P18 | open |
 | V029-06 | Ch 29 | 052_Jump_serve.md | Nishinoya | Repeated | Low | P02 | open |
-| V029-07 | Ch 29 | 052_Jump_serve.md | Tanaka | Over the top | Medium | - | open |
+| V029-07 | Ch 29 | 052_Jump_serve.md | Tanaka | Over the top | Medium | P01 | open |
 | V029-08 | Ch 29 | 052_Jump_serve.md | Kiyoko | Missing | Low | P03 | open |
 | V030-01 | Ch 30 | 053_The_rail_Mio.md | Narration | Hard to follow | Medium | P11 | open |
 | V030-02 | Ch 30 | 054_Six_more_points_Mio.md | Narration | Hard to follow | Low | P11 | open |
@@ -305,7 +305,7 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 | V038-02 | Ch 38 | 068_Juice_box.md | Sho | Wrong fact | Medium | P16 | open |
 | V038-03 | Ch 38 | 069_Villager_B.md | Yachi | Missing | Medium | P10 | open |
 | V038-04 | Ch 38 | 069_Villager_B.md | Ennoshita | Missing | Low | - | open |
-| V039-01 | Ch 39 | 070_Flying_falls.md | Kiyoko | Missing | Low | - | open |
+| V039-01 | Ch 39 | 070_Flying_falls.md | Kiyoko | Missing | Low | P03 | open |
 | V039-02 | Ch 39 | 070_Flying_falls.md | Bokuto | Over the top | Low | P02 | open |
 | V039-03 | Ch 39 | 070_Flying_falls.md | Sugawara | Faded | Medium | P03 | open |
 | V039-04 | Ch 39 | 070_Flying_falls.md | Narita | Faded | Medium | P03 | open |
@@ -313,7 +313,7 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 | V039-06 | Ch 39 | 070_Flying_falls.md | Bokuto | Over the top | Low | P02 | open |
 | V040-01 | Ch 40 | 072_Read_Kenma.md | Kuroo | Wrong fact | High | P16 | open |
 | V041-01 | Ch 41 | 075_Tape.md | Takeda | Faded | Low | P03 | open |
-| V041-02 | Ch 41 | 076_Alarm_dismissed.md | Dad | Repeated | Low | - | open |
+| V041-02 | Ch 41 | 076_Alarm_dismissed.md | Dad | Repeated | Low | P12 | open |
 | V041-03 | Ch 41 | 076_Alarm_dismissed.md | Sugawara | Faded | Medium | P03 | open |
 | V042-01 | Ch 42 | 077_Ikkei.md | Kageyama | Flattened | Medium | P08 | open |
 | V043-01 | Ch 43 | 079_Saitama.md | Yamaguchi | Missing | Medium | P03 | open |
@@ -359,16 +359,16 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 | V050-06 | Ch 50 | 095_The_next_bad_one.md | Sho | Inconsistent | Low | P07 | open |
 | V050-07 | Ch 50 | 095_The_next_bad_one.md | Narration | Repeated | Low | P12 | open |
 | V050-08 | Ch 50 | 095_The_next_bad_one.md | Hinata | Over the top | Low | P02 | open |
-| V050-09 | Ch 50 | 095_The_next_bad_one.md | Akaashi | Repeated | Low | - | open |
+| V050-09 | Ch 50 | 095_The_next_bad_one.md | Akaashi | Repeated | Low | P15 | open |
 | V050-10 | Ch 50 | 095_The_next_bad_one.md | Yachi | Missing | Medium | P03 | open |
 | V051-01 | Ch 51 | 096_Deciding_set.md | Bokuto | Over the top | Low | P02 | open |
 | V051-02 | Ch 51 | 096_Deciding_set.md | Bokuto | Over the top | Low | P02 | open |
 | V051-03 | Ch 51 | 096_Deciding_set.md | Bokuto | Over the top | Low | P02 | open |
 | V051-04 | Ch 51 | 096_Deciding_set.md | Tanaka | Repeated | Medium | P01 | open |
 | V051-05 | Ch 51 | 096_Deciding_set.md | Narration | Repeated | Low | P12 | open |
-| V051-06 | Ch 51 | 097_Last_ball.md | Bokuto | Over the top | Medium | - | open |
+| V051-06 | Ch 51 | 097_Last_ball.md | Bokuto | Over the top | Medium | P02 | open |
 | V051-07 | Ch 51 | 097_Last_ball.md | Tanaka | Over the top | Low | P01 | open |
-| V052-01 | Ch 52 | 098_Barbecue.md | Takeda | Missing | Medium | - | open |
+| V052-01 | Ch 52 | 098_Barbecue.md | Takeda | Missing | Medium | P03 | open |
 | V052-02 | Ch 52 | 098_Barbecue.md | Akaashi | Repeated | Low | P15 | open |
-| V052-03 | Ch 52 | 098_Barbecue.md | Nishinoya | Missing | Medium | - | open |
+| V052-03 | Ch 52 | 098_Barbecue.md | Nishinoya | Missing | Medium | P03 | open |
 | V052-04 | Ch 52 | 098_Barbecue.md | Kenma | Out of voice | Medium | - | open |

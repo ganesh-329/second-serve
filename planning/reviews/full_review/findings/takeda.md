@@ -49,6 +49,7 @@ IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
   Old: "Coach," said Takeda-sensei. "Kiyose-kun's in the front row now. Isn't Azumane-kun going back on?"
   New: "Ukai-kun," said Takeda-sensei. "Kiyose-kun's in the front row now. Isn't Azumane-kun going back on?"
   Note: The scene itself is Ganesh's decided D029-08 (Takeda asks, Ukai explains, "Then win it, Coach."); only the form of address changes. If V028-03 is applied, update the ch 28 example in this Evidence.
+  Pattern: P16
   Status: open
 - V041-01 | Ch 41 'Tape' | Takeda | Faded | Low
   Line: "Takeda-sensei went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't."
@@ -88,6 +89,7 @@ IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
   Nekomata waved his tongs at him. "Neither is mine, sensei. Now take them home, and let them play the next one without being scared of anything."
   ```
   Note: Nekomata's line is close to his canon wish. Ganesh may prefer it summarized; Takeda's line is the part that matters.
+  Pattern: P03
   Status: open
 
 ## Keep

@@ -8,6 +8,7 @@
   Old: "You stopped looking around," he said.
   New: "You quit checking on everybody," he said.
   Note: Sho's reply "My neck hurts, senpai." still fits. Grep shows no later callback to Kuroo's wording; continuity/ch19.md quotes it in its notes only.
+  Pattern: P12
   Status: open
 - V040-01 | Ch 40 'Read (Kenma)' | Kuroo | Wrong fact | High
   Line: "Shoyo's here, you know. They both are."

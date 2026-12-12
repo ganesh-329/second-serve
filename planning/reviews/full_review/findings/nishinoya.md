@@ -47,6 +47,7 @@ Made against claude/ecstatic-sagan-930qnw at b28d5c6. Card: ../cards/nishinoya.m
 
   Nishinoya had watched Yaku all the way past the bench. "That guy's trouble," he said, to nobody, and he looked thrilled about it. "Did you see him on Asahi-san's second one? He was already there." He went and stood behind the end line and tried Yaku's little half step on the spot, again and again, until Daichi called him over.
   ```
+  Pattern: P03
   Status: open
 - V023-10 | Ch 23 'First Official Serve' | Nishinoya | Over the top | Low
   Line: "OI! / WHY NOW?!"
@@ -117,6 +118,7 @@ Made against claude/ecstatic-sagan-930qnw at b28d5c6. Card: ../cards/nishinoya.m
   "Me too!" said Tanaka, through a mouthful of meat. "I'm hitting them too!"
   ```
   Note: Sets up nothing the later book must pay off; if Arc 4 has other plans for Noya's setting, this can be cut back to Noya's first line and Asahi's answer.
+  Pattern: P03
   Status: open
 
 ## Keep

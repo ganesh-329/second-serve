@@ -158,6 +158,7 @@
   "And it still went through you!" Bokuto said it like the best news he'd had all summer. He let go of Sho's hand and grabbed both his forearms instead and turned them over and looked at the red patches. "Ha! Look! That's me! That's my ball!" He let go and pointed at Sho with his whole arm. "Get bigger arms! Then come to Nationals and dig that! And then I'll hit a better one!"
   ```
   Note: All dialogue kept word for word; only capitals change. The narration "He was shouting from thirty centimeters away" still holds for the first line.
+  Pattern: P02
   Status: open
 
 ## Keep

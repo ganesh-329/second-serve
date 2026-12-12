@@ -24,6 +24,7 @@ IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
   Old: Asahi slept sitting perfectly upright, like a monk.
   New: Asahi slept sitting perfectly upright, like a monk, with his hair let down out of its bun and pushed back under a sports band, because on Monday Kiyoko had looked at it and told him, in one short sentence, that if he kept tying it that tight he would go bald.
   Note: Goes with V012-01 (the bun). If that one is declined, change "out of its bun" to "out of its tie".
+  Pattern: P03
   Status: open
 - V050-05 | Ch 50 'The last game' | Kiyoko | Faded | Medium
   Line: "Kiyoko had the ice pack on his back before he'd finished sitting."

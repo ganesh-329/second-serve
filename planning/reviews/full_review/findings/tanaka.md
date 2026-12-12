@@ -148,6 +148,7 @@ Made against claude/ecstatic-sagan-930qnw at b28d5c6. Card: ../cards/tanaka.md. 
   "Figure it out. AGAIN."
   ```
   Note: The next exchange ("Don't think I'm thanking you for the foot thing.") stays and now reads as Tanaka covering for the favor he just paid back.
+  Pattern: P05
   Status: open
 - V023-06 | Ch 23 'First Official Serve' | Tanaka | Over the top | Low
   Line: "WHY ME?"
@@ -187,7 +188,7 @@ Made against claude/ecstatic-sagan-930qnw at b28d5c6. Card: ../cards/tanaka.md. 
   "How do I pay back a serve, senpai?"
   ```
   Note: The next line, "YOU'LL FIGURE IT OUT.", stays and still answers. The ch 23 Continuity block quotes the old lines; update it in the same batch. planning/revision/08_soul_convos_ch16-29.md already lists "the "retroactive" serve" under "Retire on sight", and 10_ledger.md calls the lines "already retired", but all three are still in arc2.md.
-  Pattern: P01
+  Pattern: P05
   Status: open
 - V023-08 | Ch 23 'First Official Serve' | Tanaka | Repeated | Medium
   Line: "THAT'S MY SERVE, THAT'S MY RETROACTIVE SERVE,"
@@ -196,7 +197,7 @@ Made against claude/ecstatic-sagan-930qnw at b28d5c6. Card: ../cards/tanaka.md. 
   WN: 040_Two_dots.md
   Old: He bounced it once. Somewhere on the bench, he could hear Tanaka yelling "THAT'S MY SERVE, THAT'S MY RETROACTIVE SERVE," and Ukai telling him to sit down.
   New: He bounced it once. Somewhere on the bench, he could hear Tanaka yelling "THAT'S MY SERVE! HE'S SERVING MY SERVES!" and Ukai telling him to sit down.
-  Pattern: P01
+  Pattern: P05
   Status: open
 - V023-11 | Ch 23 'First Official Serve' | Tanaka | Repeated | Low
   Line: "MY SPOT," said Tanaka, slapping Sho's hand on the way past. "Retroactively."
@@ -205,7 +206,7 @@ Made against claude/ecstatic-sagan-930qnw at b28d5c6. Card: ../cards/tanaka.md. 
   WN: 040_Two_dots.md
   Old: "MY SPOT," said Tanaka, slapping Sho's hand on the way past. "Retroactively."
   New: "MY SPOT," said Tanaka, slapping Sho's hand on the way past. "And my serves."
-  Pattern: P01
+  Pattern: P05
   Status: open
 - V024-01 | Ch 24 'Iron Wall' | Tanaka | Over the top | Low
   Line: "OH. / Oh, that's GOOD. Tell your mom. Tell her Tanaka said so."
@@ -241,6 +242,7 @@ Made against claude/ecstatic-sagan-930qnw at b28d5c6. Card: ../cards/tanaka.md. 
   WN: 052_Jump_serve.md
   Old: Tanaka was crying already, openly, with his arms around Daichi's neck.
   New: Tanaka had both arms around Daichi's neck and was yelling into his ear.
+  Pattern: P01
   Status: open
 - V031-02 | Ch 31 'Set 3' | Tanaka | Repeated | Low
   Line: "NEXT ONE! You've got the next one, Yamaguchi! NEXT TIME!"

@@ -8,6 +8,7 @@
   Old: So be the decoy. The strongest decoy there is. That's just as cool as any ace.
   New: So be the decoy. Be so scary that they jump with you every single ball, even when it isn't yours.
   Note: Ch 25 keeps "The strongest decoy is just as cool as any ace." and Hinata's "As the strongest decoy!" If the ch 15 line is meant as a setup for the ch 25 callback, drop this.
+  Pattern: P12
   Status: open
 - V042-01 | Ch 42 'Ikkei' | Kageyama | Flattened | Medium
   Line: "He said the setter doesn't decide. The hitter does. The setter just gets it there."

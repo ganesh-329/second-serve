@@ -29,6 +29,7 @@ IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
   WN: 076_Alarm_dismissed.md
   Old: Dad was standing under the third lamp post, on foot, in his jacket, because the house was ten minutes away and he'd never once driven anywhere he could walk.
   New: Dad was standing under the third lamp post in his jacket. He'd walked, the way he always did.
+  Pattern: P12
   Status: open
 
 ## Keep
