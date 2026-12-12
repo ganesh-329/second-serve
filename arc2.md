@@ -5420,7 +5420,7 @@ The rain ran off the drainpipe.
 
 "*Especially* then."
 
-Sho thought about a locker room in Osaka, and tape pulled tight around a knee, and walking out onto the court.
+Sho thought about a locker room in Sendai, and tape pulled tight around a knee, and walking out onto the court.
 
 "I'll put my hand up," he said. "When it starts."
 
