@@ -5275,7 +5275,7 @@ Sho opened his eyes.
 
 Sho looked up at the plane.
 
-There was an answer. A white shirt with a navy 5 on the back, at a tournament in Sendai the spring before the knee went, going up for a ball nobody else wanted.
+There was an answer. A white shirt with a navy 5 on the back, in a gym in Sendai, the spring before the knee went, going up for a ball nobody else wanted.
 
 "KARASUNO!" Ukai's voice came up the hill, enormous. "IF YOU WANT MEAT, GET DOWN HERE BEFORE NEKOMA EATS IT!"
 
