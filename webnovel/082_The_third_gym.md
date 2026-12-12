@@ -36,7 +36,7 @@ On the third, he crossed out the line, and Bokuto turned in the air, the way he 
 
 "I'm counting the GOOD thing!"
 
-By the twentieth ball Sho had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it.
+By the twentieth ball Sho had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's at Seijoh, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it.
 
 He tried Ikkei's way, crossing out, and it was too slow. He tried Yaku's way, feet first, and it was better, and still too slow. Bokuto decided in the air. That was the trouble with him. A spiker who decides in the air gives you nothing to cross out until he's chosen, and by then the ball is on the floor.
 

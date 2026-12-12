@@ -98,7 +98,7 @@ In the corner, Kenma's console made a small chiming sound and stopped, as if he'
 
 Nekomata looked at him a little longer. Then he smiled, all his wrinkles at once, and pressed the button, and the screen went blue.
 
-"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I said lookers get tired. Watching takes it out of you." He glanced at Sho's face, at his eyes, the way a doctor does. "You don't look tired."
+"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I told my boys that lookers get tired. Watching takes it out of you." He glanced at Sho's face, at his eyes, the way a doctor does. "You don't look tired."
 
 "I'm not, sir."
 
@@ -110,7 +110,7 @@ Sho stood up and bowed. At the door he heard Kenma's voice from the corner, flat
 
 Sho turned around.
 
-"It used to be a dot," said Kenma. "Now it's a circle." He pressed a button. "It's annoying."
+"It used to be a dot," said Kenma. "Now it's a circle. I know you'll stop somewhere in it. I don't know where." He pressed a button. "It's annoying."
 
 "Thank you," said Sho.
 
@@ -126,9 +126,9 @@ Sho played the wing for a whole set against Nekoma.
 
 It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and set Asahi the same high ball outside he'd set yesterday.
+In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried for the high ball outside to Asahi that he'd missed yesterday.
 
-This one went too tight. Asahi had to reach for it, and Fukurodani's block was waiting for it.
+It went too tight again. Asahi had to reach for it, and Fukurodani's block was waiting for it.
 
 Sho looked at his own hands. They were a passer's hands, flat and stiff. They'd pushed the ball roughly the right way, a little too low and too close to the net.
 

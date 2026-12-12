@@ -4,7 +4,7 @@ It came up off his side, flat, the way the rule said, and stopped about halfway 
 
 Ukai was on his feet before he'd decided to be.
 
-He'd made that rule in June, standing under the awning by the drainpipe at the dinner after Seijoh, in the rain, with a boy whose eyes had stopped working together. He'd made it because of 21-20 in the second set, when he'd seen the kid miss a free ball he'd have eaten in his sleep, and blink at it, and he'd left him on for the rest of the set, because they were winning and Ukai had wanted it. *It was mine,* he'd told the kid, *and I got it wrong.* He'd had a teammate once, under his grandfather, who'd played the last two sets of a match on a broken ankle, and nobody had said a word, because under the old man you didn't. Ukai had made a different rule, his own.
+He'd made that rule in June, under the awning at the dinner after Seijoh, because he'd left a boy on court with eyes that had stopped working together, and it had been his call, and he'd got it wrong. He'd had a teammate once, under his grandfather, who'd played the last two sets of a match on a broken ankle, and nobody had said a word, because under the old man you didn't. Ukai had made a different rule, his own.
 
 *Right hand, flat, to shoulder height. You come off. No argument, and I don't ask you anything in front of anybody.*
 
@@ -22,7 +22,7 @@ The kid looked at him. His hand was still halfway up. His face was doing that po
 
 "Burning?" said Ukai.
 
-The kid didn't answer straight away. Ukai watched him check. His eyes went a little inward, out of focus, the way Ukai's own did at the end of the night when he was counting the till and wanted to be sure. Ukai had never seen anybody check so honestly whether something hurt.
+The kid didn't answer straight away. Ukai watched him check. His eyes went a little inward, out of focus, the way Ukai's own did at the end of the night when he was counting the till and wanted to be sure.
 
 "...No," said Kiyose.
 
@@ -86,7 +86,7 @@ He smoked half the cigarette. Takeda-sensei waited.
 
 "An arm?"
 
-"I've been using him as a passer who can serve. Back row, receive, defense. He's good at all of it, so I kept using him for it." He tapped ash into the tin by the machine. "He's a wing spiker, sensei. He's an ace. You should've seen him in hitting lines this morning, when he wasn't being careful. I know what an ace's arm looks like. That's one."
+"I've been using him as a passer who can serve. Back row, receive, defense. He's good at all of it, so I kept using him for it." He tapped ash into the tin by the machine. "He's a wing spiker, sensei. I've had him in the wrong box all summer. You should've seen him in hitting lines this morning, when he wasn't being careful. I know what a real hitter's arm looks like. That's one."
 
 Takeda-sensei was quiet.
 
@@ -110,7 +110,7 @@ It was Nekomata, coming from the staff building in a cardigan with his hands beh
 
 "Ukai-kun. Takeda-sensei. Good evening." He beamed at them. "Your 13. The one who goes still and digs Bokuto-kun. I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape I'd like to show him."
 
-"His doctor gives him two hours of screens a day," said Ukai. "Don't use them all."
+"His doctor gives him two hours of screens a day now," said Ukai. "Don't use them all."
 
 "Half an hour," said Nekomata. "I promise." And he nodded to them both, and went on along the path toward the third gym, where the thud of the balls was still coming out into the dark.
 

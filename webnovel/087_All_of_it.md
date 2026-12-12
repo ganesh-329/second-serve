@@ -26,9 +26,13 @@ Akaashi nodded, once.
 
 The gym was very quiet. Outside, Tanaka was yelling about the bath.
 
+"I knew he did that," said Akaashi. "I thought it was only some of the time."
+
+"Every time I counted."
+
 Akaashi stood by the basket without moving, thinking back through old rallies.
 
-"I didn't know that one," he said at last.
+"Every time," he said at last.
 
 "Then I've paid."
 
@@ -154,7 +158,7 @@ He heard her breathing.
 
 "Yes."
 
-"You said all of it." Her voice had gone very small and very fierce. "You promised. After counts, if you tell me after. All of it. Or I win."
+"You said all of it." Her voice had gone very small and very fierce. "You promised. After counts, if you tell me after. All of it. Or I win, and you owe me five puddings."
 
 "I know," said Sho. "You win. Five puddings."
 

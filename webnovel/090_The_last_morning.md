@@ -94,7 +94,7 @@ All game he'd been taking a step toward the ace's side whenever the ace was in t
 
 Sho looked at Ukai, on the bench.
 
-Ukai was already looking at him. He lifted two fingers off his folded arm, very slightly, and lowered them again.
+Ukai was already looking at him. He lifted two fingers off his folded arm, pointed them at his own eyes and then, very slightly, at Shinzen's libero, and folded his arm again. *I saw it too.*
 
 Sho nodded back.
 

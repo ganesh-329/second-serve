@@ -2,7 +2,7 @@
 
 He tossed it and hit it at #9's left hip.
 
-It went over the net slowly, a ball a good passer would have eaten for breakfast, and #9 put his arms out and the ball came off his wrists with the soft wrong *thud* and shot sideways into the bench.
+It went over the net slowly, an easy ball for any decent passer, and #9 put his arms out and the ball came off his wrists with the soft wrong *thud* and shot sideways into the bench.
 
 Ace. 15-17.
 
@@ -138,7 +138,7 @@ Sho was coming back from the bathhouse with his towel around his neck when the s
 
 Sho stopped.
 
-"Come here! Come here! Akaashi, it's him! The digger!" Bokuto was waving both arms over his head as if he was flagging down a plane. "We need a digger! Kuroo's useless at it and your tall blond one won't stay! Come and dig! You stood in the wrong place three times on the first day, I saw! I'll give you my best one again! I'll give you fifty of them!"
+"Come here! Come here! Akaashi, it's him! The digger!" Bokuto was waving both arms over his head as if he was flagging down a plane. "We need a digger! Kuroo's useless at it and your tall blond one with the glasses won't stay! Come and dig! You stood in the wrong place three times on the first day, I saw! I'll give you my best one again! I'll give you fifty of them!"
 
 Akaashi appeared at his shoulder in the lit doorway and looked across the grass at Sho with the same plain look as in Tokyo.
 

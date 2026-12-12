@@ -54,7 +54,7 @@ This time he watched the arm.
 
 The approach was raw, a hair slow on the last two steps, so he had to reach a little for Kageyama's set. But the plant was clean, both feet down together, and the left knee bent straight over the toe, which most boys his age didn't manage. He went up. Both arms came up high together, and then the left stayed up, pointing, while the right went back, elbow high, shoulders turned, a bow drawn all the way. Then the hips came around, and the trunk, and the shoulder, and the arm last, in that order, and he met the ball at the very top of his reach in front of his right shoulder and snapped it.
 
-He hit it cross, into the floor, and it made a sound like a door slamming in an empty house.
+He hit it cross, into the floor, with a heavy bang that turned heads on the other court.
 
 Kiyose landed softly on both feet and jogged around to the back of the line.
 
@@ -140,13 +140,13 @@ At 11-13 Kageyama dug a ball flat out on the floor, and it went up off his arms,
 
 "MINE!" said Kiyose.
 
-He got under it. His hands came up square and steady, and he put the ball up high and outside to the right, to Asahi, where Ubugawa's block was smallest. It was high enough that Asahi had all the time in the world, and Asahi used it. 12-13.
+He got under it. His hands came up too late and too flat, and the ball came off them spinning, tight to the net, nowhere near where he'd meant it to go. Asahi had to reach for it, and instead of hitting he pushed it over the block with his fingertips. It dropped in. 12-13.
 
 Ukai sat down. Takeda-sensei was looking at him.
 
 "I didn't know he could set," said Takeda-sensei.
 
-"Neither did I," said Ukai.
+"He can't," said Ukai, and grinned.
 
 ---
 
@@ -176,7 +176,7 @@ Karasuno's point.
 
 Ukai sat still.
 
-He'd seen the kid tool a block before. Against Date Tech, after Aone had stuffed him twice. Off Oikawa's hand, at 24-23 at Seijoh. Both times Ukai had thought of it as clever. This time the kid had done it three rallies after a triple block put him on the floor, with a full swing and no fear in his face at all.
+He'd seen the kid tool a block before. Against Date Tech, after Aone, their big blocker, had stuffed him twice. Off Oikawa's hand, at 24-23 at Seijoh. Both times Ukai had thought of it as clever. This time the kid had done it three rallies after a triple block put him on the floor, with a full swing and no fear in his face at all.
 
 ---
 
