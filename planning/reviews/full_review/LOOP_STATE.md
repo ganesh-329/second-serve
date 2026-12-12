@@ -21,12 +21,14 @@ Made against: claude/ecstatic-sagan-930qnw b28d5c6, duet/webnovel d79734a (see R
 - Reader 5 (original characters): done, pushed 4ab416d
 - Auditor arcs 1-3: done (raw output, not yet merged)
 - Part B 7a, 7b, 7c1, 7c2, 7c3: done (raw output, not yet merged)
+- Wave 2 (added after a check of the first-pass counts: readers filed 70 Part A findings, while the audit found about 260 all-caps lines and many silent stretches): r8 caps pass for Tanaka, Noya, Hinata; r9 caps for Bokuto, Lev and the rest plus honorific slips; r10 book-wide repeats and narration patterns; r11 faded characters. Outputs in /home/user/work/out/wave2/ (copied to /mnt/project-files/full_review_work/out/wave2/). In progress.
 - Merge: not started
 
 Raw reader outputs that aren't in the repo yet (notes, audit tables, Part B findings, tools) are kept in /mnt/project-files/full_review_work/ so a new session can resume.
 
 ## Next step
-Merge: run the ID and WN script over findings/ and the raw Part B files, combine duplicates, then write by_chapter/, TRACKER.md, rules_audit.md, audit.md, patterns.md, webnovel_map.md, SUMMARY.md and README.md.
+Finish wave 2, then merge: run the ID and WN script over findings/ and the raw Part B files, combine duplicates, then write by_chapter/, TRACKER.md, rules_audit.md, audit.md, patterns.md, webnovel_map.md, SUMMARY.md and README.md.
 
 ## Lessons
 - Dec 12, 11:00 UTC: four readers stopped on a usage limit mid-run. Their files on disk survived; finishing agents picked up from each notes file's progress line. Keep progress lines in every notes file.
+- Dec 12: the first pass of readers was conservative on volume (one over-the-top Tanaka finding against about ninety caps lines). A second wave checks each counted problem line by line, so the main worry in the prompt is covered with drafted fixes.
