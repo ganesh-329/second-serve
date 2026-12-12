@@ -50,7 +50,7 @@ No chapter 1 to 52 finding depends on these three. The bible gets them (B05, B18
 
 ## Decisions log
 
-design.md ends with a dated log of every decision Ganesh made on Dec 12 after the review was reported (nineteen entries, 08:22 to 09:31 UTC), including the later-arc plans: Hinata's fever stays and costs Karasuno its quick, and Washijo invites Sho to the first-year camp.
+design.md ends with a dated log of every decision Ganesh made on Dec 12 after the review was reported (twenty entries, 08:22 to 09:34 UTC), including the later-arc plans: Hinata's fever stays and costs Karasuno its quick, and Washijo invites Sho to the first-year camp and becomes his power coach, with five proposed beats for his stubborn rivalry with Ikkei.
 
 ## Applying it
 

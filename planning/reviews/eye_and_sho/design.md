@@ -402,6 +402,55 @@ The apply step changes the chapters, their Continuity blocks, the Webnovel files
 
 ---
 
+### Washijo and Sho (post-Arc 3 plan, Dec 12)
+
+Decided by Ganesh at 09:34 UTC (he picked option one of three: power coach after the camp).
+
+- **At the camp.** At the Miyagi first-year camp, Washijo gives Sho extra training. He built Ushijima, Miyagi's number one, so he knows how to build power, and Sho's wasted potential makes him angry.
+- **After the camp.** Washijo gives Sho a strength and jump program, and Sho goes to Shiratorizawa for occasional sessions. The friction this causes with Karasuno, and with Ukai as a first-time coach, stays a live thread.
+- **The payoff.** In his second year Sho becomes a monster of an ace, the way Kageyama is a monster of a setter. Second and third year are Ganesh's own world-building, beyond what canon covers.
+- **Ikkei and Washijo.** If Ikkei is impressed with Sho, the two old men don't clash over ideas. They are both bullheaded about Sho, and that makes it interesting.
+
+**How it fits what is already planned.**
+
+- The Arc 4 plan already ends on this invite (bible, Arc 4 outline, "The arc's last hook"; `planning/arc4/10_structure.md`, decision 9). Washijo nods at 13 in the final (ch 72), Takeda reports it (ch 74), and the letter arrives at Sakanoshita with Hinata at the counter: "...And me?" "No." Today's decision builds on that hook and changes none of it.
+- The camp comes after the Miyagi final and before nationals, so the program starts in Sho's first-year winter and pays off in his second year. That fits Ganesh's earlier call that Sho doesn't have Bokuto's power at first-year nationals.
+- Arc 4's opponents report (`planning/arc4/04_opponents.md` 6.3) has Washijo look at Sho's arms before his eyes ("Thin arms. Real swing.") and despise reading as tricks. That fits too: Washijo builds the ace, and Ikkei taught the reading.
+- The ch 62 plan ("Ikkei", Sat Oct 12, `10_structure.md`) has Ikkei call Sho an ace and tell Keishin, "You've been using an ace as a passer." So Ikkei says it in October and Washijo says the same thing after the final. That is the seed for beat 1 below.
+- Ch 44 already shows Keishin's side. Watching Nekomata borrow Sho, he wants to "tell the old cat to leave his first year alone." The same feeling meets Washijo.
+- `LONG_TERM_DIRECTION.md` has Karasuno lose twice to Iwaizumi's side in Sho's second year. A monster ace still has to lose those two believably, so the power should help Karasuno without making the second year easy.
+
+**The Ikkei line.** Ch 42, `arc3.md` line 2200 (Webnovel 078 "The whole notebook"), at the gym door:
+
+> "That one sees the hit before the hitter does." Ikkei was sitting in his folding chair with the blanket over his knees, unwrapping the sweet the little girl had given him, with his eyes on the wrapper. "Bring him back after the camp. I want to see if he's done it."
+
+If fix D042-04 is applied, the dialogue becomes: "That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook." and "Bring him back after the camp. I want to see which half he's in." "The camp" there is the summer camp with Nekoma, not Washijo's. Ch 44 has Ukai repeat the first sentence, and the visit itself is planned for ch 62. Nothing in today's decision changes either version.
+
+**Guards (the main-character test: who loses what).**
+
+- Hinata's camp stays Hinata's. In canon he isn't invited, turns up anyway, works as a ball boy and learns there. Washijo's extra training for Sho takes none of Hinata's lessons or scenes, and Sho never teaches him. Tsukishima's invite stays his.
+- Keishin decides. The old men advise; the coach decides Sho's minutes and where the program fits in Karasuno's week. Their opinions never move Asahi or Tanaka out of their spots (Question 21).
+- Ikkei's health holds: he collapsed at 71 and still coughs, so he doesn't travel. He reaches Washijo by phone or through Keishin's van.
+- A quick search found no canon rivalry between Ikkei and Washijo, so it is invented, like Ikkei's ear tell with Nekomata (ch 42). It stays stubborn and friendly, never a feud: no lasting villain.
+
+**Rivalry beats: proposal for Ganesh's review, not decided.** Each is one small scene or moment, built on something already on the page.
+
+1. **"I said it in October."** Keishin tells his grandfather that Washijo wants Sho at the camp because Karasuno is wasting an ace on the bench. Ikkei: "I told you that in October." Keishin: "You did." Ikkei: "Tanji is two months late. He always was." Keishin has now heard the same thing from both old men, and he knows they are right. That leads into beat 4.
+2. **The program goes back and forth in Sho's bag.** Sho comes home from the camp with Washijo's typed program. On his next Saturday at the kids' class, Ikkei reads it the way he read the notebook, every page, then crosses out one line and writes his own in pencil beside it: "Ten minutes watching the children. Look at the middle." At the next Shiratorizawa session Washijo finds it, knows the handwriting at once, and writes under it: "Legs first." For a month Sho carries the sheet between the two of them and never rubs anything out. It pays off crossing out, Ikkei's tool, and neither line is wrong.
+3. **One grudging phone call.** Ikkei phones Shiratorizawa from the house phone, and Keishin, in the next room, hears his grandfather's half. Draft:
+   "He crosses things out before the hitter is even up," said Washijo.
+   "I know. I taught him that."
+   "Then you taught him half."
+   "And you'll teach him the other half and tell everyone it was all of it."
+   A long silence. "Send him on Saturdays."
+   "He comes to me on Saturdays."
+   "Sundays, then."
+   Both old men say "Hm." at the same moment, and the call is over.
+4. **Keishin decides.** A packet arrives at Sakanoshita addressed to "Karasuno's coach": Washijo's program, with notes. Keishin reads it at the counter, pins it on the club room wall beside his own practice plan, and moves two of Washijo's sessions to fit Karasuno's week. To Sho: "Shiratorizawa on the second Sunday. Not the first. The first one's ours." The coach owns the decision, which is his growth.
+5. **The tomatoes (comic).** Ikkei grows tomatoes. He gives Sho a bag to take to Shiratorizawa: "For his legs. Tell Tanji they're from me." Washijo looks at the bag for a long time, eats one standing in the gym door, and the next week sends the bag back empty with a note inside: "Too small." Ikkei reads it and laughs until he coughs.
+
+My pick: 1, 2 and 4 as the spine, because each rests on something already on the page (the ch 62 line, the notebook and crossing out, ch 44's Keishin) and beat 4 keeps the decision with the coach. Beats 3 and 5 are optional colour. In beat 5, "Too small" from a short man who hates small things is a joke at Washijo's own expense, which keeps him likeable; drop it if it reads as a jab at his height.
+
 ## Decisions log (Dec 12, IST = UTC + 5:30)
 
 Every decision Ganesh made after the review was first reported, in his meaning. Times are UTC, as the chat shows them.
@@ -425,3 +474,4 @@ Every decision Ganesh made after the review was first reported, in his meaning. 
 17. **09:26, the fever is a loss.** When Hinata is pulled with the fever, Sho doesn't get everything: without Hinata the quick is gone, so Karasuno's scoring power drops, and Sho can't replace it. Still, with the eye fully awake since Inarizaki, Sho is a tough opponent for the other teams. Planning only, beyond ch 52.
 18. **09:27 and 09:29, nationals results.** Without Hinata (the fever) Karasuno's scoring power drops, and they could lose that match. They get through it as a team: Tsukishima, Noya, Tanaka, Asahi and the rest struggle and win, with Sho one of them, never carrying them alone. Then they go on to the final and lose it. This is already written in `planning/future/LONG_TERM_DIRECTION.md` section 7 (Ganesh, Dec 10, on claude/ecstatic-sagan-930qnw and duet/webnovel): the fever stays in the Kamomedai quarterfinal as in canon; Karasuno win it narrowly without Hinata, with Sho on court; Hinata sits out the semifinal and gets short stints in the first set of the final; Ukai keeps him off because he remembers Sho breaking down at Seijoh; Karasuno lose the final narrowly to a better team, without the quick. Today's decisions fit it; the one place to watch is its wording "Karasuno win narrowly without him, with Sho on court", which should read as the team's win, not Sho's. The file doesn't mention Washijo; in canon Tsukishima is the first year invited to that camp and Hinata turns up uninvited, so Sho's invite has to sit beside theirs.
 19. **09:31, the guiding principle.** Sho is the main character, so being central is fine. He must never overpower the story so that other Karasuno characters are put down or sidelined. Keep Haikyuu's spirit: no lasting villain, everyone pushes everyone to be their best. Added at the top of this file. D4 and the findings that gave "Sho too central" as their reason now give who loses what instead (D018-01, D023-01, D026-02, D028-04, D037-01, D039-02, D049-02). No fix text changed.
+20. **09:34, Washijo's plan and Ikkei.** He picked option one: at the first-year camp Washijo gives Sho extra training (he built Ushijima and knows how to build power, and the wasted potential makes him angry); after the camp, a strength and jump program and occasional Shiratorizawa sessions; the friction with Karasuno and with Ukai as a first-time coach stays a live thread. In second year Sho becomes a monster of an ace, the way Kageyama is a monster of a setter; second and third year are his own world-building. Ikkei and Washijo don't clash over ideas but are both bullheaded about Sho; he asked for creativity there. Details, the Ikkei line (ch 42) and five proposed rivalry beats are under "Washijo and Sho (post-Arc 3 plan, Dec 12)". Planning only; no chapter fix changes.
