@@ -5661,9 +5661,13 @@ There was a knock on his door, a single knock with one knuckle, and Mio came in 
 
 "Here," she said, and put it on the desk.
 
-It was a notebook, the same pale blue kind as the first one. Brand new. Nothing torn out of it. On the front, in marker, in the same capitals as the page downstairs, she'd written *SHO 2*.
+It was one of her school notebooks, pale blue and brand new, with nothing torn out of it yet. On the front, in marker, in the same big capitals she'd used for *OBSERVATION HAKI* downstairs, she'd written *SHO 2*.
 
-"I had three," said Mio. "That's the good one."
+"Yours is full," said Mio. "I looked."
+
+"Why 2?"
+
+"Because mine's 1." Hers was the one about him, with the list in it: his knees, his arms, his mouth when he lied. "Now we've both got one. I had three new ones, and that's the good one."
 
 "Thank you."
 
