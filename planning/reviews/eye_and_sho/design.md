@@ -480,7 +480,7 @@ Recorded from his answers to the full review's questions (12:32 to 12:35 UTC). P
 - **Yachi and Kiyoko (Ganesh, Dec 12).** Yachi's first-tournament moment with Kiyoko comes at the start of Arc 4.
 - **Mom and Dad (Ganesh, Dec 12).** Mom and Dad each get a want of their own, outside Sho, later. Some chapters may change for it. For now the bible gives each a want from the page.
 - **Ikkei's second visit (Ganesh, Dec 12).** Planned for Arc 4; `planning/arc4/10_structure.md` already has it as ch 62 ("Ikkei").
-- **Tsukishima POV (Ganesh, Dec 12).** Why Tsukishima stops staying late gets one passing beat in Arc 3 (the chapter pass picks where); the full scene, with Akiteru, waits for the later Tsukishima POV chapter, with the moonrise night above.
+- **Tsukishima POV (Ganesh, Dec 12).** Why Tsukishima stops staying late gets one passing beat in Arc 3 (ch 44, on Sho's walk to the third gym, Dec 12 chapter pass); the full scene, with Akiteru, waits for the later Tsukishima POV chapter, with the moonrise night above.
 - **Kakugawa (Ganesh, Dec 12).** Kakugawa is the prelim match with no Sho on court. The Arc 4 ch 56 beats that put him in for Tanaka move to another match when the Arc 4 work starts.
 - **Kageyama's back-row ball (Ganesh, Dec 12).** Arc 4 ch 58 (and `06_soul.md`) rebase the high back-row ball on ch 51's decoy run: "The run from the back. At Fukurodani. At match point." "They believed it." "Next time I'm setting it."
 

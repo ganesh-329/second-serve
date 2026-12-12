@@ -32,3 +32,13 @@ Nothing left in the review. Send Ganesh the one short message (files, five worst
 ## Lessons
 - Dec 12, 11:00 UTC: four readers stopped on a usage limit mid-run. Their files on disk survived; finishing agents picked up from each notes file's progress line. Keep progress lines in every notes file.
 - Dec 12: the first pass of readers was conservative on volume (one over-the-top Tanaka finding against about ninety caps lines). A second wave checks each counted problem line by line, so the main worry in the prompt is covered with drafted fixes.
+
+## Chapter pass (Dec 12, after Ganesh's OK of the rules)
+Goal: apply every V finding and the chapter Continuity findings R077-R165, his calls winning (DECISIONS.md), mirror each prose change to webnovel/ on duet/webnovel, commit locally on both branches, push nothing until he OKs the change list.
+
+Status:
+- Done. Book: 7607ad0 (drafted fixes), c9aa298 (his calls, Continuity quote updates, bible moonrise line), then the tracker commit. Webnovel: c421ba2, b8f1134. All local; nothing pushed.
+- Tests: chapter.py check 1 52 round trip OK; webnovel.py check 0 differ; aipatterns same totals as before but for one doublet in a new line (fixed); CRLF kept; no webnovel file crossed the tool's 1,200 to 2,600 length notes.
+- Change list for Ganesh: /mnt/project-files/full_review/chapter_changes_for_review.md, diffs beside it.
+
+Next step: wait for his OK, then pull and push both branches (no force-push).

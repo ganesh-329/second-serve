@@ -835,7 +835,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter. Tanaka's answer to the back-wall hit is "Set me one." and the block quotes a line that is not on the page.
   Old: - Ace line: the 1 heavy hit off the back wall, and Tanaka's "Again. Me."
   New: - Ace line: the 1 heavy hit off the back wall, and Tanaka's answer to it, "Sugawara-san. Set me one."
-  Status: open
+  Status: applied (Dec 12)
 - R078 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 2), "the lowest of Sho's, *Sho 4*, at hip height (ch 52)"
   Conflicts with: ch 2: The lowest of his was at about the height of his hip. *Sho four.* / ch 52: with *Sho 4* beside it in faded pencil
@@ -843,7 +843,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Neither as it stands: the block quotes the pencil mark as *Sho 4*, ch 2 now reads *Sho four.*, ch 52 reads *Sho 4*. A pencil label on a door frame is a place "where a digit is natural", so ch 52 and the block look right and ch 2 should go back to the digit (Question for Ganesh if he prefers the word).
   Old: the lowest of Sho's, *Sho 4*, at hip height (ch 52)
   New: the lowest of Sho's, *Sho 4*, at hip height (ch 52; ch 2's prose reads *Sho four.* since the numbers pass, so the two disagree: put ch 2 back to the digit, a pencil label where a digit is natural)
-  Status: open
+  Status: changed (Ganesh call 42: ch 2 now reads *Sho 4.*) (Dec 12)
 - R079 | Continuity block wrong | Medium
   File: arc1.md, Continuity (ch 3), "- Ace line: Tanaka's wrist turn, and the 3rd ball landing cross."
   Conflicts with: ch 3: The sixth went across the court flat and fast, and hit the floor just inside the far sideline (and the same block, a few bullets up: "Sho's 6th lands cross inside the far sideline (Dec 12: the 2nd to 5th miss)")
@@ -851,7 +851,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter and the block's own Dec 12 lesson bullet: it is the sixth ball.
   Old: - Ace line: Tanaka's wrist turn, and the 3rd ball landing cross.
   New: - Ace line: Tanaka's wrist turn, and the 6th ball landing cross.
-  Status: open
+  Status: applied (Dec 12)
 - R080 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 5), "Sho's receive cost 4 points in set 1 (ch 4: 0-2, 0-3, the 10-10 ace; ch 5: 23-22)."
   Conflicts with: ch 4: The third came to the corner as well, and Sho was there in time, and his arms were flat, and it still went off them into the net. 0-4. / ch 4: Sho got it up this time, high and short, nowhere near Yamaguchi, and Tsukishima had to run under it and send it back as a free ball, and Tanaka hit the free ball off Yamaguchi's arm. 0-3.
@@ -859,7 +859,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter. 0-4 is a plain receive error the list leaves out, and at 0-3 Sho got the ball up and the rally went on. With 0-4 in and 0-3 out, the count is still Sho's "Four" (ch 6).
   Old: Sho's receive cost 4 points in set 1 (ch 4: 0-2, 0-3, the 10-10 ace; ch 5: 23-22).
   New: Sho's receive cost 4 points in set 1 (ch 4: 0-2, 0-4, the 10-10 ace; ch 5: 23-22; at 0-3 he got it up and Tanaka hit the free ball).
-  Status: open
+  Status: applied (Dec 12)
 - R081 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 6), ""21 to 25." "That's four. More than two.""
   Conflicts with: ch 6: "21 to 25. In the second set. We lost the first one too." / "Mm. Four points." His father thought about it. "You only need to win by two."
@@ -867,7 +867,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter. The block quotes Dad's line in an older wording.
   Old: "21 to 25." "That's four. More than two."
   New: "21 to 25. In the second set. We lost the first one too." "Mm. Four points." "You only need to win by two."
-  Status: open
+  Status: applied (Dec 12)
 - R082 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 6), "Sho asks it and gets nothing (a3: "begged it to come, and it never had")."
   Conflicts with: arc3.md (ch 37 to 52): the line "begged it to come, and it never had" does not appear in any chapter, 1 to 52; ch 6 itself: He stood there with his weight on the balls of his feet and his whole head turned toward Hinata, and asked.
@@ -875,7 +875,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapters. The cross-reference points at a line that is not in arc3 (or anywhere), so an editor protecting it would look for nothing.
   Old: Sho asks it and gets nothing (a3: "begged it to come, and it never had").
   New: Sho asks it and gets nothing (no later chapter quotes this moment).
-  Status: open
+  Status: applied (Dec 12)
 - R083 | Dead weight | Low
   File: arc1.md, Continuity (ch 6), "(日名田), crossed out, then kana (a3:5704)."
   Conflicts with: arc3.md line 5704 now reads "*183. Aug.*" (ch 52's door-frame mark); the 日名田 notebook line appears only in ch 6: wrote it in the wrong characters, 日名田, because he'd only ever heard it shouted
@@ -883,7 +883,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapters. A raw line number in another arc file goes stale with every edit, and this one now points at an unrelated line.
   Old: (日名田), crossed out, then kana (a3:5704).
   New: (日名田), crossed out, then kana.
-  Status: open
+  Status: applied (Dec 12)
 - R084 | Dead weight | Medium
   File: arc1.md, Continuity (ch 6), "- Next: Ch 8, Sakanoshita and the Seijoh practice match (Sho starts in Ennoshita's spot, on the wing). Before ch 8: freeze the chapter map and split old ch 7 per Option B."
   Conflicts with: ch 7: ## Chapter 7: The sixth spot (Ennoshita); ch 7's block: "Placement: between ch 6 "Jackets" and ch 8 "Blue castle"", and ch 8's block: "Old ch 7's 1st half" (the split is done)
@@ -891,7 +891,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapters. The next chapter is ch 7, and the split and map freeze this bullet asks for were done long ago.
   Old: - Next: Ch 8, Sakanoshita and the Seijoh practice match (Sho starts in Ennoshita's spot, on the wing). Before ch 8: freeze the chapter map and split old ch 7 per Option B.
   New: - Next: Ch 7 "The sixth spot" (Ennoshita POV, Sunday and Monday), then ch 8, Sakanoshita and the Seijoh practice match (Sho starts in Ennoshita's spot, on the wing). The Option B split and the chapter map are done.
-  Status: open
+  Status: applied (Dec 12)
 - R085 | Dead weight | Low
   File: arc1.md, Continuity (ch 7), "- Ch 2 (line 610): "The second years who lived far out came only after school.""
   Conflicts with: arc1.md line 610 now reads "Morning practice was stretching, then passing in pairs, then the bell."; the quoted line is at 612: The second years who lived far out came only after school
@@ -899,7 +899,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter text. Raw arc1 line numbers drift with every edit; the quote alone finds the line.
   Old: - Ch 2 (line 610): "The second years who lived far out came only after school."
   New: - Ch 2: "The second years who lived far out came only after school."
-  Status: open
+  Status: applied (Dec 12)
 - R086 | Dead weight | Low
   File: arc1.md, Continuity (ch 7), "also seen on Sho's first day "when he came down wrong after a spike and the ball landed on his head" (ch 2, line 792)."
   Conflicts with: arc1.md line 792 now reads "Tanaka fell over laughing."; the knee line is at 794: Sho's left hand was on his left knee before he'd straightened up.
@@ -907,7 +907,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter text, as above.
   Old: also seen on Sho's first day "when he came down wrong after a spike and the ball landed on his head" (ch 2, line 792).
   New: also seen on Sho's first day "when he came down wrong after a spike and the ball landed on his head" (ch 2: "Sho's left hand was on his left knee before he'd straightened up.").
-  Status: open
+  Status: applied (Dec 12)
 - R087 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 8), "Play like you did when you told me it was four." (ch 6)."
   Conflicts with: ch 8: "Play like you did when you told me your receive cost us four points."
@@ -915,7 +915,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter. The block quotes the older, shorter wording.
   Old: Play like you did when you told me it was four." (ch 6).
   New: Play like you did when you told me your receive cost us four points." (ch 6).
-  Status: open
+  Status: applied (Dec 12)
 - R088 | Continuity block wrong | Medium
   File: arc1.md, Continuity (ch 8), "(numbers come at Golden Week, ch 16/16; ch 10: his jacket has no number)"
   Conflicts with: ch 16: "Not yet. They hand out the jerseys the morning of the match." / ch 17: Kiyoko brought the jerseys after breakfast, folded and clean, smelling of laundry soap.
@@ -923,7 +923,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapters: the jerseys come in ch 17. "16/16" is a renumbering slip.
   Old: (numbers come at Golden Week, ch 16/16; ch 10: his jacket has no number)
   New: (numbers come at Golden Week: ch 16, "Not yet"; ch 17, Kiyoko hands out the jerseys; ch 10: his jacket has no number)
-  Status: open
+  Status: applied (Dec 12)
 - R089 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 9), "(*Stealing is learning.*)"
   Conflicts with: ch 9: *I'm copying a first year,* he thought, and almost laughed.
@@ -931,7 +931,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter. The thought was cut and replaced; the block still quotes the old one.
   Old: (*Stealing is learning.*)
   New: (*I'm copying a first year.*)
-  Status: open
+  Status: applied (Dec 12)
 - R090 | Continuity block wrong | Medium
   File: arc1.md, Continuity (ch 10), "(ch 16/16 tell the rest)"
   Conflicts with: ch 17: "It's fine," said Ennoshita. He was smoothing out a sheet. He said it very easily. "Really. I ran away once (ch 7's block: "reason and story told aloud only in ch 17")
@@ -939,7 +939,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapters: Ennoshita tells the rest in ch 17.
   Old: (ch 16/16 tell the rest)
   New: (ch 17 tells the rest)
-  Status: open
+  Status: applied (Dec 12)
 - R091 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 12), "Ukai sweeps the coins, gives him both: "Next." Sho: "I'll bring it tomorrow."**"
   Conflicts with: ch 12: "Sir, that's 40..." / "Next," said the man, and looked past him at Tanaka.
@@ -947,7 +947,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter. Sho never says "I'll bring it tomorrow."; he starts to say he is 40 short and Ukai cuts him off.
   Old: Ukai sweeps the coins, gives him both: "Next." Sho: "I'll bring it tomorrow."**
   New: Ukai sweeps the coins, gives him both. Sho: "Sir, that's 40..." Ukai: "Next."**
-  Status: open
+  Status: applied (Dec 12)
 - R092 | Dead weight | Low
   File: arc1.md, Continuity (ch 12), "- **For ch 13 (must change):**"
   Conflicts with: ch 13: "You owe me 40 yen," he said, going past. / Part of me was relieved.; no "Shop-niisan" or "stalker" in ch 13
@@ -955,7 +955,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter. Every item on the list is now on the page, so the bullet reads as open work that is already done.
   Old: - **For ch 13 (must change):**
   New: - **For ch 13 (must change; all done in ch 13 as now written):**
-  Status: open
+  Status: applied (Dec 12)
 - R093 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 13), "Suga to Sho: "You noticed, didn't you. Wednesday. The third high one. When I held it.""
   Conflicts with: ch 13: "You noticed, didn't you," Sugawara said quietly. "On Wednesday. The third high set I gave you. My hands held on to it." (ch 14's block also says ch 14 "pays off ch 13's "My hands held on to it."")
@@ -963,7 +963,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter.
   Old: Suga to Sho: "You noticed, didn't you. Wednesday. The third high one. When I held it."
   New: Suga to Sho: "You noticed, didn't you. On Wednesday. The third high set I gave you. My hands held on to it."
-  Status: open
+  Status: applied (Dec 12)
 - R094 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 13), ""Hinata. Hopeless. Fast, though. Put down fast.""
   Conflicts with: ch 13: "The small one. Hinata. Hopeless. But he's fast. Write that down."
@@ -971,7 +971,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter.
   Old: "Hinata. Hopeless. Fast, though. Put down fast."
   New: "The small one. Hinata. Hopeless. But he's fast. Write that down."
-  Status: open
+  Status: applied (Dec 12)
 - R095 | Dead weight | Low
   File: arc1.md, Continuity (ch 14), "- **For ch 15 (Suga POV, must change):**"
   Conflicts with: ch 15: "KEEP SETTING HIM! UNTIL IT GOES THROUGH!"; ch 15's block, Dec 4: "Breakthrough score 7-8", "the old stairwell line is gone", "the third "staring at his own hand" dropped"
@@ -979,7 +979,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter and ch 15's own block: the list is done, but nothing here says so.
   Old: - **For ch 15 (Suga POV, must change):**
   New: - **For ch 15 (Suga POV, must change; all done in the Dec 4 pass, see ch 15's block):**
-  Status: open
+  Status: applied (Dec 12)
 - R096 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 15), "- Next: Ch 16, Golden Week training camp, Hinata gets #10, stories of Ikkei's old training; first status card rank-up."
   Conflicts with: ch 17: "Hinata. 10." / ch 17: "Then, last year, the old Coach Ukai came back. Our coach's grandfather.; ch 16 is "Rice cooker" (the camp's first days, the payphone)
@@ -988,7 +988,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: - Next: Ch 16, Golden Week training camp, Hinata gets #10, stories of Ikkei's old training; first status card rank-up.
   New: - Next: Ch 16, Golden Week training camp (the rice cooker, the payphone); ch 17 has the jerseys (Hinata gets #10) and Ennoshita's story of old Coach Ukai's return; first status card rank-up.
   Note: Keeps "first status card rank-up" so the stale-flag bullet just above it still points at something.
-  Status: open
+  Status: applied (Dec 12)
 - R097 | Dead weight | Medium
   File: arc1.md, Continuity (ch 16), "**Continuity (ch 16, 1st half)** /  / - Split Nov 14 (Option B) from old ch 13; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in the 2nd half's old block below."
   Conflicts with: ch 16 is a whole chapter ("## Chapter 16: Rice cooker") and the next block is ch 17's, which still carries ch 16's facts: "Mio moved the fridge calendar magnet", "Daichi confiscated Sho's alarm", "Lights-out: "The rice cooker. We have unfinished business."", "Asahi made a 2nd pot of rice", "Ukai pulled Sho 1 rep early ("Water.")"; ch 17's prose has none of these (the magnet and payphone are "Oh, and," she said. "Mio moved the magnet." in ch 16)
@@ -1007,7 +1007,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   - Split Nov 14 (Option B) from old ch 13; since the Dec 11 renumbering this is all of ch 16 and the old 2nd half is ch 17. Ch 17's block still carries this chapter's camp facts (the alarm, the rice cooker, lights out, Asahi's onigiri, "Water.", the payphone and the magnet); move them here when ch 16 gets its full block.
   ```
   Note: Old and New span three lines (heading, blank line, first bullet).
-  Status: open
+  Status: applied (Dec 12)
 - R098 | Continuity block wrong | Medium
   File: arc1.md, Continuity (ch 17), "Ukai: the Little Giant's team never beat Nekoma; "So beat them")"
   Conflicts with: ch 49 as fixed today: Karasuno hadn't beaten Nekoma in years. Ukai had told them in May; ch 49's block (a1e6b78, Dec 12): "(Dec 12, reader B: was "the Little Giant's team never beat Nekoma", not canon)"; ch 17 still has: "They never beat Nekoma. Not once."
@@ -1015,7 +1015,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The Dec 12 ch 49 fix is newer and calls the claim not canon, but ch 17's prose and this block's "Canon covered" list still give it as canon. Question for Ganesh whether ch 17's line changes to match ch 49; until then the block should not call it canon.
   Old: Ukai: the Little Giant's team never beat Nekoma; "So beat them")
   New: Ukai: Karasuno haven't beaten Nekoma in years (Dec 12: ch 49 calls "the Little Giant's team never beat Nekoma" not canon, but ch 17's prose still says it; Question for Ganesh); "So beat them")
-  Status: open
+  Status: changed (Ganesh call 41: ch 17 fixed) (Dec 12)
 - R099 | Continuity block wrong | Medium
   File: arc1.md, Continuity (ch 17), "- Open contradiction, not changed here: ch 44 (arc3) says the Little Giant's team never beat Nekoma was Daichi's line, "in the club room, the morning of the 1st practice match", with Ukai answering "So beat them". This chapter gives both lines to Ukai, at the door of the camp building after breakfast. Also, canon has Kinoshita #7 and Narita #8 (bible roster); the prose hands out "Narita, 7. Kinosh..."
   Conflicts with: ch 44 has no Little Giant line at all; ch 49 now has Ukai had told them in May, the morning of the first Nekoma match, and then he'd said, *So beat them,*; ch 17 hands out Kinoshita, 7. Narita, 8.
@@ -1023,7 +1023,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapters: both halves of this "open contradiction" are fixed, so the bullet invites a fix that is no longer needed.
   Old: - Open contradiction, not changed here: ch 44 (arc3) says the Little Giant's team never beat Nekoma was Daichi's line, "in the club room, the morning of the 1st practice match", with Ukai answering "So beat them". This chapter gives both lines to Ukai, at the door of the camp building after breakfast. Also, canon has Kinoshita #7 and Narita #8 (bible roster); the prose hands out "Narita, 7. Kinoshita, 8." Both left as written for Ganesh's call.
   New: - Resolved: ch 49 (arc3) now matches this chapter (Ukai told them in May, then said *So beat them*; editorial pass Dec 5), and the jerseys follow canon (next bullet). The open question left is whether the Little Giant line is canon (see the canon list above).
-  Status: open
+  Status: changed (Ganesh call 41: resolved) (Dec 12)
 - R100 | Dead weight | High
   File: arc1.md, Continuity (ch 17), "He kept the truth (the ghost arm) to himself."
   Conflicts with: ch 16 (where this scene now is): "I watch a lot of volleyball," he said.; ch 16's block: "he keeps to himself that he knew Hinata's arm a blink early"; story bible.md, "Emperor's Eye (Elite Observational Genius): Arc 3 rules": "THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost"
@@ -1031,7 +1031,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The grounded rule and ch 16's block. A Continuity block that calls the read "the ghost arm" describes the retired picture as fact and can steer a fix back to it.
   Old: He kept the truth (the ghost arm) to himself.
   New: He kept the truth (he knew Hinata's arm a blink early) to himself.
-  Status: open
+  Status: applied (Dec 12)
 - R101 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 17), "a scanner over a barcode (ch 18 calls it back)"
   Conflicts with: ch 17: as if Sho had been mildly interesting for exactly one second and he'd already finished with him / ch 18: It was the same look as before the match. Flat, quiet, a scanner over a barcode.
@@ -1039,7 +1039,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter: ch 17 has no barcode image, so ch 18 now calls back a picture ch 17 never shows. The block should say so instead of quoting it as ch 17's.
   Old: a scanner over a barcode (ch 18 calls it back)
   New: and he "had already finished with him" (ch 18 still says "the same look as before the match... a scanner over a barcode", an image ch 17 no longer has)
-  Status: open
+  Status: applied (Dec 12)
 - R102 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 17), "("That's 2." is a count)"
   Conflicts with: ch 17: Kenma, setter. Watches like I do. That's three, after Oikawa and Ennoshita. (same block, Dec 12 bullet; design.md D12, D017-04)
@@ -1047,7 +1047,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The Dec 12 wording. The Dec 4 note still protects the old "That's 2.".
   Old: ("That's 2." is a count)
   New: ("That's three, after Oikawa and Ennoshita." since Dec 12)
-  Status: open
+  Status: applied (Dec 12)
 - R103 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 18), ""Two pictures. Both of them his.""
   Conflicts with: ch 18: Two answers. Both of them his. Both of them true a moment ago.
@@ -1055,7 +1055,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapter.
   Old: "Two pictures. Both of them his."
   New: "Two answers. Both of them his."
-  Status: open
+  Status: applied (Dec 12)
 - R104 | Continuity block wrong | Low
   File: arc1.md, Continuity (ch 18), "ch 45 (arc3, Ukai POV) says that in May "the kid had muttered on the bench about Nekoma's back row shifting a step every time their setter touched the ball, and Ukai had looked"; in this chapter Sho only writes it down. Ch 36 (arc2) says the "holds the ball for 1 beat" notebook line was "boxed twice"; here Sho boxes one line (the rule) and, on a fresh page, "Kenma."."
   Conflicts with: ch 45: when the kid had pointed from the bench at Nekoma's back row shifting a step every time their setter touched the ball; ch 36 has no "boxed twice": > Kenma saw the checks and set into them. He holds the ball for 1 beat to make me look.
@@ -1063,7 +1063,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The chapters: the ch 36 half is resolved, and the ch 45 quote is out of date (still open: ch 18 shows Sho only writing it down).
   Old: ch 45 (arc3, Ukai POV) says that in May "the kid had muttered on the bench about Nekoma's back row shifting a step every time their setter touched the ball, and Ukai had looked"; in this chapter Sho only writes it down. Ch 36 (arc2) says the "holds the ball for 1 beat" notebook line was "boxed twice"; here Sho boxes one line (the rule) and, on a fresh page, "Kenma.".
   New: ch 45 (arc3, Ukai POV) says that in May "the kid had pointed from the bench at Nekoma's back row shifting a step every time their setter touched the ball"; in this chapter Sho only writes it down (still open). Ch 36 no longer says the line was "boxed twice", so that half is resolved.
-  Status: open
+  Status: applied (Dec 12)
 - R105 | Continuity block wrong | High
   File: arc1.md, Continuity (ch 19), ""Observation Haki" as written (a thought, never said aloud)"
   Conflicts with: ch 19 notebook now: > It fired once in set 2, uninvited. Showed me a cross that was right.; planning/reviews/eye_and_sho/design.md, E6 (Decided Dec 12): "Everywhere else he calls it "the eye" or "it": the ch 19 notebook (E019-04, changed even though the Continuity block protects notebook wording, with the block's quote updated)"
@@ -1071,7 +1071,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: The Dec 12 decision. The block still protects "Observation Haki" in the ch 19 notebook, which would steer an editor to put the name back.
   Old: "Observation Haki" as written (a thought, never said aloud)
   New: the eye called "it" (E019-04, Dec 12: "Observation Haki" is out of the notebook and stays only as ch 5's thought)
-  Status: open
+  Status: applied (Dec 12)
 
 ## arc2.md, Continuity blocks
 
@@ -1082,7 +1082,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page. The bullet says the line is "on the page here" and it isn't, so an editor protecting it would protect nothing, and ch 22's callback now points at Sho's "That was not the voice..." line.
   Old: Asahi's "nine of stomachache" and Ennoshita's count of the hand wipes (ch 22); "That's three." (the meat-bun count from ch 15's "You owe me 2 meat buns now.")
   New: Asahi's "Y-yeah. Smash." and Sho's *That was not the voice of a man about to smash anything* (ch 22's "Asahi's stomachache about Date Tech" calls back to this beat; the old "nine of stomachache" line is gone) and Ennoshita's count of the hand wipes (ch 22); "That's three." (the meat-bun count from ch 15's "You owe me two meat buns now.")
-  Status: open
+  Status: applied (Dec 12)
 - R107 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 20, 1st half), "The prose now writes its counts as words (Dec 4 numbers rule): "Twenty laps.", "Two syllables of hope... nine of stomachache", "thirty times", ..."
   Conflicts with: ch 20 has no "Two syllables of hope" and no "nine of stomachache"; the Date Tech beat is "Y-yeah," said Asahi. "Smash."
@@ -1090,7 +1090,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: "Two syllables of hope... nine of stomachache", 
   New: (the Asahi stomachache count is gone from the page), 
-  Status: open
+  Status: applied (Dec 12)
 - R108 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 20, 1st half), "Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): Tanaka's "kata" is now "like it was a secret technique"."
   Conflicts with: ch 20: "The foot thing," said Tanaka, like it was a kata. Then he frowned. Also NEW_CHAT_PROMPT.md, "Japanese words: glossary, not prose (hard, Ganesh, Dec 11)", and planning/publishing/GLOSSARY.md: "**Kata.** A set routine of moves practiced in martial arts."
@@ -1099,7 +1099,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): Tanaka's "kata" is now "like it was a secret technique".
   New: Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): Tanaka's "kata" became "like it was a secret technique" on Dec 4, and went back to "like it was a kata" under the Dec 11 glossary rule (Kata is in planning/publishing/GLOSSARY.md).
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R109 | Dead weight | Low
   File: arc2.md, Continuity (ch 20, 1st half), "Split Nov 14 (Option B) from old ch 16; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in the 2nd half's old block below."
   Conflicts with: planning/revision/CHAPTER_MAP.md (renumbered Dec 11): "the Yamaguchi piece ch 21". Since Dec 11 the block right below this one is ch 21's (Yamaguchi); the 2nd half's old block is ch 22's, which this block's own later bullets name.
@@ -1107,7 +1107,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: ch 22's block holds the facts.
   Old: Split Nov 14 (Option B) from old ch 16; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in the 2nd half's old block below.
   New: Split Nov 14 (Option B) from old ch 16; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in ch 22's block (the 2nd half's old block; ch 21's Yamaguchi chapter has sat between them since Dec 11).
-  Status: open
+  Status: applied (Dec 12)
 - R110 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 22, rewritten dialogue-first), Editorial pass bullet, "its quotes now follow ch 20's revised prose ("Twenty laps.", "twenty minutes", "about nine of stomachache", ..."
   Conflicts with: ch 20 has no "about nine of stomachache"; its Asahi beat is "Y-yeah," said Asahi. "Smash." and *That was not the voice of a man about to smash anything,* Sho noted.
@@ -1115,7 +1115,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: "about nine of stomachache", 
   New: "That was not the voice of a man about to smash anything" (the stomachache count is gone from ch 20), 
-  Status: open
+  Status: applied (Dec 12)
 - R111 | Dead weight | Medium
   File: arc2.md, Continuity (ch 23), "Toss stolen from Yamaguchi's height. Serve stays D. No status card."
   Conflicts with: CLAUDE.md: "No status cards, no stat letters, no named power stages in the prose or after chapters." and story bible "Status cards (RETIRED Nov 22)".
@@ -1123,7 +1123,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the Nov 22 rule. "Serve stays D" keeps the retired letter grade alive in a block later editors read.
   Old: Toss stolen from Yamaguchi's height. Serve stays D. No status card.
   New: Toss stolen from Yamaguchi's height. His float goes where he sends it and hardly moves; Yamaguchi's moves (Dec 12, D023-02 to D023-04). No status card.
-  Status: open
+  Status: applied (Dec 12)
 - R112 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 23), Rotation bullet, "So Hinata kills the overpass at the net, Asahi's kill for 24-13 is a back-row attack ("Asahi came in from the back row, and Kageyama set him."), Tsukishima blocks the quick at 24-14, and Daichi hits from the right for 25-14."
   Conflicts with: ch 23: "Kageyama set Asahi, coming from the back row." and "their quick hitter came in and hammered it off Tsukishima's left hand. / 24-14." The 24-14 point is Tokonami's; Tsukishima's block didn't stop it. The block's own Plain English bullet already gives the new Asahi wording.
@@ -1131,7 +1131,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: So Hinata kills the overpass at the net, Asahi's kill for 24-13 is a back-row attack ("Asahi came in from the back row, and Kageyama set him."), Tsukishima blocks the quick at 24-14, and Daichi hits from the right for 25-14.
   New: So Hinata kills the overpass at the net, Asahi's kill for 24-13 is a back-row attack ("Kageyama set Asahi, coming from the back row."), Tokonami's quick goes off Tsukishima's block for 24-14, and Daichi hits from the right for 25-14.
-  Status: open
+  Status: applied (Dec 12)
 - R113 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 23), Rotation bullet, "Ch 24 to 31 use their own orders (ch 25 "Same lineup, different start"; ..."
   Conflicts with: ch 25: "Same guys, new order." He moved the magnets around. Ch 25's own block: (was "Same lineup, different start ... He moved 2 magnets ... So we shift 1 spot.").
@@ -1139,7 +1139,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: ch 25's page.
   Old: Ch 24 to 31 use their own orders (ch 25 "Same lineup, different start";
   New: Ch 24 to 31 use their own orders (ch 25 "Same guys, new order.";
-  Status: open
+  Status: applied (Dec 12)
 - R114 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 23), "Plain English (Ganesh, Dec 4): "Sendai got its sunrise early in June, and the rainy season hadn't started yet.";"
   Conflicts with: ch 23: "Sendai got its sunrise early in June and its rain late, and the rainy season, the month of June rain that the weather service announces every year, hadn't been declared yet."
@@ -1147,7 +1147,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: Plain English (Ganesh, Dec 4): "Sendai got its sunrise early in June, and the rainy season hadn't started yet.";
   New: Plain English (Ganesh, Dec 4, since reworded): "Sendai got its sunrise early in June and its rain late, and the rainy season, the month of June rain that the weather service announces every year, hadn't been declared yet.";
-  Status: open
+  Status: applied (Dec 12)
 - R115 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 24), "First use in the book, explained in the scene: "OSU!" ("they shouted back, the club's all-purpose yes"); the net touch ("Touching the net was a fault")."
   Conflicts with: ch 24: "OSU!" they shouted back. (no gloss). NEW_CHAT_PROMPT.md, "Japanese words: glossary, not prose (hard, Ganesh, Dec 11)"; GLOSSARY.md: "**Osu.** A short, loud "yes" or "hello" that club members shout to coaches and seniors."
@@ -1156,7 +1156,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: First use in the book, explained in the scene: "OSU!" ("they shouted back, the club's all-purpose yes"); the net touch ("Touching the net was a fault").
   New: First use in the book: "OSU!" (no gloss in the prose since the Dec 11 glossary rule; Osu is in planning/publishing/GLOSSARY.md); the net touch, explained in the scene ("Touching the net was a fault").
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R116 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 24), "(The only firing on a blocker; kept on purpose, see the ledger, the 08 plan and ch 27's "Date Tech, once".)"
   Conflicts with: ch 27 has no such line. The count is in ch 32: "Nekoma, at the end of the camp, twice, and a sting he'd blinked away. Date Tech, once. Today." Ch 29 also counts it: "and once more against Date Tech, always on its own, never when he asked."
@@ -1164,7 +1164,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: ch 32 and ch 29.
   Old: kept on purpose, see the ledger, the 08 plan and ch 27's "Date Tech, once".)
   New: kept on purpose, see the ledger, the 08 plan, ch 29's "once more against Date Tech" and ch 32's "Date Tech, once.")
-  Status: open
+  Status: applied (Dec 12)
 - R117 | Continuity block wrong | Medium
   File: arc2.md, Continuity (ch 25), Plain English and style bullet, "The Satoshi aside after 25-22 ("At the club I'd have clipped that rally for the Monday meeting...") cut; the manga-editor line after the hallway stays (the one Satoshi joke in the chapter)."
   Conflicts with: ch 25 has no manga-editor line, and since Dec 12 it has a Satoshi aside after the hallway: "*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice." (eye_and_sho D025-02, approved Dec 12).
@@ -1172,7 +1172,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the Dec 12 page. As written, the block tells an editor the club-meeting aside was cut and must stay cut, so the approved D025-02 line could be taken out as a regression.
   Old: The Satoshi aside after 25-22 ("At the club I'd have clipped that rally for the Monday meeting...") cut; the manga-editor line after the hallway stays (the one Satoshi joke in the chapter).
   New: The Satoshi aside after 25-22 ("At the club I'd have clipped that rally for the Monday meeting...") was cut Dec 4; on Dec 12 (D025-02) a new one came back after the hallway, on Noya's foot save: "Satoshi would have cut that rally out for the Tuesday meeting and played it twice." It is the one Satoshi aside in the chapter (Tuesday, as in ch 28's meetings). No manga-editor line is on the page.
-  Status: open
+  Status: applied (Dec 12)
 - R118 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 25), "Oikawa's "I'll show you my serve. From very close." (ch 9) is in Sho's head."
   Conflicts with: ch 10 'Grand King': "Then watch closely at the prelims, Kiyose-kun," he said. "I'll show you my serve. From very, very close." Ch 9 is 'Bottle cap' (the old Nov 14 number for this scene).
@@ -1180,7 +1180,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: ch 10.
   Old: Oikawa's "I'll show you my serve. From very close." (ch 9) is in Sho's head.
   New: Oikawa's "I'll show you my serve. From very close." is in Sho's head (ch 10, where Oikawa said "From very, very close.").
-  Status: open
+  Status: applied (Dec 12)
 - R119 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 26), "Ukai to Sho on scouting a setter: "Not at him. At them. When all of them look good, that's him.""
   Conflicts with: ch 26: Ukai looked at him sideways. "At the hitters. When all of them look good, that's him."
@@ -1188,7 +1188,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: Ukai to Sho on scouting a setter: "Not at him. At them. When all of them look good, that's him."
   New: Ukai to Sho on scouting a setter: "At the hitters. When all of them look good, that's him."
-  Status: open
+  Status: applied (Dec 12)
 - R120 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 27), "Kageyama's sets sped up to beat the read (Sho: *He's trying to beat the word*)."
   Conflicts with: ch 27: *He's trying to beat the call,* thought Sho. *If the set's fast enough, it won't matter what they heard.*
@@ -1196,7 +1196,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: (Sho: *He's trying to beat the word*)
   New: (Sho: *He's trying to beat the call*)
-  Status: open
+  Status: applied (Dec 12)
 - R121 | Dead weight | Medium
   File: arc2.md, Continuity (ch 28, 1st half), "Split Nov 14 (Option B) from old ch 22; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in the 2nd half's old block below."
   Conflicts with: ch 29's block says the set 2 score path is "in ch 28's block"; ch 28 was changed on Dec 12 (eye_and_sho D028-01 to D028-06), so the chapter has been worked on but its block is still the stub.
@@ -1204,7 +1204,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter; until the full block is written, the stub only needs to say where its facts are.
   Old: Split Nov 14 (Option B) from old ch 22; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in the 2nd half's old block below.
   New: Split Nov 14 (Option B) from old ch 22; this half still needs its full Continuity block. Its facts sit in ch 29's block: the "Set break" bullet (Sho's notebook read, Ukai's "Not now... Keep it.", Suga's hand signals, "...Good eye."), the 8-4 timeout bullet (Oikawa's two-finger wave, Takeda and "something for later"), the score path to 17-20, and Ukai's reasons for sending Sho in for Asahi. The rotation from the start of set 2 to 17-20 is not recorded anywhere (see ch 29's block).
-  Status: open
+  Status: applied (Dec 12)
 - R122 | Continuity block wrong | Medium
   File: arc2.md, Continuity (ch 29), Rotation at 17-20 bullet, "the full start and score path to 17-20 are in ch 28's block (`planning/editorial/revised/ch26_cont.md` until it is in the arc file)."
   Conflicts with: Continuity (ch 28, 1st half): "this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in the 2nd half's old block below." (it points back at ch 29's block). planning/editorial/revised/ holds only ch01 to ch14; ch26_cont.md does not exist. Ch 28's page has the path: 8-4 (Seijoh timeout), 8-5, 8-6, 10-8, 10-9, 12-11, 12-12, 15-15, 17-16, 17-17, 17-18, 17-19, 17-20.
@@ -1212,7 +1212,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: neither; the set 2 opening path is recorded nowhere. An editor checking a set 2 score or rotation is sent in a circle.
   Old: the full start and score path to 17-20 are in ch 28's block (`planning/editorial/revised/ch26_cont.md` until it is in the arc file).
   New: the start of set 2 and its full rotation path to 17-20 are not recorded anywhere yet: ch 28's block is still the Nov 14 stub, and the file it once pointed to (planning/editorial/revised/ch26_cont.md) does not exist. The scores on ch 28's page are 8-4 (Seijoh timeout), 8-5, 8-6, 10-8, 10-9, 12-11, 12-12, 15-15, 17-16, 17-17, 17-18, 17-19, 17-20; rebuild the rotation from them before any fix touches a set 2 score.
-  Status: open
+  Status: applied (Dec 12)
 - R123 | Continuity block wrong | Medium
   File: arc2.md, Continuity (ch 29), The eye bullet, "every firing in this chapter is the gym noise dropping away, everything about one player at once, and Sho knowing a blink early where the ball or set is going (the Dec 4 sweep's wording, kept)."
   Conflicts with: design.md E1 (Dec 12): "It never shows a landing spot. Where the ball goes comes from the map or from his tape memory." Ch 29 after the Dec 12 apply: "and laid it over the page he'd written at the rail. Time seemed to slow, and Sho knew what the serve would do." and "Sho put his hands over the line early and held them still" (E029-01, E029-04); E029-03 and E029-06 added the body to the Iwaizumi reads.
@@ -1220,7 +1220,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the Dec 12 rule. The block still tells editors the eye gives the place and that the Dec 4 wording was kept, which would steer a fix back to landing-spot reads.
   Old: and Sho knowing a blink early where the ball or set is going (the Dec 4 sweep's wording, kept).
   New: and a blink early what that player's body is about to do; Sho gets the place by laying that read over his rail notes and his tape memory (Dec 12, design E1; E029-01, E029-03, E029-04 and E029-06 changed the Dec 4 wording so every read names the body and none names a landing spot by itself).
-  Status: open
+  Status: applied (Dec 12)
 - R124 | Dead weight | Low
   File: arc2.md, Continuity (ch 29), "- Forced fusion (bible: power ladder note)."
   Conflicts with: story bible, "The eye: how it grows": "Growth in plain terms (Nov 22 and Dec 10: the old ladder's levels, from "Full awakening (Lv1)" at Inarizaki up to "Lv4 National team", are retired):". The forced-fusion note now sits under "Meta Vision: how the map grows" as "**Forced fusion, once (ch 29, set 2 vs Seijoh).**"
@@ -1228,7 +1228,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the bible's current heading.
   Old: - Forced fusion (bible: power ladder note).
   New: - Forced fusion (bible: "Forced fusion, once", under "Meta Vision: how the map grows"; the old power ladder is retired).
-  Status: open
+  Status: applied (Dec 12)
 - R125 | Dead weight | Low
   File: arc2.md, Continuity (ch 29), "- No status card. The fusion was a one-time spike; no rank changed."
   Conflicts with: CLAUDE.md: "No status cards, no stat letters, no named power stages in the prose or after chapters." There are no ranks to change.
@@ -1236,7 +1236,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the Nov 22 rule.
   Old: - No status card. The fusion was a one-time spike; no rank changed.
   New: - No status card. The fusion was a one-time spike; afterward the eye goes back to firing on its own, and the depth comes back only by the Wednesday clinic (ch 35).
-  Status: open
+  Status: applied (Dec 12)
 - R126 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 29), Set break bullet, "Sho told Ukai the end blocker's late outside hand ("He waits for the look... If the hitter doesn't look, the hand stays open. The line's there.")."
   Conflicts with: ch 28: "He leaves his outside hand open by the antenna, and when the hitter looks at it, he turns it in. Asahi-san looked, and hit into the block." He turned a page back without needing to. "If the hitter doesn't look, the line's there."
@@ -1245,7 +1245,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: ("He waits for the look... If the hitter doesn't look, the hand stays open. The line's there.")
   New: ("He leaves his outside hand open by the antenna, and when the hitter looks at it, he turns it in... If the hitter doesn't look, the line's there."; this beat is on ch 28's page)
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R127 | Continuity block wrong | Medium
   File: arc2.md, Continuity (ch 30), Editorial pass bullet, "Tics and negative parallelisms fixed: ... "She didn't watch the ball for those. She watched him." (now "For those she only watched him."), ... "She didn't stand on her seat. She sat on it" (now "This time she sat on her seat")."
   Conflicts with: ch 30 still reads: "She didn't watch the ball for those. She watched him. Between points he blinked hard," and the seat beat is now "Mio got down off her seat and sat." (no "This time she sat on her seat"). "missed all of that" and "Sho was still in the corner ..., away from them" did land.
@@ -1253,7 +1253,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page. Half of the listed fix is not on the page, so the block tells editors a negative parallelism is fixed when it is still there.
   Old: "She didn't watch the ball for those. She watched him." (now "For those she only watched him."), "The girls didn't see any of that." (now "missed all of that"), "Sho wasn't with them. He was still in the corner" (now "Sho was still in the corner ..., away from them"), "She didn't stand on her seat. She sat on it" (now "This time she sat on her seat").
   New: "The girls didn't see any of that." (now "missed all of that"), "Sho wasn't with them. He was still in the corner" (now "Sho was still in the corner ..., away from them"), "She didn't stand on her seat. She sat on it" (now "Mio got down off her seat and sat."). Not on the page: "For those she only watched him."; the prose still reads "She didn't watch the ball for those. She watched him." (open: apply the fix in the chapter or drop it).
-  Status: open
+  Status: applied (Dec 12)
 - R128 | Continuity block wrong | Medium
   File: arc2.md, Continuity (ch 31), Score path bullet, "30-31 Iwaizumi cross off Tanaka's hand, 31-31 Hinata broad,"
   Conflicts with: ch 31: "Hinata sided out on the fast quick, gone before Kindaichi had left the floor. 31-31." The same block's Cultural references bullet: "Hinata's 31-31 point is the fast quick (Dec 11, reader batch 6: was the broad attack, which canon Hinata learns later)."
@@ -1261,7 +1261,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page and the Dec 11 note. The score path still gives Hinata the broad attack canon holds back for later.
   Old: 30-31 Iwaizumi cross off Tanaka's hand, 31-31 Hinata broad,
   New: 30-31 Iwaizumi cross off Tanaka's hand, 31-31 Hinata fast quick,
-  Status: open
+  Status: applied (Dec 12)
 - R129 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 31), Editorial pass bullet, "the broad described in the sentence ("he started on the left and ran the whole width of the net before he jumped")."
   Conflicts with: ch 31 has no broad and no such sentence: "Hinata sided out on the fast quick, gone before Kindaichi had left the floor. 31-31."
@@ -1270,7 +1270,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: the broad described in the sentence ("he started on the left and ran the whole width of the net before he jumped").
   New: the broad described in the sentence (Dec 4; gone since Dec 11, when Hinata's 31-31 point became the fast quick: "gone before Kindaichi had left the floor").
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R130 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 32), Editorial pass bullet, "Kept on purpose: ... "like cards being dealt", "Sho didn't have anything to say to that, because it was.""
   Conflicts with: ch 32 has no "Sho didn't have anything to say to that" (searched the whole book).
@@ -1279,7 +1279,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: , "Sho didn't have anything to say to that, because it was."
   New:  (the line "Sho didn't have anything to say to that, because it was." is no longer on the page)
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R131 | Continuity block wrong | Medium
   File: arc2.md, Continuity (ch 33), Editorial pass bullet, ""Across town, Tanaka would be walking" is "In half an hour" (at 4:14 Tanaka isn't out yet; ch 34 has him on the step at 4:51)." and "Kept on purpose: ... "It was going off anyway.""
   Conflicts with: ch 33 still reads: "Across town, Tanaka would be walking up the path with the key on one finger. He'd unlock the door." Ch 34: "4:51. The sky over the school was the color of weak tea." Ch 33 has no "It was going off anyway."
@@ -1288,7 +1288,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: "Across town, Tanaka would be walking" is "In half an hour" (at 4:14 Tanaka isn't out yet; ch 34 has him on the step at 4:51).
   New: "Across town, Tanaka would be walking" was to become "In half an hour" (at 4:14 Tanaka isn't out yet; ch 34 has him on the step at 4:51); the fix is not on the page, and the prose still says "Across town, Tanaka would be walking up the path" (open: apply it in the chapter). "It was going off anyway." (kept below) is not on the page either.
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R132 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 33), Cultural references bullet, "genkan (ch 10, "the sunken entry inside the front door"), "Tadaima" / "Okaeri" (ch 1, ch 3), ... are explained earlier."
   Conflicts with: ch 10: "He sat down on the step in the genkan to take his shoes off" (no gloss). NEW_CHAT_PROMPT.md, Dec 11 glossary rule; GLOSSARY.md: "**Genkan.** The entry just inside the front door, a step lower than the rest of the house, where you take your shoes off."
@@ -1297,7 +1297,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: genkan (ch 10, "the sunken entry inside the front door"), 
   New: genkan (ch 10; glossed in planning/publishing/GLOSSARY.md since the Dec 11 rule, not in the prose), 
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R133 | Continuity block wrong | Medium
   File: arc2.md, Continuity (ch 34), Editorial pass bullet, "Narration fixes: "a tall first year built like a door" is "a tall first year, all arms and legs" (bible "Body": 182 cm, nothing trained under it); "Kageyama didn't set. The ball stayed in Kageyama's hands." is "Kageyama kept the ball." ..." and ""with his breath fogging" cut on Tuesday"
   Conflicts with: ch 34 still reads: "Sooner or later a tall first year built like a door came up out of the blue light with a cloth bundle under one arm and his breath fogging," and "Hinata ran in with his eyes wide open and jumped. Kageyama didn't set. The ball stayed in Kageyama's hands." Design D10 (Dec 12): "The starting body (decided, Question 6): decent, not untrained."
@@ -1305,7 +1305,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page. Two of the listed fixes are not on the page (the negative parallelism is still there), and "nothing trained under it" now contradicts Ganesh's Dec 12 body decision.
   Old: "a tall first year built like a door" is "a tall first year, all arms and legs" (bible "Body": 182 cm, nothing trained under it); "Kageyama didn't set. The ball stayed in Kageyama's hands." is "Kageyama kept the ball." (negative-parallelism rule; Kageyama's hands were already named twice in the beat);
   New: "a tall first year built like a door" was to become "a tall first year, all arms and legs", and "Kageyama didn't set. The ball stayed in Kageyama's hands." was to become "Kageyama kept the ball." (negative-parallelism rule); neither fix is on the page (open: apply in the chapter; for the body, Ganesh's Dec 12 call is "decent, not untrained", so "built like a door" may stay);
-  Status: open
+  Status: applied (Dec 12)
 - R134 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 34), Hinata and Kageyama bullet, "Hinata ran in with his eyes open; Kageyama kept the ball (Dec 4: was "Kageyama didn't set. The ball stayed in Kageyama's hands."; same event)."
   Conflicts with: ch 34: "Hinata ran in with his eyes wide open and jumped. Kageyama didn't set. The ball stayed in Kageyama's hands."
@@ -1314,7 +1314,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: Hinata ran in with his eyes open; Kageyama kept the ball (Dec 4: was "Kageyama didn't set. The ball stayed in Kageyama's hands."; same event).
   New: Hinata ran in with his eyes open; Kageyama kept the ball (prose: "Kageyama didn't set. The ball stayed in Kageyama's hands."; the Dec 4 rewording to "Kageyama kept the ball." never landed).
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R135 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 34), The eye bullet, "Tanaka sees only what anyone sees: Sho passing Oikawa's serve "like he'd known where it was going", calling balls early, ... Tuesday's "Left arm" is hearing, not the eye."
   Conflicts with: ch 34 (Dec 12, E034-01 and D034-02 to D034-05): "And Kiyose had passed it, and then called ball after ball for the rest of the set, until he couldn't." and "I don't know which arm. I can't see." Tanaka finds the arm himself: "The bruise on the left one was lower than the one on the right". No "like he'd known where it was going" and no "Left arm" from Sho.
@@ -1322,7 +1322,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the Dec 12 page (the block's own Ending bullet already has it).
   Old: Tuesday's "Left arm" is hearing, not the eye.
   New: Tuesday's "That one sounded different" is hearing, not the eye; Sho can't tell which arm, and Tanaka finds the low left arm himself (Dec 12). Tanaka's memory of set 2 is "called ball after ball for the rest of the set, until he couldn't" (the earlier "like he'd known where it was going" is gone).
-  Status: open
+  Status: applied (Dec 12)
 - R136 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 34), Cultural references bullet, "yakisoba bread (ch 17, "a fried-noodle roll"), ... are earlier or plain."
   Conflicts with: ch 17: "Sho heard the words "yakisoba bread."" (no gloss). GLOSSARY.md: "**Yakisoba bread.** A soft roll stuffed with fried noodles, a favorite at school stores." (Dec 11 glossary rule).
@@ -1330,7 +1330,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the glossary rule.
   Old: yakisoba bread (ch 17, "a fried-noodle roll"), 
   New: yakisoba bread (ch 17; glossed in planning/publishing/GLOSSARY.md, not in the prose), 
-  Status: open
+  Status: applied (Dec 12)
 - R137 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 35), Warning sign bullet, "Sho: the burning came on the first serve he took at 18-20 (before the line shot, before the block);"
   Conflicts with: ch 35: "On Sunday the burning had come on the first serve he took at 17-20, before the line shot, before the block, before he'd decided anything at all." Ch 29: Sho came on at 17-20 and passed Oikawa's serve for 18-20.
@@ -1339,7 +1339,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: Sho: the burning came on the first serve he took at 18-20 (before the line shot, before the block);
   New: Sho: the burning came on the first serve he took at 17-20 (Oikawa's, which he passed for 18-20; before the line shot, before the block);
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R138 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 35), Sho's sums bullet, "Asahi staying keeps Sho's minutes the same; "His hands had gone tight on the notebook anyway.""
   Conflicts with: ch 35: "His hands were tight on the notebook."
@@ -1347,7 +1347,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: Asahi staying keeps Sho's minutes the same; "His hands had gone tight on the notebook anyway."
   New: Asahi staying keeps Sho's minutes the same; "His hands were tight on the notebook."
-  Status: open
+  Status: applied (Dec 12)
 - R139 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 35), Editorial pass bullet, "the concession pivot ... is "His hands had gone tight on the notebook anyway."; "which was true, in its way" is "which was true" (narrator wink, 05 audit);"
   Conflicts with: ch 35: "His hands were tight on the notebook." and the Suga beat now ends: "Suga laughed, and shook his head, and let it go." (no "which was true"; eye_and_sho D035-02 and D035-03, Dec 12: "Ch 35 loses the narrator's "which was true"").
@@ -1356,7 +1356,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: the concession pivot "And none of that was why he was standing there with his hands gone tight on the notebook." is "His hands had gone tight on the notebook anyway."; "which was true, in its way" is "which was true" (narrator wink, 05 audit);
   New: the concession pivot "And none of that was why he was standing there with his hands gone tight on the notebook." is "His hands were tight on the notebook."; "which was true, in its way" was cut to "which was true" (05 audit), and on Dec 12 cut entirely (D035-03, no near-truths: Suga just lets "Since April" go);
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R140 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 35), Hook bullet, "(Dec 4: was "ch 29", the old number; CHAPTER_MAP.md: old 29 = new 34 "Invitation".)"
   Conflicts with: planning/revision/CHAPTER_MAP.md: "| 29 | 34 | 36 | Invitation | arc2.md |" (old 29 = Nov 14 ch 34 = current ch 36). The bullet itself already says "Details (dates, the exam condition) come in ch 36."
@@ -1364,7 +1364,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: CHAPTER_MAP.md.
   Old: (Dec 4: was "ch 29", the old number; CHAPTER_MAP.md: old 29 = new 34 "Invitation".)
   New: (Dec 4: was "ch 29", the old number; CHAPTER_MAP.md: old 29 = Nov 14 ch 34 = current ch 36 "Invitation".)
-  Status: open
+  Status: applied (Dec 12)
 - R141 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 35), Cultural references bullet, "natto ("sticky fermented soybeans over rice"), taiyaki ("the little fish-shaped cakes", red bean) and Spring High are first uses in the book, explained in the scene (Dec 4). Earlier or plain: ... Observation Haki and One Piece (ch 5), ..."
   Conflicts with: ch 35: "Good," said Mio, and ate her natto. and "Outside the station there was a taiyaki stand" (no glosses; GLOSSARY.md has Natto and Taiyaki under the Dec 11 rule). Ch 35 no longer names Observation Haki: "*Best eyes in the gym,* he thought, sitting down. *Benched.*" (E035-01, Dec 12).
@@ -1373,7 +1373,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: natto ("sticky fermented soybeans over rice"), taiyaki ("the little fish-shaped cakes", red bean) and Spring High are first uses in the book, explained in the scene (Dec 4).
   New: natto and taiyaki are first uses in the book, glossed in planning/publishing/GLOSSARY.md and not in the prose (Dec 11 rule); Spring High is a first use, explained in the scene (Dec 4). Observation Haki no longer appears in this chapter (Dec 12, E035-01: "Best eyes in the gym").
   Note: the "Earlier or plain" list in the same bullet still names "Observation Haki and One Piece (ch 5)"; drop it with this fix (Old for that part: "Observation Haki and One Piece (ch 5), ", unique).
-  Status: open
+  Status: applied (Dec 12)
 - R142 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 36), Editorial pass bullet, "Numbers follow the Dec 4 rule (four times, eleven times, one elbow, one beat, four rallies, one step, first ball, a thousand years, nine years, two trips, ..."
   Conflicts with: ch 36: "The English had come back better than before, after eight years of reading scouting reports in it." design.md D2: "Eight years as the video analyst for one V.League club (Dec 12, 10:24: was nine...)".
@@ -1381,7 +1381,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: eight years. The block's own Friday bullet already says "eight years of scouting reports".
   Old: a thousand years, nine years, two trips
   New: a thousand years, eight years (was nine; Dec 12, Satoshi's analyst years), two trips
-  Status: open
+  Status: applied (Dec 12)
 - R143 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 36), Takeda's message bullet, "(quoted in full, minus the list of group schools, cut Dec 11 reader batch 7; matches ch 30's 1st line and the 4th-line clause "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day")"
   Conflicts with: ch 35: "*Everyone! I have just got off the phone with Nekoma High School!*" and "Somewhere in the fourth were the words *a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day*." Ch 30 is Mio's chapter.
@@ -1390,7 +1390,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: matches ch 30's 1st line and the 4th-line clause
   New: matches ch 35's 1st line and the 4th-line clause
   Pattern: P22
-  Status: open
+  Status: applied (Dec 12)
 - R144 | Dead weight | Low
   File: arc2.md, Continuity (ch 36), after-dinner bullet, "New lines, under the box around *Kenma* (ch 18; a3 L423, L2093, L5682)"
   Conflicts with: arc3.md line 423 is now "*So Kenma will.*", line 2093 "Mio put her spoon down." and line 5682 sits in a Continuity block. The callbacks to this page are in ch 37 ("He thought about the Nekoma page in his notebook. *What does he see now?*") and ch 38 ("found the Nekoma page from May, under *What does he see now?*").
@@ -1398,7 +1398,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: chapter numbers.
   Old: (ch 18; a3 L423, L2093, L5682)
   New: (ch 18; called back in ch 37 and ch 38)
-  Status: open
+  Status: applied (Dec 12)
 - R145 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 36), Cultural references bullet, "Saitama ("just north of Tokyo"), Dec 11 (reader batch 7): the Tale of Genji is now "a thousand-year-old novel";"
   Conflicts with: ch 36: "a full week's training camp at Shinzen High School, in Saitama" (no "just north of Tokyo") and Tanaka's "Who cares what some guy in a hat wrote a thousand years ago?" (no Tale of Genji and no "thousand-year-old novel" anywhere in the chapter). The same bullet goes on: "Classical Japanese is carried by Tanaka's "some guy in a hat ... a thousand years ago"".
@@ -1406,7 +1406,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: Saitama ("just north of Tokyo"), Dec 11 (reader batch 7): the Tale of Genji is now "a thousand-year-old novel";
   New: Saitama (named plainly, no gloss on the page), Dec 11 (reader batch 7): the Tale of Genji is gone from the page (it was "a thousand-year-old novel" for a time);
-  Status: open
+  Status: applied (Dec 12)
 - R146 | Continuity block wrong | Low
   File: arc2.md, Continuity (ch 36), Friday 4:55 bullet, "(Satoshi forgot it; math and English came back, English better from eight years of scouting reports; the Tale of Genji explained at first use)"
   Conflicts with: ch 36 never names the Tale of Genji; Classical Japanese is "Who cares what some guy in a hat wrote a thousand years ago?" and "I can't read it. The grammar goes backward."
@@ -1414,7 +1414,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the page.
   Old: English better from eight years of scouting reports; the Tale of Genji explained at first use)
   New: English better from eight years of scouting reports; Classical Japanese is carried by Tanaka's "some guy in a hat" line, and the Tale of Genji is not named)
-  Status: open
+  Status: applied (Dec 12)
 
 ## arc3.md, Continuity blocks
 
@@ -1425,7 +1425,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter. "Kid reads servers like a book" is not in the book; an editor trusting the block could put it back, and ch 42 ("You said it to Takeda-sensei. In the gym. Before exams.") and ch 45 ("You said IQ, before exams") both lean on the open version.
   Old: **Ukai to Takeda:** "Kid reads servers like a book." "Is that good?" "It's IQ. You can't teach it."
   New: **Ukai to Takeda, not quietly (Dec 12):** "He's guessing from the sound, and he's right more than he's wrong." "Is that good?" "It's IQ. Volleyball sense. You can't teach it."
-  Status: open
+  Status: applied (Dec 12)
 - R148 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 37), "Suga 5 of 6. "I watch a lot of movies.""
   Conflicts with: ch 37: "Suga wrote it in the margin. *Although = however.* He did six more and got three right, then four of the next six."
@@ -1433,7 +1433,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter (3 of 6, then 4 of 6). No "5 of 6" anywhere in the chapter.
   Old: Suga 5 of 6. "I watch a lot of movies."
   New: Suga 3 of 6, then 4 of the next 6. "I watch a lot of movies."
-  Status: open
+  Status: applied (Dec 12)
 - R149 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 37), "Suga's Classical: the polite verb endings tell you who ("You just have to hear it."); *Ima wa mukashi* ("the old way of saying *long ago*");"
   Conflicts with: ch 37: "Sho looked at the sentence. It began *Ima wa mukashi*. He read it again under his breath, listening to the endings." (No gloss: "long ago" appears nowhere in ch 37.)
@@ -1442,7 +1442,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: Suga's Classical: the polite verb endings tell you who ("You just have to hear it."); *Ima wa mukashi* ("the old way of saying *long ago*");
   New: Suga's Classical: the polite verb endings tell you who ("You just have to hear it."); *Ima wa mukashi* (not glossed on the page);
   Note: whether the chapter should gloss it is a Part A call; this only makes the block true.
-  Status: open
+  Status: applied (Dec 12)
 - R150 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 37), "down-balls ("the kind you hit standing flat-footed") and *Ima wa mukashi* ("the old way of saying *long ago*") explained here."
   Conflicts with: ch 37: "Sho looked at the sentence. It began *Ima wa mukashi*. He read it again under his breath, listening to the endings."
@@ -1450,7 +1450,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter. Only the down-ball gloss is on the page ("slow down-balls, the kind you hit standing flat-footed"). A first-use check that trusts this line will think the phrase is already glossed.
   Old: down-balls ("the kind you hit standing flat-footed") and *Ima wa mukashi* ("the old way of saying *long ago*") explained here.
   New: down-balls ("the kind you hit standing flat-footed") explained here. *Ima wa mukashi* is used without a gloss (the sentence that follows shows it is Classical).
-  Status: open
+  Status: applied (Dec 12)
 - R151 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 38), "Sho heard 1 word, "*VILLAGER!*", "Sho knew it from games and school plays, where the extras at the back had letters for names, Villager A, Villager B, and one line each.", and went to the library."
   Conflicts with: ch 38: "Once Hinata shouted, and a whole line came through clearly." / ""*I was a VILLAGER too! At my junior high it was just me for ages!*"" / "*Villager B,* thought Sho. The extra at the back of the school play, with no name and one line. He'd been one himself for eight years, in a dark room, watching other people's matches."
@@ -1458,7 +1458,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter. The quoted sentence is not in the book, and the new line carries a Dec 12 fact (eight years) the block should protect.
   Old: Sho heard 1 word, "*VILLAGER!*", "Sho knew it from games and school plays, where the extras at the back had letters for names, Villager A, Villager B, and one line each.", and went to the library.
   New: Sho heard one whole line, "*I was a VILLAGER too! At my junior high it was just me for ages!*" (then "*So you GO anyway!*"); Sho's thought: "*Villager B,* ... The extra at the back of the school play, with no name and one line. He'd been one himself for eight years, in a dark room, watching other people's matches." (eight years, Dec 12); then he went to the library.
-  Status: open
+  Status: applied (Dec 12)
 - R152 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 38), "still stands in 10_ledger l.265 (old ch 20 = new 24) and planning/arc3 08_training l.240, whose "ch 36" is OLD numbering (old 36 = new 41, Saitama);"
   Conflicts with: planning/revision/CHAPTER_MAP.md rows "| 20 | 24 | 26 | Scouting Seijoh | arc2.md |" and "| 36 | 41 | 43 | Saitama | arc3.md |"; the line itself is now at 10_ledger.md l.267 ("KEEP-WORDING: Ukai on a setter: "Not at him. At them...") and 08_training.md l.242 ("- **Chapters:** ch 36. Sho goes 6/20..."). Ch 26: "Ukai looked at him sideways. "At the hitters. When all of them look good, that's him.""
@@ -1466,7 +1466,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: CHAPTER_MAP. "new 24" and "new 41" are the Nov 14 numbers; under the current numbering old 20 is ch 26 (where Ukai's line now stands) and old 36 is ch 43, Saitama. Both line numbers are off by two.
   Old: still stands in 10_ledger l.265 (old ch 20 = new 24) and planning/arc3 08_training l.240, whose "ch 36" is OLD numbering (old 36 = new 41, Saitama);
   New: still stands in planning/revision/10_ledger.md l.267 (old ch 20 = ch 26, where the line is now "At the hitters.") and planning/arc3/08_training.md l.242, whose "ch 36" is OLD numbering (old 36 = ch 43, Saitama);
-  Status: open
+  Status: applied (Dec 12)
 - R153 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 39), "on a university team bus north to Sendai past Koriyama;"
   Conflicts with: ch 39: "Somewhere south of Fukushima he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went."
@@ -1474,7 +1474,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter. Koriyama is not named in ch 39.
   Old: on a university team bus north to Sendai past Koriyama;
   New: on a university team bus north to a tournament in Sendai (Sho places it "south of Fukushima");
-  Status: open
+  Status: applied (Dec 12)
 - R154 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 39), "Koriyama and Utsunomiya are towns on the road, clear from the sentence."
   Conflicts with: ch 39: "Somewhere south of Fukushima he realized he knew this road." (Neither Koriyama nor Utsunomiya appears in ch 39.)
@@ -1482,7 +1482,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter.
   Old: Koriyama and Utsunomiya are towns on the road, clear from the sentence.
   New: Fukushima is the only town named on the road, clear from the sentence.
-  Status: open
+  Status: applied (Dec 12)
 - R155 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 40), ""The stillness was what let him move early. He couldn't throw away one without the other.""
   Conflicts with: ch 40: "But you couldn't see what 13 saw and move like a guesser at the same time. When Tora hit a plain cross straight at him, no trick at all, 13 was rocking back on his heels as the ball came, and got to it a beat late, and it went off his arms into the bench. 19-10."
@@ -1490,7 +1490,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter.
   Old: "The stillness was what let him move early. He couldn't throw away one without the other."
   New: "But you couldn't see what 13 saw and move like a guesser at the same time." (Dec 5 wording)
-  Status: open
+  Status: applied (Dec 12)
 - R156 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 41), "The rocking: "a boy outside the headmaster's office who needed the toilet.""
   Conflicts with: ch 41: "On the tiny screen the figure with 13 on its back bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, and never once stood still."
@@ -1498,7 +1498,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter. "headmaster" is not in ch 41.
   Old: The rocking: "a boy outside the headmaster's office who needed the toilet."
   New: The rocking: the figure "bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, and never once stood still."
-  Status: open
+  Status: applied (Dec 12)
 - R157 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 42), "(canon: Oikawa picking up his nephew; their talk is Kageyama's, offstage)."
   Conflicts with: ch 42: ""He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.' Then he asked about you.""
@@ -1506,7 +1506,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter. Oikawa's canon lesson is now on the page in Kageyama's words; the block does not list it, so a later trim could cut it as unprotected.
   Old: (canon: Oikawa picking up his nephew; their talk is Kageyama's, offstage).
   New: (canon: Oikawa picking up his nephew; their talk is offstage, and Kageyama brings back Oikawa's canon lesson in his own words, Dec 12: "He said the setter doesn't decide. The hitter does. The setter just gets it there." "...He said, 'Work it out, Tobio-chan.'").
-  Status: open
+  Status: applied (Dec 12)
 - R158 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 44), "(the dig, the block that waits, a 2nd-ball set, the serve at the right man, standing at the edge of the block's shadow)"
   Conflicts with: ch 45 has no set by Sho; its block says "(11-13 setting beat cut, Dec 12, Ganesh: Sho doesn't set in this game.)", and design.md "Sho's player identity" says "**He never sets.**"
@@ -1514,7 +1514,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12. The "Next" line still plans a set by Sho, against a hard rule.
   Old: (the dig, the block that waits, a 2nd-ball set, the serve at the right man, standing at the edge of the block's shadow)
   New: (the dig, the block that waits, the serve at the right man, standing at the edge of the block's shadow; no set: Sho never sets, Ganesh Dec 12)
-  Status: open
+  Status: applied (Dec 12)
 - R159 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 44), ""First tempo" is ch 45's (arc3 l.3331), not this chapter."
   Conflicts with: ch 45 no longer contains "first tempo"; Ukai's timeout now reads ""Listen. The new quick. The one where he's got his eyes open and you're trying to stop it at the top." ... "It's not ready. You both know it's not ready."" (arc3.md line 3331 is now "Kageyama was coming the other way, and Tanaka caught him by the sleeve...").
@@ -1522,7 +1522,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter. The term and the line number are both stale.
   Old: "First tempo" is ch 45's (arc3 l.3331), not this chapter.
   New: "First tempo" is not in this chapter, and since Dec 12 it is not in ch 45 either (Ukai's timeout there talks about "the new quick").
-  Status: open
+  Status: applied (Dec 12)
 - R160 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 45), "- Cultural and volleyball first uses: "first tempo" explained here by Ukai's own line ("Hinata, you jump when the ball's in Kageyama's hands"). Everything else"
   Conflicts with: ch 45: ""Listen. The new quick. The one where he's got his eyes open and you're trying to stop it at the top." He looked at Kageyama, then at Hinata. "It's not ready. You both know it's not ready."" (No "first tempo" and no "you jump when" anywhere in ch 37 to 52.)
@@ -1531,7 +1531,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: - Cultural and volleyball first uses: "first tempo" explained here by Ukai's own line ("Hinata, you jump when the ball's in Kageyama's hands"). Everything else
   New: - Cultural and volleyball first uses: "first tempo" is not used (the Dec 12 timeout says "the new quick"; Ukai's old explaining line went with it). Everything else
   Note: the attempt 2 log line that mentions "first tempo" records a past edit and stays.
-  Status: open
+  Status: applied (Dec 12)
 - R161 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 45), "Nekomata's tape after lunch ("You'd make a fine analyst." "I'd rather play."); Akaashi teaches him hands;"
   Conflicts with: ch 46: ""You know how to hit," said Akaashi. "I watched yesterday. Today, against us, you'd picked the line before you jumped. I saw it in your hips." He held the ball up above his forehead. "So I'll set you, and when you're at the top I'll say one word..."" The ch 46 block: "(Dec 12, Ganesh: Sho never sets; the old setting lesson is gone.)"
@@ -1539,7 +1539,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12. Akaashi sets for Sho and teaches him to hit late; nobody teaches Sho hands.
   Old: Nekomata's tape after lunch ("You'd make a fine analyst." "I'd rather play."); Akaashi teaches him hands;
   New: Nekomata's tape after lunch ("You'd make a fine analyst." "I'd rather play."); Akaashi sets for him and teaches him to decide late at the top (hitting, not setting; Sho never sets, Dec 12);
-  Status: open
+  Status: applied (Dec 12)
 - R162 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 45), "- **Game 2 vs Shinzen: at 8-12,"
   Conflicts with: ch 45: ""Coach. What do I need to do?"" / ""I'm getting it back, Coach. One step at a time."" / "Ukai wrote *Tanaka: line* on the clipboard, under the lineup, where he'd see it every morning." / ""You're my ace, Asahi. Whatever else happens this year. An ace serves like that."" / ""Sensei," said Ukai. "Where was Tsukishima last night?""
@@ -1551,7 +1551,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   - **Between the games (Dec 12, the team's third of the chapter):** Tanaka came up the hill last, legs gone, and asked Ukai: "Coach. What do I need to do?" Ukai: "Your cross is the best on this team... Give me a line they have to respect, and they can't sit on your cross any more." "One a game, to start. A real one, hit hard. A tip doesn't count." Tanaka: "I'm getting it back, Coach. One step at a time." Ukai wrote *Tanaka: line* on the clipboard. **Asahi's jump serve:** about 1 in 3 went where he meant; Ubugawa's coach told Ukai to make him toss with his hitting hand only, a bit lower, with spin; the 11th went in hard and flat; Ukai: "You're my ace, Asahi. Whatever else happens this year. An ace serves like that." **Tsukishima** waited and went late in game 2; Takeda: he was with Kuroo in the old gym until late; Ukai wrote *Tsukishima* under *Tanaka*.
   - **Game 2 vs Shinzen: at 8-12,
   ```
-  Status: open
+  Status: applied (Dec 12)
 - R163 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 49), "Daichi: "He's looking at our back row. That's you, me and Noya. Nobody do anything clever for a bit.""
   Conflicts with: ch 49: ""Huh," said Daichi, beside him, quietly. "He's looking at our back row. Whatever he's planning, it's coming at the three of us.""
@@ -1559,7 +1559,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter.
   Old: Daichi: "He's looking at our back row. That's you, me and Noya. Nobody do anything clever for a bit."
   New: Daichi: "He's looking at our back row. Whatever he's planning, it's coming at the three of us."
-  Status: open
+  Status: applied (Dec 12)
 - R164 | Continuity block wrong | Medium
   File: arc3.md, Continuity (ch 50), "**Ukai standing, arms at his sides, looking at Sho.**"
   Conflicts with: ch 50: "And Ukai was standing. He'd stood up off the bench at some point and stayed up. His arms hung at his sides. He was looking at the pile on the floor, at all of them in it."
@@ -1567,7 +1567,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter. The block still records the cut look at Sho; an editor following it would put the spotlight back.
   Old: **Ukai standing, arms at his sides, looking at Sho.**
   New: **Ukai standing, arms at his sides, looking at the pile on the floor, "at all of them in it" (Dec 12).**
-  Status: open
+  Status: applied (Dec 12)
 - R165 | Continuity block wrong | Low
   File: arc3.md, Continuity (ch 51), "(Pays Arc 2's "can he play all 3 sets?": Kageyama saw him go off after set 2 at Seijoh.)"
   Conflicts with: ch 32: ""Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."" and ch 35: "*Play all 3 sets.*" ("can he play all 3 sets?" is not in any chapter.)
@@ -1575,7 +1575,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: ch 32 and ch 35. The callback is Oikawa's line and Sho's notebook rule.
   Old: (Pays Arc 2's "can he play all 3 sets?": Kageyama saw him go off after set 2 at Seijoh.)
   New: (Pays Oikawa's "Next time, Tall-kun, play all three sets." (ch 32) and Sho's notebook line *Play all 3 sets.* (ch 35): Kageyama saw him go off after set 2 at Seijoh.)
-  Status: open
+  Status: applied (Dec 12)
 
 ## Decisions checked and found sound
 

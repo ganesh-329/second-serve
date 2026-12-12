@@ -660,7 +660,7 @@ Ch 1 to 36 (old 1 to 29) are being rebuilt one at a time, from ch 1, before Arc 
 
 ## Full review decisions (Ganesh, Dec 12)
 
-Ganesh's answers to the full review (`planning/reviews/full_review/`, SUMMARY.md and DECISIONS.md). Where an older line in this bible disagrees, these win. The chapter changes below are decided and wait for the chapter pass; until then the chapters still show the old version.
+Ganesh's answers to the full review (`planning/reviews/full_review/`, SUMMARY.md and DECISIONS.md). Where an older line in this bible disagrees, these win. The chapter changes below were applied in the chapter pass on Dec 12 (see `planning/reviews/full_review/TRACKER.md`).
 
 **Kept as they are**
 - The narration's switch from "Sugawara" to "Suga" at ch 24 stays (Sho warming to him).
