@@ -80,7 +80,7 @@ His right hand had stayed at his side all game. He noticed that, and said under 
 
 Then Tanaka hit him.
 
-It was a hug, technically. It came in at full speed from the side and lifted Sho off his feet and swung him around, and Tanaka was shouting in his ear, "YOU DUG IT! YOU DUG IT AND YOU YELLED AT THE CAPTAIN! I FINISHED IT! I SAID I'D FINISH IT!" and then Hinata hit them both from the other side and they all went down in a heap on the floor of Shinzen's main gym, with Noya landing on top, and Sho lay at the bottom with somebody's knee in his ribs and somebody's elbow in his ear, laughing so hard he couldn't breathe.
+It was a hug, technically. It came in at full speed from the side and lifted Sho off his feet and swung him around, and Tanaka, with no voice left after the roar, said into his ear, "Told you. If it came to me." His hands were shaking on Sho's back. Then Hinata hit them both from the other side and they all went down in a heap on the floor of Shinzen's main gym, with Noya landing on top, and Sho lay at the bottom with somebody's knee in his ribs and somebody's elbow in his ear, laughing so hard he couldn't breathe.
 
 ---
 
