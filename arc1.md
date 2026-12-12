@@ -130,7 +130,7 @@ The world swung once and came back. He touched his upper lip, and his fingers ca
 
 "Three," said Sho.
 
-The dark-haired server had come out onto the concrete. He was about Sho's height, with a face that looked like it was frowning even when it wasn't. He stood over them with the ball he'd been bouncing still under his arm.
+The dark-haired server had come out onto the concrete. He was a little shorter than Sho, with a face that looked like it was frowning even when it wasn't. He stood over them with the ball he'd been bouncing still under his arm.
 
 "Is he okay," he said to the orange kid, as if Sho were somewhere else.
 
@@ -178,9 +178,9 @@ Hinata stood in front of him and couldn't keep still. He bounced on his toes, ma
 
 "So I came here to beat him, and he came here too, which isn't FAIR, and now we're on the same team. Nearly. If we're allowed." Hinata's eyes went up, to the top of Sho's head, and stayed there. "How tall are you?"
 
-"One eighty-two."
+"One eighty-seven."
 
-"One eighty-two!" Hinata looked up at him, and then up at the place one eighty-two would be if Sho stood, and his face did something complicated. "You'd be such a good middle blocker. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
+"One eighty-seven!" Hinata looked up at him, and then up at the place one eighty-seven would be if Sho stood, and his face did something complicated. "You'd be such a good middle blocker. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
 
 "Okay," said Sho.
 
@@ -999,7 +999,7 @@ He came back with a pencil and a tape measure and the hardback dictionary from t
 
 Sho stood against the door frame between the kitchen and the hall, in his socks. His father put the dictionary flat on top of his head and pushed it down, gently, until it sat, and held it there, and drew a line on the wood under it with the pencil. Then he took the dictionary away and hooked the end of the tape measure on the floor and ran it up to the line and read it, close, with his face near the tape.
 
-He wrote it next to the line, small. *182. Apr.*
+He wrote it next to the line, small. *187. Apr.*
 
 There were other lines under it. Sho had forgotten they were there. They went down the frame in steps, lower and lower and closer together, some labeled in his father's handwriting and some in his mother's. Mio's were on the other side of the frame, in pink felt-tip at first and then in pencil. The lowest of his was at about the height of his hip. *Sho 4.*
 
@@ -1024,7 +1024,7 @@ Tomorrow, Kageyama was going to ask for his match.
 - Tanaka takes the gym key (brass, red string, tag *Gym 2*; ch 34: "lived on a red string") to lock up and "open early"; he waits on the stage steps and locks up after Sho and Sugawara (ch 3: he lets Hinata and Kageyama in at dawn).
 - Extra 20 (+5) minutes with Sugawara feeding (throwing, never setting him in a match; P4/06 relies on this): 1 in 6, 1 in 4, 1 in 3, last one clean. "Are you a setter?" "I am... So is Kageyama." "Your tosses are easy to pass." "That's throwing, Kiyose. Setting's harder." Sho mops twice.
 - Behind the gym: bare dirt, the 1 working light above the fire door (ch 3, ch 34). "Provisionally." Hinata: "You got in first. On your second day. With your face." Kageyama: "We're going to ask for a match. Tomorrow. Us against the second years. If we win, he has to let us in." Hinata: "And then we're going to WIN." "Don't stand there." Sho watches 20 minutes. Kageyama, at 7: "You're on their side. You know that." "I know."
-- Home: Mom's covered plate, *miso in the pot*. Dad measures him at the kitchen door frame (dictionary flat on his head, pencil line, tape measure): *182. Apr.* Older lines step down the frame, Sho's and Mio's (pink felt-tip, then pencil); the lowest of Sho's, *Sho 4*, at hip height (ch 52; ch 2's prose reads *Sho 4.* too, Dec 12). "Saturday."
+- Home: Mom's covered plate, *miso in the pot*. Dad measures him at the kitchen door frame (dictionary flat on his head, pencil line, tape measure): *187. Apr.* (was 182; Ganesh, Dec 12) Older lines step down the frame, Sho's and Mio's (pink felt-tip, then pencil); the lowest of Sho's, *Sho 4*, at hip height (ch 52; ch 2's prose reads *Sho 4.* too, Dec 12). "Saturday."
 - Ace line: the 1 heavy hit off the back wall, and Tanaka's answer to it, "Suga-san. Set me one."
 - Next: Ch 3, dawn practice (Tanaka's key), Tsukishima and Yamaguchi, Kageyama asks for the match and Daichi makes it a 3v3.
 
@@ -1421,7 +1421,7 @@ They went. The blond boy watched them go, and came up the step, and gave Daichi 
 
 Tsukishima Kei was 188 centimeters, which Sho found out by asking.
 
-"Kiyose. First year," he said, during the stretches, because he was sitting next to him and because a first year who looked down at you from that height was the most interesting thing that had happened all afternoon. "Did you play middle in junior high?"
+"Kiyose. First year," he said, during the stretches, because he was sitting next to him, and because a first year who could look down on you from the same height was the most interesting thing that had happened all afternoon. "Did you play middle in junior high?"
 
 Tsukishima looked at him for about as long as a blink.
 
@@ -1435,7 +1435,9 @@ Tsukishima looked at him for about as long as a blink.
 
 "Tall enough." Tsukishima put his headphones on, then took them off again, as if he'd remembered the captain was there. "One eighty-eight. Why? Are you measuring the whole team?"
 
-"Yes. Sorry."
+"Yes. Sorry. I'm one eighty-seven."
+
+Tsukishima lifted his chin a little and looked at him over the top of his glasses, from one centimeter up, as if it were twenty.
 
 "Great," said Tsukishima.
 
@@ -1590,7 +1592,7 @@ He lay there and counted Hinata's run-up steps until he fell asleep.
 - Receive with Sugawara: about 1 clean pass in 3 by 6:30.
 - Vending machine: Sho buys Kageyama milk. "...What." "Milk. You were going to buy milk." "I have money." "I know. I just wanted to buy you one." "...You're a weird guy." "Get up. We've got ten minutes." (Dec 7: Ganesh's notes; Tanaka's "You actually bought them." "You said two. Big ones." "I was joking... Mostly." replaces "Senpai doesn't need bribes"; Sho tells them Tanaka has the key.)
 - Sho asks Sugawara for tosses in practice (never in a match; P4/06): "You want my tosses." "Kageyama's tosses are better." "I like yours. They come down where I can find them." "Okay. After school, at the end. Ten minutes, if Daichi says." "Your timing's still garbage, though." Daichi sees 1 hit.
-- Tsukishima: "Yes." "That's what a middle does." "One eighty-eight. Why? Are you measuring the whole team?" "Yes. Sorry." "Great." "I like you." "...Please don't." "Try not to make it a whole thing."
+- Tsukishima: "Yes." "That's what a middle does." "One eighty-eight. Why? Are you measuring the whole team?" "Yes. Sorry. I'm one eighty-seven." (Tsukishima, chin up, over his glasses, "from one centimeter up, as if it were twenty"; Dec 12) "Great." "I like you." "...Please don't." "Try not to make it a whole thing."
 - Tanaka: "Oh, you little... Good. GOOD. I'll crush you, Kiyose!" "Please do your best, senpai."
 - Mop race (Wednesday; ch 6 must say Wednesday, ledger WRONG-1): Yamaguchi wins. "You were racing really hard." "Tsukki, I won." "Congratulations."
 - Sho to Tsukishima at the bike racks: "Were you going to? Not try." "Does it matter to you?" "Yes." "Hm."
@@ -1663,7 +1665,7 @@ Tsukishima was changing into his indoor shoes. He went on doing it. "It's a club
 
 "Five minutes, then."
 
-"No." Tsukishima straightened up and looked down at him. "Why do you even care? You've been playing for a week."
+"No." Tsukishima straightened up, tipped his chin, and looked down his nose at him through his glasses. "Why do you even care? You've been playing for a week."
 
 Sho couldn't tell him the real reason at a shoe locker, or anywhere else.
 
@@ -1897,7 +1899,7 @@ He came down. The ball came down after him and landed on his forearm on the way,
 
 Sho landed and stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he hadn't been able to do on Friday night.
 
-The timing he was using had been built for a different body, sixteen centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 68 centimeters on a good day, with a bad knee waiting. Sho's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Sho's legs ran ahead of it.
+The timing he was using had been built for a different body, eleven centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 68 centimeters on a good day, with a bad knee waiting. Sho's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Sho's legs ran ahead of it.
 
 So: wait. Watch the ball go up. Watch it stop. Count one. Then go.
 
@@ -4108,7 +4110,7 @@ Sho's legs had come back about halfway over the break.
 
 He'd sat on the bench with the bottle Ennoshita had loosened and his hands on his thighs, and the humming had gone down, and for the first few rallies of set 3 he could jump nearly as high as at the start of the day. By 8-7, that was gone again. His thighs remembered the two sets they'd already played, and told him so on every approach.
 
-So he couldn't hit over them. Seijoh's blockers were taller than him with his legs fresh, never mind now. He'd have to go through them, or off them.
+So he couldn't hit over them. Seijoh's block went higher than he could with his legs fresh, never mind now. He'd have to go through them, or off them.
 
 At 9-8, Kageyama set him on the left, and Kindaichi and the blocker beside him went up together. Sho went up into the best jump he had, which wasn't much. The tape was somewhere around his eyes. In front of him were four hands, and the outside hand of the end blocker was a little apart from the rest, turned in.
 
@@ -4756,7 +4758,7 @@ There was a pause.
 
 Sho straightened up and looked down at him, a long way down, and kept his face perfectly serious.
 
-"No, senpai. I'm 182 centimeters and you just ate my best spike like a snack. I'm begging."
+"No, senpai. I'm 187 centimeters and you just ate my best spike like a snack. I'm begging."
 
 Nishinoya looked at him with his mouth a little open. Then he looked down at his own forearms, still pink from the ball, and back up at Sho, and a huge grin spread over his face.
 
@@ -5059,7 +5061,7 @@ He looked at the two lines together. Then he underlined both, and walked home on
 - 4:15 a.m.: legs "two planks of wood" (fronts of the thighs worst), a hand on the wall to stand; **the porch light already on (Mom), nobody mentions it** (arc 2 echoes it). Toss-and-catch day 1 (ch 10's plan): best run **6 in a row** out of a goal of 20 by 4:30; *6* written on the back of his hand; wall passes with shaking thighs.
 - Breakfast: Mio: "Something beeps through my wall at four in the morning." "4:15." "Every day." "Most days. Sunday's my rest day." "What do you even DO at 4:15?" ... "You can join me." "I would rather die." Mom's tamagoyaki on his plate, 2 more pieces. Mio: "What's that?" "My best." "Out of what?" "Twenty." "That's bad." "It's very bad."
 - Afternoon: Tanaka hits cross after cross while Ennoshita counts at the net post ("Fourteen." "Again." ... "Fifteen," to nobody during the reunion; ch 10's bus tip). Noya's entrance, the reunion; Suga: "Nishinoya Yu. Second year. Libero. Our Guardian Deity." Tanaka on the suspension ("He's just. Very. You know?"). Noya: "That idiot. That big idiot." / drops his bag by the stage: "I'll practice. I'll come in every day. But I'm not playing in matches. Not till he's back." / "Not without him, Daichi-san." (ch 13: every day he says he won't play matches and stays till the lights go off). Sho: "Sorry. Who's Asahi?" Daichi: "Third year. Wing spiker... Receiving drill."
-- **Noya digs Sho's best cross** (1 set from Suga before the drill; the top of the net level with his eyes again) ("That ball should have died."). The 90-degree bow: "Nishinoya-senpai. Please teach me to receive." "...Is a guy that tall making fun of me?" **"No, senpai. I'm 182 centimeters and you just ate my best spike like a snack. I'm begging."** "Say it again." (cut in the Nov 22 rewrite) Noya, grinning: "Ryu. He called me senpai too." (Iwaizumi keeps "There's two of them now", ch 10.) "Fine! I'll teach you! Both of you! Line up!"
+- **Noya digs Sho's best cross** (1 set from Suga before the drill; the top of the net level with his eyes again) ("That ball should have died."). The 90-degree bow: "Nishinoya-senpai. Please teach me to receive." "...Is a guy that tall making fun of me?" **"No, senpai. I'm 187 centimeters and you just ate my best spike like a snack. I'm begging."** "Say it again." (cut in the Nov 22 rewrite) Noya, grinning: "Ryu. He called me senpai too." (Iwaizumi keeps "There's two of them now", ch 10.) "Fine! I'll teach you! Both of you! Line up!"
 - The lesson (Sho, Hinata, Tsukishima take turns; Tsukishima came without being told, 1 in 3 up, ears pink at Noya's "GOOD!"; Hinata: "He said my receive was terrible. The Great King. Yesterday." Tsukishima: "It is terrible." "So's yours!" "I know what he said." "So I'm FIXING it."): "You go *shu*. And then *don*." *shu → don*; Hinata "I get it!" "You do not get it."; Tanaka: "*Shu* means you get down low. Fast... And *don* means *don*." **Body (Nov 22): Sho can hold *shu* for 3 balls; by the 8th his thighs shake and he's receiving "standing almost straight"; "You're standing UP!"** On the 21st shank: **"You're thinking with your eyes!... You're waiting to be sure!" "I need to be sure where it's going." "Then you're too late! You just go! If you're wrong, you fix it on the way!"** Sho links it to the eye (it came when a play outran his head and he stopped talking to himself). The 1st *shu, don* pass lands a meter from the setter's spot; 4 of the last 10 up; he sits on the floor; **his left hand checks his left knee, "the way you'd check a pocket for keys"; it's fine; only the thighs**; Noya: "Tomorrow your legs'll hurt... That's how you know it's working."
 - Kageyama after 6: "Nishinoya-san. Onegaishimasu."; 3 serves dug. **"Serve at me." "You'll shank it." "Yes. That's why I need it."** 25 serves, **6 up**, Kageyama fetches every shank; **around the 20th the right ring finger jams (hands instead of arms) and Sho says "Again."**; on the last, Kageyama ducks under the tape, picks it up, sets it once to himself: **"Better."**
 - **Kiyoko tapes the finger to the next one, 3 turns, tears it off clean: "You write a lot."** (her eyes on *shu → don* and the *6*).
@@ -5323,7 +5325,7 @@ He had the second meat bun in his bag. He'd been saving it for before practice. 
 
 Ten minutes before the bell, somebody came down them.
 
-He was big. That was the first thing. Taller than Sho by a little, and much wider, with long dark hair pulled up into a small bun at the back of his head and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
+He was big. That was the first thing. A little shorter than Sho, and much wider, with long dark hair pulled up into a small bun at the back of his head and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
 
 He saw Sho on the landing and stopped.
 
@@ -5723,7 +5725,7 @@ Hinata stood under it and touched the tape at the very bottom, standing, and som
 
 Ukai looked at the mark with his mouth pulled down at one corner.
 
-Sho went next. Standing, he touched higher than Hinata by most of a forearm. He backed up and ran in, left foot straight, and jumped, and touched.
+Sho went next. Standing, he touched higher than Hinata by more than a forearm, and a finger under Tsukishima. He backed up and ran in, left foot straight, and jumped, and touched.
 
 It was a fine mark. Above Tanaka's. A little below Hinata's.
 
@@ -5953,7 +5955,7 @@ Ukai's pencil stopped. His eyes went along the Karasuno side, and stopped, and h
 - Receive (Ukai on the chair): "Elbows." x2 to Hinata; Noya in the line, Ukai hits him harder ("Hm."); **Yamaguchi: 1 into the bleachers, the next up, Ukai watches the 3rd too**; notes to Takeda ("Tsukishima. Arms are fine. Doesn't want it." / "The small one. Hinata. Hopeless. But he's fast. Write that down." / "Tanaka. Good. Loud."); Sho: 1 up short of the setter's spot, 1 into the net, 1 up; **"Who taught you to cheat like that?" "Nishinoya-senpai." "Good. Keep cheating. You're guessing wrong half the time. Guess wrong faster."**
 - The quick; **Ukai to Takeda: "...the kid's in the air before the setter's even touched it. Eyes shut... If he's off by the width of a hand, the kid hits nothing, or gets it in the face... I've never seen anybody do that." "So it's trust." "It's a stupid kid and a scary kid. Write that."**
 - **The left foot:** Sho lands on 1 foot (2 days off, he'd done both feet since set 2 at Seijoh; was "all through Seijoh", corrected Dec 4 editorial pass, Phase 1 D2: ch 8 has 1-foot landings in set 1, ch 9 "You didn't, in set 1."); **"Your left foot. On your first step. Why are you babying it?"** (Satoshi at 20: the left foot set down soft on the 1st step for 2 months; never explained) **"It's shy, Coach. It doesn't like first steps." "Tch. Smart-ass. Fix it. And you land like a bag of rice. On one leg. You've got two. Use both. Every time."** Retraining: straight foot "like writing with the wrong hand", better by the 4th.
-- **The reach test (masking tape by the stage door, 2 m to past 3 m; Takeda writes numbers, never printed):** Tsukishima highest standing; Tanaka; Hinata lowest standing, jumps above Daichi and Tanaka; Sho's standing reach above Hinata's by most of a forearm, his 1st jump above Tanaka's, a little below Hinata's; **5 in a row: Sho's 5th a hand below his 1st; Hinata's 5th about the same as his 1st.** "What'd you play before this?" "Soccer. Swimming. Kendo, for four months." "And since?" "Nothing, Coach." **"Your legs are a kid's who sat in a chair for three years. That gets fixed with work. Months of it. You won't have it by Nekoma."**
+- **The reach test (masking tape by the stage door, 2 m to past 3 m; Takeda writes numbers, never printed):** Tsukishima highest standing; Tanaka; Hinata lowest standing, jumps above Daichi and Tanaka; Sho's standing reach above Hinata's by more than a forearm, a finger under Tsukishima's (Dec 12, 187 cm), his 1st jump above Tanaka's, a little below Hinata's; **5 in a row: Sho's 5th a hand below his 1st; Hinata's 5th about the same as his 1st.** "What'd you play before this?" "Soccer. Swimming. Kendo, for four months." "And since?" "Nothing, Coach." **"Your legs are a kid's who sat in a chair for three years. That gets fixed with work. Months of it. You won't have it by Nekoma."**
 - **Sho asks (ch 10: "Somebody has to watch the left knee"): "What do I do? Starting today." Ukai's program: walk the hill every day, up, down, up, slow on the way down; land on both feet every time, everywhere; sleep. "Ask me again Wednesday."** Later chapters must show this work and the Wednesday follow-up. Notebook: *Coach saw it too. 1st step. Straight. Land on 2.* / the 2 tape numbers and the gap / *Hill. Slow down. Both feet. Sleep. Wednesday.*
 - Water break: "Kiyose! Tanaka-senpai said you wrote ACE on your form!" "I did." "I'M going to be the ace!" "I know. You told me on the stairs." "So you can't!" "I'd still like to." Kageyama: "Both of you are idiots." Noya: "A first year writing ACE? I like your guts!... But Karasuno's ace is Asahi-san." **Sho: "Then we'll both have to fight him for it. Hinata and me. When he's back." Noya: "...When he's back."** (Replaces the ledger's "Forms are a manifesto" / "Then I'll be the opposite. Literally.": Sho plays the wing, Nov 13; "190 on the form" is gone too.)
 - Suga goes to Ukai's side. **Kageyama: "Is it because of me? That you're going over there." Suga: "...After Date Tech. Every set I gave him, they were waiting. And when you came... Part of me was relieved... Relieved, Kageyama. That's a terrible thing for a setter to feel... But I still want to set to him again. If Asahi ever comes back, I want to be a setter he can trust. I can't get there sitting on the bench. Over there, I get to play."** Kageyama's short stiff bow. **Suga to Sho: "You noticed, didn't you. On Wednesday. The third high set I gave you. My hands held on to it." "I didn't tell anybody." "...Why?" "It was your set, senpai."** The wet laugh; 2 pats, too hard.

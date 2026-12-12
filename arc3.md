@@ -2763,7 +2763,7 @@ Bokuto was already at the net, bouncing. Akaashi was at the ball basket, sorting
 
 "Notebook!" said Kuroo. "You came. He's been begging for a digger for three days."
 
-"HEY HEY HEY!" Bokuto came around the end of the net at a jog and stopped right in front of Sho, beaming. Up close he was barely taller than Sho, and about three times as loud. "13! You came! What's your name?"
+"HEY HEY HEY!" Bokuto came around the end of the net at a jog and stopped right in front of Sho, beaming. Up close he was a little shorter than Sho, and about three times as loud, and he filled more of the gym. "13! You came! What's your name?"
 
 "Kiyose. Kiyose Sho."
 
@@ -3096,7 +3096,7 @@ Takeda-sensei wrote it on the clipboard.
 - Sho POV, nights 3 to 5 of the Shinzen camp (day 4 in brief). The eye: **invited on night 5, on Bokuto, and it came; no cost.** (Bible "Conditioned": "he can invite it in calm moments" begins here, early and once.) No status card.
 - **The 3rd gym (canon venue; details invented):** oldest building; gray-gold wooden floor; windows that don't close; stage with a dusty red curtain; lights on long wires; moths; cicadas. **Present nights 3 to 5: Bokuto, Akaashi, Kuroo, Lev** (Kuroo coaching Lev's blocking, canon). Tsukishima arrives only at the end of night 5. Hinata not there yet.
 - **Rules (Akaashi):** a dig counts if it goes up to the setter's spot on Sho's own side, settable; anything else is a touch. **Kuroo, landing, catches good digs and rolls them under the net.** Bokuto counts the floor ones ("You're counting the wrong thing, Bokuto-san." "I'm counting the *good* thing!").
-- **Night 3:** "Kiyose. Kiyose Sho." Bokuto: "My best cross." Akaashi: "It was line, Bokuto-san." Bokuto barely taller than Sho (185 vs 182), 3 times as loud. Line passed Sho's right hand. 4 touches in 20. Bokuto decides in the air. **1st dig on ball 38** (went where the shoulder pointed at the last instant); "One!... AKAASHI! HE DUG ONE!" Laughing on his back. Lev: "Why is he laughing?" Kuroo: "He's from Karasuno." **9:20 he leaves every night to call Mio at 9:30.** "Tomorrow... And you dig two."
+- **Night 3:** "Kiyose. Kiyose Sho." Bokuto: "My best cross." Akaashi: "It was line, Bokuto-san." Bokuto a little shorter than Sho (185 vs 188) and 3 times as loud, and fills more of the gym (Dec 12). Line passed Sho's right hand. 4 touches in 20. Bokuto decides in the air. **1st dig on ball 38** (went where the shoulder pointed at the last instant); "One!... AKAASHI! HE DUG ONE!" Laughing on his back. Lev: "Why is he laughing?" Kuroo: "He's from Karasuno." **9:20 he leaves every night to call Mio at 9:30.** "Tomorrow... And you dig two."
 - **Day 4:** Yaku's 10 again in 2 tries ("Hm"). Games lost, less badly. Hinata eyes open; Kageyama's set won't stop (theirs). Ubugawa's #9 looks at Sho and away.
 - **Night 4, Kuroo's shadow (Kagemane debut):** "You're reading Bokuto... Don't. Read me... I take his line away... Behind my hands, that's dead... The edge of it, just off my outside hand, that's where the ball comes when he tries to go around me. Stand on the edge of my shadow." "So you're crossing things out. For me." "Is that what it's called? Sounds clever. It's just blocking." (May notebook: *Kuroo's hands at the net, open early, steering instead of stopping.*) **Digs 1, 2, 3** off Kuroo's outside hand. "He wants 50!" "EVERYBODY wants 50!"
 - **Bokuto's sulk (canon trait; this instance invented, short):** rushed 3 balls (net, long, into Lev's hands); "Don't set me. I'm no good today." Kuroo sat down to wait. **Akaashi waited with the ball until Bokuto looked, then set a ball that was neither tight (cross) nor out (line): higher, slower, off the net, hanging; "It let Bokuto choose where to hit. It only told him to come."** Bokuto killed it into a light. "I set it, Bokuto-san." Satoshi at 19 (white shirt, navy 5) had been set "the next one a fraction higher" after a ball he should have killed; never asked who decided.
@@ -4102,7 +4102,7 @@ Kuroo came over and stood beside Sho at the net post, getting his breath back, a
 
 "Am I?" said Sho.
 
-Kuroo tilted his head and looked down at him, trying to work out how. Then he gave up.
+Kuroo tilted his head and looked at him sideways, trying to work out how. Then he gave up.
 
 "Dunno," he said, and went to drink.
 
@@ -5771,9 +5771,9 @@ Dad didn't say what it was for. He never did. He stood by the kitchen door frame
 
 Sho stood with his back to the frame and his heels against the wood. Dad put the flat of a book on his head, pressed it down, and drew a line under it. Then he took the book away, and took the tape measure from his pocket, and measured, and wrote beside the line.
 
-*183. Aug.*
+*188. Aug.*
 
-The last line, from April, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Sho's hip with *Sho 4* beside it in faded pencil.
+The line below it, April's and June's drawn one on top of the other, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Sho's hip with *Sho 4* beside it in faded pencil.
 
 "Mm," said Dad.
 
@@ -5841,7 +5841,7 @@ Downstairs the television was on, low, and Mom was saying something to Dad. Outs
 
 **Continuity (ch 52)**
 
-- Sho POV. **End of Arc 3.** The last night of the Shinzen camp (barbecue), then home the next day. Status card removed Nov 22 (grounded tone). Growth is on the page across the arc (serve, block, the eye settling, the map); height 182 to 183 (Dad's pencil).
+- Sho POV. **End of Arc 3.** The last night of the Shinzen camp (barbecue), then home the next day. Status card removed Nov 22 (grounded tone). Growth is on the page across the arc (serve, block, the eye settling, the map); height 187 to 188 (Dad's pencil; was 182 to 183, Ganesh, Dec 12).
 - **Barbecue (canon: the coaches host a barbecue at the end of the camp; managers; Nekoma has no manager; Daichi makes Tsukishima eat [memory]).** Fic: 5 schools; 4 oil-drum grills; Nekomata and Fukurodani's coach arguing over turning; Ukai turning things whenever; Takeda holding out a plate for each piece and bowing to Nekomata again and again ("Thank you. Truly. They're not the same team that got off the bus."); Nekomata's canon wish told in summary through Takeda to Ukai: both teams play their next match without being scared of anything and put everything they have into it (Dec 12, Ganesh call 4; checked against the wiki's Up Above episode page); Yamamoto in tears about managers, then guarding Kiyoko with Tanaka and Noya, arms folded (canon; Dec 12, Ganesh call 7); Lev on his 3rd plate. **Bokuto at the 3rd drum: 5 pieces on Sho's plate, "For your arms." "You need about a thousand more of those."** Akaashi rescuing burnt meat.
 - **The aces talk (canon: Bokuto on rivals around the country; top 3 Ushijima, Kiryu, Sakusa, Bokuto "top 5" [memory; speaker unconfirmed, fic: Kuroo pokes, Bokuto answers]):** "TOP 3 IS JUST 3 GUYS! 5 is MORE guys!" **Hinata: "He's who we have to beat to get to Tokyo."** Sho: the June newspaper photo of Ushijima (left arm drawn back; arc 2); "somebody had beaten Oikawa"; Sho's want (an ace's): "play all three of them, one day, and find out"; lists like that "got written again every year." **Asahi (ice pack, cabbage): "You want to be on that." "Yes." "Me too."** (ace to ace; ears pink).
 - **Kenma at the cooler: "Next time I'll watch your ears." "How did you know?" "You turned your head... The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved... You still do it."** (fic: Sho tilts his head toward a sound.) "Shoyo's more fun to play." "Everybody says that."
@@ -5850,7 +5850,7 @@ Downstairs the television was on, low, and Mom was saying something to Dad. Outs
 - **Mio at the genkan:** checked knees, forearms (bruise purple, dark edges: "Who did that?" "Bokuto-san."), then his eyes, his face in both hands (sticky, popsicle). "Okay." Mom: "Dinner before the bath." "You're thinner."
 - **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And then it went in the bench." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.* **1st time she asks what it looks like; Sho: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like Observation Haki. From One Piece."** (Mio: "From One Piece." She's been reading the manga all summer. It's her comparison, not what the eye is: Sho: "A very small one. It only lasts a second, and only on one person." Mio: "It still counts." Sho never calls it Haki himself.) **Mio's page: *OBSERVATION HAKI* in a box; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
 - **The magnet:** Spring High prelims in the autumn in Sendai; nationals in Tokyo in January (Daichi). **The fridge calendar is 1 year on 1 sheet (June, July and the first few days of August crossed out in red); Mio's round red bank magnet moved from August to the bare fridge door below December: "January."** Dad: "Mm."
-- **Dad's pencil:** kitchen door frame, *183. Aug.* (April mark 1 cm lower; *Sho 4* at hip height). "Your sister wants to know how high you can reach. She wants to mark it on the garage wall." "I'll find some chalk." (Reach page seed.)
+- **Dad's pencil:** kitchen door frame, *188. Aug.* (April and June marks 1 cm lower, one on top of the other; heights moved up 5 cm, Ganesh, Dec 12; *Sho 4* at hip height). "Your sister wants to know how high you can reach. She wants to mark it on the garage wall." "I'll find some chalk." (Reach page seed.)
 - **The old notebook is full** (last line on the bus: *Bokuto: line at match point. Correct. Platform: no.*; Hinata asleep on his shoulder). The June page reread. **Mio's gift: a new pale blue notebook, *SHO 2* on the cover ("I had 3. That's the good 1." "Don't put sad things on the 1st page.").**
 - **Page 1 of SHO 2 (ace lines):** *Reach: ___. (Measure Monday. Garage wall. Mio.)* / *Weight room. Mon, Wed, Fri. 40 min. Technique 1st. Write the numbers.* / *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* / *Arms. Enough to hold Bokuto's line. Then enough to hit it.* / *The bad ball. Ask for it.* / *1 more.* / *Play all 3 sets. In a match that counts.* Final image: the red magnet on the fridge door "on its own, past the end of the year."
 - Next: Arc 4 (Spring High prelims). Opens with the weight room under the old gym (Monday 7 a.m.; Ukai, Takeda's key; technique 1st, light loads) and the reach mark on the garage wall (Mio's *REACH* page, Dad's chalk). See the bible's "The ace path" (Arc 4 timeline) and the canon timeline for Arc 4.
