@@ -262,7 +262,7 @@ Rule for all of Arc 4: **nobody names it, nobody gets proof, each near-miss is 1
 | --- | --- | --- | --- | --- | --- |
 | **Oikawa** | Arc 2 "strange one"; Kageyama's "He sees it early"; the squint; months to think | "He reads bodies. Faster than anyone." Correct mechanism, no name | **Stops showing him things:** sets from the same body every time (his best skill), serves at Sho so he passes and can't run Getsuga, sets Kyoutani (noisy ghost) when Sho is back row | After the match, at a sink or a corridor: "You were early on everyone today, Tall-kun. Except me." (beat) "I've been working on that since June." And he keeps "play all 3 sets" paid: "All 3. Good." Then: "I still want to see what you look like when you can see." No more | **The mechanism** (bodies) |
 | **Tendou** | Sho going still before the swing; the early dig on Ushijima | "A reader. Like me, but he waits. Boring." He thinks it's guessing done slowly | Teases from the block, sings; guesses Sho's line twice (Kage Bunshin beats him once) | During the match, through the net: "Do you guess, 13? ... No. You wait. Waiting's boring~." After the set 5 dig on Ushijima: "Huh. That one wasn't a guess." He shrugs it off | **The kind** (another reader) |
-| **Washijo** | A 183 cm 1st year who holds Ushijima's spike and hits through a block | Height and power; dismisses reading as tricks | Notices only the ace | To his assistant: "Karasuno's 13. Where did he play in middle school?" (Sho didn't.) The man who only believes in power is the one who sees an ace. He never sees the eye | **The ace** (and nothing else, which is the joke) |
+| **Washijo** | A 188 cm 1st year who holds Ushijima's spike and hits through a block | Height and power; dismisses reading as tricks | Notices only the ace | To his assistant: "Karasuno's 13. Where did he play in middle school?" (Sho didn't.) The man who only believes in power is the one who sees an ace. He never sees the eye | **The ace** (and nothing else, which is the joke) |
 | **Ukai** | Everything; Takeda's "early" tally by set | IQ, plus "tired eyes" | Uses it: who to sub for receive, when to stop relying on it | "You're later on him than in the 1st." "Tired eyes." "Eyes." ... "Then hit." He's close to knowing it's a thing that tires. He chooses not to ask | **The cost** |
 | **Mio ("Observation Haki")** | All of it, by phone and at the final | It's a thing he has, it has a name now, it gets tired | Keeps the *OBSERVATION HAKI* page; watches the final from the stands with Mom and Dad; notices from the stands that his feet stop less in set 5 | "You stopped stopping." "Yes." "Did it get tired?" "Yes." "Did you?" "No." She's inside the secret; her role is to make the reader feel its size: a column of small numbers | **The truth** (she has it, and it's small) |
 | Kageyama | "He sees it early" (told Oikawa) | Same | Watches Sho's feet once; asks nothing | At most "You saw that early." "Sometimes." | |
@@ -276,7 +276,7 @@ Rule for all of Arc 4: **nobody names it, nobody gets proof, each near-miss is 1
 
 ## 8. Status card plan for Arc 4
 
-Start (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C, Block D, Set D, Mentality A, Shamelessness S. Eye: Conditioned (Elite Observational Genius). Meta Vision: Half map (Long-Term Strategic Scrutiny). 183 cm.
+Start (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C, Block D, Set D, Mentality A, Shamelessness S. Eye: Conditioned (Elite Observational Genius). Meta Vision: Half map (Long-Term Strategic Scrutiny). 188 cm.
 
 **3 cards in Arc 4. 4 rank changes.** Everything else stays, by design.
 
@@ -284,13 +284,13 @@ Start (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C,
 | --- | --- | --- | --- |
 | 1 | End of the **Ougiminami** chapter | **Meta Vision: Half map to Field map (Lv1)** | Tanaka's pointing drill 9/10; the radio noise drill; Yachi's top-down tape; the freeze in the match; the Noya rally; the notebook line |
 | 2 | End of the **Wakutani South** chapter | **Serve: C to B** | Jump float built over September and October: Mio counts on the garage wall (tape square, 10 tosses) and Takeda counts in the gym: in zone 3/10, then 6/10, then 8/10. Match debut at Johzenji (1 ace, 1 net). At Wakutani, a run of 4 serves in set 3, 1 ace, 2 that break the pass, while Karasuno are without Daichi. Ukai: "Again." |
-| 3 | End of the **final** (end of Arc 4) | **Power: C to B**; height 183 to 184 (Dad's pencil, *184. Nov.*) | The weight room log (squat and Nordic numbers in SHO 2; goblet squat to front squat; push-ups to light bench; 3 x 40 min a week for 10 weeks; knee told to Coach 1st in October and handled); the reach mark (318 to 325 on the garage wall, Mio's chalk); in the final: Tekkai holds Ushijima's spike in set 5, the "1 more" kill in set 4, a tool off a real Shiratorizawa block. Power B means "a volleyball arm swing that holds and hits through", earned as both |
+| 3 | End of the **final** (end of Arc 4) | **Power: C to B**; height 188 to 189 (Dad's pencil, *189. Nov.*) | The weight room log (squat and Nordic numbers in SHO 2; goblet squat to front squat; push-ups to light bench; 3 x 40 min a week for 10 weeks; knee told to Coach 1st in October and handled); the reach mark (318 to 325 on the garage wall, Mio's chalk); in the final: Tekkai holds Ushijima's spike in set 5, the "1 more" kill in set 4, a tool off a real Shiratorizawa block. Power B means "a volleyball arm swing that holds and hits through", earned as both |
 
 Card 3 sample:
 
 ```
 [Kiyose Sho]
-Age: 15 | Height: 184cm (from 183) | Karasuno #13
+Age: 15 | Height: 189cm (from 188) | Karasuno #13
 Power: B (from C)   Jump: B   Speed: C   Stamina: B
 Reception: C   Serve: B   Block: D   Set: D
 Mentality: A   Shamelessness: S
@@ -366,5 +366,5 @@ Keep about 1 eye moment per match on the page, often 0. Each one changes nothing
 2. Ace path, "The eye and the map, for attack": replace "the blockers' hands a blink early (Arc 4 seed)" with "Arc 4: blockers stay dark; the early dig buys the transition approach; the map shows the hole. Arc 5 decides blockers at 0.5 s."
 3. Meta Vision, Field map Lv1: "Both sides top-down, updated per touch; freezes while the eye fires (no rebuild needed); shrinks to Half map when tired."
 4. New table "Arc 4 weapons": Kagura Shingan, Shunpo, Mirage Tempo, Getsuga, Kage Bunshin, Tekkai, with debuts.
-5. Status card plan, Arc 4: Ougiminami (Field map Lv1), Wakutani South (Serve B), final (Power B, 184 cm).
+5. Status card plan, Arc 4: Ougiminami (Field map Lv1), Wakutani South (Serve B), final (Power B, 189 cm).
 6. Canon flag for the canon agent: round order and venue of Ougiminami and Kakugawa (search snippets conflict: the fandom wiki calls Ougiminami Karasuno's 1st prelim match and a 2nd-round match [web: haikyuu.fandom.com/wiki/Karasuno_vs_Ohgiminami, via search]; volume blurbs name Johzenji the 1st opponent of the October qualifying rounds [web: bookwalker.com/volume/2VCTBWJXSWJG/haikyu-vol-13, via search]; likely a 2-stage tournament [unsure]). Tendou's "Guess Monster" guess blocking [web: itechpost.com Season 3 ep 3 to 4 summary, via search; myanimelist.net/character/128987]. Ushijima's spike speed [unsure].

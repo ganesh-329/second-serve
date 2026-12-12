@@ -310,7 +310,7 @@ Past decisions aren't automatically right. Each item: the quote, the damage, the
     Recommendation: keep the digger and "1 more"; Bokuto's loudest attention goes back to Hinata from ch 46 (D050-01).
 18. **Bible, Body:** "nothing trained under them: he quit every sport by 12."
     Damage: Ganesh says the body from various clubs is "actually decent".
-    Decided Dec 12 (Question 6): "soccer for stamina, swimming and kendo besides; good lungs and legs, no strength, no volleyball; 182 cm with room to grow".
+    Decided Dec 12 (Question 6): "soccer for stamina, swimming and kendo besides; good lungs and legs, no strength, no volleyball; 182 cm with room to grow". (Height changed Dec 12, 14:10 UTC: 187 in April; see the bible's Player heights.)
 19. **07_training.md:** "Rest: Sunday is off except the walk."
     Damage: Ganesh pictures him training "in weekends alone"; Arc 4's week has no solo time.
     Decided Dec 12 (Question 7): Sunday rest with light exercise, stretching and his diet; Shimada's Sundays short; Saturday is his solo practice.
@@ -482,6 +482,9 @@ Recorded from his answers to the full review's questions (12:32 to 12:35 UTC). P
 - **Ikkei's second visit (Ganesh, Dec 12).** Planned for Arc 4; `planning/arc4/10_structure.md` already has it as ch 62 ("Ikkei").
 - **Tsukishima POV (Ganesh, Dec 12).** Why Tsukishima stops staying late gets one passing beat in Arc 3 (ch 44, on Sho's walk to the third gym, Dec 12 chapter pass); the full scene, with Akiteru, waits for the later Tsukishima POV chapter, with the moonrise night above.
 - **Kakugawa (Ganesh, Dec 12).** Kakugawa is the prelim match with no Sho on court. The Arc 4 ch 56 beats that put him in for Tanaka move to another match when the Arc 4 work starts.
+- **Arc 4 home and health (Ganesh, Dec 12, 14:11 UTC).** Sho looks after his health and food in Arc 4, lightly and on the side, never deep or preachy. Dad measures his height at the door frame again. There are family scenes when he comes home, with Dad and Mom speaking, maybe a POV.
+- **Sho's height (Ganesh, Dec 12, 14:05 to 14:10 UTC).** Sho is 187 in April, 1 cm under Tsukishima, 188 in August and 190 by nationals; later years end 1 to 2 cm over Tsukishima (bible, Player heights). Only the family tracks the numbers; Dad's pencil turns up now and then.
+- **To do: training research for Sho (Ganesh, Dec 12, 14:12 UTC; after the Duet credit resets).** Not started. A sourced reference file for his 2nd and 3rd year plans: jump and approach; reach; hang time; safe strength for a growing teen; landing and knee care; serves; blocking; receive; recovery; food for growth (practical food for a 15 to 17 year old athlete in Japan: rice, protein, timing); the Japanese high-school season.
 - **Kageyama's back-row ball (Ganesh, Dec 12).** Arc 4 ch 58 (and `06_soul.md`) rebase the high back-row ball on ch 51's decoy run: "The run from the back. At Fukurodani. At match point." "They believed it." "Next time I'm setting it."
 
 ---

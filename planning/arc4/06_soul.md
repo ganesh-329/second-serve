@@ -14,7 +14,7 @@ Tags: [bible], [ch N] = established in the fic. [memory] = canon detail from mem
 
 ## 0. The starting line (end of ch 45)
 
-- **Body:** 183 cm. Power C, Jump B. Spike reach about 318 (bible target; not yet measured on the page). The forearm bruise from Bokuto's last ball is the size of a hand, purple. His arms "gave a few degrees" [ch 44]. He knows exactly why.
+- **Body:** 188 cm. Power C, Jump B. Spike reach about 318 (bible target; not yet measured on the page). The forearm bruise from Bokuto's last ball is the size of a hand, purple. His arms "gave a few degrees" [ch 44]. He knows exactly why.
 - **Mind:** Mentality A. He laughed up the hill after losing. The eye is a muscle now (Conditioned), tired like legs, nothing more. He refused the analyst's job to Nekomata's face ("I'd rather play") and caught his thumb making the rewind motion [ch 39].
 - **What he said aloud for the 1st time in this life:** "Matsumoto. Number 5... His knee." To Hinata, on a step, with his left hand on his left knee [ch 45]. Hinata: "I'll remember him."
 - **Promises on the books:** hand up at the burning (barely used); Coach 1st, same day; Mom the same day; Mio "all of it" after; *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* (SHO 2, page 1).
@@ -220,7 +220,7 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 
 **Beat 11. Hinata's bad ball (day 1, vs Ougiminami)**
 - Field map Lv1 forms here (power agent). The map shows him the whole court, and in it, Hinata running for the bad ball. Sho is closer. The ball would be his.
-- He shouts "HINATA!" and goes up past it as the decoy, a 183 cm decoy, and Ougiminami's block follows him. Hinata kills it.
+- He shouts "HINATA!" and goes up past it as the decoy, a 188 cm decoy, and Ougiminami's block follows him. Hinata kills it.
 - Pays "the next bad 1 is mine" [ch 43, ch 44] in the 1st match that counts, freely. The giving costs him nothing he says; he wanted it.
 
 > Hinata landed and turned round and stared at him.
@@ -478,7 +478,7 @@ Hinata, mid-practice, sweating:
 - **Puddings:** 1 reversal (Mio pays him, beat 10). No new running ledger.
 - **Dad's chalk and boxes:** chalk (beat 2), 40 box (beat 3), 30 box "For landings" (beat 9). Dad in the stands at Seijoh and the final, newspaper folded small.
 - **Mom:** food is the program. Up earlier for a 2nd onigiri for after the 7 a.m. lift (never mentioned by anyone). "Left," on the knee morning. The calendar at the end.
-- **Dad's pencil:** a new door-frame line near the end (184?) only if the power agent wants a height change; otherwise skip.
+- **Dad's pencil:** a new door-frame line near the end (189?) only if the power agent wants a height change; otherwise skip.
 
 ---
 

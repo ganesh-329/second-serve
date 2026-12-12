@@ -50,7 +50,7 @@ Blue Lock. Sho knows nothing of canon events or characters, or what
 his eyes are.
  
 SHO
-- Body (user, Nov 22): tall (182 cm) and long-armed, with a decent
+- Body (user, Nov 22): tall (187 cm) and long-armed, with a decent
   body (a year of soccer, some swimming and kendo; Dec 12) and no
   volleyball base under it. His mind is ahead of his body, and the body earns what the
   mind knows: weak strength, stamina that fails under match
@@ -559,7 +559,7 @@ These are the story's own rules. Canon never overrides them, and they never over
 | Before the hit | An ordinary kid who played soccer for a year, swam until 10 and did some kendo, quit every sport by 12, and never cared about volleyball |
 | After the hit | One person with both lives in his head: Sho's 15 years and Satoshi's 29. His family is his own, and he knows them |
 | Age / school | 15, Karasuno 1st year, class 1-5 (Yachi's class) |
-| Height | 182cm, still growing |
+| Height | 187cm, still growing (1 cm under Tsukishima; Ganesh, Dec 12) |
 | Position | Sub ace until Nationals, rotation sub for Asahi and Tanaka (also Tsukishima or Hinata when needed, never Daichi or Kageyama), takes back-row receive, all-rounder goal |
 | Jersey | 13 (1 to 12 are taken) |
 | Family | Warm, loving mother and father; little sister Kiyose Mio (10); house a short walk from Karasuno |
@@ -568,11 +568,11 @@ These are the story's own rules. Canon never overrides them, and they never over
 
 ### Player heights (cm)
 
-Players only: Sho and the Karasuno roster. Added Dec 12 at Ganesh's request. Canon numbers come from each character's wiki page in the repo's dump (infobox: April 2012 and a mid-November 2012 profile). Canon gives no summer number, so the after-Arc-3 column carries April forward, and the nationals column (January) carries the November profile forward. Sho's after-Arc-3 number is on the page (Dad's pencil, ch 52); his nationals number is a proposal until Ganesh picks it.
+Players only: Sho and the Karasuno roster. Added Dec 12 at Ganesh's request. Canon numbers come from each character's wiki page in the repo's dump (infobox: April 2012 and a mid-November 2012 profile). Canon gives no summer number, so the after-Arc-3 column carries April forward, and the nationals column (January) carries the November profile forward. Sho's numbers are Ganesh's (Dec 12): 187 in April, 1 cm under Tsukishima; his April and August numbers are on the page as Dad's pencil lines.
 
 | Player | Start (April, 1st year) | After Arc 3 (August) | Nationals (January) |
 | --- | --- | --- | --- |
-| Kiyose Sho | 182 (ch 2, *182. Apr.*) | 183 (ch 52, *183. Aug.*) | 184, proposed (Arc 4 plans put 184 on Dad's pencil in the autumn) |
+| Kiyose Sho | 187 (ch 2, *187. Apr.*) | 188 (ch 52, *188. Aug.*) | 190 (Ganesh, Dec 12) |
 | Sawamura Daichi | 176.8 (Apr) | 176.8 (carried) | 176.7 (Nov) |
 | Sugawara Koushi | 174.3 (Apr) | 174.3 (carried) | 174.6 (Nov) |
 | Azumane Asahi | 184.7 (Apr) | 184.7 (carried) | 186.4 (Nov) |
@@ -587,10 +587,20 @@ Players only: Sho and the Karasuno roster. Added Dec 12 at Ganesh's request. Can
 | Yamaguchi Tadashi | 179.5 (Apr) | 179.5 (carried) | 180.0 (Nov) |
 
 Prose rounds these to whole centimeters (Hinata 163, Tsukishima 188). Daichi's November number is 0.1 below April in canon; keep it as canon has it.
+
+Sho's growth (Ganesh, Dec 12): he starts 1 cm under Tsukishima and is level with him by nationals. Only Dad and the family track the numbers, on the kitchen door frame; nobody at the club needs to know them. Dad's door-frame measurings are a small, wholesome thread for readers, dropped in now and then. The pencil lines for the page: *187. Apr.* (ch 2), *187. Jun.* (ch 35, on top of April's line), *188. Aug.* (ch 52); Arc 4 plans: *189. Oct.* (Oct 1); nationals 190.
+
+| Sho | April | August | January (nationals) |
+| --- | --- | --- | --- |
+| 1st year | 187 | 188 | 190 |
+| 2nd year (proposed) | 190 | 191 | 191 |
+| 3rd year (proposed) | 191 | 192 | 192 |
+
+The 2nd and 3rd year numbers are a proposal for Ganesh: growth slows after 16, and Sho ends 1 to 2 cm over Tsukishima, as Ganesh allowed. Canon gives Tsukishima no high-school number after November of his 1st year, so his 190.1 is carried.
  
 ### Body
  
-**Rewritten Nov 22 (user decision; replaces the old "scaled-down Toji" body).** Sho is 182 cm with long arms and long legs, and a decent body under them (Ganesh, Dec 12): a year of soccer gave him good lungs, with swimming and some kendo besides, and he quit every sport by 12. No strength and no volleyball. Satoshi's experience gives him an enormous head start in understanding volleyball. His body still has to earn the right to do what his mind understands. His speed and reflexes are ordinary for a tall 15-year-old.
+**Rewritten Nov 22 (user decision; replaces the old "scaled-down Toji" body).** Sho is 187 cm with long arms and long legs, and a decent body under them (Ganesh, Dec 12): a year of soccer gave him good lungs, with swimming and some kendo besides, and he quit every sport by 12. No strength and no volleyball. Satoshi's experience gives him an enormous head start in understanding volleyball. His body still has to earn the right to do what his mind understands. His speed and reflexes are ordinary for a tall 15-year-old.
 
 Measurable weaknesses, shown on the page and fixed by training over time:
 
@@ -1020,7 +1030,7 @@ The doctor's limits from ch 35 lift as the eyes adapt: Brock string with Dad hol
 | **Arm swing and hitting** | Bow and arrow, high elbow, contact at full reach in front of the hitting shoulder, wrist snap. **The same approach for line and cross** (he knows tells, so he builds an approach nobody can read: the mirror of Kenma and Akaashi reading him). Tool the block (wipe off the outside hand: he did it to Kuroo in arc 1). Roll shot and off-speed (Blind Spot). **The high ball out of system**, the ace's real job: kill the bad set when everything's gone wrong (Asahi's soul). **Back-row attack** (pipe and D), because he lives in the back row: pass, then attack from behind the 3 m line. Transition footwork after a dig | Kills off bad sets out of 10; hitting error rate; tooled blocks |
 | **Serve** | Float targeting now (Sogeking). **Jump float** in Arc 4, his own (Asahi owns Karasuno's jump spin serve; Yamaguchi owns the float). A jump spin serve in his 2nd year | Serves in out of 10, aimed |
 | **The eye and the map, for attack** | Reading the block instead of the hitter (Arc 4 rule, Nov 12: the eye never reads blockers in Arc 4; the map reads the block; blocker reads wait for Inarizaki). Original seed: the blockers' hands a blink early (Arc 4 seed; the eye stays rare and uninvited there). At Inarizaki the eye may start reading a blocker, if training has earned it (no levels). The map shows the hole; the arm finds it. "The ace who sees" | (story beats, not numbers) |
-| **Body and recovery** | Food (Mom's rice and onigiri, protein, "eat, that's training" from Ukai); sleep; growth (182 cm, still growing; about 185 to 187 by 3rd year); the knee rule above; eye rest stays as before | Height on the kitchen door frame (Dad's pencil) |
+| **Body and recovery** | Food (Mom's rice and onigiri, protein, "eat, that's training" from Ukai); sleep; growth (187 cm in April, 188 in August, 190 by nationals, about 192 by 3rd year; see Player heights); the knee rule above; eye rest stays as before | Height on the kitchen door frame (Dad's pencil) |
 
 **Who helps (each from their own want; protected moments stay with their owners).**
 - **Ukai:** approves and cuts the program; builds the on-court ace work; decides minutes. His want: to be a real coach. Planting an ace is coach's work his grandfather would respect. Gets the weight-room key through Takeda.
@@ -1033,7 +1043,7 @@ The doctor's limits from ch 35 lift as the eyes adapt: Brock string with Dad hol
 
 **Timeline.**
 - **Arc 3 (rest of it, ch 45 to 52): seed only, lightly.** Ch 45 (Ukai POV): Ukai watches his arm swing in warm-up and admits he's been using an ace as a passer with a serve; asks Takeda about a weight room. Asahi stays the ace this year, and Ukai tells him so; Tanaka works to win his place back, one step at a time (Dec 12). Ch 50 to 51: on the last day Sho plays wing and gets the high bad ball at least once (1 kill, 1 blocked). Ch 52 (barbecue): the aces talk (top 3 aces), Satoshi's reaction is an ace's; the new notebook's 1st page carries ace lines (reach, the knee rule, "1 more").
-- **Arc 4 (Spring High prelims):** the program on the page: weight room 3 times a week; approach and reach marks; jump float; the knee moment (tells Coach 1st); plays wing for Tanaka and Asahi more; back-row attack becomes a weapon; **the 1st "1 more"**. By the end of Arc 4 his arms and serve are visibly stronger, shown in numbers on the page.
+- **Arc 4 (Spring High prelims):** the program on the page: weight room 3 times a week; approach and reach marks; jump float; the knee moment (tells Coach 1st); plays wing for Tanaka and Asahi more; back-row attack becomes a weapon; **the 1st "1 more"**. By the end of Arc 4 his arms and serve are visibly stronger, shown in numbers on the page. [FUTURE] (Ganesh, Dec 12) Sho looks after his health and food in Arc 4, lightly and on the side, never deep or preachy; Dad measures him at the door frame again; there are family scenes when he comes home, with Dad and Mom speaking, maybe a POV.
 - **Arc 5 (Spring High nationals):** sub ace who matters; Karasuno reach the final and lose it (Ganesh, Dec 10).
 - **2nd year:** Karasuno's ace, with the arms and jump to match. **3rd year:** ace and captain (Ganesh, Dec 10). See `planning/future/LONG_TERM_DIRECTION.md`.
 
@@ -1112,7 +1122,7 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 | 4 | Mon Sep 9 to Sun Sep 15 | **1L** | Culture festival Sat-Sun 14-15 [design, optional]; Sun: 320 | opening of 58 |
 | 5 | Mon Sep 16 (holiday) to Sun Sep 22 | CW | Landings on tape earn depth jumps; Kageyama's high ball; Asahi's feet; 321 | 58 |
 | 6 | **Mon Sep 23 (Equinox)** to Sun Sep 29 | CW x3 | Practice match vs Date Tech [invented]; jump ledger 152; **Thu Sep 26: the knee**; Fri on: Takeda's clipboard | 59, 60, 61 |
-| 7 | Mon Sep 30 to Sun Oct 6 | inside 59 | Stairs 0; approach jumps back; Dad's pencil *184. Oct.* (Tue Oct 1); clubs stop Fri Oct 4 | 61 |
+| 7 | Mon Sep 30 to Sun Oct 6 | inside 59 | Stairs 0; approach jumps back; Dad's pencil *189. Oct.* (Tue Oct 1); clubs stop Fri Oct 4 | 61 |
 | 8 | Mon Oct 7 to Sun Oct 13 | **1L**, then CW | Midterms Tue 8 to Fri 11 (1L); Fri night Nordics on the tatami; **Sat Oct 12: Ikkei** | 62 |
 | 9 | Mon Oct 14 (Sports Day) to Sun Oct 20 | CW | High bad ball 6/10 on the whiteboard; Asahi; "That's 10. Go home."; 323 | 63 |
 | 10 | Mon Oct 21 to Thu Oct 24 | 1L, then short CW | Taper (1L); **Thu: porch light 325**; the night before | 64 |
@@ -1178,7 +1188,7 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 
 ### Status cards (retired Nov 22)
 
-- None. Ch 55's map, ch 66's serve and height 184 (Dad's pencil, Oct 1), and ch 74's stronger arms show on the page as numbers and coach feedback.
+- None. Ch 55's map, ch 66's serve and height 189 (Dad's pencil, Oct 1), and ch 74's stronger arms show on the page as numbers and coach feedback.
 
 ### POV chapters
 

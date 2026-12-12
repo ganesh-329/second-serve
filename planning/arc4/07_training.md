@@ -18,7 +18,7 @@ Agent 7 of 10. Tags: [web: URL] = found in a search result or page this session;
 | --- | --- | --- | --- |
 | **Takeda** | Weight room: loads, sets, reps, Nordic reps; in the knee week, Sho's morning pain scores | A clipboard with a Karasuno sticker, and the library's sports-science book with bus tickets as bookmarks | He wants to be useful to the club in volleyball terms. The weight room is the first part of volleyball he can learn from a book faster than anyone else |
 | **Mio** | Spike reach on the garage wall (*REACH* page), band rotations at home, and later the *KNEE* column | *THINGS HE DOES*, the *REACH* page; Dad's chalk and tape measure | She wants him to keep the thing that made him come alive. Measuring is how she watches over it without saying so |
-| **Dad** | Height on the kitchen door frame | Pencil marks, *183. Aug.* | "Mm." He builds things instead of talking: a plyo box, later a wedge |
+| **Dad** | Height on the kitchen door frame | Pencil marks, *188. Aug.* | "Mm." He builds things instead of talking: a plyo box, later a wedge |
 | **Mom** | Body weight, on the fridge calendar, Sundays | Small numbers in the corner of each Sunday square | She notices everything ("You're thinner", ch 45) and acts instead of asking |
 | **Tanaka (chalk)** | Jump floats in, then in the target zone, out of 10 | Chalk tallies on the gym wall by the storage room door, the same wall his sound-read scores went on in Arc 3 | His own line shot and his own pride: he wants the kid to earn the wing, and he wants to be the one who saw it first |
 | **Yachi (camcorder)** | Landings held 3 seconds with the knee over the toes (left and right), back-row takeoff foot faults | The *KARASUNO H.S. AV ROOM* camcorder, played back on the step by the side door | She wants to be useful and to belong. Frame-by-frame was already her job in ch 34 |
@@ -54,9 +54,9 @@ Agent 7 of 10. Tags: [web: URL] = found in a search result or page this session;
 | Topic | What's real | Limits | In the fic |
 | --- | --- | --- | --- |
 | Youth strength training | Supervised resistance training is relatively safe for youth; technique over load, never trade technique for added resistance; beginners do few reps with feedback on every rep of multi-joint lifts; 1RM testing unnecessary for low training age; later 2-4 sets of 6-12 at low-moderate intensity [web: https://pubmed.ncbi.nlm.nih.gov/19620931/ ; https://www.nsca.com/education/articles/why-youth-strength-and-conditioning-matters ; summary of the 2014 consensus, https://g-se.com/uploads/blog_adjuntos/br_j_sports_med_2014_lloyd_498_505.pdf] | Position statements, not one program | Ukai and Takeda's rules: no maxes, 3 sets, the bar alone for 2 weeks, every rep watched |
-| Plyometrics and jump | Adolescent plyometric training gives a large jump benefit; volleyball subgroup SMD about 0.90; biggest gains over 10 to 26 weeks; about 4 sets linked to the best jump results in male adolescents [web: https://www.jssm.org/jssm-24-406.xml-Fulltext ; https://peerj.com/reviewer-match/129815]; a 2025 meta-analysis: countermovement jump +2.2 (cm, units not shown in the snippet) [web: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1639477/pdf] | Effect sizes, not centimeters for volleyball | 10 weeks is enough for a real but small change. **318 to 325 is honest only if the 7 cm come from 3 places:** about 1 cm from growth (183 to 184), about 2 to 3 cm from strength and plyos, about 3 cm from approach technique (penultimate step, arm drive) [design] |
+| Plyometrics and jump | Adolescent plyometric training gives a large jump benefit; volleyball subgroup SMD about 0.90; biggest gains over 10 to 26 weeks; about 4 sets linked to the best jump results in male adolescents [web: https://www.jssm.org/jssm-24-406.xml-Fulltext ; https://peerj.com/reviewer-match/129815]; a 2025 meta-analysis: countermovement jump +2.2 (cm, units not shown in the snippet) [web: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1639477/pdf] | Effect sizes, not centimeters for volleyball | 10 weeks is enough for a real but small change. **318 to 325 is honest only if the 7 cm come from 3 places:** about 1 cm from growth (188 to 189), about 2 to 3 cm from strength and plyos, about 3 cm from approach technique (penultimate step, arm drive) [design] |
 | Jump float progression | Standing float first; add a small hop, then a full jump; 3-step footwork like an attack but subdued; the toss is the biggest factor; same contact as the standing float [web: https://www.theartofcoachingvolleyball.com/how-to-teach-the-jump-float-serve/ ; https://www.theartofcoachingvolleyball.com/footwork-for-the-jump-float/ ; https://coachingvb.com/serving-stand-or-jump] | Coaching blogs | Weeks 3 to 6 and 8 to 10 |
-| Growth-related anterior knee pain | Sinding-Larsen-Johansson (lower pole of the kneecap) and Osgood-Schlatter (top of the shin) are growth-related traction problems linked to jumping sports including volleyball; worse during and after jumping; relative rest and activity modification are the core; ice for flare-ups; complete rest generally discouraged; most resolve [web: https://www.fittoplay.org/body-parts/knee/osgood-schlatter-and-sinding-larsen-johansson-syndrome ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7137138 ; https://www.sfh-tr.nhs.uk/media/3768/osgood-schlatters-disease.pdf] | SLJ is commonest at 10 to 13 | At 15 and 184 cm, the honest label is "the tendon below the kneecap is irritated where it attaches" (early jumper's knee in a growing boy). Never named on the page |
+| Growth-related anterior knee pain | Sinding-Larsen-Johansson (lower pole of the kneecap) and Osgood-Schlatter (top of the shin) are growth-related traction problems linked to jumping sports including volleyball; worse during and after jumping; relative rest and activity modification are the core; ice for flare-ups; complete rest generally discouraged; most resolve [web: https://www.fittoplay.org/body-parts/knee/osgood-schlatter-and-sinding-larsen-johansson-syndrome ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7137138 ; https://www.sfh-tr.nhs.uk/media/3768/osgood-schlatters-disease.pdf] | SLJ is commonest at 10 to 13 | At 15 and 189 cm, the honest label is "the tendon below the kneecap is irritated where it attaches" (early jumper's knee in a growing boy). Never named on the page |
 | Patellar tendinopathy management | Most common in young jumping men 15 to 30; pain-monitoring model (activity allowed if pain stays low and is back to baseline within 24 hours); single-leg decline squat on a wedge as the daily test; isometric holds (about 5 x 45 s at 30-60 degrees knee bend) used for short-term pain relief, small studies [web: https://physiotutors.com/conditions/patellar-tendinopathy/ ; https://link.springer.com/article/10.1186/s40814-021-00792-5 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9528703/table/i1938-162X-57-7-621-t02 ; https://www.sportsinjurybulletin.com/jumpers-knee-an-in-season-management-approach/] | Mostly adult data; isometric pain relief evidence is mixed | Ukai's knee plan, section 5 |
 | Sleep, protein | Teenagers need about 8 to 10 hours; protein about 1.2 to 1.6 g/kg for young athletes | [memory] | Bed 22:00, up about 6:00; Mom's extra onigiri and eggs |
 
@@ -164,7 +164,7 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | --- | --- | --- |
 | Mon 29 | Stairs 0, wedge 1. Weight room: front squat stays at 40 kg (pain under 3, settles by the next morning, so the squat is allowed); depth jumps stay off | Takeda |
 | Tue 30 | Approach jumps back at half volume, 15. Jump float: standing float only, and **the toss gets fixed standing still**, which is the silver lining Sho sees as an analyst | **Tanaka's chalk: standing float into zone 1, 7/10** |
-| **Wed Oct 1** | **Dad's pencil: 184. Oct.** (Mio insists on the 1st of the month.) Sho does the arithmetic in his head: 1 cm in 6 weeks plus 150 jumps a day. That's the knee, explained to him by a pencil line, and he says nothing | **Dad: 184**, 1 short scene at the door frame or 1L |
+| **Wed Oct 1** | **Dad's pencil: 189. Oct.** (Mio insists on the 1st of the month.) Sho does the arithmetic in his head: 1 cm in 6 weeks plus 150 jumps a day. That's the knee, explained to him by a pencil line, and he says nothing | **Dad: 189**, 1 short scene at the door frame or 1L |
 | Thu 2 | Stairs 0, wedge 0. Jump float back, 20 | Tanaka: 6/10 in (rusty) |
 | Fri 3 to Fri 10 | **Clubs stop for exam week.** The weight room is a club activity, so it's locked. Takeda gives Sho the clipboard to keep for the week | |
 
@@ -266,7 +266,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 | Upper body | Push-ups; bench bar 20 kg; pull-ups 4 | Bench 30 kg; pull-ups 6 | Unchanged | **Bench 45 kg 3 x 6; pull-ups 9** | Takeda |
 | Shoulder armor | Bands 3 x 15 | Daily | Daily | Daily (never missed; Mio's check marks fill a page) | Mio |
 | Spike reach | **318** (standing 238) | 318, 320, 321 | No jump | 321, 323, **325** | Mio, garage wall |
-| Height | 183 (Aug) | | **184 (Oct 1)** | 184 | Dad's pencil |
+| Height | 188 (Aug) | | **189 (Oct 1)** | 189 | Dad's pencil |
 | Weight | 69.0 | 69.6, 70.4 | | 71.2, 71.8 (Ukai's "5 kilos" isn't reached; 3 is honest) | Mom, fridge calendar |
 | Jump float | Standing only | Hop 4/10 in; 3-step 6/10 | Standing float, toss fixed: 7/10 in zone | **8/10 in, 5/10 in the zone** | Tanaka's chalk |
 | Back-row attack | None | 3 foot faults in 10 (wk 5) | Off | **0 in 10; 4 kills in 10** | Yachi's camcorder |
@@ -293,7 +293,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 - **Food:** Mom's onigiri before the weight room (2, salmon and umeboshi), a 3rd at the 10:00 break, eggs and natto at breakfast, rice at every meal. Ukai's line from the ace path, once: "Eat. That's training." The Sakanoshita meat bun stays 120 yen; the haggling is a running 1-line joke, never a scene.
 - **Sleep:** bed 22:00 on school nights, up 5:50 on weight-room days, about 8 hours. He wants to stay up with tape; the timer and Mom stop him.
 - **Rest:** Sunday is off except the walk. No weight room the day before a match. Exam week is a forced deload, and the program treats it as one.
-- **Growth:** 183 (Aug) to 184 (Oct 1). Use it once, at the door frame in week 7, as the quiet explanation for the knee.
+- **Growth:** 188 (Aug) to 189 (Oct 1). Use it once, at the door frame in week 7, as the quiet explanation for the knee.
 
 ---
 
@@ -307,7 +307,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 | 4 | Sep 8 to 14 | **CW (school chapter)** | Culture festival; 1 training line at most | Mio: 320 |
 | 5 | Sep 15 to 21 | **CW** | Landings on tape earn the depth jumps; Asahi's feet | Yachi: left 10/10; Mio: 321 |
 | 6 | Sep 22 to 28 | **CW (the knee)** | Told before practice; Ukai's plan; optional clinic; Mio's *KNEE* page | Takeda: stairs 2, wedge 3 |
-| 7 | Sep 29 to Oct 5 | 1L (or a short Takeda POV) | Back by numbers; the door frame | Dad: 184 |
+| 7 | Sep 29 to Oct 5 | 1L (or a short Takeda POV) | Back by numbers; the door frame | Dad: 189 |
 | 8 | Oct 6 to 12 | Short CW or folded | Exam week; Dad holds his ankles | Mio: Nordics 3 to the floor; 321 "same" |
 | 9 | Oct 13 to 19 | **CW** | The high bad ball, Asahi, the seeded "1 more" | Ukai: 6/10 on the whiteboard; Mio: 323 |
 | 10 | Oct 20 to 24 | Short CW (night before) | Taper; porch light | Mio: 325 |
@@ -322,7 +322,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 - **Serve C to B:** earned when the jump float wins points in a match that counts. Best home: the Wakutani South match (Oct 25) or Johzenji, so Yamaguchi's float vs Seijoh stays his alone. Training evidence on the page: Tanaka's chalk 8/10, 5/10 in the zone (week 9).
 - **Power C to B:** earned in the final vs Shiratorizawa, on a high bad ball through or off a real block, ideally the 1st "1 more" kill. Training evidence: Takeda's log (10 kg goblet to 52.5 kg front squat; 0 to 3 x 3 Nordics) and Ukai's 6/10. The Bokuto line ("Get bigger arms!") pays here; don't award it on the gym numbers alone.
 - **Jump stays B.** 318 to 325 is real progress inside a grade (bible: 335 in 2nd year, Jump B to A then).
-- **Height 184** on whichever card comes next.
+- **Height 189** on whichever card comes next.
 - No card for the knee week. Nothing changed rank; something changed in Satoshi.
 
 ---

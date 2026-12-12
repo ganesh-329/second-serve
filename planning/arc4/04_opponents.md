@@ -52,7 +52,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 ## 2. Calendar and bracket (canon check)
 
 - **Structure.** Karasuno skips round 1 as an Inter-High top-16 team [fic ch 45 row / bible canon timeline]. Their 1st match is round 2 vs **Ougiminami**, then **Kakugawa** in the final of their group; winning the group sends them to the **representative decision round** [web: 1, 2, 3]. The decision round is Johzenji, Wakutani South (quarterfinal), Seijoh (semifinal), Shiratorizawa (final) [web: 4, 6, 7; bible timeline].
-- **Timing.** I could not confirm the dates. My memory: the 1st stage happens soon after the camp (late summer) and the decision round is weeks later, in the autumn (October or early November) [memory, unsure on exact dates]. For the fic that gap is the weight-room block, the reach marks, the knee moment, and the practice match below. The final should land in early November so Dad's pencil can read *184. Nov.* (05's card plan).
+- **Timing.** I could not confirm the dates. My memory: the 1st stage happens soon after the camp (late summer) and the decision round is weeks later, in the autumn (October or early November) [memory, unsure on exact dates]. For the fic that gap is the weight-room block, the reach marks, the knee moment, and the practice match below. The final should land in early November so Dad's pencil can read *189. Nov.* (05's card plan).
 - **Practice opponent between the stages.** I remember no canon practice match in the gap [memory, unsure]. The Neighborhood Association (Shimada, Takinoue, Ukai's old crowd) scrimmages Karasuno in canon at other times and is safe to use [fic ch 11 to 12]. I propose 1 fic practice match vs **Date Tech** (section 3.3), flagged as invented.
 
 ---
@@ -86,10 +86,10 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 
 **Style.** "Give it to Hyakuzawa." High sets, he hits over the block. His body is raw and honest: his swing is the same every time, and he hits where he looks because nobody ever taught him not to [memory + proposal].
 
-**How they notice Sho.** Hyakuzawa doesn't think about opponents; he thinks about whether he's more than tall. What he notices is that the 183 cm number 13 keeps measuring him: Sho blocks him, then backs off and digs him, then tools his hands. Kakugawa's coach sees Sho dig the big ball and tells his setter to send Hyakuzawa to the other wing [proposal].
+**How they notice Sho.** Hyakuzawa doesn't think about opponents; he thinks about whether he's more than tall. What he notices is that the 188 cm number 13 keeps measuring him: Sho blocks him, then backs off and digs him, then tools his hands. Kakugawa's coach sees Sho dig the big ball and tells his setter to send Hyakuzawa to the other wing [proposal].
 
 **How they fight him.** Height. That's it, and it works. When Sho blocks Hyakuzawa, Hyakuzawa's hand is above Sho's hands; when Sho attacks, Hyakuzawa's hands are above Sho's ball. **The eye reads Hyakuzawa clean and it doesn't matter at the net** (05: "Height beats reading at the net"). Sho's attempts:
-1. Blocks him straight: the ball goes over his hands, Noya digs it, barely. Block D at 183 cm against 201 cm.
+1. Blocks him straight: the ball goes over his hands, Noya digs it, barely. Block D at 188 cm against 201 cm.
 2. Stops blocking him and stands where the ball goes: Shunpo (05): dig, 4 steps out, a full transition approach. That's how he gets a swing at all.
 3. Hits at the 2 m block: stuffed once, flat. Then hits high off the top of Hyakuzawa's hands and out (a tool off the highest hand in Miyagi), which only works because his contact point is higher than it was in August. The reach number earns its page.
 
@@ -158,7 +158,7 @@ Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **F
 
 **How Sho adapts.** This is the match where Sho's **block** learns something earned (Block stays D in 05's card plan; this is texture, no rank): against a toolman, take the hands down at the last instant or turn the outside hand in, toward the court. He learns it by being tooled 3 times. And the map wins where the eye can't: where tooled balls go off which hand (05). In the back row, after Daichi's injury, Sho is behind Tanaka on Ennoshita's order, and Ennoshita's plan is the one that works. As an ace, Getsuga (05: the back-row attack's match debut here, set 3, Ennoshita calls it).
 
-**What Nakashima teaches him as an ACE: the mirror.** Nakashima is what a hitter becomes when he can't hit over people: he hits *through* them. Sho at 183 has been using the tool as a trick, an analyst's shot. Nakashima at 173 uses it because it's all he has, every ball, for 3 years. Sho sees the cost and the pride of it in the same body. The lesson is plain: the tool is a shot, and an ace needs the shot that goes through the hands too, and the arms to hit it. Sho has an option Nakashima never had. He doesn't say any of this.
+**What Nakashima teaches him as an ACE: the mirror.** Nakashima is what a hitter becomes when he can't hit over people: he hits *through* them. Sho at 188 has been using the tool as a trick, an analyst's shot. Nakashima at 173 uses it because it's all he has, every ball, for 3 years. Sho sees the cost and the pride of it in the same body. The lesson is plain: the tool is a shot, and an ace needs the shot that goes through the hands too, and the arms to hit it. Sho has an option Nakashima never had. He doesn't say any of this.
 
 **Sample lines (plain).** Nakashima: earnest 3rd year, a little stubborn, respectful.
 - Nakashima, at the net after pulling his hand: "You aim at the hand before you jump." Sho: "...Yes." "I do too. That's how I knew."

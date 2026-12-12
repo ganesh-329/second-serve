@@ -6,7 +6,7 @@
 
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
-Agent 2 of 10. Real-world grounding for building Kiyose Sho (15, 183 cm, receiving outside hitter, Karasuno #13) into an ace over about 12 weeks, late August to November, designed the way a former college ace and 8-year V.League analyst would design it.
+Agent 2 of 10. Real-world grounding for building Kiyose Sho (15, 188 cm, receiving outside hitter, Karasuno #13) into an ace over about 12 weeks, late August to November, designed the way a former college ace and 8-year V.League analyst would design it.
 
 Tags: [web: URL] = from a search result (mostly abstracts and snippets; few full texts opened). [memory] = my background knowledge, unverified here. [estimate] = my own fiction-safe number, built from the sources plus arithmetic. Nothing marked [memory] or [estimate] should be quoted as a study result on the page; it is safe as a character's number in his own notebook.
 
@@ -37,7 +37,7 @@ Tags: [web: URL] = from a search result (mostly abstracts and snippets; few full
 - Falk and Tenenbaum 1996 (younger children): 13 to 30% strength gains; adolescents and adults gain more in absolute terms. [web: https://coachsci.sdsu.edu/csa/vol21/falk.htm]
 - Obese-adolescent review: 2 to 3 sessions a week for about 12 weeks gives large strength changes. [web: https://bibliotecadigital.ipb.pt/entities/publication/d1527657-20e9-4593-9c4c-c3948729e89d/full]
 - Novice lifters (any age) commonly gain 20 to 40% on a trained lift in 8 to 12 weeks, mostly from neural learning in the 1st 4 to 6 weeks; real muscle growth shows later [memory].
-- **For Sho specifically:** 183 cm at 15, only 1 cm of growth from April to August (Dad's pencil: April mark 1 cm lower), means he is past his peak height velocity and slowing down [estimate from the bible]. Boys typically peak around 13.5 to 14 [memory]. Post-PHV is the best time in adolescence to respond to strength work (Behringer: more maturity, bigger gains). Good news for the story: his body is ready to respond.
+- **For Sho specifically:** 188 cm at 15, only 1 cm of growth from April to August (Dad's pencil: April mark 1 cm lower), means he is past his peak height velocity and slowing down [estimate from the bible]. Boys typically peak around 13.5 to 14 [memory]. Post-PHV is the best time in adolescence to respond to strength work (Behringer: more maturity, bigger gains). Good news for the story: his body is ready to respond.
 
 ### 1.3 Progressions and realistic numbers for a 15-year-old beginner
 No youth norm tables exist for the goblet squat; adult beginner guides suggest a 6 to 12 kg start, chosen by a 10-rep test, "if 15 would be easy, go up a step"; dumbbells go up 2 to 2.5 kg, kettlebells 4 kg. [web: https://strengthlevel.com/strength-standards/goblet-squat/kg ; https://exercisepick.com/how-much-should-a-15-year-old-squat/] US national data (CDC NHANES 2012) used a modified pull-up (lying under a bar): boys 12 to 15 averaged about 10; about 15% of boys could not do 1. [web: https://www.cdc.gov/nchs/products/databriefs/db139.htm] No strict pull-up table for 15-year-olds turned up; my estimate is 3 to 8 for an athletic boy [estimate].
@@ -128,8 +128,8 @@ Rule of thumb Sho would use (V.League S&C habit) [memory]: add load only when ev
 - Arm swing: one source says the arm swing adds about 10 cm to jump height (citing Lees, Vanrenterghem and De Clercq 2004); a small elite-volleyball study put the arm swing's share at about 27%; in young children it adds 12 to 15%. Commonly quoted: about 10% of jump height [memory]. [web: https://repository.lboro.ac.uk/articles/Determinants_of_countermovement_jump_performance_a_kinetic_and_kinematic_analysis/9617123/files/17264789.pdf ; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12655968/]
 - Common approach faults Sho would fix [memory]: a short, choppy penultimate; arms swinging late (the arms should be fully back as the penultimate lands, then thrown up together on the plant); jumping forward into the net (broad jump) instead of up; planting with the feet square to the net (you lose hip rotation); the left foot "stomps" late.
 
-### 4.2 Reach numbers: plausibility check for 183 cm
-- Standing reach (1 arm, feet flat) is usually about 1.31 to 1.35 times height [memory]. For 183 cm: **240 to 247 cm; use 242 cm** [estimate]. The men's net is 243 cm; Japanese high school boys play at 240 cm [memory; check with the canon agent]. So his standing reach is about the height of the net tape. A real, quiet page detail.
+### 4.2 Reach numbers: plausibility check for 188 cm
+- Standing reach (1 arm, feet flat) is usually about 1.31 to 1.35 times height [memory]. For 188 cm: **246 to 254 cm; use 247 cm** (Dec 12: was 242 for 183 cm; the reach numbers below were planned at 183 and need a recheck at 188) [estimate]. The men's net is 243 cm; Japanese high school boys play at 240 cm [memory; check with the canon agent]. So his standing reach is about the height of the net tape. A real, quiet page detail.
 - Spike reach 318 cm means an approach jump touch of 318 minus 242 = **76 cm**. That is very good for a 15-year-old (equivalent to a standing jump-and-reach of about 63 to 70 cm, given the 5 to 13 cm approach bonus) [estimate]. It fits "Jump B" for a naturally springy, tall 1st year at a decent Miyagi school. Upper end, still believable.
 - Japanese pro reference points (Wikipedia profiles): Asano 178 cm, spike 335; Fukatsu 180 cm, 330; Yoneyama 185 cm, 340; Watanabe 196 cm, 335. Profile reach numbers vary by source (1 player is listed at both 325 and 340). [web: https://en.wikipedia.org/wiki/Hiroaki_Asano ; https://en.wikipedia.org/wiki/Hideomi_Fukatsu ; https://en.wikipedia.org/wiki/Yuta_Yoneyama ; https://en.wikipedia.org/wiki/Sogo_Watanabe ; https://volleyballvault.com/the-highest-vertical-jumps-in-volleyball/] **Satoshi's 340 in college at roughly the same height is plausible** for an elite college ace (pro-level jump). Sho at 335 in his 2nd year (with growth to about 185) is plausible too. A satisfying analyst detail: Sho knows profile numbers are rounded up, so he never trusts any number he didn't chalk himself.
 - Japanese research: 最高到達点 (highest reach) is listed in player profiles next to name and height and used as a key ability indicator; 1 small high school club's team average rose from 237 to 264 cm over several years (small and unrepresentative). [web: https://tsukuba.repo.nii.ac.jp/record/38485/files/%E7%94%B7%E5%AD%90%E3%83%90%E3%83%AC%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%AB%E9%81%B8%E6%89%8B%E3%81%AE%E8%BA%AB%E9%95%B7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%A0%94%E7%A9%B6.pdf ; https://iwate-u.repo.nii.ac.jp/record/13775/files/al-no31p095-115.pdf]
@@ -190,7 +190,7 @@ Rule of thumb Sho would use (V.League S&C habit) [memory]: add load only when ev
 - PHV in boys around 13.5 to 14 [memory]; accelerated growth phase roughly 10.7 to 15.2 in academy soccer players; injury risk (overuse and growth-related) is highest around PHV; load spikes plus poor recovery raise illness and non-contact injury risk; landing and coordination work plus load adjustment may reduce injury in high-risk growers. [web: https://researchportal.bath.ac.uk/en/publications/can-we-reduce-injury-risk-during-the-adolescent-growth-spurt-an-i/ ; https://pure.hud.ac.uk/en/publications/maturity-associated-considerations-for-training-load-injury-risk-/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8343060]
 - Growth plates in boys close mostly between about 15 and 19 [memory]; Sho's are still open, which is why the knee pain must be taken seriously and why the program avoids max lifts (no 1-rep max tests; he tests 5-rep sets) [memory, standard youth practice].
 - Height detail: people are about 1 to 1.5 cm taller in the morning than at night (spinal discs compress during the day) [memory]. Dad's door-frame pencil and the reach chalk must be done at the same time of day, or the numbers lie.
-- Sho's rate [estimate]: 183 in August; 183.5 in October; 184 by late November. Dad's pencil: *184. Nov.*
+- Sho's rate [estimate]: 188 in August; 189 by October 1; 190 by nationals in January (Ganesh, Dec 12). Dad's pencil: *189. Oct.*
 
 ### 9.2 Nutrition
 - Protein: adolescent athletes 1.2 to 2.0 g/kg/day; Sports Dietitians Australia 1.3 to 1.8 g/kg; a nitrogen-balance study of 14-year-old male soccer players found a recommended 1.4 g/kg/day; no extra benefit past about 3 g/kg. Energy needs: no simple formula; use growth and health markers (weight, growth, energy) to judge. [web: https://pubmed.ncbi.nlm.nih.gov/17273884/ ; https://www.sportsdietitians.com.au/wp-content/uploads/2019/08/Adolescent-Nutrition.pdf]
@@ -218,7 +218,7 @@ Week 1 = the 1st Monday after camp (late August). Spring High prelim dates: chec
 
 | Week | Lifts (top set) | Nordic | Pull-ups | Plyos (contacts per session, 1 to 2 sessions a week) | Reach (gym, approach, best of 3) | Serve (jump float, in / 10) | High ball (kills / errors of 10) | Body | What happens |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Goblet 12 kg 3x8; RDL bar 20 kg 3x8 | 2x3, falls halfway | 4 | 30: landings only (snap downs, stick 3 s) | **318** (garage: standing 242, standing jump about 300) | standing float only | 3 / 3 | 68 kg, 183 cm | Test week; everything feels light; the empty bar |
+| 1 | Goblet 12 kg 3x8; RDL bar 20 kg 3x8 | 2x3, falls halfway | 4 | 30: landings only (snap downs, stick 3 s) | **318** (garage: standing 242, standing jump about 300) | standing float only | 3 / 3 | 68 kg, 188 cm | Test week; everything feels light; the empty bar |
 | 2 | Goblet 16 kg; RDL 25 kg | 2x4 (DOMS: stairs hurt Thursday) | 4 | 40: landings, line hops | 318 | 1st jump floats: 4 / 10 | 3 / 3 | 68 | Nordic soreness, funny; approach filmed on Yachi's phone |
 | 3 | Goblet 20 kg; front squat bar 20 kg 3x5 (teach); RDL 30 kg | 2x5 | 5 | 50: box 40 cm, low hurdles | 319 | 5 / 10 | 3 / 2 | 68.5 | Penultimate step lengthened (tape on the floor) |
 | 4 | Front squat 30 kg 3x5; RDL 35 kg 3x8 | 2x5 | 5 | 50: box 50 cm | 320 | 6 / 10 | 4 / 3 | 69 | Arm timing fix shows; 1st real jump |
@@ -228,7 +228,7 @@ Week 1 = the 1st Monday after camp (late August). Spring High prelim dates: chec
 | 8 | Front squat 42.5 kg; RDL 50 kg 3x6; bench 40 kg x 8 | 3x5, controls most of the way | 7 | 40: box 50 cm, approach x 10 | 322 | 8 / 10 | 4 / 2 | 70 | Back to full; "1 more" on the swing count noted, never pushed |
 | 9 | Front squat 45 kg; RFE split squat bodyweight | 3x6 | 8 | 40 | 323 | 8 / 10, 3 to the called zone | 5 / 2 | 70 | Prelim weekend 1 (if here): 1 jump float ace |
 | 10 | Taper: front squat 40 kg 2x5 | 2x5 | 8 | 20 | 324 | 8 / 10 | 5 / 1 | 70 | Taper; Monday chalk 324 |
-| 11 | Taper: light | 2x5 | 8 | 20 | **325** (fresh day, week of the final) | 8 / 10 under pressure 7 | 5 / 1 | 70, 184 cm | Final vs Shiratorizawa: the 1st "1 more" |
+| 11 | Taper: light | 2x5 | 8 | 20 | **325** (fresh day, week of the final) | 8 / 10 under pressure 7 | 5 / 1 | 70, 189 cm | Final vs Shiratorizawa: the 1st "1 more" |
 | 12 | Front squat 50 kg 3x5; RDL 60 kg 3x6 | 3x6, controls to 30 cm | 9 | 40 | 325 | 8 / 10 | 5 / 1 | 70.5 | After the prelims: Power card C to B is earned; Serve C to B |
 
 Notes:
@@ -254,7 +254,7 @@ Notes:
 Bonus seeds:
 - **Same time, same shoes.** Mio wants to measure at 6 a.m. because "you're taller in the morning, I read it." Sho: "Then it's a lie." She writes *NO LIES* at the top of the page and underlines it twice.
 - **Yamaguchi's wrist.** Sho asks Yamaguchi, quietly, how he keeps his wrist so still on the float. Yamaguchi, surprised to be asked, shows him (heel of the hand, wrist locked, stop the hand). Sho says thank you and goes and misses 4 of 10 jump floats long. Yamaguchi's float stays Yamaguchi's.
-- **The pencil in November.** Dad's door frame: *184. Nov.* Dad: "Mm." Mio: "He grew 1." Mom: "And you're not thinner." The knee isn't mentioned at dinner because there is nothing to mention.
+- **The pencil in November.** Dad's door frame: *189. Nov.* Dad: "Mm." Mio: "He grew 1." Mom: "And you're not thinner." The knee isn't mentioned at dinner because there is nothing to mention.
 
 ---
 
