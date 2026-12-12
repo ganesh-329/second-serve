@@ -108,10 +108,12 @@ At the set break nobody sat down. They stood around the bench in a knot, breathi
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 
-"That set," Kageyama said, still watching Fukurodani's bench. "The second one. You were..." He frowned, as if the word had gone somewhere and he had to go and find it. "Fine. You were fine."
+His right hand was opening and closing at his side, slowly, the fingers spreading and coming back together, as if they could still feel the ball.
 
-From the other side of the knot, Hinata's head came up. "He never says fine to me!"
+"It stopped," he said, to nobody. "At the top."
 
-"You're never fine," said Kageyama.
+Sho had seen it from the back row, the ball hanging over the tape as if somebody had put it on a shelf.
+
+"I saw," said Sho.
 
 "Again," said Kageyama, under his breath.
