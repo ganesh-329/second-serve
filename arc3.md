@@ -4013,7 +4013,7 @@ He stood in the doorway with the corridor light behind him, the way he stood at 
 
 "Lights out," said Daichi, "was at ten."
 
-"Captain!" Hinata ran at him. "Captain! I did a feint! A real one! Over Tsukishima!"
+"Daichi-san!" Hinata ran at him. "Daichi-san! I did a feint! A real one! Over Tsukishima!"
 
 "Tell me tomorrow," said Daichi. "Bed." His eyes went past Hinata to Sho on the floor. "You too, Kiyose."
 
