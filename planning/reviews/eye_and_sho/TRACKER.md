@@ -57,6 +57,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D020-06 | 20 | 035_Bracket.md | depth | Nutrition: Chosen treat | Low | D10 | open |
 | D021-02 | 21 | 036_Dont_wave_goodbye_Yamaguchi.md | depth | Body: Earned | Low | D10 | open |
 | D021-01 | 21 | 036_Dont_wave_goodbye_Yamaguchi.md | depth | Clocking | Medium | D4 | open |
+| D022-02 | 22 | 037_Fly.md | depth | Near-truth | Medium | D11 | open |
 | D022-01 | 22 | 037_Fly.md | depth | Confession | Medium | D6 | open |
 | D023-01 | 23 | 038_Fallen_champions.md | depth | Clocking | Medium | D4 | open |
 | D023-02 | 23 | 040_Two_dots.md | depth | Canon: owner | Medium | D7 | open |
@@ -82,6 +83,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | E029-03 | 29 | 051_Set_two.md | eye | Vague | Low | E9 | open |
 | E029-04 | 29 | 051_Set_two.md | eye | Vague | Low | E1 | open |
 | D029-08 | 29 | 051_Set_two.md | depth | Benching for Sho | Medium | D6 | open |
+| D029-09 | 29 | 052_Jump_serve.md | depth | Continuity: Sho's float | Low | D12 | open |
 | E029-05 | 29 | 052_Jump_serve.md | eye | Called on command | none | E3 | withdrawn Dec 12 (no change) |
 | E029-06 | 29 | 052_Jump_serve.md | eye | Vague | Medium | E9 | open |
 | D030-01 | 30 | 053_The_rail_Mio.md | depth | Clocking | Medium | D4 | open |
@@ -95,6 +97,7 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | D031-04 | 31 | 057_The_old_way.md | depth | Clocking | Low | D4 | open |
 | D032-01 | 32 | 058_Tall-kun.md | depth | Confession | Medium | D6 | open |
 | D032-02 | 32 | 058_Tall-kun.md | depth | Mental block: Let the reader make the link | Low | D1 | open |
+| E032-03 | 32 | 059_Thirty_centimeters.md | eye | Continuity: eye cost | Low | E2 | open |
 | E034-01 | 34 | 062_The_key_Tanaka.md | eye | Power-up | Low | E4 | open |
 | D034-02 | 34 | 062_The_key_Tanaka.md | depth | Clocking | Low | D7 | open |
 | D034-03 | 34 | 062_The_key_Tanaka.md | depth | Clocking | Low | D7 | open |
@@ -118,21 +121,26 @@ One row per finding. Mark Status as each finding is applied, changed or declined
 | E043-02 | 43 | 079_Saitama.md | eye | Power-up | Medium | E5 | open |
 | E043-03 | 43 | 079_Saitama.md | eye | Counted | Low | E5 | open |
 | D043-04 | 43 | 079_Saitama.md | depth | Clocking | Low | D4 | open |
+| D043-07 | 43 | 080_Six_in_the_morning.md | depth | Continuity: Sho's float | Low | D12 | open |
 | E043-05 | 43 | 081_The_wrong_sound.md | eye | Cost | none | E2 | withdrawn Dec 12 (no change) |
 | D043-06 | 43 | 081_The_wrong_sound.md | depth | Canon moment routed through Sho | Low | D7 | open |
 | D044-06 | 44 | 083_Moonrise.md | depth | Title | Low | D7 | open |
 | D044-04 | 44 | 082_The_third_gym.md | depth | Ace: Target | Low | D9 | open |
 | D044-01 | 44 | 082_The_third_gym.md | depth | Clocking | Low | D4 | open |
 | E044-02 | 44 | 083_Moonrise.md | eye | Called on command | none | E3 | withdrawn Dec 12 (no change) |
-| D044-05 | 44 | 083_Moonrise.md | depth | Canon moment routed through Sho | Medium | D7 | open |
+| D044-05 | 44 | 083_Moonrise.md | depth | Canon moment routed through Sho | none | D7 | withdrawn Dec 12 (no change) |
 | D044-03 | 44 | 083_Moonrise.md | depth | Benching for Sho | Medium | D6 | open |
 | D045-01 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Clocking | Low | D4 | open |
+| D045-05 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Continuity: Tanaka's rest | Low | D12 | open |
 | D045-02 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Takeda asks / Ukai explains | Medium | D8 | open |
+| D045-07 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Continuity | Low | D12 | open |
+| D045-06 | 45 | 084_The_ball_nobody_wanted_Ukai.md | depth | Continuity | Low | D12 | open |
 | D045-03 | 45 | 085_Hand_up_Ukai.md | depth | Second thread | Medium | D6 | open |
 | D045-04 | 45 | 085_Hand_up_Ukai.md | depth | Second thread | Medium | D6 | open |
 | D046-01 | 46 | 087_All_of_it.md | depth | Canon moment routed through Sho | Medium | D7 | open |
 | D046-02 | 46 | 087_All_of_it.md | depth | Near-truth | Low | D11 | open |
 | E047-01 | 47 | 089_Three_against_three.md | eye | Map: Counted | Medium | E5 | open |
+| E047-02 | 47 | 089_Three_against_three.md | eye | Repeat | Low | D12 | open |
 | E048-01 | 48 | 090_The_last_morning.md | eye | Power-up: Counting players like a level | Medium | E5 | open |
 | D048-02 | 48 | 091_Four_into_one.md | depth | Clocking | Low | D4 | open |
 | D049-01 | 49 | 092_The_lie.md | depth | Canon moment routed through Sho | Medium | D7 | open |

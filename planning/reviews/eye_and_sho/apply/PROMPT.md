@@ -1,6 +1,6 @@
 # Prompt for Claude Code: apply the eye and Sho review
 
-Ganesh pastes the block below into Claude Code, in his checkout of the repo. Before that he fills in SKIP (fix IDs to leave out, comma-separated; empty means apply everything). The only optional fix is D004-03.
+Ganesh pastes the block below into Claude Code, in his checkout of the repo. Before that he fills in SKIP (fix IDs to leave out, comma-separated; empty means apply everything). There is no optional fix.
 
 ```
 Task: apply the eye and Sho review to the book and to the Webnovel files. A script makes every edit. Your job is to run it in order, check each result and report. Don't commit, push, merge, rebase, reset or stash anything on either branch. I review and commit myself.
@@ -40,13 +40,13 @@ Report, short:
 - For each part: the counts of applied, already, skipped and failed, plus any FAILED or one-place lines word for word.
 - The results of steps 6 to 9, word for word.
 - The two git status lists from step 10.
-- The script's "Drafts Ganesh reads before he commits" and "Optional" lines.
+- The script's "Drafts Ganesh reads before he commits" line.
 ```
 
 ## What Ganesh decides before or after the run
 
-- **SKIP:** D004-03 is the only optional fix (Satoshi's height said in ch 4).
-- **Drafts to read before committing:** D013-05 (ch 13, "It's shy, Coach. It doesn't like first steps."), D029-07 and D029-08 (ch 29, Ukai's beat at 21-20), D042-05 (Hinata's tempo), D044-05 (Tsukishima's night), D045-03 and D045-04 (the ch 45 third), D051-03 (Tanaka at match point). A draft he wants changed can be edited by hand after the run; then copy the same edit into the Webnovel file and rerun `webnovel.py check` until it says 0.
-- **Webnovel 095 "Either life":** its title line is cut by D050-03. It needs a new title from him; rename the file and its first line, then run `webnovel.py map`.
+- **SKIP:** normally empty. Every fix is meant to go in.
+- **Drafts to read before committing:** D013-05 (ch 13, "It's shy, Coach. It doesn't like first steps."), D029-07 and D029-08 (ch 29, Ukai's beat at 21-20), D042-05 (Hinata's tempo) D045-03 and D045-04 (the ch 45 third), D051-03 (Tanaka at match point). A draft he wants changed can be edited by hand after the run; then copy the same edit into the Webnovel file and rerun `webnovel.py check` until it says 0.
+- **Webnovel 095 "Either life":** its title line is cut by D050-03. It needs a new title from him (proposed: "The next bad one"); rename the file and its first line, then run `webnovel.py map`.
 - **Webnovel 025 "Forty yen":** its last line, the hook, becomes the new ch 13 joke.
 - **After committing:** CLAUDE.md's "Book and Webnovel stay in step" says to merge claude/ecstatic-sagan-930qnw into duet/webnovel after a push that changes chapter text. The Webnovel files are already done, so the merge should only bring the arc and planning files across.

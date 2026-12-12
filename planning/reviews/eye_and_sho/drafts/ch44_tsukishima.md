@@ -1,5 +1,7 @@
 # Draft for Ganesh's review: ch 44, Tsukishima's night
 
+**Moved to the future (Ganesh, Dec 12, 10:01).** This scene is not in the apply and not in Arc 3. It is kept for a later Tsukishima POV chapter that remembers the night (design.md, "Future (after Arc 3)"). The title change below (D044-06) still goes in.
+
 Question 13 (approved Dec 12): a short Tsukishima scene inside ch 44, so the moonrise night is on the page, and a new title for the chapter.
 
 **Where it goes:** a POV break straight after "Sho walked on toward the dining hall with the moon on his right." and before the `---` that opens Mio's call ("Who'd you play?" said Mio.). It starts with its own `---`.

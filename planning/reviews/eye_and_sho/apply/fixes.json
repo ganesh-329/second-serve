@@ -53,8 +53,8 @@
    "file": "arc1.md",
    "ch": 2,
    "wn": "005_Half_the_lights.md",
-   "Old": "Satoshi's half of his head was already making the list: no base under any of it, a body that had quit swimming at ten, every good thing it had borrowed from being tall.",
-   "New": "Satoshi's half of his head was already making the list: good lungs from the soccer and the laps, and no volleyball on top of them, a body that had quit swimming at ten, every good thing it had borrowed from being tall.",
+   "Old": "Satoshi's half of his head was already making the list: no base under any of it, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Lungs. Landing.",
+   "New": "Satoshi's half of his head was already making the list: no volleyball in any of it, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Landing.",
    "sev": "Low"
   },
   {
@@ -88,8 +88,7 @@
    "wn": "009_The_nervous_set.md",
    "Old": "The timing he was using had been built for a different body.",
    "New": "The timing he was using had been built for a different body, sixteen centimeters taller.",
-   "sev": "Low",
-   "optional": "optional (marked optional in its finding)"
+   "sev": "Low"
   },
   {
    "id": "D004-01",
@@ -143,7 +142,7 @@
    "ch": 6,
    "wn": "013_Top_four.md",
    "Old": "> 4. **Recovery is training.** 8 hours of sleep. Eat. 1 rest day a week.",
-   "New": "> 4. **Recovery is training.** 8 hours of sleep. Rice every meal, more than I want. Milk or eggs within an hour of practice. Nothing from a can. 1 rest day a week.",
+   "New": "> 4. **Recovery is training.** 8 hours of sleep. Rice every meal, more than I want. Milk or eggs within an hour of practice. No canned coffee. 1 rest day a week.",
    "sev": "Low"
   },
   {
@@ -154,7 +153,7 @@
    "ch": 10,
    "wn": "019_Grand_King.md",
    "Old": "Sho had a suggestion ready. He'd had it since the first serve. *Spread out. Give him less to hit. Make him take power off to find his man.* He opened his mouth.",
-   "New": "Sho had been turning it over since the first serve. *Give him less to hit.* That was as far as he'd got, and he couldn't see what to move to do it.",
+   "New": "Sho had been turning it over since the first serve. *Give him less to hit.* That was as far as he'd got, and he couldn't see how to do it.",
    "sev": "Low"
   },
   {
@@ -209,7 +208,7 @@
    "ch": 11,
    "wn": "021_Guardian_deity.md",
    "Old": "Nishinoya looked at him with his mouth a little open. Then his ears went red.",
-   "New": "Nishinoya looked at him with his mouth a little open. Then he looked down at his own forearms, still pink from the ball, and a grin came up over his whole face.",
+   "New": "Nishinoya looked at him with his mouth a little open. Then he looked down at his own forearms, still pink from the ball, and back up at Sho, and his ears went red.",
    "sev": "Low"
   },
   {
@@ -220,7 +219,7 @@
    "ch": 12,
    "wn": "024_Back_of_the_hand.md",
    "Old": "Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school, and listened.\n\nThe third-year floor was louder than the first. He heard Hinata's \"Shitsurei shimasu!\" at a classroom door, much too loud. He heard somebody in the room call, \"Azumane! Some first years here for you!\" He heard Sugawara's voice, surprised and warm, coming over to make introductions.\n\nThen he heard a voice he didn't know. Low and soft and a little careful, the voice of somebody big who'd spent years trying to take up less room.\n\nHe caught pieces.\n\n\"...the Little Giant, on TV, at Nationals, and he was small like me, and he...\" That was Hinata, much too fast.\n\nSomething low from the soft voice, too low to catch.\n\n\"...so I want to be the ace! Like him! And everybody says you're the ace, so I wanted to see...\"\n\n\"Hinata,\" said Sugawara, somewhere in there, the way you'd put a hand on somebody's arm.\n\nThen a pause, much longer than it needed to be.\n\nThen the soft voice again, and that part Sho heard clearly.\n\n\"I'm not the ace.\"\n\nA chair scraped. Footsteps, going away down the corridor in the other direction, fast for somebody that big.",
-   "New": "Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school.\n\nThe third-year floor was louder than the first. He heard Hinata's \"Shitsurei shimasu!\" at a classroom door, much too loud, and somebody in the room call, \"Azumane! Some first years here for you!\" After that their voices went into the room, among thirty third years eating lunch, and he couldn't tell one from another. He stayed on the landing and finished his bun.\n\nThen a chair scraped up there, and footsteps went away down the corridor in the other direction, fast for somebody that big.",
+   "New": "Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school.\n\nThe third-year floor was louder than the first. He heard Hinata's \"Shitsurei shimasu!\" at a classroom door, much too loud, and somebody in the room call, \"Azumane! Some first years here for you!\" After that their voices went into the room, among thirty third years eating lunch, and he couldn't tell one from another.\n\nThen a chair scraped up there, and heavy footsteps went away down the corridor in the other direction, fast for somebody that big.",
    "sev": "Medium"
   },
   {
@@ -265,7 +264,7 @@
    "ch": 13,
    "wn": "026_Bag_of_rice.md",
    "Old": "and the gap between them, and *Hill. Slow down. Both feet. Sleep. Wednesday.*",
-   "New": "and the gap between them, and *Hill. Slow down. Both feet. Sleep. Wednesday.*\n\nHis own list from Tuesday night was on the page before, four exercises long. Ukai's had three things on it, and none of them needed a gym. He drew a line through his own, lightly, so he could still read it, and left Ukai's on top.",
+   "New": "and the gap between them, and *Hill. Slow down. Both feet. Sleep. Wednesday.*\n\nHis own list from Tuesday night was a few lines up, four exercises long. Ukai's didn't need a gym at all. He drew a line through his own, lightly, so he could still read it, and left Ukai's under it to follow.",
    "sev": "Medium"
   },
   {
@@ -276,7 +275,7 @@
    "ch": 13,
    "wn": "026_Bag_of_rice.md",
    "Old": "Sho was at the cart, sorting balls by how flat they were, close enough to the net post to hear, and he didn't move away. The gym had gone quiet in the way it did before a game, people stretching, nobody talking much.",
-   "New": "Sho was at the cart, sorting balls by how flat they were, a few steps from the net post. He took the handle to push it away down the court and give them the space, and the bad wheel caught and swung the cart back against the post, and by the time he'd got it straight they were already talking. The gym had gone quiet in the way it did before a game, people stretching, nobody talking much.",
+   "New": "Sho was at the cart, sorting balls by how flat they were, a few steps from the net post. He took the handle to push it away down the court and give them the space, and the bad wheel caught and swung the cart back against the post, and by the time he'd got the wheel free they were already talking. The gym had gone quiet in the way it did before a game, people stretching, nobody talking much.",
    "sev": "Medium"
   },
   {
@@ -298,7 +297,7 @@
    "ch": 14,
    "wn": "027_Neighborhood.md",
    "Old": "Sho's legs had been through two hours of Ukai already, and a reach test.",
-   "New": "Sho's legs had been through two hours of Ukai already, and a reach test at the wall, with Ukai writing down the number.",
+   "New": "Sho's legs had been through two hours of Ukai already, and a reach test at the wall, with Takeda-sensei writing down the numbers.",
    "sev": "Low"
   },
   {
@@ -320,7 +319,7 @@
    "ch": 14,
    "wn": "028_You_called_it.md",
    "Old": "The ball hit Sho's hands like a door slammed on them. It drove his fingers back. The sting went up both arms to the elbows. And the ball went straight down, hard, back onto the Neighborhood side, almost as fast as it had come.",
-   "New": "The ball hit Tsukishima's hands dead in the middle, and the edge of it caught Sho's left hand like a door slammed on it and drove his fingers back, and the sting went up to his elbow. The ball went straight down, hard, back onto the Neighborhood side, almost as fast as it had come.",
+   "New": "The ball hit Tsukishima's hands dead in the middle, and the edge of it caught Sho's right hand like a door slammed on it and drove his fingers back, and the sting went up to his elbow. The ball went straight down, hard, back onto the Neighborhood side, almost as fast as it had come.",
    "sev": "Low"
   },
   {
@@ -331,7 +330,7 @@
    "ch": 15,
    "wn": "029_Call_for_the_ball.md",
    "Old": "Tsukishima, a few meters away, said something dry about how a decoy dreaming of being the ace was very touching. Kageyama ignored him. Sho walked to the other side of the court and picked up a ball that didn't need picking up and held it.",
-   "New": "Tsukishima, a few meters away, said something dry about how a decoy dreaming of being the ace was very touching. Kageyama ignored him. Sho stayed where he'd stepped back to, with the towel still in his hand. Half the team was standing around them by then, and this wasn't the kind of thing you walked off from in the middle of a court.",
+   "New": "Tsukishima, a few meters away, said something dry about how a decoy dreaming of being the ace was very touching. Kageyama ignored him. Sho stayed where he'd stepped back to. Half the team was standing around them by then, and this wasn't the kind of thing you walked off from in the middle of a court.",
    "sev": "Medium"
   },
   {
@@ -353,7 +352,7 @@
    "ch": 15,
    "wn": "029_Call_for_the_ball.md",
    "Old": "and Kageyama said, low, so that Sho had to strain to hear it: \"That point counts the same as the ace's.\"",
-   "New": "and Kageyama said it to him across the court, as plainly as he'd read out a score: \"That point counts the same as the ace's.\"",
+   "New": "and Kageyama said it out loud, plainly, so everyone could hear: \"That point counts the same as the ace's.\"",
    "sev": "Low"
   },
   {
@@ -397,7 +396,7 @@
    "ch": 17,
    "wn": "032_Prime_number.md",
    "Old": "When he looked up, Kenma was looking at him. Hinata was three meters away, waving, and Kenma was looking at Sho.",
-   "New": "When he looked up, Kenma was looking at him. Kuroo was beside him, saying something behind his hand, and Kenma's eyes had gone where Kuroo's chin pointed.",
+   "New": "When he looked up, Kenma was looking at him. Kuroo was beside Kenma, saying something behind his hand, and Kenma's eyes had gone where Kuroo's chin pointed.",
    "sev": "Medium"
   },
   {
@@ -430,7 +429,7 @@
    "ch": 18,
    "wn": "033_Garbage_Dump.md",
    "Old": "Then the eye fired.\n\nA blink before it happened, Sho knew Kenma was going to set the ball left, to Yamamoto, who was coming in from behind the line on the left. He was as sure of it as he'd ever been of anything.",
-   "New": "Then the gym went quiet, and for one long second Sho saw all of Kenma at once. The ball coming down out in front of his forehead. His hips already turned toward the left antenna. His eyes down, on nothing at all.\n\nA blink before his hands moved, Sho knew Kenma was going to set the ball left, to Yamamoto, who was coming in from behind the line on the left. He was as sure of it as he'd ever been of anything.",
+   "New": "Then the gym went quiet, and for one long second Sho saw all of Kenma at once. The ball was coming down out in front of his forehead, where a setter takes a ball he means to push forward, and his face gave away nothing at all.\n\nA blink before his hands moved, Sho knew Kenma was going to set the ball left, to Yamamoto, who was coming in from behind the line on the left. He was as sure of it as he'd ever been of anything.",
    "sev": "Medium"
   },
   {
@@ -440,8 +439,8 @@
    "file": "arc1.md",
    "ch": 18,
    "wn": "033_Garbage_Dump.md",
-   "Old": "For exactly one breath he didn't do anything at all. The gym was very loud.",
-   "New": "For exactly one breath he didn't do anything at all. The gym was very loud. His eyes stung at the corners, less than they had in the three on three, and he blinked it away.",
+   "Old": "For exactly one breath he didn't do anything at all. The gym was very loud. Somebody in red was yelling \"NICE KENMA!\" and Kenma was pretending he hadn't heard it.",
+   "New": "For exactly one breath he didn't do anything at all. The gym was very loud. Somebody in red was yelling \"NICE KENMA!\" and Kenma was pretending he hadn't heard it. Sho's eyes stung at the corners, less than they had in the three on three, and he blinked it away.",
    "sev": "Low"
   },
   {
@@ -452,7 +451,7 @@
    "ch": 18,
    "wn": "033_Garbage_Dump.md",
    "Old": "The ball came straight down on Karasuno's side.",
-   "New": "The ball came straight down on Karasuno's side, between Hinata's feet.\n\nHinata landed and stood there looking at it. Across the net, Inuoka was staring at his own hands again, the other way from the first point, as if they'd just done something amazing. Behind him, Kenma was already walking to the bench.",
+   "New": "The ball came straight down on Karasuno's side, between Hinata's feet.\n\nHinata landed and stood there looking at it. Across the net, Inuoka was staring at his own hands again, this time as if they'd just done something amazing. Behind him, Kenma was already walking to the bench.",
    "sev": "Medium"
   },
   {
@@ -485,7 +484,7 @@
    "ch": 19,
    "wn": "034_Not_a_team_yet.md",
    "Old": "The next rally, with the ball in the air on Nekoma's side and his head nowhere near ready, it fired on its own. A blink early, Sho knew Yamamoto was going to hit it at an angle across the court.",
-   "New": "The next rally, with the ball in the air on Nekoma's side and his head nowhere near ready, it fired on its own. The gym went quiet, and for one long second he took in all of Yamamoto at once: the hitting shoulder pulled back and open toward the middle, the eyes on the far corner. A blink early, Sho knew Yamamoto was going to hit it at an angle across the court.",
+   "New": "The next rally, with the ball in the air on Nekoma's side and his head nowhere near ready, it fired on its own. The noise dropped away. Yamamoto's hitting shoulder was pulled back and open toward the middle, and his eyes were on the far corner. A blink early, Sho knew Yamamoto was going to hit it at an angle across the court.",
    "sev": "Medium"
   },
   {
@@ -539,8 +538,8 @@
    "file": "arc2.md",
    "ch": 20,
    "wn": "035_Bracket.md",
-   "Old": "The gym went quiet.",
-   "New": "Ukai's marker stopped on the whiteboard.",
+   "Old": "The gym went quiet.\n\nUkai lowered the marker.",
+   "New": "Ukai's marker stopped on the whiteboard, and he lowered it.",
    "sev": "Low"
   },
   {
@@ -551,7 +550,7 @@
    "ch": 20,
    "wn": "035_Bracket.md",
    "Old": "\"Your mom's right too,\" said Ennoshita, and went to get his bag.",
-   "New": "\"Your mom's right too,\" said Ennoshita, and went to get his bag.\n\nSho already knew. His belt had gone in a notch since April. He'd started taking a second onigiri to morning practice and it wasn't enough, and he'd known that too.",
+   "New": "\"Your mom's right too,\" said Ennoshita, and went to get his bag.\n\nSho already knew. His belt had gone in a notch since April. He'd started taking a second onigiri to morning practice, and it wasn't enough.",
    "sev": "Low"
   },
   {
@@ -584,7 +583,18 @@
    "ch": 21,
    "wn": "036_Dont_wave_goodbye_Yamaguchi.md",
    "Old": "He stopped. He didn't know the word for what Kiyose could do. \"Kiyose sees things.\"",
-   "New": "He stopped. Kiyose was okay at a lot of things, as far as Yamaguchi could see, and he'd just served one into somebody's garden. \"Kiyose writes everything down.\"",
+   "New": "He stopped. Kiyose was okay at a lot of things, as far as Yamaguchi could see, and that morning he'd served one into somebody's garden. \"Kiyose writes everything down.\"",
+   "sev": "Medium"
+  },
+  {
+   "id": "D022-02",
+   "kind": "book",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 22,
+   "wn": "037_Fly.md",
+   "Old": "I used to watch volleyball for a living. In a dark room. On a screen. For years. You know what the best seat was?\"\n\n\"Courtside?\"\n\n\"The bench. You see the whole thing. Nobody's looking at you, so you can look at everybody.\"\n\nSugawara stopped folding.\n\n\"For a living,\" he repeated.\n\n\"In a past life.\"",
+   "New": "I did a year of soccer when I was nine. I spent most of it on the bench. You know what the best seat was?\"\n\n\"Up in the stands?\"\n\n\"The bench. You see the whole thing. Nobody's looking at you, so you can look at everybody.\"\n\nSugawara stopped folding.\n\n\"A whole year on the bench,\" he repeated.\n\n\"I was very bad at soccer.\"",
    "sev": "Medium"
   },
   {
@@ -594,8 +604,8 @@
    "file": "arc2.md",
    "ch": 22,
    "wn": "037_Fly.md",
-   "Old": "\"If it didn't bother you, you wouldn't be ready,\" said Sho.",
-   "New": "\"Sorry. That came out wrong,\" said Sho, and looked down at the bib in his hands. \"I mean it'd be weird if it didn't. It bothers me too.\"\n\nSugawara folded another square. Something in his face settled while he did it.\n\n\"No, you're right,\" he said. \"If it didn't bother me, I wouldn't be ready, would I.\"",
+   "Old": "\"If it didn't bother you, you wouldn't be ready,\" said Sho.\n\nSugawara looked at him a while longer.",
+   "New": "\"Sorry. That came out wrong,\" said Sho, and looked down at the bib in his hands. \"I mean it'd be weird if it didn't. It bothers me too.\"\n\nSugawara folded another square and put it on the pile.\n\n\"No, you're right,\" he said. \"If it didn't bother me, I wouldn't be ready, would I.\"\n\nSugawara looked up at him.",
    "sev": "Medium"
   },
   {
@@ -606,7 +616,7 @@
    "ch": 23,
    "wn": "038_Fallen_champions.md",
    "Old": "Then Oikawa's eyes slid along the line, and stopped on Sho. \"Ah. And Tall-kun.\"",
-   "New": "Then Oikawa waved at the rest of them too, all at once, the way a man throws bread to ducks. \"And Tall-kun! And everybody!\"",
+   "New": "Then Oikawa waved at the rest of them too, all at once. \"And Tall-kun! And everybody!\"",
    "sev": "Medium"
   },
   {
@@ -639,7 +649,7 @@
    "ch": 23,
    "wn": "040_Two_dots.md",
    "Old": "*Three serves. Three in. Two points. One perfect pass and a side-out,* Sho logged. *The third one was the best, and it's the one they killed.*",
-   "New": "*Three serves. Three in. Two points. One perfect pass and a side-out,* Sho logged. *The third one was the best, and it's the one they killed. Yamaguchi's moves in the air. Mine just goes where I send it.*",
+   "New": "*Three serves. Three in. Two points. One perfect pass and a side-out,* Sho logged. *The third one was the best, and it's the one they killed. Yamaguchi's moves all the way over. Mine only goes where I send it.*",
    "sev": "Low"
   },
   {
@@ -726,8 +736,8 @@
    "file": "arc2.md",
    "ch": 27,
    "wn": "047_Set_one.md",
-   "Old": "\"Every time we receive, Kageyama runs up to set.",
-   "New": "\"Yeah,\" said Ukai, and looked at him. \"Every time we receive, Kageyama runs up to set.",
+   "Old": "\"Every time we receive, Kageyama runs up to set. Same line every time,",
+   "New": "\"Yeah,\" said Ukai, and looked at him. \"Same line every time,",
    "sev": "Low"
   },
   {
@@ -849,9 +859,20 @@
    "ch": 29,
    "wn": "051_Set_two.md",
    "Old": "He thought of Kakashi, the ninja in Naruto with the special eye. *Kakashi always fell over afterwards. Every single time. I used to think that was the writers being lazy.*",
-   "New": "He thought of Kakashi, the ninja in Naruto with the special eye. *Kakashi always fell over afterwards. Every single time. I used to think that was the writers being lazy.*\n\nAt the sideline Asahi was on his feet again, in the substitution zone, and looking at Ukai. Ukai's eyes went to the scoreboard, three points in a row, then to Asahi, then to Sho, and his mouth stayed shut. Sho had never seen him take that long over a choice.\n\n\"If you go on now, you go on for Kiyose, and he's done for the set. That's the rule,\" Ukai said. Sho was at the left end of the net, close enough to the bench to hear it. \"I said front rotation, and I meant it. But we've just taken three in a row off them, and if I change one thing, I'm scared the whole run goes with it.\" He let out a breath. \"Give me this set, Asahi. You start the next one.\"\n\nAsahi looked at the scoreboard too. \"Then win it, Coach,\" he said, and sat back down with his towel across his knees, and watched Iwaizumi, the man he'd have to hit past in set 3.",
+   "New": "He thought of Kakashi, the ninja in Naruto with the special eye. *Kakashi always fell over afterwards. Every single time. I used to think that was the writers being lazy.*\n\nAt the sideline Asahi was on his feet again at the end of the bench, with his eyes on Ukai.\n\n\"Coach,\" said Takeda-sensei. \"Azumane-kun's in the front row now. Isn't he going back on?\"\n\n\"If he goes on now, he goes on for Kiyose, and Kiyose's done for the set. That's the rule.\" Ukai kept his eyes on the court. Sho was at the left end of the net, close enough to the bench to hear it. \"I told Asahi front rotation, and I meant it when I said it. But we've just taken three in a row off them, Sensei, and if I change one thing, I'm scared the whole run goes with it.\" He let out a breath. \"Asahi starts the next set.\"\n\nAsahi had heard it too. \"Then win it, Coach,\" he said, and sat back down with his towel across his knees, and watched Iwaizumi, the man he'd have to hit past in set 3.",
    "sev": "Medium",
    "draft": true
+  },
+  {
+   "id": "D029-09",
+   "kind": "book",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 29,
+   "wn": "052_Jump_serve.md",
+   "Old": "It went over the tape and wobbled and dropped toward Seijoh's libero",
+   "New": "It went over the tape flat and dropped toward Seijoh's libero",
+   "sev": "Low"
   },
   {
    "id": "E029-06",
@@ -861,7 +882,7 @@
    "ch": 29,
    "wn": "052_Jump_serve.md",
    "Old": "Then everything about Iwaizumi came at him at once, and Sho knew where the ball was going before Iwaizumi jumped.",
-   "New": "Then everything about Iwaizumi came at him at once: his last step turned across his body, his hitting shoulder pulled back for the angle, his eyes on the corner behind Sho. Sho knew where the ball was going before Iwaizumi jumped.",
+   "New": "Then everything about Iwaizumi came at him at once: his last step turned across his body, his hitting shoulder pulled back for the angle, his eyes on the right back corner. Sho knew where the ball was going before Iwaizumi jumped.",
    "sev": "Medium"
   },
   {
@@ -905,7 +926,7 @@
    "ch": 30,
    "wn": "053_The_rail_Mio.md",
    "Old": "Mio had noticed. She had noticed in April. He did it at dinner, too,",
-   "New": "It wasn't because he was tall. Mio knew what it was. He looked at people, at everybody, before anything happened, and she had noticed in April. He did it at dinner, too,",
+   "New": "Mio knew what it was. He looked at people, at everybody, before anything happened, and she had noticed in April. He did it at dinner, too,",
    "sev": "Medium"
   },
   {
@@ -916,7 +937,7 @@
    "ch": 30,
    "wn": "054_Six_more_points_Mio.md",
    "Old": "When he jumped, he jumped higher than anyone on his side. When he landed, he put his hand down on the floor first.",
-   "New": "When he jumped, he jumped higher than anyone on his side, with the arms he did in the yard after the wall, both up and then one pulled back like a bow, over and over with no ball until Mom called him in. When he landed, he put his hand down on the floor first.",
+   "New": "When he jumped, he jumped higher than anyone on his side, with the arms he did in the yard after dinner, both up and then one pulled back like a bow. When he landed, he put his hand down on the floor first.",
    "sev": "Medium"
   },
   {
@@ -927,7 +948,7 @@
    "ch": 31,
    "wn": "056_Set_three.md",
    "Old": "Sho had done this once in the other life, for three matches, as a TV commentator's second voice when the regular one had the flu. He'd been bad at it. He'd talked about rotations while the crowd went mad over a dig. Suga was much better. Suga said who, and where, and what it meant.",
-   "New": "Satoshi had done this for nine years from the other end, up in the camera booth, calling down to a coach who couldn't see what he could. He'd never once been the one on the bench in the dark. Suga was better at it than he'd been. Satoshi used to talk about rotations while the crowd went mad over a dig. Suga said who, and where, and what it meant.",
+   "New": "Satoshi had done this for nine years from the other end, up in the camera booth, calling down to a coach who couldn't see what he could. He'd never once been the one on the bench in the dark. Suga was better at it than he'd been. Up in the booth Satoshi had mostly given the coach percentages. Suga said who, and where, and what it meant.",
    "sev": "Medium"
   },
   {
@@ -983,6 +1004,17 @@
    "wn": "058_Tall-kun.md",
    "Old": "*Tape it tighter,* thought Sho. *Tell nobody. It's only pain.* He'd thought that at twenty. He'd thought something very like it at 18-20 today, with his eyes burning: *This is one set.*",
    "New": "*Tape it tighter,* thought Sho. *Tell nobody. It's only pain.*",
+   "sev": "Low"
+  },
+  {
+   "id": "E032-03",
+   "kind": "book",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 32,
+   "wn": "059_Thirty_centimeters.md",
+   "Old": "Nekoma, at the end of the camp, twice, no cost he'd noticed.",
+   "New": "Nekoma, at the end of the camp, twice, and a sting he'd blinked away.",
    "sev": "Low"
   },
   {
@@ -1092,7 +1124,7 @@
    "ch": 37,
    "wn": "066_Whos_in_trouble.md",
    "Old": "and Sho heard Ukai say quietly to him,",
-   "New": "and Ukai said to him, not quietly, with Sho three steps away,",
+   "New": "and Ukai said to him, not quietly,",
    "sev": "Low"
   },
   {
@@ -1103,7 +1135,7 @@
    "ch": 39,
    "wn": "071_The_silence.md",
    "Old": "*Stinging,* he thought. *The rule says burning.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.",
-   "New": "*Stinging,* he thought. *The rule says burning.* One read, not eleven rallies held. He blinked twice and looked across the net while the Fukurodani server bounced the ball.",
+   "New": "*Stinging,* he thought. *The rule says burning. One read. At Seijoh I held it for eleven rallies.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.",
    "sev": "Medium"
   },
   {
@@ -1124,8 +1156,8 @@
    "file": "arc3.md",
    "ch": 39,
    "wn": "071_The_silence.md",
-   "Old": "Sho felt it the way he'd felt Akaashi's look in the second game. He looked up and across, and Kenma's eyes had already gone down, the way they had in May in the handshake line, to Sho's feet, and stayed there a while, and went back to the game.",
-   "New": "Sho looked across at him once. Kenma's eyes went up with every one of Hinata's jumps and came down with him. They didn't come anywhere near the Karasuno bench.",
+   "Old": "He watched Hinata, the way everybody did, and then, for a few rallies, he watched Sho on the bench.\n\nSho felt it the way he'd felt Akaashi's look in the second game. He looked up and across, and Kenma's eyes had already gone down, the way they had in May in the handshake line, to Sho's feet, and stayed there a while, and went back to the game.",
+   "New": "He watched Hinata, the way everybody did.\n\nSho looked back at him once. Kenma's eyes went up with every one of Hinata's jumps and came down with him. They didn't come anywhere near the Karasuno bench.",
    "sev": "Medium"
   },
   {
@@ -1136,7 +1168,7 @@
    "ch": 41,
    "wn": "075_Tape.md",
    "Old": "He knew that figure. He'd fast-forwarded past it 10,000 times. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning.",
-   "New": "He knew that figure. He'd fast-forwarded past it ten thousand times. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning. Nobody gave that player the ball at twenty-four all.",
+   "New": "He knew that figure. He'd fast-forwarded past it 10,000 times. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning. Nobody gave that player the ball at twenty-four all.",
    "sev": "Low"
   },
   {
@@ -1147,7 +1179,7 @@
    "ch": 42,
    "wn": "077_Ikkei.md",
    "Old": "\"Tempo,\" said Hinata at the gym door. \"Tempo. Tempo.\"\n\n\"What's tempo?\" said Noya.\n\n\"I don't know yet,\" said Hinata, and went in.",
-   "New": "\"Tempo,\" said Hinata at the gym door. \"Tempo. Tempo.\"\n\n\"What's tempo?\" said Noya.\n\nHinata opened his mouth. He held out both hands as if there were a ball between them, and then took one hand away and looked at the space where it had been.\n\n\"It's when you're going up,\" he said, \"and the ball's coming, and there's this... bit. Before it gets to you, or after you're up there. And it's *yours*.\" He jumped, right there in the doorway in his school shoes, and came down, and looked at his empty hands. \"The old man said it. He said it better.\"\n\n\"What old man?\" said Tanaka.\n\n\"A really old one,\" said Hinata, as if that settled it.\n\nNoya gave this serious thought. \"So tempo's a bit.\"\n\n\"No! Yes. It's...\" Hinata pressed both fists against his forehead. \"I don't know yet,\" he said, and went in.",
+   "New": "\"Tempo,\" said Hinata at the gym door. \"Tempo. Tempo.\"\n\n\"What's tempo?\" said Noya.\n\nHinata held out both hands as if there were a ball between them, and then took one hand away and looked at the space where it had been.\n\n\"It's when you're going up,\" he said, \"and the ball's coming, and there's this... bit. Before it gets to you, or after you're up there. And it's *yours*.\" He jumped, right there in the doorway in his school shoes, and came down. \"The old man said it. He said it better.\"\n\n\"What old man?\" said Tanaka.\n\n\"A really old one,\" said Hinata, as if that settled it.\n\nNoya gave this serious thought. \"So tempo's a bit.\"\n\n\"No! Yes. It's...\" Hinata pressed both fists against his forehead. \"I don't know yet,\" he said, and went in.",
    "sev": "Medium",
    "draft": true
   },
@@ -1240,6 +1272,17 @@
    "sev": "Low"
   },
   {
+   "id": "D043-07",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 43,
+   "wn": "080_Six_in_the_morning.md",
+   "Old": "Sho's went where he pointed it about half the time. The other half it went into the net or a meter long.",
+   "New": "Sho's went where he pointed it when it went in, and too often it went into the net or a meter long.",
+   "sev": "Low"
+  },
+  {
    "id": "D043-06",
    "kind": "book",
    "arc": 3,
@@ -1275,7 +1318,7 @@
    "ch": 44,
    "wn": "082_The_third_gym.md",
    "Old": "It arrived all at once, with the weight of a whole body behind it.",
-   "New": "It arrived all at once, with the weight of a whole body behind it. One day he wanted to hit a ball like that, with his own arms.",
+   "New": "It arrived all at once, with the weight of a whole body behind it. He wanted to hit a ball like that one day, with his own arms.",
    "sev": "Low"
   },
   {
@@ -1290,18 +1333,6 @@
    "sev": "Low"
   },
   {
-   "id": "D044-05",
-   "kind": "book",
-   "arc": 3,
-   "file": "arc3.md",
-   "ch": 44,
-   "wn": "083_Moonrise.md",
-   "Old": "Sho walked on toward the dining hall with the moon on his right.",
-   "New": "Sho walked on toward the dining hall with the moon on his right.\n\n---\n\nTsukishima had come to ask one question. Then he would go back and sleep.\n\nThe old gym smelled of old wood and sweat. Bokuto was lying in the middle of the court like a starfish, getting his breath back, and Kuroo was sitting against the stage with his legs stretched in front of him. Akaashi was picking balls up off the floor and dropping them in the basket. He looked up when the door opened, and then carried on.\n\n\"Glasses!\" Bokuto sat straight up. \"You came! Kuroo! He came!\"\n\n\"I can see him,\" said Kuroo.\n\n\"I have a question,\" said Tsukishima. \"Then I'm leaving.\"\n\n\"Ask it, then.\"\n\nHe had it ready. He'd had it ready since the end of dinner, when Yamaguchi had stood up at the table in front of everybody and asked him, in a voice that shook, what his pride was actually for. Yamaguchi never shouted. He'd shouted. Tsukishima had said something clever back, and walked out, and the clever thing had gone sour in his mouth before he reached the door.\n\n\"It's a club,\" said Tsukishima. \"In a year or two, none of us will be playing. You're both good, and you'll both be done with it someday, like everybody. So why do you put this much into it?\"\n\nKuroo looked at Bokuto. Bokuto was frowning hard at the ceiling, as if the answer were written up there in small print.\n\n\"Okay,\" said Bokuto. \"You know when you've been trying to stuff one guy all game? And he keeps getting past you, and getting past you, and it's so annoying. And then one time you get there. Right there, the right time, your hands in the right place.\" He put both hands up over his face, flat. \"And it comes off them straight down. And the guy's standing there looking at the floor, and the whole other side goes quiet.\"\n\n\"That's one point,\" said Tsukishima.\n\n\"YES!\" Bokuto pointed at him. \"One! That's the whole thing! When that happens to you, you're done for. You'll want it every day. You won't be able to stop.\" He lay back down. \"That's my answer.\"\n\n\"It hasn't happened to me.\"\n\n\"Then you don't know yet,\" said Bokuto, to the ceiling, quite happily. \"That's fine.\"\n\nTsukishima waited for the rest of it. There wasn't any. Bokuto had said all of it, and he'd meant all of it, and he was already breathing like somebody who might fall asleep on the floor.\n\nKuroo pushed himself up from the stage.\n\n\"Here's mine,\" he said. \"You've got long arms and a good head, and you block like a wall that's waiting to be asked. You put your hands up and hope.\" He walked to the net and held up his right hand, flat, angled in toward the court. \"Notebook just went home to phone his sister. There's a spot on this side of the net going spare. Come and stand in it, and I'll show you how to make a hitter go where you want him.\"\n\nAkaashi straightened up with two balls held against his chest. \"Bokuto-san would like to hit,\" he said. \"If you're staying.\"\n\n\"I didn't say I was staying.\"\n\n\"No,\" Akaashi agreed, and rolled him a ball.\n\nTsukishima caught it. Through the high windows behind the net the moon had cleared the hill, still orange, very big, and it lit the gray edge of the floor where nobody had played for years.\n\nHe thought about Yamaguchi at the table, with his voice shaking and his chopsticks still in his hand.\n\nHe put the ball in the basket, and went to the net, and stood where Kuroo pointed.",
-   "sev": "Medium",
-   "draft": true
-  },
-  {
    "id": "D044-03",
    "kind": "book",
    "arc": 3,
@@ -1309,7 +1340,7 @@
    "ch": 44,
    "wn": "083_Moonrise.md",
    "Old": "Ukai looked at the forearms a little longer, and then at Sho's face. Then, still looking at Sho, he said to Takeda-sensei, \"Tomorrow. First game. He starts. Whole set.\"",
-   "New": "Ukai looked at the forearms. Then he said to Takeda-sensei, \"Tomorrow. First game. Tanaka sits that one, he's played every set for four days and his legs are gone. This one starts in his spot. Whole set.\"",
+   "New": "Ukai looked at the forearms. Then he said to Takeda-sensei, \"Tomorrow. First game. Tanaka gets a rest. This one starts in his spot. Whole set.\"",
    "sev": "Medium"
   },
   {
@@ -1320,7 +1351,18 @@
    "ch": 45,
    "wn": "084_The_ball_nobody_wanted_Ukai.md",
    "Old": "And now there was a first year who saw things on a court before he did.",
-   "New": "And now there was a first year who saw some things on a court before he did, and walked straight past others that any second year would have caught, and wrote all of it down in a notebook.",
+   "New": "And now there was a first year who saw some things on a court before he did, and still needed Nekoma's libero to tell him his own feet were late.",
+   "sev": "Low"
+  },
+  {
+   "id": "D045-05",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 45,
+   "wn": "084_The_ball_nobody_wanted_Ukai.md",
+   "Old": "Tanaka had started every game since May. Tanaka had worked for it like a dog.",
+   "New": "Tanaka had started every game since May. Tanaka had worked for it like a dog, and he'd played every set for four days, and come off yesterday's hill shaking.",
    "sev": "Low"
   },
   {
@@ -1335,6 +1377,28 @@
    "sev": "Medium"
   },
   {
+   "id": "D045-07",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 45,
+   "wn": "084_The_ball_nobody_wanted_Ukai.md",
+   "Old": "Your first serve at a team you don't know, you go at the guy who's going to hit next.",
+   "New": "First serve of a game, you go at the guy who's going to hit next.",
+   "sev": "Low"
+  },
+  {
+   "id": "D045-06",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 45,
+   "wn": "084_The_ball_nobody_wanted_Ukai.md",
+   "Old": "Beside Takeda-sensei, Tanaka sat up.",
+   "New": "On Ukai's other side, Tanaka sat up.",
+   "sev": "Low"
+  },
+  {
    "id": "D045-03",
    "kind": "book",
    "arc": 3,
@@ -1342,7 +1406,7 @@
    "ch": 45,
    "wn": "085_Hand_up_Ukai.md",
    "Old": "It was Hinata's ball, and nobody's fault, and they went up the hill.",
-   "New": "It was Hinata's ball, and nobody's fault, and they went up the hill.\n\n---\n\nTanaka ran the hill twice. Nobody had told him to run it twice.\n\nHe came down the second time red in the face, and instead of going to the water he walked straight to Ukai at the bench and planted himself there, breathing hard, still dripping.\n\n\"Coach. What do I need to do?\"\n\nUkai had been ready for a lot of things. He'd been ready for Tanaka to sulk, or shout, or make a joke so loud it hurt. He hadn't been ready for a question.\n\n\"To get the wing back,\" said Tanaka. \"I watched him in there. I'd have put him on too.\" He wiped his face with his whole forearm. \"So what's the thing? The one thing. Tell me and I'll do it.\"\n\nUkai had nobody to ask about this. His grandfather had coached for fifty years and benched a hundred boys, and as far as Ukai knew he'd never lost a minute of sleep over any of them. Ukai had lost sleep over this one at 3:40 that morning on a classroom floor. At Seijoh he'd kept Asahi on the bench for a run of points, against his own word, because he was scared that one change would end the run. He still didn't know whether that had been coaching, or just nerves. He'd been a coach for four months. Most days he made a call and found out afterward whether it had been right.\n\nHe gave Tanaka the true answer, because it was the only one he had that was any use.\n\n\"Your cross is the best on this team,\" said Ukai. \"Everybody in this building knows it, so every block here sits on it. Your line is the shot you hit when you've already lost the argument. Give me a line they have to respect, and they can't sit on your cross any more.\"\n\nTanaka thought about it with his whole face.\n\n\"A line,\" he said.\n\n\"One a game, to start. A real one, hit hard. A tip doesn't count.\"\n\n\"One a game.\" Tanaka nodded slowly, and then fast. \"Then two. Then a lot.\" He pointed a finger at Ukai, the way he pointed it at everybody. \"I'm getting it back, Coach. One step at a time.\"\n\n\"Good,\" said Ukai. \"Go and drink something.\"\n\nTanaka went. Halfway to the water he stopped Kageyama, who was walking the other way, and said something with a lot of arm movement. Kageyama listened, frowned, and pointed at the far court, where a net stood free.\n\nUkai watched them go. He wrote *Tanaka: line* on the clipboard, under the lineup, where he'd see it every morning.\n\n---\n\nBetween games the courts opened for serving, and Ukai stood behind Asahi on the service line and watched his jump serve.\n\nIt was a real serve now. In April it had been a hope with a big arm attached. This week about one in three went where Asahi meant it to, and when it did, the passer across the net took a step back before the ball had crossed the net. The other two went long, or into the tape, and every time, Asahi apologized to the ball.\n\nThe toss was the trouble. Ukai could see that much. It drifted, a little left one time and a little short the next, and Asahi chased it with his whole body and hit it wherever it had ended up. How to fix it was the part Ukai couldn't see. He'd been a setter. He'd served a float for three years, because his grandfather said a setter who jump served was a setter who wanted to be looked at.\n\nAcross the gym, Ubugawa's coach was behind the service line of his own court, watching his boys serve. Ubugawa jump served the way other schools breathed, and that morning they'd beaten Karasuno with it.\n\nUkai felt every step of the walk across that floor: a man who ran a convenience store, going to ask a real coach how to do his job.\n\nUbugawa's coach listened, and laughed, though not unkindly, and picked a ball out of his team's basket. \"Your big one tosses with both hands,\" he said. \"Most of them do, at first. Make him toss with the hitting hand only, a bit lower, with some spin on it so it doesn't drift. He'll hate it for a week.\"\n\n\"Thank you,\" said Ukai, and bowed, and meant it.\n\nAsahi hated it for about ten serves. The eleventh went in hard and flat, into the seam of Shinzen's warm-up line, and two of their players turned around to see who'd hit it.\n\n\"Like that,\" said Ukai.\n\n\"I didn't do anything different,\" said Asahi.\n\n\"You tossed it lower, with one hand.\" Ukai pointed at him. \"You're my ace, Asahi. Whatever else happens this year. An ace serves like that.\"\n\nAsahi went red to the ears, and went to the basket for another ball.",
+   "New": "It was Hinata's ball, and nobody's fault, and they went up the hill.\n\n---\n\nTanaka came up the hill last, at a walk. His legs had been gone since yesterday, which was why he'd sat out the first game, and nobody shouted at him to hurry.\n\nAt the top he didn't go to the water. He came straight to Ukai at the bench and stood there, breathing hard, with his shirt stuck to him.\n\n\"Coach. What do I need to do?\"\n\nUkai put the clipboard down.\n\n\"My legs'll be back tomorrow,\" said Tanaka. \"That's not it, though. I watched him out there. I'd have put him on too.\" He wiped his face on his sleeve. \"So what's the one thing? Tell me and I'll do it.\"\n\nUkai had been a coach for four months. Most days he made a call and only found out afterward whether it had been right. At Seijoh he'd kept Asahi on the bench through a run of points, against his own word, and he still didn't know if that had been coaching or nerves. He gave Tanaka what he'd seen all week.\n\n\"Your cross is the best on this team,\" said Ukai. \"Everybody in this building knows it, so every block here sits on it. Right now you only hit line when they've already shut the cross, and everybody can see it coming. Give me a line they have to respect, and they can't sit on your cross any more.\"\n\nTanaka scowled at the floor while he worked it through.\n\n\"A line,\" he said.\n\n\"One a game, to start. A real one, hit hard. A tip doesn't count.\"\n\n\"One a game.\" Tanaka nodded slowly, and then fast. \"Then two. Then a lot.\" He pointed a finger at Ukai, the way he pointed it at everybody. \"I'm getting it back, Coach. One step at a time.\"\n\n\"Good,\" said Ukai. \"Go and drink something.\"\n\nKageyama was coming the other way, and Tanaka caught him by the sleeve and asked him something with a lot of arm movement. Ukai heard Kageyama's answer from the bench. \"After dinner. Your legs are gone.\"\n\nUkai wrote *Tanaka: line* on the clipboard, under the lineup, where he'd see it every morning.\n\n---\n\nBetween games the courts opened for serving, and Ukai stood behind Asahi on the service line and watched his jump serve.\n\nAbout one in three went where Asahi meant it to, and when it did, the passer on the other side took a step back before it reached him. The rest went long, or into the tape, and every time Asahi apologized to the ball.\n\nThe toss was the trouble. Ukai could see that much. It drifted, a little left one time and a little short the next, and Asahi chased it and hit it wherever it had ended up. How to fix it was the part Ukai couldn't see. He'd been a setter, and he'd served a plain float for three years.\n\nOn the next court Ubugawa's coach stood behind his own service line, watching his boys serve. His team had beaten Karasuno that morning with jump serves.\n\nUkai walked over, and his face was hot by the time he got there.\n\n\"Your big one tosses with both hands,\" said Ubugawa's coach, before Ukai had finished asking. He picked a ball out of his team's basket. \"Most of them do, at first. Make him toss with his hitting hand only, a bit lower, with some spin on it so it doesn't drift. He'll hate it for a week.\"\n\n\"Thank you,\" said Ukai, and bowed.\n\nAsahi hated it for about ten serves. The eleventh went in hard and flat, into the seam of Shinzen's warm-up line, and two of their players turned around to see who'd hit it.\n\n\"Like that,\" said Ukai.\n\n\"I didn't do anything different,\" said Asahi.\n\n\"You tossed it lower, with one hand.\" Ukai pointed at him. \"You're my ace, Asahi. Whatever else happens this year. An ace serves like that.\"\n\nAsahi's ears went red, and he took another ball from the basket.",
    "sev": "Medium",
    "draft": true
   },
@@ -1354,7 +1418,7 @@
    "ch": 45,
    "wn": "085_Hand_up_Ukai.md",
    "Old": "In the second game, against Shinzen, at 8-12, after Hinata's fourth eyes-open swing of the game had gone into the net and Kageyama had looked at the ceiling, Ukai called a timeout.",
-   "New": "In the second game, against Shinzen, Ukai noticed Tsukishima.\n\nHe'd stopped jumping with the hitters. He waited, hands raised, watched the setter, and went late, and twice his hands were in the wrong place for the hitter and the right place for the ball. The third time, Shinzen's wing hit straight into them and the ball came down on Shinzen's side. Tsukishima came down and stared at his palms as if they belonged to somebody else.\n\n\"Sensei,\" said Ukai. \"Where was Tsukishima last night?\"\n\nTakeda-sensei turned back a page in his notebook. \"With Kuroo-kun, I think. In the old gym at the back, until late.\"\n\nSo Nekoma's captain was teaching Karasuno's middle blocker to block. Ukai should have been doing it himself. He wrote *Tsukishima* on the clipboard under *Tanaka*. The list was getting long, and every name on it was something he should have seen in April.\n\nAt 8-12, after Hinata's fourth eyes-open swing of the game had gone into the net and Kageyama had looked at the ceiling, Ukai called a timeout.\n\nHe'd argued with himself about the new quick all through lunch. If he banned it, they'd have the old one back by the weekend, the one that already won games. If he let it run, they'd lose games here that he could have won, in front of every coach in Tokyo. His grandfather would have known in a second. Ukai didn't, so he chose the one that would still matter in January.",
+   "New": "In the second game, against Shinzen, Ukai noticed Tsukishima.\n\nHe'd stopped jumping with the hitters. He waited, hands raised, watched the setter, and went late, and twice his hands were already where the ball went. The third time, Shinzen's wing hit straight into them and the ball came down on Shinzen's side. Tsukishima landed as if it had been any other point.\n\n\"Sensei,\" said Ukai. \"Where was Tsukishima last night?\"\n\nTakeda-sensei turned back a page in his notebook. \"With Kuroo-kun, I think. In the old gym at the back, until late.\"\n\nSo Nekoma's captain was teaching Karasuno's middle blocker to block. Ukai should have been doing it himself. He wrote *Tsukishima* on the clipboard under *Tanaka*. The list was getting long, and every name on it was something he should have seen in April.\n\nAt 8-12, after Hinata's fourth eyes-open swing of the game had gone into the net and Kageyama had looked at the ceiling, Ukai called a timeout.\n\nHe'd argued with himself about the new quick all through lunch. If he banned it, they'd have the old one back by the weekend, the one that already won games. If he let it run, they'd lose games here that he could have won, in front of every coach in Tokyo.",
    "sev": "Medium",
    "draft": true
   },
@@ -1392,6 +1456,17 @@
    "sev": "Medium"
   },
   {
+   "id": "E047-02",
+   "kind": "book",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 47,
+   "wn": "089_Three_against_three.md",
+   "Old": "Here, there were three, and he knew all three, and the whole",
+   "New": "Here, there were only three, and the whole",
+   "sev": "Low"
+  },
+  {
    "id": "E048-01",
    "kind": "book",
    "arc": 3,
@@ -1399,7 +1474,7 @@
    "ch": 48,
    "wn": "090_The_last_morning.md",
    "Old": "He had all six of Shinzen's players in his head before the first whistle, three more than he'd held last night, and every one of them was plain.",
-   "New": "He had all six of Shinzen's players in his head before the first whistle, because he'd watched them for a week, and every one of them was plain.",
+   "New": "He had all six of Shinzen's players in his head before the first whistle and every one of them was plain.",
    "sev": "Medium"
   },
   {
@@ -1410,7 +1485,7 @@
    "ch": 48,
    "wn": "091_Four_into_one.md",
    "Old": "\"You still stop,\" said Kenma. \"In a circle now.\"",
-   "New": "\"You won one,\" said Kenma. \"Shoyo's going to be unbearable.\" He looked back down at Sho's heels. \"You still stop.\"",
+   "New": "\"You won one,\" said Kenma. \"Shoyo's going to be unbearable. And you still stop.\"",
    "sev": "Low"
   },
   {
@@ -1421,7 +1496,7 @@
    "ch": 49,
    "wn": "092_The_lie.md",
    "Old": "Everybody on the court knew it. Tanaka stood with his chin up and his chest out, too still. Daichi kept rolling his shoulders. Hinata kept looking across the net at Kenma, and Kenma never looked back.",
-   "New": "Everybody on the court knew it. Tanaka stood with his chin up and his chest out, too still. Daichi kept rolling his shoulders. Hinata kept looking across the net at Kenma, and on the third time, Kenma looked back, a short look, all the way up to Hinata's face, the way he only ever looked at Hinata. Then he went back to the floor.",
+   "New": "Everybody on the court knew it. Tanaka stood with his chin up and his chest out, too still. Daichi kept rolling his shoulders. Hinata kept looking across the net at Kenma, and the third time, Kenma looked back, a short look, all the way up to Hinata's face, the way he only ever looked at Hinata. Then his eyes went down to the floor again.",
    "sev": "Medium"
   },
   {
@@ -1432,7 +1507,7 @@
    "ch": 49,
    "wn": "092_The_lie.md",
    "Old": "\"Huh,\" said Daichi, beside him, quietly. \"That one's for you.\"",
-   "New": "\"Huh,\" said Daichi, beside him, quietly. \"He's looking at our back row. That's you, me and Noya. Nobody do anything clever for a bit.\"",
+   "New": "\"Huh,\" said Daichi, beside him, quietly. \"He's looking at our back row. Whatever he's planning, it's coming at the three of us.\"",
    "sev": "Low"
   },
   {
@@ -1464,8 +1539,8 @@
    "file": "arc3.md",
    "ch": 50,
    "wn": "094_The_last_game.md",
-   "Old": "\"HEY! 13! YOU GOT MY SERVE!\"",
-   "New": "\"HEY! 13! YOU GOT MY SERVE!\" He swung around and found Hinata. \"KARASUNO'S 10! YOU'RE NEXT! I'M SERVING AT YOU NEXT!\"",
+   "Old": "\"HEY! 13! YOU GOT MY SERVE!\"\n\n\"I saw, Bokuto-san,\" said Akaashi, before anybody could ask.",
+   "New": "\"HEY! 13! YOU GOT MY SERVE!\" He swung around and found Hinata. \"HINATA! YOU'RE NEXT! I'M SERVING AT YOU NEXT!\"\n\n\"Bokuto-san. The ball,\" said Akaashi.",
    "sev": "Low"
   },
   {
@@ -1487,7 +1562,7 @@
    "ch": 50,
    "wn": "095_Either_life.md",
    "Old": "The second set was the best volleyball Sho had ever played in either life.\n\nHe knew it while it was happening, which was rare for him. In the other life he'd only known afterward, in the dark, watching it back.",
-   "New": "Somewhere in the second set Sho noticed that he was enjoying it while it was happening, which was rare for him. In the other life he'd only ever found that out afterward, in the dark, watching it back.",
+   "New": "Early in the second set, waiting at the net for Bokuto's run-up, Sho caught himself grinning. That was rare for him in the middle of a set. In the other life he'd only ever found out he'd enjoyed a match afterward, in the dark, watching it back.",
    "sev": "Medium"
   },
   {
@@ -1520,7 +1595,7 @@
    "ch": 51,
    "wn": "096_Deciding_set.md",
    "Old": "His eyes felt the way his legs felt after the hill: used, and fine.",
-   "New": "His eyes felt the way his legs felt after the hill: used, and warm at the corners. Three times in a day was a lot.",
+   "New": "His eyes felt used, the way his legs did after the hill, and warm at the corners.",
    "sev": "Medium"
   },
   {
@@ -1531,7 +1606,7 @@
    "ch": 51,
    "wn": "097_Last_ball.md",
    "Old": "Kageyama set him.\n\nAt match point, with Tanaka on the left and Tsukishima in the middle, Kageyama put the ball behind himself, high, to the back of the right side, a ball for a hitter coming from behind the three-meter line. It was the ball they'd run in practice and kept for a match.\n\nSho went up into it from behind the line, and from the top of the jump he could see all of Fukurodani's court: Onaga coming across from the middle, Bokuto coming in from the left a step late, his hands reaching for the cross, and past his outside hand, the line, open, all the way down to the back corner. He hit it down the line with everything he had.\n\nKonoha was there.\n\nKonoha had been playing behind Bokuto for three years. He knew where the balls went that got past Bokuto's hands. He was already in the corner when Sho hit it, and he went down on one knee and got both arms under it, and it went up high and spinning toward the middle of Fukurodani's court, four meters off the net, and Akaashi turned and ran to it.",
-   "New": "Kageyama set Tanaka.\n\nSho jumped as if the ball were his, from behind the three-meter line, with his hitting arm drawn back. It was the ball they'd run in practice and kept for a match, and Fukurodani had to believe it was coming. Onaga came across from the middle to meet him, and Bokuto took a step to the right. Kageyama turned his shoulders as the ball dropped into his hands and put it out to the left instead, high and quick, to Tanaka, who had one blocker in front of him and was rising to meet it.\n\nTanaka hit it cross with everything he had, past the blocker's fingers, deep.\n\nKonoha was there.\n\nKonoha had been playing behind Bokuto for three years. He knew where the balls went that got past the block. He was already in the corner when Tanaka hit it, and he went down on one knee and got both arms under it, and it went up high and spinning toward the middle of Fukurodani's court, four meters off the net, and Akaashi turned and ran to it.",
+   "New": "Sho jumped as if the ball were his, with his hitting arm drawn back. It was the ball they'd run in practice and kept for a match, and Fukurodani had to believe it was coming. Onaga came across from the middle to meet him, and Bokuto took a step to the right. Kageyama turned his shoulders as the ball dropped into his hands and put it out to the left instead, high and quick, to Tanaka, who had one blocker in front of him and was rising to meet it.\n\nTanaka hit it cross with everything he had, past the blocker's fingers, deep.\n\nKonoha was there.\n\nKonoha had watched Tanaka hit that cross all week. He was already in the corner when Tanaka hit it, and he went down on one knee and got both arms under it, and it went up high and spinning toward the middle of Fukurodani's court, four meters off the net, and Akaashi turned and ran to it.",
    "sev": "Medium",
    "draft": true
   },
@@ -1586,9 +1661,9 @@
    "file": "arc1.md",
    "ch": 10,
    "wn": null,
-   "Old": "(\"A captain had looked at his own team and known where the hole was.\")",
-   "New": "(\"A captain had looked at his own team and known where the hole was, and how to make it smaller.\")",
-   "why": "quote changed by D010-02",
+   "Old": "Daichi calls the spread 2 seconds before Sho would (\"A captain had looked at his own team and known where the hole was.\")",
+   "New": "Daichi finds the spread while Sho has only the first half of it (*Give him less to hit.*; Dec 12) (\"A captain had looked at his own team and known where the hole was, and how to make it smaller.\")",
+   "why": "quote changed by D010-02; claim removed by D010-01",
    "with": "D010-02"
   },
   {
@@ -1885,7 +1960,7 @@
    "ch": 44,
    "wn": null,
    "Old": "**\"Tomorrow. First game. He starts. Whole set.\"**",
-   "New": "**\"Tomorrow. First game. Tanaka sits that one, he's played every set for four days and his legs are gone. This one starts in his spot. Whole set.\"**",
+   "New": "**\"Tomorrow. First game. Tanaka gets a rest. This one starts in his spot. Whole set.\"** (Dec 12; ch 45's 3:40 thought gives the full reason: every set for four days, off the hill shaking.)",
    "why": "quote changed by D044-03",
    "with": "D044-03"
   },
@@ -1909,7 +1984,7 @@
    "ch": 51,
    "wn": null,
    "Old": "Eyes \"used, and fine.\"",
-   "New": "Eyes \"used, and warm at the corners.\"",
+   "New": "Eyes \"used, the way his legs did after the hill, and warm at the corners.\"",
    "why": "quote changed by E051-02",
    "with": "E051-02"
   },
@@ -1921,7 +1996,7 @@
    "ch": 51,
    "wn": null,
    "Old": "Cost: eyes \"used, and fine\", tired on the hill.",
-   "New": "Cost: eyes \"used, and warm at the corners\" (the third ask of the day came slower), tired on the hill.",
+   "New": "Cost: eyes used and \"warm at the corners\" (the third ask of the day came slower), tired on the hill.",
    "why": "quotes changed by E051-01, E051-02",
    "with": "E051-02"
   },
@@ -1933,7 +2008,7 @@
    "ch": 51,
    "wn": null,
    "Old": "The back-row set at match point is explained in the scene (\"a ball for a hitter coming from behind the three-meter line\").",
-   "New": "The back-row decoy run at match point is explained in the scene (\"Sho jumped as if the ball were his, from behind the three-meter line\").",
+   "New": "The back-row decoy run at match point is explained in the scene (Sho plants \"behind the line\" and \"jumped as if the ball were his\").",
    "why": "quote changed by D051-03",
    "with": "D051-03"
   },
@@ -1945,7 +2020,7 @@
    "ch": 51,
    "wn": null,
    "Old": "**Kageyama (left front on receive, cutting right) set Sho a back-row ball from the right at match point (run in practice, kept for a match); Sho hit the open line past Bokuto's late hands; Konoha (three years behind Bokuto, \"knew where the balls went that got past Bokuto's hands\") dug it on one knee.**",
-   "New": "**At match point Sho ran the back-row ball from the right as the decoy (run in practice, kept for a match); Onaga came across to him and Bokuto stepped right; Kageyama (left front on receive, cutting right) set Tanaka on the left instead; Tanaka hit cross past the blocker's fingers; Konoha (three years behind Bokuto, \"knew where the balls went that got past the block\") dug it on one knee (Dec 12, Ganesh: set Tanaka).**",
+   "New": "**At match point Sho ran the back-row ball from the right as the decoy (run in practice, kept for a match); Onaga came across to him and Bokuto stepped right; Kageyama (left front on receive, cutting right) set Tanaka on the left instead; Tanaka hit cross past the blocker's fingers; Konoha (\"had watched Tanaka hit that cross all week\") dug it on one knee (Dec 12, Ganesh: set Tanaka).**",
    "why": "scene changed by D051-03",
    "with": "D051-03"
   },
@@ -1993,9 +2068,152 @@
    "ch": 50,
    "wn": null,
    "Old": "**Set 2 (\"the best volleyball Sho had ever played in either life\"; he knew it while it was happening):**",
-   "New": "**Set 2 (Sho noticed he was \"enjoying it while it was happening, which was rare for him\"; Dec 12, \"either life\" cut):**",
+   "New": "**Set 2 (early in the set, waiting at the net for Bokuto, Sho \"caught himself grinning\", rare for him mid-set; Dec 12, \"either life\" cut):**",
    "why": "quote changed by D050-03",
    "with": "D050-03"
+  },
+  {
+   "id": "C003-01",
+   "kind": "continuity",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 3,
+   "wn": null,
+   "Old": "Sho's 3rd lands cross inside the far sideline",
+   "New": "Sho's 6th lands cross inside the far sideline (Dec 12: the 2nd to 5th miss)",
+   "why": "scene changed by D003-01",
+   "with": "D003-01"
+  },
+  {
+   "id": "C005-01",
+   "kind": "continuity",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 5,
+   "wn": null,
+   "Old": "Sho (in Daichi's spot) is the one who notices Hinata's closed eyes.",
+   "New": "Sho is in Daichi's spot; Daichi says it first from the sideline (\"His eyes were closed\"), and Sho saw it too (Dec 12).",
+   "why": "scene changed by D005-02",
+   "with": "D005-02"
+  },
+  {
+   "id": "C014-01",
+   "kind": "continuity",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 14,
+   "wn": null,
+   "Old": "stuff block, the sting to the elbows",
+   "New": "stuff block (Tsukishima's hands in the middle; the edge of the ball on Sho's right hand, the sting to his elbow; Dec 12)",
+   "why": "scene changed by D014-02",
+   "with": "D014-02"
+  },
+  {
+   "id": "C017-03",
+   "kind": "continuity",
+   "arc": 1,
+   "file": "arc1.md",
+   "ch": 17,
+   "wn": null,
+   "Old": "Notebook: \"Kenma, setter. Watches like I do. That's 2.\" (Oikawa was the 1st.)",
+   "New": "Notebook: \"Kenma, setter. Watches like I do. That's three, after Oikawa and Ennoshita.\" (Dec 12)",
+   "why": "quote changed by D017-04",
+   "with": "D017-04"
+  },
+  {
+   "id": "C022-04",
+   "kind": "continuity",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 22,
+   "wn": null,
+   "Old": "\"I used to watch volleyball for a living... The bench. Nobody's looking at you, so you can look at everybody.\" \"For a living?\" \"In a past life.\" \"You're so weird.\"",
+   "New": "\"I did a year of soccer when I was nine. I spent most of it on the bench... The bench. Nobody's looking at you, so you can look at everybody.\" \"A whole year on the bench.\" \"I was very bad at soccer.\" \"You're so weird.\" (Dec 12: \"In a past life\" is said once in the book, to Daichi in ch 2.)",
+   "why": "quote changed by D022-02",
+   "with": "D022-02"
+  },
+  {
+   "id": "C029-01",
+   "kind": "continuity",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 29,
+   "wn": null,
+   "Old": "At 8-4 Ukai told Takeda-sensei the story of the calls and \"that one brought me something for later\"; Takeda-sensei turned around to look at Sho.",
+   "New": "At 8-4 Ukai told Takeda-sensei the story of the calls and, with his eyes on the court, \"I've got something for later, too\"; Takeda-sensei waited for the rest and didn't get it (Dec 12).",
+   "why": "scene changed by D028-02, D028-03",
+   "with": "D028-03"
+  },
+  {
+   "id": "C029-02",
+   "kind": "continuity",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 29,
+   "wn": null,
+   "Old": "Oikawa saw Takeda turn around to Sho and waved 2 fingers at him at the 8-4 timeout.",
+   "New": "At the 8-4 timeout Oikawa's eyes went along Karasuno's bench and stopped on Suga, and he waved 2 fingers (Dec 12). Sho: *He knows who did that to him in set 1, and it wasn't Kageyama.* Suga didn't wave back.",
+   "why": "scene changed by D028-04, D028-05",
+   "with": "D028-05"
+  },
+  {
+   "id": "C029-03",
+   "kind": "continuity",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 29,
+   "wn": null,
+   "Old": "Asahi twisted his towel and watched the rotation.",
+   "New": "Asahi sat on the front edge of the bench, towel over one knee, ready to stand (Dec 12). At 21-20 Takeda-sensei asked why Asahi wasn't going back on; Ukai: if he goes on now it's for Kiyose, who's done for the set (the rule), and after three in a row he's scared a change ends the run; Asahi starts set 3. Asahi, who heard it: \"Then win it, Coach.\" Sho heard it from the left end of the net.",
+   "why": "scene changed by D029-07, D029-08",
+   "with": "D029-08"
+  },
+  {
+   "id": "C031-01",
+   "kind": "continuity",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 31,
+   "wn": null,
+   "Old": "Ukai checked with Ennoshita",
+   "New": "Ukai: \"I know. I've had my eye on him since the timeout... All match, though? You're sure?\" (Dec 12), then checked with Ennoshita",
+   "why": "quote added by D031-02",
+   "with": "D031-02"
+  },
+  {
+   "id": "C035-04",
+   "kind": "continuity",
+   "arc": 2,
+   "file": "arc2.md",
+   "ch": 35,
+   "wn": null,
+   "Old": "*Observation Haki. Benched.*",
+   "New": "*Best eyes in the gym. Benched.*",
+   "why": "quote changed by E035-01",
+   "with": "E035-01"
+  },
+  {
+   "id": "C046-01",
+   "kind": "continuity",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 46,
+   "wn": null,
+   "Old": "\"I didn't know that one.\" \"Then I've paid.\"",
+   "New": "\"I knew he did that. I thought it was only some of the time.\" \"Every time I counted.\" ... \"Every time.\" \"Then I've paid.\"",
+   "why": "the block quoted a line the prose no longer has"
+  },
+  {
+   "id": "C049-03",
+   "kind": "continuity",
+   "arc": 3,
+   "file": "arc3.md",
+   "ch": 49,
+   "wn": null,
+   "Old": "Ukai at the gym door looking up, no wave.",
+   "New": "Ukai at the gym door counting heads as they came over the top, no wave (Dec 12).",
+   "why": "scene changed by D049-05",
+   "with": "D049-05"
   },
   {
    "id": "B01",
@@ -2126,8 +2344,8 @@
    "ch": null,
    "wn": null,
    "Old": "The moonrise night itself is Tsukishima and Yamaguchi's; Sho has left the gym before it |",
-   "New": "The moonrise night itself is Tsukishima and Yamaguchi's; Sho has left the gym before it, and a short scene in Tsukishima's head shows it (Dec 12) |",
-   "why": "Q13 scene"
+   "New": "The moonrise night itself is Tsukishima and Yamaguchi's; Sho has left the gym before it, and the book leaves that night off the page (Dec 12) |",
+   "why": "Q13 scene moved out of Arc 3"
   },
   {
    "id": "B13",
@@ -2181,7 +2399,7 @@
    "ch": null,
    "wn": null,
    "Old": "Ukai sends Sho in for Asahi to receive.",
-   "New": "Ukai sends Sho in for Asahi to receive, as bait for Oikawa's serve. At 21-20, three points into the run, Ukai keeps Sho on instead of bringing Asahi back, and tells Asahi why (Dec 12).",
+   "New": "Ukai sends Sho in for Asahi to receive, as bait for Oikawa's serve. At 21-20, three points into the run, Ukai keeps Sho on instead of bringing Asahi back, and explains it to Takeda-sensei with Asahi listening (\"Then win it, Coach.\"; Dec 12).",
    "why": "Q17"
   },
   {
@@ -2238,6 +2456,61 @@
    "Old": "| 37 | 42 | 44 | Moonrise | arc3.md |",
    "New": "| 37 | 42 | 44 | Kuroo's hands | arc3.md |",
    "why": "Q13 title"
+  },
+  {
+   "id": "B24",
+   "kind": "file",
+   "arc": "bible",
+   "file": "story bible.md",
+   "ch": null,
+   "wn": null,
+   "Old": "- Body (user, Nov 22): tall (182 cm) and long-armed, with no base\n  under it.",
+   "New": "- Body (user, Nov 22): tall (182 cm) and long-armed, with a decent\n  body (a year of soccer, some swimming and kendo; Dec 12) and no\n  volleyball base under it.",
+   "why": "Q6 body (found by the independent review)"
+  },
+  {
+   "id": "B25",
+   "kind": "file",
+   "arc": "bible",
+   "file": "story bible.md",
+   "ch": null,
+   "wn": null,
+   "Old": "Yamaguchi's float (Sho's is visibly worse)",
+   "New": "Yamaguchi's float (Sho's goes where he sends it but isn't a weapon; Dec 12)",
+   "why": "Q18 float (found by the independent review)"
+  },
+  {
+   "id": "T03",
+   "kind": "file",
+   "arc": 1,
+   "file": "handofff.md",
+   "ch": null,
+   "wn": null,
+   "Old": "(\"Old injury. From a past life.\" / \"you land",
+   "New": "(\"It's shy, Coach. It doesn't like first steps.\" / \"you land",
+   "why": "D013-05: the handoff quoted the old line"
+  },
+  {
+   "id": "T04",
+   "kind": "file",
+   "arc": 3,
+   "file": "handofff.md",
+   "ch": null,
+   "wn": null,
+   "Old": "set 2 \"the best volleyball Sho had ever played in either life\"",
+   "New": "set 2: early on Sho catches himself grinning while it's happening (Dec 12; \"either life\" cut)",
+   "why": "D050-03: the handoff quoted the old line"
+  },
+  {
+   "id": "T05",
+   "kind": "file",
+   "arc": 3,
+   "file": "handofff.md",
+   "ch": null,
+   "wn": null,
+   "Old": "\"Tomorrow. 1st game. He starts. Whole set.\"",
+   "New": "\"Tomorrow. 1st game. Tanaka gets a rest. This one starts in his spot. Whole set.\"",
+   "why": "D044-03: the handoff quoted the old line"
   }
  ]
 }

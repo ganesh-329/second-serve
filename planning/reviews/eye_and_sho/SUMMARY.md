@@ -34,7 +34,7 @@ He answered all 21 questions. Each answer is under its question in design.md, Pa
 - **7, weekends:** Sunday is rest, Shimada's Sundays are short (D021-02), Saturday is solo practice.
 - **8 to 11, Satoshi:** the knee in an unnamed gym; 198 cm with a reach of about 330 (D004-03); the booth, never TV; never played again, scouted as an analyst; ch 1 gets one sentence for it (D001-03).
 - **12, near-truths:** none, ever. Ch 13's "From a past life" becomes a plain joke (D013-05, drafted); ch 35 and ch 46 lose their winks (D035-02, D035-03, D046-02).
-- **13, 14, 15:** approved and drafted for his review: Tsukishima's night in ch 44 with the new title "Kuroo's hands" (D044-05, D044-06), Hinata's "tempo" at the gym door (D042-05), and Tanaka hitting at the ch 51 match point (D051-03).
+- **13, 14, 15:** approved: the new ch 44 title "Kuroo's hands" (D044-06; Tsukishima's night itself, D044-05, moved after Arc 3 on Dec 12), Hinata's "tempo" at the gym door (D042-05), and Tanaka hitting at the ch 51 match point (D051-03).
 - **16:** ch 50's set 2 stays.
 - **17, ch 29:** Sho stays on. Ukai's reason, the substitution rule and Asahi's answer go on the page at 21-20 (D029-07, D029-08, drafted). Ch 28 and 29 break no substitution rule.
 - **18, the float:** the order stays; Sho's float goes where he sends it and hardly moves, Yamaguchi's moves and is his weapon (D023-02 to D023-04).
@@ -56,11 +56,11 @@ design.md ends with a dated log of every decision Ganesh made on Dec 12 after th
 
 ## Applying it
 
-`apply/` holds the whole edit list as exact Old and New text (`fixes.json`, 199 fixes, nothing from the future) and the script that applies it to both branches and checks the result (`apply_fixes.py`). `apply/PROMPT.md` is the prompt for Claude Code, and `apply/DANGERS.md` lists what was checked to make that run safe.
+`apply/` holds the whole edit list as exact Old and New text (`fixes.json`, 223 fixes, nothing from the future) and the script that applies it to both branches and checks the result (`apply_fixes.py`). `apply/PROMPT.md` is the prompt for Claude Code, and `apply/DANGERS.md` lists what was checked to make that run safe.
 
 ## Totals
 
-142 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04). Ganesh's answers on Dec 12 added 15 more: D002-02, D004-03, D021-02, D023-02, D023-03, D023-04, D029-07, D029-08, D035-02, D042-05, D044-05, D045-03, D046-02, D051-03 and E052-05. Five more carry the rest of his answers into the text: D001-03 (Satoshi's path to the analyst's room), D013-05 and D035-03 (the near-truths), D044-06 (the ch 44 title) and D045-04 (the second half of the ch 45 thread). D044-05, D045-03 and D045-04 now hold their scenes in full.
+142 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04). Ganesh's answers on Dec 12 added 15 more: D002-02, D004-03, D021-02, D023-02, D023-03, D023-04, D029-07, D029-08, D035-02, D042-05, D044-05, D045-03, D046-02, D051-03 and E052-05. Five more carry the rest of his answers into the text: D001-03 (Satoshi's path to the analyst's room), D013-05 and D035-03 (the near-truths), D044-06 (the ch 44 title) and D045-04 (the second half of the ch 45 thread). D044-05, D045-03 and D045-04 now hold their scenes in full. After the independent review (Dec 12, 10:01) D044-05 moved to the future and 8 fixes were added for flags no fix touched (D022-02, D029-09, E032-03, D043-07, D045-05, D045-06, D045-07, E047-02), so 149 are open.
 
 | | High | Medium | Low | All |
 |---|---|---|---|---|
