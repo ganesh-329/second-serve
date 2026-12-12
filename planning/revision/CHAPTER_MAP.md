@@ -47,7 +47,7 @@ The single source for old to new chapter numbers. Two renumberings: Nov 14 (Opti
 | 34 | 39 | 41 | Tape | arc3.md |
 | 35 | 40 | 42 | Ikkei | arc3.md |
 | 36 | 41 | 43 | Saitama | arc3.md |
-| 37 | 42 | 44 | Moonrise | arc3.md |
+| 37 | 42 | 44 | Kuroo's hands | arc3.md |
 | 38 | 43 | 45 | Hand up (Ukai) | arc3.md |
 | 39 | 44 | 46 | All of it | arc3.md |
 | 40 | 45 | 47 | Owls and cats | arc3.md |

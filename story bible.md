@@ -50,8 +50,9 @@ Blue Lock. Sho knows nothing of canon events or characters, or what
 his eyes are.
  
 SHO
-- Body (user, Nov 22): tall (182 cm) and long-armed, with no base
-  under it. His mind is ahead of his body, and the body earns what the
+- Body (user, Nov 22): tall (182 cm) and long-armed, with a decent
+  body (a year of soccer, some swimming and kendo; Dec 12) and no
+  volleyball base under it. His mind is ahead of his body, and the body earns what the
   mind knows: weak strength, stamina that fails under match
   conditions, poor landing mechanics, a jump that fades on repeated
   jumping. Training on the page fixes them over time.
@@ -82,10 +83,13 @@ HARD RULES
    blink ahead, and training slowly lets him invite it. He sees
    nothing that isn't there: he reads real tells (shoulders, hips,
    wrists, weight, where a player looks), and for a moment time seems
-   to slow. Sho calls it "Observation Haki" in his head and never
-   learns another name. No named stages or levels (Nov 22). See
+   to slow. He has no name for it. "Observation Haki" is only a kid's
+   One Piece joke (ch 5, ch 52), and it isn't really that (Dec 12).
+   When he asks for it, it comes, and each ask draws on his stamina. No named stages or levels (Nov 22). See
    "The eye: how it grows" in the KB.
-4. Sho is the sub ace until Nationals. He comes in for Asahi or Tanaka
+4. Sho is the sub ace until Nationals. Asahi stays the ace in the
+   first year. Sho comes in for Asahi or Tanaka, and for Tsukishima or
+   Hinata when a match needs it (never Daichi or Kageyama; Dec 12),
    at specific moments to change the pace, takes back-row receive like
    Daichi, and trains as libero only in practice and camps. Nishinoya
    stays the libero. Hinata stays the heart of Karasuno.
@@ -205,7 +209,7 @@ Natural:
 - **Miyagi in April:** about 6°C mornings, 15°C afternoons, light jacket; Sendai cherry blossoms around mid-April; konbini nikuman at the tail end of their season; local food: gyutan, zunda mochi, sasa-kamaboko; icsca card for Sendai buses and subway.
 ## Sho's place on the team
  
-**Plan:** Sho is Karasuno's sub ace until Nationals. He comes in for Asahi or Tanaka at specific moments to change the pace, so he plays as both ace and wing spiker without taking anyone's spot.
+**Plan:** Sho is Karasuno's sub ace until Nationals. He comes in for Asahi or Tanaka at specific moments to change the pace, so he plays as both ace and wing spiker without taking anyone's spot. He can also come in for Tsukishima or Hinata to give them a rest when a match needs it, never for Daichi (the captain) or Kageyama (the setter), and his minutes make Karasuno's bench deeper than canon's (Ganesh, Dec 12).
  
 Nishinoya stays the only libero. Sho's past life as a college ace ties him to Asahi: Satoshi knows what it's like to get blocked over and over and lose your nerve.
  
@@ -544,13 +548,13 @@ These are the story's own rules. Canon never overrides them, and they never over
 | Field | Value |
 | --- | --- |
 | Name | Kiyose Sho |
-| Past life | Matsumoto Satoshi, 29. College ace (outside hitter, wore #5), ACL tear at 20, then 9 years as a V.League video analyst. Died at his desk at 3:14 a.m. rewinding match tape |
+| Past life | Matsumoto Satoshi, 29. College ace (outside hitter, wore #5), ACL tear at 20, a year of rehab, then 8 years as a V.League video analyst (Dec 12). Died at his desk at 3:14 a.m. rewinding match tape |
 | Awakening | At 15, a stray volleyball hits Sho square in the face at Karasuno. Satoshi's memories come back, along with a strange, burning love of volleyball |
-| Before the hit | An ordinary kid who quit every sport by 12 and never cared about volleyball |
+| Before the hit | An ordinary kid who played soccer for a year, swam until 10 and did some kendo, quit every sport by 12, and never cared about volleyball |
 | After the hit | One person with both lives in his head: Sho's 15 years and Satoshi's 29. His family is his own, and he knows them |
 | Age / school | 15, Karasuno 1st year (class open) |
 | Height | 182cm, still growing |
-| Position | Sub ace until Nationals, rotation sub for Asahi and Tanaka, takes back-row receive, all-rounder goal |
+| Position | Sub ace until Nationals, rotation sub for Asahi and Tanaka (also Tsukishima or Hinata when needed, never Daichi or Kageyama), takes back-row receive, all-rounder goal |
 | Jersey | 13 (1 to 12 are taken) |
 | Family | Warm, loving mother and father; little sister Kiyose Mio (10); house a short walk from Karasuno |
 | Anime brain | Satoshi grew up on Naruto, One Piece, Bleach, Gintama and more. Haikyuu doesn't exist in his world, and he never saw Kuroko or Blue Lock, so he has no idea what his eyes are |
@@ -558,7 +562,7 @@ These are the story's own rules. Canon never overrides them, and they never over
  
 ### Body
  
-**Rewritten Nov 22 (user decision; replaces the old "scaled-down Toji" body).** Sho is 182 cm with long arms and long legs, and nothing trained under them: he quit every sport by 12. Satoshi's experience gives him an enormous head start in understanding volleyball. His body still has to earn the right to do what his mind understands. His speed and reflexes are ordinary for a tall 15-year-old.
+**Rewritten Nov 22 (user decision; replaces the old "scaled-down Toji" body).** Sho is 182 cm with long arms and long legs, and a decent body under them (Ganesh, Dec 12): a year of soccer gave him good lungs, with swimming and some kendo besides, and he quit every sport by 12. No strength and no volleyball. Satoshi's experience gives him an enormous head start in understanding volleyball. His body still has to earn the right to do what his mind understands. His speed and reflexes are ordinary for a tall 15-year-old.
 
 Measurable weaknesses, shown on the page and fixed by training over time:
 
@@ -579,7 +583,7 @@ Modeled on Lloyd Frontera from The Greatest Estate Developer.
 - "Stealing is learning." He copies anyone's technique and tells them so.
 - He complains like he's lazy, then outworks everyone when it pays off.
 - He runs every situation through a 29-year-old analyst's brain.
-- He thinks in anime references and only sometimes says them. The eye is "Observation Haki" (he never says it aloud; Mio does, in ch 52), a tight 3rd set is "Bankai time".
+- He thinks in anime references and only sometimes says them. The eye has no name in his head; when Mio calls it "Observation Haki" in ch 52, he tells her it isn't really that. A tight 3rd set is "Bankai time".
 - **Hard limit:** shameless about himself, never cruel to teammates. Rivalries stay healthy.
 **Under the jokes:** Sho is cold, calculating and deep. A shock rattles him for a beat, never longer, and he's never scared of his own power. He treats it as data: rattled, then analyze, then plan, then act. After the 3v3 he trains twice as hard, and he keeps doing it.
  
@@ -590,6 +594,8 @@ Modeled on Lloyd Frontera from The Greatest Estate Developer.
 Sho never learns the name. The name is an author's label for planning only; since Nov 22 it never appears in a chapter or after one. In the prose it's just something his eyes do.
 
 **User, Oct 30:** the eye is pure talent, not a debuff. It works like any muscle: the more he uses it, the more it adapts, and as his body and training catch up it becomes his to control. The early burning is a body meeting a new demand, and it fades. Nobody treats it as shocking, and Sho never announces it; it shows as his play changing, as he becomes an all-rounder. Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See "Eyes as a weapon".
+
+**Ganesh, Dec 12:** the eye is a partial awakening that gives Sho an edge, a cut above the rest, never a superpower. When he asks for it, it comes, and it always depends on his stamina. The cost lessens through Arc 3. What comes after Arc 3 is future planning, kept in `planning/reviews/eye_and_sho/design.md` under "Future (after Arc 3)".
  
 Growth in plain terms (Nov 22 and Dec 10: the old ladder's levels, from "Full awakening (Lv1)" at Inarizaki up to "Lv4 National team", are retired):
 
@@ -685,7 +691,7 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 
 ### Kiyose Sho (fic)
 
-- **Wants:** to be on the court. Satoshi spent 9 years watching other people play through a monitor, rewinding their rallies at quarter speed, and died at his desk at 3:14 a.m. doing it. Sho got a second life with a body that works. Every minute on a bench feels like that room.
+- **Wants:** to be on the court. Satoshi spent 8 years watching other people play through a monitor, rewinding their rallies at quarter speed, and died at his desk at 3:14 a.m. doing it. Sho got a second life with a body that works. Every minute on a bench feels like that room.
 - **Wound:** the knee. Satoshi trained through 3 months of knee pain at 20, told nobody, and lost it. Sho knows the lesson (twice as hard, and twice as smart) and believes it.
 - **Shadow:** the notebook. It's the analyst life, and it's useful, and it's also where he hides. Writing something down and telling nobody is exactly what Satoshi did with the knee. In ch 27 he did it with Seijoh's tells.
 - **Shamelessness, underneath:** a man who has already lost everything once has nothing left to protect. Asking for a toss costs nothing compared to dying at a desk. That's why it never looks like bravado.
@@ -810,7 +816,7 @@ Ends with the Seijoh loss and the Tokyo invite. Sho's thread from ch 28 to 29: h
 | --- | --- | --- | --- | --- |
 | 20 to 27 | (written) | Sho | Tokonami, Date Tech, Seijoh set 1. Ch 26 to 28 were reworked (Dec 10) to canon's signal story (Dec 10): Hinata shouts the calls, Oikawa decodes them and calls the early timeout on purpose, Kageyama panics, Suga comes in | |
 | 28 | One finger | Sho | Set break: Sho takes his notebook to Ukai, but with his own read (Seijoh's end blocker moves his outside hand late, after the hitter looks), since decoding the calls is Oikawa's and the fix is Suga's hand signal (Dec 10). Kageyama back, asks his hitters what they want (canon: Tsukishima's "consistent"). Set 2 opens with Hinata silent and the signals working. | Sho speaks instead of writing it down. |
-| 29 | Set 2 | Sho | At 17-20, on Oikawa's serve run, Ukai sends Sho in for Asahi to receive. The eye fires on its own; Sho holds it inside the notebook map and keeps forcing it. He takes Oikawa's serve, hits the line past Iwaizumi using the chin trick as bait, reads Seijoh's attacks for his blockers, tools Oikawa's block at 24-23, serves at set point and digs the last ball. Daichi kills it. 25-23. Then the nosebleed, depth gone, out for the match. Mio's voice from the rail | Twice as hard, and was it twice as smart? |
+| 29 | Set 2 | Sho | At 17-20, on Oikawa's serve run, Ukai sends Sho in for Asahi to receive, as bait for Oikawa's serve. At 21-20, three points into the run, Ukai keeps Sho on instead of bringing Asahi back, and explains it to Takeda-sensei with Asahi listening ("Then win it, Coach."; Dec 12). The eye fires on its own; Sho holds it inside the notebook map and keeps forcing it. He takes Oikawa's serve, hits the line past Iwaizumi using the chin trick as bait, reads Seijoh's attacks for his blockers, tools Oikawa's block at 24-23, serves at set point and digs the last ball. Daichi kills it. 25-23. Then the nosebleed, depth gone, out for the match. Mio's voice from the rail | Twice as hard, and was it twice as smart? |
 | 30 | The rail | Mio | From the stands: watching her brother play set 2 without knowing volleyball; the blood; Dad; wanting to go down; set 3 starts | What Mio has been afraid of since spring, and what she does about it |
 | 31 | Set 3 | Sho | On the bench, eyes half useless, hearing more than seeing. Oikawa adjusts. Yamaguchi's pinch serve. Deuce. The final quick blocked. 31-33 (canon score; Sho isn't on court for it) | Sitting behind glass again, the exact thing he swore off |
 | 32 | Tall-kun | Sho | The sink: Sho speaks first; a trade (Oikawa's look-at-the-gap tell for what Oikawa saw in Sho); Oikawa's knee brace; Iwaizumi. Eye clinic with Dad and Mio: the fly test, "4 times since April", the MRI warning. Dad: "Tell her 4." "You were good." Arrives at the team dinner | The knee, seen from outside for the 1st time |
@@ -835,7 +841,7 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 
 ### The doctrine
 
-1. **The talent adapts.** Each use conditions the eye. In Arc 3 the soreness fades, the eye fires more often, holds longer, and by the end he can invite it.
+1. **The talent adapts.** Each use conditions the eye. In Arc 3 the soreness fades, the eye fires more often, holds longer, and by the end he can invite it. When he asks, it comes; each ask draws on his stamina, and late in a long day it comes slower (Dec 12).
 2. **The map and the eye grow together.** Long-Term Strategic Scrutiny (scouting, sound, memory, ruling options out) tells him which player matters; Elite Observational Genius shows what that player's body is about to do. *The map says which door. The eye says which hand opens it.*
 3. **Eyes can lie.** Once the map does the looking, his eyes are free to send false signals. He fakes the stillness opponents learn to read. That is the arc's showcase.
 4. **It shows on the court, never in speeches.** The reader sees the eye in Sho's head; everyone else sees a 1st year who is always where the ball goes, whose passes get cleaner, whose blocks start landing, who sets the 2nd ball when he has to, who serves at the right person.
@@ -929,7 +935,7 @@ The doctor's limits from ch 35 lift as the eyes adapt: Brock string with Dad hol
 
 **Why it carries soul (never explained in prose).**
 - Satoshi was the ace. The knee took the ace from him; the analyst was what was left. Every ace drill touches the old wound: the approach jump, the plant, the landing on the left leg. Sho trains the ace's body knowing exactly how the last one broke.
-- "Twice as hard and twice as smart" (the knee lesson) becomes literal here: Satoshi saw V.League strength and conditioning from the inside for 9 years. Sho designs his own program like a pro and still has a 15-year-old's body, so it starts with technique, light loads and patience. Shameless: he asks Ukai to cross out the stupid drills.
+- "Twice as hard and twice as smart" (the knee lesson) becomes literal here: Satoshi saw V.League strength and conditioning from the inside for 8 years. Sho designs his own program like a pro and still has a 15-year-old's body, so it starts with technique, light loads and patience. Shameless: he asks Ukai to cross out the stupid drills.
 - **The hand, meaning 2:** Asahi's hand that goes up to ask for the ball ("SUGA! ONE MORE!"). Arc 3's hand goes up to come off. The ace's hand goes up to ask. Sho's 1st real "1 more" as an ace is a planned payoff (Arc 4, Spring High prelims, a big set late in a tight game). Never point at the symmetry.
 - The knee rule: any knee pain is a hand-up and he tells Coach 1st, the same day. That's where Satoshi's wound actually heals, on the page, in Arc 4: a sore left knee after plyometrics, and he tells Ukai before practice. Nothing dramatic happens. That is the point.
 
@@ -938,7 +944,7 @@ The doctor's limits from ch 35 lift as the eyes adapt: Brock string with Dad hol
 | Pillar | What, concretely | Markers someone counts |
 | --- | --- | --- |
 | **Strength** (gym, 3 x 40 min a week, off court, logged) | Technique before load. Lower: goblet squat to front squat, Romanian deadlift, split squats, step-downs, hip thrusts, calf raises. **Knee armor (the ACL lesson):** Nordic hamstring curls, single-leg landings held 3 seconds, lateral band walks, deceleration and cutting drills, knees tracking over toes (never caving in). Upper: push-ups to light bench, rows, pull-ups. **Shoulder armor (an ace's shoulder takes 1000s of swings):** band external rotations, Y-T-W raises, scapular work, thoracic mobility. Core: anti-rotation holds, rotational medicine-ball throws (the arm swing's power comes from the hips and trunk) | Squat and Nordic numbers in the notebook; Mio counts reps at home |
-| **Jump** | The 4-step approach and its penultimate step; arm drive; low-volume plyometrics (box jumps; depth jumps only once the landing is perfect); approach jumps measured against a tape mark on the gym wall | **Spike reach**: about 318 cm now, 325 by the Spring High prelims, 335 in his 2nd year (Satoshi peaked at 340 in college). Mio's notebook gets a *REACH* page |
+| **Jump** | The 4-step approach and its penultimate step; arm drive; low-volume plyometrics (box jumps; depth jumps only once the landing is perfect); approach jumps measured against a tape mark on the gym wall | **Spike reach**: about 318 cm now, 325 by the Spring High prelims, 335 in his 2nd year (Satoshi, 198 cm, peaked at about 330 in college). Mio's notebook gets a *REACH* page |
 | **Arm swing and hitting** | Bow and arrow, high elbow, contact at full reach in front of the hitting shoulder, wrist snap. **The same approach for line and cross** (he knows tells, so he builds an approach nobody can read: the mirror of Kenma and Akaashi reading him). Tool the block (wipe off the outside hand: he did it to Kuroo in arc 1). Roll shot and off-speed (Blind Spot). **The high ball out of system**, the ace's real job: kill the bad set when everything's gone wrong (Asahi's soul). **Back-row attack** (pipe and D), because he lives in the back row: pass, then attack from behind the 3 m line. Transition footwork after a dig | Kills off bad sets out of 10; hitting error rate; tooled blocks |
 | **Serve** | Float targeting now (Sogeking). **Jump float** in Arc 4, his own (Asahi owns Karasuno's jump spin serve; Yamaguchi owns the float). A jump spin serve in his 2nd year | Serves in out of 10, aimed |
 | **The eye and the map, for attack** | Reading the block instead of the hitter (Arc 4 rule, Nov 12: the eye never reads blockers in Arc 4; the map reads the block; blocker reads wait for Inarizaki). Original seed: the blockers' hands a blink early (Arc 4 seed; the eye stays rare and uninvited there). At Inarizaki the eye may start reading a blocker, if training has earned it (no levels). The map shows the hole; the arm finds it. "The ace who sees" | (story beats, not numbers) |
@@ -954,7 +960,7 @@ The doctor's limits from ch 35 lift as the eyes adapt: Brock string with Dad hol
 - **Dad:** builds a plyo box out of scrap wood in the yard without being asked; says "Mm". **Mio:** counts reps, keeps the *REACH* page, marks his height. **Mom:** food.
 
 **Timeline.**
-- **Arc 3 (rest of it, ch 45 to 52): seed only, lightly.** Ch 45 (Ukai POV): Ukai watches his arm swing in warm-up and admits he's been using an ace as a passer with a serve; asks Takeda about a weight room. Ch 50 to 51: on the last day Sho plays wing and gets the high bad ball at least once (1 kill, 1 blocked). Ch 52 (barbecue): the aces talk (top 3 aces), Satoshi's reaction is an ace's; the new notebook's 1st page carries ace lines (reach, the knee rule, "1 more").
+- **Arc 3 (rest of it, ch 45 to 52): seed only, lightly.** Ch 45 (Ukai POV): Ukai watches his arm swing in warm-up and admits he's been using an ace as a passer with a serve; asks Takeda about a weight room. Asahi stays the ace this year, and Ukai tells him so; Tanaka works to win his place back, one step at a time (Dec 12). Ch 50 to 51: on the last day Sho plays wing and gets the high bad ball at least once (1 kill, 1 blocked). Ch 52 (barbecue): the aces talk (top 3 aces), Satoshi's reaction is an ace's; the new notebook's 1st page carries ace lines (reach, the knee rule, "1 more").
 - **Arc 4 (Spring High prelims):** the program on the page: weight room 3 times a week; approach and reach marks; jump float; the knee moment (tells Coach 1st); plays wing for Tanaka and Asahi more; back-row attack becomes a weapon; **the 1st "1 more"**. By the end of Arc 4 his arms and serve are visibly stronger, shown in numbers on the page.
 - **Arc 5 (Spring High nationals):** sub ace who matters; Karasuno reach the final and lose it (Ganesh, Dec 10).
 - **2nd year:** Karasuno's ace, with the arms and jump to match. **3rd year:** ace and captain (Ganesh, Dec 10). See `planning/future/LONG_TERM_DIRECTION.md`.
@@ -963,15 +969,15 @@ The doctor's limits from ch 35 lift as the eyes adapt: Brock string with Dad hol
 
 ### Soul spine
 
-- **Surface question:** can he play all 3 sets? **Real question:** what does he become when the talent is fully his? Satoshi lost his playing life at 20 and watched for 9 years. Arc 3 is the 1st time he plays among strong teams from the playing side, and he finds out he can do more than watch.
+- **Surface question:** can he play all 3 sets? **Real question:** what does he become when the talent is fully his? Satoshi lost his playing life at 20 and watched for 8 years. Arc 3 is the 1st time he plays among strong teams from the playing side, and he finds out he can do more than watch.
 - **The arc in 3 steps:** early, Tokyo reads him (Kenma, Akaashi) and he loses a lot; middle, he begs, trains, and the eye stops costing anything, the burning gone by the Saitama week; end, his play has changed and the camp notices, and he plays every set of the last day. They still lose the canon final.
-- **Mio:** he tells her about each camp day on the phone, all of it, the way he promised. She keeps her own notebook. At the end she names the eye "Observation Haki", from One Piece, which she read all summer (Dec 10; the name Sho has used in his head since ch 5, though she doesn't know that), and moves her magnet from August to January.
+- **Mio:** he tells her about each camp day on the phone, all of it, the way he promised. She keeps her own notebook. At the end she names the eye "Observation Haki", from One Piece, which she read all summer (Dec 10), and Sho tells her it isn't really that (Dec 12). She moves her magnet from August to January.
 - **Satoshi:** Akaashi wears #5. He laughs on the floor in the penalty dives. At the barbecue Hinata asks who his Little Giant is: "Matsumoto. Number 5. Nobody's heard of him." Hinata: "I'll remember him." (User approved; once, never explained.)
 - No tears from Sho this arc. Never state the hand symbolism or the Hinata mirror (Hinata wants to see more; Sho is learning to see more with less).
 
 ### Guardrails
 
-Sho never gives notes on the new quick (at most: "What do you see?" "Too much."). He never calls Tsukishima's blocks. The moonrise night is Tsukishima's. Asahi's jump serve, Yamaguchi's float (Sho's is visibly worse), Hinata's Ikkei lessons, Bokuto's "use the block" lesson to Hinata, and Kuroo teaching Tsukishima stay with their owners. Canon camp losses stand except the Shinzen flip (user approved).
+Sho never gives notes on the new quick (at most: "What do you see?" "Too much."). He never calls Tsukishima's blocks. The moonrise night is Tsukishima's. Asahi's jump serve, Yamaguchi's float (Sho's goes where he sends it but isn't a weapon; Dec 12), Hinata's Ikkei lessons, Bokuto's "use the block" lesson to Hinata, and Kuroo teaching Tsukishima stay with their owners. Canon camp losses stand except the Shinzen flip (user approved).
 
 ## Arc 3 outline: Tokyo expedition and summer camp (ch 36 bridge, ch 37 to 52)
 
@@ -985,17 +991,17 @@ Canon venues (03_canon): trip 1 is a weekend of away games at **Fukurodani Acade
 | 39 | Flying falls | Sho | 76 to 79 | The eye fires on Bokuto; a little soreness, gone by the next game | Trip 1 at Fukurodani. The morning before Hinata and Kageyama arrive: Suga sets, Sho plays real minutes and gets read by Akaashi. Penalty dives; he laughs on the floor |
 | 40 | Read | **Kenma (surprise POV 1)** | 79 to 81 | Fooled by a decoy | From outside: how readable Sho is, and how much he's improved since May. Lev's arc stays Lev's. Loss to Nekoma |
 | 41 | Tape | Sho | 82 | No eye | Sho watches his own stillness tell on Yachi's camcorder. Hinata and Kageyama's fight; Tanaka breaks it up (theirs). Mio starts her own notebook |
-| 42 | Ikkei | Sho | 83 to 84 | Ruling options out, seeded | Ukai takes Sho to his grandfather on a different day from Hinata's lessons. Kageyama comes back from Oikawa: "He asked if you still squint." |
+| 42 | Ikkei | Sho | 83 to 84 | Ruling options out, seeded | Ukai takes Sho to his grandfather on a different day from Hinata's lessons. Kageyama comes back from Oikawa: "He asked if you still squint." Hinata at the gym door, trying to say what tempo is (Dec 12) |
 | 43 | Saitama | Sho | 85 to 86 | The eye holds 2 rallies without soreness for the 1st time | The week at Shinzen. Doctor's check-up before leaving: "adapted, like any muscle." Begs Yaku for reps; his passing steadies. Serve targeting on Ubugawa |
-| 44 | Moonrise | Sho | 87 to 89 | **He invites the eye for the 1st time** (on Bokuto, in the 3rd gym) and it comes | Akaashi sets, Sho digs Bokuto 6 times. The moonrise night itself is Tsukishima and Yamaguchi's; Sho has left the gym before it |
-| 45 | Hand up | **Ukai (surprise POV 2)** | (fic camp game) | Ukai watches Sho's play change | Ukai sees a 1st year become an all-rounder in a week: the dig, the block that finally waits, the serve at the right man. Once, out of habit, Sho's hand twitches toward the rule. Ukai: "Burning?" "...No." "Then stay on." Ukai's word for it: IQ |
+| 44 | Kuroo's hands | Sho | 87 to 89 | **He invites the eye for the 1st time** (on Bokuto, in the 3rd gym) and it comes | Akaashi sets, Sho digs Bokuto 6 times. The moonrise night itself is Tsukishima and Yamaguchi's; Sho has left the gym before it, and the book leaves that night off the page (Dec 12) |
+| 45 | Hand up | **Ukai (surprise POV 2)** | (fic camp game) | Ukai watches Sho's play change | Ukai sees a 1st year become an all-rounder in a week: the dig, the block that finally waits, the serve at the right man. Once, out of habit, Sho's hand twitches toward the rule. Ukai: "Burning?" "...No." "Then stay on." Ukai's word for it: IQ. About a third of the chapter goes to the team and to Ukai's own first-year doubts: Tanaka's line shot, Asahi's jump serve, Tsukishima's new block, the quick (Dec 12) |
 | 46 | All of it | Sho | (fic) | Notebook of every Tokyo setter | Phone call: tells Mio all of it. Akaashi teaches him hands. Nekomata's tape: "You'd make a fine analyst." "I'd rather play." |
 | 47 | Owls and cats | Sho | 90 to 91 | Map only | 3v3 lineups untouched (canon). Hinata: "What's yours?" |
 | 48 | 4 into 1 | Sho | (fic; flips the ch 91 Shinzen game) | Eye and map agree on Shinzen's setter | Karasuno beats Shinzen 25-23 (user approved). Sho as the all-rounder: the dig, the call, the serve; Tanaka finishes it |
 | 49 | The lie | Sho | (fic, last day game 1) | **Showcase:** the lie + ears + Half map + the eye he invites; Kai | Nekoma. He fakes the stillness Kenma learned to read and digs 2. Tanaka: "FACE LIES!" Nekomata calls a timeout for #13. Kenma switches to his feet and wins it 26-24 with a dump into the 1 spot the map ruled out. "You patched it." "Mostly." |
 | 50 | The last game | Sho | 92 to 94 | 1 rally where map and eye run together | Last day games 2 and 3: Ubugawa (brief), then the canon final vs Fukurodani. The new quick lands (theirs). Sho on court every set |
-| 51 | Last ball | Sho | 94 to 96 | Map right on Bokuto's last ball; arms not enough | Fukurodani wins (canon). Kageyama: "You were there. All 3." Penalty dives, laughing |
-| 52 | Barbecue | Sho | 96 to 98 | None | The aces talk (canon speaker unconfirmed). Little Giant: "Matsumoto. Number 5." Home: Mio, "Observation Haki", magnet to January. New notebook, new 1st page. Hook into Spring High |
+| 51 | Last ball | Sho | 94 to 96 | Map right on Bokuto's last ball; arms not enough | Fukurodani wins (canon). Kageyama: "You were there. All 3." At match point Sho is the decoy and Kageyama sets Tanaka (Dec 12). Penalty dives, laughing |
+| 52 | Barbecue | Sho | 96 to 98 | None | The aces talk (canon speaker unconfirmed). Little Giant: "Matsumoto. Number 5." Home: Mio, "Observation Haki" ("It's not really that"), magnet to January. New notebook, new 1st page. Hook into Spring High |
 
 ### Status card plan (retired Nov 22)
 
@@ -1110,7 +1116,7 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 
 - Protected moments stay with their owners: Hinata's block-out on Hyakuzawa; Kageyama's nosebleed and the Suga/Narita stint; Ennoshita's leadership at Wakutani; Kyoutani's debut; Yamaguchi's floaters vs Seijoh; Kageyama and Oikawa's setter story and Oikawa's last match; Tsukishima's Ushijima blocks and his injury; Hinata vs Ushijima; Asahi vs Ushijima; the last ball of every match.
 - Sho's attack efficiency never beats Asahi's. Every point Sho helps win costs something in the same match. Tanaka gets his own answer every time Sho comes off.
-- Never say aloud: Satoshi, Matsumoto (used once, in ch 52), the ACL, any link between "1 more" and Asahi's line, that Mio's "Observation Haki" is Sho's own private name for the eye, why Dad builds the boxes, anything about hands.
+- Never say aloud: Satoshi, Matsumoto (used once, in ch 52), the ACL, any link between "1 more" and Asahi's line, why Dad builds the boxes, anything about hands.
 
 ## Dialogue playbook (rewritten Oct 30)
  
