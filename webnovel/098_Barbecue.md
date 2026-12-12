@@ -4,7 +4,7 @@ The coaches had built the grills out of oil drums cut in half, four of them in a
 
 There was no wind, and the smoke went straight up past the gym roof into a sky that was still light at the top and going dark at the edges, and the smell of pork fat and soy and onions hung over the whole school. Five schools stood around the drums in their camp T-shirts with paper plates, pushing.
 
-Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about when to turn things. Ukai was at the second, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece as if he were receiving a diploma.
+Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about when to turn things. Ukai was at the second, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece.
 
 Sho got a plate and went to the third drum, where the line was shortest, and found out why. Bokuto was cooking.
 
@@ -54,7 +54,7 @@ The way he said it, flat, with all the bounce gone out of him, made Bokuto stop 
 
 Sho knew the name. He'd seen it in June, in a square of newspaper Dad had folded small and left beside his bowl: a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn all the way back. Shiratorizawa had beaten Seijoh in the final. Oikawa's team. Oikawa, who'd beaten Karasuno in three sets and smiled about it at the sink. And somebody had beaten Oikawa.
 
-The other two names, a boy in Kyushu and a boy in Tokyo, meant nothing to him yet. Lists like that got written again every year. He wanted to stand across a net from all three of them, find out how high they reached, and then reach higher.
+The other two names, a boy in Kyushu and a boy in Tokyo, meant nothing to him yet. Lists like that got written again every year. He wanted to play all three of them, one day, and find out.
 
 He looked down at the purple edge of the patch on his right forearm and closed his hand.
 
@@ -94,7 +94,7 @@ Sho stopped with his hand on the cooler lid.
 
 Sho laughed out loud.
 
-Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play," and Sho said, "Everybody says that," and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
+Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play." He was the only one who called Hinata by his first name. Sho said, and Sho said, "Everybody says that," and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
 
 ---
 

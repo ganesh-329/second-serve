@@ -82,7 +82,7 @@ Hinata came down out of his decoy jump screaming and didn't stop moving and went
 
 "The next bad one is yours."
 
-Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run the ball down into the wall, came and stood over the pile with his hands on his knees, breathing hard, and laughing, actually laughing, the captain, out loud.
+Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run the ball down into the wall, came and stood over the pile with his hands on his knees, breathing hard, and laughing out loud.
 
 From underneath all of them Sho could see, upside down, a slice of the bench. Asahi on his feet with the ice on his back, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
 
@@ -108,10 +108,6 @@ At the set break nobody sat down. They stood around the bench in a knot, breathi
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 
-Then, with his eyes still on Fukurodani's bench, he held his bottle out sideways toward Sho.
-
-Sho looked at the bottle, and then he took it, drank from it and gave it back.
-
-Kageyama drank from it again, and Sho stood next to him and looked at the same thing he was looking at, the bench, and the third set coming.
+Then, with his eyes still on Fukurodani's bench, he moved half a step closer, and the two of them stood shoulder to shoulder and looked at the bench and the third set coming.
 
 "Again," said Kageyama, under his breath.

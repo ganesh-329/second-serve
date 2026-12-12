@@ -98,7 +98,7 @@ She touched the edge of it with one finger, very lightly. Then she let go of his
 
 "Okay," said Mio, and let go, and he held up the bag, and she looked at it and then at him.
 
-"Four," said Sho.
+"Four," said Sho. "You said telling you today counted a bit."
 
 From the kitchen, Mom said, "Dinner before the bath," without coming out, and then she did come out, wiping her hands on a cloth, and looked him over from head to foot, the way she always did. Her eyes stopped on his arm, and then on his face.
 
@@ -120,7 +120,7 @@ Mio put the four puddings in a row on the kitchen table and counted them with he
 
 So he told her.
 
-He told her about Shinzen first, and Tanaka-senpai finishing it, and Nekoma, and the dump he'd crossed out, and Ubugawa. Then the final. He told her about the bad ball in set two, and Hinata running past it and leaving it for him. He told her about set three: Bokuto blocking him and shouting about it, the ball he'd wiped off Bokuto's little finger into the chairs, Daichi-san's hand on his back, Tsukishima at 23-23. He told her about the last ball in order, the way he'd tell it to Coach: where everybody was, why it had to be Bokuto, why it had to be the line, where he'd stood. He told her the ball had come right to where he'd been standing, and his arms had been where they had to be, and it had gone into the bench.
+He told her the games in order, and then the final. He told her about the bad ball in set two, and Hinata running past it and leaving it for him. He told her about set three: Bokuto blocking him and shouting about it, the ball he'd wiped off Bokuto's little finger into the chairs, Daichi-san's hand on his back, Tsukishima at 23-23. He told her about the last ball in order, the way he'd tell it to Coach: where everybody was, why it had to be Bokuto, why it had to be the line, where he'd stood. He told her the ball had come right to where he'd been standing, and his arms had been where they had to be, and it had gone into the bench.
 
 Mio listened with the spoon in her mouth. When he got to the bench, she took it out.
 

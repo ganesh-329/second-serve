@@ -4,7 +4,7 @@ Sho told Ukai first.
 
 He found him at the side of the court while Nekoma warmed up, standing with his eyes on Kenma, who was tossing balls to Kuroo in the far corner with no expression at all.
 
-"Coach. Three lines."
+"Coach. It's short. Three lines."
 
 Ukai was still watching Kenma. "Go."
 
@@ -40,7 +40,7 @@ Sho stopped.
 
 ---
 
-The Little Giant's team had never beaten Nekoma. Ukai had told them in May, the morning of the first Nekoma match, and then he'd said, *So beat them,* and they hadn't. They'd lost every set in May and every set in Tokyo, nearly four weeks ago. Karasuno and Nekoma, the Battle at the Garbage Dump, and the crows had never once won.
+Karasuno hadn't beaten Nekoma in years. Ukai had told them in May, the morning of the first Nekoma match, and then he'd said, *So beat them,* and they hadn't. They'd lost every set in May and every set in Tokyo, nearly four weeks ago. Karasuno and Nekoma, the Battle at the Garbage Dump, and this team had never once won it.
 
 Everybody on the court knew it. Tanaka stood with his chin up and his chest out, too still. Daichi kept rolling his shoulders. Hinata kept looking across the net at Kenma, and Kenma never looked back.
 
@@ -54,7 +54,7 @@ He played honest for the first half of the set.
 
 Before he tried to lie to Kenma, he needed to know that Kenma was still reading the stop, and how he was reading it today. So he stood in his circle, the wide stop Ikkei had given him, heels down in a spot that was right for more than one ball, and played the way he'd played all week.
 
-It took Kenma three rallies to read it. On the fourth, Yamamoto came in loud from the left, the stampede, every step a shout, and Sho crossed out the line and the tip and stood in the room that was left, and his heels came down, and Kenma, at the top of his set, waited a fraction longer than he needed to. Then he set Kai, from the back row, up the middle, into the one part of the room that Sho's heels had said was least likely.
+It took Kenma three rallies to read it. On the fourth, Yamamoto came in loud from the left, the stampede, every step a shout, and Sho crossed out the line and the tip and stood in the room that was left, and his heels came down, and Kenma, at the top of his set, waited a fraction longer than he needed to. Then he set Kai, Nekoma's other wing spiker, from the back row, up the middle, into the one part of the room that Sho's heels had said was least likely.
 
 It hit the floor a step from Sho's right foot.
 
@@ -74,7 +74,7 @@ He looked across the net at Kenma. Kenma was looking at the floor.
 
 At 9-12 Sho lied.
 
-Yamamoto came in loud from the left, the stampede. Sho had seen it thirty times in four weeks: on the court in Tokyo, on Yachi's tiny screen on the bus in the dark, from the bench, from the back row. Yamamoto ran in like that whether the ball was coming to him or not. On Nekoma, every hitter swung for real. And when Yamamoto ran in like that, and Sho went still, Kenma sent it somewhere else.
+Yamamoto came in loud from the left, the stampede. Sho had seen it thirty times in four weeks: on the court in Tokyo, on Yachi's camcorder on the bus in the dark, from the bench, from the back row. Yamamoto ran in like that whether the ball was coming to him or not. On Nekoma, every hitter swung for real. And when Yamamoto ran in like that, and Sho went still, Kenma sent it somewhere else.
 
 So Sho went still for Yamamoto.
 
@@ -118,7 +118,7 @@ Sho went still, deep in the back corner, the old dot, with his heels down where 
 
 And he listened.
 
-The main gym was loud, two courts going, the roof throwing everything back. But Kenma was six meters from him, on the other side of the net, and Sho had been listening to Kenma's hands for a week. Kenma's sets made a sound, a soft double sound, both hands at once, *tk*. His dumps made a different one: one hand, two fingers, a push. A sound like a single tap on a door.
+The main gym was loud, two courts going, the roof throwing everything back. But Kenma was six meters from him, on the other side of the net, and Sho had been listening to Kenma's hands for a week. Kenma's sets made a sound, a soft double sound, both hands at once, *tk*. His dumps made a different one: one hand, two fingers, a push.
 
 Kenma rose. He waited at the top for Sho's heels. They came down, deep.
 
@@ -126,7 +126,7 @@ Kenma rose. He waited at the top for Sho's heels. They came down, deep.
 
 Sho was already coming forward. He'd heard it before he'd seen the ball move, and his weight was already on the front of his feet, and he went three steps in and threw himself flat and got one arm under the ball a hand's width off the floor in front of Tsukishima's feet.
 
-It went up. Tsukishima, who had turned around to watch it drop, caught Sho's eye from above, once, with an expression Sho had never seen on him before, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
+It went up. Tsukishima, who had turned around to watch it drop, caught Sho's eye from above, once, and gave him a small nod, the first Sho had ever had from him, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
 
 15-15.
 

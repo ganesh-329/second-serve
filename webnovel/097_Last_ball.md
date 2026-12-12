@@ -50,7 +50,7 @@ He turned his whole body, as he had on the first day in Tokyo and again and agai
 
 The ball came straight at Sho.
 
-He was there, and he'd been there for a whole second, which was forever. His feet and his hips were right, and his arms were together, low in front of him, and the ball came down the line at the exact place where his arms were, and hit them.
+He was there, and he'd been there for a whole second. His feet and his hips were right, and his arms were together, low in front of him, and the ball came down the line at the exact place where his arms were, and hit them.
 
 It was heavier than anything Bokuto had hit in the third gym, heavier than anything he'd ever had on his arms in this life. It hit his platform like a car door shutting, and his arms gave, the right one more than the left. It was only a few degrees.
 
@@ -158,7 +158,7 @@ Sho held up his right forearm, the red going pink now. "It went out."
 
 Kageyama frowned at the arm as if it had said something stupid. Then he looked back at Sho's face.
 
-"You were there," he said. "All three."
+"You were there," he said. "All three sets."
 
 He turned and ran up the hill.
 
@@ -176,7 +176,7 @@ The road went up steep between the long grass, and his legs were fine, his legs 
 
 "HE'S BROKEN!"
 
-"He's FINE," said Noya, and then he started laughing too, for no reason except that Sho was, and then Tanaka was, red in the face, shouting "STOP IT, I'M TRYING TO BE UPSET," and laughing, all the way up.
+"He's FINE," said Noya, and then he started laughing too, for no reason except that Sho was, and then Tanaka was too, red in the face, all the way up.
 
 At the top Sho lay down flat on his back in the grass by the road.
 
@@ -212,7 +212,7 @@ Sho opened his eyes.
 
 Sho looked up at the plane.
 
-There was an answer. A white shirt with a navy 5 on the back, in a gym in Sendai, going up for a ball nobody else wanted.
+There was an answer. A white shirt with a navy 5 on the back, at a tournament in Sendai the spring before the knee went, going up for a ball nobody else wanted.
 
 "KARASUNO!" Ukai's voice came up the hill, enormous. "IF YOU WANT MEAT, GET DOWN HERE BEFORE NEKOMA EATS IT!"
 

@@ -28,7 +28,7 @@ Ukai looked at them both, the two of them who'd spent every evening of the camp 
 
 "Up from two on the first night," said Ukai. "Then today, when it misses, nobody looks at the bench."
 
-Hinata made a noise like a kettle.
+Hinata grabbed Kageyama's sleeve under the table.
 
 ---
 
@@ -64,7 +64,7 @@ The third time, at 18-22, Sho was in the back row. He saw it from behind.
 
 Kageyama's hands came up and the ball left them, and it went up toward the net, fast and flat, and at the top of its climb, where Hinata's hand was going to be, it slowed, almost to nothing, and hung there, in the air above the tape, as if somebody had put it on a shelf.
 
-Hinata was already in the air. From behind, Sho saw his head turn and his chin lift, and knew that his eyes were open. He was looking at the block coming up, at Washio's hands and Bokuto's, and at the ball hanging there, and choosing.
+Hinata was already in the air. From behind, Sho saw his head turn and his chin lift, and knew that his eyes were open. He was looking at the block coming up, at the hands of Washio, Fukurodani's middle blocker, and Bokuto's, and at the ball hanging there, and choosing.
 
 Hinata hit it past Washio's fingertips, down, into the floor.
 

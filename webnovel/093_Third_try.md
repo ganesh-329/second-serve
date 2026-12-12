@@ -26,7 +26,7 @@ He stood in his circle again, the honest one, Ikkei's room, heels down where the
 
 He hit too. It was his fourth whole set on the wing, and Kageyama set him seven times.
 
-Against Nekoma, Kuroo's hands were always where he didn't want them. When he got past Kuroo, Yaku was there. At 21-21 he saw the empty place in Nekoma's court before he jumped, the back left, where Fukunaga had just come out of the block coverage a step late, a chair with nobody in it. He went up already knowing where it was and hit a soft roll over Kuroo's fingers into the empty chair.
+Against Nekoma, Kuroo's hands were always where he didn't want them. When he got past Kuroo, Yaku was there. At 21-21 he saw the empty place in Nekoma's court before he jumped, the back left, where Fukunaga, Nekoma's quiet wing spiker, had just come out of the block coverage a step late, a chair with nobody in it. He went up already knowing where it was and hit a soft roll over Kuroo's fingers into the empty chair.
 
 Yaku was sitting in it.
 
@@ -48,7 +48,7 @@ Karasuno's set point.
 
 The whole of Karasuno's bench was on its feet. Yamaguchi had both hands over his mouth. Takeda-sensei was gripping the clipboard so hard it bent. On the court Hinata couldn't keep still.
 
-*The Little Giant's team never beat Nekoma.*
+*Karasuno never beats Nekoma.*
 
 Sho stood in the middle of the back row and felt all of it: four weeks of losing to them, and May before that, and the whole of the Battle at the Garbage Dump before any of them were born, all riding on one point.
 
@@ -126,7 +126,7 @@ He looked down at Sho's feet, and then up at Sho's face, and kept looking.
 
 "Mostly," said Sho.
 
-The very corner of Kenma's mouth moved, so small that only somebody who'd been watching people's faces for a living would have seen it, and he went on down the line to Tsukishima.
+The very corner of Kenma's mouth moved, only a little, and he went on down the line to Tsukishima.
 
 ---
 

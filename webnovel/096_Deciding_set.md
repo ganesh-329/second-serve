@@ -4,7 +4,7 @@ The whistle went for the third set, and Bokuto came to the net and pointed at hi
 
 "13!" he said. "I'M BLOCKING YOU!"
 
-Bokuto said it the way other people announce a birthday, and Konoha, beside him, put his face in his hand.
+Bokuto said it to the whole gym, and Konoha, beside him, put his face in his hand.
 
 "Please go easy on me, Bokuto-san," said Sho.
 
@@ -36,7 +36,7 @@ The second time Kageyama set him, at 5-6, Sho went up and saw the hands come, bi
 
 Bokuto rotated to the back row at 7-8. Sho had been waiting for that.
 
-With Bokuto at the back, Akaashi stopped being a setter with one answer and became a setter with four. Konoha on the left, Onaga in the middle, Sarukui on the right, and Bokuto himself from behind the three-meter line, a pipe up the middle, if he wanted it. Sho had a week of Bokuto in his head. Of Konoha and Sarukui he had two sets.
+With Bokuto at the back, Akaashi stopped being a setter with one answer and became a setter with four. Three hitters at the net, and Bokuto himself from behind the three-meter line, a pipe up the middle, if he wanted it. Sho had a week of Bokuto in his head. Of the other three he had two sets.
 
 Akaashi seemed to know that. At 7-9 he set Konoha a ball that looked, all the way up, like it was going tight for cross. Sho went to the cross. The ball drifted out toward the antenna at the very top, and Konoha hit it down the line past Sho's right hand.
 
@@ -114,7 +114,7 @@ Daichi was looking across the court at Fukurodani's side, where Bokuto was doing
 
 The whistle went.
 
-Sho walked back on with the cold of the bottle still in his fingers. At home, on the fridge, Mio's magnet, the round red one from the bank, was still sitting on August. He'd seen it there the night they left.
+Sho walked back on with the cold of the bottle still in his fingers. At home, on the fridge, Mio's magnet, the round red one from the bank, was still sitting on August, as far as she'd bet he would last. He'd seen it there the night they left.
 
 ---
 
