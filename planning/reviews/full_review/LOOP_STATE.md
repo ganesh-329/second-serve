@@ -21,13 +21,13 @@ Made against: claude/ecstatic-sagan-930qnw b28d5c6, duet/webnovel d79734a (see R
 - Reader 5 (original characters): done, pushed 4ab416d
 - Auditor arcs 1-3: done (raw output, not yet merged)
 - Part B 7a, 7b, 7c1, 7c2, 7c3: done (raw output, not yet merged)
-- Wave 2 (added after a check of the first-pass counts: readers filed 70 Part A findings, while the audit found about 260 all-caps lines and many silent stretches): r8 caps pass for Tanaka, Noya, Hinata; r9 caps for Bokuto, Lev and the rest plus honorific slips; r10 book-wide repeats and narration patterns; r11 faded characters. Outputs in /home/user/work/out/wave2/ (copied to /mnt/project-files/full_review_work/out/wave2/). In progress.
-- Merge: not started
+- Wave 2 (added after a check of the first-pass counts: readers filed 70 Part A findings, while the audit found about 260 all-caps lines and many silent stretches): r8 caps pass for Tanaka, Noya, Hinata; r9 caps for Bokuto, Lev and the rest plus honorific slips; r10 book-wide repeats and narration patterns; r11 faded characters. Outputs in /home/user/work/out/wave2/ (copied to /mnt/project-files/full_review_work/out/wave2/). Done: 134 findings (r8 29, r9 25, r10 58, r11 22), check_old 0 problems.
+- Merge: in progress. merge.py done (203 Part A findings with V IDs and WN, 165 Part B with R IDs; Takeda ch 50 pair and six Part B pairs combined). render.py done. Data: /home/user/work/tmp/merged.json and rendered.json, scripts in /home/user/scripts (copies in /mnt/project-files/full_review_work/).
 
 Raw reader outputs that aren't in the repo yet (notes, audit tables, Part B findings, tools) are kept in /mnt/project-files/full_review_work/ so a new session can resume.
 
 ## Next step
-Finish wave 2, then merge: run the ID and WN script over findings/ and the raw Part B files, combine duplicates, then write by_chapter/, TRACKER.md, rules_audit.md, audit.md, patterns.md, webnovel_map.md, SUMMARY.md and README.md.
+Write the output files from rendered.json (findings/ with real IDs, then by_chapter/, TRACKER.md, rules_audit.md, audit.md, patterns.md, webnovel_map.md, SUMMARY.md and README.md.
 
 ## Lessons
 - Dec 12, 11:00 UTC: four readers stopped on a usage limit mid-run. Their files on disk survived; finishing agents picked up from each notes file's progress line. Keep progress lines in every notes file.
