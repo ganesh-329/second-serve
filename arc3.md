@@ -2294,7 +2294,7 @@ Sho stood in what was left. It was slow work. It stayed slow through the first w
 
 Yachi filmed it. She stood on the bench in the corner every evening, and afterward they sat on the concrete step by the side door with the torch and counted. His heels still came down every time; Ikkei had said they would. But they came down in a wider place now, a place that was right for two different balls, sometimes three, and on Yachi's little screen it looked like somebody stepping into a doorway.
 
-Hinata and Kageyama still weren't speaking. Hinata went somewhere with the shop van twice more. Kageyama stayed late every night and set balls to an empty court, high and then low and then high again, with his face screwed up, as if he was trying to stop the ball in the air with his hands and couldn't work out how. Nobody asked him what he was doing. Sho kept out of it, and kept crossing things out.
+At practice Hinata and Kageyama warmed up on opposite courts. Hinata went somewhere with the shop van twice more. Kageyama stayed late every night and set balls to an empty court, high and then low and then high again, with his face screwed up, as if he was trying to stop the ball in the air with his hands and couldn't work out how. Nobody asked him what he was doing. Sho kept out of it, and kept crossing things out.
 
 Mio's notebook grew. He saw it on the kitchen table some mornings, open, with new lines in it in her forward-leaning pencil. *6. Says "it's fine" in his normal voice when it IS fine. (Check.)* *7. Talks to the cat next door.* He didn't know which was more embarrassing. He didn't ask her to stop.
 
@@ -2540,7 +2540,7 @@ Ubugawa were the jump serve school. You could tell from the sound of their warm-
 
 Sho watched their warm-up from the bench with his eyes half shut.
 
-Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, but he'd learned in Tokyo how to pick out one sound if he sat still and wanted it enough. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
+Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, and in Tokyo he'd found out his ears were no good for a whole court in a gym like this. One sound, from one player, was different. He could still pick that out if he sat still, shut his eyes and listened for nothing else. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
 
 Their #9 was a second year, by his face, a little stocky. When the ball came off his arms it made a thicker sound, a *thud*, with something soft in it, as if it had hit him a fraction too far down on the wrists, a fraction late. It happened about one time in three, and the other five passers never made that sound at all.
 
