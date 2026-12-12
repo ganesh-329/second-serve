@@ -126,7 +126,7 @@ Mio had the flyer out of her pocket before Sho could open his mouth. She held it
 
 "Huh." Ukai stood there a while longer, looking at the floor in front of the stage as if there was something written on it. "Ears like a bat," he said, not quite to Sho.
 
-Then, to Sho, plainly: "That's useful. You hear the pass before you see it, you know where the set's going before the setter does. Monday, back row, light. You call the passes for me. Out loud. Who, and whether it's good. I want to hear it."
+Then, to Sho, plainly: "That's useful. You hear a bad pass before you see it, so you know what the setter's got to work with before he's touched it. Monday, back row, light. You call the passes for me. Out loud. Who, and whether it's good. I want to hear it."
 
 "Yes."
 

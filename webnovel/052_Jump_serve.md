@@ -78,7 +78,7 @@ The gym was loud enough to feel in his teeth. He could hear the Seijoh girls, an
 
 *Yamaguchi's toss,* thought Sho. *Low. In front. Don't think.*
 
-He threw it up low and in front, the way he'd stolen it from Yamaguchi at Tokonami, took two steps, jumped low, and hit the middle of the ball with a flat hand. A float. Nothing on it. It went over the tape and wobbled and dropped toward Seijoh's libero, who passed it perfectly, because it was an easy serve.
+He threw it up low and in front, the way he'd stolen it from Yamaguchi at Tokonami, took two steps, jumped low, and hit the middle of the ball with a flat hand. A float. Nothing on it. It went over the tape flat and dropped toward Seijoh's libero, who passed it perfectly, because it was an easy serve.
 
 Oikawa set.
 
@@ -88,7 +88,7 @@ The gym went silent, and he took in all of it. Oikawa in the front row with his 
 
 *When all of them look good, that's him,* Ukai had said about a setter.
 
-Then everything about Iwaizumi came at him at once, and Sho knew where the ball was going before Iwaizumi jumped. Iwaizumi would hit it hard, at an angle across the court, into the right back corner. Right at Sho.
+Then everything about Iwaizumi came at him at once: his last step turned across his body, his hitting shoulder pulled back for the angle, his eyes on the right back corner. Sho knew where the ball was going before Iwaizumi jumped. Iwaizumi would hit it hard, at an angle across the court, into the right back corner. Right at Sho.
 
 Sho was already there, standing where the ball was going to be, low, with his arms together, and Iwaizumi's spike came straight into them.
 
@@ -162,7 +162,7 @@ Then a hand put something on his knee. It was cold and square. He felt it. Carto
 
 "Drink it," said Kageyama's voice. The bench creaked as he stood up again. Footsteps went away.
 
-Sho held the milk. For nine years he had sat in a dark room watching other people play. He'd come back from it, somehow, to a body that worked and a court with real light on it, and he'd sworn he would never go back to just watching.
+Sho held the milk. For eight years he had sat in a dark room watching other people play. He'd come back from it, somehow, to a body that worked and a court with real light on it, and he'd sworn he would never go back to just watching.
 
 *One set,* he thought. *I said one set.*
 

@@ -10,7 +10,7 @@ He came down. The ball came down after him and landed on his forearm on the way,
 
 Sho landed and stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he hadn't been able to do on Friday night.
 
-The timing he was using had been built for a different body. Satoshi's legs had sat down deep on the last step and jumped 68 centimeters on a good day, with a bad knee waiting. Sho's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Sho's legs ran ahead of it.
+The timing he was using had been built for a different body, sixteen centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 68 centimeters on a good day, with a bad knee waiting. Sho's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Sho's legs ran ahead of it.
 
 So: wait. Watch the ball go up. Watch it stop. Count one. Then go.
 
@@ -222,11 +222,11 @@ Kageyama stopped in the middle of it, with his mouth still open and his hands up
 
 The match had more or less stopped around them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
 
-Sho could see what was wrong. Kageyama was putting the ball where a finished hitter would be, a hitter with five years of timing, and Hinata had a week of it and twice anybody's speed. Kageyama was setting for the hitter in his head and yelling at the real one for being somebody else. Sho could have said so in two sentences.
+Sho could see part of it. Kageyama was putting the ball where a finished hitter would be, a hitter with five years of timing, and Hinata had a week of it and twice anybody's speed. Kageyama was setting for the hitter in his head and yelling at the real one for being somebody else.
 
 He breathed in, and held it, and let it out. They were on the other side of the net. He'd promised to try his hardest to make them lose.
 
-Sugawara said it for him.
+Sugawara spoke first.
 
 ---
 

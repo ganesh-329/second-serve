@@ -50,7 +50,7 @@ He looked at Akaashi. Only at Akaashi: the hands, low and ready, the shoulders, 
 
 *If you'd like to come.*
 
-It came the way it had come twice already that day, easily, like somebody he knew sitting down beside him on a bench, and the noise of two courts went thin, and everything about Akaashi, on the far side of the net, came at him at once.
+It came the way it had come twice already that day, slower now, like somebody he knew sitting down beside him on a bench, and the noise of two courts went thin, and everything about Akaashi, on the far side of the net, came at him at once.
 
 Fukurodani served. Daichi passed, and Tsukishima hit, and Fukurodani dug it high to the net, and Akaashi went under the ball, and his hands came up, and a blink before they touched it, Sho knew what the wrists would do. They would stay tight to the net, all the way up, and then, at the last instant, give a small soft push out toward the antenna.
 
@@ -62,7 +62,7 @@ He was moving before Akaashi's hands touched it. Two steps to his right, toward 
 
 "KIYOSE!" Tanaka swung around with his fist up. "NICE!"
 
-The quiet went, and the eye let go of Akaashi. Sho blinked twice. His eyes felt the way his legs felt after the hill: used, and fine.
+The quiet went, and the eye let go of Akaashi. Sho blinked twice. His eyes felt used, the way his legs did after the hill, and warm at the corners.
 
 Across the net, Akaashi had turned his head. He was looking at Sho, the flat look that didn't tell you anything, and then he looked down at his own hands. He turned them over once, palms up, and back, as if they'd done something without asking him.
 

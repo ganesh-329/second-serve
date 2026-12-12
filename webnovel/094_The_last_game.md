@@ -48,9 +48,9 @@ It hit his arms like a door. It went up high and off, toward the net, near enoug
 
 On the other side of the net, landing from his serve, Bokuto pointed at him.
 
-"HEY! 13! YOU GOT MY SERVE!"
+"HEY! 13! YOU GOT MY SERVE!" He swung around and found Hinata. "HINATA! YOU'RE NEXT! I'M SERVING AT YOU NEXT!"
 
-"I saw, Bokuto-san," said Akaashi, before anybody could ask.
+"Bokuto-san. The ball," said Akaashi.
 
 ---
 
@@ -82,7 +82,7 @@ After that it went into the net twice more, and Washio, who'd seen it now, block
 
 At the set break Asahi came off the court and went straight to Ukai.
 
-He stood in front of Ukai with his big hands at his sides and his face pale, and he said, low, so that only Ukai and Takeda-sensei and Sho, who was beside the bench getting his water, could hear:
+He stood in front of Ukai with his big hands at his sides and his face pale, and he said, quietly, with the whole bench close enough to hear it:
 
 "Coach. My back."
 

@@ -40,7 +40,7 @@ Sho put it over his eyes. It was dark under there, and cold, and the pressure be
 
 It was a strange way to watch a match.
 
-Sho listened, and Suga told him what he couldn't hear, and between them they put the court together. Sho had done this once in the other life, for three matches, as a TV commentator's second voice when the regular one had the flu. He'd been bad at it. He'd talked about rotations while the crowd went mad over a dig. Suga was much better. Suga said who, and where, and what it meant.
+Sho listened, and Suga told him what he couldn't hear, and between them they put the court together. Satoshi had done this for eight years from the other end, up in the camera booth, calling down to a coach who couldn't see what he could. He'd never once been the one on the bench in the dark. Suga was better at it than he'd been. Up in the booth Satoshi had mostly given the coach percentages. Suga said who, and where, and what it meant.
 
 Kageyama served. Seijoh sided out on a quick, 5-8, and rotated, and then Suga said, "Iwaizumi's serving."
 
@@ -96,7 +96,7 @@ Ukai turned his head. He saw who it was, and something went across his face that
 
 "13. Kunimi." Sho said it fast, the way Ukai had told him to, right then. "He hasn't jumped all the way once. All match. I think Oikawa's saving him for the end."
 
-Ukai looked at him. Then he looked at the court, at Kunimi standing in the back row waiting for his train.
+Ukai looked at him. "I know," he said. "I've had my eye on him since the timeout." He looked at the court, at Kunimi standing in the back row waiting for his train. "All match, though? You're sure?"
 
 "Ennoshita."
 
@@ -112,7 +112,7 @@ Ukai watched Kunimi for two more rallies. Kunimi tipped once, soft, over the blo
 
 Sho sat down.
 
-At the next dead ball Ukai called Daichi to the sideline with one hand, said something to him, low and quick, and pointed his chin at Kunimi. Daichi nodded, went back on, and said something to the front row. Tsukishima looked across the net at Kunimi, the way he looked at things, as if he was reading the small print. Then he looked at the bench and found Sho.
+At the next dead ball Ukai called Daichi to the sideline with one hand, said something to him, low and quick, and pointed his chin at Kunimi. Daichi nodded, went back on, and said something to the front row. Tsukishima looked across the net at Kunimi, the way he looked at things, as if he was reading the small print. Then he looked at the bench and found Ukai, who nodded once.
 
 Suga had written it all down. He held the notebook up close to Sho's face so he could read it, in Suga's round handwriting: *13 is saving it for the end. Told Coach straight away.*
 

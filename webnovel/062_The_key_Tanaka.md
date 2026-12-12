@@ -32,7 +32,7 @@ He threw it at the wall hard, and it came back at him, and he got under it with 
 
 Set 1, nearly every serve, Oikawa had served him.
 
-Set 2, Kiyose had come on in Asahi-san's spot, and Oikawa had served Kiyose, because everybody knew the new guy couldn't pass. And Kiyose had passed it, and then called every ball for the rest of the set. Tanaka had grabbed him and shaken him and yelled *What was THAT?!* and meant every word of it.
+Set 2, Kiyose had come on in Asahi-san's spot, and Oikawa had served Kiyose, because everybody knew the new guy couldn't pass. And Kiyose had passed it, and then called ball after ball for the rest of the set, until he couldn't. Tanaka had grabbed him and shaken him and yelled *What was THAT?!* and meant every word of it.
 
 Then set 3. Kiyose on the bench with a cold pack on his face. And the first serve Oikawa hit, he hit at Tanaka.
 
@@ -324,18 +324,18 @@ Tanaka took a ball and stood facing the wall, and threw it, hard.
 
 It came back at him, and he got his arms on it, and it went off sideways, past his shoulder, into the boards.
 
-"Left arm," said Kiyose, from the step.
+"That one sounded different," said Kiyose, from the step.
 
 Tanaka turned around.
 
 Kiyose hadn't moved. His eyes were still shut.
 
-"...How do you know that?" said Tanaka. "You can't even see me."
+"...Different how?" said Tanaka. "You can't even see me."
 
-"It sounds different," said Kiyose. "When it's the left. It's a flatter sound. Your left arm's lower than your right when you pass. The ball hits the bone."
+"Flatter," said Kiyose. "Like it hit something hard. The good ones don't sound like that." He didn't open his eyes. "I don't know which arm. I can't see."
 
 Tanaka stood there. Behind him the ball was rolling slowly back across the floor toward the cart.
 
-He looked down at his arms. Then at Kiyose on the step, with his eyes shut, listening.
+He looked down at his arms. The bruise on the left one was lower than the one on the right, a whole hand lower, nearly at the wrist bone. *Find out,* Coach had said. He looked at Kiyose on the step, with his eyes shut, listening.
 
 He went and got the ball.

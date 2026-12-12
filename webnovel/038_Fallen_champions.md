@@ -248,7 +248,7 @@ Oikawa came over to the rail above Karasuno's court and waved down at them like 
 
 Kageyama and Hinata scowled up at him in exactly the same way.
 
-Then Oikawa's eyes slid along the line, and stopped on Sho. "Ah. And Tall-kun."
+Then Oikawa waved at the rest of them too, all at once. "And Tall-kun! And everybody!"
 
 "Kiyose," said Sho, from the floor, stretching his calf. "I said I'd remind you at the prelims."
 

@@ -14,7 +14,7 @@ It happened between one heartbeat and the next. The squeak of shoes, the second 
 
 And everything about Hinata reached him at once.
 
-The angle of his shoulder. His hips, already turned. His right arm coming through. His face, pointed at nothing. Sho took all of it in together, and something in his gut put it together faster than he could think, and time seemed to slow down. In that slow second, before the ball had even touched Hinata's hand, Sho knew where it was going.
+The angle of his shoulder. His hips, already turned. His right arm coming through. His face, pointed at nothing. Sho took all of it in together, and something in his gut put it together faster than he could think, and time seemed to slow down. In that slow second, before the ball had even touched Hinata's hand, Sho knew what that arm was about to do, and eight years of tape told him where a swing like that went.
 
 Hinata was going to hit it hard, at an angle across the court, into the back corner on the far side from Sho. The one corner nobody was covering.
 
@@ -34,9 +34,11 @@ Sho stood with his arms still out, halfway across the back court, a long way fro
 
 Then he looked at Hinata.
 
-Hinata had landed. He was staring at his right hand as if it belonged to somebody else. And Sho, who'd been watching his face come up past the net, said it before he could stop himself.
+Hinata had landed. He was staring at his right hand as if it belonged to somebody else.
 
-"His eyes were closed."
+"His eyes were closed," Daichi said from the sideline, as if he didn't believe it himself.
+
+Sho had been watching Hinata's face come up past the net, and he'd seen it too.
 
 Tsukishima, at the net, turned his head. "What?"
 

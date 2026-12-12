@@ -54,9 +54,9 @@ She didn't know why the orange-haired one kept getting the ball when nobody else
 
 "I *know*."
 
-Mio stood on her seat. Sho's team was winning 8 to 4. On their bench, Sho was sitting still with the notebook closed on his knee, and the man with the glasses who was always writing had turned all the way around to look at him.
+Mio stood on her seat. Sho's team was winning 8 to 4. On their bench, Sho was sitting still with the notebook closed on his knee, and the man with the glasses who was always writing was bent over his notebook, writing faster than ever.
 
-Then the boy with the face, the one on the fans, stopped at the edge of his team's circle and looked across at Sho's bench. Mio saw him do it. He looked along the bench like Mom looking along the shelf at the supermarket for the right kind of soy sauce. He stopped at Sho. He did a little wave.
+Then the boy with the face, the one on the fans, stopped at the edge of his team's circle and looked across at Sho's bench. Mio saw him do it. He looked along the bench like Mom looking along the shelf at the supermarket for the right kind of soy sauce. He stopped somewhere about where Sho was. He did a little wave.
 
 "Oikawa-san's waving at somebody," said the ponytail girl.
 
@@ -134,9 +134,9 @@ Mio looked. The boy with the face had stopped smiling. He was standing at the ba
 
 "13's kind of scary," said the girl on the end.
 
-"He looks at people," said the ponytail girl. "Have you noticed? Before the ball comes. He looks at everybody."
+"It's because he's tall," said the ponytail girl. "Tall people always look scary. Have you noticed? Kindaichi's the same."
 
-Mio had noticed. She had noticed in April. He did it at dinner, too, when Dad was about to say something, and he did it in the mornings when he came downstairs, looking at Mom's hands to see what she was making before she said. He did it to Mio when she was lying, and it worked every time.
+Mio knew what it was. He looked at people, at everybody, before anything happened, and she had noticed in April. He did it at dinner, too, when Dad was about to say something, and he did it in the mornings when he came downstairs, looking at Mom's hands to see what she was making before she said. He did it to Mio when she was lying, and it worked every time.
 
 Sho's team won the point, and won the next one. Mio was standing up the whole time now. 21-20.
 

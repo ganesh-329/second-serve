@@ -36,7 +36,7 @@ They'd beaten Karasuno twice already that week, mostly while Hinata and Kageyama
 
 Sho had watched their setter on Nekomata's tape and from the bench all week. He was a third year with tidy hands and a calm face, who set the ball the same way every time and liked to set his ace on the left when he was in trouble. The ace was tall and hit flat and hard. The right-side hitter was smaller and smarter. The libero was quick and cheated toward the ace, a step, every time the ace was in the front row.
 
-He had all six of Shinzen's players in his head before the first whistle, three more than he'd held last night, and every one of them was plain.
+He had all six of Shinzen's players in his head before the first whistle and every one of them was plain.
 
 ---
 

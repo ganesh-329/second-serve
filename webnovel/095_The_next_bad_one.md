@@ -1,8 +1,6 @@
-# Either life
+# The next bad one
 
-The second set was the best volleyball Sho had ever played in either life.
-
-He knew it while it was happening, which was rare for him. In the other life he'd only known afterward, in the dark, watching it back.
+Early in the second set, waiting at the net for Bokuto's run-up, Sho caught himself grinning. That was rare for him in the middle of a set. In the other life he'd only ever found out he'd enjoyed a match afterward, in the dark, watching it back.
 
 He was on the right side in the front row for the first three rotations, across from Bokuto's left. Akaashi set Bokuto, and Sho went up to block him, and waited, the beat and a half he'd learned, and Bokuto hit it off his hands, and it went up, and Noya dug it, and Kageyama set Tanaka, and Tanaka scored.
 
@@ -86,7 +84,7 @@ Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run th
 
 From underneath all of them Sho could see, upside down, a slice of the bench. Asahi on his feet with the ice on his back, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
 
-And Ukai was standing. He'd stood up off the bench at some point and stayed up. His arms hung at his sides. He was looking at the pile on the floor, at the bottom of it, at Sho.
+And Ukai was standing. He'd stood up off the bench at some point and stayed up. His arms hung at his sides. He was looking at the pile on the floor, at all of them in it.
 
 ---
 

@@ -96,7 +96,7 @@ Sho put the full bottle in the carrier and took an empty one.
 
 "Some things."
 
-"Mean." Oikawa turned the can in his hand without opening it. "I watched you too. Against the green ones, and the first ones. Three serves. Floats. All in, very careful. Then you came in for the boy with the buzz cut at 13 all, and Tobio-chan gave you a flat one out to the antenna." He tilted his head. "That's new, by the way. Him setting a ball because it's easier for someone."
+"Mean." Oikawa turned the can in his hand without opening it. "I was watching Tobio-chan. You kept getting in the way. Against the green ones, and the first ones. Three serves. Floats. All in, very careful. Then you came in for the boy with the buzz cut at 13 all, and Tobio-chan gave you a flat one out to the antenna." He tilted his head. "That's new, by the way. Him setting a ball because it's easier for someone."
 
 Sho turned the tap a little further. The water came out at the same speed.
 

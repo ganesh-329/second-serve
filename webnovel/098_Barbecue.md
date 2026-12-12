@@ -94,7 +94,7 @@ Sho stopped with his hand on the cooler lid.
 
 Sho laughed out loud.
 
-Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play." He was the only one who called Hinata by his first name. Sho said, and Sho said, "Everybody says that," and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
+Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play." He was the only one who called Hinata by his first name. "Everybody says that," said Sho, and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
 
 ---
 

@@ -26,11 +26,11 @@ The doctor was the same woman as in June, small and quick, with her reading glas
 
 Then she did a test he hadn't had before, with a small machine and lights that came on and went off at the edges while he kept his eyes on a dot in the middle and clicked a button for every one he saw. Without meaning to, he did what Ikkei had told him, looking at the middle and letting the edges come. He clicked a lot.
 
-"Full fields," said the doctor, reading the printout. "Nothing missing. That's the one I wanted, after June." She put it down and picked up the other sheet, the one with the June numbers on it, and laid them side by side on the desk. "And this."
+"Full fields," said the doctor, reading the printout. "Nothing missing. That's the one I wanted, after June. No scan, then." She put it down and picked up the other sheet, the one with the June numbers on it, and laid them side by side on the desk. "And this."
 
 She turned them around so Mom could see. Sho could see too. The June column was the one with the circles around it.
 
-"The muscles that turn his eyes in," said the doctor. "In June they'd been worked too hard, too fast, and they gave out. Since then he's used them every day, a little at a time, the way I told him. And they've done what muscles do." She tapped the new column. "They've adapted. Like any muscle you train."
+"The muscles that turn his eyes in," said the doctor. "In June they'd been worked too hard, too fast, and they gave out. Since then he's used them every day, a little at a time, the way I told him. And they've done what muscles do." She tapped the new column. "They've adapted. Like any muscle you train. And like any muscle, they can still be pushed too far."
 
 Mom read the two columns. Her thumb moved once along the edge of the magazine.
 
@@ -42,7 +42,7 @@ Mom read the two columns. Her thumb moved once along the edge of the magazine.
 
 The doctor read the sticky note, and her mouth twitched.
 
-"Tell her yes," she said. "And tell her: if June was 100, today's about 120."
+"Tell her yes," she said. "And since she wants a number: if June was 100, today's about 120. Tell her I made that one up for her."
 
 Sho wrote *120* on the sticky note with the doctor's pen, under Mio's questions, and stuck it back on his hand.
 
@@ -76,7 +76,7 @@ Kuroo and Kenma were at the school gate when the bus pulled in.
 
 Kuroo was leaning on the gatepost, grinning, with his hair worse than ever in the damp. Kenma was beside him with his console. They'd come out to meet the bus, which was a thing Kuroo would do and Kenma would only do if Kuroo made him.
 
-"Karasuno!" said Kuroo. "Welcome to Saitama. It's very hot and there's a hill." He watched them come off the bus with their bags, Daichi, Suga, Asahi, until he found Sho. "Notebook."
+"Karasuno!" said Kuroo. "Welcome to Saitama. It's very hot and there's a hill." He shook Daichi's hand with a big polite smile, and Daichi gave him a big polite smile straight back, and neither of them let go first. Then Kuroo went down the line as they came off the bus with their bags, a word for each of them, Suga, Asahi, Hinata, until he got to Sho. "Notebook."
 
 "Good morning, Kuroo-san."
 

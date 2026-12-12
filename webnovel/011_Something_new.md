@@ -12,7 +12,7 @@ Hinata ran left. Both blockers went with him.
 
 Then Hinata cut. He planted and turned on the spot and went right, across the front of Kageyama, eyes squeezed shut, away from both blockers, and Kageyama's hands were already moving.
 
-The gym went quiet, and it came again, all at once: Hinata's shoulder, his hips, his arm already starting a long swing across his body. Sho had watched swings like that on tape for nine years. Before Hinata's arm had finished, Sho knew where the ball would land: hard and at an angle, just inside the right sideline, two steps away from him.
+The gym went quiet, and it came again, all at once: Hinata's shoulder, his hips, his arm already starting a long swing across his body. Sho had watched swings like that on tape for eight years. Before Hinata's arm had finished, Sho knew where the ball would land: hard and at an angle, just inside the right sideline, two steps away from him.
 
 He didn't wait.
 

@@ -32,7 +32,7 @@ The gym was very quiet. Outside, Tanaka was yelling about the bath.
 
 Akaashi stood by the basket without moving, thinking back through old rallies.
 
-"Every time," he said at last.
+"Every time you counted," he said at last. "That's about half of him. It's still more than most people bring me."
 
 "Then I've paid."
 
@@ -74,7 +74,7 @@ Akaashi took the towel down off the net and folded it in half and then in half a
 
 "A long time," said Sho.
 
-Akaashi looked at him, a long plain look. Then he nodded, and went to find Bokuto.
+Akaashi nodded, the way he nodded at any useful answer, and went to find Bokuto.
 
 ---
 

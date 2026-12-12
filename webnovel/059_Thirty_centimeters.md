@@ -94,7 +94,7 @@ The doctor wrote that down. "And has this happened before? This, today, the dept
 
 The room was very small. Dad was against the wall with Sho's bag still on his shoulder. Mio was on the stool with the can.
 
-Sho counted. The three on three, in April: twice in one set, both times on Hinata's quick, and afterward three minutes where the floor wouldn't stay still. Nekoma, at the end of the camp, twice, no cost he'd noticed. Date Tech, once. Today. So the eye had come on four days. Twice it had taken something back.
+Sho counted. The three on three, in April: twice in one set, both times on Hinata's quick, and afterward three minutes where the floor wouldn't stay still. Nekoma, at the end of the camp, twice, and a sting he'd blinked away. Date Tech, once. Today. So the eye had come on four days. Three times it had taken something back. Before today, only April had been worse than a sting.
 
 "Something like it has happened four times," he said. "Since April. Counting today. Only once before was it like this, and that was a few minutes."
 

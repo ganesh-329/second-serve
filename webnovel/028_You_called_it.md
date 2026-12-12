@@ -156,7 +156,7 @@ Tsukishima closed from the middle and went up beside him. Sho's last step came d
 
 Six hands. Asahi swung into them.
 
-The ball hit Sho's hands like a door slammed on them. It drove his fingers back. The sting went up both arms to the elbows. And the ball went straight down, hard, back onto the Neighborhood side, almost as fast as it had come.
+The ball hit Tsukishima's hands dead in the middle, and the edge of it caught Sho's right hand like a door slammed on it and drove his fingers back, and the sting went up to his elbow. The ball went straight down, hard, back onto the Neighborhood side, almost as fast as it had come.
 
 Sho came down on both feet with his hands burning, his eyes on Asahi's face a meter away through the net. Asahi's face had gone white.
 

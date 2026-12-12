@@ -108,6 +108,8 @@ From the kitchen, Mom said, "Dinner before the bath," without coming out, and th
 
 "Hm," said Mom, and went back into the kitchen, and he heard the rice cooker lid go up.
 
+She was right. He'd felt it in his belt on the fourth day and eaten three bowls at every dinner after that, and a fourth when nobody was counting, and eight days of hills had still taken more than he'd put back. A kilo, maybe more. He'd check on the bathroom scale after the bath.
+
 ---
 
 Mio put the four puddings in a row on the kitchen table and counted them with her finger. Then she put three in the fridge, at the back, behind the miso, and wrote *MIO* on each lid in marker so nobody would make a mistake. She sat down across from him with the fourth, and peeled the lid, and opened her notebook beside it.
@@ -136,7 +138,7 @@ Scratch. She wrote it down. He could read it upside down: *ARMS. Monday. Room. 1
 
 "What about your eyes?" said Mio.
 
-"It came three times. Once by itself, against Shinzen. The other two times I made it happen on purpose. It didn't hurt."
+"It came three times. Once by itself, against Shinzen. The other two times I made it happen on purpose. It didn't hurt. The last one came slower. I was tired by then."
 
 "Who on?"
 
@@ -162,7 +164,7 @@ Mio ate a spoonful of pudding while she thought about that.
 
 "Like Observation Haki," said Mio. "From One Piece." She'd been reading the manga all summer.
 
-"A very small one," said Sho. "It only lasts a second, and only on one person."
+"It's not really that," said Sho. "If it is, it's a very small one. It only lasts a second, and only on one person."
 
 "It still counts," said Mio.
 

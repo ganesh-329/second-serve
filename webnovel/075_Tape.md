@@ -164,7 +164,7 @@ Then him.
 
 He was on the bench, at the end, with the towel on his knees and the pencil behind his ear. The picture rocked a little with Yachi's breathing. He watched himself watch the game: a tall boy sitting very straight, younger than he felt, with Satoshi's old habit of keeping a pencil behind the ear.
 
-The last tape of himself he'd ever watched was a university semifinal, the spring he was twenty, and he'd turned it off halfway through. He'd watched other people every day after that, for nine years. He'd known what Kenma did with his hands at the top of a set before he'd ever met Kenma, because he'd known what fifty setters like Kenma did with theirs.
+The last tape of himself he'd ever watched was a university semifinal, the spring he was twenty, and he'd turned it off halfway through. He'd watched other people every day after that, for eight years. He'd known what Kenma did with his hands at the top of a set before he'd ever met Kenma, because he'd known what fifty setters like Kenma did with theirs.
 
 He fast-forwarded to 12-8, where the paddle went up and Asahi walked off and he walked on.
 
@@ -202,7 +202,7 @@ The third time through he had to put his hand over his mouth to keep from laughi
 
 Then he skipped to the afternoon, the careful game. There was nothing to circle in it. The figure stood with quiet feet and watched the setter and dug what came at it and missed what didn't, and was never early, and never wrong, and never anything.
 
-He knew that figure. He'd fast-forwarded past it 10,000 times. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning.
+He knew that figure. He'd fast-forwarded past it 10,000 times. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning. Nobody gave that player the ball at twenty-four all.
 
 He paused it and found he was leaning closer.
 

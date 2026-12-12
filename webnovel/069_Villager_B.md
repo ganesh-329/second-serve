@@ -16,7 +16,7 @@ Yachi said something too quiet to hear.
 
 "*So you GO anyway!*"
 
-*Villager B,* thought Sho. The extra at the back of the school play, with no name and one line. He'd been one himself for nine years, in a dark room, watching other people's matches.
+*Villager B,* thought Sho. The extra at the back of the school play, with no name and one line. He'd been one himself for eight years, in a dark room, watching other people's matches.
 
 Sho closed his Classical book, picked up his bread, and went to the library.
 

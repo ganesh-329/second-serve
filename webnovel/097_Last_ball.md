@@ -12,15 +12,13 @@ Washio served. It came at Daichi, a float, wobbling, and Daichi took it square a
 
 Kageyama got under it. Sho was already moving, three steps from the corner to the back of the three-meter line, one, two, and the plant, both feet, behind the line.
 
-Kageyama set him.
+Sho jumped as if the ball were his, with his hitting arm drawn back. It was the ball they'd run in practice and kept for a match, and Fukurodani had to believe it was coming. Onaga came across from the middle to meet him, and Bokuto took a step to the right. Kageyama turned his shoulders as the ball dropped into his hands and put it out to the left instead, high and quick, to Tanaka, who had one blocker in front of him and was rising to meet it.
 
-At match point, with Tanaka on the left and Tsukishima in the middle, Kageyama put the ball behind himself, high, to the back of the right side, a ball for a hitter coming from behind the three-meter line. It was the ball they'd run in practice and kept for a match.
-
-Sho went up into it from behind the line, and from the top of the jump he could see all of Fukurodani's court: Onaga coming across from the middle, Bokuto coming in from the left a step late, his hands reaching for the cross, and past his outside hand, the line, open, all the way down to the back corner. He hit it down the line with everything he had.
+Tanaka hit it cross with everything he had, past the blocker's fingers, deep.
 
 Konoha was there.
 
-Konoha had been playing behind Bokuto for three years. He knew where the balls went that got past Bokuto's hands. He was already in the corner when Sho hit it, and he went down on one knee and got both arms under it, and it went up high and spinning toward the middle of Fukurodani's court, four meters off the net, and Akaashi turned and ran to it.
+Konoha had watched Tanaka hit that cross all week. He was already in the corner when Tanaka hit it, and he went down on one knee and got both arms under it, and it went up high and spinning toward the middle of Fukurodani's court, four meters off the net, and Akaashi turned and ran to it.
 
 Sho landed a step inside the three-meter line, and turned, and went back.
 

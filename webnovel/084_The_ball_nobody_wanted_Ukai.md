@@ -12,7 +12,7 @@ He'd been doing that every morning. Nobody had told him to. Ukai had found out o
 
 Ukai drank his coffee. He'd been coaching since spring. Most days, if he was honest, and at six in the morning outside somebody else's gym he could be, it felt like exactly what it was: a man of twenty-six who ran a convenience store, standing in other people's gyms in a tracksuit, pretending. His grandfather had taken Karasuno to the nationals. His grandfather was a name other coaches said in a particular voice. *Old Ukai's grandson,* people called him at tournaments, before they called him anything else.
 
-And now there was a first year who saw things on a court before he did.
+And now there was a first year who saw some things on a court before he did, and whose feet were still late. Ukai had told him that months ago, and Nekoma's libero had needed to tell him again.
 
 He'd known it since May, really. Since the practice match, when the kid had pointed from the bench at Nekoma's back row shifting a step every time their setter touched the ball, and Ukai had looked, and it was true, and he hadn't seen it. He'd let his pride be annoyed about that for a week or so. Then he'd started reading the notebook.
 
@@ -84,7 +84,7 @@ The huddle went quiet.
 
 Tanaka looked at him, then at Kiyose, then back.
 
-Ukai had known Tanaka would be the one who'd have to take this. He'd thought about it at 3:40 that morning, on the classroom floor. Tanaka had started every game since May. Tanaka had worked for it like a dog.
+Ukai had known Tanaka would be the one who'd have to take this. He'd thought about it at 3:40 that morning, on the classroom floor. Tanaka had started every game since May. Tanaka had worked for it like a dog, and he'd played every set for four days, and come off yesterday's hill shaking.
 
 Tanaka was quiet for about two seconds, the longest Ukai had ever known him be quiet in a huddle.
 
@@ -116,9 +116,9 @@ A plain slow float, straight at #1's chest. #1 passed it fine. And then #1 had t
 
 Block. Karasuno's point.
 
-"He served their ace," said Takeda-sensei, beside him. "Their best passer. Why?"
+"He served their ace," said Tanaka, on his other side, frowning at the court. "Their best passer. Why'd he do that? I'd have gone at the libero's feet."
 
-"Because then the ace has to pass," said Ukai. "If the ace passes, he's late to hit, or he's tired when he hits. Either way their setter's got one less good option. It's an old trick. Your first serve at a team you don't know, you go at the guy who's going to hit next." He watched the kid walk back to the end line with his face doing nothing at all. "I didn't teach him that."
+"Because then the ace has to pass," said Ukai. "If the ace passes, he's late to hit, or he's tired when he hits. Either way their setter's got one less good option. It's an old trick. First serve of a game, you go at the guy who's going to hit next." He watched the kid walk back to the end line with his face doing nothing at all. "I didn't teach him that."
 
 He'd have liked to be the one who taught him that.
 
@@ -150,7 +150,7 @@ It dropped off their hands onto Karasuno's side, and nobody could cover it.
 
 15-19.
 
-Ukai didn't move. Beside Takeda-sensei, Tanaka sat up.
+Ukai didn't move. On Ukai's other side, Tanaka sat up.
 
 Kiyose got up off the floor and looked at the three blockers, the way he'd looked at the tape on Yaku's floor at six in the morning.
 

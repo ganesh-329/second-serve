@@ -2,7 +2,7 @@
 
 He played six more points after that. Mio counted them on her fingers against the rail, and watched only him.
 
-She didn't watch the ball for those. She watched him. Between points he blinked hard, three or four times, and once he put his hand out toward the net as if he was checking it was there. When the angry setter walked up to him and said something, Sho stared at the angry setter's face before he answered, the way you look at a word you can't read. When he jumped, he jumped higher than anyone on his side. When he landed, he put his hand down on the floor first.
+She didn't watch the ball for those. She watched him. Between points he blinked hard, three or four times, and once he put his hand out toward the net as if he was checking it was there. When the angry setter walked up to him and said something, Sho stared at the angry setter's face before he answered, the way you look at a word you can't read. When he jumped, he jumped higher than anyone on his side, with the arms he did in the yard after dinner, both up and then one pulled back like a bow. When he landed, he put his hand down on the floor first.
 
 The girls missed all of that. They saw the ball go off the hands of the boy with the face and into the seats on the other side.
 

@@ -156,7 +156,7 @@ Ukai's arms were folded. "Right now a high one's what the team needs."
 
 Suga had both hands on his knees.
 
-Asahi went up into it. The big one was there, and the number 1, and the captain with the band, all three of them. Asahi hit it straight into their hands, as hard as Sho had seen anyone hit a ball in either life. It went through the top of the block. It clipped the tape, rolled along it, and dropped on the other side.
+Asahi went up into it. The big one was there, and the number 1, and the captain with the band, all three of them. Asahi hit it straight into their hands, as hard as Sho had seen anyone hit a ball in this life. It went through the top of the block. It clipped the tape, rolled along it, and dropped on the other side.
 
 The number 6 dove for it and missed by the width of a finger.
 
@@ -180,7 +180,7 @@ Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 
 "Yeah," said Suga, and pulled his jacket on.
 
-*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot.*
+*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
 
 ---
 

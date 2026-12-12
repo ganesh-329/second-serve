@@ -160,7 +160,7 @@ Ukai looked at him over the clipboard.
 
 Sho went back to the stage.
 
-*Observation Haki,* he thought, sitting down. *Benched.*
+*Best eyes in the gym,* he thought, sitting down. *Benched.*
 
 At 4:50, Takeda-sensei put his head around the side door and caught Daichi's eye, and Daichi said something to Suga and Asahi, and the three of them went out with him. Kiyoko set down the clipboard she'd been holding and went too. Ukai watched them go and went on running the drill. Nobody asked. Everybody kept looking at the side door.
 
@@ -224,9 +224,9 @@ Suga looked at him. "You're a first year."
 
 "...Since when?"
 
-"Since April," said Sho, which was true.
+"Since April," said Sho.
 
-Suga laughed, and shook his head, and then stopped laughing and looked at him properly.
+Suga laughed, and shook his head, and let it go.
 
 "Okay," he said. "Wednesdays. After practice. If you're so good." He nodded at the notebook. "Is my writing still in there?"
 

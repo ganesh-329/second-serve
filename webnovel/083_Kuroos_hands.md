@@ -1,4 +1,4 @@
-# Moonrise
+# Kuroo's hands
 
 The fifth night was hot and still. The moths were thicker around the lights than ever, and somewhere beyond the trees a dog was barking at nothing.
 
@@ -162,7 +162,7 @@ He stopped.
 
 "Yes, Coach."
 
-Ukai looked at the forearms a little longer, and then at Sho's face. Then, still looking at Sho, he said to Takeda-sensei, "Tomorrow. First game. He starts. Whole set."
+Ukai looked at the forearms. Then he said to Takeda-sensei, "Tomorrow. First game. Tanaka gets a rest. This one starts in his spot. Whole set."
 
 Takeda-sensei wrote it on the clipboard.
 

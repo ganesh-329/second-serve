@@ -72,11 +72,11 @@ White.
 
 Then a gym. Bigger, with a curved roof and windows high up full of gray Sendai sky, and the floor wax smell so strong it was almost a taste. A setter's voice, a man's voice, shouting "Matsumoto!" and the ball going up over the net, high and soft, hanging at the top of its climb right where he wanted it, the way it hung when the setter had looked at you and decided you were the one. His own arm going back. His own hand.
 
-A sound came from his left knee, like somebody snapping a pencil. It was so loud that even the people on the bench heard it.
+Two months later, in another gym, a sound came from his left knee, like somebody snapping a pencil. It was so loud that even the people on the bench heard it.
 
 Then crutches in a hospital corridor, and long hours in a rehab room with a mirror. Six months later the knee still wasn't right. Twelve months later it still wasn't, and a doctor told him he could only ever play at a *recreational level*, in the voice doctors use when they're telling you something is over.
 
-After that, a small room with three monitors and the blinds shut. A hitter's shoulder, frozen on one screen. A setter's hips on another. For nine years he'd sat in that room studying other teams' matches, a whole league of them, playing each rally, rewinding it and playing it again, often at a quarter of the normal speed. A can of coffee gone cold on the desk. His thumb on the rewind button. The clock in the corner of the middle screen: 3:14 a.m.
+He never played again. A V.League club that had watched him at university asked him to come and watch tape for them instead, and after that there was a small room with three monitors and the blinds shut. A hitter's shoulder, frozen on one screen. A setter's hips on another. For eight years he'd sat in that room studying other teams' matches, a whole league of them, playing each rally, rewinding it and playing it again, often at a quarter of the normal speed. A can of coffee gone cold on the desk. His thumb on the rewind button. The clock in the corner of the middle screen: 3:14 a.m.
 
 His heart doing something it shouldn't, all at once, hard.
 

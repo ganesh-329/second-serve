@@ -140,10 +140,10 @@ Sho went up it in the middle of them, with Tanaka on one side yelling "FACE LIES
 
 "He'll be ready for it."
 
-"Then lie better," said Hinata, and ran ahead.
+"Then lie better," said Hinata. "And while he's watching your feet, I'll hit it past his face." He ran ahead.
 
 At the top Sho stopped and turned around and looked down at the school: the main gym, the third gym at the edge of the trees, Shinzen's players carrying the water, Nekoma in red on the grass by the door. Kenma was sitting on the step again with his console shut on his knees, looking up the hill.
 
-Down by the gym door Ukai was looking up the hill too, and he stayed there until Sho turned and started down.
+Down by the gym door Ukai was counting heads as they came over the top, the way he counted them onto a bus, and he stayed there until the last one turned and started down.
 
 Two games left. Ubugawa. And then, last of all, Fukurodani.

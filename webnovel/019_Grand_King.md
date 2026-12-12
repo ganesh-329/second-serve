@@ -138,13 +138,13 @@ Tanaka made a choked sound. When Sho glanced over, he had a hand pressed flat to
 
 Tsukishima's jaw tightened, and he looked at the floor in front of his feet, and set them again.
 
-Sho had a suggestion ready. He'd had it since the first serve. *Spread out. Give him less to hit. Make him take power off to find his man.* He opened his mouth.
+Sho had been turning it over since the first serve. *Give him less to hit.* That was as far as he'd got, and he couldn't see how to do it.
 
 "Spread out," Daichi said, calm. "Hinata, Tsukishima, Tanaka, Kiyose. Wider. I'll take more court."
 
 They spread out.
 
-Sho closed his mouth. A captain had looked at his own team and known where the hole was.
+A captain had looked at his own team and known where the hole was, and how to make it smaller.
 
 Oikawa looked at the new shape from behind the end line, and his smile changed, a little, and he bounced the ball three times.
 

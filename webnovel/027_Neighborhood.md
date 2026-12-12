@@ -50,7 +50,7 @@ Sugawara stood on their side of the net in a borrowed bib with his hands loose a
 
 The fourth alumnus served first, a float that came in flat and dropped toward Tanaka. Tanaka passed it. Kageyama came running in from the back row and set Sho on the left, high and wide.
 
-Sho's legs had been through two hours of Ukai already, and a reach test. He went up into what they had. It was enough to see over the net. He hit a hard cross, flat, at the deep corner, the best ball he had.
+Sho's legs had been through two hours of Ukai already, and a reach test at the wall, with Takeda-sensei writing down the numbers. He went up into what they had. It was enough to see over the net. He hit a hard cross, flat, at the deep corner, the best ball he had.
 
 Nishinoya was already there. *Thup.* The ball went up soft and floated down to Sugawara.
 
@@ -168,7 +168,7 @@ On the fourth, he slowed down.
 
 It was tiny. A hitch on the last step, the speed going out of his legs as if he'd changed his mind halfway. His arm came up short. And at the top, his hand opened before it got to the ball.
 
-Sho knew how a hitch like that ended before Asahi's hand touched the ball.
+The gym stayed loud, and eight years of tape did the work. Sho knew how a hitch like that ended before Asahi's hand touched the ball.
 
 "TIP! SHORT!" he called, loud enough for the whole gym.
 

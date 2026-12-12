@@ -124,7 +124,7 @@ Tanaka coughed into his sleeve.
 
 "Then why did you ask?"
 
-"I wanted to feel your toss." Sho rubbed his wrist. For nine years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game. And now a first year had put one exactly where he wanted it, in a cold gym at five in the morning. "That's the best set anyone's ever given me."
+"I wanted to feel your toss." Sho rubbed his wrist. For eight years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game. And now a first year had put one exactly where he wanted it, in a cold gym at five in the morning. "That's the best set anyone's ever given me."
 
 Red came up Kageyama's neck.
 
@@ -186,7 +186,9 @@ The second went out the side.
 
 "No."
 
-The third went across the court flat and fast, and hit the floor just inside the far sideline, and bounced up into the curtain of the stage.
+The next three went into the net, into the antenna and up into the lights, and Tanaka said "No" to each of them a little louder.
+
+The sixth went across the court flat and fast, and hit the floor just inside the far sideline, and bounced up into the curtain of the stage.
 
 Tanaka stared at the curtain.
 
@@ -194,7 +196,7 @@ Tanaka stared at the curtain.
 
 "Was that it?"
 
-"That was..." Tanaka scratched his head. He had a strange look on his face, as if he'd lent somebody his bike and they'd ridden it better than him on the first try and he hadn't decided yet how he felt about it. "That was kind of it."
+"That was..." Tanaka scratched his head. He had a strange look on his face, as if he'd lent somebody his bike and they'd ridden it better than him on the first morning and he hadn't decided yet how he felt about it. "That was kind of it."
 
 "Thank you, senpai."
 

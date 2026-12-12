@@ -20,7 +20,7 @@ It came down on Seijoh's side.
 
 24-24.
 
-Kunimi landed and looked at Tsukishima's hands. Tsukishima walked back to his spot without a word to anyone. On the way he looked at the bench once, through his glasses, at Sho, and then at Yamaguchi, sitting next to Sho with the cold pack in his lap.
+Kunimi landed and looked at Tsukishima's hands. Tsukishima walked back to his spot without a word to anyone. On the way he looked at the bench once, through his glasses, at Yamaguchi, sitting next to Sho with the cold pack in his lap.
 
 "The sleepy one jumped," said Suga under his breath, and wrote it down.
 

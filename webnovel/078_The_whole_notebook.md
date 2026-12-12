@@ -44,7 +44,7 @@ It was a short, rough laugh, and it turned into a cough halfway through, and he 
 
 "No," said Sho. "Four minutes late."
 
-Ikkei grunted, and looked at him over the top of the notebook longer than he'd looked at anything else in it. Then he tapped *Then what?* with one finger. "Who read you? Nekomata's setter? The pudding-head Keishin told me about?"
+Ikkei grunted. "Listen to your sister," he said, and tapped *Then what?* with one finger. "Who read you? Nekomata's setter? The pudding-head Keishin told me about?"
 
 "Kozume-san. Yes, sir."
 
@@ -70,7 +70,7 @@ Ukai sighed, and climbed back up on the folding chair, and held the children's b
 
 Sho looked.
 
-It was a strange thing to be asked. He'd crossed things out for nine years, on paper: *never sets the pipe from rotation 4*, *never serves short to the libero*. He'd never once crossed anything out with his feet, standing on a court, with a ball about to come. He looked at Ukai's shoulder, turned toward the left; at his hips, square to the net; at his elbow, low; at the ball, a little behind his head.
+It was a strange thing to be asked. He'd crossed things out for eight years, on paper: *never sets the pipe from rotation 4*, *never serves short to the libero*. He'd never once crossed anything out with his feet, standing on a court, with a ball about to come. He looked at Ukai's shoulder, turned toward the left; at his hips, square to the net; at his elbow, low; at the ball, a little behind his head.
 
 "He can't hit line," said Sho slowly. "Not hard. His shoulder's turned too far. And he can't hit deep cross, he's too close under it, it'd go out."
 
@@ -112,7 +112,7 @@ They were at the door, Ukai jingling the van keys, when Ikkei spoke again behind
 
 Ukai turned around.
 
-"That one sees the hit before the hitter does." Ikkei was sitting in his folding chair with the blanket over his knees, unwrapping the sweet the little girl had given him, with his eyes on the wrapper. "Bring him back after the camp. I want to see if he's done it."
+"That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook." Ikkei was sitting in his folding chair with the blanket over his knees, unwrapping the sweet the little girl had given him, with his eyes on the wrapper. "Bring him back after the camp. I want to see which half he's in."
 
 Ukai looked at his grandfather, and then at Sho.
 

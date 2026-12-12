@@ -98,9 +98,9 @@ Kindaichi did it again. The same ball, the same place. Asahi lifted a hand towar
 
 "Not on you, Asahi!" Ukai shouted. He rubbed his jaw. "Tch. He served the path."
 
-Takeda-sensei had his notebook open on his knee. "The path?"
+Takeda-sensei had his notebook open on his knee. "The path?" He looked from Kageyama in the back row to the net and back again, and his pen moved. "Because Kageyama-kun has to run up to set. Every time."
 
-"Every time we receive, Kageyama runs up to set. Same line every time, right across the front of Asahi." Ukai drew it in the air with one finger. "They put the ball on the line. Either Kageyama's in the way, or Asahi's busy watching him run and the ball goes by."
+"Yeah," said Ukai, and looked at him. "Same line every time, right across the front of Asahi." Ukai drew it in the air with one finger. "They put the ball on the line. Either Kageyama's in the way, or Asahi's busy watching him run and the ball goes by."
 
 On the scoreboard Seijoh was ahead by three.
 
@@ -167,6 +167,8 @@ It went at Tanaka a third time. He got it up, and Kageyama ran it down at the si
 Nobody answered him. Suga's hands had gone flat on his knees. "He's thinking about the pass now," he said. "Even when he's hitting. You can see it."
 
 *Seven mornings,* thought Sho. *He was at the gym before me every one of them.*
+
+He didn't look at Ukai. If Ukai put him in for Tanaka now, the next serve would come at him instead, and he knew what his arms did with a ball like that.
 
 From the second floor, over the noise, a man's voice yelled, "Tanaka! Hang on!" It was Shimada. Tanaka didn't look up.
 

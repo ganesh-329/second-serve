@@ -186,7 +186,7 @@ Sho straightened up and looked down at him, a long way down, and kept his face p
 
 "No, senpai. I'm 182 centimeters and you just ate my best spike like a snack. I'm begging."
 
-Nishinoya looked at him with his mouth a little open. Then his ears went red.
+Nishinoya looked at him with his mouth a little open. Then he looked down at his own forearms, still pink from the ball, and back up at Sho, and his ears went red.
 
 "Ryu," he said, without taking his eyes off Sho. "He called me senpai too."
 

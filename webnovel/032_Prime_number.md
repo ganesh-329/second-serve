@@ -118,7 +118,7 @@ Then she held out the last one to Sho.
 
 Black, with orange trim, KARASUNO across the chest and a big white 13 on the back.
 
-He waited for it to mean something. Satoshi had worn 5 in college, and 5 had meant everything for two years. Thirteen was the number after twelve. It had nothing in it yet. He'd put things in it.
+He waited for it to mean something. Satoshi had worn 5 in college, and 5 had meant everything for two years. Thirteen was the number after twelve. It had nothing in it yet. He'd put things in it. He hoped a few of them would be kills.
 
 "13," he announced. "A prime number. Main-character number."
 
@@ -212,7 +212,7 @@ The captains shook hands in the middle of the court.
 
 "Sawamura," said Daichi, smiling. "Looking forward to it."
 
-"Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a friendly smile that stayed on Sho a little too long. "Me too."
+"Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a friendly smile that stayed on a little too long. "Me too."
 
 They both kept shaking hands for slightly too long. Sho, watching from the end of the line, thought it looked like two men each checking whether the other's hand had a knife in it.
 
@@ -240,7 +240,7 @@ He walked back to his team.
 
 Sho sat down on the bench, stretched his calves, and kept his eyes off Kuroo.
 
-When he looked up, Kenma was looking at him. Hinata was three meters away, waving, and Kenma was looking at Sho.
+When he looked up, Kenma was looking at him. Kuroo was beside Kenma, saying something behind his hand, and Kenma's eyes had gone where Kuroo's chin pointed.
 
 It lasted a second. A quiet, flat, careful look from under two-colored hair. It went over Sho from head to foot and back.
 
@@ -254,6 +254,6 @@ He took out the notebook and wrote two lines.
 
 > Nekoma. Kuroo, captain. Caught me watching. Didn't mind.
 >
-> Kenma, setter. Watches like I do. That's two, after Ennoshita.
+> Kenma, setter. Watches like I do. That's three, after Oikawa and Ennoshita.
 
 He closed it. On the court, Nekoma had started their warm-up, and their setter was putting the ball exactly where he wanted it, every time.

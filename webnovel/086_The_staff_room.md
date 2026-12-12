@@ -82,7 +82,7 @@ Tip.
 
 Line.
 
-It went on. Nekomata paused, and Sho called it, and Nekomata played, and it was right, and right, and once wrong, and right. Somewhere around the eighth call Sho noticed that he was sitting forward on the chair with his elbows on his knees and his chin out toward the little screen, and that the room had gone quiet apart from the air conditioner, and that he was enjoying himself. Enjoying it the way he'd enjoyed it for nine years, alone, at night, with a cold coffee going colder beside the keyboard.
+It went on. Nekomata paused, and Sho called it, and Nekomata played, and it was right, and right, and once wrong, and right. Somewhere around the eighth call Sho noticed that he was sitting forward on the chair with his elbows on his knees and his chin out toward the little screen, and that the room had gone quiet apart from the air conditioner, and that he was enjoying himself. Enjoying it the way he'd enjoyed it for eight years, alone, at night, with a cold coffee going colder beside the keyboard.
 
 His thumb was moving against his knee, a small movement back and forth. He looked down at it. It was the movement his thumb made on a rewind button.
 

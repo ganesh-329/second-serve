@@ -112,6 +112,6 @@ He looked at Sho's face first and then, as always, down at his feet.
 
 Kenma kept looking at Sho's feet. Sho was standing in the doorway, easy, with his heels where they always were.
 
-"You still stop," said Kenma. "In a circle now."
+"You won one," said Kenma. "Shoyo's going to be unbearable. And you still stop."
 
 Then he got up, and put the console in his pocket, and went in to warm up.

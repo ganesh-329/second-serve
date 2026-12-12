@@ -4,7 +4,7 @@ Sugawara looked at him properly.
 
 "Do you have any experience?"
 
-Sho thought about how to answer that. Yes. Twelve years. A university team in Osaka, a knee that gave, and nine years of tape. And no, none. This body had touched a volleyball in PE, badly, and once more just now, with its face.
+Sho thought about how to answer that. Yes. Twelve years. A university team in Osaka, a knee that gave, and eight years of tape. And no, none. This body had touched a volleyball in PE, badly, and once more just now, with its face.
 
 "Some," he said.
 
@@ -60,7 +60,7 @@ Sugawara held out his hand, still smiling, and waited. Sho looked at the ball, a
 
 Home was six minutes. He ran it in four.
 
-His legs wanted to, so he let them, and he went up the hill past the dry cleaner's and the shrine with the one stone fox and the house with the dog that barked at everybody, and he ran past it with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. He noticed that, and kept going.
+His legs wanted to, so he let them, and he went up the hill past the dry cleaner's and the shrine with the one stone fox and the house with the dog that barked at everybody, and he ran past it with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. A year of soccer and a year of swimming laps had left his lungs in better shape than the rest of him, and he noticed that, and kept going.
 
 At the corner by the vending machine the streetlight had just come on. He stopped under it and looked at his hands again. Normal hands. A bit big. No calluses.
 
@@ -100,7 +100,7 @@ His father was at the stove in his work shirt with the sleeves rolled up, stirri
 
 They sat. The table was the same table, with the same burn mark by his place from the hot pot three New Years ago, and the same four chairs, and the TV on low with the news. His mother put the curry down in front of him. The steam came up into his face, sweet and brown, with the carrots cut too big the way his father always cut them.
 
-Satoshi had eaten alone for nine years. Konbini bento at one in the morning in front of a screen, the plastic lid on the desk, the chopsticks still in their paper because he'd forgotten them. Some weeks he hadn't said a word out loud to anybody until Wednesday. He knew how quiet that room had been, because he could hear it now, here, under the news and his mother's chair scraping and Mio humming something from school.
+Satoshi had eaten alone for eight years. Konbini bento at one in the morning in front of a screen, the plastic lid on the desk, the chopsticks still in their paper because he'd forgotten them. Some weeks he hadn't said a word out loud to anybody until Wednesday. He knew how quiet that room had been, because he could hear it now, here, under the news and his mother's chair scraping and Mio humming something from school.
 
 He put his hands together.
 

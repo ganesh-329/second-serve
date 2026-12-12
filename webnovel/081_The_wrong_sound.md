@@ -124,7 +124,7 @@ Lev said, "WHAT? In a ROW?"
 
 Yaku picked up another ball and looked at it, and then at Sho, and nodded once.
 
-"Again tomorrow," said Yaku. "Or it was luck."
+"Again tomorrow," said Yaku. "Or it was luck." He turned the basket toward the far court. "Lev. Your turn. Your record's two." Lev's record was three by breakfast, all three clean, and he told the whole dining hall about it, standing up, with his rice. For once Yaku let him.
 
 ---
 

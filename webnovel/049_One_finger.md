@@ -20,7 +20,7 @@ Satoshi had cut this exact clip a dozen times for V.League coaches, a blocker wh
 
 He knew it, and he'd been sitting on it since before Suga went in.
 
-For nine years that had been the job. See it, write it down, hand it to somebody else in a room with the lights off. Somebody else went on court with it. Somebody else got to find out whether it was true.
+For eight years that had been the job. See it, write it down, hand it to somebody else in a room with the lights off. Somebody else went on court with it. Somebody else got to find out whether it was true.
 
 There were maybe two minutes left in the break.
 
@@ -40,7 +40,7 @@ The pencil stopped. Ukai looked up.
 
 Sho held out the notebook, open, though nobody could read it upside down at that size. "The one at the end of their block, across from Asahi-san and Tanaka-san. He leaves his outside hand open by the antenna, and when the hitter looks at it, he turns it in. Asahi-san looked, and hit into the block." He turned a page back without needing to. "If the hitter doesn't look, the line's there."
 
-Ukai took the notebook out of his hand. He read it, though there was nothing in there that Sho hadn't just said. He looked across at Seijoh's huddle, at Oikawa, who'd taken the towel off his head and was talking with his hands, and then over at Asahi and Tanaka by the water. Sho watched him work it through. He'd seen coaches do it on tape: the half-second where a man decides whether something a 15-year-old said is real. Ukai's jaw moved to the side and back.
+Ukai took the notebook out of his hand. He read it, though there was nothing in there that Sho hadn't just said. He looked across at Seijoh's huddle, at Oikawa, who'd taken the towel off his head and was talking with his hands, and then over at Asahi and Tanaka by the water. Sho watched him work it through. He'd seen coaches do it in meeting rooms for eight years: the half-second where a man decides whether something the video guy said is real. Ukai's jaw moved to the side and back.
 
 "Not now," he said.
 
@@ -154,9 +154,9 @@ Takeda-sensei bent down to him. "Ukai-kun. Was that the signal? The finger?"
 
 "A pitcher who announces his pitches." Takeda-sensei sounded delighted. He wrote it down.
 
-"For a whole set," said Ukai. He tipped his head toward the bench. "And that one brought me something for later."
+"For a whole set," said Ukai. He kept his eyes on the court. "And I've got something for later, too."
 
-Takeda-sensei turned all the way around on the bench and looked at Sho. Sho didn't know what to do with his face, so he kept it where it was.
+Takeda-sensei waited for the rest of it, pen up, and Ukai didn't give it to him. Down the bench, Sho didn't know what to do with his face, so he kept it where it was.
 
 "Now he doesn't know," said Ukai. "So he has to pick. He jumps with Hinata every time, he's in the air too early on the plain one and comes down while Hinata's going up. He waits every time, he can't touch the fast one. He's guessing now."
 

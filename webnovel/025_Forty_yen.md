@@ -178,4 +178,4 @@ Ennoshita had told him on the bus. *When you're nervous about a ball coming to y
 
 At twenty, the left foot had set down soft on the first step, every approach, every morning, for two months. He'd thought nobody could see.
 
-"Old injury," Sho said. "From a past life."
+"It's shy, Coach," Sho said. "It doesn't like first steps."

@@ -54,41 +54,23 @@ Sho met them on the way and went with them as far as the stairs to the third-yea
 
 Hinata thought about that, and seemed to decide it was a reason, and went up. Kageyama went up after him.
 
-Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school, and listened.
+Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school.
 
-The third-year floor was louder than the first. He heard Hinata's "Shitsurei shimasu!" at a classroom door, much too loud. He heard somebody in the room call, "Azumane! Some first years here for you!" He heard Sugawara's voice, surprised and warm, coming over to make introductions.
+The third-year floor was louder than the first. He heard Hinata's "Shitsurei shimasu!" at a classroom door, much too loud, and somebody in the room call, "Azumane! Some first years here for you!" After that their voices went into the room, among thirty third years eating lunch, and he couldn't tell one from another.
 
-Then he heard a voice he didn't know. Low and soft and a little careful, the voice of somebody big who'd spent years trying to take up less room.
-
-He caught pieces.
-
-"...the Little Giant, on TV, at Nationals, and he was small like me, and he..." That was Hinata, much too fast.
-
-Something low from the soft voice, too low to catch.
-
-"...so I want to be the ace! Like him! And everybody says you're the ace, so I wanted to see..."
-
-"Hinata," said Sugawara, somewhere in there, the way you'd put a hand on somebody's arm.
-
-Then a pause, much longer than it needed to be.
-
-Then the soft voice again, and that part Sho heard clearly.
-
-"I'm not the ace."
-
-A chair scraped. Footsteps, going away down the corridor in the other direction, fast for somebody that big.
+Then a chair scraped up there, and heavy footsteps went away down the corridor in the other direction, fast for somebody that big.
 
 Sho finished his meat bun. He folded the paper sleeve in half and in half again and put it in his pocket.
 
 Hinata and Kageyama came back down five minutes later. Hinata's face had gone very still, the way it never was. Kageyama was frowning.
 
-"He said he's not the ace," said Hinata.
+"He said he's not the ace," said Hinata. "I told him about the Little Giant, on TV, at Nationals, and how he was small like me, and how I want to be the ace like him, and everybody says he's the ace, so I wanted to see him. Sugawara-san said my name. And then he just said it. 'I'm not the ace.'"
 
-"I heard."
+"I heard a chair go," said Sho. "From down here."
 
 "He just walked away."
 
-"I heard that too."
+"Somebody went down the corridor fast," said Sho. "I heard that too."
 
 "He had his hands in his pockets," said Kageyama. "The whole time. Even when Hinata bowed." He frowned harder, at the stairs. "Hitters don't do that."
 
@@ -272,7 +254,7 @@ Takeda-sensei looked at him, and then he laughed.
 
 Sho stood on the pavement with his meat bun going cold in his hand.
 
-Satoshi had worked nine years under coaches who knew volleyball. He tried to think of one of them who'd have bowed to a shop counter five times in a week, for a sport that wasn't his.
+Satoshi had worked eight years under coaches who knew volleyball. He tried to think of one of them who'd have bowed to a shop counter five times in a week, for a sport that wasn't his.
 
 "Thank you, sensei," he said.
 

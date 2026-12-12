@@ -16,7 +16,7 @@ On the far side of the net Bokuto had landed and was standing quite still, point
 
 "I saw, Bokuto-san," said Akaashi.
 
-Sho's eyes stung a little, a dull warmth at the back of them. *Stinging,* he thought. *The rule says burning.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.
+Sho's eyes stung a little, a dull warmth at the back of them. *Stinging,* he thought. *The rule says burning. One read. At Seijoh I held it for eleven rallies.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.
 
 The server had the ball in his hands, and Akaashi was looking past him, across the net, at Sho. It was a short, plain look. Then Akaashi turned back to the net and put his hand behind his back for the serve.
 
@@ -34,7 +34,7 @@ He lay there and watched Akaashi walk back to his spot.
 
 Then he got up, and on the next rally he watched the set.
 
-It was a nine-year habit, from the room with the monitors. The setter tells you before the hitter does. And he saw it at once, now that he was looking at the right thing. When Akaashi wanted Bokuto to go cross, the set came a ball's width tighter to the net and a little further inside the antenna, and from there Bokuto's arm went cross by itself, because that was the only big swing the ball left him. When Akaashi wanted line, the set drifted out toward the antenna, and Bokuto's arm went down the line. Bokuto didn't have to know. Akaashi put the ball where he wanted, and Bokuto hit it there, happy, every time.
+It was an eight-year habit, from the room with the monitors. The setter tells you before the hitter does. And he saw it at once, now that he was looking at the right thing. When Akaashi wanted Bokuto to go cross, the set came a ball's width tighter to the net and a little further inside the antenna, and from there Bokuto's arm went cross by itself, because that was the only big swing the ball left him. When Akaashi wanted line, the set drifted out toward the antenna, and Bokuto's arm went down the line. Bokuto didn't have to know. Akaashi put the ball where he wanted, and Bokuto hit it there, happy, every time.
 
 That was how Akaashi did it. Sho still didn't know when Akaashi had decided where he would be.
 
@@ -44,7 +44,7 @@ At 6-11 Ukai called a timeout.
 
 "His wrist turned out. And he had a lot of arm left."
 
-"Hm." Ukai looked at him for one beat longer than he looked at anybody else. "What else."
+"Hm." Ukai wrote something on his clipboard. "What else."
 
 Sho told him in three lines, the way he used to write them for coaches to read before a match. "Akaashi-san sets him tighter when he wants cross. Out to the antenna when he wants line. Watch the set and you'll know before Bokuto-san does."
 
@@ -106,9 +106,9 @@ Ukai let Hinata and Kageyama warm up, and put them in for the last game of the d
 
 Shinzen won 25-23 on everything else.
 
-Nekoma were waiting for the next court, sitting along the wall behind the Karasuno bench. Kenma was at the end of their row with a handheld game console in his lap and his eyes on the court. He watched Hinata, the way everybody did, and then, for a few rallies, he watched Sho on the bench.
+Nekoma were waiting for the next court, sitting along the wall behind the Karasuno bench. Kenma was at the end of their row with a handheld game console in his lap and his eyes on the court. He watched Hinata, the way everybody did.
 
-Sho felt it the way he'd felt Akaashi's look in the second game. He looked up and across, and Kenma's eyes had already gone down, the way they had in May in the handshake line, to Sho's feet, and stayed there a while, and went back to the game.
+Sho looked back at him once. Kenma's eyes went up with every one of Hinata's jumps and came down with him. They didn't come anywhere near the Karasuno bench.
 
 ---
 

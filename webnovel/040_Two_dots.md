@@ -6,7 +6,7 @@ The ball went up and stopped at the top, exactly where Yamaguchi's always stoppe
 
 He took two steps and jumped low. He hit it with a flat, stiff hand, dead in the middle, and stopped his arm where it was.
 
-The ball went over the net low, maybe half a meter above the tape. He could read the logo the whole way. It wobbled once, sideways, and dropped at the Tokonami #6.
+The ball went over the net low, maybe half a meter above the tape. He could read the logo the whole way. It hardly moved in the air. It went flat, where he'd aimed it, and dropped at the Tokonami #6.
 
 The #6 got his arms on it. It came off them flat and fast and went straight back over the net.
 
@@ -24,7 +24,7 @@ Second serve. Same toss, same jump, same freeze. This one went deep, to zone 1, 
 
 Sho went back to the line a third time.
 
-The third serve was the best of the three. Flat, low, a real wobble in it, aimed at the seam between the libero and the #6. The libero slid across and passed it like he'd been waiting for this one all day. Tokonami's setter caught it at the top of his reach and pushed it fast into the middle, and their quick hitter came in and hammered it off Tsukishima's left hand.
+The third serve was the best of the three. Flat, low, aimed right at the seam between the libero and the #6. It didn't move in the air at all. The libero slid across and passed it like he'd been waiting for this one all day. Tokonami's setter caught it at the top of his reach and pushed it fast into the middle, and their quick hitter came in and hammered it off Tsukishima's left hand.
 
 24-14.
 
@@ -32,7 +32,7 @@ The third serve was the best of the three. Flat, low, a real wobble in it, aimed
 
 "We'll get the next one," said Daichi, and smiled at Nishinoya until Nishinoya stopped yelling.
 
-*Three serves. Three in. Two points. One perfect pass and a side-out,* Sho logged. *The third one was the best, and it's the one they killed.*
+*Three serves. Three in. Two points. One perfect pass and a side-out,* Sho logged. *The third one was the best, and it's the one they killed. Yamaguchi's moves all the way over. Mine only goes where I send it.*
 
 At the sideline, Ukai lifted the number paddle. Tanaka was already off the bench, sprinting.
 

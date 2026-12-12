@@ -116,7 +116,7 @@ When she'd gone, he sat at the desk with his hands flat on it and looked at them
 
 They were steady. His eyes felt fine now, just tired. He thought about the gym going quiet, and everything about Hinata reaching him at once, and his own eyes, which he'd asked at match point and which had given him nothing.
 
-His eyes had always been good. Nine years of watching film had made them better, and maybe all that work had changed something behind them. But this was more than work could do. Maybe whatever had brought him back had done something to them too. He couldn't tell which, and there was nobody he could ask.
+His eyes had always been good. Eight years of watching film had made them better, and maybe all that work had changed something behind them. But this was more than work could do. Maybe whatever had brought him back had done something to them too. He couldn't tell which, and there was nobody he could ask.
 
 His heart went fast, once, hard, against his ribs. He let it.
 
@@ -145,7 +145,7 @@ So it came when something outran his head. He couldn't train it directly. Fine. 
 > 1. **It shows the swing. The body has to get there.** Receiving: 300 wall passes a day. Footwork: last 2 steps, 100 reps. Before school and after.
 > 2. **Read without it.** Watch the setter's hands, then the hitters' shoulders and feet. Played the ball I could see at 22-19 and 16-19. Chart 1 hitter every practice.
 > 3. **Make the model faster,** so less outruns it. Old V.League pro matches on the family PC. 10 minutes off every hour, for the eyes.
-> 4. **Recovery is training.** 8 hours of sleep. Eat. 1 rest day a week.
+> 4. **Recovery is training.** 8 hours of sleep. Rice every meal, more than I want. Milk or eggs within an hour of practice. No canned coffee. 1 rest day a week.
 > 5. **Approach.** Wait for the ball to stop. Count 1. 50 swings at the side wall every night.
 
 He stopped at number 4 and looked at it.

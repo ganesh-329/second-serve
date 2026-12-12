@@ -44,7 +44,7 @@ Ukai looked at the two marks on the tape, a hand apart.
 
 Hinata jumped five times. The fifth was about as high as the first. He came down bouncing.
 
-Sho looked at the two marks with his name next to them, one above the other. On Tuesday night, after Seijoh, he'd written *Ask somebody who knows legs* in his notebook, because there hadn't been anybody to ask.
+Sho looked at the two marks with his name next to them, one above the other. On Tuesday night, after Seijoh, he'd written *Somebody has to watch the left knee* in his notebook, because there hadn't been anybody to do it.
 
 He went after Ukai.
 
@@ -67,6 +67,8 @@ Ukai looked at the tape, and then at the clock.
 "Don't thank me. Go drink something."
 
 At the water break, Sho wrote it all under Ennoshita's line: *Coach saw it too. 1st step. Straight. Land on 2.* And under that, the two numbers from the tape, and the gap between them, and *Hill. Slow down. Both feet. Sleep. Wednesday.*
+
+His own list from Tuesday night was a few lines up, four exercises long. Ukai's didn't need a gym at all. He drew a line through his own, lightly, so he could still read it, and left Ukai's under it to follow.
 
 ---
 
@@ -122,7 +124,7 @@ He said it lightly. Ukai nodded, already looking at his phone again, and Sugawar
 
 Kageyama stood where he was. Then he went after him.
 
-Sho was at the cart, sorting balls by how flat they were, close enough to the net post to hear, and he didn't move away. The gym had gone quiet in the way it did before a game, people stretching, nobody talking much.
+Sho was at the cart, sorting balls by how flat they were, a few steps from the net post. He took the handle to push it away down the court and give them the space, and the bad wheel caught and swung the cart back against the post, and by the time he'd got the wheel free they were already talking. The gym had gone quiet in the way it did before a game, people stretching, nobody talking much.
 
 "Is it because of me?" Kageyama said. It came out low and stiff. "That you're going over there."
 
@@ -138,7 +140,7 @@ Kageyama bowed, a short, stiff bow, and walked away from the net post with his f
 
 Sugawara turned around.
 
-Sho was the closest person to him. He had a ball in each hand. He saw Sugawara see him, and see what he'd heard, and then remember the extra sets on Wednesday.
+Sho was the closest person to him. He had a ball in each hand. He saw Sugawara see him there, still beside the post with the cart, and work out what he'd heard, and then remember the extra sets on Wednesday.
 
 "You noticed, didn't you," Sugawara said quietly. "On Wednesday. The third high set I gave you. My hands held on to it."
 

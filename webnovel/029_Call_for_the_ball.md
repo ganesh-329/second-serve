@@ -146,9 +146,13 @@ Kageyama looked down at Hinata.
 
 Hinata sat up slowly, the towel over his nose. He didn't deny it.
 
-Tsukishima, a few meters away, said something dry about how a decoy dreaming of being the ace was very touching. Kageyama ignored him. Sho walked to the other side of the court and picked up a ball that didn't need picking up and held it.
+Tsukishima, a few meters away, said something dry about how a decoy dreaming of being the ace was very touching. Kageyama ignored him. Sho stayed where he'd stepped back to. Half the team was standing around them by then, and this wasn't the kind of thing you walked off from in the middle of a court.
 
-From there he heard pieces of it. He heard Kageyama say Hinata couldn't be the ace. Not yet. He heard Kageyama say that Hinata had never once been blocked on Kageyama's sets. He heard him say: you can be the strongest decoy there is.
+"You can't be the ace," said Kageyama. "Not yet. You can't receive, and the ace has to hit the ball when everything's gone wrong. That isn't you."
+
+Hinata's mouth went flat behind the towel.
+
+"But you've never been blocked," said Kageyama. "Not once. Not on my sets." He frowned, getting the words out one at a time. "Every time you run, they jump with you, and while they're up there with you, somebody else gets a clear swing. Nobody else on this team can make three blockers move. So be the decoy. The strongest decoy there is. That's just as cool as any ace."
 
 Then, louder, turning to the Neighborhood side of the net, so all of them could hear it: "I'm setting him. Next ball. Hinata."
 
@@ -162,7 +166,7 @@ Kageyama's set was waiting for him there.
 
 3-2.
 
-Hinata landed and turned around, his nose still red, and Kageyama said, low, so that Sho had to strain to hear it: "That point counts the same as the ace's."
+Hinata landed and turned around, his nose still red, and Kageyama said it out loud, plainly, so everyone could hear: "That point counts the same as the ace's."
 
 Hinata looked at him. Then he grinned.
 

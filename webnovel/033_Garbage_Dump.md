@@ -40,7 +40,7 @@ Sho wrote the time in the corner of the page.
 
 From the bench, the court was easy.
 
-He'd spent nine years watching volleyball from above, and the bench was the closest thing to the camera booth this life had given him. Twelve players. One ball. Every head, every shoulder, every first step, all in front of him at once.
+He'd spent eight years watching volleyball from above, and the bench was the closest thing to the camera booth this life had given him. Twelve players. One ball. Every head, every shoulder, every first step, all in front of him at once.
 
 Ennoshita sat down beside him with a towel on his knee. He didn't turn his head when he talked.
 
@@ -118,7 +118,7 @@ Across the net, Kuroo was waiting at the antenna with his hands on his hips.
 
 "Eight out of ten," said Sho. "The hair costs you two."
 
-Kuroo laughed once, short. His eyes stayed on Sho the whole time.
+Kuroo laughed once, short, and turned back to his own side.
 
 ---
 
@@ -174,9 +174,9 @@ Sho's head was turning.
 
 Setter. Middle. Kuroo. Yamamoto's run. Inuoka. Yaku. Setter again. Twelve snapshots in about five seconds, every one of them sharp and every one of them saying something.
 
-Then the eye fired.
+Then the gym went quiet, and for one long second Sho saw all of Kenma at once. The ball was coming down out in front of his forehead, where a setter takes a ball he means to push forward, and his face gave away nothing at all.
 
-A blink before it happened, Sho knew Kenma was going to set the ball left, to Yamamoto, who was coming in from behind the line on the left. He was as sure of it as he'd ever been of anything.
+A blink before his hands moved, Sho knew Kenma was going to set the ball left, to Yamamoto, who was coming in from behind the line on the left. He was as sure of it as he'd ever been of anything.
 
 But his last snapshot had Kenma's shoulders square to the net. The snapshot said dump. The eye said left.
 
@@ -204,7 +204,7 @@ Sho sat down on the bench.
 
 He put his hands flat on his knees.
 
-For exactly one breath he didn't do anything at all. The gym was very loud. Somebody in red was yelling "NICE KENMA!" and Kenma was pretending he hadn't heard it.
+For exactly one breath he didn't do anything at all. The gym was very loud. Somebody in red was yelling "NICE KENMA!" and Kenma was pretending he hadn't heard it. Sho's eyes stung at the corners, less than they had in the three on three, and he blinked it away.
 
 Then the breath was over.
 
@@ -270,7 +270,9 @@ Kageyama gave him the next one.
 
 Inuoka was already there. He'd stopped watching anything else since the timeout. He went up with Hinata, matched him, and put both hands over the top of the quick, clean.
 
-The ball came straight down on Karasuno's side.
+The ball came straight down on Karasuno's side, between Hinata's feet.
+
+Hinata landed and stood there looking at it. Across the net, Inuoka was staring at his own hands again, this time as if they'd just done something amazing. Behind him, Kenma was already walking to the bench.
 
 22 to 25.
 

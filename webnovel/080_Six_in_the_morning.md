@@ -168,6 +168,6 @@ He wrote, on the bench, in pencil: *U #9. Sound wrong. 1 in 3.*
 
 Ukai sent him in at 14-17, for Tanaka, who'd come back from the morning's hill with his legs shaking. The rotation had just brought Tanaka's spot around to serve.
 
-Sho walked to the end line with the ball in his hands. His own float serve was flat and a little slow, with no spin, nothing like Yamaguchi's, which wobbled in the air and was getting better every week. Sho's went where he pointed it about half the time. The other half it went into the net or a meter long.
+Sho walked to the end line with the ball in his hands. His own float serve was flat and a little slow, with no spin, nothing like Yamaguchi's, which wobbled in the air and was getting better every week. Sho's went where he pointed it when it went in, and too often it went into the net or a meter long.
 
 He bounced the ball twice and looked at #9, standing easy in the middle of Ubugawa's back row.

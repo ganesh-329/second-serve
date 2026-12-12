@@ -186,6 +186,8 @@ They stayed planted while Kageyama's hands came up under the ball. The ball left
 
 "...He waited," said Sho.
 
+*On tape, Satoshi always started with the feet,* he thought. *On TV last month, I started with the hands.*
+
 "Yeah." Ukai unfolded one arm and pointed two fingers at the net. "That's read blocking. Watch the setter, see where the set goes, then move. All three of them do it, every ball. That's the Date Tech wall."
 
 Takeda-sensei leaned in from Ukai's other side with his notebook open. "Excuse me, Ukai-kun. I'm sorry, I'd like to get this right. Kiyose-kun said committing and you said reading. What's the difference?"
@@ -214,7 +216,7 @@ Tsukishima swung into him. The ball came down beside Daichi's shoe.
 
 The noise came back. Sho opened his right hand. His thumbnail had left a white crescent in the palm.
 
-*Observation Haki works fine,* he thought. *It shows me his next move, and he's already making it.*
+*The eye works fine,* he thought. *It shows me his next move, and he's already making it.*
 
 Two rallies later Kageyama set Asahi high on the left, the ball Asahi liked. Asahi's arm came all the way through. The two outside blockers closed on him, the big one came across a beat late and still got a hand on top, and the ball came down on Asahi's own three-meter line. Nishinoya dove under it. Tanaka sent it back as a free ball, and Date Tech put it away.
 

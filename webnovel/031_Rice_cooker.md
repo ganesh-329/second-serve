@@ -64,7 +64,7 @@ Hinata stayed on the court the longest.
 
 Sho stayed on almost as long, because he'd given himself a new problem on purpose.
 
-Neck checks. Satoshi had watched the great passers do it: a glance before the ball came, to see the setter, the blockers, the gaps. A snapshot of the whole court, so that when the ball arrived you already knew where everything was. Satoshi had always been able to see it on a screen, from above. Sho wanted it in his own head, on the floor.
+Neck checks. Satoshi had watched the great passing outside hitters do it, the ones who took the serve and then went and hit off their own pass: a glance before the ball came, to see the setter, the blockers, the gaps. A snapshot of the whole court, so that when the ball arrived you already knew where everything was. Satoshi had always been able to see it on a screen, from above. Sho wanted it in his own head, on the floor.
 
 So he tried it.
 

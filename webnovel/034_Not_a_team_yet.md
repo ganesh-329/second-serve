@@ -100,7 +100,7 @@ Kuroo looked at his hand. Then he looked at Sho over the tape.
 
 "You stopped looking around," he said.
 
-"Budget cuts, senpai."
+"My neck hurts, senpai."
 
 Kuroo laughed, once, real. "Nice swing. Do it again so I can steal it."
 
@@ -124,13 +124,13 @@ He asked.
 
 Come on. Fire. Show me.
 
-He waited for the eye. For the gym to go quiet and tell him where the ball was going before it got there.
+He waited for the eye. For the gym to go quiet and show him the server's arm before the ball left it.
 
 Nothing came. The gym stayed loud. The ball came at its normal speed, the way balls did for everyone else, and he passed it with his own two arms, a little high, and Kageyama had to chase it. Nekoma finished the rally. 19 to 21.
 
 So the eye didn't take requests.
 
-The next rally, with the ball in the air on Nekoma's side and his head nowhere near ready, it fired on its own. A blink early, Sho knew Yamamoto was going to hit it at an angle across the court. Sho was already moving. His feet had been ready for both.
+The next rally, with the ball in the air on Nekoma's side and his head nowhere near ready, it fired on its own. The noise dropped away. Yamamoto's hitting shoulder was pulled back and open toward the middle, and his eyes were on the far corner. A blink early, Sho knew Yamamoto was going to hit it at an angle across the court. Sho was already moving. His feet had been ready for both.
 
 He dug it. It went up, ugly, and Daichi saved it, and Hinata put it away.
 
@@ -302,7 +302,7 @@ Later, in his room, with the desk lamp on and the house quiet, Sho opened the no
 
 He wrote it all down, the way he'd write up a match. Every rally he'd played, every touch, Kuroo's hands, Kenma's look. Then, at the bottom of the page, the part that mattered.
 
-> Observation Haki. Fired once in set 2, uninvited. Showed me a cross that was right.
+> It fired once in set 2, uninvited. Showed me a cross that was right.
 >
 > Asked for it at 19-20. Nothing.
 >

@@ -8,7 +8,17 @@ Nobody knew where he'd been on Tuesday evening. He'd left practice early with Co
 
 "What's tempo?" said Noya.
 
-"I don't know yet," said Hinata, and went in.
+Hinata held out both hands as if there were a ball between them, and then took one hand away and looked at the space where it had been.
+
+"It's when you're going up," he said, "and the ball's coming, and there's this... bit. Before it gets to you, or after you're up there. And it's *yours*." He jumped, right there in the doorway in his school shoes, and came down. "The old man said it. He said it better."
+
+"What old man?" said Tanaka.
+
+"A really old one," said Hinata, as if that settled it.
+
+Noya gave this serious thought. "So tempo's a bit."
+
+"No! Yes. It's..." Hinata pressed both fists against his forehead. "I don't know yet," he said, and went in.
 
 He didn't tell anybody else. He said the word all through Wednesday, to the ball, to the wall, to his own hands in the receive line. He jumped differently, too, in the spike drills, a little later than before, as if he was listening for something before he went. Sometimes it worked and mostly it didn't, and every time it didn't he went straight back to the end of the line without a word to anybody.
 
@@ -32,7 +42,7 @@ Sho waited. Kageyama was one of those people you had to wait for.
 
 Tuesday, the evening Hinata had gone off in the van. Sho kept his face straight. He could tell there was more to it from how stiffly Kageyama was holding the bottle.
 
-"He asked about you," said Kageyama.
+"He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.' Then he asked about you."
 
 "About me?"
 
@@ -134,7 +144,7 @@ They sat on the low bench by the wall, Sho with his knees almost up to his chin.
 
 He'd watched a hundred coaches in the other life. He'd never watched one teach eight-year-olds. Under the shouting, the old man was the real thing. He saw everything those children did. He saw the girl in the yellow shirt who flinched every time the ball came near her face, and put her at the back, in the corner, where it would only come at her arms. He saw the boy called Kota, who was fast and wild and wanted every ball, and gave him every ball, until Kota's arms were red and he was laughing and didn't care. Now and then he coughed, a dry cough into the towel around his neck.
 
-Satoshi had been twenty, with a ruined knee and everything else still working, and he'd gone and found a room with no windows and stayed in it for nine years.
+Satoshi had been twenty, with a ruined knee and everything else still working, and he'd gone and found a room with the blinds shut and stayed in it for eight years.
 
 Sho's hands were folded on the notebook. He looked up from them at the old man, who was shouting at a seven-year-old about her feet.
 

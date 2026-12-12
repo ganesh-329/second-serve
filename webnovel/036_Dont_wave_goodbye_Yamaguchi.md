@@ -30,7 +30,7 @@ Kiyose was waiting at the bus stop on the main road, under an umbrella so big it
 
 "I said I would," said Kiyose, as if that settled it, and turned toward the shopping street.
 
-He'd said it at the end of the Neighborhood Association match, the week before Golden Week. *Sundays. Behind Shimada Mart. I'll come get you.* Yamaguchi had been sure he'd forget. Kiyose had been at the bus stop at nine every Sunday since, except the one that fell during the training camp.
+He'd said it at the end of the Neighborhood Association match, the week before Golden Week. *Sundays. Behind Shimada Mart. I'll come get you.* Yamaguchi had been sure he'd forget. Kiyose had been at the bus stop at nine every Sunday since, except the one that fell during the training camp. They never stayed past eleven. Sunday was his rest day, Kiyose said, and two hours behind a shop was as much of it as he'd give away.
 
 They walked. The rain made a soft noise on Kiyose's umbrella and a louder one on Yamaguchi's, which was a cheap clear one from the konbini with a bent rib.
 
@@ -218,7 +218,7 @@ Yamaguchi held the ball.
 
 Takinoue had stopped drinking his coffee. Kiyose was at the side, under his umbrella, very still.
 
-"Everybody's good at something," Yamaguchi said. "Tsukki's good at blocking. Hinata's fast. Kageyama's... Kageyama. Kiyose can..." He stopped. He didn't know the word for what Kiyose could do. "Kiyose sees things."
+"Everybody's good at something," Yamaguchi said. "Tsukki's good at blocking. Hinata's fast. Kageyama's... Kageyama. Kiyose can..." He stopped. Kiyose was okay at a lot of things, as far as Yamaguchi could see, and that morning he'd served one into somebody's garden. "Kiyose writes everything down."
 
 "I'm good at asking," said Kiyose.
 

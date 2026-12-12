@@ -60,7 +60,7 @@ He got down off the bench.
 
 "What?" he said, to Narita, who was looking at him.
 
-Sho's legs were shaking. Satoshi's half of his head was already making the list: no base under any of it, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Lungs. Landing. It was a long list. He'd seen worse lists turn into players. It had taken them a year.
+Sho's legs were shaking. Satoshi's half of his head was already making the list: no volleyball, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Landing. It was a long list. He'd seen worse lists turn into players. It had taken them a year.
 
 Sugawara came over, still breathing hard, and handed him a bottle of water from the crate.
 

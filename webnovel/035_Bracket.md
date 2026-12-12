@@ -8,7 +8,7 @@ Ukai came into the gym on the Monday after Nekoma in sandals, with a cigarette h
 
 Tanaka screamed. Nishinoya screamed on top of Tanaka. Takeda-sensei clasped his hands together, said "Ukai-kun..." and had to take his glasses off.
 
-*Satoshi had watched forty-something head coaches sign contracts,* Sho thought. *Press conferences. Club scarves. Flash photography. Not one of them did it in sandals.*
+*Satoshi had sat through four new head coaches in eight years,* Sho thought. *Press conferences. New club jackets. Flash photography. Not one of them did it in sandals.*
 
 He raised his hand.
 
@@ -54,13 +54,11 @@ It was the Inter-High bracket. The Inter-High was the big summer tournament for 
 
 *That was not the voice of a man about to smash anything,* Sho noted.
 
-Ukai pointed the marker at the Date Tech box. "Their middle's huge. 190-something. Blocks like..."
+Ukai pointed the marker at the Date Tech box. "Their middle's huge. 190-something. Blocks like a wall, and the whole front row moves with him."
 
-"Read and commit, Coach," said Sho. "He watches the setter's hands, picks a hitter early and goes all in. The outside blockers close to him like a door. If you get them to commit to the wrong man, the seam opens. Once a set, maybe twice."
+"I think he guesses early, Coach," said Sho. "He watches the setter's hands, picks one hitter before the set and jumps with him no matter what. The other two close in beside him like a door. If he picks the wrong man, there's a gap next to him. Once a set, maybe twice."
 
-The gym went quiet.
-
-Ukai lowered the marker. "Who told you that?"
+Ukai's marker stopped on the whiteboard, and he lowered it. "Who told you that?"
 
 "Television."
 
@@ -149,6 +147,8 @@ Ennoshita put the last ball in the basket. "I had a lot of time on the bench," h
 "You sound like my mom," said Narita.
 
 "Your mom's right too," said Ennoshita, and went to get his bag.
+
+Sho already knew. His belt had gone in a notch since April. He'd started taking a second onigiri to morning practice, and it wasn't enough.
 
 ---
 
@@ -272,7 +272,7 @@ Sho turned around. "You're counting too?"
 
 Yamaguchi had been doing a thing all week where he left with his bag like everyone else, said goodbye to Tsukishima at the gate, and then came back ten minutes later when the gym was empty.
 
-Sho, coming back from the vending machine with a melon soda, caught him at it on Thursday.
+Sho, coming back from the vending machine with his one melon soda of the week, caught him at it on Thursday.
 
 Yamaguchi was at the far end line, alone, serving floats into the empty court. Toss. Pause. Hit. The ball wobbled over the net like it was drunk and dropped on the end line.
 

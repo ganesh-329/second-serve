@@ -36,7 +36,7 @@ On the third, he crossed out the line, and Bokuto turned in the air, the way he 
 
 "I'm counting the GOOD thing!"
 
-By the twentieth ball Sho had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's at Seijoh, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it.
+By the twentieth ball Sho had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's at Seijoh, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it. He wanted to hit a ball like that one day, with his own arms.
 
 He tried Ikkei's way, crossing out, and it was too slow. He tried Yaku's way, feet first, and it was better, and still too slow. Bokuto decided in the air. That was the trouble with him. A spiker who decides in the air gives you nothing to cross out until he's chosen, and by then the ball is on the floor.
 
@@ -50,7 +50,7 @@ Sho was flat on his back on the gray-gold floor with his arms out, looking up at
 
 "Why is he laughing?" said Lev.
 
-"He's from Karasuno," said Kuroo. He rolled the ball under the net to Akaashi, watching Sho with his head on one side, the way he'd watched him at the gate.
+"He's from Karasuno," said Kuroo. He rolled the ball under the net to Akaashi.
 
 At 9:20, after the fiftieth ball, Sho got up and bowed to all of them and said thank you, and that he had to go.
 

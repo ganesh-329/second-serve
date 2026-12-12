@@ -92,7 +92,7 @@ Sho started on the bench, with the spare towels folded on his knees.
 
 Suga set. Narita took Hinata's place in the middle. Tsukishima was the other middle. Daichi, Asahi, Tanaka on the wings, Noya behind them. It was a normal lineup with a normal setter and no quick, and it played like one: solid, careful, a little slow. Suga's sets went high and outside and gave the hitters time, and Shinzen's blockers had time too, all the time they needed, because there was no little orange-haired boy running at them from the middle and pulling two of them across the net every time. They lined up in front of Asahi and Tanaka and waited.
 
-Sho watched it from the bench, the way he'd watched for nine years, seeing everything and touching none of it. By 12-17 he'd folded the top towel into a square the size of his palm.
+Sho watched it from the bench, the way he'd watched for eight years, seeing everything and touching none of it. By 12-17 he'd folded the top towel into a square the size of his palm.
 
 Sho went in at 14-18 for Asahi, in the back row.
 
@@ -118,7 +118,7 @@ Then Sho went. He ran three steps and threw himself forward, and the floor came 
 
 On the third one, halfway down the court, flat on his chest, he started laughing.
 
-It came up out of him on its own. He was fifteen, and he was lying on his face on the floor of somebody else's gym, in Tokyo, in a team shirt, because he'd lost a game of volleyball that he'd played in. Satoshi had sat in a room with the lights off for nine years and watched other people lose, and never once got to lie on the floor afterward with his face against the boards because he'd been out there.
+It came up out of him on its own. He was fifteen, and he was lying on his face on the floor of somebody else's gym, in Tokyo, in a team shirt, because he'd lost a game of volleyball that he'd played in. Satoshi had sat in a room with the lights off for eight years and watched other people lose, and never once got to lie on the floor afterward with his face against the boards because he'd been out there.
 
 He got up, still laughing, and threw himself forward again.
 

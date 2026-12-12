@@ -138,7 +138,7 @@ Kageyama looked at the vending machine. "It hit your face."
 
 "I know that," said Kageyama. Then he looked at Sho properly, for the first time.
 
-Sho bought a bottle of water. When he turned around Kageyama had gone, and the stairs were empty, and somewhere above him on the second floor he could hear Hinata shouting "KAGEYAMA! WAIT!" and feet running.
+Sho bought a bottle of water, and after a look at the row of sweet canned coffee he'd lived on for eight years, a carton of milk as well. When he turned around Kageyama had gone, and the stairs were empty, and somewhere above him on the second floor he could hear Hinata shouting "KAGEYAMA! WAIT!" and feet running.
 
 ---
 

@@ -266,13 +266,13 @@ Upstairs, after the bath, he sat on the floor with his back against the bed, bec
 >
 > Smiled at the quick. Shut down for half a beat when I asked to learn his serve. **He hates being asked.** Kageyama went stiff when I asked. Number 4 looked at Kageyama 1st.
 >
-> Daichi saw the formation fix 2 seconds before I could say it. No tape. Remember that.
+> Daichi found the formation fix while I was still on the 1st half of it. No tape. Remember that.
 >
 > I start my approach with my left foot turned out when I'm nervous (Ennoshita). Fix.
 >
-> Legs: about 1 and a half sets, then they're gone. Last jump of a long rally a hand lower than the 1st. Can't hit over a tall block when they're gone. Tooled 3. Fix. Ask somebody who knows legs.
+> Legs: about 1 and a half sets, then they're gone. Last jump of a long rally a hand lower than the 1st. Can't hit over a tall block when they're gone. Tooled 3. Fix: split squats, step-downs, calf raises, landings held on 2 feet. I know the list. Somebody has to watch the left knee while I do it.
 
-He looked at the last line. *Ask somebody.* There wasn't anybody to ask yet. The club had a teacher who'd just learned the word *block-out*, and a captain, and no coach.
+He looked at the last line. *Somebody has to watch.* There wasn't anybody to do it yet. The club had a teacher who'd just learned the word *block-out*, and a captain, and no coach.
 
 He turned to a new page.
 

@@ -40,9 +40,9 @@ Sho got down off the stage and walked onto the court and stood at the net in Tsu
 
 Three against three. He looked across the net at them once, before the first serve, and found that once was enough.
 
-He'd dug Bokuto for five nights. He'd watched Akaashi set all week and paid him in Bokuto that evening. He'd known Hinata since the first week of school. Three people. He could hold three.
+He'd dug Bokuto for five nights. He'd watched Akaashi set all week and paid him in Bokuto that evening. He'd known Hinata since the first week of school. Three people, and he knew all three by heart.
 
-At Seijoh, in June, he'd tried to hold all twelve, both sides, every hand, every foot, and his eyes had stopped working together. In Tokyo he'd held six in one look, only just. Here, there were three, and he knew all three, and the whole of the far court sat in his head without his reaching for it, the way your own room sits in your head in the dark.
+At Seijoh, in June, he'd tried to hold all twelve, both sides, every hand, every foot, and his eyes had stopped working together. In Tokyo he'd held six in one look, only just. Here, there were only three, and the whole of the far court sat in his head without his reaching for it, the way your own room sits in your head in the dark.
 
 He left the eye alone.
 

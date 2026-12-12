@@ -22,7 +22,7 @@ The gym went silent.
 
 Sho knew the silence. It had come in the three on three on Hinata's first freak quick, and at Golden Week, and once more against Date Tech, always on its own, never when he asked. The crowd and the drums and the squeak of shoes all went somewhere far off, as if somebody had shut a door. And everything about Oikawa came at him at once. Shoulder, elbow, wrist, hips, knees, the ball hanging in the air over the end line, the right hand coming back, and where he was looking.
 
-His gut added it up before the hand reached the ball. Time seemed to slow, and Sho knew where the serve was going. Oikawa would hit the top of the ball so it dove late, and it would come down deep, at Sho's own right hip, half a step from the seam between him and Daichi.
+His gut added it up before the hand reached the ball, and laid it over the page he'd written at the rail. Time seemed to slow, and Sho knew what the serve would do. Oikawa would hit the top of the ball so it dove late, and it would come down deep, at Sho's own right hip, half a step from the seam between him and Daichi.
 
 He moved before Oikawa hit it.
 
@@ -60,7 +60,7 @@ Ukai was looking at Sho, with his arms folded.
 
 "Not yet," Ukai said. "Iwaizumi's on his side now. I want to see one more."
 
-Asahi sat back down. He had his towel in both hands and was twisting it, and his eyes stayed on the rotation. Suga said something to him, and he nodded.
+Asahi sat back down on the front edge of the bench, with his towel over one knee, ready to stand up again. Suga said something to him, and he nodded.
 
 Across the net Iwaizumi was on the right side of Seijoh's front row, straight across from Sho. In this rotation he was the one who'd block Sho, and the one who'd hit at him.
 
@@ -118,11 +118,11 @@ Noya came up off the floor shouting. "How'd you know?! Kiyose! How'd you *know* 
 
 "Okay."
 
-Kageyama served. Seijoh passed. This time Oikawa set the right, to Iwaizumi again, and Sho knew, a blink before Iwaizumi went up, that he would hit it straight, along Karasuno's left sideline, right where Sho was standing at the net.
+Kageyama served. Seijoh passed. This time Oikawa set the right, to Iwaizumi again, and the eye took in Iwaizumi on his last step, his shoulders already square to the line, and Sho knew, a blink before Iwaizumi went up, that he would hit it straight, along Karasuno's left sideline, right where Sho was standing at the net.
 
 "The 4! Line!"
 
-Hinata came across from the middle at a sprint, and they went up together on the line side. Sho knew where the ball was going and when, and he put his hands there and held them still, and the ball hit them and came straight down on Seijoh's side, between Iwaizumi's feet.
+Hinata came across from the middle at a sprint, and they went up together on the line side. Sho put his hands over the line early and held them still, and the ball hit them and came straight down on Seijoh's side, between Iwaizumi's feet.
 
 21-20.
 
@@ -133,6 +133,14 @@ Hinata landed and screamed, a noise with no word in it, and grabbed Sho's arm wi
 He couldn't quite see Hinata's face. It was there, bright and close, but it was flat, like a photo of a face held up in front of him. The lines on the floor had doubled at the edges. When he looked at the net, the white tape had a second, fainter tape beside it.
 
 He thought of Kakashi, the ninja in Naruto with the special eye. *Kakashi always fell over afterwards. Every single time. I used to think that was the writers being lazy.*
+
+At the sideline Asahi was on his feet again at the end of the bench, with his eyes on Ukai.
+
+"Coach," said Takeda-sensei. "Kiyose-kun's in the front row now. Isn't Azumane-kun going back on?"
+
+"If he goes on now, he goes on for Kiyose, and Kiyose's done for the set. That's the rule." Ukai kept his eyes on the court. Sho was at the left end of the net, close enough to the bench to hear it. "I told Asahi front rotation, and I meant it when I said it. But we've just taken three in a row off them, Sensei, and if I change one thing, I'm scared the whole run goes with it." He let out a breath. "Asahi starts the next set."
+
+Asahi had heard it too. "Then win it, Coach," he said, and sat back down with his towel across his knees, and watched Iwaizumi, the man he'd have to hit past in set 3.
 
 Kageyama served. It came back. Seijoh got a big dig on Tanaka's spike, and the ball came over high and easy, a free ball, floating down short toward the three-meter line right in front of Sho.
 

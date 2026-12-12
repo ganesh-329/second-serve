@@ -62,7 +62,7 @@ Sho watched. Oikawa set the left side, then the number 3 again, then faked to Ki
 
 Ukai looked at him sideways. "At the hitters. When all of them look good, that's him."
 
-*So you watch the five guys who aren't him,* thought Sho.
+*So you watch the five guys who aren't him,* thought Sho. Satoshi had known that on film, with a rally he could run back ten times. From a rail, with one look at each ball, he'd been watching Oikawa like everybody else.
 
 Hinata had turned around. "Kageyama. You were on his team, right? In middle school?"
 
