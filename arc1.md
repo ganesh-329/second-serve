@@ -5703,7 +5703,7 @@ The gym kept going around them. Hinata was still talking. Somebody's shoe squeak
 
 Ennoshita had told him on the bus. *When you're nervous about a ball coming to you, your left foot turns out.* Sho had written it down as nerves.
 
-At twenty, in Osaka, the left foot had set down soft on the first step, every approach, every morning, for two months. He'd thought nobody could see.
+At twenty, the left foot had set down soft on the first step, every approach, every morning, for two months. He'd thought nobody could see.
 
 "Old injury," Sho said. "From a past life."
 
