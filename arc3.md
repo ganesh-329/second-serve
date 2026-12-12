@@ -4254,7 +4254,7 @@ Nobody on the court moved.
 
 Then Hinata screamed, high and enormous, with no words in it, and it went up into the roof, and then Hinata was running, and Noya was running, and everyone on the bench was off it, Yamaguchi and Ennoshita and Narita and Kinoshita and Asahi with his stiff back, all of them, and Suga, and Takeda-sensei was standing up in front of the bench with his hands over his face.
 
-Tanaka had landed on the other side of the three-meter line and was standing with his arms straight out, both fists clenched, his head back, his mouth open. No sound was coming out of it. Then a sound came out of it, and it was the loudest sound Sho had ever heard a human being make.
+Tanaka had landed on the other side of the three-meter line and was standing with his arms straight out, both fists clenched, his head back, his mouth open. No sound was coming out of it. Then a sound came out of it, a roar so loud that players on the next court turned around.
 
 Sho got up off his knee in the middle of the back row and let his arms come down.
 
@@ -4266,7 +4266,7 @@ It was a hug, technically. It came in at full speed from the side and lifted Sho
 
 ---
 
-On the bench Ukai was sitting very still with the cigarette behind his ear. Sho saw him over Tanaka's shoulder, upside down, from the floor. Ukai's face wasn't doing anything at all. Then it did something, at the very corner of his mouth, and he looked down at his knees and stayed like that.
+On the bench Ukai was sitting very still with the cigarette behind his ear. Sho saw him over Tanaka's shoulder, from the floor. Ukai's face wasn't doing anything at all. Then it did something, at the very corner of his mouth, and he looked down at his knees and stayed like that.
 
 Across the court, Shinzen's players were lining up at the end line.
 
