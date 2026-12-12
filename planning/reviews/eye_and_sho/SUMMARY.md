@@ -7,9 +7,9 @@
 3. Ganesh's rule (Dec 12): the eye is a partial awakening, an edge and never a burden. The price is stamina. It is high in Arcs 1 and 2 (the ch 29 nosebleed is the top), falls through Arc 3 because training earns it (the ch 43 doctor), and late in a long day it comes slower and tires his eyes.
 4. When he asks, it comes (from Arc 3; in Arc 1 it isn't his yet). The drama is when he spends it. It comes more often in the qualifiers and fully awakens at nationals, under his control, still limited by stamina.
 5. Its limits are real: one body, a blink early, fooled by a real decoy (ch 49), blind to blockers, gone when he is run down (ch 29 at 22-21). He still has his other tools, and the arms, the map or a teammate finish the big points.
-6. It grows through drills, film and losses, with no counts, levels or names on the page. "Observation Haki" appears only in ch 5 and in Mio's mouth in ch 52.
-7. Satoshi gets one fact sheet, and his analyst years show up as small habits in Sho's head, never as a lecture. In ch 31 he is the man in the booth for once on the bench.
-8. The spotlight goes back to the cast: one special read of Sho per person per arc, overheard talks put on the page in their owners' voices, and every benching given the sitter's own reason.
+6. It grows through drills, film and losses, with no counts, levels or names on the page. "Observation Haki" is a kid's reference from One Piece, only in ch 5 and in Mio's mouth in ch 52, and Sho says it isn't really that.
+7. Satoshi gets one fact sheet (198 cm; the knee two months after Sendai; never played again; nine years as a V.League analyst), and his analyst years show up as small habits in Sho's head, never as a lecture. In ch 31 he is the man in the booth for once on the bench.
+8. The spotlight goes back to the cast: one special read of Sho per person per arc, overheard talks put on the page in their owners' voices, every benching given the sitter's own reason, and no near-truths: nobody ever suspects the other life.
 9. Canon moments stay with their owners, and Sho's part is what he is good at.
 10. Sho's depth comes from one-line moments: he chooses his food, knows the knee list and won't do it alone, drills his arm in the yard, keeps wanting to be the ace, and admits the bench bothers him too.
 
@@ -21,42 +21,41 @@
 4. **Overheard talks go on the page** (D012-01, D012-02, D013-03, D013-04, D015-01 to D015-03). Three canon scenes reach the reader through Sho's ears; now they belong to Hinata, Kageyama, Suga and Asahi.
 5. **The ch 31 booth** (D031-01, with D024-01, D025-02, D026-01). The job that arrived from nowhere becomes the one he did for nine years, and the scene turns on it.
 
-## Questions for Ganesh (21)
+## Ganesh's answers, Dec 12
 
-Each is answered with a recommendation in design.md, Part 4.
+He answered Questions 3 to 20. Each answer is under its question in design.md, Part 4, and the points and findings follow it.
+
+- **3, the name:** a kid's reference only, in ch 5 and ch 52; the characters say it isn't really that. Ch 19, 24 and 35 change, and ch 52 gets "It's not really that" (E052-05).
+- **4, the nosebleed:** once, in ch 29; afterward Sho is careful and builds his stamina.
+- **5, landing spots:** the eye reads the body; tape and the map give the place; his analyst years put them together.
+- **6, the starting body:** decent, from soccer, swimming and kendo; ch 2 softens to match (D002-02).
+- **7, weekends:** Sunday is rest, Shimada's Sundays are short (D021-02), Saturday is solo practice.
+- **8 to 11, Satoshi:** the knee in an unnamed gym; 198 cm with a reach of about 330 (D004-03); the booth, never TV; never played again, scouted as an analyst.
+- **12, near-truths:** none, ever. Two lines of narration get softer (D035-02, D046-02).
+- **13, 14, 15:** approved and drafted for his review: Tsukishima's night in ch 44 with the new title "Kuroo's hands" (D044-05), Hinata's "tempo" at the gym door (D042-05), and Tanaka hitting at the ch 51 match point (D051-03).
+- **16:** ch 50's set 2 stays.
+- **17, ch 29:** Sho stays on. Ukai's reason, the substitution rule and Asahi's answer go on the page at 21-20 (D029-07, D029-08, drafted). Ch 28 and 29 break no substitution rule.
+- **18, the float:** the order stays; Sho's float goes where he sends it and hardly moves, Yamaguchi's moves and is his weapon (D023-02 to D023-04).
+- **19 and 20, ch 45:** Tanaka wants the spot back, one step at a time; Asahi is the ace this year; about a third of Ukai's chapter goes to the team and to his own dilemmas (D045-03, drafted).
+
+Drafts for his review: `drafts/ch44_tsukishima.md` (about 640 words), `drafts/ch45_second_thread.md` (about 1,050 words), and the full text in D029-08, D042-05 and D051-03.
+
+## Still open (3)
 
 1. Arc 4: let the eye come in most matches and win small things, and change the plan's "about one eye moment per match" and "loses every match"?
 2. Control at the first-year Spring High (Inarizaki), as the plan says, with "3 clean reads per set" kept off the page?
-3. The name: ch 5 and ch 52 only, change the protected ch 19 notebook line, and let Sho's "It doesn't need a name" win in Arc 4?
-4. The nosebleed: keep once in ch 29?
-5. Landing spots: the eye reads the body; the place comes from tape and the map?
-6. Sho's starting body: untrained, or decent from clubs?
-7. Weekends: which day is his alone day, and what happens to Shimada's Sundays?
-8. Where the knee snapped: another gym, never named?
-9. Satoshi's height: give him one, or cut the 340 cm reach?
-10. TV commentary or the camera booth in ch 31?
-11. How Satoshi got from the knee to the analyst's room?
-12. Should one near-truth (Suga, Ukai, Akaashi) come back in Arc 4?
-13. Tsukishima's Moonrise: a new short scene in ch 44, and a new title for ch 44?
-14. Hinata's Ikkei Tuesday: one short on-page moment?
-15. Ch 51 match point: set Tanaka instead of Sho?
-16. Ch 50: keep the set taken off Fukurodani?
-17. Ch 29: put Asahi back on at the front rotation?
-18. Ch 23: keep Sho's float before Yamaguchi's?
-19. Tanaka wanting the ace spot back: Arc 3 or Arc 4?
-20. Ch 45 Ukai POV: add a second thread that isn't Sho?
-21. First-year nationals: Asahi keeps the ace title and Sho is an ace in how he plays, or is Sho the first option by then?
+21. First-year nationals: his answer to 19 settles that Asahi is the ace in the first year. Open: how big Sho's role is at those nationals.
 
 ## Totals
 
-122 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04).
+137 open findings. The four readers raised 138; 13 were merged where two readers flagged the same line, 1 was kept only as a note, and 2 were added from the readers' notes (126 on Dec 12 morning). The Dec 12 revision withdrew 6 eye findings that fought Ganesh's eye rule (E029-02, E029-05, E043-05, E044-02, E049-03, E052-04; they stay in `by_chapter/` marked withdrawn so the IDs don't move) and added 2 for Sho's player identity (D014-03, D044-04). Ganesh's answers on Dec 12 added 15 more: D002-02, D004-03, D021-02, D023-02, D023-03, D023-04, D029-07, D029-08, D035-02, D042-05, D044-05, D045-03, D046-02, D051-03 and E052-05.
 
 | | High | Medium | Low | All |
 |---|---|---|---|---|
-| Eye | 0 | 13 | 10 | 23 |
-| Depth | 0 | 41 | 58 | 99 |
-| All | 0 | 54 | 68 | 122 |
+| Eye | 0 | 13 | 11 | 24 |
+| Depth | 0 | 47 | 66 | 113 |
+| All | 0 | 60 | 77 | 137 |
 
 Chapters with no open findings: 7, 8, 9, 33, 38, 40.
 
-Design changes to past plan decisions: 27 (design.md, Part 3). After Ganesh's Dec 12 rule, items 1 to 4 and 8 now say keep, and 9 keeps the event and timing.
+Design changes to past plan decisions: 27 (design.md, Part 3). After Ganesh's Dec 12 rule, items 1 to 4 and 8 now say keep, and 9 keeps the event and timing. His answers decided items 6, 12 to 16, 18, 19 and 24.
