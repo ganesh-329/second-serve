@@ -188,7 +188,7 @@ They stayed planted while Kageyama's hands came up under the ball. The ball left
 
 *On tape, Satoshi always started with the feet,* he thought. *On TV last month, I started with the hands.*
 
-"Yeah." Ukai unfolded one arm and pointed two fingers at the net. "That's read blocking. Watch the setter, see where the set goes, then move. All three of them do it, every ball. That's the Date Tech wall."
+"Yeah." Ukai unfolded one arm and pointed two fingers at the net. "That's read blocking. Watch the setter, see where the set goes, then move. All three of them do it, every ball. That's the Date Tech wall. Number 7 in the middle, Aone. He's the one you watch."
 
 Takeda-sensei leaned in from Ukai's other side with his notebook open. "Excuse me, Ukai-kun. I'm sorry, I'd like to get this right. Kiyose-kun said committing and you said reading. What's the difference?"
 

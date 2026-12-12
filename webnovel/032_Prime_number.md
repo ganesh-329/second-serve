@@ -140,7 +140,7 @@ He stood with the jersey in his hands and kept looking down at it, and Sho, stan
 
 Ukai, at the door, cleared his throat.
 
-"The Little Giant's team was the strongest Karasuno's ever had," he said. "They went to Nationals." A pause. "They never beat Nekoma. Not once."
+"The Little Giant's team was the strongest Karasuno's ever had," he said. "They went to Nationals." A pause. "Karasuno hasn't beaten Nekoma in years."
 
 He looked at all of them.
 

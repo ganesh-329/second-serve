@@ -98,6 +98,10 @@ Asahi's ears went red, and he took another ball from the basket.
 
 At the net behind them Nishinoya had talked Tanaka into hitting for him. He was jumping from behind the three-meter line and setting with his fingers in the air, which a libero may only do from back there, and half his sets were coming down short. "Too low!" Noya yelled, before Tanaka had even landed. "Ryu! When it's bad, you tell me it's bad! Don't just hit it!"
 
+Suga came over from the reserves' end with his jacket still zipped, watched two of the short ones, and took the ball off Tanaka, whose legs were done anyway. "Higher, Noya," he said. "I'm a setter. I know what I'm owed." The next one came down where it should, and Suga hit it into the floor. Then he turned and pointed at Kageyama, who was drinking at the wall. "And you. Don't get comfortable. I haven't given up that spot."
+
+Kageyama lowered his bottle and bowed to him, very seriously. Suga laughed and went back for another. Ukai watched him go. There was no game for Suga on the clipboard this week, and Suga knew that as well as he did.
+
 ---
 
 In the second game, against Shinzen, Ukai noticed Tsukishima.

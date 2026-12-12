@@ -24,7 +24,7 @@ At 10-8 Seijoh's server put one deep into the corner between Daichi and the end 
 
 At 12-11 Iwaizumi hit a ball so hard off Daichi's forearms that it went up into the stands. Daichi shook his arms out and nodded across the net, as if to say fair enough. 12-12.
 
-Kunimi tipped a ball over Tanaka's block, so soft and late that Noya, who'd been set for a hard spike, was on the wrong foot and couldn't get there. Kunimi walked back to his spot like a boy going to a class he didn't care about.
+Kunimi tipped a ball over Tanaka's block, so soft and late that Noya, who'd been set for a hard spike, was on the wrong foot and couldn't get there. Kunimi walked back to his spot like a boy going to a class he didn't care about. When Kindaichi slapped him on the back, he said, "Don't yell. It's one point."
 
 "The sleepy one," Ennoshita said to Yamaguchi. "He's been doing that since it got close."
 

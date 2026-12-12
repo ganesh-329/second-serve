@@ -140,7 +140,7 @@ Hinata's mouth stayed shut. All set 1 he'd yelled on his way in, and now there w
 
 The bench came up. Yamaguchi had both fists over his head. Takeda-sensei was clapping with his notebook still in his hand.
 
-On the court Kindaichi was looking at Kageyama.
+On the court Kindaichi was looking at Kageyama. "What did you change?" he said through the net. Kageyama went back to his spot without answering.
 
 "Hah," said Ukai, and sat back on the bench.
 

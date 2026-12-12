@@ -8,6 +8,12 @@ At dinner Tsukishima wasn't at Karasuno's table. Yamaguchi was, in his usual pla
 
 Sho saw it, ate his rice, and at 7:40 went to the third gym.
 
+He went the back way, past the side of the dorm. Round the corner, out of the light from the windows, Yamaguchi's voice came out of the dark, louder than Sho had ever heard it. "...so where's your pride, Tsukki?"
+
+Tsukishima answered without raising his voice at all. "It's just a club."
+
+Sho kept his eyes on the path and walked on past the corner, and went up the steps to the third gym.
+
 ---
 
 He dug two in the first fifteen minutes, both off the edge of Kuroo's shadow. Bokuto counted them at the top of his voice. Lev, who was beginning to understand what Kuroo was doing with his hands, put his own hands somewhere useful for once, and Kuroo said "There!" and Lev nearly fell over with pride, and the dead piece of the floor behind them grew a little wider.

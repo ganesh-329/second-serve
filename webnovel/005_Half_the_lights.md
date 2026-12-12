@@ -208,7 +208,7 @@ Sho stood against the door frame between the kitchen and the hall, in his socks.
 
 He wrote it next to the line, small. *182. Apr.*
 
-There were other lines under it. Sho had forgotten they were there. They went down the frame in steps, lower and lower and closer together, some labeled in his father's handwriting and some in his mother's. Mio's were on the other side of the frame, in pink felt-tip at first and then in pencil. The lowest of his was at about the height of his hip. *Sho four.*
+There were other lines under it. Sho had forgotten they were there. They went down the frame in steps, lower and lower and closer together, some labeled in his father's handwriting and some in his mother's. Mio's were on the other side of the frame, in pink felt-tip at first and then in pencil. The lowest of his was at about the height of his hip. *Sho 4.*
 
 "Mm," said his father. He put the tape measure and the pencil in the drawer, and the dictionary on the shelf, and sat down, and unfolded the newspaper.
 

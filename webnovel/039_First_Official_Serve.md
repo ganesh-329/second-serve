@@ -102,19 +102,7 @@ Sho moved one step left. Ukai's eyes drifted one step left after him by reflex, 
 
 Yamaguchi was looking at his own knees. "I wanted to go first," he said. "In a real match. Before you."
 
-"Seven," said Ennoshita, two seats down, chin on his fist.
-
-"Seven what?" said Sho.
-
-"Hand wipes. You're not even on court. You're on pace for twenty."
-
-Sho checked his palms. Damp. He wiped them on his shorts before he could stop himself.
-
-"Eight," said Ennoshita.
-
-"He's counting your sins again," said Kinoshita.
-
-"With my pen," said Narita. "He didn't ask."
+Sho didn't have an answer for that. His palms were damp. He wiped them on his shorts and kept his eyes on the court, and Yamaguchi kept his on his knees.
 
 On the court, Tokonami called their timeout. Ukai turned around.
 
@@ -124,7 +112,7 @@ Sho was in front of him so fast the bench rattled.
 
 "Water bottles," said Ukai. "Go."
 
-When Sho came back with six full bottles hugged against his chest, Ennoshita looked at his hands on the plastic. "Nine."
+Sho came back with six full bottles hugged against his chest and handed them down the bench.
 
 Set 1 went on like that, all the way to 23-12.
 
@@ -141,12 +129,6 @@ Set 2 was Kageyama's.
 Sho watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
 
 By 17-8 he'd put down five of them, every one in the same place.
-
-"That's five," said Ennoshita.
-
-"You're counting Kageyama's aces now?" said Sho.
-
-"I count everything," said Ennoshita. "I'm bench."
 
 At 21-12, Tokonami took their second timeout. Across the court, Sho watched them in their circle. Somebody said something with his hands open, like an apology. The #4 said something back, short and quiet, and the whole circle straightened up.
 
@@ -210,7 +192,7 @@ Whistle.
 
 *First serve in a real match. Just get it in, like Coach said.*
 
-*Seven.* Wipe. *Ennoshita's on ten.* Wipe. *Eleven. Fine.*
+*Seven.* He wiped his palms on his shorts, twice. *Fine.*
 
 *Six. Logo up. If I can still read it on the way over, I didn't spin it.*
 

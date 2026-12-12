@@ -12,7 +12,7 @@ In the back row he stood at the edge of Tsukishima's shadow. Twice the ball came
 
 And the new quick landed again. At 9-9, at 14-13, at 19-19. Each time the ball stopped at the top, on its shelf, and Hinata, with his eyes open, chose, and hit it past whoever was in front of him, and Kageyama turned away as if nothing had happened, with his ears red.
 
-It went point for point. Fukurodani led, and Karasuno caught them, and Karasuno led, and Fukurodani caught them. Bokuto sulked once, at 15-17, after Tsukishima blocked him again, and Sho, in the front row, heard him say "*Here!*" for the set instead of "*Akaashi!*" on the rally before, and saw Akaashi hear it too.
+It went point for point. Fukurodani led, and Karasuno caught them, and Karasuno led, and Fukurodani caught them. Bokuto sulked once, at 15-17, after Tsukishima blocked him again, and Sho, in the front row, heard him say "*Here!*" for the set instead of "*Akaashi!*" on the rally before, and saw Akaashi hear it too. Konoha only sighed, said "Here we go," to nobody, and moved half a step over to cover Bokuto's side of the court.
 
 Akaashi set Bokuto the high slow ball, the one that only told him to come. Bokuto came back. 15-18.
 

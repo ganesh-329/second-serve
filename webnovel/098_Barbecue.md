@@ -4,7 +4,9 @@ The coaches had built the grills out of oil drums cut in half, four of them in a
 
 There was no wind, and the smoke went straight up past the gym roof into a sky that was still light at the top and going dark at the edges, and the smell of pork fat and soy and onions hung over the whole school. Five schools stood around the drums in their camp T-shirts with paper plates, pushing.
 
-Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about when to turn things. Ukai was at the second, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece.
+Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about when to turn things. Ukai was at the second, with a towel around his neck and the cigarette behind his ear, turning things whenever he felt like it. Takeda-sensei stood beside him holding a plate out for each finished piece. Every few minutes he put the plate down, went across to the first drum, and bowed to Nekomata-sensei all over again. "Thank you. Truly. They're not the same team that got off the bus."
+
+Nekomata waved his tongs at him and answered, and Takeda-sensei came back to the second drum and told Ukai what he'd said: that Nekomata-sensei hoped both teams would play their next match without being scared of anything.
 
 Sho got a plate and went to the third drum, where the line was shortest, and found out why. Bokuto was cooking.
 
@@ -24,7 +26,7 @@ Sho held it out. Bokuto put three pieces of meat on it, then a fourth, then look
 
 They ate standing up, or sitting on the concrete step along the side of the gym, or on the gravel. Sho sat on the step between Asahi, who had an ice pack strapped to his lower back under his T-shirt and a plate of nothing but cabbage, and Tanaka, who had a plate of nothing but meat.
 
-Across the gravel, Daichi was standing over Tsukishima with a full plate, holding it out and waiting, and Tsukishima was looking at it as if it were a homework assignment. Nekoma's first years were staring at Kiyoko and Yachi and Fukurodani's two managers, who were standing together by the drinks cooler, and Yamamoto was explaining to anybody who would listen, with real tears in his eyes, that Nekoma had never once had a manager. Lev was on his third plate. Hinata was everywhere.
+Across the gravel, Daichi was standing over Tsukishima with a full plate, holding it out and waiting, and Tsukishima was looking at it as if it were a homework assignment. Nekoma's first years were staring at Kiyoko and Yachi and Fukurodani's two managers, who were standing together by the drinks cooler, and Yamamoto was explaining to anybody who would listen, with real tears in his eyes, that Nekoma had never once had a manager, and then he went and stood with Tanaka and Noya between the cooler and Nekoma's first years, and the three of them folded their arms and glared at anybody who came near Kiyoko. Lev was on his third plate. Hinata was everywhere.
 
 Noya came down the step with a ball under his arm, at a barbecue, and stopped in front of Asahi. "Asahi-san. When we get home, hit my tosses. From behind the line. I can't set in front of it, so I'll do it from back there."
 

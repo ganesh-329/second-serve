@@ -62,23 +62,11 @@ From the cart, he could see the far end of the net. The Tokonami #4 had come bac
 
 Sho pushed the cart back toward the bench. One of its wheels was jammed, the same as the one at school, and it pulled left. He let it pull.
 
-Ennoshita was writing on the back of somebody's tournament program.
-
-"Eleven before the toss," said Ennoshita. "Two after. Thirteen."
-
-"Same as Seijoh," said Sho. "So I'm steady."
-
-"That's not the stat you think it is. It means you were just as nervous."
-
-"He has a column for you now," said Narita.
-
-Sho looked at the program. Ennoshita's handwriting. A column, ruled straight, with KIYOSE at the top.
-
-He looked up from it, at the second floor, without meaning to.
+He looked up, at the second floor, without meaning to.
 
 Near the back of the stands, behind the Seijoh girls, a man in a gray jacket was folding a newspaper into a very small square. Next to him, a small person with her hair flattened on one side was standing on her seat to see over the railing, and the man pulled her down by the back of her shirt without taking his eyes off the newspaper.
 
-Sho put the program back on the bench and pushed the cart out the door. It pulled left the whole way.
+Then he turned the cart around and took it out the door. It pulled left the whole way.
 
 ---
 
