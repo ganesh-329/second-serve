@@ -130,6 +130,9 @@ def cmd_build(wn_dir):
                 fh.write(text)
             changed += 1
             print("updated", f)
+        n = len(text.split())
+        if n < 1200 or n > 2600:
+            print(f"length warning: {f} is {n} words (target 1,500 to 2,500); check the split and its ending hook")
     print(f"{changed} Webnovel files changed")
 
 
@@ -141,6 +144,10 @@ def cmd_check(wn_dir):
             bad.append(f)
     for f in bad:
         print("out of step:", f)
+    for f, text in render().items():
+        n = len(text.split())
+        if n < 1200 or n > 2600:
+            print(f"length warning: {f} is {n} words (target 1,500 to 2,500); check the split and its ending hook")
     print(f"{len(bad)} Webnovel files differ from the book")
     sys.exit(1 if bad else 0)
 
