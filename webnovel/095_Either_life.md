@@ -108,10 +108,10 @@ At the set break nobody sat down. They stood around the bench in a knot, breathi
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 
-Then, still watching Fukurodani's bench, he said, "Your last approach was half a step late."
+"That set," Kageyama said, still watching Fukurodani's bench. "The second one. You were..." He frowned, as if the word had gone somewhere and he had to go and find it. "Fine. You were fine."
 
-"I know."
+From the other side of the knot, Hinata's head came up. "He never says fine to me!"
 
-"Fix it." Kageyama drank again.
+"You're never fine," said Kageyama.
 
 "Again," said Kageyama, under his breath.
