@@ -4673,7 +4673,7 @@ Ukai looked at them both, the two of them who'd spent every evening of the camp 
 
 "Up from two on the first night," said Ukai. "Then today, when it misses, nobody looks at the bench."
 
-Hinata made a noise like a kettle.
+Hinata grabbed Kageyama's sleeve under the table.
 
 ---
 
@@ -4709,7 +4709,7 @@ The third time, at 18-22, Sho was in the back row. He saw it from behind.
 
 Kageyama's hands came up and the ball left them, and it went up toward the net, fast and flat, and at the top of its climb, where Hinata's hand was going to be, it slowed, almost to nothing, and hung there, in the air above the tape, as if somebody had put it on a shelf.
 
-Hinata was already in the air. From behind, Sho saw his head turn and his chin lift, and knew that his eyes were open. He was looking at the block coming up, at Washio's hands and Bokuto's, and at the ball hanging there, and choosing.
+Hinata was already in the air. From behind, Sho saw his head turn and his chin lift, and knew that his eyes were open. He was looking at the block coming up, at the hands of Washio, Fukurodani's middle blocker, and Bokuto's, and at the ball hanging there, and choosing.
 
 Hinata hit it past Washio's fingertips, down, into the floor.
 
@@ -4831,7 +4831,7 @@ Hinata came down out of his decoy jump screaming and didn't stop moving and went
 
 "The next bad one is yours."
 
-Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run the ball down into the wall, came and stood over the pile with his hands on his knees, breathing hard, and laughing, actually laughing, the captain, out loud.
+Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run the ball down into the wall, came and stood over the pile with his hands on his knees, breathing hard, and laughing out loud.
 
 From underneath all of them Sho could see, upside down, a slice of the bench. Asahi on his feet with the ice on his back, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
 
@@ -4857,11 +4857,7 @@ At the set break nobody sat down. They stood around the bench in a knot, breathi
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 
-Then, with his eyes still on Fukurodani's bench, he held his bottle out sideways toward Sho.
-
-Sho looked at the bottle, and then he took it, drank from it and gave it back.
-
-Kageyama drank from it again, and Sho stood next to him and looked at the same thing he was looking at, the bench, and the third set coming.
+Then, with his eyes still on Fukurodani's bench, he moved half a step closer, and the two of them stood shoulder to shoulder and looked at the bench and the third set coming.
 
 "Again," said Kageyama, under his breath.
 
@@ -4869,13 +4865,13 @@ Kageyama drank from it again, and Sho stood next to him and looked at the same t
 
 - Sho POV, day 8 (last day), games 3 and 4. **Game 3: Ubugawa won 25-21** (Karasuno-first 21-25; brief). **Game 4: the camp final vs Fukurodani, 3 sets (the camp's final match; canon: final opponent Fukurodani, goal "at least 1 set"; canon set scores not found).** **Set 1: Fukurodani 25-21. Set 2: Karasuno 25-23 (fic: hard rule 8, a set won inside a loss).** Set 3 in ch 51. No status card.
 - **Ubugawa:** #9 still hidden; no seam; Sho served the libero (passed it); **Sho passed 5 of 6 jump serves to the setter's spot (feet first; Yaku's long look from ch 43: "looked at it again, all the way onto his arms"); their big server stopped serving him.** Up the hill third; grinning about day 2's *They found you in two serves*.
-- **Lunch:** Ukai: "Last game. Fukurodani. Best of 3 sets... We haven't taken a single set off them all week... So that's the goal. One set." Hinata: "We'll take two!" "Take one to start with." **"Last night. The new quick. How many?" Kageyama: "Seven. Out of ten." "Up from two on the first night. Then today, when it misses, nobody looks at the bench."** (Ukai's count, ch 45.) Hinata made a noise like a kettle.
+- **Lunch:** Ukai: "Last game. Fukurodani. Best of 3 sets... We haven't taken a single set off them all week... So that's the goal. One set." Hinata: "We'll take two!" "Take one to start with." **"Last night. The new quick. How many?" Kageyama: "Seven. Out of ten." "Up from two on the first night. Then today, when it misses, nobody looks at the bench."** (Ukai's count, ch 45.) Hinata grabbed Kageyama's sleeve under the table.
 - **Set 1:** Asahi starts ("How's the back?" "Stiff. I can play." "You tell me." "I'll tell you."). Sho back-row sub for Asahi. **Sho passed Bokuto's first jump serve, no eye (feet first; "It hit his arms like a door"); Bokuto: "HEY! 13! YOU GOT MY SERVE!"** Asahi 2 jump serves in (Tanaka screamed; a Shinzen player dropped a ball). **Tsukishima stuffed Bokuto (his; Kuroo laughed from the side).** **The new quick (Hinata and Kageyama's, canon): first into the net, second missed by a hair, third at 18-22 LANDED: the ball "on a shelf" at the top, Hinata eyes open choosing, past Washio's fingertips.** Kageyama's face, then ears red. Sho saw it from behind (head turning, chin lifting: Hinata looking); the prose never has him write it down. Takeda crying; Ukai stopped blinking. Missed twice more; Washio blocked it once. 21-25.
 - **Set break: Asahi to Ukai, low: "Coach. My back... It went on the last jump serve. Small. I can feel it when I land... I'm telling you now. Before."** Bench quiet (Suga's towel; Noya quiet). Ukai: "Good. Sit down. Ice it. You're done for today." Kiyoko's ice pack. **"Kiyose. Asahi's spot. The whole spot, front row and back. Both sets. You hit."**
 - **Set 2 ("the best volleyball Sho had ever played in either life"; he knew it while it was happening):** front row right vs Bokuto: waited; soft block up; Noya, Tanaka scored. Hits: one at Komi (dug), one into the seam between Komi and the setter's spot (in). Serve at Konoha (Fukurodani's other wing, "in the front row") to make him pass; Konoha was late out to hit; Akaashi went to Bokuto; Noya waited. 2 digs off Tsukishima's fingertips ("the edge of Tsukishima's shadow"). Short calls; never Tsukishima's blocks (not on the page; standing rule). **New quick landed at 9-9, 14-13, 19-19 (theirs).** Bokuto sulk at 15-17: **"*Here!*" instead of "*Akaashi!*"; Sho "saw Akaashi hear it too"; Akaashi set the high slow ball, "the one that only told him to come"; Bokuto came back, 15-18.** (Akaashi does not look at Sho here.)
 - **24-23 → 25-23, the bad ball (the ace path payoff):** Tanaka off Konoha's fingers for 24-23; Karasuno served; Komi passed; Akaashi set Bokuto; Sho and Hinata blocked; Bokuto off Sho's fingertips deep; **Noya full-length, one arm, off the court; Daichi ran it down nearly into the wall and threw it back blind and high to the right antenna (Sho front right in Asahi's spot, facing Bokuto's left-side block); Kageyama on the floor from covering.** Sho already out wide ("three meters off the net"). **Hinata running for it too; Sho: "MINE!"; Hinata's jaw clenched (his flash of fury), then "He left the ball to Sho" and up as a decoy "two meters inside the antenna"; "their hands went with their eyes"; "Hinata had nothing."** (The old note's "the best decoy in the country... made himself into one for somebody else" is not in the prose.) **The map had the line shut (Bokuto's outside hand; Komi "had moved over toward the line") and the seam a ball's width between Bokuto's inside hand and Washio's** Full swing through the seam. **25-23.** (Previously Sho had only tooled; this is a power kill through a gap.) Landing: "the left knee straight over the toe, the way his body did it now on its own."
 - **After:** Hinata: "I GAVE IT TO YOU!... THAT'S ONE! THE NEXT ONE'S MINE! THE NEXT BAD ONE IS *MINE*!" "YOU HAVE TO SAY IT!" "The next bad one is yours." Pile (Tanaka, Noya); Daichi laughing out loud. Bench: Asahi on his feet with the ice, fists up; Suga's towel; Takeda crying; Yachi filming the pile. **Ukai standing, arms at his sides, looking at Sho.** Bokuto: "AKAASHI! 13 GOT THE BAD ONE! THROUGH ME! THROUGH MY HANDS!" "I saw, Bokuto-san." Akaashi's small nod.
-- **One set all; the goal done.** Sho's hands shaking very slightly. **Kageyama held his bottle out sideways to Sho; Sho drank from it and gave it back. "Again," said Kageyama, under his breath.**
+- **One set all; the goal done.** Sho's hands shaking very slightly. **Kageyama moved half a step closer; shoulder to shoulder, looking at the bench (Dec 12, reader B: the shared bottle was out of character). "Again," said Kageyama, under his breath.**
 - Ace path: passed Bokuto's jump serve; hit Asahi's spot for a whole set; the bad ball, finally his (Hinata gave it). Asahi told Coach first (the ace's hand going up; unstated mirror).
 - **Review fixes (Oct 30):** set 1: Sho came in for Asahi after Asahi's serve (2 rotations); Tanaka hit off Sho's pass of Bokuto's serve; the new quick tried 6 times (1 in). Set 2: new quick at 9-9, 14-13, 19-19; Bokuto's sulk at 15-17, back at 15-18; Sho blocked with Hinata on the last rally (Tsukishima back row); **the eye did not fire on the bad ball: map only** (the eye shows hitters and setters). Kageyama alone says "Again."
 - Next: Ch 51 "Last ball" (Sho): set 3; Fukurodani wins (canon result: Fukurodani wins the final); **"Map right on Bokuto's last ball; arms not enough"**; Kageyama: "You were there. All 3."; Bokuto, Akaashi; penalty, laughing on the floor/hill.
