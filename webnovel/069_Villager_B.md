@@ -140,7 +140,7 @@ Half of 1-5 had turned around to look at him. In the front row Yachi had gone ri
 
 "Congratulations, senpai," said Sho.
 
-"Noya got 34 in English! We're BOTH going! Saeko-nee made us do it till two in the morning!" Saeko was his big sister. Tanaka picked his paper back up and held it at arm's length, beaming at it. "31. Beautiful. What'd you get?"
+"Noya got 34 in English! We're BOTH going! Saeko-nee and Ennoshita made us do it till two in the morning!" Saeko was his big sister. Tanaka picked his paper back up and held it at arm's length, beaming at it. "31. Beautiful. What'd you get?"
 
 "58."
 

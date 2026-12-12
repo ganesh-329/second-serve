@@ -144,7 +144,7 @@ Tsukishima was off the court. Karasuno had rotated him into the back row, and No
 
 Yamaguchi looked at the side of his face. Then up, behind the bench, at the second floor, at the rail where Shimada and Takinoue stood with their konbini bags. Shimada had both hands on the rail. Sho, squinting, saw him nod once, down at Yamaguchi.
 
-The buzzer went. Hinata came off at a run and slapped Yamaguchi's hand as they passed, so hard it made a sound. "GO, YAMAGUCHI!" Yamaguchi flinched, and then laughed, a little, and went on.
+The buzzer went. Hinata came off at a run and slapped Yamaguchi's hand as they passed, so hard it made a sound. "GO, YAMAGUCHI!" Yamaguchi flinched, then laughed, and went on.
 
 Hinata stopped in front of the bench and stayed on his feet, bent over with his hands on his knees and his whole body pointed at the end line.
 
@@ -176,7 +176,7 @@ Yamaguchi stood at the end line with his hand still out in front of him.
 
 "DON'T MIND!" Hinata's voice cracked in half.
 
-On the court Tanaka turned all the way around and pointed at Yamaguchi with both arms. "NEXT ONE! You've got the next one, Yamaguchi! NEXT TIME!"
+On the court Tanaka turned all the way around and pointed at Yamaguchi with both arms. "You've got the next one, Yamaguchi! You hear me? Next time!"
 
 Yamaguchi nodded. He walked to his spot in the back row as if the floor were wet.
 

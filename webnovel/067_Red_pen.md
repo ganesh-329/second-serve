@@ -52,7 +52,7 @@ Suga read the sentence twice. He looked at the question under it, circled an ans
 
 "Try the next one."
 
-Suga did the next one. He read the paragraph through once, quickly, with his pencil moving down the margin, and stopped at a sentence near the end and read that one again, slowly, and circled his answer, and it was right. The one after that, he read and stopped and frowned, and read the first sentence again, and the last, and chose, and got it wrong, and swore at the book under his breath in the polite way he swore at things, and the first year at the next table looked around.
+Suga did the next one. He read the paragraph through once, quickly, with his pencil moving down the margin, and stopped at a sentence near the end and read that one again, slowly, and circled his answer, and it was right. The one after that, he read and stopped and frowned, and read the first sentence again, and the last, and chose, and got it wrong. He swore at the book under his breath, in the polite way he swore at things, and the first year at the next table looked around.
 
 "*Although*," said Sho, pointing. "It does the same job as *however*."
 

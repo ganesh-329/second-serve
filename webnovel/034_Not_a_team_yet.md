@@ -14,7 +14,7 @@ On the bench, Ennoshita passed Sho a towel and read the notebook open on Sho's k
 
 "Ennoshita-san, are you my coach?"
 
-"I'm bench." He shifted on the seat. "We have time."
+"If you freeze again, it might be me going in." He shifted on the seat. "So I'm watching too."
 
 Sho wrote two lines on a clean page. Setter's hands. Then the hitter. Under that, smaller: Then feet.
 
@@ -26,7 +26,7 @@ Nekoma went up 10 to 5, and Ukai called the timeout.
 
 He talked to Hinata and Kageyama first, short and sharp, and Kageyama's face went flat the way it did when he was swallowing an argument. Then Ukai crouched in front of Hinata and told him a story.
 
-His grandfather had coached a small spiker once. Karasuno's number 10. When the blockers got too tall, the Little Giant hit the ball off their hands.
+"My grandfather coached a little guy once," he said. "Our number 10. When the blockers got too tall for him, he hit the ball off their hands and let it fly out." He tapped the middle of Hinata's palm with one finger. "They're putting their hands right there for you. Use them."
 
 Sho listened with his pen still.
 
@@ -98,13 +98,13 @@ This time he swung at the door, at Kuroo's outside hand, flat and hard, and wipe
 
 Kuroo looked at his hand. Then he looked at Sho over the tape.
 
-"You stopped looking around," he said.
+"You quit checking on everybody," he said.
 
 "My neck hurts, senpai."
 
 Kuroo laughed, once, real. "Nice swing. Do it again so I can steal it."
 
-"Stealing is my line."
+"...I'll think about it," said Sho.
 
 ---
 
@@ -214,7 +214,11 @@ Sho stood where he was. He had a joke ready. He'd had one ready the whole time U
 
 Kenma and Hinata ended up at the end line together while everyone was packing.
 
-Hinata was talking. Of course he was. Kenma said something short, and Hinata went very still, and then said something back, much louder, with his whole body. Next time. Fun. Kenma looked at the floor in a way that, on Kenma, might have been a smile.
+Hinata was talking. Of course he was. Kenma said something short, and Hinata went very still. Then he said something back, much louder, with his whole body, loud enough for half the gym.
+
+"Next time, we'll make you play with everything you've got! And when we win, you have to say something about it! Anything except 'not really'!"
+
+Kenma looked at the floor in a way that, on Kenma, might have been a smile.
 
 Sho saw it from across the gym, and looked away, and packed his bag.
 

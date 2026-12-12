@@ -26,7 +26,7 @@ Two seats near the front stayed empty. Nobody sat in them or put a bag on them.
 
 It was nearly five hours to Tokyo.
 
-Most of the bus slept for the first two. Tanaka slept with his mouth open and his head on Noya's shoulder, and Noya slept with his head on the window. Asahi slept sitting perfectly upright, like a monk. Tsukishima had his headphones on and his eyes shut, and Sho couldn't tell if he was asleep. Yamaguchi slept against Sho's arm, which Sho let him do.
+Most of the bus slept for the first two. Tanaka slept with his mouth open and his head on Noya's shoulder, and Noya slept with his head on the window. Asahi slept sitting perfectly upright, like a monk, with his hair let down out of its bun and pushed back under a sports band, because on Monday Kiyoko had looked at it and told him, in one short sentence, that if he kept tying it that tight he would go bald. Tsukishima had his headphones on and his eyes shut, and Sho couldn't tell if he was asleep. Yamaguchi slept against Sho's arm, which Sho let him do.
 
 Sho looked out of the window. Somewhere south of Fukushima he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went. He'd sat by the window then, too. He'd watched the same hills go by, and thought about the match, and about his left knee, which had been sore for weeks by then, a little, nothing, nothing he was going to tell anybody about.
 
@@ -48,7 +48,7 @@ They crossed a river that was wider than any river in Miyagi, brown and slow, wi
 
 Fukurodani Academy had a gymnasium bigger than Karasuno's First and Second Gymnasiums put together.
 
-It was new, or newer, with a curved roof of white steel and glass and high windows all along one side, so that the light came down in bright bars across two full courts side by side. On one court a team in white and black was warming up. On the other, a team in red that Sho knew from May. The noise came off both courts at once and went up into the roof and came back down doubled: shoes squealing, balls slapping, someone laughing, a whistle, a voice shouting "HEY HEY HEY!" at a volume that made two of the Karasuno first years stop in the doorway.
+It was new, or newer, with a curved roof of white steel and glass and high windows all along one side, so that the light came down in bright bars across two full courts side by side. On one court a team in white and black was warming up. On the other, a team in red that Sho knew from May. The noise came off both courts at once and went up into the roof and came back down doubled: shoes squealing, balls slapping, someone laughing, a whistle, a voice shouting "Hey hey hey!" at a volume that made two of the Karasuno first years stop in the doorway.
 
 Sho stopped in the doorway too.
 
@@ -98,11 +98,15 @@ Sho went in at 14-18 for Asahi, in the back row.
 
 "Um. Borrow it longer this time," said Asahi in the substitution zone, and squeezed Sho's shoulder on his way to the bench.
 
+Suga caught his eye from the net. "If the pass is good, I'll put one up behind the line for you," he said. "High. Take your time with it."
+
 The noise was worse on the court, and listening was no use here. The roof took every pass and threw it back mixed with the pass from the other court, and the shouting from both benches, and the squeal of twenty-four pairs of shoes. He gave up on it after two rallies and used his eyes. Before every serve he took one look at the far side, at their setter, their front row, their libero and the gap, and then he watched the server.
 
 He passed three clean and dug one off the block. He got set once, a high back-row ball on the right, from behind the three-meter line, and hit it cross, and Shinzen's block was waiting for it, and it came back down at his feet.
 
 Shinzen won 25-19.
+
+"They stopped jumping with me after one rotation," said Narita, beside him, still getting his breath back. "Can't blame them. Hinata's a lot scarier."
 
 "Penalty!" called the Fukurodani coach over his shoulder, from the near court.
 
@@ -128,7 +132,7 @@ At the far end Tsukishima was standing up from his last one, brushing off his ch
 
 "Yes," said Sho.
 
-Tsukishima looked at him a while longer, then went to get water.
+Tsukishima looked at him a while longer. "It's a practice game," he said. "In a club. You'll still be in a club tomorrow, whether you dive or not." Then he went to get water.
 
 ---
 
@@ -144,7 +148,7 @@ He said it in the huddle without making anything of it, reading the lineup off h
 
 "You'll see," said Asahi.
 
-Fukurodani came out onto the court in their white and black, Bokuto at the front of them. "HEY! Karasuno! Kuroo says you've got a little one! A jumpy one! Where is he?"
+Fukurodani came out onto the court in their white and black, Bokuto at the front of them. "Hey! Karasuno! Kuroo says you've got a little one! A jumpy one! Where is he?"
 
 "They're not here yet, Bokuto-san," said Akaashi behind him, in the same voice he'd used to say *I set it.*
 

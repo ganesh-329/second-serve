@@ -36,6 +36,8 @@ Ukai stopped in the doorway of the dining hall with his tray and felt his should
 
 The whole Karasuno table was eating with their heads down, trying not to grin. Tanaka had his face in his rice bowl. Suga was looking at the ceiling with wet eyes. Daichi caught Ukai's eye across the hall and nodded, once.
 
+"Listen to them," Suga said to the ceiling. "I missed that noise."
+
 Ukai sat down at the end of the table and ate his miso soup. They were talking. He didn't care what about.
 
 ---
@@ -132,7 +134,7 @@ In the front row he blocked Ubugawa's right side. The first time, he went up wit
 
 The next time he didn't need to. The kid stood at the net with his knees bent and waited a beat and a half, longer than it looked possible to wait, then went up late and soft with his hands angled back. The ball came off them and went up high into his own court, straight to Nishinoya.
 
-"NICE TOUCH!" Noya shouted, and passed it, and Hinata hit it down, and it went in.
+"Nice touch!" Noya called, and passed it, and Hinata hit it down, and it went in.
 
 On the bench Tanaka said, "Huh," under his breath.
 
@@ -160,7 +162,7 @@ Three rallies later Kageyama set him again, a good ball this time, high on the l
 
 Karasuno's point.
 
-"YEAAAAAHHH!" Tanaka was on his feet with both fists up, louder than the whole court. "THAT'S MY SPOT YOU'RE BEING GOOD IN!"
+"YEAAAAAHHH!" Tanaka was on his feet with both fists up, louder than the whole court. "OFF THE HAND! THAT'S HOW YOU DO IT, KIYOSE!" Then, lower, to the court: "I'm still taking it back."
 
 Ukai sat still.
 

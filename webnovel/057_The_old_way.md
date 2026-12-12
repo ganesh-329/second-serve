@@ -60,9 +60,9 @@ Tanaka went to serve. He bounced the ball three times, the way he always did, an
 
 28-29.
 
-Tanaka stood at the end line looking at his own right hand. Then he put both hands on his head. "SORRY! That's mine! SORRY!"
+Tanaka stood at the end line looking at his own right hand. Then he put both hands on his head. "Sorry! That's mine! I'll get it back!"
 
-"NEXT ONE!" Noya, from the sideline. "We get the next one!"
+"Next one!" Noya, from the sideline. "We get the next one!"
 
 Tsukishima sided out for them, a quick off Kageyama's hands, a little further off the net, the way he'd asked for in set 2. 29-29. Asahi went to serve.
 
@@ -71,6 +71,8 @@ Asahi's serve was a jump serve, all power. He took his run, and jumped, and hit 
 29-30.
 
 Asahi landed and stood with his hand over his mouth. Noya ran up behind him and hit him on the back with both hands. "Next one! Asahi-san! NEXT ONE!"
+
+"Sorry," said Asahi, through his hand. Then he took the hand away. "Sorry. I'll get it in next time."
 
 Daichi sided out, off the right, his face completely calm. 30-30. Daichi served. Seijoh sided out, Iwaizumi, a hard cross that Tanaka got a hand on and couldn't keep in. 30-31. Hinata sided out on the fast quick, gone before Kindaichi had left the floor. 31-31.
 

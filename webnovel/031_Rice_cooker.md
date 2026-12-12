@@ -28,7 +28,7 @@ Daichi held out his hand to Sho.
 
 "Captain?"
 
-"Your alarm. Sugawara says you set it for 4:15."
+"Your alarm. Suga says you set it for 4:15."
 
 Sho looked at Sugawara. Sugawara looked at the ceiling.
 
@@ -78,7 +78,7 @@ Ball served. Check left. Check the net. Ball. It hit his shoulder and went into 
 
 "Everywhere, Coach."
 
-"Look at the BALL."
+"Look at the ball."
 
 "You're thinking with your eyes again!" Nishinoya yelled from the next court.
 

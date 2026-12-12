@@ -4,7 +4,7 @@
 
 At 4:15 the sky behind the house was the gray of dishwater.
 
-Sendai got its sunrise early in June and its rain late, and the rainy season, the month of June rain that the weather service announces every year, hadn't been declared yet. The air coming through the kitchen window screen was mild and wet and smelled like asphalt that had been rained on in the night. Overnight, the tape holding Dad's prelim schedule to the fridge had curled up at one corner, right next to Mio's magnet, still parked on August, and the fish magnet had slid down two centimeters.
+Sendai got its sunrise early in June and its rain late. The weather service hadn't announced the start of the rainy season yet. The air coming through the kitchen window screen was mild and wet and smelled like asphalt that had been rained on in the night. Overnight, the tape holding Dad's prelim schedule to the fridge had curled up at one corner. Mio's magnet was right next to it, still parked on August, and the fish magnet had slid down two centimeters.
 
 Sho came down the stairs with his bag on his shoulder and his shoes in his hand. The plan was out the door by 4:30 and at the gym by 4:50, because Tanaka had beaten him there six mornings in a row, and on prelim day that streak was going to end.
 
@@ -52,17 +52,17 @@ Mio watched him chew. "So if you lose today. Does it count?"
 
 "Quitting. Losing is quitting, except the other team does it for you."
 
-"The bet says quit. Losing is a separate category. Read the contract."
+"The bet says quit. Losing isn't quitting."
 
-"There's no contract."
+"It is if you cry."
 
-"Then the terms are whatever I remember."
+"I won't cry."
 
-"Then I remember three puddings."
+"Then I want three puddings."
 
 "It was two."
 
-"It's interest." She finally drank some of the barley tea, made a face at how warm it had gone, and set it down. "What time do you even play? I can't read Dad's circle. It's too small. It could be an 8."
+"It's three now." She finally drank some of the barley tea, made a face at how warm it had gone, and set it down. "What time do you even play? I can't read Dad's circle. It's too small. It could be an 8."
 
 "10. At the City Gymnasium."
 
@@ -226,7 +226,7 @@ Kageyama stared down at him. "Are you scared?"
 
 "It's called being scared," said Tsukishima, from the corner, pulling his laces tight. "The warrior part is optional."
 
-Asahi crouched down in front of Hinata, his knees cracking, and told him to think about the scariest thing that had ever happened to him. If he could remember that, Asahi said, nothing today would be as scary.
+Asahi crouched down in front of Hinata, his knees cracking. "Um. What I do is, I think about the scariest thing that ever happened to me," he said. "Really think about it. Then nothing today is as scary as that." He scratched his beard. "It mostly works."
 
 Hinata closed his eyes and thought.
 

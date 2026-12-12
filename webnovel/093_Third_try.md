@@ -14,7 +14,7 @@ Yamamoto hit the cross into the corner Sho had just pretended to stand in and ha
 
 So that was what Kenma had changed to. He'd stopped trusting the heels and was reading the weight under them.
 
-Sho got up and laughed quietly at himself.
+Sho got up and shook his head at himself.
 
 On the bench, Ukai caught his eye and lifted one shoulder, very slightly. *You said.*
 

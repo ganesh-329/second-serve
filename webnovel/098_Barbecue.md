@@ -18,13 +18,19 @@ Sho held it out. Bokuto put three pieces of meat on it, then a fourth, then look
 
 "You need about a thousand more of those."
 
-"Bokuto-san," said Akaashi, from behind him, where he was quietly taking the pieces Bokuto had forgotten off the grill before they turned to charcoal. "Other people are waiting."
+"Bokuto-san," said Akaashi, from behind him, where he was quietly taking the pieces Bokuto had forgotten off the grill before they turned to charcoal. "That's five for one person and one in the coals. Feed somebody else."
 
 ---
 
 They ate standing up, or sitting on the concrete step along the side of the gym, or on the gravel. Sho sat on the step between Asahi, who had an ice pack strapped to his lower back under his T-shirt and a plate of nothing but cabbage, and Tanaka, who had a plate of nothing but meat.
 
 Across the gravel, Daichi was standing over Tsukishima with a full plate, holding it out and waiting, and Tsukishima was looking at it as if it were a homework assignment. Nekoma's first years were staring at Kiyoko and Yachi and Fukurodani's two managers, who were standing together by the drinks cooler, and Yamamoto was explaining to anybody who would listen, with real tears in his eyes, that Nekoma had never once had a manager. Lev was on his third plate. Hinata was everywhere.
+
+Noya came down the step with a ball under his arm, at a barbecue, and stopped in front of Asahi. "Asahi-san. When we get home, hit my tosses. From behind the line. I can't set in front of it, so I'll do it from back there."
+
+Asahi looked at the ball, and then at Noya. "...Okay, Noya."
+
+"Me too!" said Tanaka, through a mouthful of meat. "I'm hitting them too!"
 
 Then Bokuto came over with Kuroo, both of them with plates piled high, and sat down on the gravel in front of the step.
 
@@ -94,7 +100,11 @@ Sho stopped with his hand on the cooler lid.
 
 Sho laughed out loud.
 
-Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play." He was the only one who called Hinata by his first name. "Everybody says that," said Sho, and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
+Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play."
+
+"Everybody says that," said Sho.
+
+The corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
 
 ---
 

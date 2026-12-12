@@ -52,7 +52,7 @@ The second floor went all the way around. Mio had seen it when they came in: a w
 
 She went around.
 
-It was further than it looked. There were people in the way, standing up and clapping and talking about the match, grown-ups with towels around their necks and a group of boys in black tracksuits who didn't move until she pushed between them. A man said "Oi" at her. She didn't stop. At the corner there was a door to the stairs, and she went past it, and kept going, and the noise of the drums got louder because she was getting closer to them.
+It was further than it looked. There were people in the way, standing up and clapping and talking about the match. There were grown-ups with towels around their necks, and a group of boys in black tracksuits who didn't move until she pushed between them. A man said "Oi" at her. She didn't stop. At the corner there was a door to the stairs, and she went past it, and kept going, and the noise of the drums got louder because she was getting closer to them.
 
 Behind her she could hear Dad saying "Sorry, sorry, excuse me" to everybody she'd pushed past.
 

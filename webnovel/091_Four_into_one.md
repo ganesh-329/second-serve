@@ -22,7 +22,7 @@ The whistle went.
 
 Sho bounced the ball twice. He looked at the seam.
 
-He tossed it and hit his plain float, the one that was worse than Yamaguchi's, and it went over the net and straight at the place between the libero and the right-side hitter, and both of them moved, and both of them stopped, for one beat, the beat of *mine* and *yours*, and then the libero went, a fraction late, and got it up, off the net, high and outside, a long way from the setter.
+He tossed it and hit his plain float, the one that was worse than Yamaguchi's. It went over the net straight at the gap between the libero and the right-side hitter. Both of them moved, and both of them stopped for one beat, the beat of *mine* and *yours*. Then the libero went, a fraction late, and got it up off the net, high and outside, a long way from the setter.
 
 The setter ran.
 
@@ -70,7 +70,7 @@ He hit it straight down past both of them, between their hands, into the floor.
 
 Nobody on the court moved.
 
-Then Hinata screamed, high and enormous, with no words in it, and it went up into the roof, and then Hinata was running, and Noya was running, and everyone on the bench was off it, Yamaguchi and Ennoshita and Narita and Kinoshita and Asahi with his stiff back, all of them, and Suga, and Takeda-sensei was standing up in front of the bench with his hands over his face.
+Then Hinata screamed, high and enormous, with no words in it, and the scream went up into the roof. Then Hinata was running, and Noya was running, and everyone on the bench was off it: Yamaguchi and Ennoshita and Narita and Kinoshita, Asahi with his stiff back, and Suga. Takeda-sensei was standing up in front of the bench with his hands over his face.
 
 Tanaka had landed on the other side of the three-meter line and was standing with his arms straight out, both fists clenched, his head back, his mouth open. No sound was coming out of it. Then a sound came out of it, a roar so loud that players on the next court turned around.
 
@@ -95,6 +95,8 @@ They went to the hill. They went up it, all of them, the whole Shinzen team, run
 At the top Shinzen's ace stopped and turned around and looked back down the hill at them, at Tanaka, and raised one hand.
 
 Tanaka raised one back.
+
+Beside Sho, Ennoshita said, "I'll go and tell their coach. Kindly."
 
 ---
 

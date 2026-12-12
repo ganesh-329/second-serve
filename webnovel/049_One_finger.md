@@ -38,7 +38,7 @@ The pencil stopped. Ukai looked up.
 
 "Say that again."
 
-Sho held out the notebook, open, though nobody could read it upside down at that size. "The one at the end of their block, across from Asahi-san and Tanaka-san. He leaves his outside hand open by the antenna, and when the hitter looks at it, he turns it in. Asahi-san looked, and hit into the block." He turned a page back without needing to. "If the hitter doesn't look, the line's there."
+Sho held out the notebook, open, though nobody could read it upside down at that size. "The one at the end of their block, across from Asahi-san and Tanaka-senpai. He leaves his outside hand open by the antenna, and when the hitter looks at it, he turns it in. Asahi-san looked, and hit into the block." He turned a page back without needing to. "If the hitter doesn't look, the line's there."
 
 Ukai took the notebook out of his hand. He read it, though there was nothing in there that Sho hadn't just said. He looked across at Seijoh's huddle, at Oikawa, who'd taken the towel off his head and was talking with his hands, and then over at Asahi and Tanaka by the water. Sho watched him work it through. He'd seen coaches do it in meeting rooms for eight years: the half-second where a man decides whether something the video guy said is real. Ukai's jaw moved to the side and back.
 
@@ -120,7 +120,7 @@ Tsukishima looked at him. He looked over at the bench, at Suga, and then back. "
 
 Suga let go of Sho's sleeve. He'd held it so tight there were creases.
 
-"Sorry," he said. He was still watching Kageyama. "He's never done that. Not once since he came." He put his hands back in his lap, and then he laughed a little, out of his nose, and wiped one eye with his thumb.
+"Sorry," he said. He was still watching Kageyama. "He's never done that. Not once since he came." He put his hands back in his lap, and then he laughed and wiped one eye with his thumb.
 
 Ennoshita, on Sho's other side, said, "He looks like he's going to be sick."
 
@@ -144,7 +144,7 @@ On the court Kindaichi was looking at Kageyama.
 
 "Hah," said Ukai, and sat back on the bench.
 
-Takeda-sensei bent down to him. "Ukai-kun. Was that the signal? The finger?"
+Takeda-sensei bent down to him. "That was the finger, wasn't it, Ukai-kun? Hinata-kun didn't shout, so the tall boy had nothing to listen to."
 
 "Yeah." Ukai rubbed his mouth. "Sensei, you ever watch baseball? Picture a pitcher who yells *fastball!* before every fastball. That was Hinata, all of set 1.
 

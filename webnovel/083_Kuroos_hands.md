@@ -4,6 +4,8 @@ The fifth night was hot and still. The moths were thicker around the lights than
 
 At dinner Tsukishima wasn't at Karasuno's table. Yamaguchi was, in his usual place, with his chopsticks in his hand and his rice untouched, looking at the empty place beside him, and then at the door, and then at the empty place again.
 
+"He said he'd eat later," said Yamaguchi, when Tanaka asked. "He never eats later."
+
 Sho saw it, ate his rice, and at 7:40 went to the third gym.
 
 ---

@@ -30,11 +30,11 @@ The second hit him on the shoulder and went into the stage.
 
 On the third, he crossed out the line, and Bokuto turned in the air, the way he had on the first day, and hit the line. It went past Sho's right hand so close he felt the air of it.
 
-"Three!" said Bokuto. "HEY! Four!"
+"Three!" said Bokuto. "Hey! Four!"
 
 "You're counting the wrong thing, Bokuto-san," said Akaashi.
 
-"I'm counting the GOOD thing!"
+"I'm counting the *good* thing!"
 
 By the twentieth ball Sho had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's at Seijoh, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it. He wanted to hit a ball like that one day, with his own arms.
 
@@ -54,7 +54,7 @@ Sho was flat on his back on the gray-gold floor with his arms out, looking up at
 
 At 9:20, after the fiftieth ball, Sho got up and bowed to all of them and said thank you, and that he had to go.
 
-"GO?" said Bokuto. "We've only done fifty!"
+"Go?" said Bokuto. "We've only done fifty!"
 
 "I'm sorry. I promised somebody. 9:30."
 
@@ -66,7 +66,7 @@ Bokuto looked at him, and then at the clock over the stage, and then back at him
 
 On the fourth morning, at 6:05, he passed Yaku's ten again. It took him two tries. Yaku counted it out loud to the end, and said, "Hm," and turned around and served at Lev.
 
-The games that day went badly, though less badly than the first day. Hinata and Kageyama still weren't speaking. Hinata still jumped with his eyes open, and still got up off the floor every time with his jaw clenched and went again. Kageyama still couldn't make the ball stop at the top. Sho played his pieces, a rotation here and a rotation there, and passed Ubugawa's servers, and some of his passes went to the setter now. When Ubugawa's #9 came on to serve, he looked at Sho first, and then away.
+The games that day went badly, though less badly than the first day. Hinata and Kageyama weren't speaking. Hinata jumped with his eyes open and got up off the floor every time with his jaw clenched to go again, and Kageyama couldn't make the ball stop at the top. Sho played his pieces, a rotation here and a rotation there, and passed Ubugawa's servers, and some of his passes went to the setter now. When Ubugawa's #9 came on to serve, he looked at Sho first, and then away.
 
 At 7:40 Sho went back to the third gym.
 
@@ -114,7 +114,7 @@ Kuroo looked over his shoulder at Sho and grinned.
 
 The second came ten balls later, the same way: Kuroo's hands, the edge of the shadow, up.
 
-"Two!" said Bokuto. "AKAASHI! Two! He wants fifty!"
+"Two!" said Bokuto. "Akaashi! Two! He wants fifty!"
 
 "He doesn't want fifty, Bokuto-san."
 
@@ -151,5 +151,9 @@ Bokuto's head came up. His feet moved before he'd decided anything, one step, tw
 Sho had sulked like that, once. At nineteen, in a white shirt with a navy 5 on it, after a ball he should have killed. Somebody had set him the next one a fraction higher than usual. He'd never asked who decided that, or why.
 
 Kuroo got up off the floor, dusting his shorts, and went back to the net.
+
+Twenty balls later Bokuto hit one so hard through Lev's hands that he lay down flat on the floor afterward with his arms out, grinning up at the lights. Lev asked him why he never tipped, when tipping was so much easier.
+
+"I tip when it's boring," said Bokuto, to the lights. "The big one, you hit. That's the whole point of the big one."
 
 At 9:20 Sho bowed and went to call his sister, and Bokuto shouted after him across the dark grass, "Four! Tomorrow you dig four!"

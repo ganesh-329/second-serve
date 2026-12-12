@@ -36,9 +36,13 @@ Hinata wanted every ball. "Again! Daichi-san, again!" After the sixth shank in a
 
 "So I'm FIXING it," Hinata said, and got back in line.
 
+"Good!" Nishinoya pointed at him from the back court with his whole arm. "And don't go thinking I'm a libero because I'm short, Shoyo. If I was two meters tall, I'd still be a libero. Nobody else on the court gets to be the one who keeps it off the floor."
+
+Hinata stared at him as if he'd been handed something. "...Cool," he breathed, and Nishinoya grinned up at the lights.
+
 For the first twenty balls Hinata was a disaster in the ordinary way and Sho was a disaster in a well-informed way.
 
-He knew what he was doing wrong. He knew every time. The ball came off Daichi's hand, and he watched it, and his head did the work, line, speed, spin, where it would land, and by the time the answer arrived the ball was already past the moment, and his feet were late, and the platform came up a beat behind, and the ball came off it sideways.
+He knew what he was doing wrong. He knew every time. The ball came off Daichi's hand, and he watched it, and his head did the work: line, speed, spin, where it would land. By the time the answer arrived, the ball was already past the moment. His feet were late, his arms came up a beat behind, and the ball came off them sideways.
 
 That was the first thing.
 

@@ -42,7 +42,7 @@ Daichi served at 13-11 and won one more, 14-11. Then Seijoh sided out, 14-12, an
 
 Sho went. He knew before he left the floor that it was short. The ball came out to him a little low because Kageyama had been off balance, and Kindaichi was already there in front of him, tall, with his arms all the way over the net, and the blocker beside him closing in.
 
-The block was tall and closed. The one thing he could reach was Kindaichi's outside hand, the one nearest the antenna, held a little stiff, a little turned.
+The block was tall and closed. The one thing he could reach was Kindaichi's outside hand, the one nearest the antenna, held stiff and turned in.
 
 Sho hit it at that hand with everything his shoulder had. It went off Kindaichi's little finger and out past the antenna, high, into the balcony rail.
 
@@ -100,7 +100,7 @@ Sho ran it back, fast. Oikawa had watched him shank a pass off his arm into the 
 
 *He picked the one who'd mind most,* Sho thought.
 
-Some small, shameless part of him was a little offended. The rest of him was taking notes.
+The shameless part of him was offended. The rest of him was taking notes.
 
 The whistle went.
 
@@ -150,7 +150,7 @@ Oikawa looked at the new shape from behind the end line, and his smile changed, 
 
 He served. The moment his hand hit the ball, Daichi slid over until he was covering almost half the back of the court by himself, his arms already out.
 
-It was softer. Only a little. To get the ball past Daichi's arms to Tsukishima, he'd had to take some of the power off it, and Tsukishima got his arms under it and it went up. It went high, and floated, and drifted back over the net, slow and easy.
+It was a little softer. To get the ball past Daichi's arms to Tsukishima, he'd had to take some of the power off it, and Tsukishima got his arms under it and it went up. It went high, and floated, and drifted back over the net, slow and easy.
 
 A free ball. For Seijoh.
 

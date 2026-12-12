@@ -16,9 +16,9 @@ Kageyama didn't even have to set. Hinata was in the air already, at the net, and
 
 A ball boy rolled the ball back to Sho, which meant he was still serving.
 
-He bounced it once. Somewhere on the bench, he could hear Tanaka yelling "THAT'S MY SERVE, THAT'S MY RETROACTIVE SERVE," and Ukai telling him to sit down.
+He bounced it once. Somewhere on the bench, he could hear Tanaka yelling "THAT'S MY SERVE! HE'S SERVING MY SERVES!" and Ukai telling him to sit down.
 
-Second serve. Same toss, same jump, same freeze. This one went deep, to zone 1, in the back right, and their libero passed it clean, and Tokonami's setter went to the #4, and the #4 hit it with everything he had into Daichi's arms. Daichi dug it straight up. Kageyama set Asahi, coming from the back row. Asahi hit it so hard the Tokonami bench flinched.
+Second serve. Same toss, same jump, same freeze. This one went deep, into the back right corner. Their libero passed it clean, Tokonami's setter went to the #4, and the #4 hit it with everything he had into Daichi's arms. Daichi dug it straight up. Kageyama set Asahi, coming from the back row. Asahi hit it so hard the Tokonami bench flinched.
 
 24-13. Match point.
 
@@ -28,7 +28,7 @@ The third serve was the best of the three. Flat, low, aimed right at the seam be
 
 24-14.
 
-"OI!" Nishinoya yelled at the floor, at the ball, at the sky. "WHY NOW?!"
+"Oi! Why now?!" Nishinoya yelled at the floor, at the ball, at the sky. "That was the best one!"
 
 "We'll get the next one," said Daichi, and smiled at Nishinoya until Nishinoya stopped yelling.
 
@@ -36,7 +36,7 @@ The third serve was the best of the three. Flat, low, aimed right at the seam be
 
 At the sideline, Ukai lifted the number paddle. Tanaka was already off the bench, sprinting.
 
-"MY SPOT," said Tanaka, slapping Sho's hand on the way past. "Retroactively."
+"MY SPOT," said Tanaka, slapping Sho's hand on the way past. "And my serves."
 
 Sho sat down on the bench next to Ennoshita.
 
@@ -106,7 +106,7 @@ On the Date Tech court, the other team's outside hitter swung, and three green j
 
 "That's copying."
 
-"Copying correctly is an underrated skill, Tsukishima-kun."
+"Yes," said Sho. "I copy everything. You've watched me do it all spring."
 
 Down on the court, the big middle blocked again. A different hitter, the same result, the ball on the floor. He walked back to his spot with no expression at all.
 

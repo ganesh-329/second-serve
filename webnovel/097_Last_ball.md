@@ -78,15 +78,15 @@ They lined up at the net.
 
 Bokuto got to him and grabbed his hand in both of his and pulled Sho half over the net by it.
 
-"13! YOU WERE THERE!" He was shouting from thirty centimeters away. "YOU WERE RIGHT THERE! I TURNED, AND I LOOKED, AND YOU WERE ALREADY STANDING THERE! HOW DID YOU KNOW?"
+"13! YOU WERE THERE!" He was shouting from thirty centimeters away. "You were right there! I turned, and I looked, and you were already standing there! How did you know?"
 
 "I dug you for five nights, Bokuto-san."
 
-"YOU KNEW IT WAS LINE!"
+"You knew it was line!"
 
 "Yes."
 
-"AND IT STILL WENT THROUGH YOU!" Bokuto said it like the best news he'd had all summer. He let go of Sho's hand and grabbed both his forearms instead and turned them over and looked at the red patches. "HA! LOOK! THAT'S ME! THAT'S MY BALL!" He let go and pointed at Sho with his whole arm. "Get bigger arms! Then come to Nationals and dig that! And then I'll hit a better one!"
+"And it still went through you!" Bokuto said it like the best news he'd had all summer. He let go of Sho's hand and grabbed both his forearms instead and turned them over and looked at the red patches. "Ha! Look! That's me! That's my ball!" He let go and pointed at Sho with his whole arm. "Get bigger arms! Then come to Nationals and dig that! And then I'll hit a better one!"
 
 "Bokuto-san," said Akaashi, from further down the line. "Shake hands with the rest of them."
 
@@ -172,7 +172,7 @@ The road went up steep between the long grass, and his legs were fine, his legs 
 
 "I know, senpai," said Sho, and went on laughing.
 
-"HE'S BROKEN!"
+"He's broken!"
 
 "He's FINE," said Noya, and then he started laughing too, for no reason except that Sho was, and then Tanaka was too, red in the face, all the way up.
 

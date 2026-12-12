@@ -186,7 +186,7 @@ He was smiling.
 
 He went over to the bench, to his jacket, and took two forms out of the inside pocket. He held one out to each of them.
 
-"Until you can act like teammates," he said, "you're not in this club. Out."
+"This club went to Nationals once," he said. "Now people call us the crows that can't fly. I mean to take this team back there, and I can't do that with two people who fight. Until you can act like teammates, you're not in this club. Out."
 
 "But, Daichi-san..." said Hinata.
 
@@ -204,7 +204,7 @@ Then Kageyama's voice, flat through the door: "Fine. I'll get along with him." A
 
 "KAGEYAMA!"
 
-Daichi slid the door open ten centimeters, looked out, and slid it shut again. The hammering stopped. Daichi breathed out through his nose, and turned to the rest of them, and clapped once.
+Daichi slid the door open ten centimeters and looked out. "You can't touch the ball twice in a row, Kageyama," he said, and slid it shut again. The hammering stopped. Daichi breathed out through his nose, and turned to the rest of them, and clapped once.
 
 "Right," he said. "Warm-up."
 

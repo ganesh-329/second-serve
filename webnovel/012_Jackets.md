@@ -10,7 +10,7 @@ What he had was long arms, legs that were already heavier than they'd been in se
 
 "He's reading you," Sugawara called to Tanaka from the sideline.
 
-"I KNOW HE'S READING ME, SUGA-SAN."
+"I know he's reading me, Suga-san!" Tanaka called back, with his eyes on Sho.
 
 Kageyama was reading too, and he was getting better every rally.
 
@@ -182,7 +182,7 @@ Then Kiyoko came in with a cardboard box.
 
 She nodded, set the box on the bench, and opened it. Inside, folded flat, were black jackets.
 
-Hinata made a sound like a kettle.
+Hinata said "Ohhhh," all on one breath, and went up on his toes, and stayed there.
 
 She handed them out one by one. Hinata. Kageyama. Tsukishima. Yamaguchi. Then she held the last one out to Sho, and he took it in both hands.
 

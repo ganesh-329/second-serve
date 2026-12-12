@@ -120,9 +120,9 @@ Iwaizumi was at the end of the hallway in the same jacket, with a ball under his
 
 "Warm-up. Now."
 
-"Iwa-chan. I was being friendly."
+"Iwa-chan. He started it."
 
-"You were being a pain." Iwaizumi came down the hallway, took a handful of the back of Oikawa's jacket and started walking with it. He looked at Sho on the way past. "Ignore him."
+"He's filling bottles." Iwaizumi came down the hallway, took a handful of the back of Oikawa's jacket and started walking with it. He looked at Sho on the way past. "Ignore him."
 
 "Rude," said Oikawa, going backward. He lifted the can at Sho. "Today's from very close, Kiyose-kun. Like I said."
 
@@ -166,13 +166,13 @@ Then Karasuno got a pass up, and Hinata, Asahi and Tanaka all ran in for it at o
 
 He landed and looked across the net at Oikawa, and his face didn't move.
 
-On the bench, Suga let out a laugh through his nose. "He's copying."
+On the bench, Suga grinned. "He's copying."
 
 Kageyama went back to serve after that. He bounced the ball, looked at Oikawa again, and hit it with everything he had. It went long by a meter. He stood at the end line with his hand still up.
 
 "Don't," said Ukai, under his breath. "Don't play his game."
 
-Seijoh sided out on the next rally, and a few rallies after that it was Oikawa's turn to serve. He bounced the ball twice, held it out in both hands, and the gym went quiet the way it had the day before.
+Seijoh sided out on the next rally, and a few rallies after that it was Oikawa's turn to serve. He bounced the ball three times, held it out in both hands, and the gym went quiet the way it had the day before.
 
 He hit it at Nishinoya.
 
@@ -182,9 +182,9 @@ Oikawa was watching Hinata land.
 
 Hinata always yelled when he ran in. *Bring it* meant the fast quick, the one he jumped for before the ball was even set. *Send it* meant a slower ball, one that might go to him or to somebody else. He'd done it since April, every morning, at full volume, and Sho had stopped hearing it weeks ago.
 
-"Why'd he serve it at Noya?" said Takeda-sensei. "Noya's our best receiver. Was that a mistake?"
+"He served it at Noya on purpose," said Takeda-sensei slowly. "Our best receiver. If he gets an ace off Noya-kun, all of us feel it."
 
-"Nope," said Ukai. "On purpose. If he gets an ace off our libero, the whole team feels it. Worth trying."
+Ukai looked at him sideways. "Yeah. That's it exactly, Sensei. Worth trying, from his side."
 
 Takeda-sensei wrote it down.
 

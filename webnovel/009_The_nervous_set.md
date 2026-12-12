@@ -22,7 +22,7 @@ Kageyama served again, at the corner. Tsukishima took it. Yamaguchi's set drifte
 
 "Sorry, Tanaka-senpai!"
 
-"WATCH WHERE YOU'RE GOING!"
+"Watch where you're going!" Tanaka rubbed his shoulder. "Call it! Yell 'mine' and I'll get out of your way!"
 
 Yamaguchi's careful underhand serve floated over the tape, Hinata passed it badly, and Tanaka hit Kageyama's tight set into Tsukishima's hands. Yamaguchi's next serve went into the net. He stood at the end line looking at the net as if it had moved.
 
@@ -98,7 +98,7 @@ It was the first ball he'd hit right in this body. His palm stung. He could feel
 
 Tanaka shook his hand out and stared at it. Then he looked at Sho through the net, and his face went from shock to outrage to an enormous, gleeful grin.
 
-"You used me," Tanaka said. "You USED my hand."
+"You used me," Tanaka said. "You *used* my hand."
 
 "Sorry, senpai."
 
@@ -212,7 +212,7 @@ Yamaguchi served. Kageyama set Hinata again, faster. Hinata missed it by more. 1
 
 "You're too slow!"
 
-"YOU'RE TOO FAST!"
+"You're too fast!"
 
 "If you'd just keep up, I wouldn't have to..."
 

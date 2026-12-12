@@ -8,7 +8,7 @@ The captain with the band went up to block Asahi early in the set and missed by 
 
 At 13-13, after the number 6 put one past Daichi's hip, Ukai said, "Kiyose. Now."
 
-Sho went to the substitution zone. The buzzer went, and Tanaka came off at a jog and slapped his hand hard enough to sting.
+Sho went to the substitution zone. The buzzer went. Tanaka came off at a jog, caught Sho's hand on the way past and squeezed it once.
 
 "Go."
 
@@ -180,7 +180,7 @@ Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 
 "Yeah," said Suga, and pulled his jacket on.
 
-*His foot,* thought Sho. *Match point, and Noya-senpai kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
+*His foot,* thought Sho. *Match point, and Noya-san kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
 
 ---
 
@@ -208,7 +208,7 @@ Down on the court Seijoh's girls had started up before the first serve. "OIKAWA-
 
 "He's got fans," said Shimada.
 
-Oikawa bounced the ball twice. He held it out in front of him with both hands and stood there. The row of girls went quiet without anyone telling them to, and then most of the building did.
+Oikawa bounced the ball three times. He held it out in front of him with both hands and stood there. The row of girls went quiet without anyone telling them to, and then most of the building did.
 
 He tossed it. It went up high and out in front of him, spinning, and he went after it in four long steps. He hit it at the very top of his jump, and the ball crossed the net, hit the receiver's forearms and went off them into the second-floor seats on the far side.
 
@@ -226,7 +226,7 @@ Yamaguchi hadn't moved. "It's the same," he said.
 
 "Yeah. Watch the next one."
 
-Oikawa got the ball back from the ball boy and walked back to the end line. Two bounces. Both hands. Toss.
+Oikawa got the ball back from the ball boy and walked back to the end line. Three bounces. Both hands. Toss.
 
 "Look at his feet," said Shimada. "The ball comes down where he's already going. If it's off even a bit, he has to reach, and then it's just a hard ball. Still hard. But they can get it." The ball hit the floor inside the end line before anyone on the other side moved. "That one they can't."
 
@@ -254,4 +254,4 @@ Yamaguchi nodded. Then he looked down the rail past Sho, to the stairs. Tsukishi
 
 "There was a line."
 
-Tsukishima came and leaned on the rail on Yamaguchi's other side. Shimada started telling Sho where Takinoue had probably gone to eat and how long he'd be. Down on the court Oikawa had the ball again, and he bounced it twice.
+Tsukishima came and leaned on the rail on Yamaguchi's other side. Shimada started telling Sho where Takinoue had probably gone to eat and how long he'd be. Down on the court Oikawa had the ball again, and he bounced it three times.

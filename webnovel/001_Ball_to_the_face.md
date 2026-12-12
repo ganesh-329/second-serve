@@ -36,7 +36,7 @@ Shouting came out of the second gym.
 
 "Then why is it going over there?"
 
-"BECAUSE YOU SERVED IT WEIRD!"
+"Because you served it weird!"
 
 The big sliding door was half open. Sho slowed down, because it was the way to the gate and the voices were in the way, and because one of them sounded about to cry.
 
@@ -112,7 +112,7 @@ Something warm ran out of his nose and over his lip.
 
 "It was your receive," said a voice from the doorway.
 
-"I KNOW IT WAS MY RECEIVE."
+"I *know* it was my receive!"
 
 Sho sat up.
 

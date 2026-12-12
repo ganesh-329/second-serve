@@ -70,7 +70,7 @@ Ukai's marker stopped on the whiteboard, and he lowered it. "Who told you that?"
 
 "I'd like to know," said Takeda-sensei, sincerely.
 
-"Sensei, NO," said Ukai.
+"Sensei, no," said Ukai.
 
 He turned back to Sho and narrowed his eyes.
 
@@ -88,7 +88,7 @@ Ukai jabbed the marker at him. "You. Receive. After practice, every day until th
 
 "Teacher's pet," Tsukishima murmured, from the back.
 
-"Pets get fed, Tsukishima-kun," Sho said. "It's strategy."
+"Yes," said Sho. "Coach, can I start tonight?"
 
 Yamaguchi snorted, then clapped a hand over his mouth. "Sorry, Tsukki."
 
@@ -108,7 +108,7 @@ Sho passed it. "My shoulders are perfect."
 
 "Kinoshita-san," said Sho, between balls, "are you counting my sins?"
 
-"Somebody has to."
+"Somebody has to. I had fourteen yesterday."
 
 "Ennoshita told us to count," said Narita.
 
@@ -122,7 +122,7 @@ They did it for twenty minutes. By the end, Kinoshita had stopped counting out l
 
 "Eleven," Kinoshita said.
 
-"Narita," said Sho, wiping his face on his shirt, "you're my favorite."
+"Narita-san," said Sho, wiping his face on his shirt, "you're my favorite."
 
 "I didn't do anything," said Narita.
 
@@ -208,11 +208,11 @@ On Friday, Tanaka decided it was his turn. He set up on the other side of the ne
 
 "Senpai," said Sho, picking himself up, "you're being mean."
 
-"I'm TEACHING. Get your hands up. You hit like a pancake."
+"I'm TEACHING. I watched your shoulders the whole time. They tell me where it's going."
 
-"A pancake doesn't have hands."
+"What do I do about it?"
 
-"EXACTLY."
+"Figure it out. AGAIN."
 
 On the walk to the club room afterward, Tanaka slung his towel over his shoulder and said, to the hallway ceiling, "Don't think I'm thanking you for the foot thing."
 
@@ -262,7 +262,7 @@ Sho turned around. "You're counting too?"
 
 "Noya says debts are sacred." Asahi rubbed the back of his neck. "He has a notebook."
 
-"Noya-senpai has a NOTEBOOK?"
+"Noya-san has a *notebook*?"
 
 "It's mostly drawings of Kiyoko-san."
 

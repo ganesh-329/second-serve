@@ -8,7 +8,7 @@ He went downstairs in his socks with his bag over his shoulder, planning to be g
 
 His mother stood at the counter in her cardigan, pressing rice between her palms. Two onigiri already sat on a plate, wrapped in plastic. A third was taking shape.
 
-He looked at her hands before she said anything. They were pink from the hot rice, and they were turning the ball of it the way they did for salmon, with the dent pressed in the middle for the filling, and the little pot of flaked salmon was open on the counter beside the cutting board, and the umeboshi jar was still in the fridge door with its lid on.
+He looked at her hands before she said anything. They were pink from the hot rice, and they were turning the ball of it the way they did for salmon, with a dent pressed in the middle for the filling. The little pot of flaked salmon was open on the counter beside the cutting board, and the umeboshi jar was still in the fridge door with its lid on.
 
 "Mom. It's 4:40."
 

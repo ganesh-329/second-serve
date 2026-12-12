@@ -60,7 +60,7 @@ It hit the floor a step from Sho's right foot.
 
 "Kiyose!" said Noya.
 
-"I know."
+"I saw it," said Sho. "Too late."
 
 It happened again at 5-7. The hole was smaller than the ones in Tokyo, and Kenma found it.
 
@@ -98,7 +98,7 @@ Tanaka landed, and turned around, and found Sho in the back row, and pointed at 
 
 "It was my feet, senpai," said Sho.
 
-"FEET, FACE, SAME THING!" Tanaka was beaming. "FACE LIES! I KNEW YOU HAD IT IN YOU!"
+"FEET, FACE, SAME THING!" Tanaka was beaming. "Those are MY words! I KNEW YOU HAD IT IN YOU!"
 
 On the other side of the net, Kenma stood very still, looking at the place on the floor where Kuroo's quick should have landed. Then he looked at Sho's feet.
 
@@ -130,7 +130,7 @@ It went up. Tsukishima, who had turned around to watch it drop, caught Sho's eye
 
 15-15.
 
-"FACE LIES!" bellowed Tanaka, from the other end of the court, at nobody in particular, with his fists in the air.
+"HE WENT BEFORE IT MOVED!" bellowed Tanaka, from the other end of the court, at nobody in particular, with his fists in the air. "DID YOU SEE THAT? BEFORE!"
 
 ---
 

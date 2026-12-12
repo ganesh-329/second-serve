@@ -24,7 +24,7 @@ He closed the notebook.
 
 ---
 
-The bus pulled into Nasukogen service area at 9:20, for the toilets and the vending machines. Ukai went straight to the smoking corner. Takeda-sensei went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't.
+The bus pulled into Nasukogen service area at 9:20, for the toilets and the vending machines. Ukai went straight to the smoking corner. Takeda-sensei went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't. "You played all weekend," Takeda-sensei told him, feeding coins into the machine. "All I did was sit and write things down. Let me do the part I can do."
 
 Sho walked to the end of the car park, where the light from the shop didn't reach and the trucks stood in a long dark row with their engines ticking, and called home.
 

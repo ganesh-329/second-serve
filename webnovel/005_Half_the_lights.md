@@ -8,7 +8,7 @@ It was about a meter out.
 
 Tanaka had stopped laughing. He was looking at the back wall, then at Sho, and his jaw had gone tight. It was the look of a hitter who wanted to hit one harder.
 
-"Sugawara-san," Tanaka said, already walking to the line. "Set me one."
+"Suga-san," Tanaka said, already walking to the line. "Set me one."
 
 Sugawara set. Tanaka took three hard steps and went up, and his arm came through like a whip, and at the very top his wrist turned over and the ball went cross-court, sharp, inside the line, into the floor with a crack.
 
@@ -208,7 +208,7 @@ Sho stood against the door frame between the kitchen and the hall, in his socks.
 
 He wrote it next to the line, small. *182. Apr.*
 
-There were other lines under it. Sho had forgotten they were there. They went down the frame in steps, lower and lower and closer together, some of them labeled in his father's handwriting and some in his mother's, and beside his were Mio's, on the other side of the frame, in pink felt-tip at first and then in pencil. The lowest of his was at about the height of his hip. *Sho four.*
+There were other lines under it. Sho had forgotten they were there. They went down the frame in steps, lower and lower and closer together, some labeled in his father's handwriting and some in his mother's. Mio's were on the other side of the frame, in pink felt-tip at first and then in pencil. The lowest of his was at about the height of his hip. *Sho four.*
 
 "Mm," said his father. He put the tape measure and the pencil in the drawer, and the dictionary on the shelf, and sat down, and unfolded the newspaper.
 

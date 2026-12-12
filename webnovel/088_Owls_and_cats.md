@@ -42,7 +42,7 @@ Akaashi's face didn't change. He walked over, picked up the ball and looked down
 
 Akaashi set him again. The wall went up. Hinata hit into it. The ball came down at his feet. Lev shouted with delight and Kuroo said "Nice, Lev," and Tsukishima came down off the block with his face shut, and Hinata picked himself up and went back to the left side, breathing hard, with his jaw set.
 
-The third time, before Akaashi could toss, Bokuto came over and crouched beside Hinata and said something, low, with his hands moving. Sho was too far away to hear it. One of Bokuto's hands made a fist, and then opened, and pushed forward, slowly, soft.
+The third time, before Akaashi could toss, Bokuto came over and crouched beside Hinata and said something, low, with his hands moving. Sho was too far away to hear most of it. He heard the end, because Bokuto's voice never stayed low for long: "...like you're going to smash it right through their faces! And then you don't!" One of Bokuto's hands made a fist, and then opened, and pushed forward, slowly, soft.
 
 Sho looked away, at the moths going around the nearest light, and kept his eyes there until he heard Akaashi's hands on the ball.
 

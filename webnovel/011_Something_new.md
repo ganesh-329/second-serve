@@ -184,7 +184,7 @@ Hinata was at the post, on his own side, hanging on to it with both hands, looki
 
 "I promised."
 
-"I KNOW." Hinata hung off the post, bouncing on his toes, his cheek still red where the ball had hit it. "I'm still going to win. Just so you know."
+"I know!" Hinata hung off the post, bouncing on his toes, his cheek still red where the ball had hit it. "I'm still going to win. Just so you know."
 
 "I know."
 

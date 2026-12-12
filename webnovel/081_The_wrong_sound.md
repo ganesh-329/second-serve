@@ -66,7 +66,7 @@ Ukai looked across the court at #9, who was shaking his arms out at his sides as
 
 "Hm," said Ukai. "Keep doing it. And get your feet sorted. They found you in two serves."
 
-Karasuno went up the hill. Halfway up, out of breath, with his legs gone heavy, Sho noticed he was smiling, with no reason he could have given Tanaka, who was beside him, gasping, and looking at him as if he'd gone mad.
+Karasuno went up the hill. Halfway up, out of breath, with his legs gone heavy, Sho was muttering his footwork for the next serve under his breath, step by step, and Tanaka, beside him, gasping, looked at him as if he'd gone mad.
 
 ---
 
@@ -74,9 +74,9 @@ At 9:30 he called home from the bench outside the dining hall, under a light wit
 
 "Who'd you play," said Mio.
 
-Five games, he told her, five lost, and five times up the hill. He told her about the hill, and Yaku, and Lev, and what Lev had said about old men, and she laughed so hard she had to put the phone down.
+Five games, he told her, five lost, and five times up the hill. He told her about the hill, and Yaku, and Lev, and what Lev had said about old men, and she wanted to know exactly how tall Lev was, in centimeters, so she could write it down.
 
-"Okay," she said, when she'd picked it up. "Eyes."
+"Okay," she said. "Eyes."
 
 "Once. Against Ubugawa. It stayed for two rallies. On its own. It's never done two on its own."
 
@@ -131,6 +131,8 @@ Yaku picked up another ball and looked at it, and then at Sho, and nodded once.
 That night, after the bath, the lights were on in the third gymnasium, the old one at the edge of the campus, by the trees.
 
 Kuroo had mentioned it at the gate on the first morning, the way he mentioned everything, like bait: Fukurodani's captain practiced there every night after dinner until somebody dragged him out. You could hear it from the corridor, the long roaring approach, the crack of the hand on the ball, and a voice, enormous, delighted, shouting into the dark.
+
+Halfway back from the bathhouse Tsukishima passed him going the other way, with his headphones in his hand. He tipped his head at the lit gym. "They're at it again," he said. "Walk fast."
 
 Sho was coming back from the bathhouse with his towel around his neck when the side door of the third gym banged open and a figure filled it, backlit, hair sticking up in two gray and black points like horns.
 

@@ -218,7 +218,7 @@ Tanaka went the color of paper. Sugawara looked at the ceiling. Hinata made a sm
 
 Daichi let it sit. Then he picked up a ball and walked to the sideline. "Warm-ups. Ten minutes."
 
-"He knew," Tanaka whispered. "He knew the WHOLE TIME."
+"He knew," Tanaka whispered. "He knew the *whole time*."
 
 "Of course he knew," said Sugawara. "He's Daichi."
 
@@ -247,6 +247,10 @@ On Sho's side of the net, Tsukishima stretched his arms over his head and looked
 "Can they?"
 
 Hinata could. His ears had gone red. Kageyama's shoulders had gone tight.
+
+So could Tanaka. He walked straight up to the net with his chin out. "Oi. Glasses. Keep talking. We're going to pulverize you, and then you can say it again."
+
+"Tanaka," said Daichi, from the sideline, and Tanaka took one step back from the net, and only one.
 
 Daichi blew the whistle. It was best of three sets, to 25. Tsukishima served first, an easy float, hit with no spin so it wobbled.
 

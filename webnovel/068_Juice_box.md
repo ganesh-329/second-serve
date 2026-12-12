@@ -6,7 +6,7 @@ Sho was coming back up from the school store with a melon bread and a carton of 
 
 The corridor went quiet around her as she came. Third years didn't come to the first-year floor. Every first year in the school knew Shimizu Kiyoko of the volleyball club by sight, and none of them had ever expected her to look at them.
 
-1-2. 1-3. At 1-4 Tsukishima, at the window with his milk tea, raised his eyebrows a fraction and lowered them again. Yamaguchi stood up straighter.
+1-2. 1-3. At 1-4 Tsukishima, at the window with his milk tea, raised his eyebrows a fraction and lowered them again. Yamaguchi stood up straighter. "Tsukki," he whispered, "what's she doing on our floor?" Tsukishima drank his milk tea.
 
 At 1-5 Kiyoko stopped. She looked past the door, down the corridor toward Sho, at three girls coming back from the vending machines with juice boxes. The two on the outside were talking. The one in the middle, a small girl with light hair tied up on one side, was listening, holding her juice box in both hands and laughing a beat after the others.
 
@@ -50,7 +50,7 @@ Her friends steered her into the classroom. At the door she saw Sho, standing as
 
 "Are they..." She held the juice box to her chest. "Are they scary?"
 
-"They're loud," Sho said. "Tanaka-senpai makes faces. He means them nicely. Hinata shouts about everything. Noya-senpai is short and shouts louder than Hinata." He thought some more. "Kiyoko-san's the quietest one there. When she says something, everybody stops."
+"They're loud," Sho said. "Tanaka-senpai makes faces. He means them nicely. Hinata shouts about everything. Noya-san is short and shouts louder than Hinata." He thought some more. "Kiyoko-san's the quietest one there. When she says something, everybody stops."
 
 Yachi looked at him, then bowed quickly, a small bob from the waist, and let her friends pull her to her desk.
 

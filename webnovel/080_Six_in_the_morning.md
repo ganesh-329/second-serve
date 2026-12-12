@@ -100,7 +100,7 @@ Sho went and stood on the far court, three meters to Lev's left. Lev looked down
 
 "Yes."
 
-"For THIS?"
+"For *this*?"
 
 "Yes."
 

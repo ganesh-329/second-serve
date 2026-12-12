@@ -96,6 +96,8 @@ Asahi hated it for about ten serves. The eleventh went in hard and flat, into th
 
 Asahi's ears went red, and he took another ball from the basket.
 
+At the net behind them Nishinoya had talked Tanaka into hitting for him. He was jumping from behind the three-meter line and setting with his fingers in the air, which a libero may only do from back there, and half his sets were coming down short. "Too low!" Noya yelled, before Tanaka had even landed. "Ryu! When it's bad, you tell me it's bad! Don't just hit it!"
+
 ---
 
 In the second game, against Shinzen, Ukai noticed Tsukishima.

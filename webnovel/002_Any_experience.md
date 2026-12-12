@@ -32,7 +32,7 @@ At ten to six, Kageyama walked to the net and tossed a ball straight up, high, f
 
 Hinata went after it.
 
-He ran in from the three-meter line, painted across the floor that far back from the net. Three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe, and his hand went up past the tape, and past it, and his whole head came above the net, and at the top his hand came around and slapped the ball down into the floor on the other side with a bang that went around the roof.
+He ran in from the three-meter line, painted across the floor that far back from the net. Three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe. His hand went up past the tape, and past it, until his whole head was above the net, and at the top his hand came around and slapped the ball down into the floor on the other side. The bang went around the roof.
 
 Satoshi knew what a good jump looked like. Sho sat on the step with the tissues in his nose and tried to work out where that one had come from, and the numbers wouldn't add up.
 
@@ -60,7 +60,7 @@ Sugawara held out his hand, still smiling, and waited. Sho looked at the ball, a
 
 Home was six minutes. He ran it in four.
 
-His legs wanted to, so he let them, and he went up the hill past the dry cleaner's and the shrine with the one stone fox and the house with the dog that barked at everybody, and he ran past it with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. A year of soccer and a year of swimming laps had left his lungs in better shape than the rest of him, and he noticed that, and kept going.
+His legs wanted to, so he let them. He ran up the hill past the dry cleaner's, the shrine with the one stone fox and the house with the dog that barked at everybody, with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. A year of soccer and a year of swimming laps had left his lungs in better shape than the rest of him, and he noticed that, and kept going.
 
 At the corner by the vending machine the streetlight had just come on. He stopped under it and looked at his hands again. Normal hands. A bit big. No calluses.
 

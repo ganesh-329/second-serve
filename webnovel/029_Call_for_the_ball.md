@@ -146,7 +146,7 @@ Kageyama looked down at Hinata.
 
 Hinata sat up slowly, the towel over his nose. He didn't deny it.
 
-Tsukishima, a few meters away, said something dry about how a decoy dreaming of being the ace was very touching. Kageyama ignored him. Sho stayed where he'd stepped back to. Half the team was standing around them by then, and this wasn't the kind of thing you walked off from in the middle of a court.
+"A decoy who wants to be the ace," said Tsukishima, a few meters away. "How touching." Kageyama ignored him. Sho stayed where he'd stepped back to. Half the team was standing around them by then, and this wasn't the kind of thing you walked off from in the middle of a court.
 
 "You can't be the ace," said Kageyama. "Not yet. You can't receive, and the ace has to hit the ball when everything's gone wrong. That isn't you."
 

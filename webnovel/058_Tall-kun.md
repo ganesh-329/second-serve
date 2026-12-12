@@ -98,7 +98,7 @@ The water in the pipe behind the sink ticked.
 
 Oikawa smiled, the small one. "Somebody found out."
 
-"Oi. Shittykawa."
+"Oikawa."
 
 Iwaizumi had come down the hallway. He'd been at the far end long enough to see that, and he looked at Oikawa's knee now, and then at Sho, and at the can, and at Sho's eyes.
 

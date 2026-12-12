@@ -1,6 +1,6 @@
 # The next bad one
 
-Early in the second set, waiting at the net for Bokuto's run-up, Sho caught himself grinning. That was rare for him in the middle of a set. In the other life he'd only ever found out he'd enjoyed a match afterward, in the dark, watching it back.
+Early in the second set, waiting at the net for Bokuto's run-up, Sho caught himself grinning. It kept happening now, in the middle of sets. In the other life he'd only ever found out he'd enjoyed a match afterward, in the dark, watching it back.
 
 He was on the right side in the front row for the first three rotations, across from Bokuto's left. Akaashi set Bokuto, and Sho went up to block him, and waited, the beat and a half he'd learned, and Bokuto hit it off his hands, and it went up, and Noya dug it, and Kageyama set Tanaka, and Tanaka scored.
 
@@ -70,13 +70,13 @@ There was the sound of a ball hitting a wooden floor very hard, and then quiet, 
 
 He landed on both feet, softly, the left knee straight over the toe, the way his body did it now on its own. His eyes were on the ball, rolling away into the far corner of Fukurodani's court.
 
-Then Hinata hit him.
+Then Hinata got to him.
 
 Hinata came down out of his decoy jump screaming and didn't stop moving and went straight into Sho from the side, both arms, and they went down together on the floor, and Hinata was shouting in his ear, "I GAVE IT TO YOU! I GAVE IT TO YOU! THAT'S ONE! THE NEXT ONE'S MINE! THE NEXT BAD ONE IS *MINE*!"
 
 "Yes," said Sho, flat on his back, with Hinata on his chest. "Yes. It's yours."
 
-"YOU HAVE TO SAY IT!"
+"You have to say it!"
 
 "The next bad one is yours."
 
@@ -92,7 +92,7 @@ On the other side of the net, Bokuto was standing with his hands on his hips, st
 
 "HEY," said Bokuto, slowly. Then louder. "HEY. HEY HEY HEY!" He spun around to Akaashi. "AKAASHI! 13 GOT THE BAD ONE! THROUGH ME! THROUGH MY HANDS!"
 
-"I saw, Bokuto-san," said Akaashi.
+"Between your hand and Washio-san's, Bokuto-san," said Akaashi.
 
 He was looking across the net, past Bokuto, at the pile on Karasuno's floor, and then at Hinata climbing off the top of it, still shouting about the next bad one. Akaashi's face did almost nothing. Then he looked at Sho, getting up off the floor at the bottom of the pile, and gave him a small nod.
 
@@ -102,7 +102,7 @@ One set all.
 
 Karasuno had taken a set off Fukurodani for the first time all week.
 
-At the set break nobody sat down. They stood around the bench in a knot, breathing hard and grinning. Kiyoko handed out bottles. Sho took his and drank half of it and found that his hands were shaking very slightly.
+At the set break nobody sat down. They stood around the bench in a knot, breathing hard and grinning. Kiyoko handed out bottles, and Yachi came round behind her with the camcorder held to her chest, telling Hinata, very fast, "I got them. All four. Every one that went in." Sho took his bottle and drank half of it and found that his hands were shaking very slightly.
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 

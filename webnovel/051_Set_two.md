@@ -8,7 +8,7 @@ He put his feet a little wider than Noya had told him, and his weight on the fro
 
 So the only questions were where on him, and how fast.
 
-He knew things about this serve. He'd written them down yesterday from the rail, and again this morning, and he could see the page without opening it. Oikawa tossed with his left hand, high and out in front. When the toss drifted right, the serve went cross. When he wanted the seam he looked at it, once, before he started his walk in, and then never again. He hit the top of the ball and it dove late, in the last three meters.
+He knew things about this serve. He'd written them down yesterday from the rail, and again this morning, and he could see the page without opening it. Oikawa tossed with his right hand, high and out in front. When the toss drifted right, the serve went cross. When he wanted the seam he looked at it, once, before he started his walk in, and then never again. He hit the top of the ball and it dove late, in the last three meters.
 
 At the net, Kageyama's right hand went behind his back and closed. A fist. The plain one.
 
@@ -94,6 +94,8 @@ It went past the edge of Iwaizumi's hand without touching it and landed on the s
 
 Iwaizumi came down and looked at his own hand. Then he looked at Oikawa. Oikawa was standing in the back row with his hands on his hips, and his smile had gone. He was looking at Sho the way Sho had been looking at him all day.
 
+"Oi. Shittykawa," said Iwaizumi. "Quit staring at him. Play the whole team."
+
 "WHAT WAS THAT?!" Tanaka grabbed Sho by both shoulders and shook him. "You LOOKED at him! You looked right at the hand and then you hit somewhere else! What was THAT?!" He slapped Sho's back hard enough to rattle his teeth and ran back to his spot, still yelling it.
 
 ---
@@ -104,7 +106,7 @@ The pressure behind Sho's eyes had gone from a thumb to a fist. He let it. He ke
 
 Seijoh passed. Oikawa set the left, to Kunimi. Sho was blocking on the far side from him, too far to get there, but the eye took in Kunimi as he went up, all of him at once, and his arm was slowing. Sho knew before Kunimi touched the ball that he would stop his swing early and tip the ball over Tanaka's block, short and soft, into the empty floor just behind it.
 
-"TIP!" Sho yelled, while Kunimi was still in the air. "Short! Behind Tanaka-san!"
+"TIP!" Sho yelled, while Kunimi was still in the air. "Short! Behind Tanaka-senpai!"
 
 Noya was already running when Kunimi's fingers touched it. He got there with his whole body flat out on the floor, and his hand slid under the ball, palm down, and the ball popped up. Kageyama put it up to Tanaka on the right. Tanaka hit it so hard into the middle of Seijoh's court that the libero ducked.
 
@@ -136,7 +138,7 @@ He thought of Kakashi, the ninja in Naruto with the special eye. *Kakashi always
 
 At the sideline Asahi was on his feet again at the end of the bench, with his eyes on Ukai.
 
-"Coach," said Takeda-sensei. "Kiyose-kun's in the front row now. Isn't Azumane-kun going back on?"
+"Ukai-kun," said Takeda-sensei. "Kiyose-kun's in the front row now. Isn't Azumane-kun going back on?"
 
 "If he goes on now, he goes on for Kiyose, and Kiyose's done for the set. That's the rule." Ukai kept his eyes on the court. Sho was at the left end of the net, close enough to the bench to hear it. "I told Asahi front rotation, and I meant it when I said it. But we've just taken three in a row off them, Sensei, and if I change one thing, I'm scared the whole run goes with it." He let out a breath. "Asahi starts the next set."
 

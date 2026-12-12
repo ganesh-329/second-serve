@@ -48,13 +48,15 @@ It hit his arms like a door. It went up high and off, toward the net, near enoug
 
 On the other side of the net, landing from his serve, Bokuto pointed at him.
 
-"HEY! 13! YOU GOT MY SERVE!" He swung around and found Hinata. "HINATA! YOU'RE NEXT! I'M SERVING AT YOU NEXT!"
+"HEY! 13! YOU GOT MY SERVE!" He swung around and found Hinata. "Hinata! You're next! I'm serving at you next!"
 
 "Bokuto-san. The ball," said Akaashi.
 
 ---
 
 Fukurodani were better, and they played like it: Akaashi's sets disguised, Bokuto hitting everything, Komi, their libero, digging balls that should have been in the floor. Karasuno hung on. Asahi hit two jump serves in, which made Tanaka scream so loud a Shinzen player on the next court dropped a ball. Tsukishima blocked Bokuto once, a clean stuff, and Bokuto stood at the net staring at his own hands, and Tsukishima pushed his glasses up and turned away before anybody could see his face, and Kuroo, watching from the side with the rest of Nekoma, laughed out loud.
+
+"Kuroo-san is going to be unbearable at dinner," said Tsukishima, to nobody.
 
 Hinata and Kageyama tried the new quick six times in the first set.
 
@@ -70,11 +72,13 @@ Hinata hit it past Washio's fingertips, down, into the floor.
 
 Nobody on Karasuno's side moved.
 
-Then Hinata landed and screamed, and Kageyama stood at the net with his hands still up in the shape of the set, and didn't move, and his face did something that Sho had never seen it do, and then it stopped, and he turned around and walked back to his spot as if nothing had happened, with his ears bright red.
+Then Hinata landed and screamed. Kageyama stood at the net with his hands still up in the shape of the set and didn't move. His face did something Sho had never seen it do. Then it stopped, and he turned around and walked back to his spot as if nothing had happened, with his ears bright red.
 
 Sho caught his breath in the back row and got ready for Karasuno's serve.
 
-On the bench, Takeda-sensei was crying again. Ukai sat very straight, with his arms folded, and he'd stopped blinking.
+On the bench, Takeda-sensei had stopped writing, with his pen still in the air. Ukai sat very straight, with his arms folded, and he'd stopped blinking.
+
+"Three weeks of the net," said Takeda-sensei, to Ukai or to nobody, "and they kept trying it every single day."
 
 ---
 
@@ -95,6 +99,8 @@ The bench had gone quiet around them. Suga had stopped with a towel halfway to h
 "Good," said Ukai. "Sit down. Ice it. You're done for today."
 
 Asahi let out a long breath and sat down. Kiyoko had the ice pack on his back before he'd finished sitting.
+
+"Twenty minutes on, then off," said Kiyoko. "If it gets worse, you tell me as well as Coach."
 
 "Kiyose," said Ukai.
 

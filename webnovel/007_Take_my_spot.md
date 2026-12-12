@@ -66,7 +66,7 @@ Daichi looked at the tops of the two heads.
 
 Kageyama didn't answer.
 
-Daichi looked past them, up the path, at the tall blond boy and the freckled one, and his face changed a little, as if a problem had just solved itself.
+Daichi looked past them, up the path, at the tall blond boy and the freckled one, and his face cleared, as if a problem had just solved itself.
 
 "You two are Tsukishima and Yamaguchi," he said. "You're on the forms."
 
@@ -90,7 +90,7 @@ Sho's hand was already up. It had gone up on its own, the way Hinata's whole bod
 
 "I want to see you in a real match," Daichi said. "And I want to watch this one from outside. Take my spot. You're with Tsukishima and Yamaguchi."
 
-"WHAT?" said Tanaka, from the ball cart. "He's on the ENEMY team?"
+"What?" said Tanaka, from the ball cart. "He's on the *enemy* team?"
 
 "Sorry, senpai." Sho got up and bowed. "I'll use the lesson. On you."
 
@@ -160,7 +160,7 @@ Sho hadn't known it was a race until he was four meters behind. He went after hi
 
 Sugawara gave Sho his ten minutes. Then Sho changed and went out, and the light behind the gym was on.
 
-Hinata and Kageyama were on the dirt under it. Kageyama had a bag of balls and was hitting them at Hinata from six meters away, hard, one after another, and Hinata was getting in front of them, or getting a hand to them, or being hit by them, and getting up, and saying "AGAIN," and Kageyama was saying "Elbows" every time in the same flat voice.
+Hinata and Kageyama were on the dirt under it. Kageyama had a bag of balls and was hitting them at Hinata from six meters away, hard, one after another. Hinata got in front of them, or got a hand to them, or got hit by them, and every time he got up and said "AGAIN," and every time Kageyama said "Elbows" in the same flat voice.
 
 Sho stopped by the bike racks to put his jacket on, and while he had one arm in it, Tsukishima and Yamaguchi came around the other end of the gym, walking toward the gate.
 

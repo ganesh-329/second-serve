@@ -4,11 +4,13 @@ For sixteen days Sho crossed things out.
 
 He did it in the receive line, where it was easiest, because a server only has so many choices. Tanaka's toss went up a little behind his head, so it couldn't be short. Ennoshita stood square, so it wasn't going to the seam on the left. Asahi, who'd started jump serving that week on his own, twenty a day at the end of practice, with his jaw set and most of them going into the net or the ceiling, threw the ball up so high and so far in front of himself that Sho could cross out the whole front half of the court before Asahi had even left the ground. Wherever an Asahi jump serve went, it wasn't going to be soft.
 
+Yamaguchi's float was the hardest of all, because Sho could hardly cross anything out. It went where Yamaguchi pointed it, and then, in the last few meters, it wobbled somewhere else. When Sho told him so at the water bottles, Yamaguchi went red to the ears. "Really?" he said. Then, quickly: "Don't tell Tsukki. Not till it's good."
+
 Sho stood in what was left. It was slow work. It stayed slow through the first week, and then one evening in the second week it was a little less slow, and he couldn't have said which rep it changed on.
 
 Yachi filmed it. She stood on the bench in the corner every evening, and afterward they sat on the concrete step by the side door with the torch and counted. His heels still came down every time; Ikkei had said they would. But they came down in a wider place now, a place that was right for two different balls, sometimes three, and on Yachi's little screen it looked like somebody stepping into a doorway.
 
-At practice Hinata and Kageyama warmed up on opposite courts. Hinata went somewhere with the shop van twice more. Kageyama stayed late every night and set balls to an empty court, high and then low and then high again, with his face screwed up, as if he was trying to stop the ball in the air with his hands and couldn't work out how. Nobody asked him what he was doing. Sho kept out of it, and kept crossing things out.
+At practice Hinata and Kageyama warmed up on opposite courts. Hinata went somewhere with the shop van twice more. Kageyama stayed late every night and set balls to an empty court, high and then low and then high again, with his face screwed up, as if he was trying to stop the ball in the air with his hands and couldn't work out how. Nobody asked him what he was doing, except Yachi, on the third night, who went over before she got the camcorder out and asked very fast whether he needed somebody to throw. After that she threw for him every evening for twenty minutes, both hands, apologizing for every bad one, and then came and stood on the bench in the corner and filmed Sho. Sho kept out of it, and kept crossing things out.
 
 Mio's notebook grew. He saw it on the kitchen table some mornings, open, with new lines in it in her forward-leaning pencil. *6. Says "it's fine" in his normal voice when it IS fine. (Check.)* *7. Talks to the cat next door.* He didn't know which was more embarrassing. He didn't ask her to stop.
 
@@ -76,7 +78,7 @@ Kuroo and Kenma were at the school gate when the bus pulled in.
 
 Kuroo was leaning on the gatepost, grinning, with his hair worse than ever in the damp. Kenma was beside him with his console. They'd come out to meet the bus, which was a thing Kuroo would do and Kenma would only do if Kuroo made him.
 
-"Karasuno!" said Kuroo. "Welcome to Saitama. It's very hot and there's a hill." He shook Daichi's hand with a big polite smile, and Daichi gave him a big polite smile straight back, and neither of them let go first. Then Kuroo went down the line as they came off the bus with their bags, a word for each of them, Suga, Asahi, Hinata, until he got to Sho. "Notebook."
+"Karasuno!" said Kuroo. "Welcome to Saitama. It's very hot and there's a hill." He shook Daichi's hand with a big polite smile, and Daichi gave him a big polite smile straight back, and neither of them let go first. "We brought all of them this time," said Daichi. Then Kuroo went down the line as they came off the bus with their bags, a word for each of them, Suga, Asahi, Hinata, until he got to Sho. "Notebook."
 
 "Good morning, Kuroo-san."
 

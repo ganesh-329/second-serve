@@ -16,7 +16,7 @@ Karasuno served first. Tsukishima's serve was a tidy float to the middle that Se
 
 0-1.
 
-On the next one, Seijoh served at Daichi, and Daichi's pass went off his arms toward the sideline. Kageyama came running out of the back row after it. He got under it on the run, off balance, and pushed it toward the net for Hinata, and it came out high, much higher than the fast one, and Hinata, already in the air with his eyes shut and his arm going, swung at nothing and came down with the ball still above him.
+On the next one, Seijoh served at Daichi, and Daichi's pass went off his arms toward the sideline. Kageyama came running out of the back row after it. He got under it on the run, off balance, and pushed it toward the net for Hinata. It came out high, much higher than the fast one. Hinata was already in the air with his eyes shut and his arm going, and he swung at nothing and came down with the ball still above him.
 
 It landed on Karasuno's side. 0-2.
 
@@ -134,7 +134,7 @@ At 10-8, with Karasuno receiving, Seijoh's setter said something to Kindaichi wi
 
 That was one thing. The other thing was Sho's legs.
 
-On the next rally he blocked, and landed, and ran out for his approach, and blocked again when the ball came straight back over, and landed on both feet the way he'd decided to, and ran out again, and when the set came to him he went up and knew in the air that it was short. A full hand short. He tipped it, because tipping was all he could reach, and the libero was waiting under it as if he'd been told.
+On the next rally he blocked, landed, and ran out for his approach. The ball came straight back over, so he blocked again, landed on both feet the way he'd decided to, and ran out again. When the set came to him he went up and knew in the air that it was short. A full hand short. He tipped it, because tipping was all he could reach, and the libero was waiting under it as if he'd been told.
 
 10-10. Then 10-11, on a Seijoh serve that took the tape and dropped in front of Hinata.
 
@@ -156,7 +156,7 @@ Sho stood on the left and looked across the net at the pale boy, who was standin
 
 For the next four rallies he only jumped when he could reach. When Seijoh's quick went to the middle and Hinata was already up with the hitter, Sho stayed down and turned and got ready to dig. When the ball went to Seijoh's right side, where he could actually get his hands on it, he went. He felt the difference in his thighs almost straight away. There was a little more left in them each time he did go.
 
-At 12-12, Kageyama set him on the left again. Kindaichi had gone around to the back row by then. Their other middle and the pale boy were both there. Sho went up, and it was a better jump than the last one, and he looked at the four hands in front of him and hit the ball hard off the pale boy's outside hand, the one he held out late, and it went off the hand and out past the antenna.
+At 12-12, Kageyama set him on the left again. Kindaichi had gone around to the back row by then. Their other middle and the pale boy were both there. Sho went up, and it was a better jump than the last one. He looked at the four hands in front of him and hit the ball hard off the pale boy's outside hand, the one he held out late, and it flew off and out past the antenna.
 
 13-12.
 

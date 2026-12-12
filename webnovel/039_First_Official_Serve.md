@@ -176,13 +176,13 @@ Sho was standing before his name finished.
 
 Tanaka had seen it. He was standing at the end line with the ball under his arm, looking at Sho walking toward the substitution zone with the face of a man watching his own bicycle get stolen.
 
-"WHY ME?"
+"Why me?"
 
 "Your rotation, senpai."
 
-"If you miss," said Tanaka, handing him the ball, "you owe me the serve. Retroactive."
+"If you miss," said Tanaka, handing him the ball, "you owe me a serve. I'm keeping count."
 
-"How do I owe a serve retroactively?"
+"How do I pay back a serve, senpai?"
 
 "YOU'LL FIGURE IT OUT."
 

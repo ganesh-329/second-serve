@@ -200,6 +200,8 @@ Beside Sho, Yamaguchi had stopped breathing.
 
 "Karasuno went to Nationals once," said Daichi. "Before any of us were here. We're going back." He looked at Suga, and at Asahi, and over his shoulder at Kiyoko. "We're staying. All of us. Through Spring High."
 
+Beside him Asahi had gone red. "Um. And the ace's spot stays mine," he said. "Till January."
+
 Tanaka made a sound like a kettle and grabbed Noya, and Noya grabbed him back, and both of them burst into tears and hung off each other like two coats on one hook. Hinata yelled "YES!" so loud it came back off the far wall.
 
 Ukai stood at the side with his clipboard against his chest.
@@ -224,7 +226,7 @@ Suga looked at him. "You're a first year."
 
 "...Since when?"
 
-"Since April," said Sho.
+"Since you need it," said Sho.
 
 Suga laughed, and shook his head, and let it go.
 

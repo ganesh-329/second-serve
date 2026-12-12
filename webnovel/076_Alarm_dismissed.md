@@ -30,7 +30,7 @@ He closed the notebook on the pencil and put the camcorder in its case and didn'
 
 The bus came up the hill to Karasuno's gate at 11:52.
 
-Parents' cars were parked along the school wall with their engines running and their headlights on. Dad was standing under the third lamp post, on foot, in his jacket, because the house was ten minutes away and he'd never once driven anywhere he could walk.
+Parents' cars were parked along the school wall with their engines running and their headlights on. Dad was standing under the third lamp post in his jacket. He'd walked, the way he always did.
 
 "Mm," said Dad, when Sho came across the road.
 
@@ -111,6 +111,8 @@ Across the net, Kageyama's face stayed exactly as it was.
 "Again," said Hinata, to Suga.
 
 Suga set it again. Hinata went up with his eyes open again. The ball went into the block.
+
+"I'll keep giving you the same one," said Suga. "Exactly the same, every time. That way the only thing that changes is you."
 
 "Again."
 

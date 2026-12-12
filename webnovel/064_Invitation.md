@@ -72,7 +72,7 @@ The next ball came off the wall and Tanaka missed it, and it hit him on the shou
 
 Tanaka stood in the doorway with the ball under his arm, looking out over the bike racks at the morning coming up gray and soft.
 
-"Math's okay," he said. "I'm okay at math. English is..." He made a noise like a bicycle tire going down. "And Classical. Classical's the worst. Who cares what some guy in a hat wrote a thousand years ago?"
+"Math's okay," he said. "I'm okay at math. English is..." He blew out his cheeks and shook his head. "And Classical. Classical's the worst. Who cares what some guy in a hat wrote a thousand years ago?"
 
 "I'm bad at Classical too."
 

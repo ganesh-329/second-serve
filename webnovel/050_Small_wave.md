@@ -34,7 +34,7 @@ Sho had stopped seeing the score as numbers somewhere around 12. He saw it as ro
 
 17-16 Karasuno. Then Iwaizumi hit a ball off the top of Tanaka's block, and Seijoh had it back. 17-17.
 
-Oikawa rotated back. A ball boy bounced him the ball. He caught it and walked to the end line and put his toes six big steps behind it, the way he had all day, and the girls on the second floor went quiet before the drums did.
+Oikawa rotated back. A ball boy bounced him the ball. He caught it and walked to the end line and put his toes four big steps behind it, the way he had all day, and the girls on the second floor went quiet before the drums did.
 
 On the bench Sho's pen was out. He didn't remember taking it out.
 
@@ -44,7 +44,7 @@ The first one went at the seam between Asahi and Daichi. Asahi was in the back r
 
 17-18.
 
-"Don't mind!" Suga had his hands cupped around his mouth. "Don't mind, Asahi! Daichi!"
+"Don't mind!" Suga was halfway off the bench. "Don't mind, Asahi! Daichi!"
 
 The second went at Asahi. He got his arms on it. It came up off them low and too fast, and went straight back over the net, a free ball for Seijoh. Kindaichi barely had to jump. He swatted it down into the middle of Karasuno's court where nobody was standing.
 

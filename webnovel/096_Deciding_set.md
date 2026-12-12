@@ -8,7 +8,7 @@ Half the gym turned to look. Konoha, beside him, put his face in his hand.
 
 "Please go easy on me, Bokuto-san," said Sho.
 
-"NO!"
+"No!"
 
 Akaashi, behind them, looked at the ceiling.
 
@@ -18,7 +18,7 @@ He'd blocked Bokuto and dug him all week, and at the top of this jump he found o
 
 0-1.
 
-"ONE!" Bokuto landed with both arms up. "THAT'S ONE EACH, 13! YOU GOT ME, I GOT YOU!"
+"One!" Bokuto landed with both arms up. "That's one each, 13! You got me, I got you!"
 
 Sho stood under the net and looked at the place where Bokuto's hands had been.
 
@@ -30,7 +30,7 @@ The second time Kageyama set him, at 5-6, Sho went up and saw the hands come, bi
 
 6-6.
 
-"HEY!" said Bokuto, both arms out. Then, a beat later, louder: "HEY, THAT WAS GOOD!"
+"Hey!" said Bokuto, both arms out. Then, a beat later, louder: "HEY, THAT WAS GOOD!"
 
 ---
 
@@ -60,7 +60,7 @@ He was moving before Akaashi's hands touched it. Two steps to his right, toward 
 
 8-10.
 
-"KIYOSE!" Tanaka swung around with his fist up. "NICE!"
+"Kiyose!" Tanaka swung around with his fist up. "You were there before he hit it! Nice!"
 
 The quiet went, and the eye let go of Akaashi. Sho blinked twice. His eyes felt used, the way his legs did after the hill, and warm at the corners.
 
@@ -72,7 +72,7 @@ The next time Fukurodani had the ball, he set Bokuto the pipe.
 
 The new quick landed at 11-11.
 
-Sho was at the net, three meters from Hinata, and saw it from the side this time: Kageyama coming in from the back row, his hands, the ball going up fast and flat and stopping dead at the top, and Hinata already up there, eyes open, choosing. He hit it past Onaga's fingers and into the floor, and Hinata landed and screamed, and Kageyama's ears went red, and Fukurodani's coach wrote something down.
+Sho was at the net, three meters from Hinata, and saw it from the side this time: Kageyama coming in from the back row, his hands, the ball going up fast and flat and stopping dead at the top, and Hinata already up there, eyes open, choosing. He hit it past Onaga's fingers and into the floor. Hinata landed yelling, Kageyama was already turning for the next rally as if he'd been setting it for years, and Fukurodani's coach wrote something down.
 
 12-11.
 

@@ -76,7 +76,7 @@ Kageyama was watching Oikawa walk back to the end line. "I asked him to teach me
 
 "He said no."
 
-Hinata waited for the rest. Oikawa bounced the ball twice, held it out in both hands, and the building went quiet again.
+Hinata waited for the rest. Oikawa bounced the ball three times, held it out in both hands, and the building went quiet again.
 
 Sho took the notebook out of his back pocket. Seijoh's box had the star next to Oikawa's name and *dangerous* underlined twice. Under it he wrote *watch the hitters*, small, and put the notebook away.
 

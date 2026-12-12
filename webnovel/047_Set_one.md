@@ -112,13 +112,13 @@ The two teams traded side-outs for a few rallies, and then it was Kageyama's tur
 
 Seijoh sided out. Oikawa took the ball from the ball boy.
 
-The gym went quiet around him. The drums on the balcony stopped. Across the court, behind the Seijoh girls, Mio was standing on her seat with both hands on the rail. Dad had the newspaper folded small on his knee. Oikawa bounced the ball twice and held it out in front of him.
+The gym went quiet around him. The drums on the balcony stopped. Across the court, behind the Seijoh girls, Mio was standing on her seat with both hands on the rail. Dad had the newspaper folded small on his knee. Oikawa bounced the ball three times and held it out in front of him.
 
 The serve went at Tanaka.
 
 Tanaka got low for it. It came off his forearms sideways, past the end of the bench, and into the boards beside Yamaguchi's knees. Yamaguchi pulled his legs in.
 
-"SORRY!" Tanaka had both hands up. "Mine! That's mine!"
+"Sorry!" Tanaka had both hands up. "Mine! That's mine!"
 
 "Don't mind!" Suga had his hands cupped around his mouth. "Don't mind, Tanaka! Next one!"
 

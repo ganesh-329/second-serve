@@ -18,7 +18,7 @@ Sho took out his notebook and wrote it under Seijoh. *Kindaichi: jumps with H on
 
 Kageyama's sets got faster.
 
-Sho could see it from the bench. The ball left Kageyama's hands a little sooner every time, a little flatter, and Hinata got to it a little later. Karasuno served, and when the ball came back over, Hinata swung at nothing, and the ball went past his hand and out over the end line.
+Sho could see it from the bench. Every set left Kageyama's hands sooner and flatter than the one before, and Hinata got to each one later. Karasuno served, and when the ball came back over, Hinata swung at nothing, and the ball went past his hand and out over the end line.
 
 "Faster!" Kageyama was at the net with his hands open. "You're late! Get up faster!"
 
@@ -50,7 +50,7 @@ Suga stepped out behind the bench and swung his arms in big circles, forward and
 
 "It's hot in here, though."
 
-"I know." He laughed a little through his nose and shook them out. "I've been sitting on them, maybe."
+"I know." He gave a short laugh and shook them out. "I've been sitting on them, maybe."
 
 Behind him Seijoh kept scoring, and by the time Suga had finished warming up, the scoreboard said 19-11 to Seijoh. On the court Kageyama stood at the net with his hands on his hips.
 
@@ -138,9 +138,9 @@ They watched the next rally. Seijoh won it, and the girls on the second floor st
 
 Kageyama looked at the bottle in his hands. After a while he picked the towel up off the bench and wiped his face with it, and kept it in his lap.
 
-Karasuno got the next one. Suga went back to serve. Kageyama sat forward a little. It was a plain float, a good one, and Seijoh took it and Oikawa set the left, and Iwaizumi put it into the floor. The scoreboard said 22-15.
+Karasuno got the next one. Suga went back to serve. Kageyama sat forward. It was a plain float, a good one, and Seijoh took it and Oikawa set the left, and Iwaizumi put it into the floor. The scoreboard said 22-15.
 
-The drums stopped. Mio was on her feet. Oikawa bounced the ball twice and held it out in front of him with both hands.
+The drums stopped. Mio was on her feet. Oikawa bounced the ball three times and held it out in front of him with both hands.
 
 The first one went into the space between Nishinoya and Tanaka. "Mine!" "Mine!" They both said it, and neither of them touched it. It hit the floor behind them and bounced up into the boards.
 

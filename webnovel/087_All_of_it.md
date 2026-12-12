@@ -1,6 +1,6 @@
 # All of it
 
-Sho asked at 6:15, after the last hill, when everybody else was going to the baths.
+He'd told Ukai at lunch, before the staff room, because that was the rule now. Ukai had listened to all three, grunted, and said, "We don't see them till Tokyo. Spend it." So Sho asked at 6:15, after the last hill, when everybody else was going to the baths.
 
 Akaashi was in the corner of the main gym, alone, picking up stray balls and putting them in the basket, as he did every evening. Sho came across the empty court and picked up the ball nearest his feet and put it in the basket too.
 

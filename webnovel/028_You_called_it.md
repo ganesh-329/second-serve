@@ -72,7 +72,7 @@ Hinata thought about that. Then he looked across the net at Asahi as if Asahi we
 
 Tanaka's jaw worked. He turned around, toward the net, toward the other side, and filled his lungs.
 
-"ASAHI-SAN! KEEP ASKING FOR THE BALL! YOU'RE THE ACE!"
+"ASAHI-SAN! WE'RE COMING AT YOU WITH EVERYTHING! YOU'RE THE ACE!"
 
 On the far side, Asahi flinched as if he'd been hit. Daichi, at the end line, let Tanaka shout.
 

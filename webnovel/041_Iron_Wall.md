@@ -16,13 +16,13 @@ He had one strip in his mouth when Tanaka came down from the landing and sat on 
 
 Sho held the box up. Tanaka took a strip with his fingers and ate half of it in one bite.
 
-"OH." He chewed with his eyes shut. "Oh, that's GOOD. Tell your mom. Tell her Tanaka said so."
+"Oh." He chewed with his eyes shut. "Oh, that's good. Tell your mom. Tell her Tanaka said so."
 
 "I'll tell her, senpai."
 
 Hinata came around the corner with a convenience store onigiri in each hand. He was eating the left one and pulling the wrapper off the right one with his teeth. Kageyama came behind him with a carton of milk, the straw already in, and a second carton making a square in the pocket of his track jacket.
 
-"Kiyose! Tanaka-san! You're eating? We're eating too!"
+"Kiyose! Tanaka-senpai! You're eating? We're eating too!"
 
 "Don't eat both," said Kageyama.
 
@@ -30,7 +30,7 @@ Hinata came around the corner with a convenience store onigiri in each hand. He 
 
 "You'll throw up."
 
-"I won't! I only threw up once!" Hinata looked at Tanaka. "...On Tanaka-san."
+"I won't! I only threw up once!" Hinata looked at Tanaka. "...On Tanaka-senpai."
 
 "Don't remind me," said Tanaka.
 
@@ -70,7 +70,7 @@ Tanaka had his face ready: chin down, eyes wide, mouth pulled to one side. He ke
 
 "I KNOW he's gone." Tanaka twisted around. "Oi. Hinata. Get off."
 
-"Sorry! Sorry, Tanaka-san!" Hinata let go. Rice grains were stuck to the back of Tanaka's jersey in the shape of a hand.
+"Sorry! Sorry, Tanaka-senpai!" Hinata let go. Rice grains were stuck to the back of Tanaka's jersey in the shape of a hand.
 
 "He looked right at me," said Hinata. "Why does he keep looking at me?"
 
@@ -122,7 +122,7 @@ Takeda-sensei stood at the end of the bench with the entry form rolled up in one
 
 "Don't stare at it, Sensei," said Ukai. "The kids'll stare too."
 
-"Ah. Yes. Of course." Takeda-sensei brought his eyes down to the court and kept them there. His ears had gone red.
+"Ah. Yes. Of course." Takeda-sensei brought his eyes down to the court and kept them there, sitting very straight on the end of the bench.
 
 Nishinoya went after a warm-up ball nobody else would have chased, threw himself sideways, rolled over his shoulder and came up on one knee.
 

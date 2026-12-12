@@ -110,13 +110,15 @@ Tanaka came off at 13 to 11 and slapped Sho's hand hard enough to sting.
 
 "Keep it warm for FIVE MINUTES."
 
-Then he sat down on the bench, and Sho heard him yell "KIYOSE, NICE!" before Sho had done anything at all.
+Then he sat down on the bench, and Sho heard him yell "Kiyose, nice!" before Sho had done anything at all.
 
 Across the net, Kuroo was waiting at the antenna with his hands on his hips.
 
 "Oi, notebook," he said pleasantly. "Do I come out handsome?"
 
-"Eight out of ten," said Sho. "The hair costs you two."
+"Eight out of ten," said Sho.
+
+"Liar. You've been writing about my feet since warm-up."
 
 Kuroo laughed once, short, and turned back to his own side.
 
@@ -287,6 +289,8 @@ The teams switched ends. Nekoma's short libero passed the Karasuno bench with a 
 Yaku frowned at him. "Don't be weird." Then he kept walking.
 
 Sho drank something.
+
+Nishinoya had watched Yaku all the way past the bench. "That guy's trouble," he said, to nobody, and he looked thrilled about it. "Did you see him on Asahi-san's second one? He was already there." He went and stood behind the end line and tried Yaku's little half step on the spot, again and again, until Daichi called him over.
 
 Across the gym, Kenma was sitting on Nekoma's bench with a towel over his head. Kuroo was crouched beside him, saying something. Kenma said one word back. Then, from under the towel, his eyes came out and went straight to Karasuno's bench.
 

@@ -60,7 +60,7 @@ He turned and asked Narita something about the English homework. Sho sat there w
 
 The club went down the road in twos and threes. Sugawara dropped back beside Sho for a few steps at the bridge, with his hands in his jacket pockets.
 
-"Chikara's tougher than he looks," he said, low. Then he sped up and went to steal a piece of Daichi's bun, and Daichi let him.
+"Ennoshita's tougher than he looks," he said, low. Then he sped up and went to steal a piece of Daichi's bun, and Daichi let him.
 
 Sho walked behind them to the corner, where the road split and the third years went left. He'd been doing a sum since the bench, and he didn't like how it came out.
 

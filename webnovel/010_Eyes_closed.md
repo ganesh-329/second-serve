@@ -82,7 +82,7 @@ It went off his cheek and over the sideline. 21-17.
 
 Hinata landed holding his face. Kageyama, behind him, picked up the ball, and Sho caught the corner of his mouth going up.
 
-"DON'T LAUGH!"
+"Don't laugh!"
 
 "I'm not laughing."
 
@@ -134,7 +134,7 @@ Closer. A lot closer. And he'd had to get there on his own.
 
 Kageyama looked at him. "No."
 
-Tsukishima's jaw tightened a little.
+Tsukishima's jaw tightened.
 
 Tanaka served it in, and Sho, from the back, watched Tsukishima's feet at the net while the ball was in the air. They went half a step toward the middle. Then, as the pass came up, a whole step, toward wherever Hinata was going to be.
 

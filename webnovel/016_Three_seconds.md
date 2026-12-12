@@ -116,7 +116,7 @@ That was four. He went up a full hand lower than he'd gone on the first one. He 
 
 Seijoh's libero took one step and dug it as if it had been tossed to him underhand.
 
-It went up to their setter, and their setter put it up for number 4 on the left, and number 4 went up without any hurry in it, the way he did, against Kageyama alone on the right, and hit it past Kageyama's hands into Daichi's forearms so hard that Daichi went backward off his feet and the ball went into the wall pads.
+It went up to their setter, who put it up for number 4 on the left. Number 4 went up without any hurry in it, the way he did, against Kageyama alone on the right, and hit it past Kageyama's hands into Daichi's forearms. It hit them so hard that Daichi went backward off his feet and the ball went into the wall pads.
 
 7-18.
 

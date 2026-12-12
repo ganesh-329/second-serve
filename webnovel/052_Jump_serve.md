@@ -24,7 +24,7 @@ Karasuno rotated again. Tanaka went back to serve, and Sho moved from the middle
 
 Tsukishima looked at him a little longer than he looked at most things. Then he went to his spot.
 
-Tanaka served. Seijoh passed, and Oikawa set their other middle, the number 2, on a quick right in front of Sho. Sho jumped. The ball was closer than it looked, and he got there late, and it went off his fingertips and out past the end line.
+Tanaka served. Seijoh passed, and Oikawa set their other middle, Matsukawa, the number 2, on a quick right in front of Sho. Sho jumped. The ball was closer than it looked, and he got there late, and it went off his fingertips and out past the end line.
 
 23-23.
 
@@ -94,7 +94,7 @@ Sho was already there, standing where the ball was going to be, low, with his ar
 
 It went up. High, clean, in the middle of the court.
 
-"NICE!" That was Noya, from somewhere. "NICE KIYOSE!"
+"Nice!" That was Noya, from somewhere. "Nice, Kiyose!"
 
 Kageyama got under it. He was in the front row on the right, and Daichi was on the left side, front row, coming in. Kageyama set Daichi, a plain, honest ball that sat up for him. Daichi hit it as hard as Sho had ever seen him hit anything, down past the end of Oikawa's block and into the floor.
 
@@ -104,7 +104,7 @@ The whistle went.
 
 ---
 
-The noise came back first. Then the bench, all of it, on the court at once. Hinata's voice cracked on whatever he was yelling. Tanaka was crying already, openly, with his arms around Daichi's neck. Noya jumped on Asahi's back, and Asahi, who'd come off the bench with everybody else, staggered and held him up.
+The noise came back first. Then the bench, all of it, on the court at once. Hinata's voice cracked on whatever he was yelling. Tanaka had both arms around Daichi's neck and was yelling into his ear. Noya jumped on Asahi's back, and Asahi, who'd come off the bench with everybody else, staggered and held him up.
 
 Sho was still standing in the back right corner. His arms were still together in front of him.
 
@@ -121,6 +121,8 @@ He touched it, and his fingers came away red. A drop fell past his hand and hit 
 "No."
 
 The second referee had blown a whistle and was pointing at the floor. Somebody ran over with a towel and a mop. Kiyoko was there. She held tissues in front of his face and he took them and pressed them under his nose and tipped his head forward, the way his mother had taught him when he was six, and the blood soaked through the first tissue in a second. She gave him another.
+
+"Keep your head down," said Kiyoko. "Don't swallow it."
 
 Ukai walked across the court and stood in front of Sho, and he held out a bottle.
 

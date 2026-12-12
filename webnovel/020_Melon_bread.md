@@ -8,7 +8,7 @@ Sugawara, passing behind them with the ball bag, reached out and flicked Sho in 
 
 "Ow."
 
-"Don't make that face at Chikara," Sugawara said, low. "He's fine." Then he was gone, helping Daichi with the bag, and Sho rubbed his forehead and didn't know what face he'd been making.
+"Don't make that face at Ennoshita," Sugawara said, low. "He's fine." Then he was gone, helping Daichi with the bag, and Sho rubbed his forehead and didn't know what face he'd been making.
 
 Tsukishima was at the water bottles on his own, at the end of the bench.
 
@@ -37,6 +37,8 @@ He stopped. He'd gone pink to the ears.
 "I'm sorry. That was too poetic."
 
 "No, that was good, sensei," said Hinata, who had understood maybe half of it.
+
+Yamaguchi stood at the end of the line with the ball bag over his shoulder. He'd carried it in, and he'd sat on the bench all afternoon with a towel he never used, and now he was carrying it out. When Takeda-sensei said *team*, he looked along the line at the other four first years, still red from the court, and then down at his own shirt, which was dry.
 
 Before Takeda-sensei closed the notebook, Sho saw a word on the open page, underlined twice. *Coach.*
 

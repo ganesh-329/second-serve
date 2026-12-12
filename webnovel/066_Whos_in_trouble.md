@@ -68,6 +68,12 @@ Somebody down the half circle made a small sound. Tanaka's head came around towa
 
 "Noya. At my place. My sister says she'll make us. She says if we don't pass she'll drive us to Tokyo herself, and we'll have to sit in the back with the dog."
 
+"We'll come too," said Ennoshita, from further down the half circle. "Between the three of us we can do Classical and English."
+
+"Oi, nobody asked you..."
+
+"I'm asking," said Ennoshita. "We're not going to Tokyo without you two." Next to him, Kinoshita and Narita nodded.
+
 "Fine. And you two." Ukai looked at Hinata and Kageyama, a few places apart, both staring at the floor. "Who are you studying with?"
 
 Hinata opened his mouth. Kageyama opened his. They both shut them again.
@@ -96,11 +102,11 @@ Tanaka. The ball came off his arms, and Sho heard it go wrong before he saw it, 
 
 Suga had to take a step in for it.
 
-"I KNOW," said Tanaka.
+"I know," said Tanaka, and lifted his left arm level with his right for the next one.
 
 "Keep calling," said Ukai, from the chair.
 
-Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Sho looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short."
+Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Sho looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way round. "They're always short," he said.
 
 The line went around again, and again. On the third time around Sho noticed that Noya, after each of his passes, turned his head a little toward the back of the court to wait for the call. When it came, "Noya-san, good," he punched the air, low, by his hip.
 
@@ -144,7 +150,7 @@ He walked away across the court. Takeda-sensei had come in during the drill with
 
 ---
 
-On Tuesday at lunch Sho was walking along the first-year corridor on his way to buy bread, and he stopped by the noticeboard halfway along it, because at the far end, by the window outside class 1-4, Tsukishima was leaning on the sill with his headphones around his neck and a carton of milk tea, and Yamaguchi was beside him eating an onigiri, and Hinata had just come up the stairs at the other end of the corridor at a run.
+On Tuesday at lunch Sho was walking along the first-year corridor on his way to buy bread, and he stopped by the noticeboard halfway along it. At the far end, by the window outside class 1-4, Tsukishima was leaning on the sill with his headphones around his neck and a carton of milk tea, and Yamaguchi was beside him eating an onigiri. Hinata had just come up the stairs at the other end of the corridor at a run.
 
 Hinata saw Tsukishima. He slowed down.
 

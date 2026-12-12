@@ -64,7 +64,7 @@ Kuroo looked at him with interest, the way he looked at a spiker who'd just hit 
 
 Kuroo didn't pick either. Out on court 2 the net went up, a bit crooked, and Bokuto shouted "HEY HEY HEY!" at it as if it had done something brave, and Kuroo finished his juice and stood.
 
-"Karasuno at 9:20," he said. "Coach wants us at 8:30. Shoyo's here, you know. They both are."
+"Karasuno at 9:20," he said. "Coach wants us at 8:30. Chibi-chan's here, you know. They both are."
 
 "I know."
 

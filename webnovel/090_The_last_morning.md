@@ -18,7 +18,7 @@ Tanaka was standing beside Sho with his chin up. He'd started every game all wee
 
 "Same team today," said Tanaka. His eyes stayed on Shinzen, warming up across the net. "We've never beaten them."
 
-"I know, senpai."
+"Not even once, senpai?"
 
 "Not once. Not in the whole history of the whole camp. Ennoshita asked their coach."
 
@@ -62,7 +62,7 @@ Sho looked at the ace again, and put the early hit in his head next to everythin
 
 It went the way games against Shinzen went: slowly, one point at a time, never more than two apart.
 
-Sho served at 6-7 and sent his float at Shinzen's right-side hitter, the smaller smarter one, in the front row, so he'd have to pass and then hit. The right-side hitter passed it, and was late getting out to hit, and Shinzen's setter went to the ace instead, and Tsukishima, who had been waiting all week for the ace to come to him, waited one beat longer than the ace expected, and went up late and soft, and the ball came off his hands and went straight up into Karasuno's court. Nishinoya dug it, and Kageyama put it straight back over on the second touch, and it dropped.
+Sho served at 6-7 and sent his float at Shinzen's right-side hitter, the smaller smarter one, in the front row, so he'd have to pass and then hit. The right-side hitter passed it and was late getting out to hit, so Shinzen's setter went to the ace instead. Tsukishima had been waiting all week for the ace to come to him. He waited one beat longer than the ace expected and went up late and soft, and the ball came off his hands and went straight up into Karasuno's court. Nishinoya dug it, and Kageyama put it straight back over on the second touch, and it dropped.
 
 7-7.
 
@@ -70,15 +70,17 @@ Sho served at 6-7 and sent his float at Shinzen's right-side hitter, the smaller
 
 Tsukishima pushed his glasses up, and on the bench Yamaguchi's whole face went bright.
 
+"He's been telling me where he hits all week," Tsukishima said to Kageyama, on his way to the middle. "It seemed rude to keep ignoring him."
+
 A few rallies later Kageyama tried the new quick, and it hit the tape and fell back on their side. On the next rally he set the old one, and Hinata hit it eyes shut and it went in. Hinata landed scowling at his own hand, and then grinning at it.
 
 9-9.
 
 In the back row Sho called the short ones. "Short!" when Shinzen's setter dumped, and Daichi was there. "Tip!" once, over Hinata, and Noya was there.
 
-In the front row he blocked Shinzen's left side, their ace, and waited, the way he'd learned to, and twice the ball came off his hands up into his own court, and once it went straight down, a stuff, the first block he'd ever put straight down at a camp, and Tanaka slapped the back of his head so hard it stung.
+In the front row he blocked Shinzen's left side, their ace, and waited, the way he'd learned to. Twice the ball came off his hands up into his own court. Once it went straight down, a stuff, the first block he'd ever put straight down at a camp, and Tanaka slapped the back of his head so hard it stung.
 
-"GOOD!" Tanaka yelled. "THAT'S GOOD! DO IT AGAIN!"
+"Good!" Tanaka yelled. "You waited for him that time! Keep waiting!"
 
 He hit, too. It was his third whole set on the wing, and Kageyama set him six times, on the right, and he hit four of them in, high hands and a full swing, and one he tooled off the end blocker on the outside, and one went into the net because he ran under it. Shinzen started putting two blockers on him when he was in the front row. The third time they did it, Kageyama saw it, and set the middle instead, and Hinata was there.
 

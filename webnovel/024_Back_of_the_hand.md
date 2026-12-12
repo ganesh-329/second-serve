@@ -96,7 +96,7 @@ He had the second meat bun in his bag. He'd been saving it for before practice. 
 
 Ten minutes before the bell, somebody came down them.
 
-He was big. That was the first thing. Taller than Sho by a little, and much wider, with long dark hair tied back at his neck and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
+He was big. That was the first thing. Taller than Sho by a little, and much wider, with long dark hair pulled up into a small bun at the back of his head and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
 
 He saw Sho on the landing and stopped.
 
@@ -116,7 +116,7 @@ Sho gave him the small bow you give a senpai on a staircase, and walked down the
 
 Sugawara told them the rest that afternoon.
 
-It was before practice, while the others were stretching. Hinata had gone to him the moment he walked into the gym and asked, and Sugawara had looked at him, and then at the door, and then sat down on the edge of the stage with a ball in his lap, and the first years had sat down on the floor in front of him without being told to. Even Tsukishima, a little apart, with his back against the wall.
+It was before practice, while the others were stretching. Hinata had gone to him the moment he walked into the gym and asked. Sugawara had looked at him, and then at the door, and then sat down on the edge of the stage with a ball in his lap, and the first years sat down on the floor in front of him without being told to. Even Tsukishima, a little apart, with his back against the wall, and Yamaguchi on the floor by his feet, hugging his knees.
 
 "Asahi's the tallest of us," Sugawara said. "And the strongest. You've seen him. So last year he became the ace without anybody really deciding it. When things got bad, the ball went to him. When we couldn't score, he was the one who had to." He turned the ball over in his hands. "And every team we played knew that. So every block we played went straight to him."
 
@@ -182,7 +182,7 @@ Nishinoya turned his head and looked at him. "Did he eat it?"
 
 Nishinoya thought about that. Then he nodded.
 
-"He'll have eaten it," he said. "He eats when he's sad. He eats everything." He bounced on his toes, once, twice, and dropped into *shu*. "Get down. Chair. You're up next. And if you stand up on me again I'm telling Daichi-san."
+"He'll have eaten it," he said. "He eats when he's sad. He eats everything." He looked down at his own forearms. "After Date Tech I told him half of those were mine. The ones that came back off the wall. I should've had them, and I didn't. He got mad at me for saying it. He said they were all his." He bounced on his toes, once, twice, and dropped into *shu*. "Get down. Chair. You're up next. And if you stand up on me again I'm telling Daichi-san."
 
 Sho got down onto the invisible chair. His legs were better than Thursday. He held it for six.
 

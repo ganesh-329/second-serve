@@ -108,7 +108,7 @@ She wrote it down. Then she put the pen down and folded her hands on the desk, a
 
 "No sports where things fly at your face for three days. No phone, no TV, no reading in bed. Sleep. Come back on Wednesday after school and we'll do the fly again. If the depth isn't back by Wednesday, or if this happens again and lasts as long as today, I'm going to send you for a scan. An MRI, at the university hospital." She looked at Dad. "With the ball in April, I'd want to see behind the eyes. Just to be sure."
 
-"Mm," said Dad.
+"Wednesday," said Dad. "After school."
 
 "It's probably nothing. It's probably a boy who looked too hard at a volleyball game." The doctor picked her pen back up. "But I don't like *four times since April.*"
 

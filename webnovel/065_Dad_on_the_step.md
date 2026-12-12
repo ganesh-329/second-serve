@@ -24,7 +24,7 @@ Practice started. They bowed, and warmed up, and the noise came up off the floor
 
 "Which one's the loud one with no hair?"
 
-Sho pointed with his chin. Tanaka was in the receive line, yelling "COME ON! COME ON!" at Ennoshita, who was serving to him and hadn't said a word.
+Sho pointed with his chin. Tanaka was in the receive line, yelling "Come on! Harder! Put it right at me!" at Ennoshita, who was serving to him and hadn't said a word.
 
 Mio looked at Tanaka.
 
