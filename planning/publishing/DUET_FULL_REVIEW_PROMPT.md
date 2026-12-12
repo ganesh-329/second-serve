@@ -4,6 +4,7 @@ The book was drafted by Claude and then improved over many passes. Mistakes have
 
 - Part A: every character in chapters 1 to 52. Canon characters are checked against the wiki. Original characters are checked against what the author meant them to be.
 - Part B: the story bible and the rule and planning files that steer the book and the coming arcs. Find old decisions that should have been replaced, rules that contradict each other, and plans that no longer match the chapters.
+- Part C: a style and AI-pattern score for every chapter, with every real hit drafted as a fix.
 
 Take your time. Use subagents for the readers below and work in parallel where you can. Save everything as Markdown files in the repo, as described under "Where to save", so the fixes can be made from them later. Don't paste reports into chat.
 
@@ -113,6 +114,23 @@ Many rules carry a date, and newer decisions are meant to replace older ones. So
 
 For each Part B finding, say which version looks current and why. When you can't tell, mark it "Question for Ganesh" and don't guess.
 
+## Part C: style and AI-pattern scores (reader 8)
+
+One more reader, run as its own subagent, scores every chapter against the style rules and the AI-pattern list, so the prose ends up clean and the worst chapters get fixed first. It reads all of planning/editorial/AI_PATTERNS.md and the style sections of NEW_CHAT_PROMPT.md listed above before it starts.
+
+1. Run the scanner: python3 -I planning/editorial/tools/aipatterns.py (counts per chapter), then "show PATTERN" to see the lines, and "repeats" for phrases repeated across the book. The scanner only catches surface forms, so it's a starting point.
+2. Read each chapter for what the scanner can't see: the turn in any shape (with a hinge word or none), clipped or telegraphic lines, stiff lines that don't read well aloud, wrong grammar or prepositions, jargon or foreign words in the prose, explaining lines that tell what a scene already showed, repeated gestures and beats ("went back to his spot", arms folded, glasses pushed up), and any break of the hard style rules (dashes, negative parallelism, digits where words belong).
+3. Judge the slot, not the word, as AI_PATTERNS.md says. A real hit is a line where the shape is doing the work instead of the meaning. Dialogue that sounds like that character in that moment isn't a hit. Count only real hits, and list the ones you kept and why.
+
+For each chapter, score it like this:
+- Hits per 1,000 words for each category: the turn, other AI patterns (from the AI_PATTERNS.md list), clipped or stiff lines, grammar, jargon or explaining, repeated beats, hard style rule breaks.
+- An overall score from 0 to 100: start at 100, take off 5 for each real turn, 3 for each other AI pattern or stiff line, 2 for each repeated beat or explaining line, 1 for each grammar slip, and 10 for each hard style rule break, then scale by the chapter's length (divide the deduction by the chapter's words and multiply by 4,000, so long chapters aren't punished for length). Floor at 0. Show the working.
+- A one-line read-aloud verdict: does the chapter sound like a person wrote it?
+
+Every real hit becomes a finding with ID S, the three-digit chapter number and a running number (S048-01), in the same shape as a Part A finding (with Old, New and WN), and goes into that chapter's by_chapter file with the others. Where a Part A finding and an S finding touch the same line, merge them into one fix.
+
+Save style_scores.md: a table of every chapter with its category rates, overall score and verdict, sorted worst first, plus the book's average and the five most common patterns across the book with examples.
+
 ## How to write a finding
 
 One finding per line, beat or rule, in this shape:
@@ -163,8 +181,9 @@ Save everything in a new folder, planning/reviews/full_review/, on the same bran
 - rules_audit.md: every Part B finding, grouped by file.
 - audit.md: the auditor's tables and lists.
 - patterns.md: problems that run across many chapters or files, such as Tanaka's shouting, a catchphrase reused book-wide, or a bible line that caused it. Give each an ID (P01, P02...), say what the pattern is and what it should be instead (with evidence), and list every finding ID that belongs to it. Patterns are fixed as a group, so one decision covers all the lines. Where a pattern comes from a bible or rule line, link that R finding.
-- TRACKER.md: one table row per finding, V and R alike, with columns ID | Chapter or file | WN file | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update it (fixed, kept, or asked), so nothing gets lost.
-- SUMMARY.md, written last: the patterns ranked by how much they hurt the book; the twenty single findings that matter most, ranked, by ID; totals by severity; the characters who fade, with chapter ranges; every "Question for Ganesh"; and anything the readers disagreed on.
+- TRACKER.md: one table row per finding, V, S and R alike, with columns ID | Chapter or file | WN file | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update it (fixed, kept, or asked), so nothing gets lost.
+- style_scores.md: the Part C scores.
+- SUMMARY.md, written last: the five worst chapters by style score, the patterns ranked by how much they hurt the book; the twenty single findings that matter most, ranked, by ID; totals by severity; the characters who fade, with chapter ranges; every "Question for Ganesh"; and anything the readers disagreed on.
 - README.md: what each file is, and this order for applying the fixes: first the Part B fixes to the bible and rules (so the cause is fixed before the chapters), then the patterns, then every remaining finding, chapter by chapter from 1 to 52 through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
 
 Only add files inside planning/reviews/full_review/. Touch nothing else. Pull before each push, because other work happens on this branch. Commit and push after each reader finishes, with a plain commit message. If you can't push, tell me and stop.
