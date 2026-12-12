@@ -773,7 +773,7 @@ Sho knew the silence. It came the way it always came, without asking. The noise 
 
 He was already moving, two steps back and to the right, and down. He put his arms together where he knew the ball would come, and kept them there, and the sound came back all at once, the crack of Bokuto's hand on the ball and the roar off the Fukurodani bench, and the ball was already on him.
 
-It was the hardest ball anybody had ever hit at him, harder than any of Iwaizumi's. It hit his forearms and went straight up, high and wild, toward the side of the court, and Noya ran it down and scooped it over the net with one arm.
+It was the hardest ball anybody had hit at him in this life, harder than any of Iwaizumi's. It hit his forearms and went straight up, high and wild, toward the side of the court, and Noya ran it down and scooped it over the net with one arm.
 
 "NICE, KIYOSE!" Noya yelled, from the floor. "LEAVE THE REST TO ME!"
 
@@ -785,7 +785,7 @@ On the far side of the net Bokuto had landed and was standing quite still, point
 
 "I saw, Bokuto-san," said Akaashi.
 
-Sho's eyes stung a little, a dull warmth at the back of them. He blinked twice and looked across the net while the Fukurodani server bounced the ball.
+Sho's eyes stung a little, a dull warmth at the back of them. *Stinging,* he thought. *The rule says burning.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.
 
 The server had the ball in his hands, and Akaashi was looking past him, across the net, at Sho. It was a short, plain look. Then Akaashi turned back to the net and put his hand behind his back for the serve.
 
@@ -871,7 +871,7 @@ On the court, waiting to receive, Tanaka put his face in his hands.
 
 Ubugawa won 25-21. Karasuno threw themselves down the floor again. Sho's eyes, by then, felt like anybody else's.
 
-Ukai let Hinata and Kageyama warm up, and put them in for the last game of the day, against Shinzen again. Sho watched from the bench as the quick came back onto the court for the first time that day: Hinata in the air before the ball left Kageyama's hands, the crack of it on the floor, Shinzen's blockers turning their heads one beat too late. Hinata and Kageyama still weren't speaking to each other. They ran the old quick, the one where Hinata shut his eyes, and it went in, and went in.
+Ukai let Hinata and Kageyama warm up, and put them in for the last game of the day, against Shinzen again. Sho watched from the bench as the quick came back onto the court for the first time that day: Hinata in the air before the ball left Kageyama's hands, the crack of it on the floor, Shinzen's blockers turning their heads one beat too late. Between rallies they stood at opposite ends of the net and looked anywhere but at each other. They ran the old quick, the one where Hinata shut his eyes, and it went in, and went in.
 
 Shinzen won 25-23 on everything else.
 
