@@ -27,7 +27,7 @@ Two more worries. Characters get a strong introduction and then fade (Tsukishima
 - The Part B reader reads everything listed under Part B.
 - The Webnovel split: branch duet/webnovel, folder webnovel/ (files 001 to 099). The book's chapters were split into shorter Webnovel chapters there, with the prose copied word for word. Use it only to map each finding to its Webnovel file (see "Webnovel map").
 - Before drafting any fix, read the style rules: the sections "Plain English", "Japanese words", "Style rules", "Lessons from my corrections" and "Working with Ganesh" in NEW_CHAT_PROMPT.md, and all of planning/editorial/AI_PATTERNS.md. Every line you draft must follow them.
-- Decisions already made: read handofff.md and planning/future/PENDING_PASSES.md before you start. Anything they record as decided or kept on purpose isn't a finding. Sho's eye and the depth of Sho himself have their own planned passes (PENDING_PASSES.md), so for those write a note for that pass, never a drafted fix.
+- Past decisions: read handofff.md and planning/future/PENDING_PASSES.md before you start, so you know what was decided and why. A past decision isn't automatically right. Some wrong ones have built up and done damage, the way the bible's Tanaka note turned a wholesome, tough character into a shouting one. So judge every decision by what it does on the page. Keep the ones that make the book better, and flag the ones that hurt it (see "Decision review" in Part B). Sho's eye and the depth of Sho himself have their own planned passes (PENDING_PASSES.md), so for those, line fixes go in a note for that pass, while a decision about them can still be reviewed.
 - Never edit a chapter, the bible or any existing file. Only add new files in the review folder.
 
 ## Protect the story's direction
@@ -119,6 +119,7 @@ Many rules carry a date, and newer decisions are meant to replace older ones. So
 6. Plan vs long-term direction: anything that conflicts with planning/future/LONG_TERM_DIRECTION.md.
 7. Continuity block wrong: a Continuity block states a fact, score or chapter number that its chapter or a later one contradicts.
 8. Dead weight: retired systems (status cards, named power stages, old chapter numbers) still described as live, or rules repeated in several files that have drifted apart.
+9. Decision review: any decision in the bible, rule files, handofff.md or planning files (dated or not, Ganesh's or written by Claude) that, judged by its effect on the chapters, is hurting the book. Give the decision, quote it, show two or three places on the page where it does damage, and say whether to keep it, change it (with the new wording) or drop it. Also list the decisions you checked and found sound, in one line each, so it's clear they were looked at.
 
 Some old files are kept on purpose as history. Reports in planning/revision/ use the old chapter numbers by design and are read through planning/revision/CHAPTER_MAP.md, and many planning reports carry a dated override banner at the top that says which parts are retired. Don't flag those one by one; flag only a file that's missing its banner or a live rule file that still uses old numbers.
 
@@ -163,7 +164,7 @@ Severity: High means a fan would notice and wince, or a rule would steer future 
 - Write in plain, everyday English that reads well aloud. No em dashes or en dashes, no "not X but Y" shapes, numbers as words except scores, times, money and jersey numbers.
 - Keep fixes in a pattern consistent with each other and with the pattern's decision in patterns.md.
 - Additions stay short: a line or a small beat, never a new scene. If a finding needs a new scene, mark it "Question for Ganesh" and describe the scene in two sentences.
-- Never draft a fix that changes a plot fact, a score, a canon outcome or a decision Ganesh made. Mark those "Question for Ganesh".
+- Never draft a fix that changes a plot fact, a score or a canon outcome, or that overturns a past decision on your own. Those go in Decision review or as "Question for Ganesh", and Ganesh decides.
 
 ## Webnovel map
 
