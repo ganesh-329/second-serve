@@ -4327,7 +4327,7 @@ Sho told Ukai first.
 
 He found him at the side of the court while Nekoma warmed up, standing with his eyes on Kenma, who was tossing balls to Kuroo in the far corner with no expression at all.
 
-"Coach. It's short. Three lines."
+"Coach. Can I tell you something quickly?"
 
 Ukai was still watching Kenma. "Go."
 
