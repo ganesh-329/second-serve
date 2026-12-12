@@ -154,7 +154,7 @@ Hinata held the bag in his lap for the whole ride and didn't use it, and at the 
 
 ---
 
-Sendai City Gymnasium was bigger than Sho's memory said a prefectural gym should be.
+Sendai City Gymnasium was bigger than Sho had pictured.
 
 The lobby was full of school jackets. Navy, maroon, green, a white one that looked expensive. Every school had a first year holding a stack of bags and a third year reading the board. The air smelled like floor wax and Salonpas, so strongly that Hinata stopped in the doorway and sniffed like a dog.
 
