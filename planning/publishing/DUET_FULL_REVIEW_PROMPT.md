@@ -124,12 +124,20 @@ One more reader, run as its own subagent, scores every chapter against the style
 
 For each chapter, score it like this:
 - Hits per 1,000 words for each category: the turn, other AI patterns (from the AI_PATTERNS.md list), clipped or stiff lines, grammar, jargon or explaining, repeated beats, hard style rule breaks.
-- An overall score from 0 to 100: start at 100, take off 5 for each real turn, 3 for each other AI pattern or stiff line, 2 for each repeated beat or explaining line, 1 for each grammar slip, and 10 for each hard style rule break, then scale by the chapter's length (divide the deduction by the chapter's words and multiply by 4,000, so long chapters aren't punished for length). Floor at 0. Show the working.
+- A band: Clean (under 1 real hit per 1,000 words), Some (1 to 3) or Heavy (over 3). Don't invent a finer score; the counts and the band are enough to rank chapters.
 - A one-line read-aloud verdict: does the chapter sound like a person wrote it?
 
 Every real hit becomes a finding with ID S, the three-digit chapter number and a running number (S048-01), in the same shape as a Part A finding (with Old, New and WN), and goes into that chapter's by_chapter file with the others. Where a Part A finding and an S finding touch the same line, merge them into one fix.
 
-Save style_scores.md: a table of every chapter with its category rates, overall score and verdict, sorted worst first, plus the book's average and the five most common patterns across the book with examples.
+The scores are for ranking chapters and checking progress, never a target. Never draft a fix to lower a number. A fix is good only if the line reads better aloud and keeps its meaning, its fact, its joke or its character's voice. A chapter that reads well with a few real hits is better than one scrubbed down to zero.
+
+Save style_scores.md: a table of every chapter with its category rates, band and verdict, sorted worst first, plus the book's totals and the five most common patterns across the book with examples.
+
+Also save rule_proposals.md, for the rule lists themselves. Never edit AI_PATTERNS.md, NEW_CHAT_PROMPT.md or any rule file. Instead, propose:
+- a pattern you found three or more times that the list doesn't name, with real examples and a plain fix;
+- a rule that seems to cause bad lines (for example writers squeezing sentences until they read clipped to avoid a pattern), with examples;
+- a rule that seems out of date or clashes with another.
+Each proposal is a "Question for Ganesh". He decides; nothing in the lists changes on its own.
 
 ## How to write a finding
 
@@ -182,7 +190,7 @@ Save everything in a new folder, planning/reviews/full_review/, on the same bran
 - audit.md: the auditor's tables and lists.
 - patterns.md: problems that run across many chapters or files, such as Tanaka's shouting, a catchphrase reused book-wide, or a bible line that caused it. Give each an ID (P01, P02...), say what the pattern is and what it should be instead (with evidence), and list every finding ID that belongs to it. Patterns are fixed as a group, so one decision covers all the lines. Where a pattern comes from a bible or rule line, link that R finding.
 - TRACKER.md: one table row per finding, V, S and R alike, with columns ID | Chapter or file | WN file | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update it (fixed, kept, or asked), so nothing gets lost.
-- style_scores.md: the Part C scores.
+- style_scores.md and rule_proposals.md: the Part C scores and proposed rule changes.
 - SUMMARY.md, written last: the five worst chapters by style score, the patterns ranked by how much they hurt the book; the twenty single findings that matter most, ranked, by ID; totals by severity; the characters who fade, with chapter ranges; every "Question for Ganesh"; and anything the readers disagreed on.
 - README.md: what each file is, and this order for applying the fixes: first the Part B fixes to the bible and rules (so the cause is fixed before the chapters), then the patterns, then every remaining finding, chapter by chapter from 1 to 52 through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
 
