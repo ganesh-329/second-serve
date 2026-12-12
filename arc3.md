@@ -3212,18 +3212,6 @@ The next time he didn't need to. The kid stood at the net with his knees bent an
 
 On the bench Tanaka said, "Huh," under his breath.
 
-At 11-13 Kageyama dug a ball flat out on the floor, and it went up off his arms, and Karasuno had no setter. Ukai was on his feet. The ball was coming down between Daichi and Kiyose.
-
-"MINE!" said Kiyose.
-
-He got under it. His hands came up too late and too flat, and the ball came off them spinning, tight to the net, nowhere near where he'd meant it to go. Asahi had to reach for it, and instead of hitting he pushed it over the block with his fingertips. It dropped in. 12-13.
-
-Ukai sat down. Takeda-sensei was looking at him.
-
-"I didn't know he could set," said Takeda-sensei.
-
-"He can't," said Ukai, and grinned.
-
 ---
 
 At 15-18 came the ball nobody wanted.
@@ -3405,7 +3393,7 @@ He'd tell the kid himself, when they got home, at Karasuno, in a room under the 
 - **Breakfast: Hinata and Kageyama shouting again, the 1st time in 3 weeks (canon ch 90, back in action; wording invented).**
 - **Hitting lines (the ace seed, from Ukai's eyes):** approach a hair slow on the last 2 steps; clean plant, left knee straight over the toe; both arms up, the bow, hips-trunk-shoulder-arm, contact at the top in front of the right shoulder; cross kill "like a door slamming in an empty house"; 1 into the net (ran under it). **About 70% all week; Ukai had been "too busy looking at what the kid could see to look at what he could do."** Never asked his middle-school position. "Asahi was graduating in March." **"Is there a weight room at Karasuno?" "There's a room with some weights in it. Under the old gym. The baseball club used it, I think, before they moved." "Find out. When we get home."**
 - **Game 1, day 6 vs Ubugawa: lost 23-25.** Kiyose on the wing in Tanaka's spot, whole set. Tanaka: 2 seconds of quiet, the grin, the slap: "Don't be bad." "I'll try not to, senpai." "If you're bad I'm going in." Rule: "Hand up, you come off."
-- **What Ukai saw:** Ubugawa hid #9 near the net. **Sho served their ace #1 (deep on the left of the passing line) to make him pass; late out to the antenna; setter went middle; Tsukishima blocked.** Ukai explains: "If the ace passes, he's late to hit, or he's tired when he hits... your first serve at a team you don't know, you go at the guy who's going to hit next." "I didn't teach him that." **Back row: off the outside edge of Tsukishima's block; 2 balls off Tsukishima's hands came to him. Front row vs Ubugawa's right side: early once (hit over), then waited a beat and a half; soft block up to Noya ("NICE TOUCH!").** **11-13: "MINE!", a bad set, too flat and tight to the net; Asahi pushed it over with his fingertips; 12-13.** "I didn't know he could set." "He can't," said Ukai, and grinned. (Dec 12, reader batch 9: was a clean set to Asahi; readers felt Sho was suddenly good at everything.) **15-18: Noya's blind save to the left antenna; full swing into a triple block, stuffed (15-19); looked at the blockers; 3 rallies later, a good high ball: tooled off the end blocker's little finger.** Tanaka: "THAT'S MY SPOT YOU'RE BEING GOOD IN!" Ukai remembers earlier tools (Date Tech after Aone's stuffs; Oikawa at 24-23). (The out-of-system KILL stays for ch 50-51.)
+- **What Ukai saw:** Ubugawa hid #9 near the net. **Sho served their ace #1 (deep on the left of the passing line) to make him pass; late out to the antenna; setter went middle; Tsukishima blocked.** Ukai explains: "If the ace passes, he's late to hit, or he's tired when he hits... your first serve at a team you don't know, you go at the guy who's going to hit next." "I didn't teach him that." **Back row: off the outside edge of Tsukishima's block; 2 balls off Tsukishima's hands came to him. Front row vs Ubugawa's right side: early once (hit over), then waited a beat and a half; soft block up to Noya ("NICE TOUCH!").** (11-13 setting beat cut, Dec 12, Ganesh: Sho doesn't set in this game.) **15-18: Noya's blind save to the left antenna; full swing into a triple block, stuffed (15-19); looked at the blockers; 3 rallies later, a good high ball: tooled off the end blocker's little finger.** Tanaka: "THAT'S MY SPOT YOU'RE BEING GOOD IN!" Ukai remembers earlier tools (Date Tech after Aone's stuffs; Oikawa at 24-23). (The out-of-system KILL stays for ch 50-51.)
 - **21-22:** the stop (heels down), 2 steps before #1 hit, perfect dig; long rally lost, 21-23. **Sho's right hand came up halfway and hung.** Tanaka already at the sub zone with the paddle ("I'll be watching for it", June). **"But the rule was shoulder height, and the hand had stopped halfway."** Ukai at the line, low so only Sho heard: **"Oi. Kiyose... Burning?"** Sho checked honestly (counting the till). **"...No." (surprised at his own hand) "Then stay on."** Tanaka sat back down. Ukai's hand not steady with the cigarette.
 - End: 21-23, 21-24, then 23-24 (Asahi swing off Sho's pass on the 21-24 serve receive, 22-24; Tsukishima block on Karasuno's serve, 23-24), Karasuno serving at 23-24; Ubugawa's #1 hit the last ball at Sho, hard; good dig to Kageyama; Hinata (eyes open) into the block: 23-25. Up the hill.
 - **Game 2 vs Shinzen: at 8-12, Ukai's timeout bans the new quick (canon decision; wording invented):** "It's not ready... In practice, every night... In a game, no. Not until it works in practice seven times out of ten... normal quicks. First tempo. Hinata, you jump when the ball's in Kageyama's hands... You lose a game here, you run a hill. You lose a game at the Spring High, you go home. I'd rather you ran the hill." "Yes, Coach" together, glaring. **Lost 20-25** (Karasuno still winless at camp; the 1st win is ch 48).
@@ -3546,9 +3534,9 @@ Sho played the wing for a whole set against Nekoma.
 
 It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried for the high ball outside to Asahi that he'd missed yesterday.
+In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried to set Asahi high and outside.
 
-It went too tight again. Asahi had to reach for it, and Fukurodani's block was waiting for it.
+It went too tight. Asahi had to reach for it, and Fukurodani's block was waiting for it.
 
 Sho looked at his own hands. They were a passer's hands, flat and stiff. They'd pushed the ball roughly the right way, a little too low and too close to the net.
 
