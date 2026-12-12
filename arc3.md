@@ -3452,7 +3452,7 @@ Then the soft block, from the side. Sho watched himself wait at the net, a beat 
 
 "Nobody yet, sir. I'd jumped too early the time before."
 
-Nekomata gave a small, pleased laugh and let it run on: the second-ball set, the bad ball at the antenna and the triple block, the ball coming straight back down off their hands. Three rallies later, the ball went off the end blocker's little finger and away into the stands.
+Nekomata gave a small, pleased laugh and let it run on: the bad ball at the antenna and the triple block, the ball coming straight back down off their hands. Three rallies later, the ball went off the end blocker's little finger and away into the stands.
 
 He paused it there.
 
@@ -3534,11 +3534,13 @@ Sho played the wing for a whole set against Nekoma.
 
 It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried to set Asahi high and outside.
+In the third game, against Fukurodani, Kageyama set him high and outside, and Sho went up already knowing where the ball was going. He'd picked the line on his second step, because Akaashi, at the end of Fukurodani's block, was leaning in toward Hinata, and the line was open.
 
-It went too tight. Asahi had to reach for it, and Fukurodani's block was waiting for it.
+At the top, Akaashi slid one step back along the net and put both hands into the line.
 
-Sho looked at his own hands. They were a passer's hands, flat and stiff. They'd pushed the ball roughly the right way, a little too low and too close to the net.
+Sho hit the ball straight into them. It came back down at his feet before he'd landed.
+
+He stood and looked at the spot on the floor where it had hit. He'd made up his mind before he jumped, and it had shown all the way up, in his hips and his shoulders and the way his arm came through. Akaashi had read it in one step.
 
 On the other side of the net, Akaashi was looking at him.
 
@@ -3548,7 +3550,7 @@ Sho asked at 6:15, after the last hill, when everybody else was going to the bat
 
 Akaashi was in the corner of the main gym, alone, picking up stray balls and putting them in the basket, as he did every evening. Sho came across the empty court and picked up the ball nearest his feet and put it in the basket too.
 
-"Akaashi-san. Could you teach me hands? Setting hands. Twenty minutes, before the third gym." He bowed. "I'll pay."
+"Akaashi-san. Could you set for me? Twenty minutes, before the third gym. Only me, on the left." He bowed. "I'll pay."
 
 Akaashi straightened up with a ball in each hand. "Pay in what?"
 
@@ -3582,39 +3584,37 @@ Akaashi stood by the basket without moving, thinking back through old rallies.
 
 Akaashi picked up a ball from the basket and turned it over in his hands, as he had in the third gym, the night Bokuto sulked.
 
-"Show me your hands," he said.
+"Go and stand on the left," he said.
 
 ---
 
-Sho put them up.
+Sho went and stood on the left, at the three-meter line.
 
-"Too flat," said Akaashi. "And too late. You're making the shape when the ball arrives. Make it before." He came and stood beside Sho and put his own hands up above his forehead, fingers spread, thumbs and forefingers making a small window between them. "Like this. Before it comes. So the ball comes into a shape that's already there, and your hands close around it."
+"You know how to hit," said Akaashi. "I watched yesterday. Today, against us, you'd picked the line before you jumped. I saw it in your hips." He held the ball up above his forehead. "So I'll set you, and when you're at the top I'll say one word, *line* or *cross*. Hit where I say. If you've already decided, you won't be able to."
 
-Sho made the window.
+"And if you don't say anything?"
 
-"The ball touches here." Akaashi touched the pads of his own fingers, the top two joints. "The palm's for hitting. These are for setting. Thumbs under it."
+"Then hit where the block isn't."
 
-He tossed a ball over Sho's head.
+He'd hung a towel over the top of the net near the far antenna, where an outside blocker's hands would be. A ball that hit the towel was blocked.
 
-Sho set it. It went up, and forward, and came down a meter short of where he'd aimed.
+The first set was perfect, high and soft, coming down a forearm's length off the net exactly where Sho wanted it. He ran in and went up, and at the top, with his arm already back, Akaashi said, "Cross."
 
-"Your arms did all of it," said Akaashi. "Your arms are tired, you've been passing and hitting all day. Use your legs. Bend, and the ball comes down into your hands, and then you stand up, and the ball goes up because you stood up." He did it slowly, without a ball: knees, hips, then the trunk, arms last, then the wrists, a long smooth push from the floor to his fingertips. "It's like hitting. Upside down. Legs first, then the trunk, the arms last. The hands only finish it. You know how to hit."
+Sho hit it down the line, into the towel. His arm was already on its way there when the word arrived.
 
-Sho stood still.
+"You'd decided," said Akaashi. "Again."
 
-"I watched yesterday," said Akaashi. He tossed another ball. "Again."
+They did twenty, then twenty more, then a third twenty. Akaashi set and said one word at the top and very little else. "You decided." "Your shoulder told me." "Wait." "Better." Once, setting, he said quietly, "Bokuto-san decides at the top. Sometimes after it. That's why nobody can read him, and it's why he hits so many into the net."
 
-They did twenty sets, then twenty more, then a third twenty. Akaashi tossed and watched and said very little. "Earlier." "Legs." "Your left hand's lazy." "Better." He'd hung a towel on the antenna at the far end of the net, high, at the place where Bokuto liked to hit, and every set went to the towel.
+On the first twenty, six went where Akaashi said. On the second twenty, eleven. On the third, Sho counted for himself, and it was fourteen. Akaashi made him do one more, because the twentieth set had been a bad one, and on the twenty-first Akaashi said nothing, and Sho saw the towel at the top and hit around it. Fifteen.
 
-On the first twenty, six came down near enough for a hitter to hit them. On the second twenty, eleven. On the third, Sho counted for himself, and it was fourteen. Akaashi made him do one more, because the twentieth toss had been a bad one, and the twenty-first came down beside the towel. Fifteen.
+Akaashi caught the last ball as it came back off the wall and held it.
 
-Akaashi caught the last ball as it fell and held it.
-
-"That's enough for one day," he said. "Your fingers will hurt tomorrow. That's normal." He put the ball in the basket. "Your back set, the one behind your head, will be bad for a year. Your front set is ordinary now. For a hitter's second ball, ordinary is enough. Nobody expects anything from a hitter's second ball."
+"That's enough for one day," he said. "Your shoulder will hurt tomorrow. That's normal." He put the ball in the basket. "Your cross is ordinary now. Your line will be bad for a year, because you like it too much and you pick it too early. For somebody who was passing all summer, ordinary is enough."
 
 "Thank you, Akaashi-san."
 
-Akaashi took the towel down off the antenna and folded it in half and then in half again.
+Akaashi took the towel down off the net and folded it in half and then in half again.
 
 "*Here,*" he said quietly, half to himself. "Instead of *Akaashi.*" Then, to Sho: "How long have you been listening to hitters?"
 
@@ -3648,7 +3648,7 @@ Mio thought about it.
 
 "Good," said Mio. "And?"
 
-"And Akaashi-san taught me to set. With my fingers. My fingers hurt."
+"And Akaashi-san set for me. He said where to hit while I was already in the air. My shoulder hurts."
 
 "Is that good?"
 
@@ -3774,24 +3774,24 @@ The door of the third gym banged open, and Bokuto's voice came booming out into 
 
 Hinata turned and ran.
 
-Sho stayed on the bench, looking at the lit door. His fingertips ached.
+Sho stayed on the bench, looking at the lit door. His shoulder ached.
 
 Then he got up and went to watch.
 
 **Continuity (ch 46)**
 
-- Sho POV, day 7 of the 8-day Shinzen camp. Status card removed Nov 22 (grounded tone). Growth on the page: Akaashi's sets to the towel, 6/20, 11/20, 14/20 plus a redo = 15; "Your front set is ordinary now". No eye that day.
+- Sho POV, day 7 of the 8-day Shinzen camp. Status card removed Nov 22 (grounded tone). Growth on the page: Akaashi sets for Sho and calls *line* or *cross* at the top, 6/20, 11/20, 14/20 plus a redo = 15; "Your cross is ordinary now". (Dec 12, Ganesh: Sho never sets; the old setting lesson is gone.) No eye that day.
 - **Lunch:** Ukai: "Nekomata-sensei wants you. Half an hour... He's got tape... Then you come back to me." Tanaka: "Nekoma's coach? What did you DO?"
-- **Staff room (air conditioning; TV on a trolley; camcorder; Kenma in the corner):** Tape 1: Karasuno vs Ubugawa, day 6, filmed from the gallery by a Nekoma 1st year (Nekoma has no manager). "Why him?" "So he has to pass. Then he's late to hit." The soft block ("Who taught you to wait?" "Nobody yet, sir. I'd jumped too early the time before."). The 2nd-ball set; the triple block; the tool. **Nekomata: "I watched you swing at that triple block... that boy is either stupid or an ace... Then I watched this one."** (undecided aloud). Tape 2: **Fukurodani vs Shinzen, day 3 (a game Sho didn't play):** "Well?" calls with the ball paused: middle (Akaashi's hips), Shinzen #4 sulking gets an easy one, Bokuto tip (low elbow), line ("their libero's leaning that way"); right, right, once wrong, right. **Sho's thumb made the rewind motion; he sat back, hands flat.** **"You'd make a fine analyst." "Thank you, sir. I'd rather play."** "Good. So would I, at your age." **"In Tokyo I told my boys that lookers get tired... You don't look tired." "I'm not, sir." "Hm."** **Kenma: "Your stop's different... It used to be a dot. Now it's a circle. It's annoying." "Thank you." "You say that a lot."**
-- **Day 7 games:** 4 lost, 2 by 2 points; Tanaka yelled up the hill. Hinata and Kageyama ran the old quick in games (worked) and the new one in a corner before dinner (theirs). **Sho on the wing a whole set vs Nekoma (his 2nd on the wing): 9 swings, 3 kills, 2 dug by Yaku, 2 blocked, 2 out (swung harder than the set deserved); served Kuroo to make him pass ("Notebook").** Kenma never sent a ball into his corner on purpose, or anywhere Sho had crossed out (Ikkei's tool). **Vs Fukurodani: 2nd-ball set to Asahi too tight; stuffed.** Akaashi watched.
-- **Akaashi, 6:15 (picks up balls every evening):** "Could you teach me hands?... I'll pay." "Pay in what?" "Bokuto-san." Tells: shorter approach ("I know that one"); (Dec 12, reader batch 9: Akaashi already knew the *Here!* tell but thought it was only sometimes; Sho's count, "every time", is the payment) left hand to the hair (a nod); **"*Here!*" instead of "*Akaashi!*" the rally before he goes quiet (vs Ubugawa day 6; 2nd night in the 3rd gym; day 1 vs Karasuno). "I didn't know that one." "Then I've paid."**
-- **Akaashi's hands:** make the shape before the ball arrives (small window between thumbs and forefingers; hands close around the ball); pads of the top 2 joints ("The palm's for hitting. These are for setting."); thumbs under; legs first ("It's like hitting. Upside down... You know how to hit." "I watched yesterday."); "Earlier." "Legs." "Your left hand's lazy." Towel on the far antenna where Bokuto hits. "Your fingers will hurt tomorrow... Your back set will be bad for a year. Your front set is ordinary now... Nobody expects anything from a hitter's 2nd ball." **"*Here.* Instead of *Akaashi.* How long have you been listening to hitters?" "A long time."**
+- **Staff room (air conditioning; TV on a trolley; camcorder; Kenma in the corner):** Tape 1: Karasuno vs Ubugawa, day 6, filmed from the gallery by a Nekoma 1st year (Nekoma has no manager). "Why him?" "So he has to pass. Then he's late to hit." The soft block ("Who taught you to wait?" "Nobody yet, sir. I'd jumped too early the time before."). The bad ball at the antenna; the triple block; the tool. **Nekomata: "I watched you swing at that triple block... that boy is either stupid or an ace... Then I watched this one."** (undecided aloud). Tape 2: **Fukurodani vs Shinzen, day 3 (a game Sho didn't play):** "Well?" calls with the ball paused: middle (Akaashi's hips), Shinzen #4 sulking gets an easy one, Bokuto tip (low elbow), line ("their libero's leaning that way"); right, right, once wrong, right. **Sho's thumb made the rewind motion; he sat back, hands flat.** **"You'd make a fine analyst." "Thank you, sir. I'd rather play."** "Good. So would I, at your age." **"In Tokyo I told my boys that lookers get tired... You don't look tired." "I'm not, sir." "Hm."** **Kenma: "Your stop's different... It used to be a dot. Now it's a circle. It's annoying." "Thank you." "You say that a lot."**
+- **Day 7 games:** 4 lost, 2 by 2 points; Tanaka yelled up the hill. Hinata and Kageyama ran the old quick in games (worked) and the new one in a corner before dinner (theirs). **Sho on the wing a whole set vs Nekoma (his 2nd on the wing): 9 swings, 3 kills, 2 dug by Yaku, 2 blocked, 2 out (swung harder than the set deserved); served Kuroo to make him pass ("Notebook").** Kenma never sent a ball into his corner on purpose, or anywhere Sho had crossed out (Ikkei's tool). **Vs Fukurodani: Sho picked the line on his 2nd step (Akaashi leaning in toward Hinata); Akaashi slid back 1 step and stuffed it.** "Akaashi had read it in one step." Akaashi watched.
+- **Akaashi, 6:15 (picks up balls every evening):** "Could you set for me?... Only me, on the left... I'll pay." "Pay in what?" "Bokuto-san." Tells: shorter approach ("I know that one"); (Dec 12, reader batch 9: Akaashi already knew the *Here!* tell but thought it was only sometimes; Sho's count, "every time", is the payment) left hand to the hair (a nod); **"*Here!*" instead of "*Akaashi!*" the rally before he goes quiet (vs Ubugawa day 6; 2nd night in the 3rd gym; day 1 vs Karasuno). "I didn't know that one." "Then I've paid."**
+- **Akaashi's lesson (hitting, not setting):** "Go and stand on the left." "You know how to hit. I watched yesterday. Today, against us, you'd picked the line before you jumped. I saw it in your hips." He sets; at the top he says *line* or *cross*; silence = "hit where the block isn't". Towel over the net near the far antenna = the outside blocker's hands. 1st ball: "Cross", Sho hits line into the towel ("You'd decided."). "You decided." "Your shoulder told me." "Wait." "Better." Bokuto "decides at the top. Sometimes after it... why nobody can read him, and why he hits so many into the net." 21st ball: no word, Sho sees the towel and hits around it. "Your shoulder will hurt tomorrow... Your cross is ordinary now. Your line will be bad for a year, because you like it too much and you pick it too early. For somebody who was passing all summer, ordinary is enough." **"*Here.* Instead of *Akaashi.* How long have you been listening to hitters?" "A long time."**
 - **9:30 call, "All of it":** scores; Nekomata ("You already do that." "Is it bad?" "It's a good job. You can do it till you're eighty... I said I'd rather play." "Good."); Akaashi ("ordinary"). Eyes: "Not today." **"Yesterday something happened that I didn't tell you":** the wing ("It's where I want to be. It's where I'm supposed to be... passing all summer because I'm good at passing" / Mio: "That's not a reason... You're good at maths. You don't do maths club."); stuffed then tooled; today 9 swings, 3 in. **The hand halfway up: "You told me the eye. Yesterday. You didn't tell me the hand... You promised... Or I win." "I know. You win. Five puddings."** (ch 33 terms.) "*Then stay on.*" **Mio: "So your hand's scared... Then tell it it's fine... And if it's not fine, put it all the way up." "Promise." "I promise."** Osaka image (gym, floor wax, a setter calling his name). **Notebook: *8. Hand goes up when he's scared. (GOOD)*** Sho laughed (moth in the face). **"Four puddings... Because you told me today. Today counts a bit."** "That's all of it."
-- **Hook:** Hinata (asked Bokuto himself at dinner; canon ch 91: Hinata goes to Bokuto; Bokuto's lessons to Hinata are Hinata's): "I asked him to teach me how to fight in the air, and he said YES!... three on three!" Bokuto: "HEY HEY HEY! KARASUNO'S 10! YOU CAME!" Sho's fingertips ached; he went to watch.
+- **Hook:** Hinata (asked Bokuto himself at dinner; canon ch 91: Hinata goes to Bokuto; Bokuto's lessons to Hinata are Hinata's): "I asked him to teach me how to fight in the air, and he said YES!... three on three!" Bokuto: "HEY HEY HEY! KARASUNO'S 10! YOU CAME!" Sho's shoulder ached; he went to watch.
 - Ace path: Nekomata's "stupid or an ace"; Akaashi's "You know how to hit"; 2nd whole set on the wing (3/9); Sho to Mio: "It's where I'm supposed to be." Ukai hasn't told him yet; Sho first hears of the weight room under the old gym in ch 51, at camp.
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (6:15, 9:30), jersey numbers (#1, #4, 10) and Mio's eye number ("The doctor said 120.", ch 43). Mio says the notebook number aloud ("Eight," said Mio); the entry stays *8. Hand goes up when he's scared. (GOOD)*. Line edits: on the tape Sho watches himself "serve it" (was "hit it"); the triple block "the ball coming straight back down off their hands" (simile "like a stone" cut); "their libero's leaning that way" (was "cheating cross", jargon in Sho's mouth); "the way he'd enjoyed it for nine years, alone, at night, with a cold coffee going colder beside the keyboard" kept (number as word); "He looked at Sho." (tic "for a beat" cut); "and this time he was looking at Sho, sideways" (was "He didn't say 'Well?' this time. He was looking"); Kenma "You say that a lot," said Kenma, still playing (was "to the console"); Akaashi turns the ball over "as he had in the third gym, the night Bokuto sulked" (was "before he'd set Bokuto back to himself"); "*Here,*" he said quietly, half to himself (was "to the towel").
 - The eye is grounded (Dec 4 rule): the eye doesn't fire in ch 46 (Mio: "Eyes." "Not today."). Sho tells Mio day 6's firing in plain words ("near the end. The eye came... It didn't hurt."). No image, no "ghost". Kenma's "dot" and "circle" describe Sho's stop on the court (ch 43: the heels come down in a wider place), not anything seen.
-- Cultural and volleyball first uses: one owed, "back set" (below). Staff room, -sensei, -senpai, first years, the hill, the third gym, float, antenna, triple block, tool, second-ball set (ch 45), wing, libero and quick were explained earlier. "Back set" explained by Akaashi here ("Your back set, the one behind your head, will be bad for a year."); "front set" clear by contrast; the setting hands are taught on the page.
+- Cultural and volleyball first uses: Staff room, -sensei, -senpai, first years, the hill, the third gym, float, antenna, triple block, tool, wing, libero and quick were explained earlier. "Back set" is in the glossary (the old Akaashi line that explained it went with the setting lesson, Dec 12).
 - Next: Ch 47 "Owls and cats" (Sho): night 7, the 3rd gym; the canon 3v3 (canon lineups; Bokuto's feint and "use the block" lessons to Hinata are Hinata's); Sho watches; then (invented) a 2nd 3v3 where he plays on the map only ("3 people. I can hold 3.") and it's fun; late on things and laughs. Hinata: "What's yours?"
 - Medium editorial pass (Dec 10): filler gestures and a few decorative comparisons cut ("like a foghorn", "eyes went inward", "worse than the first and better"), choppy fragments joined, the set counts merged into one paragraph, and two unclear lines spelled out (who asks Akaashi at 6:15; what Sho had decided on the hill); every quoted line above, the set counts, the scores and the notebook entry untouched.
 

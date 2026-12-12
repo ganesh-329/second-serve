@@ -908,7 +908,7 @@ Nobody names the eye. Everybody explains it as something else:
 | Ukai Keishin | Volleyball IQ, anticipation, reflexes. "He reads the game early." | Starts using Sho as a weapon: puts him in for receive, for defense, for serve targeting |
 | Kenma | A player who goes still before he moves; a skill with a cooldown, he thinks | Dumps when Sho goes still; Sho answers with "Not at him. At them." and his ears; later, the lie |
 | Kuroo | "He reads the block, so give him one to read." | Ignores the chin bait; trades a look at the notebook: "You missed one." Tsukishima's lessons stay Tsukishima's |
-| Akaashi (#5, Satoshi's old number) | Someone to manage | Disguises sets; teaches Sho setting; the closest mirror |
+| Akaashi (#5, Satoshi's old number) | Someone to manage | Disguises sets; sets for Sho and teaches him to decide late (ch 46; Sho never sets, Ganesh Dec 12); the closest mirror |
 | Bokuto | A digger he can hit at | "Akaashi! He wants 50!" |
 | Yaku | Good eyes, late feet | Receive mentor; his passing steadies |
 | Nekomata | "Lookers get tired." Then, watching him not get tired: "Hm." | Shows Sho tape: "You'd make a fine analyst." "I'd rather play." |
@@ -988,7 +988,7 @@ Canon venues (03_canon): trip 1 is a weekend of away games at **Fukurodani Acade
 | 42 | Ikkei | Sho | 83 to 84 | Ruling options out, seeded | Ukai takes Sho to his grandfather on a different day from Hinata's lessons. Kageyama comes back from Oikawa: "He asked if you still squint." |
 | 43 | Saitama | Sho | 85 to 86 | The eye holds 2 rallies without soreness for the 1st time | The week at Shinzen. Doctor's check-up before leaving: "adapted, like any muscle." Begs Yaku for reps; his passing steadies. Serve targeting on Ubugawa |
 | 44 | Moonrise | Sho | 87 to 89 | **He invites the eye for the 1st time** (on Bokuto, in the 3rd gym) and it comes | Akaashi sets, Sho digs Bokuto 6 times. The moonrise night itself is Tsukishima and Yamaguchi's; Sho has left the gym before it |
-| 45 | Hand up | **Ukai (surprise POV 2)** | (fic camp game) | Ukai watches Sho's play change | Ukai sees a 1st year become an all-rounder in a week: the dig, the block that finally waits, the 2nd-ball set, the serve at the right man. Once, out of habit, Sho's hand twitches toward the rule. Ukai: "Burning?" "...No." "Then stay on." Ukai's word for it: IQ |
+| 45 | Hand up | **Ukai (surprise POV 2)** | (fic camp game) | Ukai watches Sho's play change | Ukai sees a 1st year become an all-rounder in a week: the dig, the block that finally waits, the serve at the right man. Once, out of habit, Sho's hand twitches toward the rule. Ukai: "Burning?" "...No." "Then stay on." Ukai's word for it: IQ |
 | 46 | All of it | Sho | (fic) | Notebook of every Tokyo setter | Phone call: tells Mio all of it. Akaashi teaches him hands. Nekomata's tape: "You'd make a fine analyst." "I'd rather play." |
 | 47 | Owls and cats | Sho | 90 to 91 | Map only | 3v3 lineups untouched (canon). Hinata: "What's yours?" |
 | 48 | 4 into 1 | Sho | (fic; flips the ch 91 Shinzen game) | Eye and map agree on Shinzen's setter | Karasuno beats Shinzen 25-23 (user approved). Sho as the all-rounder: the dig, the call, the serve; Tanaka finishes it |
