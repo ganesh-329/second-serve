@@ -1,6 +1,10 @@
 # Findings: Yaku Morisuke (Nekoma, 3rd year, libero #3) (Reader 4)
 
 ## Keep
+
+
+
+## Keep
 - Ch 18: Drink something. You look pale.
   With "Don't be weird." Senpai care in two lines.
 - Ch 40: Play the ball, you idiot!

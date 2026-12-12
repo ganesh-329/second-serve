@@ -1,6 +1,10 @@
 # Findings: Yamamoto Taketora (Nekoma, 2nd year, wing spiker #4, ace) (Reader 4)
 
 ## Keep
+
+
+
+## Keep
 - Ch 40: grinned, a big wicked grin. "So it's not mine."
   The stampede as a decoy, a great use of canon Yamamoto's loudness.
 - Ch 52: Yamamoto was explaining to anybody who would listen, with real tears in his eyes, that Nekoma had never once had a manager.

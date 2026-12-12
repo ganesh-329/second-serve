@@ -1,22 +1,23 @@
 # Findings: kageyama (reader 3)
 
-- r3-015-01 | Ch 15 'Call for the ball' | Kageyama | Repeated | Low
+- V015-02 | Ch 15 'Call for the ball' | Kageyama | Repeated | Low
   Line: "So be the decoy. The strongest decoy there is. That's just as cool as any ace."
   Why: This is Kageyama's canon line from the Date Tech match, and ch 25 uses it there, word for word, after Asahi's pipe. Giving it away in the Neighborhood game means the real moment lands as a repeat. Keep the idea here and save the words for Date Tech.
   Evidence: The Greatest Decoy (chapter 44, Inter-High arc, Date Tech): "Kageyama smiles and asserts that the strongest decoy is just as cool as any ace."
-  WN: TBD
+  WN: 029_Call_for_the_ball.md
   Old: So be the decoy. The strongest decoy there is. That's just as cool as any ace.
   New: So be the decoy. Be so scary that they jump with you every single ball, even when it isn't yours.
   Note: Ch 25 keeps "The strongest decoy is just as cool as any ace." and Hinata's "As the strongest decoy!" If the ch 15 line is meant as a setup for the ch 25 callback, drop this.
-
-- r3-042-01 | Ch 42 'Ikkei' | Kageyama | Flattened | Medium
+  Status: open
+- V042-01 | Ch 42 'Ikkei' | Kageyama | Flattened | Medium
   Line: "He said the setter doesn't decide. The hitter does. The setter just gets it there."
   Why: The Oikawa talk is offstage by design and Kageyama's retelling works, but it keeps only the advice and then turns to Oikawa asking about Sho. The part fans remember is the King bowing to Oikawa and not getting up until he helped, which is the clearest step in Kageyama learning to ask anyone for anything. One confessed line keeps it his.
   Evidence: Tempo (Episode): "Kageyama bows to show how serious he is but Oikawa refuses to listen and begins to walk away until Kageyama blocks his path while still bowing."; "Oikawa finally decides to help but only after taking a photo of Kageyama bowing to him."
-  WN: TBD
+  WN: 077_Ikkei.md
   Old: "He said the setter doesn't decide. The hitter does. The setter just gets it there."
   New: "I asked him how to do it. He laughed. So I bowed." Kageyama's hand tightened on the bottle. "I kept bowing until he stopped laughing. He took a picture." He said the next part fast. "He said the setter doesn't decide. The hitter does. The setter just gets it there."
-  Pattern: r3-P04
+  Pattern: P08
+  Status: open
 
 ## Keep
 
@@ -34,8 +35,18 @@
 
 ## Fan notes by arc
 
-Arc 1 (ch 1-19): The King problem is shown and then softened at a believable pace; by ch 9 he owns a bad set out loud, which is earlier than canon but earned by Sho's presence. The strongest decoy line is given to Kageyama in ch 15 and then echoed in ch 25 (r3-015-01), which slightly blunts its canon place.
+Arc 1 (ch 1-19): The King problem is shown and then softened at a believable pace; by ch 9 he owns a bad set out loud, which is earlier than canon but earned by Sho's presence. The strongest decoy line is given to Kageyama in ch 15 and then echoed in ch 25 (V015-02), which slightly blunts its canon place.
 
 Arc 2 (ch 20-36): Learning to trust shows in small asks: "Was that okay?" in ch 28 and the milk carton in ch 29. He fades behind the Seijoh match only in the ordinary way a setter does.
 
-Arc 3 (ch 37-52): The quarrel and the new quick land, and "You were there" to Sho is lovely. The one soft spot is the Oikawa visit, retold so briefly that his bow, the real step in learning to ask for help, is gone (r3-042-01).
+Arc 3 (ch 37-52): The quarrel and the new quick land, and "You were there" to Sho is lovely. The one soft spot is the Oikawa visit, retold so briefly that his bow, the real step in learning to ask for help, is gone (V042-01).
+
+## Capital lines checked and kept (second pass)
+
+- Ch 4, Kageyama: "YOU DIDN'T, I TOUCHED IT FIRST," The race to the gym, heard across the bike sheds.
+- Ch 4, Kageyama: "FASTER!" The 3-on-3 at 18-16.
+- Ch 5, Kageyama: "I said don't LOOK at it." One stressed word, mid-argument.
+- Ch 8, Kageyama: "WHAT ARE YOU LOOKING AT?" The first rallies against Seijoh.
+- Ch 8, Kageyama: "OR I'LL HIT YOU WITH ONE!" A different scene; "Kageyama's voice went up" sets it.
+- Ch 15, Kageyama: "SUGAWARA-SAN!" and "KEEP SETTING HIM! UNTIL IT GOES THROUGH!" One call split by a beat; canon ("Kageyama yells at him to keep sending the ball to Asahi", A Toss to the Ace (Episode)).
+- Ch 45, Kageyama: "I'm SETTING it!" and "It IS there!" The breakfast shouting match; the first noise between them in three weeks is the point.

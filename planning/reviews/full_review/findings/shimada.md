@@ -1,6 +1,10 @@
 # Findings: Shimada Makoto (Karasuno alumnus, neighbourhood team, Shimada Mart) (Reader 4)
 
 ## Keep
+
+
+
+## Keep
 - Ch 14: "OW," said Shimada, shaking his hand. "Kids these days."
 - Ch 15: "Sorry, sorry!" Shimada called. He looked like a man who'd been waiting all evening to do that.
   A bit showy about his serve, canon.
@@ -17,3 +21,7 @@
 ## Fan notes by arc
 - Arc 1 (ch 14 to 15): Canon Shimada: mild, a little showy about his jump float, and an easy, generous teacher. Saying "Sure" to two first years in a row is exactly him.
 - Arc 2 (ch 21, 24 to 31): Ch 21 is his best chapter. The parking-lot lessons carry canon's "Serving is the only time you're alone" without quoting it, and "Your hand got scared and tried to help" gives him a voice of his own. The nod before Yamaguchi's serve and "Don't mind" after it keep his canon moment exactly where it belongs; nothing missed.
+
+## Capital lines checked and kept (second pass)
+
+- Ch 14, Shimada: "OW," One word, comic.

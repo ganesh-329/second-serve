@@ -1,9 +1,13 @@
 # Reader 5 findings: minor_original_characters
 
-Temporary IDs r5-NNN-NN. Categories from PROMPT.md "What reader 5 looks for".
+IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
 
 
 No line-level findings. The minor originals do their jobs and stay small, which is right for them.
+
+## Keep
+
+
 
 ## Keep
 

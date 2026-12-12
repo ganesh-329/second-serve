@@ -1,6 +1,10 @@
 # Findings: Nekomata Yasufumi (Nekoma coach) (Reader 4)
 
 ## Keep
+
+
+
+## Keep
 - Ch 36: Tell old Ukai's grandson to bring them down here. Let's see what they've got now.
   Through Takeda's message.
 - Ch 40: Lookers get tired.

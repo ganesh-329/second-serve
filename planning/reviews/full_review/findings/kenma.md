@@ -1,10 +1,10 @@
 # Findings: Kozume Kenma (Nekoma, 2nd year, setter #5) (Reader 4)
 
-- r4-052-02 | Ch 52 'Barbecue' | Kenma | Out of voice | Medium
+- V052-04 | Ch 52 'Barbecue' | Kenma | Out of voice | Medium
   Line: "Shoyo's more fun to play." He was the only one who called Hinata by his first name. "Everybody says that," said Sho
   Why: Kenma's line, a narrator's aside and Sho's reply all sit in one paragraph, so a reader hears "Everybody says that" as Kenma's, which is a line he'd never say, and has to read it twice to find the speaker. The aside about "Shoyo" isn't needed by ch 52: ch 40 is told from Kenma's side and calls Hinata "Shoyo" again and again, and ch 48 has "Shoyo's going to be unbearable."
   Evidence: Kenma Kozume, Personality: "quiet and reserved and does not often voice out his opinions"; ch 40 and ch 48 use "Shoyo" from Kenma throughout.
-  WN: TBD
+  WN: 098_Barbecue.md
   Old: Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play." He was the only one who called Hinata by his first name. "Everybody says that," said Sho, and the corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
   New:
   ```
@@ -15,6 +15,7 @@
   The corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
   ```
   Note: Continuity ch 52 quotes only the two spoken lines, and both stay word for word. The aside is narration, not dialogue.
+  Status: open
 
 ## Keep
 - Ch 19: "You stopped looking," Kenma said.
@@ -32,4 +33,4 @@
 
 ## Fan notes by arc
 - Arc 1 (ch 17 to 19): Canon Kenma: low effort, game-minded, Hinata's friend. His read of Sho is the first time anybody reads Sho back.
-- Arc 3 (ch 39 to 52): The best non-Karasuno arc in the book. Kenma reads Sho, gets read back, adapts, and still wins the last point at 24-26, so Sho doesn't win every exchange. He keeps "Shoyo", "Kuro" and "Tora", and his game talk never tips into parody. One snag in ch 52: his line, a narrator's aside and Sho's reply share a paragraph, so "Everybody says that" reads as his (r4-052-02).
+- Arc 3 (ch 39 to 52): The best non-Karasuno arc in the book. Kenma reads Sho, gets read back, adapts, and still wins the last point at 24-26, so Sho doesn't win every exchange. He keeps "Shoyo", "Kuro" and "Tora", and his game talk never tips into parody. One snag in ch 52: his line, a narrator's aside and Sho's reply share a paragraph, so "Everybody says that" reads as his (V052-04).

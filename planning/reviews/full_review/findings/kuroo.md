@@ -1,13 +1,24 @@
 # Findings: Kuroo Tetsuro (Nekoma, 3rd year, middle blocker #1, captain) (Reader 4)
 
-- r4-019-01 | Ch 19 'Not a team yet' | Kuroo | Repeated | Low
+- V019-03 | Ch 19 'Not a team yet' | Kuroo | Repeated | Low
   Line: ""You stopped looking around," he said."
   Why: Kenma's handshake line at the end of this same chapter is "You stopped looking," and the book builds on it (ch 36 recalls it, ch 40 is told from Kenma's side, ch 49 and ch 52 pay it off). Kuroo saying nearly the same words a few pages earlier takes the edge off Kenma's beat; Kenma noticing what Kuroo already said aloud reads as an echo instead of Kenma's own read.
   Evidence: ch 19 handshake: "You stopped looking," Kenma said. Kenma card: "notices small upsets in their behavior" (Kenma Kozume, Personality). Kuroo card: needling questions (Tetsurō Kuroo, Personality).
-  WN: TBD
+  WN: 034_Not_a_team_yet.md
   Old: "You stopped looking around," he said.
   New: "You quit checking on everybody," he said.
   Note: Sho's reply "My neck hurts, senpai." still fits. Grep shows no later callback to Kuroo's wording; continuity/ch19.md quotes it in its notes only.
+  Status: open
+- V040-01 | Ch 40 'Read (Kenma)' | Kuroo | Wrong fact | High
+  Line: "Shoyo's here, you know. They both are."
+  Why: Kuroo calls Hinata "Chibi-chan" twice in this same scene, and only Kenma calls him "Shoyo". The Dec 11 reader batch already decided this ("Kuroo says "Chibi-chan", not "Shoyo"") and this line was missed.
+  Evidence: Shōyō Hinata, infobox: "Shrimp/Chibi-chan (by Oikawa, Yaku, Kuroo, and Bokuto)"; card Kenma: "calls Hinata "Shoyo""; Continuity ch 40: "Kuroo says "Chibi-chan", not "Shoyo"".
+  WN: 072_Read_Kenma.md
+  Old: Shoyo's here, you know.
+  New: Chibi-chan's here, you know.
+  Note: Kenma's narration in ch 40 keeps "Shoyo"; only Kuroo's spoken line changes.
+  Pattern: P16
+  Status: open
 
 ## Keep
 - Ch 17: "Noted," said Kuroo.

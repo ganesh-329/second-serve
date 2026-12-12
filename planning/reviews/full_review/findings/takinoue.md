@@ -1,6 +1,10 @@
 # Findings: Takinoue Yusuke (Karasuno alumnus, neighbourhood team, Takinoue Electronics) (Reader 4)
 
 ## Keep
+
+
+
+## Keep
 - Ch 14: "Kei-chan!" said the blond one, to Ukai. "Look at you! You look like a coach!"
 - Ch 15: "Shimada," Takinoue said, "you're a jerk."
 - Ch 21: "So this is why you don't answer your phone on Sunday mornings," he said. "I thought you had a girlfriend."

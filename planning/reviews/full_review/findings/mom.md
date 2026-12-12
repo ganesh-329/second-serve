@@ -1,9 +1,13 @@
 # Reader 5 findings: mom
 
-Temporary IDs r5-NNN-NN. Categories from PROMPT.md "What reader 5 looks for".
+IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
 
 
 No line-level findings. Mom's noticing is on the page in every arc, through food, the door and the porch light. The one open question (the bible's "Doesn't ask" against the chapters where she does ask) is in r5_notes.md.
+
+## Keep
+
+
 
 ## Keep
 
@@ -25,3 +29,8 @@ No line-level findings. Mom's noticing is on the page in every arc, through food
 - Arc 1 (ch 1 to 19): Present in ch 1 to 3, 10 and 11, then mostly through food. A fan reads her as warm and busy. The porch light is the first sign that she sees more than she says.
 - Arc 2 (ch 20 to 36): Her strongest arc: the katsu, the clinic and "Promise me." She chooses not to come to Seijoh ("she'd shout at the referee"), which gives Dad and Mio the stands without making her absent.
 - Arc 3 (ch 37 to 52): At camp she is carried by the bundles of food, the stairwell cuff and Mio's report of her. A fan won't feel she has faded, because ch 38, 41, 43 and 52 each give her a beat.
+
+## Capital lines checked and kept (second pass)
+
+- Ch 1, Mom: "What happened to your FACE?" Her son walks in with a swollen, bloody nose.
+- Ch 1, Mom: "it is a SCHOOL NIGHT." 11:15 p.m., a different scene; the full-name scold sets it up.

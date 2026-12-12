@@ -1,6 +1,10 @@
 # Findings: Kindaichi Yutaro (Aoba Johsai, 1st year, middle blocker #12) (Reader 4)
 
 ## Keep
+
+
+
+## Keep
 - Ch 8: "His name's Kindaichi. He told me. He said it like a threat."
   Hinata's report of the taunt about the king. Canon-true and not overplayed.
 - Ch 8: On the far side of the net Kindaichi landed and looked at Kageyama. He just looked, with his mouth flat.

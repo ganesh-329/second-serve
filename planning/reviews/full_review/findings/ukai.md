@@ -1,24 +1,54 @@
 # Reader 1 findings: Ukai
 
-Temporary IDs r1-NNN-NN. Categories from PROMPT.md "What readers 1 to 4 look for". Card: ../cards/ukai.md
+IDs are final (set at the merge). Status of each finding is in ../TRACKER.md.
 
-- r1-019-01 | Ch 19 'Not a team yet' | Ukai | Missing | Medium
+- V016-02 | Ch 16 'Rice cooker' | Ukai | Over the top | Low
+  Line: "Look at the BALL."
+  Why: Second capital line from Ukai in two lines of the same drill. The bark "Where are you LOOKING?" already carries the volume; the order after it lands harder said flat.
+  Evidence: Keishin Ukai, Personality: "he's shown to have strong coaching skills"; bible, How these people talk, rule 8: "When Ukai explains something, he explains it properly".
+  WN: 031_Rice_cooker.md
+  Old:
+  ```
+  "Everywhere, Coach."
+
+  "Look at the BALL."
+  ```
+  New:
+  ```
+  "Everywhere, Coach."
+
+  "Look at the ball."
+  ```
+  Note: Continuity ch 16 quotes this exchange ("Look at the BALL."); change it there too.
+  Pattern: P02
+  Status: open
+- V019-02 | Ch 19 'Not a team yet' | Ukai | Missing | Medium
   Line: His grandfather had coached a small spiker once. Karasuno's number 10. When the blockers got too tall, the Little Giant hit the ball off their hands.
   Why: This is Ukai's first real lesson to Hinata in a match and his own grandfather's story, and it is told in summary. Ukai is the coach who "explains properly"; his voice on this beat is what makes him a coach and not a lineup reader. Sho's thought after it stays as it is.
   Evidence: The Neko-Karasu Reunion (Episode), the Small Giant story to Hinata: "getting around a blocker rather than past him"; Keishin Ukai: "he's shown to have strong coaching skills"; bible, Voice sheet: Ukai "gruff, explains properly".
-  WN: TBD
+  WN: 034_Not_a_team_yet.md
   Old: His grandfather had coached a small spiker once. Karasuno's number 10. When the blockers got too tall, the Little Giant hit the ball off their hands.
   New: "My grandfather coached a little guy once," he said. "Our number 10. When the blockers got too tall for him, he hit the ball off their hands and let it fly out." He tapped the middle of Hinata's palm with one finger. "They're putting their hands right there for you. Use them."
   Note: The story is a canon Ukai moment (card, "Canon moments"); it stays his, as D7 wants for his coaching beats.
-
-- r1-026-02 | Ch 26 'Scouting Seijoh' | Ukai | Repeated | Low
+  Status: open
+- V020-01 | Ch 20 'Bracket' | Ukai | Over the top | Low
+  Line: "Sensei, NO," said Ukai.
+  Why: Two capital lines from Ukai in one scene ("Then do it MORE." comes fourteen lines later and is the real order). Shutting down Takeda's interest in the cooking show is funnier deadpan.
+  Evidence: Keishin Ukai, Personality: "Ukai appears lazy and cranky"; bible, How these people talk, rule 3: "Humor comes from situations and reactions."
+  WN: 035_Bracket.md
+  Old: "Sensei, NO," said Ukai.
+  New: "Sensei, no," said Ukai.
+  Pattern: P02
+  Status: open
+- V026-06 | Ch 26 'Scouting Seijoh' | Ukai | Repeated | Low
   Line: "Nope," said Ukai. "On purpose. If he gets an ace off our libero, the whole team feels it. Worth trying."
-  Why: Goes with r1-026-01. Ukai agrees with Takeda in his own gruff way and adds the coach's judgment.
+  Why: Goes with V026-05. Ukai agrees with Takeda in his own gruff way and adds the coach's judgment.
   Evidence: wiki Keishin Ukai: "As a coach, Ukai has very high abilities in analysis and tactics."
-  WN: TBD
+  WN: 046_Not_counting_it.md
   Old: "Nope," said Ukai. "On purpose. If he gets an ace off our libero, the whole team feels it. Worth trying."
   New: Ukai looked at him sideways. "Yeah. That's it exactly, Sensei. Worth trying, from his side."
-  Pattern: r1-P01
+  Pattern: P09
+  Status: open
 
 ## Keep
 
@@ -63,6 +93,12 @@ Temporary IDs r1-NNN-NN. Categories from PROMPT.md "What readers 1 to 4 look for
 
 ## Fan notes by arc
 
-- Arc 1 (ch 1-19): Gruff, funny, tied to the shop and good at the job from "It's 120, kid." His read of the neighborhood match and "Suga's got the trust" show the coach's eye straight away. I missed his grandfather's Little Giant story in his own voice (r1-019-01).
-- Arc 2 (ch 20-36): The best Ukai in the book: the Oikawa scouting at the rail, refusing to pull Asahi, the rotation reasoning, and owning his mistake under the awning in ch 33. The one weak spot is how often he's explaining things to Takeda (r1-P01).
+- Arc 1 (ch 1-19): Gruff, funny, tied to the shop and good at the job from "It's 120, kid." His read of the neighborhood match and "Suga's got the trust" show the coach's eye straight away. I missed his grandfather's Little Giant story in his own voice (V019-02).
+- Arc 2 (ch 20-36): The best Ukai in the book: the Oikawa scouting at the rail, refusing to pull Asahi, the rotation reasoning, and owning his mistake under the awning in ch 33. The one weak spot is how often he's explaining things to Takeda (P09).
 - Arc 3 (ch 37-52): The van with his grandfather in ch 42 and his own chapter in ch 45 give him family and doubt, and both feel right for a twenty-six-year-old who runs a shop. "You're my ace, Asahi" keeps Asahi's place safe. Nothing big missing.
+
+## Capital lines checked and kept (second pass)
+
+- Ch 16, Ukai: "Where are you LOOKING?" The scene's one bark (V016-02 sets the next line flat).
+- Ch 20, Ukai: "Then do it MORE." The scene's one (V020-01 sets "Sensei, no," flat).
+- Ch 51, Ukai: "KARASUNO! IF YOU WANT MEAT..." Up a hill, "enormous".
