@@ -385,24 +385,24 @@ If Sho changes a result, mark the row so later chapters follow the new result.
  
 ## Noun KB: characters
  
-School, year, position and jersey come from each character's wiki page. Heights marked \* couldn't be read off the wiki (the infobox didn't load) and are from memory; check before using them in a scene. Year = year at series start.
+School, year, position and jersey come from each character's wiki page. Heights marked \* couldn't be read off the wiki (the infobox didn't load) and are from memory; check before using them in a scene. The Karasuno player heights were checked against the wiki dump on Dec 12 (April 2012 values); their timeline is in Player heights under Kiyose Sho. Year = year at series start.
  
 ### Karasuno players
  
 | # | Name | Year | Position | Height (cm) | Trait |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Sawamura Daichi | 3 | Wing spiker, captain | 176.8\* | Defensive pillar, takes the hardest receives |
-| 2 | Sugawara Koushi | 3 | Setter, vice-captain | 174.3\* | Calm backup setter, tailors sets to each hitter |
-| 3 | Azumane Asahi | 3 | Wing spiker, ace | 184.7\* | Biggest power; gentle and nervous, but won't give up the ace spot |
+| 1 | Sawamura Daichi | 3 | Wing spiker, captain | 176.8 | Defensive pillar, takes the hardest receives |
+| 2 | Sugawara Koushi | 3 | Setter, vice-captain | 174.3 | Calm backup setter, tailors sets to each hitter |
+| 3 | Azumane Asahi | 3 | Wing spiker, ace | 184.7 | Biggest power; gentle and nervous, but won't give up the ace spot |
 | 4 | Nishinoya Yu | 2 | Libero | 159.3 | Instinct saves, "Rolling Thunder" |
-| 5 | Tanaka Ryunosuke | 2 | Wing spiker | 177.2\* | Never gives up on a ball, mentally tough |
-| 6 | Ennoshita Chikara | 2 | Wing spiker | 175.8\* | Level-headed, next captain |
-| 7 | Kinoshita Hisashi | 2 | Wing spiker, pinch server | 177.5\* | Placed serves, some jump float |
-| 8 | Narita Kazuhito | 2 | Middle blocker | 182.3\* | Solid, syncs best with Suga |
-| 9 | Kageyama Tobio | 1 | Setter | 180.6\* | "King of the Court", learns to set for his hitters |
+| 5 | Tanaka Ryunosuke | 2 | Wing spiker | 177.2 | Never gives up on a ball, mentally tough |
+| 6 | Ennoshita Chikara | 2 | Wing spiker | 175.4 | Level-headed, next captain |
+| 7 | Kinoshita Hisashi | 2 | Wing spiker, pinch server | 174.7 | Placed serves, some jump float |
+| 8 | Narita Kazuhito | 2 | Middle blocker | 180.2 | Solid, syncs best with Suga |
+| 9 | Kageyama Tobio | 1 | Setter | 180.6 | "King of the Court", learns to set for his hitters |
 | 10 | Hinata Shoyo | 1 | Middle blocker, decoy | 162.8 | Huge jump, freak quick |
-| 11 | Tsukishima Kei | 1 | Middle blocker | 188.3\* | Calm read blocker, trusts data |
-| 12 | Yamaguchi Tadashi | 1 | Middle blocker, pinch server | 179.5\* | Jump float specialist |
+| 11 | Tsukishima Kei | 1 | Middle blocker | 188.3 | Calm read blocker, trusts data |
+| 12 | Yamaguchi Tadashi | 1 | Middle blocker, pinch server | 179.5 | Jump float specialist |
  
 ### Karasuno staff
  
@@ -565,6 +565,28 @@ These are the story's own rules. Canon never overrides them, and they never over
 | Family | Warm, loving mother and father; little sister Kiyose Mio (10); house a short walk from Karasuno |
 | Anime brain | Satoshi grew up on Naruto, One Piece, Bleach, Gintama and more. Haikyuu doesn't exist in his world, and he never saw Kuroko or Blue Lock, so he has no idea what his eyes are |
 | Dream | Pro, national team, best player in the world |
+
+### Player heights (cm)
+
+Players only: Sho and the Karasuno roster. Added Dec 12 at Ganesh's request. Canon numbers come from each character's wiki page in the repo's dump (infobox: April 2012 and a mid-November 2012 profile). Canon gives no summer number, so the after-Arc-3 column carries April forward, and the nationals column (January) carries the November profile forward. Sho's after-Arc-3 number is on the page (Dad's pencil, ch 52); his nationals number is a proposal until Ganesh picks it.
+
+| Player | Start (April, 1st year) | After Arc 3 (August) | Nationals (January) |
+| --- | --- | --- | --- |
+| Kiyose Sho | 182 (ch 2, *182. Apr.*) | 183 (ch 52, *183. Aug.*) | 184, proposed (Arc 4 plans put 184 on Dad's pencil in the autumn) |
+| Sawamura Daichi | 176.8 (Apr) | 176.8 (carried) | 176.7 (Nov) |
+| Sugawara Koushi | 174.3 (Apr) | 174.3 (carried) | 174.6 (Nov) |
+| Azumane Asahi | 184.7 (Apr) | 184.7 (carried) | 186.4 (Nov) |
+| Nishinoya Yu | 159.3 (Apr) | 159.3 (carried) | 160.5 (Nov) |
+| Tanaka Ryunosuke | 177.2 (Apr) | 177.2 (carried) | 178.2 (Nov) |
+| Ennoshita Chikara | 175.4 (Apr) | 175.4 (carried) | 176.1 (Nov) |
+| Kinoshita Hisashi | 174.7 (Apr) | 174.7 (carried) | 175.8 (Nov) |
+| Narita Kazuhito | 180.2 (Apr) | 180.2 (carried) | 180.9 (Nov) |
+| Kageyama Tobio | 180.6 (Apr) | 180.6 (carried) | 181.9 (Nov) |
+| Hinata Shoyo | 162.8 (Apr) | 162.8 (carried) | 164.2 (Nov) |
+| Tsukishima Kei | 188.3 (Apr) | 188.3 (carried) | 190.1 (Nov) |
+| Yamaguchi Tadashi | 179.5 (Apr) | 179.5 (carried) | 180.0 (Nov) |
+
+Prose rounds these to whole centimeters (Hinata 163, Tsukishima 188). Daichi's November number is 0.1 below April in canon; keep it as canon has it.
  
 ### Body
  
