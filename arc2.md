@@ -3615,7 +3615,7 @@ He held on to it. He didn't know how. He just kept hold of it, the way you'd kee
 
 It held. It hurt. A thumb pressed from inside his skull, right behind his eyes, and pushed.
 
-He knew what this was. He knew exactly what this was. A twenty-year-old in Osaka with a knee that clicked every time he landed, taping it tighter, telling nobody, playing through it for three months because the team needed him and it was only pain. In this life he'd sworn to train twice as hard and twice as smart. He'd meant it.
+He knew what this was. He knew exactly what this was. A twenty-year-old with a knee that clicked every time he landed, taping it tighter, telling nobody, playing through it for three months because the team needed him and it was only pain. In this life he'd sworn to train twice as hard and twice as smart. He'd meant it.
 
 *One set,* he thought. *Three months is what took the knee. This is one set.* He didn't tell anybody.
 
