@@ -111,7 +111,7 @@ Dec 11, 12:02 UTC (Duet reviews thread):
 
 ## 3. Duet reader notes deferred to these passes
 
-Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 7 (book ch 33 to 39). Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
+Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 8 (book ch 39 to 43). Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
 
 Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet.
 
@@ -138,6 +138,7 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 6 (B): Oikawa is always the rival who sees through Sho (ch 26, 29 and 32); Seijoh keeps arranging itself around him.
 - Batch 7: Suga's "Since when?" / "Since April" (ch 35) is the closest anyone gets to the truth, and nobody follows it up.
 - Batch 7: adults keep announcing Sho's gift, for example Ukai's "you know where the set's going before the setter does" (ch 36).
+- Batch 8 (B): in ch 42 Ikkei sizes Sho up "head to feet" and says "That one sees the hit before the hitter does". One more legend clocking Sho.
 
 ### For the eye pass
 
@@ -153,6 +154,8 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 6 (B): the nosebleed in ch 29 to 33 reads as power-up anime. Ganesh (Dec 11): keep it for now; the eye pass weighs it together with the other eye costs (burning eyes, lost depth, headaches).
 - Batch 6: Ganesh resent his research on real anticipation vs the anime Emperor Eye with these notes (same text as in section 1: body cues, film study, peripheral scanning, balance to recover from a wrong guess, reaction drills, no future sight).
 - Batch 7 (B): while the eye is benched, Sho's reads move into sound ("Left arm" called with his eyes shut). B: "the gift just moved to his ears". Ch 36's 11 out of 20 already undercuts it.
+- Batch 8 (both): in ch 43 the doctor's "muscles... adapted, like any muscle" and Mio's note "If June was 100, today's about 120" make the eye feel smaller, like a stat Sho levels up.
+- Batch 8: ch 39 now has Sho decide a sting isn't "the burning" ("*Stinging. The rule says burning.*") and play on. The eye pass can make that cost him, the same pattern as Satoshi's knee.
 
 ### Threads readers are waiting on (check they pay off)
 
@@ -175,6 +178,9 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Batch 7: old Coach Ukai.
 - Batch 7: the knee (ch 39 plants that Satoshi's was sore for weeks).
 - Batch 7: Hinata and Kageyama's new quick.
+- Batch 8: Hinata and Kageyama making up.
+- Batch 8: Tsukishima and Yamaguchi (a third batch with nothing).
+- Batch 8: the left knee (Mio wrote "LEFT", and Ikkei looked at it).
 
 ---
 
