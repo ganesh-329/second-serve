@@ -4857,11 +4857,13 @@ At the set break nobody sat down. They stood around the bench in a knot, breathi
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 
-"That set," Kageyama said, still watching Fukurodani's bench. "The second one. You were..." He frowned, as if the word had gone somewhere and he had to go and find it. "Fine. You were fine."
+His right hand was opening and closing at his side, slowly, the fingers spreading and coming back together, as if they could still feel the ball.
 
-From the other side of the knot, Hinata's head came up. "He never says fine to me!"
+"It stopped," he said, to nobody. "At the top."
 
-"You're never fine," said Kageyama.
+Sho had seen it from the back row, the ball hanging over the tape as if somebody had put it on a shelf.
+
+"I saw," said Sho.
 
 "Again," said Kageyama, under his breath.
 
@@ -4875,7 +4877,7 @@ From the other side of the knot, Hinata's head came up. "He never says fine to m
 - **Set 2 ("the best volleyball Sho had ever played in either life"; he knew it while it was happening):** front row right vs Bokuto: waited; soft block up; Noya, Tanaka scored. Hits: one at Komi (dug), one into the seam between Komi and the setter's spot (in). Serve at Konoha (Fukurodani's other wing, "in the front row") to make him pass; Konoha was late out to hit; Akaashi went to Bokuto; Noya waited. 2 digs off Tsukishima's fingertips ("the edge of Tsukishima's shadow"). Short calls; never Tsukishima's blocks (not on the page; standing rule). **New quick landed at 9-9, 14-13, 19-19 (theirs).** Bokuto sulk at 15-17: **"*Here!*" instead of "*Akaashi!*"; Sho "saw Akaashi hear it too"; Akaashi set the high slow ball, "the one that only told him to come"; Bokuto came back, 15-18.** (Akaashi does not look at Sho here.)
 - **24-23 → 25-23, the bad ball (the ace path payoff):** Tanaka off Konoha's fingers for 24-23; Karasuno served; Komi passed; Akaashi set Bokuto; Sho and Hinata blocked; Bokuto off Sho's fingertips deep; **Noya full-length, one arm, off the court; Daichi ran it down nearly into the wall and threw it back blind and high to the right antenna (Sho front right in Asahi's spot, facing Bokuto's left-side block); Kageyama on the floor from covering.** Sho already out wide ("three meters off the net"). **Hinata running for it too; Sho: "MINE!"; Hinata's jaw clenched (his flash of fury), then "He left the ball to Sho" and up as a decoy "two meters inside the antenna"; "their hands went with their eyes"; "Hinata had nothing."** (The old note's "the best decoy in the country... made himself into one for somebody else" is not in the prose.) **The map had the line shut (Bokuto's outside hand; Komi "had moved over toward the line") and the seam a ball's width between Bokuto's inside hand and Washio's** Full swing through the seam. **25-23.** (Previously Sho had only tooled; this is a power kill through a gap.) Landing: "the left knee straight over the toe, the way his body did it now on its own."
 - **After:** Hinata: "I GAVE IT TO YOU!... THAT'S ONE! THE NEXT ONE'S MINE! THE NEXT BAD ONE IS *MINE*!" "YOU HAVE TO SAY IT!" "The next bad one is yours." Pile (Tanaka, Noya); Daichi laughing out loud. Bench: Asahi on his feet with the ice, fists up; Suga's towel; Takeda crying; Yachi filming the pile. **Ukai standing, arms at his sides, looking at Sho.** Bokuto: "AKAASHI! 13 GOT THE BAD ONE! THROUGH ME! THROUGH MY HANDS!" "I saw, Bokuto-san." Akaashi's small nod.
-- **One set all; the goal done.** Sho's hands shaking very slightly. **Kageyama, still watching Fukurodani's bench, can't find the word: "That set. The second one. You were... Fine. You were fine." Hinata: "He never says fine to me!" Kageyama: "You're never fine." (Dec 12: replaces the shared bottle, out of character per reader B). "Again," said Kageyama, under his breath.**
+- **One set all; the goal done.** Sho's hands shaking very slightly. **Kageyama, still watching Fukurodani's bench, his right hand opening and closing: "It stopped. At the top." (the new quick) Sho: "I saw." (Dec 12: replaces the shared bottle, out of character per reader B). "Again," said Kageyama, under his breath.**
 - Ace path: passed Bokuto's jump serve; hit Asahi's spot for a whole set; the bad ball, finally his (Hinata gave it). Asahi told Coach first (the ace's hand going up; unstated mirror).
 - **Review fixes (Oct 30):** set 1: Sho came in for Asahi after Asahi's serve (2 rotations); Tanaka hit off Sho's pass of Bokuto's serve; the new quick tried 6 times (1 in). Set 2: new quick at 9-9, 14-13, 19-19; Bokuto's sulk at 15-17, back at 15-18; Sho blocked with Hinata on the last rally (Tsukishima back row); **the eye did not fire on the bad ball: map only** (the eye shows hitters and setters). Kageyama alone says "Again."
 - Next: Ch 51 "Last ball" (Sho): set 3; Fukurodani wins (canon result: Fukurodani wins the final); **"Map right on Bokuto's last ball; arms not enough"**; Kageyama: "You were there. All 3."; Bokuto, Akaashi; penalty, laughing on the floor/hill.
