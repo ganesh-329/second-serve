@@ -10,7 +10,7 @@ He came down. The ball came down after him and landed on his forearm on the way,
 
 Sho landed and stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he hadn't been able to do on Friday night.
 
-The timing he was using had been built for a different body, sixteen centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 68 centimeters on a good day, with a bad knee waiting. Sho's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Sho's legs ran ahead of it.
+The timing he was using had been built for a different body, eleven centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 68 centimeters on a good day, with a bad knee waiting. Sho's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Sho's legs ran ahead of it.
 
 So: wait. Watch the ball go up. Watch it stop. Count one. Then go.
 

@@ -206,7 +206,7 @@ He came back with a pencil and a tape measure and the hardback dictionary from t
 
 Sho stood against the door frame between the kitchen and the hall, in his socks. His father put the dictionary flat on top of his head and pushed it down, gently, until it sat, and held it there, and drew a line on the wood under it with the pencil. Then he took the dictionary away and hooked the end of the tape measure on the floor and ran it up to the line and read it, close, with his face near the tape.
 
-He wrote it next to the line, small. *182. Apr.*
+He wrote it next to the line, small. *187. Apr.*
 
 There were other lines under it. Sho had forgotten they were there. They went down the frame in steps, lower and lower and closer together, some labeled in his father's handwriting and some in his mother's. Mio's were on the other side of the frame, in pink felt-tip at first and then in pencil. The lowest of his was at about the height of his hip. *Sho 4.*
 

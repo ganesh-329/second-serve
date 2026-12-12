@@ -20,7 +20,7 @@ Hinata stood under it and touched the tape at the very bottom, standing, and som
 
 Ukai looked at the mark with his mouth pulled down at one corner.
 
-Sho went next. Standing, he touched higher than Hinata by most of a forearm. He backed up and ran in, left foot straight, and jumped, and touched.
+Sho went next. Standing, he touched higher than Hinata by more than a forearm, and a finger under Tsukishima. He backed up and ran in, left foot straight, and jumped, and touched.
 
 It was a fine mark. Above Tanaka's. A little below Hinata's.
 

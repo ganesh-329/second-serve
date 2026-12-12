@@ -24,7 +24,7 @@ Sho's legs had come back about halfway over the break.
 
 He'd sat on the bench with the bottle Ennoshita had loosened and his hands on his thighs, and the humming had gone down, and for the first few rallies of set 3 he could jump nearly as high as at the start of the day. By 8-7, that was gone again. His thighs remembered the two sets they'd already played, and told him so on every approach.
 
-So he couldn't hit over them. Seijoh's blockers were taller than him with his legs fresh, never mind now. He'd have to go through them, or off them.
+So he couldn't hit over them. Seijoh's block went higher than he could with his legs fresh, never mind now. He'd have to go through them, or off them.
 
 At 9-8, Kageyama set him on the left, and Kindaichi and the blocker beside him went up together. Sho went up into the best jump he had, which wasn't much. The tape was somewhere around his eyes. In front of him were four hands, and the outside hand of the end blocker was a little apart from the rest, turned in.
 

@@ -122,7 +122,7 @@ The world swung once and came back. He touched his upper lip, and his fingers ca
 
 "Three," said Sho.
 
-The dark-haired server had come out onto the concrete. He was about Sho's height, with a face that looked like it was frowning even when it wasn't. He stood over them with the ball he'd been bouncing still under his arm.
+The dark-haired server had come out onto the concrete. He was a little shorter than Sho, with a face that looked like it was frowning even when it wasn't. He stood over them with the ball he'd been bouncing still under his arm.
 
 "Is he okay," he said to the orange kid, as if Sho were somewhere else.
 
@@ -170,9 +170,9 @@ Hinata stood in front of him and couldn't keep still. He bounced on his toes, ma
 
 "So I came here to beat him, and he came here too, which isn't FAIR, and now we're on the same team. Nearly. If we're allowed." Hinata's eyes went up, to the top of Sho's head, and stayed there. "How tall are you?"
 
-"One eighty-two."
+"One eighty-seven."
 
-"One eighty-two!" Hinata looked up at him, and then up at the place one eighty-two would be if Sho stood, and his face did something complicated. "You'd be such a good middle blocker. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
+"One eighty-seven!" Hinata looked up at him, and then up at the place one eighty-seven would be if Sho stood, and his face did something complicated. "You'd be such a good middle blocker. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
 
 "Okay," said Sho.
 

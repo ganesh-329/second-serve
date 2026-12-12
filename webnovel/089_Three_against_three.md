@@ -76,7 +76,7 @@ Kuroo came over and stood beside Sho at the net post, getting his breath back, a
 
 "Am I?" said Sho.
 
-Kuroo tilted his head and looked down at him, trying to work out how. Then he gave up.
+Kuroo tilted his head and looked at him sideways, trying to work out how. Then he gave up.
 
 "Dunno," he said, and went to drink.
 

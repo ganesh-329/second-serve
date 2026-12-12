@@ -8,7 +8,7 @@ Bokuto was already at the net, bouncing. Akaashi was at the ball basket, sorting
 
 "Notebook!" said Kuroo. "You came. He's been begging for a digger for three days."
 
-"HEY HEY HEY!" Bokuto came around the end of the net at a jog and stopped right in front of Sho, beaming. Up close he was barely taller than Sho, and about three times as loud. "13! You came! What's your name?"
+"HEY HEY HEY!" Bokuto came around the end of the net at a jog and stopped right in front of Sho, beaming. Up close he was a little shorter than Sho, and about three times as loud, and he filled more of the gym. "13! You came! What's your name?"
 
 "Kiyose. Kiyose Sho."
 

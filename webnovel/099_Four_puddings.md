@@ -204,9 +204,9 @@ Dad didn't say what it was for. He never did. He stood by the kitchen door frame
 
 Sho stood with his back to the frame and his heels against the wood. Dad put the flat of a book on his head, pressed it down, and drew a line under it. Then he took the book away, and took the tape measure from his pocket, and measured, and wrote beside the line.
 
-*183. Aug.*
+*188. Aug.*
 
-The last line, from April, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Sho's hip with *Sho 4* beside it in faded pencil.
+The line below it, April's and June's drawn one on top of the other, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Sho's hip with *Sho 4* beside it in faded pencil.
 
 "Mm," said Dad.
 

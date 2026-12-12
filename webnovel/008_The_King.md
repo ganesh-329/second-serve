@@ -62,7 +62,7 @@ Tsukishima was changing into his indoor shoes. He went on doing it. "It's a club
 
 "Five minutes, then."
 
-"No." Tsukishima straightened up and looked down at him. "Why do you even care? You've been playing for a week."
+"No." Tsukishima straightened up, tipped his chin, and looked down his nose at him through his glasses. "Why do you even care? You've been playing for a week."
 
 Sho couldn't tell him the real reason at a shoe locker, or anywhere else.
 

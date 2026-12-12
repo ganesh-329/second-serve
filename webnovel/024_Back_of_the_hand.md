@@ -96,7 +96,7 @@ He had the second meat bun in his bag. He'd been saving it for before practice. 
 
 Ten minutes before the bell, somebody came down them.
 
-He was big. That was the first thing. Taller than Sho by a little, and much wider, with long dark hair pulled up into a small bun at the back of his head and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
+He was big. That was the first thing. A little shorter than Sho, and much wider, with long dark hair pulled up into a small bun at the back of his head and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
 
 He saw Sho on the landing and stopped.
 

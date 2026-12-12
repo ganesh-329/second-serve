@@ -110,7 +110,7 @@ They went. The blond boy watched them go, and came up the step, and gave Daichi 
 
 Tsukishima Kei was 188 centimeters, which Sho found out by asking.
 
-"Kiyose. First year," he said, during the stretches, because he was sitting next to him and because a first year who looked down at you from that height was the most interesting thing that had happened all afternoon. "Did you play middle in junior high?"
+"Kiyose. First year," he said, during the stretches, because he was sitting next to him, and because a first year who could look down on you from the same height was the most interesting thing that had happened all afternoon. "Did you play middle in junior high?"
 
 Tsukishima looked at him for about as long as a blink.
 
@@ -124,7 +124,9 @@ Tsukishima looked at him for about as long as a blink.
 
 "Tall enough." Tsukishima put his headphones on, then took them off again, as if he'd remembered the captain was there. "One eighty-eight. Why? Are you measuring the whole team?"
 
-"Yes. Sorry."
+"Yes. Sorry. I'm one eighty-seven."
+
+Tsukishima lifted his chin a little and looked at him over the top of his glasses, from one centimeter up, as if it were twenty.
 
 "Great," said Tsukishima.
 

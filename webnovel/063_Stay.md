@@ -42,6 +42,16 @@ Mom put a plate of grilled fish in front of him. "Clinic's at 4:30. I'll meet yo
 
 "I won't."
 
+When he got up for his bag, Dad was standing by the kitchen door frame with the pencil.
+
+Sho stood against it in his socks. The dictionary went flat on his head, the pencil scratched, and the tape measure came out of Dad's pocket. Dad looked at the new line and wrote beside it, small, *187. Jun.* It sat right on top of April's.
+
+"Same," said Mio, from the table, as if he'd failed a test.
+
+"It's been two months," said Sho.
+
+"Eat," said Mom, and put a second onigiri in his bag.
+
 ---
 
 Mom came straight from work in her office clothes, a navy cardigan over a white blouse, with her ID card still on its lanyard around her neck. She was standing at the ticket gate at 3:58 when Sho came up the stairs from the platform. Her eyes went to his face, and then down to his feet as he walked toward her, watching how he put them down.
