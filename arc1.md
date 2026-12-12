@@ -6400,7 +6400,7 @@ He didn't turn around to look at where the ball had gone. His left hand went dow
 
 His hand stayed there a beat too long, pressing on a joint that had never hurt once in this body.
 
-A gym in Osaka. Floor wax. A setter calling his name and him not raising his hand.
+A gym in Sendai. Floor wax. A setter calling his name and him not raising his hand.
 
 He took his hand off his knee.
 
@@ -6730,7 +6730,7 @@ On the next page:
 
 He set the alarm for 4:15. He lay in the dark and listened to the house, his father's TV low through the floor, Mio's door, the water heater ticking.
 
-He thought about the gym in Osaka, and the setter, and the ball he hadn't called for. This time his hand didn't go to his knee.
+He thought about the gym in Sendai, and the setter, and the ball he hadn't called for. This time his hand didn't go to his knee.
 
 He fell asleep thinking about Asahi calling for the ball.
 
@@ -6739,7 +6739,7 @@ He fell asleep thinking about Asahi calling for the ball.
 - Canon covered: Suga starting to set Shimada a back attack, Kageyama yelling across the net to keep setting Asahi, Asahi calling for the ball ("SUGA! ONE MORE!"), the spike through the triple block (7-8; was 5-7 before ch 14's pickup score was rebuilt), Hinata awed then "It's our turn now", Kageyama's "Don't get scared now", Ukai's "saves like that don't happen every time", Noya scolding Asahi about his jump, Ukai asking Hinata how he knew to jump ("I knew it was coming to me"), Ukai's "Kageyama's a prodigy, but Suga has the trust", "why didn't anyone tell me this team was this good" / "I did, several times", set 1 ending 19-25 on Asahi's spike off Hinata's block, Ukai doubting Hinata as a middle blocker, Hinata hit in the face at 2-2 in set 2 while staring at Asahi, Kageyama's decoy talk, announcing the set to the opponents, the "same one point" line, "decoys aren't lame anymore", Shimada's 4 straight jump float aces (18-20 to 18-24, Karasuno first, as the prose now gives them), Takinoue's "you're a jerk", Daichi's dig, the last rally (Hinata decoy, Tanaka spike, Noya dig, Suga sets Asahi), Ukai's verdict that receiving is the biggest problem, Asahi asking to come back, Daichi's "ace in name only, a greenhorn".
 - Inferred or invented: final score 18-25 in set 2 (canon gives 24-18 then Asahi's winner); Asahi calling "Suga" by name (canon only says he called for the ball); "you never filed a withdrawal form", "Okaeri" / "Tadaima", and Asahi bowing to the first years are mine; Ukai's meat buns after the match.
 - Triple block fix: Sho, Tsukishima and Tanaka (with Sho front row at opposite, Kageyama is back row). Asahi's spike went through the seam between Sho's right hand and Tsukishima's left.
-- Sho's reaction: hand pressed to his healthy left knee a beat too long; one flash of the Osaka gym ("a setter calling his name and him not raising his hand"); said only "...Heavy."
+- Sho's reaction: hand pressed to his healthy left knee a beat too long; one flash of the Sendai gym ("a setter calling his name and him not raising his hand"); said only "...Heavy."
 - Sho and Ukai: "Good block. The first one. Your arms read it. Your feet were late."
 - Sho and Tanaka: "WE GOT DESTROYED! THAT'S OUR ACE!" "It was very educational."
 - Sho and Hinata: first to him with a towel after the face hit ("Nice receive. Wrong body part."), then stepped away for Kageyama's talk.
@@ -6748,7 +6748,7 @@ He fell asleep thinking about Asahi calling for the ball.
 - Sho and Shimada: Sho's full pitch was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the lot behind Shimada Mart. Yamaguchi walks up and asks Shimada himself: "Shimada-san. Can I come too? I want to learn that serve." (Ganesh, Dec 11: his own step, as in canon). Sho: "Sundays. Behind Shimada Mart. I'll come get you."
 - Sho and Asahi: the 2nd meat bun on the gym step. "You're not going to say anything about the game?" "You owe me two meat buns now. That's all I've got." Asahi never thanks Sho for the block. Noya came out and stole half Asahi's bun.
 - Family: lost 2-0 "against a bunch of twenty-six-year-olds". Mio silently put a pudding cup by Sho's plate. Nobody mentioned the bet.
-- Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues. Thinking of Osaka, his hand stays off his knee.
+- Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues. Thinking of the Sendai gym, his hand stays off his knee.
 - No status card.
 - Editorial pass (Dec 4, 2026): the second triple block now matches ch 14's climax: Tanaka already on the line, Tsukishima beside him, Sho closing the gap on Tsukishima's left (so "with Sho front row at opposite" above is stale: Sho is on the left wing, Nov 13; the seam between Sho's right hand and Tsukishima's left is unchanged). Asahi's call comes "from across the net", from a voice Sho "had only ever heard low and soft and much too careful" (they spoke at the net post in ch 14, so the old stairwell line is gone). After the spike Asahi "hadn't moved from where he'd landed" (the third "staring at his own hand" dropped). Breakthrough score 7-8. Set 2 scores are all Karasuno first (18-20, 18-21, 18-22, 18-24, 18-25). Numbers follow the Dec 4 rule in the prose and in the quotes above; the notebook keeps its digits.
 - In the "Next" bullet below, "first status card rank-up" is stale: status cards are retired (Nov 22).
