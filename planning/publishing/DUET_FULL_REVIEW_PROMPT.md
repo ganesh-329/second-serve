@@ -5,6 +5,8 @@ The book was drafted by Claude and then improved over many passes. Mistakes have
 - Part A: every character in chapters 1 to 52. Canon characters are checked against the wiki. Original characters are checked against what the author meant them to be.
 - Part B: the story bible and the rule and planning files that steer the book and the coming arcs. Find old decisions that should have been replaced, rules that contradict each other, and plans that no longer match the chapters.
 
+Before you start, note the latest commit on claude/ecstatic-sagan-930qnw and on duet/webnovel, and write both in README.md. The book is still being edited in other sessions, so the editor needs to know which version your findings were made against.
+
 Take your time. Use subagents for the readers below and work in parallel where you can. Save everything as Markdown files in the repo, as described under "Where to save", so the fixes can be made from them later. Don't paste reports into chat.
 
 You do most of the work. After you, a Claude Code session will check each fix and apply it. Its time is limited, so you draft every fix ready to apply, and it acts as the editor: it accepts, adjusts or rejects. Draft with care, because a weak draft costs more to fix than no draft.
@@ -13,7 +15,7 @@ You do most of the work. After you, a Claude Code session will check each fix an
 
 Haikyuu!! lives on its cast. Fans read for Tanaka, Noya, Tsukishima, Daichi and the rest as much as for the lead, so every canon character has to sound like themselves, keep a real place in the story, and never turn into a one-note joke.
 
-What started this: in chapter 48 Tanaka shouts "YOU DUG IT! YOU DUG IT AND YOU YELLED AT THE CAPTAIN!" It reads as cringe, not as Tanaka. A quick count found about 50 all-caps lines for Tanaka, 24 for Hinata, 21 for Bokuto and 13 for Noya, while Daichi, Asahi, Tsukishima and Kageyama have only a handful between them. Tanaka's catchphrases repeat ("FACE LIES!" five times, "THAT'S MY SPOT YOU'RE BEING GOOD IN!" twice). The likely cause is the story bible's voice table, which sums Tanaka up as "Shouting, faces, over-celebrates", and every draft read that as his whole voice. The wiki gives a fuller man: loud with Noya when he's excited, but at his core someone with huge mental fortitude, who knows he's average next to the gifted first years, keeps taking one more step anyway, and has game sense that Daichi notices. Look for the same kind of flattening in every character, and for the same kind of cause in the bible and rule files.
+What started this: in chapter 48 Tanaka shouts "YOU DUG IT! YOU DUG IT AND YOU YELLED AT THE CAPTAIN!" It reads as cringe, not as Tanaka. (That line has since been rewritten, so you won't find it; the problem behind it is still there.) A quick count, made before some fixes, so recount it yourself, found about 50 all-caps lines for Tanaka, 24 for Hinata, 21 for Bokuto and 13 for Noya, while Daichi, Asahi, Tsukishima and Kageyama have only a handful between them. Tanaka's catchphrases repeat ("FACE LIES!" five times, "THAT'S MY SPOT YOU'RE BEING GOOD IN!" twice). The likely cause is the story bible's voice table, which sums Tanaka up as "Shouting, faces, over-celebrates", and every draft read that as his whole voice. The wiki gives a fuller man: loud with Noya when he's excited, but at his core someone with huge mental fortitude, who knows he's average next to the gifted first years, keeps taking one more step anyway, and has game sense that Daichi notices. Look for the same kind of flattening in every character, and for the same kind of cause in the bible and rule files.
 
 Two more worries. Characters get a strong introduction and then fade (Tsukishima, for example, seems to get sidetracked). And the original characters may not show on the page what the author knows about them. The author knows Sho's dad is careful and caring; a reader only learns what the chapters show.
 
@@ -95,7 +97,9 @@ All readers also keep a "Keep" list: lines that nail the character. They protect
 
 ### Recurring patterns (every reader)
 
-All readers, and the auditor most of all, watch for anything that keeps coming back and would strike a reader as cringe, awkward or fishy: a sentence shape, a way of ending a scene, a joke formula, a reaction everyone has, a phrase or gesture in the narration, a way characters praise or explain things, a beat that every match repeats, or overlong sentences that chain clause after clause with "and", "because" and commas until the reader loses track. Flag every such long sentence, not only the repeated kinds, and draft it as two or more shorter sentences. One use is rarely the problem; the same move every few pages is. Note each one with every chapter it appears in and quote two or three examples. These go into patterns.md with the character patterns.
+All readers, and the auditor most of all, watch for anything that keeps coming back and would strike a reader as cringe, awkward or fishy: a sentence shape, a way of ending a scene, a joke formula, a reaction everyone has, a phrase or gesture in the narration, a way characters praise or explain things, a beat that every match repeats, or sentences a reader loses track of. One use is rarely the problem; the same move every few pages is. Note each one with every chapter it appears in and quote two or three examples. These go into patterns.md with the character patterns.
+
+Sentence length: the test is whether a reader follows the sentence easily on the first read, never its length. A long sentence that flows, carries one line of thought and reads well aloud stays long. A sentence that piles up clauses with "and", "because" and commas until the reader loses track gets split, at its natural joins, into sentences that still flow. Flag every hard-to-follow sentence wherever it is, not only the repeated kinds. Never chop prose into a run of short, choppy sentences; that's as hard to read as the tangle. Everything serves one goal: the reader reads smoothly, without stopping to work out what a line means.
 
 ## Part B: the rules, bible and plans (reader 7)
 
@@ -114,6 +118,8 @@ Many rules carry a date, and newer decisions are meant to replace older ones. So
 6. Plan vs long-term direction: anything that conflicts with planning/future/LONG_TERM_DIRECTION.md.
 7. Continuity block wrong: a Continuity block states a fact, score or chapter number that its chapter or a later one contradicts.
 8. Dead weight: retired systems (status cards, named power stages, old chapter numbers) still described as live, or rules repeated in several files that have drifted apart.
+
+Some old files are kept on purpose as history. Reports in planning/revision/ use the old chapter numbers by design and are read through planning/revision/CHAPTER_MAP.md, and many planning reports carry a dated override banner at the top that says which parts are retired. Don't flag those one by one; flag only a file that's missing its banner or a live rule file that still uses old numbers.
 
 For each Part B finding, say which version looks current and why. When you can't tell, mark it "Question for Ganesh" and don't guess.
 
@@ -140,9 +146,13 @@ Part B findings use this shape:
   Old: the exact text to replace.
   New: your drafted replacement, or "Question for Ganesh" with the options.
 
-IDs: Part A findings use V, the three-digit chapter number, and a running number within that chapter (V048-01, V048-02). Part B findings use R and a running number (R001). No two findings may share an ID, so give each reader its own block of numbers or renumber at the end. If a finding is one case of a wider pattern, add "Pattern: P03" (see patterns.md below).
+IDs: Part A findings use V, the three-digit chapter number, and a running number within that chapter (V048-01, V048-02). Part B findings use R and a running number (R001). Readers working in parallel use a temporary ID with their reader number (r2-048-05); the final merge step assigns the real IDs, so no two findings share one. If a finding is one case of a wider pattern, add "Pattern: P03" (see patterns.md below).
 
-Quote lines and rules exactly; never paraphrase. "Old" must match the file character for character (copy it, don't retype it), so the fix can be found and applied with a search. For a missing line or a moment that needs adding, "Old" is the line it goes after and "New" is that line plus the addition.
+Flag what a reader would notice or what would steer the book wrong. Don't pad the lists with taste-level nitpicks to look thorough; every finding costs the editor time.
+
+Quote lines and rules exactly; never paraphrase. "Old" must match the file character for character (copy it, don't retype it), so the fix can be found and applied with a search.
+
+Severity: High means a fan would notice and wince, or a rule would steer future chapters wrong. Medium means something feels off. Low means polish. For a missing line or a moment that needs adding, "Old" is the line it goes after and "New" is that line plus the addition.
 
 ## Drafting fixes
 
@@ -156,7 +166,7 @@ Quote lines and rules exactly; never paraphrase. "Old" must match the file chara
 
 ## Webnovel map
 
-The fixes land in the book first and are copied to the Webnovel files later. So for every Part A finding, search the webnovel/ folder on duet/webnovel for the quoted line and give the file name in "WN". If the line isn't found word for word (the Webnovel copy may already have been changed), write "WN: not found" and the file it most likely sits in. Also save webnovel_map.md: a table of book chapter to Webnovel files (for example "Ch 48 | 094, 095, 096"), built from where each chapter's first and last lines appear. Severity: High means a fan would notice and wince, or a rule would steer future chapters wrong. Medium means something feels off. Low means polish.
+The fixes land in the book first and are copied to the Webnovel files later. So for every Part A finding, search the webnovel/ folder on duet/webnovel for the quoted line and give the file name in "WN". If the line isn't found word for word (the Webnovel copy may already have been changed), write "WN: not found" and the file it most likely sits in. Also save webnovel_map.md: a table of book chapter to Webnovel files (for example "Ch 48 | 094, 095, 096"), built from where each chapter's first and last lines appear.
 
 ## Where to save
 
@@ -172,6 +182,8 @@ Save everything in a new folder, planning/reviews/full_review/, on the same bran
 - SUMMARY.md, written last: the patterns ranked by how much they hurt the book; the twenty single findings that matter most, ranked, by ID; totals by severity; the characters who fade, with chapter ranges; every "Question for Ganesh"; and anything the readers disagreed on.
 - README.md: what each file is, and this order for applying the fixes: first the Part B fixes to the bible and rules (so the cause is fixed before the chapters), then the patterns, then every remaining finding, chapter by chapter from 1 to 52 through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
 
-Only add files inside planning/reviews/full_review/. Touch nothing else. Pull before each push, because other work happens on this branch. Commit and push after each reader finishes, with a plain commit message. If you can't push, tell me and stop.
+Each reader subagent writes only its own files (its cards and findings files, or audit.md, or rules_audit.md), so parallel readers never overwrite each other. When all readers are done, one final merge step, run alone, assigns the real IDs and builds by_chapter/, patterns.md, TRACKER.md, webnovel_map.md, SUMMARY.md and README.md. In the merge, when two readers flag the same line, combine them into one finding with one drafted fix, so the editor never gets two clashing fixes for one line.
+
+Only add files inside planning/reviews/full_review/. Touch nothing else. Pull before each push, because other work happens on this branch. Commit and push after each reader finishes, with a plain commit message. If you can't push, tell me right away, before doing more work, and ask how I want the files.
 
 When everything is pushed, send me one short message: where the files are, the five worst problems in a line each, the characters who fade most, and how many questions are waiting for me.
