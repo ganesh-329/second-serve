@@ -9,7 +9,7 @@
 5. Its limits are real: one body, a blink early, fooled by a real decoy (ch 49), blind to blockers, gone when he is run down (ch 29 at 22-21). He still has his other tools, and the arms, the map or a teammate finish the big points.
 6. It grows through drills, film and losses, with no counts, levels or names on the page. "Observation Haki" is a kid's reference from One Piece, only in ch 5 and in Mio's mouth in ch 52, and Sho says it isn't really that.
 7. Satoshi gets one fact sheet (198 cm; the knee two months after Sendai; never played again; nine years as a V.League analyst), and his analyst years show up as small habits in Sho's head, never as a lecture. In ch 31 he is the man in the booth for once on the bench.
-8. The spotlight goes back to the cast: one special read of Sho per person per arc, overheard talks put on the page in their owners' voices, every benching given the sitter's own reason, and no near-truths: nobody ever suspects the other life.
+8. Sho is the main character and stays central (Ganesh, Dec 12); what goes back to the cast is only what Sho took from them: one special read of Sho per person per arc, overheard talks put on the page in their owners' voices, every benching given the sitter's own reason, and no near-truths: nobody ever suspects the other life.
 9. Canon moments stay with their owners, and Sho's part is what he is good at.
 10. Sho's depth comes from one-line moments: he chooses his food, knows the knee list and won't do it alone, drills his arm in the yard, keeps wanting to be the ace, and admits the bench bothers him too.
 
@@ -50,7 +50,7 @@ No chapter 1 to 52 finding depends on these three. The bible gets them (B05, B18
 
 ## Decisions log
 
-design.md ends with a dated log of every decision Ganesh made on Dec 12 after the review was reported (eighteen entries, 08:22 to 09:29 UTC), including the later-arc plans: Hinata's fever stays and costs Karasuno its quick, and Washijo invites Sho to the first-year camp.
+design.md ends with a dated log of every decision Ganesh made on Dec 12 after the review was reported (nineteen entries, 08:22 to 09:31 UTC), including the later-arc plans: Hinata's fever stays and costs Karasuno its quick, and Washijo invites Sho to the first-year camp.
 
 ## Applying it
 
