@@ -1,0 +1,331 @@
+# Design: the eye pass and the Sho depth pass
+
+One plan for both passes. Every point below is **Proposed**: nothing changes until Ganesh approves it. The findings in `by_chapter/` follow these points, and each finding names the point it follows (E1 to E9 for the eye, D1 to D12 for depth). Where a point needs Ganesh's own answer, it says so and points to a numbered question at the end.
+
+Sources: Ganesh's own words in `planning/future/PENDING_PASSES.md` (the brief), the four reader files in `readers/`, CLAUDE.md, the bible and the Arc 4 plans. The reader files hold the evidence; this file holds the decisions.
+
+---
+
+## Part 1. The eye
+
+### E1. What the eye is (Proposed)
+
+The eye is a real skill with a light edge from the rebirth, "a combination, not too much", as Ganesh asked.
+
+- **The real part.** Nine years of tape gave Satoshi a head full of patterns. Sho's young eyes and nerves can now use that library live. He reads body cues: weight shifts, shoulder angles, the last step, the hips, where a player looks. He scans the court, he knows habits from film, and his footwork lets him recover when he guesses wrong. All of this is the kind of anticipation real players train.
+- **The edge.** Sometimes all of that arrives at once. The gym noise drops away, time seems to slow for about a second, and he takes in one player whole and knows the move a blink before the body makes it. That speed and that wholeness are the part he can't explain. The ch 6 line stays exactly as it is and stays the only guess: "Maybe whatever had brought him back had done something to them too."
+- **What it reads.** One body, a blink early. It never shows a landing spot. Where the ball goes comes from the map or from his tape memory ("nine years of tape told him where a swing like that went"). The bible already says it best: the map says which door, the eye says which hand opens it.
+- **What he calls it.** He knows no anime names for it except the one joke in ch 5, and he never learns Emperor Eye. Haikyuu is not a manga in his world.
+- **What nobody sees.** Nobody notices the eye itself. People notice the stop, the stillness before a read (Oikawa, Ennoshita, Kenma, Yachi). The stop is the book's best invention for the eye and stays.
+
+Findings: E005-01, E019-02, E029-01, E029-04. Landing-spot wording is Question 5.
+
+### E2. One cost rule (Proposed)
+
+**The rule: every firing costs something small and physical, a held or forced firing costs more, and the cost adds up over a long day. Training makes it smaller and later. It never reaches zero in Arcs 1 to 3.** The reader always gets a body reason for the hand-up rule.
+
+| Cost on the page | Where | Keep or drop |
+|---|---|---|
+| Burning or stinging at the corners of the eyes | ch 5, 18 (added), 29, 39, 43 (added), 51 (added) | Keep. The base cost |
+| Lost depth, flat faces, doubled tape | ch 5, 29 | Keep. It costs points, which is the best kind of cost |
+| The nail behind the eyes, headaches | ch 29, 32 | Keep for forced or held firings only |
+| Thumb pressure, fist, the missed bottle | ch 29 | Keep |
+| The read coming later and less sure when he is worn out | ch 29, Arc 4 plan | Keep. The cost that carries into Arc 4 |
+| The gym going quiet costs his ears | ch 49 | Keep. Real and grounded: the eye took the sound he needed at match point |
+| The nosebleed | ch 29, seen again ch 30 to 33 | Keep once, in ch 29 only, as the top of a ladder the reader has watched climb. Ch 30 earns it through Mio. It should never come back in Arc 3 or 4 (Question 4) |
+| Zero cost ("ready for more", "Hurt: 0", "used, and fine") | ch 43, 51 | Drop. Replace with a small, late cost (E043-05, E051-02) |
+
+Mio's "Hurt" column in ch 43 and ch 52 stays word for word. It becomes her number, from his answer, and the reader knows from her own list ("*5. Says 'nothing' when it's something.*") that it is not quite true.
+
+Findings: E018-03, E039-01, E043-05, E051-02. Question 1.
+
+### E3. Asking for it (Proposed)
+
+**Asking makes it likelier. It never makes it certain, and it never arrives on command.** Every ask and every scene stays, including Mio's "ask it nicely", which is too good to lose. What changes is the arrival: it comes after a breath, or on its own, or not at all, and Sho is honestly unsure whether the asking did it.
+
+- Ch 6, 19, 29 (22-21): asks that fail. Keep.
+- Ch 29 (set point): "pulled... It came" becomes it coming on its own through the nail (E029-05).
+- Ch 44: keep the ask; add one beat of doubt about the cause (E044-02).
+- Ch 49: nothing comes; he remembers "Don't ask it", lets go, and then it comes and reads the decoy (E049-03).
+- Ch 51: nothing for a breath, then on its own; "easily" goes (E051-01).
+- Ch 52: "The other two times I asked, and it came. I don't know if the asking did it." Mio's ledger says "2 asked" (E052-03, E052-04).
+
+Question 2.
+
+### E4. When it fails, and what Sho does then (Proposed)
+
+It has to fail at moments that matter, and Sho has to survive it. The book already does this well; the plan keeps it and adds to it.
+
+- **Where it fails:** ch 6 match point, ch 18 (it clashes with his scan and freezes his feet), ch 19 on request, ch 29 at 22-21 and on some rallies of set 2 (E029-02, E029-03), ch 40 (Kenma uses the stop against him), ch 49 match point (it reads Yamamoto, the decoy, and Kenma dumps).
+- **What he does then:** the old tools. Tape memory, the map, the plain read ("the old way, the film-room way" in ch 29), his voice calling the court, serve targeting, the fake stop (ch 49), Yaku's feet, the block's shadow. Ch 50's kill and ch 51's last ball are won or lost without the eye, which is right.
+- **Rule kept from the plan:** "The eye loses on the page in every match after Ougiminami. If a draft has the eye winning a big point, rewrite it so the arms win."
+- Tanaka's memory in ch 34 must not undo the ch 29 softening (E034-01).
+
+### E5. How it grows (Proposed)
+
+It grows through drills, film and losses, never through counts, levels or names. What grows is how often it comes when he is calm, how long it holds, and how small and late the cost is. What never grows on the page is a number.
+
+| On the page now | Replacement |
+|---|---|
+| "Three people. He could hold three." (ch 47) | "Three people, and he knew all three by heart." (E047-01) |
+| "all six... three more than he'd held last night" (ch 48) | "because he'd watched them for a week" (E048-01) |
+| Doctor: "Like any muscle you train." (ch 43) | Keep, plus "And like any muscle, they can still be pushed too far." (E043-02) |
+| Doctor: "if June was 100, today's about 120" (ch 43) | Keep, framed as a number she makes up for Mio (E043-03) |
+| "2 on purpose" in Mio's ledger (ch 52) | "2 asked" (E052-04) |
+| "Observation Haki" as his working name | See E6 |
+
+Bible "training markers: players held in 1 look (4, then 6, then 8)" stays a planning note only.
+
+### E6. The name (Proposed)
+
+"Observation Haki" appears twice: ch 5, a voice in his head that he tells to be quiet, and ch 52, Mio's own word for it, with Sho's "It doesn't need a name." Everywhere else he calls it "the eye" or "it".
+
+- Ch 19 notebook: "> It fired once in set 2, uninvited..." (E019-04). The ch 19 Continuity block protects notebook wording, so this waits on Ganesh.
+- Ch 24: "*The eye works fine*" (E024-02).
+- Ch 35: "*Best eyes in the gym,*" (E035-01).
+- Ch 29's Kakashi joke stays: it is a joke about the cost, said once.
+
+Question 3 also asks whether Mio's OBSERVATION HAKI box should carry into Arc 4 or lose to Sho's "It doesn't need a name".
+
+### E7. Sound (Proposed)
+
+The ears stay a separate, capped tool: 11 out of 20 (ch 36), useless in a loud gym (ch 39), one player at a time (ch 43, 45). A pass's sound tells its quality, not the setter's choice, so adults should praise it at that size (E036-01). The link to keep: when the eye fires the gym goes quiet, so the eye can cost him the sound he needs (ch 49).
+
+### E8. Where the eye appears, ch 1 to 52 (Proposed)
+
+"Fire" means the gym goes quiet on a player. "Fail" means he asks or needs it and it doesn't come or misleads him. "Mention" means one line that keeps the eye in the reader's mind.
+
+| Ch | Eye | Ch | Eye |
+|---|---|---|---|
+| 1 to 4 | Quiet. Film brain and plain reads lay the floor | 27 | Mention ("He hadn't asked it.") |
+| 5 | Fire twice and fail; burning, lost depth | 28 | Quiet. The plain read he sat on |
+| 6 | Fail at match point; the one guess at its cause | 29 | Fire held with the map, some rallies only; fails at 22-21; comes on its own at set point through the nail; nosebleed once |
+| 7 | Quiet (Ennoshita) | 30 to 34 | Mention: the cost, seen by Mio, the doctor, Ukai, Tanaka |
+| 8 | Optional mention (checking his eyes after ch 5 and 6) | 35 | Mention: recovery, the rules, "Build the map so I don't need the eye" |
+| 9 | Mention as is | 36, 37 | Quiet (ears) |
+| 10 | Quiet | 38 | Mention (the stop) |
+| 11 | Mention as is | 39 | Fire on Bokuto; small cost with a reason |
+| 12, 13 | Quiet | 40 | Fire (Kenma's side) and fail: the tell used against him |
+| 14 | Mention: he reads Asahi with tape alone (E014-01) | 41, 42 | Mention (the tape; Ikkei's "the other thing") |
+| 15 | Quiet (Asahi's moment) | 43 | Fire, holds two rallies, small cost |
+| 16 | Mention as is | 44 | Fire after an ask, cause unclear |
+| 17 | Quiet | 45 | Fire (Ukai's side), the hand-up test |
+| 18 | Fire with body cues; clash with the scan; small sting | 46 | Mention ("Not today") |
+| 19 | Fail on request, then fire uninvited, with body cues | 47 | Quiet ("He left the eye alone.") |
+| 20 to 23 | Quiet | 48 | Fire uninvited at match point, with the map |
+| 24 | Fire on Aone; gives him nothing | 49 | Ask, nothing, then it comes and reads the decoy: fail |
+| 25, 26 | Quiet | 50 | Quiet. The map and the arm win |
+| | | 51 | Fire after a breath, small cost; quiet at match point |
+| | | 52 | Mention: his own small description; Mio's name |
+
+### E9. Every firing shows a body (Proposed)
+
+When the eye fires, the page names what the player's body did: a shoulder, the hips, the last step, the eyes. "Sho knew" with nothing seen reads as a vision. The rule's own picture ("the gym went quiet", "time seemed to slow") stays, but never alone.
+
+Findings: E018-02, E019-03, E029-06.
+
+---
+
+## Part 2. Sho's depth
+
+Ganesh's points: Sho always had the skills and his body couldn't keep up; his mind, instincts and theory are ahead; show his mental blocks, how deep his love runs, his career after the injury, his solo training, his care with food, his decent body from clubs, and his knowledge; he is not a one-trick pony; he is not a shonen hero powering up battle by battle; and the book's core is that Sho is actually trying.
+
+### D1. The author's points, arc by arc (Proposed)
+
+| Point | Arc 1 (1 to 19) | Arc 2 (20 to 36) | Arc 3 (37 to 52) | Small moments added |
+|---|---|---|---|---|
+| Love of volleyball | Strong | Strong | Strong | None needed |
+| Mental blocks | Strong (bench foot, the freeze) | Strong; gap in ch 22 | Strong (hand up, "your hand's scared") | D022-01 (the bench bothers him too); D032-02 trusts the reader with the knee parallel |
+| Career after the injury | Thin, then fair | Fair; ch 31 arrives cold | Strong | D3 below |
+| Solo training | Strong | Thin | Thin | D030-05 (the arm drill in the yard); weekends are Question 7 |
+| Food | Thin | Thin | Thin | D002-01, D006-01, D020-05, D020-06, D052-02 |
+| Knowledge shown, not told | Fair | Fair (ch 20 told in a pro's words) | Strong | D010-04, D010-05, D013-01, D013-02, D020-03 |
+| Other tools beyond the eye | Fair | Strong | Strong | E4 above |
+| The body earns it | Fair | Fair | Strong; the arm and the landing have no "before" | D003-01, D003-02, D030-05, D001-02 (depends on Question 6) |
+| The ace line | Missing ch 16, 17 | Missing ch 27 | Missing ch 41; strong from ch 45 | D016-01, D017-01, D027-03, D041-01 |
+| The trying | Strong | Strong | Strong | Keep everything |
+
+### D2. Satoshi's facts (Proposed)
+
+One fact sheet for every later chapter and plan file:
+
+- Matsumoto Satoshi, #5, wing spiker at a university team based in Osaka (the only time Osaka is named). Twelve years of volleyball from about eight. Good at nineteen, one good season at twenty.
+- Left knee: sore for three months at twenty, taped, told nobody. The Sendai away tournament was in spring. The knee snapped two months later in another gym, never named (D001-01). Every gym memory except the snap is Sendai.
+- Nine years as the video analyst for one V.League club: the camera booth, clips for the head coach, Tuesday meetings, one-page reports by eight, four head coaches in nine years (D020-01). A room with the blinds shut (D042-02). Never on the bench.
+- Died at twenty-nine at his desk, 3:14 a.m., thumb on rewind.
+- "Hardest hit in this life", not "either life" (D025-01). Ch 28's doubt comes from meeting rooms, not from fifteen-year-olds on pro tape (D028-01). The MRI thread closes in ch 43 (D043-01).
+
+Open: where the knee snapped (Question 8), Satoshi's height (Question 9), and how he got from the knee to the analyst's room (Question 11).
+
+### D3. The analyst years on the page (Proposed)
+
+Sprinkle the job as habit, one line at a time, in Sho's head. Never aloud, never a lecture. His knowledge comes out of his mouth in a kid's words (D020-03).
+
+- Arc 1: tape memory behind the eye (E005-01).
+- Arc 2: feet first on tape (D024-01); the Tuesday-meeting clip (D025-02); film had a rewind button and the rail doesn't (D026-01); and in ch 31, the booth from the other end: for nine years he called down to a coach in the dark, and now he is the one on the bench being told (D031-01). This replaces the TV commentator, which arrives with no plant (Question 10).
+- Arc 3: already strong. Leave it.
+
+### D4. The spotlight: who looks at Sho (Proposed)
+
+**Rule: one special read of Sho per person per arc, on the page. After that, they beat him; they don't look at him.** Every reader in the bible's "Who reads Sho" table keeps their read, and each one gets a column for what they still look at first: Kenma looks at Hinata, Bokuto at Hinata, Oikawa at Kageyama, Kuroo at Daichi and his own team, Ukai at the whole team.
+
+- **Keep** (the reader's own list, `readers/skeptical_fan.md`, "Keep these"): Ennoshita's "You go still" (ch 38), Kenma's POV and the fountain (ch 40), Yaku's "Your feet are late" (ch 43), Akaashi's "A long time" (ch 46), Mio watching him in every chapter (family may watch him all they like), and the rest of that list.
+- **Give back or cut:** lingering looks that go to Sho instead of their owner's canon person. Findings: D011-01, D017-02, D017-03, D018-01, D019-01, D020-04, D021-01, D023-01, D026-02, D028-02 to D028-05, D030-01 to D030-04, D031-03, D031-04, D039-02, D042-03, D042-04, D043-04, D044-01, D045-01, D048-02, D049-02, D049-05, D050-03, D050-04.
+
+### D5. Overheard talks go on the page (Proposed)
+
+Sho no longer stands where other people's private lessons happen. Each scene is shown in its owner's voice, or Sho tries to give them room and fails in a small, funny way.
+
+- Ch 12, Asahi's classroom: Sho hears only the floor and the chair; Hinata brings the words down (D012-01, D012-02).
+- Ch 13, Suga and Kageyama: the cart's bad wheel traps him (D013-03, D013-04).
+- Ch 15, the strongest-decoy talk: shown in full in Kageyama's voice (D015-01 to D015-03). This also gives ch 25's callback something to point to.
+- Ch 37 and ch 50: adults say it openly instead of low (D037-01, D050-02).
+
+### D6. Confessions and benchings (Proposed)
+
+- **Confessions:** Sho stops being everybody's confessor. Suga finds his own bench lesson (D022-01). Oikawa points to Iwaizumi instead of confiding his overwork to a rival first year (D032-01).
+- **Benchings:** every time a player sits for Sho, the reason belongs to the player who sits (D044-03: Tanaka's legs are gone after four days). Keep a minutes ledger in the planning notes so nobody sits more than canon would have them sit. Ch 29's Asahi and ch 23's float order are Questions 17 and 18.
+
+### D7. Canon moments stay with their owners (Proposed)
+
+Canon reads, fixes and turning points stay with their owners, and Sho's part is what he is actually good at. From the reader's "Give these back" list:
+
+- Suga (ch 4: D004-01, D004-02). Daichi (ch 5: D005-02; ch 10: D010-01 to D010-03). Tsukishima's wall (ch 14: D014-02). Hinata's stuff by Inuoka (ch 18: D018-04). Ukai's own scouting (ch 20: D020-02; ch 31: D031-02). Tanaka finding his own left arm (ch 34: D034-02 to D034-05). Kenma looking at Hinata (ch 39: D039-03; ch 49: D049-01). Kageyama bringing back Oikawa's lesson (ch 42: D042-01). Lev's three (ch 43: D043-06). Akaashi knowing Bokuto (ch 46: D046-01). Hinata's promise (ch 49: D049-04). Bokuto turning to Hinata (ch 50: D050-01).
+- Bigger moves that need new material or change who scores are Questions 13 to 16.
+
+### D8. Takeda asks, Ukai explains (Proposed)
+
+The pattern stays at most once an arc. Takeda works "the path" out himself (D027-01, D027-02). In ch 45 Tanaka asks the serve question, so Ukai's answer becomes coaching Tanaka can use (D045-02).
+
+### D9. The ace line (Proposed)
+
+One short line in each receive-only chapter where the ace path goes quiet: ch 16 (D016-01), ch 17 (D017-01), ch 27 (D027-03), ch 41 (D041-01). From ch 45 on it is strong. The competition should also be visible from Tanaka's side (Question 19).
+
+### D10. Body, food and solo work (Proposed)
+
+- **Food:** Sho is seen choosing, one line at a time: milk over canned coffee, real food in his rules, the second onigiri, one melon soda a week, three bowls at camp and the belt notch after (D002-01, D006-01, D020-05, D020-06, D052-02). Ganesh's own words ("takes care of his nutrition... readers are not getting that he knows") answer this, so it is a recommendation, not a question.
+- **Knees and legs:** he knows the rehab list and won't do it without somebody watching (D010-04, D010-05, D013-01, D013-02). That is the trying, not ignorance, and it gives Arc 4's list of fourteen a seed.
+- **Where the good technique came from:** the arm drill in the yard, seen by Mio (D030-05); more failed serves before the good one (D003-01, D003-02).
+- **The starting body:** Question 6. **Weekends:** Question 7.
+
+### D11. What Arc 4 needs from ch 1 to 52 (Proposed)
+
+- **Weight room:** ready (ch 45, 51, 52). Arc 4 opens in the room and does not discover it again.
+- **The list of fourteen:** lands harder with the ch 10 and ch 13 seeds above.
+- **Reach, height, weight:** set up in ch 52. Fix 07_training.md, which cites "You're thinner" as ch 45; it is ch 52.
+- **The knee week:** ready (hand-up rule, SHO 2's knee line).
+- **Food:** add one beat where Sho does it himself.
+- **Weekends:** decide Shimada's Sundays and the solo day (Question 7).
+- **The eye:** Arc 4 inherits an eye that comes more often, costs small and late, and has no name in his head (E2, E3, E6).
+- **The mind:** the thumb-on-rewind catch is already spent in ch 46, so the night before Seijoh uses the plan's own fallback (he shuts the camcorder at 11, no thought). "1 MORE" at Seijoh is the first time against the team that broke him, not the first time he asks for the ball.
+- **Near-truths:** Suga's four clues, "Smart-ass", Akaashi's "A long time" (Question 12).
+
+### D12. Small continuity (Proposed)
+
+Kenma is "three, after Oikawa and Ennoshita" (D017-04). The ch 52 copy slip "Sho said, and Sho said" (D052-01).
+
+---
+
+## Part 3. Past decisions to change
+
+Past decisions aren't automatically right. Each item: the quote, the damage, the recommendation.
+
+1. **Bible, Oct 30:** "it works like any muscle... as his body and training catch up it becomes his to control. The early burning is a body meeting a new demand, and it fades."
+   Damage: every summoning in Arc 3 grows from "his to control".
+   Recommendation: change. Keep "pure talent, not a debuff" and "it adapts". Drop "becomes his to control". "It fades" becomes "it gets smaller and comes later in the day".
+2. **Bible doctrine:** "In Arc 3... by the end he can invite it." Growth table: "he can invite it in calm moments".
+   Damage: the eye on request (ch 44, 49, 51, 52).
+   Recommendation: change to "by the end he knows what makes it more likely, and he asks. Sometimes it comes."
+3. **Bible, Conditioned stage:** "it often comes | Tired eyes after a long day... Nothing more".
+   Recommendation: keep the cost; "often" becomes "sometimes".
+4. **Arc 3 outline, ch 43:** "The eye holds 2 rallies without soreness for the 1st time." Growth table: "Soreness that fades, then stops."
+   Damage: zero cost in the same chapter as the first long hold is the shape of a level-up.
+   Recommendation: "with less soreness than ever"; "fades, then is small and late".
+5. **Bible, training markers:** "players held in 1 look (4, then 6, then 8)".
+   Damage: on the page it reads as a capacity stat (ch 47, 48).
+   Recommendation: keep as a planning note, never in prose.
+6. **Bible, personality and rule 3:** "Sho calls it 'Observation Haki' in his head and never learns another name."
+   Damage: three private uses make it the eye's working name before Mio names it.
+   Recommendation: change. Ch 5 and ch 52 only (Question 3).
+7. **Weapons tables (Arc 3 and Arc 4) and the Arc 4 rule "each used once in prose".**
+   Damage: none yet in the prose. A named technique in Sho's head would be a power name.
+   Recommendation: keep the names as planning labels only; drop "each used once in prose".
+8. **Arc 4 power rules:** "It never hurts."
+   Damage: ends the hand-up rule and Mio's Hurt column.
+   Recommendation: "It rarely hurts now; after a long day it leaves tired eyes, and the hand still goes up if it burns." Keep the time cost and "the eye loses on the page in every match after Ougiminami" (Question 1).
+9. **planning/arc4/05_power_system.md, section 5:** "Full awakening Lv1 = on command, mid-rally".
+   Recommendation: drop "on command". The file's old event table is out of date with the chapters.
+10. **Bible, "Who reads Sho, and what they think it is".**
+    Damage: nine people whose Arc 3 job is reading Sho; Kenma, Bokuto and Oikawa lose their canon focus.
+    Recommendation: keep the table; add "What they still look at first"; cap one special read per person per arc (D4).
+11. **Bible, "From ch 28 Ukai listens to Sho's notebook."**
+    Damage: on the page it turns into Ukai asking Sho first and announcing his gift.
+    Recommendation: keep, and add "Ukai is right first at least as often as Sho." Ch 48's "*I saw it too.*" is the model.
+12. **Arc 3 outline, ch 45 (Ukai POV):** "Ukai sees a 1st year become an all-rounder in a week."
+    Damage: the head coach's only POV is spent on one first year (the final Duet notes flagged it too).
+    Recommendation: keep the POV; give it a second thread that isn't Sho (Question 20).
+13. **Asahi and Tanaka sitting for Sho** (Arc 2 ch 35; bible "A back-row sub... doesn't take anything from Asahi").
+    Damage: each sub is fair; the count isn't (Asahi ch 19, 28, 29, 39, 40, 48, 49, 50; Tanaka ch 18, 23, 25, 44, 45).
+    Recommendation: apply Arc 4's "Tanaka gets his own answer every time Sho comes off" now; every sit gets the sitter's reason; keep a minutes ledger.
+14. **Bible, "The ace path" and ch 47's "The bad ball".**
+    Damage: a fan may read Sho taking Asahi's definition and Tanaka's future in one arc.
+    Recommendation: keep the path; show Tanaka wanting the spot back once, and Asahi saying the bad ball was something he had to learn to want (Question 19).
+15. **Arc 3 outline, ch 42:** Hinata's Ikkei lesson and Kageyama's Oikawa lesson both offstage; Oikawa's one line is about Sho.
+    Recommendation: Oikawa's real advice in Kageyama's mouth (D042-01); Hinata's Tuesday is Question 14.
+16. **Guardrail, ch 44:** "The moonrise night is Tsukishima's."
+    Damage: followed to the letter, the night is not on the page at all.
+    Recommendation: add "...and the reader sees it" (Question 13).
+17. **Bible, Bokuto:** "with Sho it's just '1 more!'"
+    Damage: Bokuto calls "13" in six chapters and Hinata's number once.
+    Recommendation: keep the digger and "1 more"; Bokuto's loudest attention goes back to Hinata from ch 46 (D050-01).
+18. **Bible, Body:** "nothing trained under them: he quit every sport by 12."
+    Damage: Ganesh says the body from various clubs is "actually decent".
+    Recommendation: "a little of everything and nothing finished; good lungs and legs, no strength, no volleyball" (Question 6).
+19. **07_training.md:** "Rest: Sunday is off except the walk."
+    Damage: Ganesh pictures him training "in weekends alone"; Arc 4's week has no solo time.
+    Recommendation: keep Sunday rest; add Saturday afternoons alone in the yard (Question 7).
+20. **06_soul.md:** "The night before Seijoh, Sho catches his thumb doing it over Yachi's camcorder."
+    Damage: ch 46 already spent this catch.
+    Recommendation: use the plan's own fallback (D11).
+21. **06_soul.md, Osaka gym images** ("The Osaka image: 'A setter calling his name...'"; "Satoshi's hand that stayed down in Osaka"; "The Osaka image flickers").
+    Damage: the chapters put that memory in Sendai (ch 1, 11, 46, 51, 52).
+    Recommendation: make all three Sendai. "An Osaka dormitory" becomes "a university dormitory".
+22. **08_continuity.md item 11:** "Recommend: a Kanto university; Osaka and Sendai were away matches."
+    Recommendation: mark superseded (Osaka is home).
+23. **06_soul.md:** Hinata's optional "Did he ever play in Tokyo? Matsumoto." and item 7 "Then don't jump".
+    Damage: Matsumoto is said once, in ch 52.
+    Recommendation: drop the name line; "Then don't jump" may follow only Sho's own knee news.
+24. **Bible:** "Satoshi peaked at 340 in college" against ch 4's 68 cm jump.
+    Recommendation: Question 9.
+25. **Arc 1 plan, ch 10:** "ask somebody who knows legs".
+    Damage: hides the thing Satoshi knows best.
+    Recommendation: he knows the list and won't do it unwatched (D010-04, D010-05).
+26. **Arc 1 plan, ch 7 and 8:** Sho takes the starting wing from Ennoshita after eight days.
+    Recommendation: keep. Ennoshita owns ch 7 and his grace pays for it.
+
+---
+
+## Part 4. Questions for Ganesh
+
+Each one has a recommended answer. The findings that depend on an answer say so in their notes.
+
+1. **The cost rule.** Does the eye keep a small body cost to the end of Arc 3 (my pick), or is it free from ch 43 on as the plan says? And should Arc 4's "It never hurts" become "rarely hurts; tired eyes after a long day"?
+2. **Asking.** Asking makes it likelier and never certain; every ask and scene stays, only the arrival changes (ch 29, 44, 49, 51, 52). Is that the line you want?
+3. **The name.** "Observation Haki" only in ch 5 and ch 52, with the ch 19 notebook entry changed even though its Continuity block protects it? And should Mio's box carry into Arc 4, or should Sho's "It doesn't need a name" win? My pick: change ch 19, 24 and 35; let Sho's line win.
+4. **The nosebleed.** Keep it once in ch 29 (my pick), or cut to the depth loss alone?
+5. **Landing spots.** The Dec 4 sweep kept "knows where the ball is going"; this design says the eye reads the body and the place comes from tape and the map. Which wins? It decides E005-01, E029-01 and E029-04.
+6. **Sho's starting body.** The chapters say untrained (quit every sport by twelve, "Nothing, Coach" in ch 13); you said "decent from various clubs". Keep the chapters, or let ch 1 give him a year of soccer and swimming for his lungs and legs (D001-02)?
+7. **Weekends.** Sunday is his rest day (ch 6, 11, 13) and also Shimada's (ch 20, 24), and you said he trains "in weekends alone". Which day is his alone day, and what happens to Shimada's Sundays?
+8. **Where the knee snapped.** Two months after Sendai, in another gym that is never named (my pick, D001-01), or in Sendai, which means changing ch 9 and 11?
+9. **Satoshi's height.** A 68 cm jump and a 340 cm spike reach need a man of about 207 cm. Give him a height, or cut the 340 from the bible?
+10. **TV commentary or the booth.** Did Satoshi ever do TV? My pick is the camera booth calling down to the bench (D031-01), which needs no seed. If you keep TV, ch 23 gets a one-line seed (in D031-01's note).
+11. **Satoshi's career after the knee.** How far did he get as a player, and how did he get from the knee to the analyst's room? One line somewhere would answer "limited sayings of his career after his injury".
+12. **The near-truths.** "From a past life" / "Smart-ass" (ch 13), Suga's "Since when?" / "Since April" (ch 35), Akaashi's "A long time" (ch 46). Should one come back in Arc 4? My pick: Suga gets one quiet look on a Wednesday tutoring night, says "Hm" and lets it go.
+13. **Tsukishima's Moonrise (ch 44).** New scene: the night is not on the page. My pick: a short Tsukishima or Yamaguchi scene inside ch 44 after Sho leaves the path, as a POV break. And should ch 44 (and Webnovel 083) get a new title, since "Moonrise" is canon's name for Tsukishima's night?
+14. **Hinata's Ikkei Tuesday (ch 42).** New material: one short on-page moment, best from Hinata at the gym door trying to explain "tempo" and failing. Add it?
+15. **Ch 51 match point.** Kageyama sets Sho's back-row attack over Tanaka at 23-24. Set Tanaka instead, with Konoha digging him? Bokuto's line and the ending stay. This changes who attacks, so it's yours.
+16. **Ch 50, the set off Fukurodani.** Karasuno taking set 2 on Sho's kill is a canon change in Sho's favour. My pick: keep it, since Hinata chooses to decoy and keeps his claim.
+17. **Ch 29, Asahi.** Put Asahi back on at the front rotation and keep the eye to back-row plays? It changes who is on court.
+18. **Ch 23, the first float.** Sho's first official float serve comes before Yamaguchi's. My pick: keep it; Sho's is visibly worse.
+19. **Tanaka's side of the ace path.** One beat where Tanaka wants the spot back, in Arc 3 or saved for Arc 4?
+20. **Ch 45, Ukai's POV.** New material: a second thread that isn't Sho (Hinata and Kageyama's quick, or Asahi's jump serve), about a third of the chapter. Add it?
