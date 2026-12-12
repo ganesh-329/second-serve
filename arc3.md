@@ -4266,7 +4266,7 @@ It was a hug, technically. It came in at full speed from the side and lifted Sho
 
 ---
 
-On the bench Ukai was sitting very still with the cigarette behind his ear. Sho saw him over Tanaka's shoulder, from the floor. Ukai's face wasn't doing anything at all. Then it did something, at the very corner of his mouth, and he looked down at his knees and stayed like that.
+On the bench Ukai was sitting very still with the cigarette behind his ear. Sho could see him from the bottom of the pile, past Tanaka's shoulder. Ukai's face wasn't doing anything at all. Then it did something, at the very corner of his mouth, and he looked down at his knees and stayed like that.
 
 Across the court, Shinzen's players were lining up at the end line.
 
