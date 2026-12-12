@@ -108,6 +108,10 @@ At the set break nobody sat down. They stood around the bench in a knot, breathi
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 
-Then, with his eyes still on Fukurodani's bench, he moved half a step closer, and the two of them stood shoulder to shoulder and looked at the bench and the third set coming.
+Then, still watching Fukurodani's bench, he said, "Your last approach was half a step late."
+
+"I know."
+
+"Fix it." Kageyama drank again.
 
 "Again," said Kageyama, under his breath.
