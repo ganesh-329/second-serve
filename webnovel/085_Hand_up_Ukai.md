@@ -20,7 +20,7 @@ The kid looked at him. His hand was still halfway up. His face was doing that po
 
 "Burning?" said Ukai.
 
-The kid didn't answer straight away. Ukai watched him check. His eyes went a little inward, out of focus, the way Ukai's own did at the end of the night when he was counting the till and wanted to be sure.
+The kid didn't answer straight away. Ukai watched him check, and let him take his time.
 
 "...No," said Kiyose.
 
