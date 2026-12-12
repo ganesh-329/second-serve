@@ -3518,7 +3518,7 @@ In the corner, Kenma's console made a small chiming sound and stopped, as if he'
 
 Nekomata looked at him a little longer. Then he smiled, all his wrinkles at once, and pressed the button, and the screen went blue.
 
-"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I said lookers get tired. Watching takes it out of you." He glanced at Sho's face, at his eyes, the way a doctor does. "You don't look tired."
+"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I told my boys that lookers get tired. Watching takes it out of you." He glanced at Sho's face, at his eyes, the way a doctor does. "You don't look tired."
 
 "I'm not, sir."
 
@@ -3530,7 +3530,7 @@ Sho stood up and bowed. At the door he heard Kenma's voice from the corner, flat
 
 Sho turned around.
 
-"It used to be a dot," said Kenma. "Now it's a circle." He pressed a button. "It's annoying."
+"It used to be a dot," said Kenma. "Now it's a circle. I know you'll stop somewhere in it. I don't know where." He pressed a button. "It's annoying."
 
 "Thank you," said Sho.
 
@@ -3546,9 +3546,9 @@ Sho played the wing for a whole set against Nekoma.
 
 It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and set Asahi the same high ball outside he'd set yesterday.
+In the third game, against Fukurodani, Kageyama dug a ball off Bokuto's hand flat out on the floor, and Karasuno had no setter again, and Sho called "MINE!" and got under it and tried for the high ball outside to Asahi that he'd missed yesterday.
 
-This one went too tight. Asahi had to reach for it, and Fukurodani's block was waiting for it.
+It went too tight again. Asahi had to reach for it, and Fukurodani's block was waiting for it.
 
 Sho looked at his own hands. They were a passer's hands, flat and stiff. They'd pushed the ball roughly the right way, a little too low and too close to the net.
 
@@ -3582,9 +3582,13 @@ Akaashi nodded, once.
 
 The gym was very quiet. Outside, Tanaka was yelling about the bath.
 
+"I knew he did that," said Akaashi. "I thought it was only some of the time."
+
+"Every time I counted."
+
 Akaashi stood by the basket without moving, thinking back through old rallies.
 
-"I didn't know that one," he said at last.
+"Every time," he said at last.
 
 "Then I've paid."
 
@@ -3710,7 +3714,7 @@ He heard her breathing.
 
 "Yes."
 
-"You said all of it." Her voice had gone very small and very fierce. "You promised. After counts, if you tell me after. All of it. Or I win."
+"You said all of it." Her voice had gone very small and very fierce. "You promised. After counts, if you tell me after. All of it. Or I win, and you owe me five puddings."
 
 "I know," said Sho. "You win. Five puddings."
 
@@ -3790,9 +3794,9 @@ Then he got up and went to watch.
 
 - Sho POV, day 7 of the 8-day Shinzen camp. Status card removed Nov 22 (grounded tone). Growth on the page: Akaashi's sets to the towel, 6/20, 11/20, 14/20 plus a redo = 15; "Your front set is ordinary now". No eye that day.
 - **Lunch:** Ukai: "Nekomata-sensei wants you. Half an hour... He's got tape... Then you come back to me." Tanaka: "Nekoma's coach? What did you DO?"
-- **Staff room (air conditioning; TV on a trolley; camcorder; Kenma in the corner):** Tape 1: Karasuno vs Ubugawa, day 6, filmed from the gallery by a Nekoma 1st year (Nekoma has no manager). "Why him?" "So he has to pass. Then he's late to hit." The soft block ("Who taught you to wait?" "Nobody yet, sir. I'd jumped too early the time before."). The 2nd-ball set; the triple block; the tool. **Nekomata: "I watched you swing at that triple block... that boy is either stupid or an ace... Then I watched this one."** (undecided aloud). Tape 2: **Fukurodani vs Shinzen, day 3 (a game Sho didn't play):** "Well?" calls with the ball paused: middle (Akaashi's hips), Shinzen #4 sulking gets an easy one, Bokuto tip (low elbow), line ("their libero's leaning that way"); right, right, once wrong, right. **Sho's thumb made the rewind motion; he sat back, hands flat.** **"You'd make a fine analyst." "Thank you, sir. I'd rather play."** "Good. So would I, at your age." **"In Tokyo I said lookers get tired... You don't look tired." "I'm not, sir." "Hm."** **Kenma: "Your stop's different... It used to be a dot. Now it's a circle. It's annoying." "Thank you." "You say that a lot."**
+- **Staff room (air conditioning; TV on a trolley; camcorder; Kenma in the corner):** Tape 1: Karasuno vs Ubugawa, day 6, filmed from the gallery by a Nekoma 1st year (Nekoma has no manager). "Why him?" "So he has to pass. Then he's late to hit." The soft block ("Who taught you to wait?" "Nobody yet, sir. I'd jumped too early the time before."). The 2nd-ball set; the triple block; the tool. **Nekomata: "I watched you swing at that triple block... that boy is either stupid or an ace... Then I watched this one."** (undecided aloud). Tape 2: **Fukurodani vs Shinzen, day 3 (a game Sho didn't play):** "Well?" calls with the ball paused: middle (Akaashi's hips), Shinzen #4 sulking gets an easy one, Bokuto tip (low elbow), line ("their libero's leaning that way"); right, right, once wrong, right. **Sho's thumb made the rewind motion; he sat back, hands flat.** **"You'd make a fine analyst." "Thank you, sir. I'd rather play."** "Good. So would I, at your age." **"In Tokyo I told my boys that lookers get tired... You don't look tired." "I'm not, sir." "Hm."** **Kenma: "Your stop's different... It used to be a dot. Now it's a circle. It's annoying." "Thank you." "You say that a lot."**
 - **Day 7 games:** 4 lost, 2 by 2 points; Tanaka yelled up the hill. Hinata and Kageyama ran the old quick in games (worked) and the new one in a corner before dinner (theirs). **Sho on the wing a whole set vs Nekoma (his 2nd on the wing): 9 swings, 3 kills, 2 dug by Yaku, 2 blocked, 2 out (swung harder than the set deserved); served Kuroo to make him pass ("Notebook").** Kenma never sent a ball into his corner on purpose, or anywhere Sho had crossed out (Ikkei's tool). **Vs Fukurodani: 2nd-ball set to Asahi too tight; stuffed.** Akaashi watched.
-- **Akaashi, 6:15 (picks up balls every evening):** "Could you teach me hands?... I'll pay." "Pay in what?" "Bokuto-san." Tells: shorter approach ("I know that one"); left hand to the hair (a nod); **"*Here!*" instead of "*Akaashi!*" the rally before he goes quiet (vs Ubugawa day 6; 2nd night in the 3rd gym; day 1 vs Karasuno). "I didn't know that one." "Then I've paid."**
+- **Akaashi, 6:15 (picks up balls every evening):** "Could you teach me hands?... I'll pay." "Pay in what?" "Bokuto-san." Tells: shorter approach ("I know that one"); (Dec 12, reader batch 9: Akaashi already knew the *Here!* tell but thought it was only sometimes; Sho's count, "every time", is the payment) left hand to the hair (a nod); **"*Here!*" instead of "*Akaashi!*" the rally before he goes quiet (vs Ubugawa day 6; 2nd night in the 3rd gym; day 1 vs Karasuno). "I didn't know that one." "Then I've paid."**
 - **Akaashi's hands:** make the shape before the ball arrives (small window between thumbs and forefingers; hands close around the ball); pads of the top 2 joints ("The palm's for hitting. These are for setting."); thumbs under; legs first ("It's like hitting. Upside down... You know how to hit." "I watched yesterday."); "Earlier." "Legs." "Your left hand's lazy." Towel on the far antenna where Bokuto hits. "Your fingers will hurt tomorrow... Your back set will be bad for a year. Your front set is ordinary now... Nobody expects anything from a hitter's 2nd ball." **"*Here.* Instead of *Akaashi.* How long have you been listening to hitters?" "A long time."**
 - **9:30 call, "All of it":** scores; Nekomata ("You already do that." "Is it bad?" "It's a good job. You can do it till you're eighty... I said I'd rather play." "Good."); Akaashi ("ordinary"). Eyes: "Not today." **"Yesterday something happened that I didn't tell you":** the wing ("It's where I want to be. It's where I'm supposed to be... passing all summer because I'm good at passing" / Mio: "That's not a reason... You're good at maths. You don't do maths club."); stuffed then tooled; today 9 swings, 3 in. **The hand halfway up: "You told me the eye. Yesterday. You didn't tell me the hand... You promised... Or I win." "I know. You win. Five puddings."** (ch 33 terms.) "*Then stay on.*" **Mio: "So your hand's scared... Then tell it it's fine... And if it's not fine, put it all the way up." "Promise." "I promise."** Osaka image (gym, floor wax, a setter calling his name). **Notebook: *8. Hand goes up when he's scared. (GOOD)*** Sho laughed (moth in the face). **"Four puddings... Because you told me today. Today counts a bit."** "That's all of it."
 - **Hook:** Hinata (asked Bokuto himself at dinner; canon ch 91: Hinata goes to Bokuto; Bokuto's lessons to Hinata are Hinata's): "I asked him to teach me how to fight in the air, and he said YES!... three on three!" Bokuto: "HEY HEY HEY! KARASUNO'S 10! YOU CAME!" Sho's fingertips ached; he went to watch.
