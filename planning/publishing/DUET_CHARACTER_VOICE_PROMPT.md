@@ -10,7 +10,7 @@ There's a second worry: characters get a strong introduction and then fade. Tsuk
 
 - The chapters: arc1.md (chapters 1 to 19), arc2.md (20 to 36) and arc3.md (37 to 52). Use these chapter numbers in every finding. Skip the Continuity block at the end of each chapter; it's a planning note, not story.
 - The wiki: haikyuufandomcom-20200223-history.xml.7z in the repo root is a full dump of the Haikyuu!! fandom wiki with every page's history. Extract it with your code tools. The latest revision of many character pages is vandalized or cut down to a stub, so for each page use its largest revision. Episode pages hold detailed plots. If you can't open the dump, tell me and stop.
-- The story bible ("story bible.md"), only these sections: "Voice sheet (early series)", "How these people talk", "Soul sheet", "Noun KB: characters" and "Canon and divergence". You'll check them against the wiki.
+- The story bible ("story bible.md"), only these sections: "The heart of the story", "Sho's place on the team", "Voice sheet (early series)", "How these people talk", "Soul sheet", "Noun KB: characters" and "Canon and divergence". You'll check them against the wiki.
 - Don't read the planning folder or anything else. Never edit a chapter, the bible or any other existing file.
 
 ## The readers
@@ -23,7 +23,15 @@ Run five readers as separate subagents, side by side. Each is a fan who knows th
 4. Other schools: everyone from Aoba Johsai, Nekoma, Fukurodani, Date Tech, Shiratorizawa and any other team, plus Saeko, Akiteru and the neighbourhood association.
 5. The auditor. Not a character fan; a counter. Builds the numbers described under "Audit" below.
 
-Sho himself is out of scope. Only judge how the canon characters talk to him and about him, and whether he takes their lines or their moments.
+## Protect Sho and the original characters
+
+This is a fan fiction with its own lead. Sho and the original characters (his sister Mio, his mom and dad, and anyone else who isn't in canon) are the point of the book, and so are the changes they make. The review must never pull the story back toward plain canon.
+
+- Don't review Sho's voice, his scenes or his growth, and don't review the original characters. Only judge how the canon characters talk to them and about them.
+- Never suggest cutting, shrinking or muting Sho or an original character to make room for a canon character. When a canon character has too little to do, the fix is to give that character more of their own, never to give Sho less.
+- Sho's place on the team, his rivalry with the other wing spikers, his eye and the slight changes he makes to matches are deliberate. Read the bible sections "The heart of the story", "Sho's place on the team" and "Canon and divergence" first, so you know what's planned. Something that differs from canon on purpose isn't a finding.
+- A stolen moment (category 8) means one of the canon reads, fixes or turning points that the bible says must stay with their owners. A moment that canon never had, written for Sho, isn't stolen.
+- If you think a change Sho causes breaks a canon character's core, report it as a question for me in SUMMARY.md, not as a fix.
 
 ## Wiki cards
 
