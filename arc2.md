@@ -6326,13 +6326,11 @@ Then he looked at the phone again, at *several sets a day*, and read it over and
 
 Takeda-sensei's message was long enough that Sho had to scroll it with his thumb four times.
 
-*Everyone! I have just got off the phone with Nekoma High School!*
-
 *Nekomata-sensei, Nekoma's coach, called me this evening. He followed our results at the prefectural preliminaries. He said (I wrote it down): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now."*
 
 *Nekoma practices every summer with a group of strong schools from the Tokyo area. Nekomata-sensei asked them, and they have agreed to let us join them this summer!!*
 
-*In all, a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day! First a weekend of practice matches at Fukurodani Academy, after end-of-term exams. Then, a couple of weeks later, a full week's training camp at Shinzen High School, in Saitama, when the summer holidays start. Fukurodani's ace is one of the best in the country, Nekomata-sensei says.*
+*First a weekend of practice matches at Fukurodani Academy, after end-of-term exams. Then, a couple of weeks later, a full week's training camp at Shinzen High School, in Saitama, when the summer holidays start. Fukurodani's ace is one of the best in the country, Nekomata-sensei says.*
 
 *I know some of you will be thinking about money. I am working on it! Please don't worry yet.*
 
