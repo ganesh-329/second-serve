@@ -26,7 +26,7 @@ Ukai stared at him.
 
 "It was cold. For my eyes."
 
-"For your *eyes*." Ukai turned all the way around on the wet concrete, as if he wanted somebody else to hear this. Down the awning, Tanaka had stopped talking and was listening with his mouth open. Ukai turned back. "Spring High qualifiers are in August. If we get far enough, we see that serve again, and it won't have a tell anymore, because a first year off my own bench sold it for a can of *melon soda*."
+"For your *eyes*." Ukai turned all the way around on the wet concrete, as if he wanted somebody else to hear this. Ukai turned back. "Spring High qualifiers are in August. If we get far enough, we see that serve again, and it won't have a tell anymore, because a first year off my own bench sold it for a can of *melon soda*."
 
 "I'm sorry."
 
