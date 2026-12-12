@@ -773,7 +773,7 @@ Sho knew the silence. It came the way it always came, without asking. The noise 
 
 He was already moving, two steps back and to the right, and down. He put his arms together where he knew the ball would come, and kept them there, and the sound came back all at once, the crack of Bokuto's hand on the ball and the roar off the Fukurodani bench, and the ball was already on him.
 
-It was the hardest ball anybody had ever hit at him, harder than any of Iwaizumi's. It hit his forearms and went straight up, high and wild, toward the side of the court, and Noya ran it down and scooped it over the net with one arm.
+It was the hardest ball anybody had hit at him in this life, harder than any of Iwaizumi's. It hit his forearms and went straight up, high and wild, toward the side of the court, and Noya ran it down and scooped it over the net with one arm.
 
 "NICE, KIYOSE!" Noya yelled, from the floor. "LEAVE THE REST TO ME!"
 
@@ -785,7 +785,7 @@ On the far side of the net Bokuto had landed and was standing quite still, point
 
 "I saw, Bokuto-san," said Akaashi.
 
-Sho's eyes stung a little, a dull warmth at the back of them. He blinked twice and looked across the net while the Fukurodani server bounced the ball.
+Sho's eyes stung a little, a dull warmth at the back of them. *Stinging,* he thought. *The rule says burning.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.
 
 The server had the ball in his hands, and Akaashi was looking past him, across the net, at Sho. It was a short, plain look. Then Akaashi turned back to the net and put his hand behind his back for the serve.
 
@@ -871,7 +871,7 @@ On the court, waiting to receive, Tanaka put his face in his hands.
 
 Ubugawa won 25-21. Karasuno threw themselves down the floor again. Sho's eyes, by then, felt like anybody else's.
 
-Ukai let Hinata and Kageyama warm up, and put them in for the last game of the day, against Shinzen again. Sho watched from the bench as the quick came back onto the court for the first time that day: Hinata in the air before the ball left Kageyama's hands, the crack of it on the floor, Shinzen's blockers turning their heads one beat too late. Hinata and Kageyama still weren't speaking to each other. They ran the old quick, the one where Hinata shut his eyes, and it went in, and went in.
+Ukai let Hinata and Kageyama warm up, and put them in for the last game of the day, against Shinzen again. Sho watched from the bench as the quick came back onto the court for the first time that day: Hinata in the air before the ball left Kageyama's hands, the crack of it on the floor, Shinzen's blockers turning their heads one beat too late. Between rallies they stood at opposite ends of the net and looked anywhere but at each other. They ran the old quick, the one where Hinata shut his eyes, and it went in, and went in.
 
 Shinzen won 25-23 on everything else.
 
@@ -996,7 +996,7 @@ Kenma went on looking at the screen. Kuroo was the only person who could find th
 
 "I'm thinking."
 
-"About Shoyo?"
+"About Chibi-chan?"
 
 "No."
 
@@ -1012,7 +1012,7 @@ Kenma moved the juice off the screen.
 
 "It was a penalty."
 
-"Some people like it." Kuroo drank. "Your little Shoyo likes it."
+"Some people like it." Kuroo drank. "Your little Chibi-chan likes it."
 
 "Shoyo's different."
 
@@ -1020,7 +1020,7 @@ Kenma moved the juice off the screen.
 
 Kenma thought about not answering. It was easier to answer Kuroo than to have Kuroo keep asking. It had always been easier.
 
-"In May he looked at everything," he said. "His head went around like a fan. So I waited at the top and let him look, and put the ball where he'd just looked away from. Twice. Three with the freeze. Then he stopped looking."
+"In May he looked at everything," he said. "His head went around like a fan. So I waited at the top and let him look, and put the ball where he'd just looked away from. Twice. Three, if you count the time he froze in the middle of a rally. Then he stopped looking."
 
 Kuroo grinned into his juice. He remembered May, Kenma knew, and the walk to the station afterward, and how quiet Kenma had been on it.
 
@@ -1070,7 +1070,7 @@ Shoyo wanted to see more. Kenma could understand wanting that. Wanting it as bad
 
 He looked along Karasuno's line for 13.
 
-13 was at the end of it, near the wall, doing hamstring stretches with his eyes on court 1, where Fukurodani's setter, Akaashi, was warming up. 13 was watching Akaashi's hands on every set. When Akaashi turned to set backward, 13's head tilted a tiny bit, the way a cat's does at a noise in a wall.
+13 was at the end of it, near the wall, doing hamstring stretches with his eyes on court 1, where Fukurodani's setter, Akaashi, was warming up. 13 was watching Akaashi's hands on every set. When Akaashi turned to set backward, 13's head tilted a tiny bit, every time.
 
 He studied setters. Kenma had known that since May. He'd watched 13 write in that notebook from the bench, small fast writing with his eyes still on the court, and he'd known, the way you know when somebody behind you on the train is reading your screen, that some of it was about him.
 
@@ -1098,7 +1098,7 @@ Nekomata didn't say much in the huddle. He never did. He was old and small, and 
 
 "Mm," said Nekomata, still smiling. "Then let's see it."
 
-Coach Naoi read the lineup. Kenma, Kuroo, Lev, Yamamoto, Fukunaga, Kai, and Yaku in for whichever middle was in the back. Kenma heard his own name and went where he was supposed to stand.
+Coach Naoi read the lineup, with Yaku in for whichever middle was in the back. Kenma heard his own name and went where he was supposed to stand.
 
 Across the net, Karasuno's six were in: the scary setter, Shoyo, the tall blond one with glasses, the captain, the big ace with the bun, the shaved one. Their libero tapped in for the blond one at the back. 13 was on the bench at the end, sitting very straight, with a towel over his knees and a pencil behind his ear.
 
@@ -1144,7 +1144,7 @@ Kenma wished, a little, that it was more fun to watch.
 
 13 came in at 12-8, to serve.
 
-Karasuno had just won a rally, and their rotation had brought the big ace around to the back, and Kenma saw the paddle go up at Karasuno's bench and the ace walk off. 13 walked on. The ace touched his shoulder on the way past, and 13 nodded to him. The pencil was gone from behind his ear.
+Karasuno had just won a rally, and their rotation had brought the big ace around to the back, and Kenma saw the paddle go up at Karasuno's bench and the ace walk off. Kenma had watched the ace serve yesterday. His serves were big, and about half of them went into the net. Karasuno wanted a ball that went in. 13 walked on. The ace touched his shoulder on the way past, and 13 nodded to him. The pencil was gone from behind his ear.
 
 Kenma had decided at 7:40 in the corner how he'd start: with the May trick. Wait at the top for one beat, let 13 look around, put the ball where he'd just looked away from. He didn't really think it would work anymore. He wanted to see it not work with his own eyes.
 
@@ -1180,7 +1180,7 @@ Then he went, before Tora hit it. Two steps back and to the left and down, into 
 
 He was looking at 13, getting up off the floor. 13 blinked twice, hard. He put his thumb in the corner of his right eye, pressed once, and took it away.
 
-There'd been something like that in May too, after the freeze. 13 had sat on the bench with his hands flat on his knees, looking at nothing, and Kenma had decided then that whatever 13 did came with a cost. A skill with a cooldown. You use it, it goes gray, and you're ordinary until it comes back. Every game had skills like that. You learned how long the cooldown was, and then you hit the player inside it.
+There'd been something like that in May too, after 13 froze in the middle of a rally. 13 had sat on the bench with his hands flat on his knees, looking at nothing, and Kenma had decided then that whatever 13 did came with a cost. A skill with a cooldown. You use it, it goes gray, and you're ordinary until it comes back. Every game had skills like that. You learned how long the cooldown was, and then you hit the player inside it.
 
 So when the next ball came to him from Yaku, Kenma set Tora again, and Tora hit it into the middle of the back row, straight at 13, inside his cooldown.
 
@@ -1258,7 +1258,7 @@ Kenma turned back to the net.
 
 It worked again on the next serve. Tora loud, 13 still, and this time the set went back to Kai, a pipe from the back row up the middle, and 13 was two steps the wrong way again, reaching for it with one hand, too late. 17-10.
 
-It worked a third time on the serve after that, and this time Kenma didn't set it at all. He let 13 go still on Tora, and then he jumped and pushed the ball over the net with two fingers into the front of Karasuno's court, the dump, the oldest trick he had. It dropped in front of Kageyama and Shoyo while both of them were turning to block Tora. Yesterday, against Fukurodani, 13 had called the short ones from the back row; Kenma had heard him across the gym. This one he didn't call. He was two steps deep, in Tora's corner, by then.
+It worked a third time on the serve after that, and this time Kenma didn't set it at all. He let 13 go still on Tora, and then he jumped and pushed the ball over the net with two fingers into the front of Karasuno's court, the dump. He'd been doing that one since he was nine. It dropped in front of Kageyama and Shoyo while both of them were turning to block Tora. Yesterday, against Fukurodani, 13 had called the short ones from the back row; Kenma had heard him across the gym. This one he didn't call. He was two steps deep, in Tora's corner, by then.
 
 18-10.
 
@@ -1269,8 +1269,6 @@ On the next rally 13 never stopped moving. He kept his feet going the whole time
 He'd felt it, then, that he was being read through something, and he'd guessed what, or nearly. Kenma was a bit impressed by that.
 
 But you couldn't see what 13 saw and move like a guesser at the same time. When Tora hit a plain cross straight at him, no trick at all, 13 was rocking back on his heels as the ball came, and got to it a beat late, and it went off his arms into the bench. 19-10.
-
-The stillness was what let him move early. He couldn't throw away one without the other.
 
 13 looked down at his own feet.
 
@@ -1306,7 +1304,7 @@ Kenma drank. It took as long as he could make it take.
 
 "When did you see it?" said 13.
 
-His voice was polite and a little amused, the way it had been in May when he'd said *Mostly*. Up close he was tall, nearly as tall as Kuroo, and he stood very easily, the way Nekomata stood.
+His voice was polite and a little amused, the way it had been in May, in the handshake line, when Kenma told him he'd stopped looking and he'd said *Mostly*. Up close he was a lot taller than Kenma, and he stood very easily, the way Nekomata stood.
 
 Kenma straightened up. 13 looked ready to stand there until he got an answer.
 
@@ -1400,7 +1398,7 @@ He pressed the button, and the small man went on into the dark.
 
 - **Kenma POV (surprise POV 1 of Arc 3; close third, past tense).** Kenma's images: the save screen, the guide ("being *in* a guide... meant somebody had solved you"), the cooldown, the small man who stands and breathes when you let go of the controller. Sho is "13" in Kenma's head; Kuroo calls him "notebook"; Kenma calls Kuroo "Kuro", Yamamoto "Tora", Hinata "Shoyo". No eye from inside; from outside: the stillness, 1 impossible-early dig, 1 thumb pressed to the right eye, no cooldown found. What Kenma sees is only Sho's body (feet, knees, hands going still).
 - Sunday, trip 1, day 2 at Fukurodani. Kenma's corner behind court 2; game paused since he sat down. Kenma puzzled all night by #13 laughing in yesterday's penalty ("Penalties were effort you did for nothing"). His memory of the order (captain, "the gray-haired setter, the one who was setting because the real setter was somewhere else failing English", Asahi, Tanaka, the libero, 13) and the laugh "on the third one" match ch 39.
-- **Kuroo** (2 apple juices; finding Kenma's spots since they were 7): Kenma's file: May = head "like a fan", the waiting trick worked "Twice. Three with the freeze"; yesterday = 1 look; "That's a lot to fix in two months." "Akaashi took one rally to find something I didn't see in a whole match in May." "Coach wants us at 8:30." Shoyo didn't come to say hi.
+- **Kuroo** (2 apple juices; finding Kenma's spots since they were 7): Kenma's file: May = head "like a fan", the waiting trick worked "Twice. Three, if you count the time he froze in the middle of a rally" (Dec 11 reader batch 8: the freeze said in full; Kuroo says "Chibi-chan", not "Shoyo"); yesterday = 1 look; "That's a lot to fix in two months." "Akaashi took one rally to find something I didn't see in a whole match in May." "Coach wants us at 8:30." Shoyo didn't come to say hi.
 - **Warm-up:** Hinata and Kageyama avoid each other; Lev: "Are they fighting?" Yaku kicks him. Day 1's last game: Hinata's old eyes-shut quick; day 2 warm-up: eyes open (canon direction). #13 watched Akaashi's hands; looked at Kenma's corner; Kenma looked at the floor.
 - **Nekomata huddle (invented wording):** "Don't help them. Don't hurt them either. Just play." To Lev: "Hands up early... Your arms are longer than you think, too." Lev: "I'm very long! I'm going to block him today!" Coach Naoi read the lineup: Kenma, Kuroo, Lev, Yamamoto, Fukunaga, Kai; Yaku for the back-row middle.
 - **Yachi on Karasuno's bench with a big silver camcorder, "an old-fashioned one" (invented; ch 41's *KARASUNO H.S. AV ROOM* label is the source for whose it is), next to Sho** from the 1st whistle.
@@ -1521,7 +1519,7 @@ He hadn't known anybody watched him in the yard.
 
 "Our manager filmed me," said Sho. "Yachi-san. All day. I'm going to watch it on the bus."
 
-"The doctor said an hour."
+"The doctor said an hour of screens."
 
 "I haven't used any today."
 
@@ -1585,7 +1583,7 @@ Then him.
 
 He was on the bench, at the end, with the towel on his knees and the pencil behind his ear. The picture rocked a little with Yachi's breathing. He watched himself watch the game: a tall boy sitting very straight, younger than he felt, with Satoshi's old habit of keeping a pencil behind the ear.
 
-The last tape of himself he'd ever watched was a university semifinal, the spring he was twenty, and he'd turned it off halfway through. He'd watched other people every day after that, for nine years. Something over 10,000 hours of them. He'd known what Kenma did with his hands at the top of a set before he'd ever met Kenma, because he'd known what fifty setters like Kenma did with theirs.
+The last tape of himself he'd ever watched was a university semifinal, the spring he was twenty, and he'd turned it off halfway through. He'd watched other people every day after that, for nine years. He'd known what Kenma did with his hands at the top of a set before he'd ever met Kenma, because he'd known what fifty setters like Kenma did with theirs.
 
 He fast-forwarded to 12-8, where the paddle went up and Asahi walked off and he walked on.
 
@@ -1617,7 +1615,7 @@ He watched it four times. Then he wrote:
 
 *Kenma waits at the top for my heels.*
 
-Then he found the rocking. On the tiny screen the figure with 13 on its back bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, like a boy outside the headmaster's office who needed the toilet. When Yamamoto's plain cross came, the figure was going back onto its heels at the wrong moment, and got to it late, and the ball went off its arms into the bench.
+Then he found the rocking. On the tiny screen the figure with 13 on its back bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, and never once stood still. When Yamamoto's plain cross came, the figure was going back onto its heels at the wrong moment, and got to it late, and the ball went off its arms into the bench.
 
 The third time through he had to put his hand over his mouth to keep from laughing out loud.
 
@@ -1679,7 +1677,7 @@ Mio was on the sofa, asleep on her side under the brown blanket, one arm hanging
 
 Sho picked it up.
 
-It was the cheap kind with a pale blue cover that every primary school child in Miyagi had a stack of. The first two pages had been torn out roughly, and the stubs still stuck out of the spine. On the front, in marker pen, in big careful letters, Mio had written:
+It was the cheap kind with a pale blue cover, the kind Mio used for school. The first two pages had been torn out roughly, and the stubs still stuck out of the spine. On the front, in marker pen, in big careful letters, Mio had written:
 
 *SHO*
 
@@ -1876,7 +1874,7 @@ Yachi switched the torch off. In the dark, the page was just a pale shape on Sho
 - **Day 2 results (invented scores; canon: Karasuno lose the weekend):** Nekoma 17-25, Ubugawa 22-25, Nekoma 20-25, Fukurodani 16-25. Weekend: 8 games, 8 losses, 8 flying-fall lengths.
 - **Nasukogen service area, 9:20, Mio call** (the flyer): "8 times on the floor." Laughed once. **Eyes: once, 1st game, gone before the end of the next rally ("Less than yesterday").** **Kenma: "0... You were right." "I said."** (pays her ch 39 line.) "I stop... My feet go still 1st." **Mio: "You do that in the yard. After dinner... I watch you from the kitchen. Mom said leave him alone."** (ch 30: the yard stance.) Dad folds the paper smaller when worried; Sho does his mouth when lying ("I told the nurse lady."; the nurse in ch 30's first-aid room at the Seijoh match; her notebook: *Told the nurse lady.*). Getting "a proper one. Like yours" (school notebook, 2 science pages torn out). **Doctor's rule (ch 35: an hour a day, not before bed): Mio: "Then stop at eleven. Eleven's the bus. Bed's after."** Takeda bought cold barley tea for everybody.
 - **Yachi and the camcorder (invented):** big silver *KARASUNO H.S. AV ROOM* camcorder, from Takeda, to film games for Ukai; she filmed Sho "This morning, and after lunch too" "because you stand still a lot. Just before things happen. So I could always find you again." Sho laughed. "Frame advance." "I used to have one."
-- **The tape (alarm set for 11:00):** last tape of himself Satoshi watched: a university semifinal the spring he was 20, turned off halfway. Over 10,000 hours of other people. **The stop: heels down both at once, then knees, then hands; head never moves; 3 frames (~0.1 s at 30 fps), then he goes** ("like a dog that has heard its name"). **Sunday morning: 7 stops before he started hiding them: 4 right (the Yamamoto dig + 3 unnoticed), 3 wrong (Kuroo quick, Kai pipe, dump; all after the timeout, all off Yamamoto's run).** Kenma's chin low toward the back row, holding 1 frame at the top for Sho's heels. The rocking: "a boy outside the headmaster's office who needed the toilet." The careful afternoon game: "never early, and never wrong, and never anything."
+- **The tape (alarm set for 11:00):** last tape of himself Satoshi watched: a university semifinal the spring he was 20, turned off halfway. Nine years of other people (the 10,000 hours line was cut, Dec 11 reader batch 8). **The stop: heels down both at once, then knees, then hands; head never moves; 3 frames (~0.1 s at 30 fps), then he goes** ("like a dog that has heard its name"). **Sunday morning: 7 stops before he started hiding them: 4 right (the Yamamoto dig + 3 unnoticed), 3 wrong (Kuroo quick, Kai pipe, dump; all after the timeout, all off Yamamoto's run).** Kenma's chin low toward the back row, holding 1 frame at the top for Sho's heels. The rocking: "a boy outside the headmaster's office who needed the toilet." The careful afternoon game: "never early, and never wrong, and never anything."
 - **11:04:** hunched, thumb on rewind; **the 11:00 alarm said *Alarm dismissed*; he'd turned it off himself without remembering** (Satoshi's 3:14 a.m. desk). Took his thumb off, sat back, near-far with the far lights ("He did the same thing at home for his eyes, with a long string and Dad holding the far end."; bible: Brock string, Dad holds the far end). Notebook: *Heels down, both at once. Then knees, then hands. Head never moves. 3 frames, then I go. / Kenma waits at the top for my heels. / 7 stops. 4 right. 3 wrong. The 3 wrong were all Kenma, all after he'd seen it. / The stop is where the early comes from. Rocking kills it. Being careful kills it too. / So keep it. Then what? / 11:04. Mio said 11.*
 - **Home:** bus at the gate 11:52; **Dad on foot** (never drives where he can walk), carried the bag; "Mio waited up." "Till 11:20." Mom (cardigan, cold tea) hand on his cheek, looked at his eyes, heated miso soup; after: "Bath."
 - **Mio's notebook** (pale blue, 2 pages torn out, *SHO* in marker): *THINGS HE DOES. 1. Mouth (when lying). Since flu in February. Told the nurse lady. 2. Rubs his eyes when they hurt. Right one more. Says it's nothing. 3. Puts his hand on his knee when he is thinking about something sad. (Which knee? LEFT.) 4. Feet stop before he knows where the ball is going. (The Tokyo setter saw. I knew already. The yard.)* *SCORE. Floor: 8. Eyes: Sat 1, Sun 1. Sat till next game. Sun 1 rally. LESS. Laughed: Sat 1, Sun 1. Film: stop at 11.* *5. Says "nothing" when it's something.* Sho had caught his hand on his knee at Fukurodani (ch 39); Satoshi's 3 months of knee pain at 20 ("He'd made sure nobody would look"). Put it back where it fell; carried her to bed (her fist in his T-shirt): "Number five's right."
@@ -1959,7 +1957,7 @@ Kageyama kept looking at him, his eyebrows pulling together the way they did whe
 
 "Tch," said Kageyama, to nobody, and went back to the court.
 
-Ukai blew the whistle, and Sho got up. On the way past the bench he saw Yachi on it, cross-legged, with the camcorder on her knee, and she gave him a small serious thumbs up, like somebody signaling from a submarine.
+Ukai blew the whistle, and Sho got up. On the way past the bench he saw Yachi on it, cross-legged, with the camcorder on her knee, and she gave him a small, very serious thumbs up.
 
 At 6:10, in the middle of a serve drill, Ukai said, "Kiyose. Get changed," the way he'd said it to Hinata on Tuesday, and went out to the van.
 
@@ -2296,7 +2294,7 @@ Sho stood in what was left. It was slow work. It stayed slow through the first w
 
 Yachi filmed it. She stood on the bench in the corner every evening, and afterward they sat on the concrete step by the side door with the torch and counted. His heels still came down every time; Ikkei had said they would. But they came down in a wider place now, a place that was right for two different balls, sometimes three, and on Yachi's little screen it looked like somebody stepping into a doorway.
 
-Hinata and Kageyama still weren't speaking. Hinata went somewhere with the shop van twice more. Kageyama stayed late every night and set balls to an empty court, high and then low and then high again, with his face screwed up, as if he was trying to stop the ball in the air with his hands and couldn't work out how. Nobody asked him what he was doing. Sho kept out of it, and kept crossing things out.
+At practice Hinata and Kageyama warmed up on opposite courts. Hinata went somewhere with the shop van twice more. Kageyama stayed late every night and set balls to an empty court, high and then low and then high again, with his face screwed up, as if he was trying to stop the ball in the air with his hands and couldn't work out how. Nobody asked him what he was doing. Sho kept out of it, and kept crossing things out.
 
 Mio's notebook grew. He saw it on the kitchen table some mornings, open, with new lines in it in her forward-leaning pencil. *6. Says "it's fine" in his normal voice when it IS fine. (Check.)* *7. Talks to the cat next door.* He didn't know which was more embarrassing. He didn't ask her to stop.
 
@@ -2542,7 +2540,7 @@ Ubugawa were the jump serve school. You could tell from the sound of their warm-
 
 Sho watched their warm-up from the bench with his eyes half shut.
 
-Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, but he'd learned in Tokyo how to pick out one sound if he sat still and wanted it enough. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
+Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, and in Tokyo he'd found out his ears were no good for a whole court in a gym like this. One sound, from one player, was different. He could still pick that out if he sat still, shut his eyes and listened for nothing else. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
 
 Their #9 was a second year, by his face, a little stocky. When the ball came off his arms it made a thicker sound, a *thud*, with something soft in it, as if it had hit him a fraction too far down on the wrists, a fraction late. It happened about one time in three, and the other five passers never made that sound at all.
 
@@ -5663,7 +5661,7 @@ There was a knock on his door, a single knock with one knuckle, and Mio came in 
 
 "Here," she said, and put it on the desk.
 
-It was a notebook. The cheap kind with a pale blue cover that every primary school child in Miyagi had a stack of. Brand new. Nothing torn out of it. On the front, in marker, in the same capitals as the page downstairs, she'd written *SHO 2*.
+It was a notebook. The cheap kind with a pale blue cover, the kind Mio used for school. Brand new. Nothing torn out of it. On the front, in marker, in the same capitals as the page downstairs, she'd written *SHO 2*.
 
 "I had three," said Mio. "That's the good one."
 
