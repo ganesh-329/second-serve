@@ -93,6 +93,10 @@ All readers also keep a "Keep" list: lines that nail the character. They protect
 - Catchphrases and repeated beats: every phrase or gesture used by the same character three or more times, with chapter numbers.
 - Honorifics and names: every case where a character addresses someone in a way that doesn't match their card or changes from scene to scene with no reason.
 
+### Recurring patterns (every reader)
+
+All readers, and the auditor most of all, watch for anything that keeps coming back and would strike a reader as cringe, awkward or fishy: a sentence shape, a way of ending a scene, a joke formula, a reaction everyone has, a phrase or gesture in the narration, a way characters praise or explain things, a beat that every match repeats. One use is rarely the problem; the same move every few pages is. Note each one with every chapter it appears in and quote two or three examples. These go into patterns.md with the character patterns.
+
 ## Part B: the rules, bible and plans (reader 7)
 
 One more reader, run as its own subagent, checks the files that steer the book. Read:
@@ -142,6 +146,7 @@ Quote lines and rules exactly; never paraphrase. "Old" must match the file chara
 
 ## Drafting fixes
 
+- A fix only counts if the line reads better aloud and keeps its meaning, its joke or its character's voice. If you can't make it better, leave the line and say so.
 - Make the smallest natural fix. Change only what the finding needs; keep the rest of the sentence, the plot beat, the score and every fact a later chapter relies on (the chapter's Continuity block lists them).
 - Never cut dialogue to fix it. Rewrite it into a fuller line in the character's voice.
 - Write in plain, everyday English that reads well aloud. No em dashes or en dashes, no "not X but Y" shapes, numbers as words except scores, times, money and jersey numbers.
@@ -162,7 +167,7 @@ Save everything in a new folder, planning/reviews/full_review/, on the same bran
 - by_chapter/chNN.md (ch01.md to ch52.md): every Part A finding for that chapter from every reader, in the order the lines appear, with the full finding text, plus that chapter's Keep lines. This is the work list the fixes will run from, one chapter at a time, so it must hold every finding, not only the big ones. A chapter with no findings still gets a file that says so.
 - rules_audit.md: every Part B finding, grouped by file.
 - audit.md: the auditor's tables and lists.
-- patterns.md: problems that run across many chapters or files, such as Tanaka's shouting, a catchphrase reused book-wide, or a bible line that caused it. Give each an ID (P01, P02...), say what the pattern is and what it should be instead (with evidence), and list every finding ID that belongs to it. Patterns are fixed as a group, so one decision covers all the lines. Where a pattern comes from a bible or rule line, link that R finding.
+- patterns.md: problems that run across many chapters or files, such as Tanaka's shouting, a catchphrase reused book-wide, a recurring shape in the narration, or a bible line that caused it. Give each an ID (P01, P02...), say what the pattern is and what it should be instead (with evidence), and list every finding ID that belongs to it. Patterns are fixed as a group, so one decision covers all the lines. Where a pattern comes from a bible or rule line, link that R finding.
 - TRACKER.md: one table row per finding, V and R alike, with columns ID | Chapter or file | WN file | Character | Category | Severity | Pattern | Status. Set every Status to "open". The fixes will update it (fixed, kept, or asked), so nothing gets lost.
 - SUMMARY.md, written last: the patterns ranked by how much they hurt the book; the twenty single findings that matter most, ranked, by ID; totals by severity; the characters who fade, with chapter ranges; every "Question for Ganesh"; and anything the readers disagreed on.
 - README.md: what each file is, and this order for applying the fixes: first the Part B fixes to the bible and rules (so the cause is fixed before the chapters), then the patterns, then every remaining finding, chapter by chapter from 1 to 52 through the by_chapter files, marking each one in TRACKER.md. The ranking only decides what goes first; every finding gets handled.
