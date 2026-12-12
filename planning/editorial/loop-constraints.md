@@ -84,3 +84,6 @@ How to reply to him:
 - Plain, short, direct English with correct grammar. Lead with the result. No long summaries of what you wrote.
 - Numbers as words in replies too ("one", never "1" as a word).
 - When he asks for a judgement, give advantages and disadvantages, a TLDR and your own conclusion, reached on the evidence and never just because he suggested it.
+
+## Book and Webnovel stay in step (Ganesh, Dec 12)
+The book (arc1.md, arc2.md, arc3.md here) is the only text anyone edits. The Webnovel files (webnovel/ on branch duet/webnovel) are built from it, never edited by hand, so no edit can land in one and miss the other. After every push that changes chapter text, check out duet/webnovel, merge this branch into it, run `python3 -I planning/publishing/tools/webnovel.py build <checkout>/webnovel`, then `check` (must report 0 files out of step), and commit and push duet/webnovel. If `build` stops on an anchor (an edit changed the opening of a paragraph where a Webnovel chapter starts), update that row in planning/publishing/tools/webnovel_map.tsv and run it again. Same idea for drafts: if a chapter has a pending draft copy anywhere (a revised/ folder, project files), an edit goes into the draft too, or the reply says plainly that it didn't.

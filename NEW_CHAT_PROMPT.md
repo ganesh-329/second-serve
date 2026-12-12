@@ -100,6 +100,7 @@ Japanese words go in the glossary, not the prose (Ganesh, Dec 11; replaces the D
 7. **Replace** the chapter in place in `arc1.md` or `arc2.md`, keeping CRLF line endings (a Python script that reads with newline='' works).
 8. **Update** `handofff.md`: a "Revised:" line for the chapter, and the "Next" line.
 9. **Commit** and push. No AI co-author or attribution lines in commits (Ganesh).
+10. **Sync the Webnovel files** (Ganesh, Dec 12): never edit webnovel/ by hand. Merge this branch into duet/webnovel, run `python3 -I planning/publishing/tools/webnovel.py build <checkout>/webnovel`, then `check` (0 out of step), commit and push duet/webnovel. If a chapter has a pending draft copy, put the edit in the draft too. Details in CLAUDE.md, "Book and Webnovel stay in step".
 
 ## Working with Ganesh: likes, dislikes and process (Ganesh, Dec 10)
 
