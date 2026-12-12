@@ -996,7 +996,7 @@ Kenma went on looking at the screen. Kuroo was the only person who could find th
 
 "I'm thinking."
 
-"About Shoyo?"
+"About Chibi-chan?"
 
 "No."
 
@@ -1012,7 +1012,7 @@ Kenma moved the juice off the screen.
 
 "It was a penalty."
 
-"Some people like it." Kuroo drank. "Your little Shoyo likes it."
+"Some people like it." Kuroo drank. "Your little Chibi-chan likes it."
 
 "Shoyo's different."
 
@@ -1020,7 +1020,7 @@ Kenma moved the juice off the screen.
 
 Kenma thought about not answering. It was easier to answer Kuroo than to have Kuroo keep asking. It had always been easier.
 
-"In May he looked at everything," he said. "His head went around like a fan. So I waited at the top and let him look, and put the ball where he'd just looked away from. Twice. Three with the freeze. Then he stopped looking."
+"In May he looked at everything," he said. "His head went around like a fan. So I waited at the top and let him look, and put the ball where he'd just looked away from. Twice. Three, if you count the time he froze in the middle of a rally. Then he stopped looking."
 
 Kuroo grinned into his juice. He remembered May, Kenma knew, and the walk to the station afterward, and how quiet Kenma had been on it.
 
@@ -1070,7 +1070,7 @@ Shoyo wanted to see more. Kenma could understand wanting that. Wanting it as bad
 
 He looked along Karasuno's line for 13.
 
-13 was at the end of it, near the wall, doing hamstring stretches with his eyes on court 1, where Fukurodani's setter, Akaashi, was warming up. 13 was watching Akaashi's hands on every set. When Akaashi turned to set backward, 13's head tilted a tiny bit, the way a cat's does at a noise in a wall.
+13 was at the end of it, near the wall, doing hamstring stretches with his eyes on court 1, where Fukurodani's setter, Akaashi, was warming up. 13 was watching Akaashi's hands on every set. When Akaashi turned to set backward, 13's head tilted a tiny bit, every time.
 
 He studied setters. Kenma had known that since May. He'd watched 13 write in that notebook from the bench, small fast writing with his eyes still on the court, and he'd known, the way you know when somebody behind you on the train is reading your screen, that some of it was about him.
 
@@ -1098,7 +1098,7 @@ Nekomata didn't say much in the huddle. He never did. He was old and small, and 
 
 "Mm," said Nekomata, still smiling. "Then let's see it."
 
-Coach Naoi read the lineup. Kenma, Kuroo, Lev, Yamamoto, Fukunaga, Kai, and Yaku in for whichever middle was in the back. Kenma heard his own name and went where he was supposed to stand.
+Coach Naoi read the lineup, with Yaku in for whichever middle was in the back. Kenma heard his own name and went where he was supposed to stand.
 
 Across the net, Karasuno's six were in: the scary setter, Shoyo, the tall blond one with glasses, the captain, the big ace with the bun, the shaved one. Their libero tapped in for the blond one at the back. 13 was on the bench at the end, sitting very straight, with a towel over his knees and a pencil behind his ear.
 
@@ -1144,7 +1144,7 @@ Kenma wished, a little, that it was more fun to watch.
 
 13 came in at 12-8, to serve.
 
-Karasuno had just won a rally, and their rotation had brought the big ace around to the back, and Kenma saw the paddle go up at Karasuno's bench and the ace walk off. 13 walked on. The ace touched his shoulder on the way past, and 13 nodded to him. The pencil was gone from behind his ear.
+Karasuno had just won a rally, and their rotation had brought the big ace around to the back, and Kenma saw the paddle go up at Karasuno's bench and the ace walk off. Kenma had watched the ace serve yesterday. His serves were big, and about half of them went into the net. Karasuno wanted a ball that went in. 13 walked on. The ace touched his shoulder on the way past, and 13 nodded to him. The pencil was gone from behind his ear.
 
 Kenma had decided at 7:40 in the corner how he'd start: with the May trick. Wait at the top for one beat, let 13 look around, put the ball where he'd just looked away from. He didn't really think it would work anymore. He wanted to see it not work with his own eyes.
 
@@ -1180,7 +1180,7 @@ Then he went, before Tora hit it. Two steps back and to the left and down, into 
 
 He was looking at 13, getting up off the floor. 13 blinked twice, hard. He put his thumb in the corner of his right eye, pressed once, and took it away.
 
-There'd been something like that in May too, after the freeze. 13 had sat on the bench with his hands flat on his knees, looking at nothing, and Kenma had decided then that whatever 13 did came with a cost. A skill with a cooldown. You use it, it goes gray, and you're ordinary until it comes back. Every game had skills like that. You learned how long the cooldown was, and then you hit the player inside it.
+There'd been something like that in May too, after 13 froze in the middle of a rally. 13 had sat on the bench with his hands flat on his knees, looking at nothing, and Kenma had decided then that whatever 13 did came with a cost. A skill with a cooldown. You use it, it goes gray, and you're ordinary until it comes back. Every game had skills like that. You learned how long the cooldown was, and then you hit the player inside it.
 
 So when the next ball came to him from Yaku, Kenma set Tora again, and Tora hit it into the middle of the back row, straight at 13, inside his cooldown.
 
@@ -1258,7 +1258,7 @@ Kenma turned back to the net.
 
 It worked again on the next serve. Tora loud, 13 still, and this time the set went back to Kai, a pipe from the back row up the middle, and 13 was two steps the wrong way again, reaching for it with one hand, too late. 17-10.
 
-It worked a third time on the serve after that, and this time Kenma didn't set it at all. He let 13 go still on Tora, and then he jumped and pushed the ball over the net with two fingers into the front of Karasuno's court, the dump, the oldest trick he had. It dropped in front of Kageyama and Shoyo while both of them were turning to block Tora. Yesterday, against Fukurodani, 13 had called the short ones from the back row; Kenma had heard him across the gym. This one he didn't call. He was two steps deep, in Tora's corner, by then.
+It worked a third time on the serve after that, and this time Kenma didn't set it at all. He let 13 go still on Tora, and then he jumped and pushed the ball over the net with two fingers into the front of Karasuno's court, the dump. He'd been doing that one since he was nine. It dropped in front of Kageyama and Shoyo while both of them were turning to block Tora. Yesterday, against Fukurodani, 13 had called the short ones from the back row; Kenma had heard him across the gym. This one he didn't call. He was two steps deep, in Tora's corner, by then.
 
 18-10.
 
@@ -1269,8 +1269,6 @@ On the next rally 13 never stopped moving. He kept his feet going the whole time
 He'd felt it, then, that he was being read through something, and he'd guessed what, or nearly. Kenma was a bit impressed by that.
 
 But you couldn't see what 13 saw and move like a guesser at the same time. When Tora hit a plain cross straight at him, no trick at all, 13 was rocking back on his heels as the ball came, and got to it a beat late, and it went off his arms into the bench. 19-10.
-
-The stillness was what let him move early. He couldn't throw away one without the other.
 
 13 looked down at his own feet.
 
@@ -1306,7 +1304,7 @@ Kenma drank. It took as long as he could make it take.
 
 "When did you see it?" said 13.
 
-His voice was polite and a little amused, the way it had been in May when he'd said *Mostly*. Up close he was tall, nearly as tall as Kuroo, and he stood very easily, the way Nekomata stood.
+His voice was polite and a little amused, the way it had been in May, in the handshake line, when Kenma told him he'd stopped looking and he'd said *Mostly*. Up close he was a lot taller than Kenma, and he stood very easily, the way Nekomata stood.
 
 Kenma straightened up. 13 looked ready to stand there until he got an answer.
 
@@ -1400,7 +1398,7 @@ He pressed the button, and the small man went on into the dark.
 
 - **Kenma POV (surprise POV 1 of Arc 3; close third, past tense).** Kenma's images: the save screen, the guide ("being *in* a guide... meant somebody had solved you"), the cooldown, the small man who stands and breathes when you let go of the controller. Sho is "13" in Kenma's head; Kuroo calls him "notebook"; Kenma calls Kuroo "Kuro", Yamamoto "Tora", Hinata "Shoyo". No eye from inside; from outside: the stillness, 1 impossible-early dig, 1 thumb pressed to the right eye, no cooldown found. What Kenma sees is only Sho's body (feet, knees, hands going still).
 - Sunday, trip 1, day 2 at Fukurodani. Kenma's corner behind court 2; game paused since he sat down. Kenma puzzled all night by #13 laughing in yesterday's penalty ("Penalties were effort you did for nothing"). His memory of the order (captain, "the gray-haired setter, the one who was setting because the real setter was somewhere else failing English", Asahi, Tanaka, the libero, 13) and the laugh "on the third one" match ch 39.
-- **Kuroo** (2 apple juices; finding Kenma's spots since they were 7): Kenma's file: May = head "like a fan", the waiting trick worked "Twice. Three with the freeze"; yesterday = 1 look; "That's a lot to fix in two months." "Akaashi took one rally to find something I didn't see in a whole match in May." "Coach wants us at 8:30." Shoyo didn't come to say hi.
+- **Kuroo** (2 apple juices; finding Kenma's spots since they were 7): Kenma's file: May = head "like a fan", the waiting trick worked "Twice. Three, if you count the time he froze in the middle of a rally" (Dec 11 reader batch 8: the freeze said in full; Kuroo says "Chibi-chan", not "Shoyo"); yesterday = 1 look; "That's a lot to fix in two months." "Akaashi took one rally to find something I didn't see in a whole match in May." "Coach wants us at 8:30." Shoyo didn't come to say hi.
 - **Warm-up:** Hinata and Kageyama avoid each other; Lev: "Are they fighting?" Yaku kicks him. Day 1's last game: Hinata's old eyes-shut quick; day 2 warm-up: eyes open (canon direction). #13 watched Akaashi's hands; looked at Kenma's corner; Kenma looked at the floor.
 - **Nekomata huddle (invented wording):** "Don't help them. Don't hurt them either. Just play." To Lev: "Hands up early... Your arms are longer than you think, too." Lev: "I'm very long! I'm going to block him today!" Coach Naoi read the lineup: Kenma, Kuroo, Lev, Yamamoto, Fukunaga, Kai; Yaku for the back-row middle.
 - **Yachi on Karasuno's bench with a big silver camcorder, "an old-fashioned one" (invented; ch 41's *KARASUNO H.S. AV ROOM* label is the source for whose it is), next to Sho** from the 1st whistle.
