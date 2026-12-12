@@ -1,6 +1,6 @@
 # Unattended editorial run: Arc 1, Arc 2, then a light Arc 3 pass
 
-Written Dec 4, 2026 for the `/goal` and `/loop` prompts in this folder. Ganesh's Dec 4 message extends the editorial pass from ch 1 to 14 to **ch 1 to 36**, then a **light pass on ch 37 to 52**. Where this file and an older file disagree on scope, path limits or approval mode, this file wins for the run. Everything else in `planning/editorial/` still binds.
+FINISHED (Dec 10): this run is over and no longer overrides any file. Kept for reference, with GOAL_PROMPT.md and HOOKS.md. Written Dec 4, 2026 for the `/goal` and `/loop` prompts in this folder. Ganesh's Dec 4 message extends the editorial pass from ch 1 to 14 to **ch 1 to 36**, then a **light pass on ch 37 to 52**. Where this file and an older file disagree on scope, path limits or approval mode, this file wins for the run. Everything else in `planning/editorial/` still binds.
 
 ## Read once per session (not per chapter)
 

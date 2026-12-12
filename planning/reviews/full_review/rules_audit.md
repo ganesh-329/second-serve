@@ -24,7 +24,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Asahi is the ace in Sho's first year, and Tanaka moves up one step at a time. Sho comes in for Asahi or Tanaka, sometimes for Tsukishima or Hinata, never for Daichi or Kageyama, with Ukai's reason on the page. Sho never sets. No near-truths, ever: nobody suspects the other life, and the truth stays with Sho until he dies.
   ```
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 - R002 | Stale decision | Medium
   File: CLAUDE.md, ## Editorial pass on chapters 1 to 14 (user, Nov 23)
   Conflicts with: handofff.md, Status: "Next (editorial pass): **done.**"
@@ -32,7 +32,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: handofff.md. The section still describes a gate ("Phase 2 starts only on the user's own message approving the map") and a running loop with per-chapter approval, and says ch 15 "(the Suga POV) was on hold".
   Old: ## Editorial pass on chapters 1 to 14 (user, Nov 23)
   New: ## Editorial pass on chapters 1 to 52 (user, Nov 23 to Dec 10; finished, kept for reference if Ganesh starts another pass. Ch 15 stayed in Sho's POV.)
-  Status: open
+  Status: applied (Dec 12)
 
 ## NEW_CHAT_PROMPT.md
 
@@ -57,7 +57,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
 
   The editorial pass is done: ch 1 to 36 full, ch 37 to 52 light, then a medium pass on ch 37 to 51 (Dec 10). Ch 15 stays in Sho's POV (Ganesh, Dec 4). The user's editorial prompt stays saved verbatim at `planning/editorial/EDITORIAL_REVISION_PROMPT.md`; read it in full if Ganesh starts another pass. `handofff.md` says what is next.
   ```
-  Status: open
+  Status: applied (Dec 12)
 - R004 | Stale decision | High
   File: NEW_CHAT_PROMPT.md, ## Story rules, - Sho is an ACE (outside hitter) being built.
   Conflicts with: NEW_CHAT_PROMPT.md, Rule changes (Ganesh, Dec 4): "Every new or changed rule goes into all the rule, planning and skill files in the same commit"; design.md (Dec 12): "**He never sets.**"; "**Near-truths (decided, Question 12):** none, ever."; bible hard rule 4: "never Daichi or Kageyama; Dec 12"; bible, The eye: how it grows: "When he asks for it, it comes, and it always depends on his stamina."
@@ -73,7 +73,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   - The eye is a partial awakening that gives him an edge, never a superpower (Ganesh, Dec 12). When he asks for it, it comes, and every ask draws on his stamina; the cost lessens through Arc 3.
   ```
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 - R005 | Stale decision | Medium
   File: NEW_CHAT_PROMPT.md, ## What a revision may and may not change, "Observation Haki" is a thought only for Sho
   Conflicts with: design.md, Question 3: "**Answered Dec 12: the name is a reference only (One Piece exists in their world; the characters say it isn't really that; Sho goes along because he can't tell the truth). Ch 5 and ch 52 only; ch 19, 24 and 35 change. See E6.**"; bible hard rule 3: "He has no name for it. "Observation Haki" is only a kid's One Piece joke (ch 5, ch 52), and it isn't really that (Dec 12)."
@@ -81,7 +81,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12. "A thought only for Sho" licenses the name in his head anywhere; Dec 12 limits it to ch 5 and ch 52.
   Old: "Observation Haki" is a thought only for Sho, never said aloud by him (Dec 10: Mio says it once in ch 52, her own comparison "From One Piece", and it becomes her notebook name for the eye; it replaced "fast-forward").
   New: "Observation Haki" is only a One Piece joke and the eye isn't really that (Dec 12): it comes up in ch 5 and ch 52 (Mio: "From One Piece") and nowhere else. Everywhere else it is "the eye" or "it".
-  Status: open
+  Status: applied (Dec 12)
 - R006 | Stale decision | Low
   File: NEW_CHAT_PROMPT.md, ## The heart of it (my words), (the 1st is ch 15, Suga)
   Conflicts with: as in R035 (ch 15 stays Sho's, Dec 4; first POV is ch 7, Ennoshita, Dec 11).
@@ -89,7 +89,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 4 and Dec 11. The section is headed "my words", so this changes only the bracketed pointer, which reads as an editor's note; check with Ganesh if he wrote it himself.
   Old: (the 1st is ch 15, Suga)
   New: (the 1st is ch 7, Ennoshita)
-  Status: open
+  Status: applied (Dec 12)
 - R007 | Stale decision | Low
   File: NEW_CHAT_PROMPT.md, ## Read before you touch anything, "Revision of ch 1 to 34" (my decisions)
   Conflicts with: story bible.md heading "## Revision of ch 1 to 36 (old 1 to 29) (user decisions, Nov 13)".
@@ -97,7 +97,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the bible heading. A search for the quoted name finds nothing.
   Old: "Revision of ch 1 to 34" (my decisions)
   New: "Revision of ch 1 to 36 (old 1 to 29)" (my decisions)
-  Status: open
+  Status: applied (Dec 12)
 
 ## handofff.md
 
@@ -108,7 +108,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Decision review. The exception was a scheduling note from before the editorial pass, and the pass is over; what it protects now is the very gag rule 6 names, four times in ch 23. Verdict: drop the exception.
   Old: Ch 20, 22 and 23 stay as they are; the fix applies from ch 24 on.
   New: The fix applies to every chapter, ch 20, 22 and 23 included.
-  Status: open
+  Status: applied (Dec 12)
 - R009 | Stale decision | Medium
   File: handofff.md, Open threads to carry forward, "MY SPOT. Retroactively."
   Conflicts with: story bible.md, How these people talk, rule 6 (as above). The open-threads list tells the next writer to carry the gag forward.
@@ -117,7 +117,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: On the ch 23 pinch serve: "If you miss, you owe me the serve. Retroactive." "MY SPOT. Retroactively."
   New: On the ch 23 pinch serve Tanaka claimed the serve as his; that joke is spent and doesn't come back.
   Pattern: P20
-  Status: open
+  Status: applied (Dec 12)
 - R010 | Stale decision | Medium
   File: handofff.md, Open threads to carry forward, Toss height stolen from Yamaguchi. Serve still D.
   Conflicts with: story bible.md, Status cards (RETIRED Nov 22); NEW_CHAT_PROMPT.md: "no status cards, letter grades or named power stages anywhere in or after chapters".
@@ -125,7 +125,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Nov 22.
   Old: Toss height stolen from Yamaguchi. Serve still D.
   New: Toss height stolen from Yamaguchi. His serve still needs work.
-  Status: open
+  Status: applied (Dec 12)
 - R011 | Stale decision | Medium
   File: handofff.md, Open threads to carry forward, He calls it Observation Haki.
   Conflicts with: story bible.md, hard rule 3: "He has no name for it. "Observation Haki" is only a kid's One Piece joke (ch 5, ch 52), and it isn't really that (Dec 12)."
@@ -133,7 +133,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12.
   Old: It did not fire in ch 23. He calls it Observation Haki.
   New: It did not fire in ch 23. He has no name for it ("Observation Haki" is only the ch 5 joke and Mio's word in ch 52).
-  Status: open
+  Status: applied (Dec 12)
 - R012 | Plan vs chapters | Medium
   File: handofff.md, Status, Ch 45 "Hand up", "MINE!" set to Asahi;
   Conflicts with: design.md, "**He never sets.**"; ch 45:146 "He took the ball at the antenna, a bad ball, too tight to the net and drifting, with three Ubugawa blockers lining up in front of him." ch 45:148 "He took a full swing at it, the whole bow, into the middle of the triple block."
@@ -141,7 +141,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter.
   Old: "MINE!" set to Asahi;
   New: takes a bad second ball at the antenna and swings at it himself (he never sets, Dec 12);
-  Status: open
+  Status: applied (Dec 12)
 - R013 | Plan vs chapters | Medium
   File: handofff.md, Status, Ch 51 "Last ball", **last ball: Sho's back-row hit dug by Konoha
   Conflicts with: story bible.md, Arc 3 outline, ch 51 row: "At match point Sho is the decoy and Kageyama sets Tanaka (Dec 12)."; ch 51:190 "Tanaka hit it cross with everything he had, past the blocker's fingers, deep." ch 51:192 "Konoha was there."
@@ -149,7 +149,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapter and the bible.
   Old: **last ball: Sho's back-row hit dug by Konoha, the map (no eye) puts Sho in Bokuto's line, the ball beats his platform into the bench**
   New: **last ball: Sho is the decoy, Kageyama sets Tanaka, Konoha digs Tanaka's cross, the map (no eye) puts Sho in Bokuto's line, the ball beats his platform into the bench** (Dec 12)
-  Status: open
+  Status: applied (Dec 12)
 - R014 | Stale decision | Medium
   File: handofff.md, Status, - On hold until the user decides whether the editorial rules apply to it: new ch 15 "Call for the ball" as a **Suga POV**
   Conflicts with: handofff.md, Status: "ch 15 revised (light, -5.8%; stays in Sho's POV, Ganesh took the recommended option" (Dec 4); and two lines up: "Next (editorial pass): **done.**" The line before this one also says "Phase 1 (assessment and proposed chapter map, report-only) has NOT started".
@@ -157,7 +157,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 4 and Dec 10. Two lines of the same Status list contradict each other.
   Old: - On hold until the user decides whether the editorial rules apply to it: new ch 15 "Call for the ball" as a **Suga POV**
   New: - History (settled Dec 4: ch 15 stays in Sho's POV; the note below is the old Suga POV plan): new ch 15 "Call for the ball" as a **Suga POV**
-  Status: open
+  Status: applied (Dec 12)
 - R015 | Stale decision | Low
   File: handofff.md, Status, Phase 1 (assessment and proposed chapter map, report-only) has NOT started;
   Conflicts with: handofff.md, Status: "Next (editorial pass): **done.**"
@@ -165,7 +165,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 10.
   Old: Phase 1 (assessment and proposed chapter map, report-only) has NOT started; Phase 2 starts only after the user's own message approves the map.
   New: Phase 1 and Phase 2 are finished (the whole pass is done, Dec 10).
-  Status: open
+  Status: applied (Dec 12)
 - R016 | Stale decision | Low
   File: handofff.md, User's rules (hard), - **POV chapters (Oct 30).** From ch 30
   Conflicts with: story bible.md, POV chapters: ch 7 "The sixth spot" (Ennoshita) and ch 21 "Don't wave goodbye" (Yamaguchi) (Dec 11).
@@ -173,7 +173,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 11.
   Old: From ch 30, chapters told by other characters are sprinkled between Sho's
   New: Chapters told by other characters (the first is ch 7, Ennoshita) are sprinkled between Sho's
-  Status: open
+  Status: applied (Dec 12)
 - R017 | Dead weight | Medium
   File: handofff.md, Where things live, - Story bible (live doc): https://claude.ai/artifact/
   Conflicts with: handofff.md line 3 and this section name arc-1-chapters.md and arc-2-chapters.md; the book is arc1.md, arc2.md, arc3.md in the repo (CLAUDE.md, Book and Webnovel stay in step: "The book (arc1.md, arc2.md, arc3.md here) is edited first"). Per-chapter workflow, step 6: "insert into the Arc 2 doc, export, save to the project"; step 2a sends the canon agent to fetch fandom pages, while Status says "in Claude Code cloud sessions the fandom wiki is blocked ... use the largest revision of each page" (Dec 10).
@@ -190,7 +190,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   - The book lives in the repo: `story bible.md`, `arc1.md` (ch 1 to 19), `arc2.md` (ch 20 to 36), `arc3.md` (ch 37 to 52). The old Claude Docs live docs and the ids below are history (Oct to Nov); never write chapters into them.
   ```
   Note: step 6 of the Per-chapter workflow ("insert into the Arc 2 doc, export") and step 2a's fandom fetches need the same update (edit the arc file in place; use the wiki dump).
-  Status: open
+  Status: applied (Dec 12)
 - R018 | Stale decision | Low
   File: handofff.md, Status, Read the bible's "Revision of ch 1 to 34 (old 1 to 29)" section
   Conflicts with: story bible.md heading "## Revision of ch 1 to 36 (old 1 to 29) (user decisions, Nov 13)".
@@ -198,7 +198,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the bible heading.
   Old: Read the bible's "Revision of ch 1 to 34 (old 1 to 29)" section
   New: Read the bible's "Revision of ch 1 to 36 (old 1 to 29)" section
-  Status: open
+  Status: applied (Dec 12)
 
 ## story bible.md
 
@@ -210,7 +210,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: | Tanaka | Daichi-san, Suga-san, surnames loudly | Shouting, faces, over-celebrates | Shows nearly everything, protective of juniors | Melts at "senpai", adopts him on the spot |
   New: | Tanaka | Daichi-san, Suga-san, surnames loudly | Rough and short. Loud when he's excited or defending a junior; steady when the team is cornered, because a bad stretch doesn't shake him. Better game sense than he shows. Gives juniors plain advice and means it ("I'll have all of my regrets after the match!") | Shows his joy, his anger and his tears; hides the fear that he's ordinary, and talks himself out of it | Melts at "senpai", adopts him on the spot |
   Pattern: P01
-  Status: open
+  Status: applied (Dec 12)
 - R020 | Bible vs wiki | High
   File: story bible.md, Canon voices (short notes), - **Tanaka:** yells, "Ha?!", intimidation faces
   Conflicts with: wiki Ry_nosuke_Tanaka (as in R019): "his ability to perform when he's cornered doesn't deteriorate. He shows incredible mental fortitude during games".
@@ -219,7 +219,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: - **Tanaka:** yells, "Ha?!", intimidation faces, protective of juniors, cries easily, worships Kiyoko. Rough speech, big feelings said out loud.
   New: - **Tanaka:** rough speech, "Ha?!", intimidation faces, cries easily, worships Kiyoko. Loud when he celebrates or stands up for a junior, and level when the team is losing: a bad stretch doesn't shake him (canon: "I'll have all of my regrets after the match!"). A senpai who gives plain advice in his own words. One real shout in a scene is plenty; his other notes are his nerve, his kindness and his game sense.
   Pattern: P01
-  Status: open
+  Status: applied (Dec 12)
 - R021 | Bible vs wiki | Medium
   File: story bible.md, Canon voices (short notes), - **Nishinoya:** declarations.
   Conflicts with: wiki Y_Nishinoya: "In-game, however, his attitude changes drastically as he becomes incredibly focused and serious, remaining calm and doing everything in his power to provide the support his team needs until the very end." Also "surprisingly considerate of his friends' feelings and insecurities".
@@ -227,7 +227,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki. "Simple, loud, absolute" covers Noya off the court only; ch 38:54 has Sho say "Noya-senpai is short and shouts louder than Hinata." The calm libero in a rally and the friend who notices fear are missing.
   Old: - **Nishinoya:** declarations. "Leave it to me!" "I've got your back!" Simple, loud, absolute.
   New: - **Nishinoya:** declarations off the court ("Leave it to me!" "I've got your back!"), simple and absolute. In a rally he goes calm and focused, and his calls are short and clear. Kinder than he looks: he notices when a teammate is scared and says the thing that steadies him.
-  Status: open
+  Status: applied (Dec 12)
 - R022 | Bible vs wiki | Medium
   File: story bible.md, Canon voices (short notes), - **Ennoshita:** calm, reasonable, mature
   Conflicts with: wiki Chikara_Ennoshita: 'He is considered the "Don of the Second Years" for his ability to rein in Tanaka and Nishinoya.' Also "lacks confidence in himself".
@@ -235,7 +235,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki. "Few words" makes him a quiet face on the bench; canon gives him a job in the group (the one who reins in Tanaka and Noya) and a doubt of his own.
   Old: - **Ennoshita:** calm, reasonable, mature, the sensible second year. Few words, no counting gags.
   New: - **Ennoshita:** calm, reasonable, mature, the sensible second year, and the one who can rein in Tanaka and Noya. Quiet with the third years, blunt with his own year. Doubts himself as a player. No counting gags.
-  Status: open
+  Status: applied (Dec 12)
 - R023 | Bible vs wiki | Medium
   File: story bible.md, Canon voices (short notes), - **Asahi:** hesitant, "um", apologizes
   Conflicts with: wiki Asahi_Azumane: "Glass Heart"; "he clearly states that he has no intention of letting anyone take his ace position away from him".
@@ -243,7 +243,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki. The note gives only the timid half. The half that wants the ball is what makes "Asahi stays the ace" believable next to a sub ace, and the bible's ace path needs it on the page.
   Old: - **Asahi:** hesitant, "um", apologizes, self-deprecating, big and gentle.
   New: - **Asahi:** hesitant, "um", apologizes, self-deprecating, big and gentle (canon calls it a glass heart). Under that, he wants the ball: once he's back, he says plainly that nobody takes the ace spot from him, and he means it.
-  Status: open
+  Status: applied (Dec 12)
 - R024 | Bible vs wiki | Low
   File: story bible.md, Noun KB: characters, Karasuno players, | 3 | Azumane Asahi |
   Conflicts with: wiki Asahi_Azumane (as in R023).
@@ -251,7 +251,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki.
   Old: | 3 | Azumane Asahi | 3 | Wing spiker, ace | 184.7\* | Biggest power, timid personality |
   New: | 3 | Azumane Asahi | 3 | Wing spiker, ace | 184.7\* | Biggest power; gentle and nervous, but won't give up the ace spot |
-  Status: open
+  Status: applied (Dec 12)
 - R025 | Bible vs wiki | Medium
   File: story bible.md, Canon voices (short notes), - **Kiyoko:** very few words.
   Conflicts with: wiki Kiyoko_Shimizu: "After Yachi joins the team, Kiyoko opens up a lot more and she is seen smiling more often, even cracking jokes". Also "serious and passionate" about the manager's job.
@@ -259,7 +259,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki. Yachi joins in ch 38, so from Arc 3 on the note is out of date.
   Old: - **Kiyoko:** very few words.
   New: - **Kiyoko:** few words, serious about the manager's job, and people stop when she speaks. After Yachi joins (ch 38) she opens up: she smiles more and now and then makes a small joke.
-  Status: open
+  Status: applied (Dec 12)
 - R026 | Bible vs wiki | Medium
   File: story bible.md, Soul sheet, Nishinoya Yu, Tsukishima Kei, Yamaguchi Tadashi, Ennoshita Chikara (canon, short), - **Tsukishima:** won't care too much
   Conflicts with: wiki Kei_Tsukishima: he became "Karasuno's blocking playmaker, thanks to encouragement he received from various people at the Tokyo training camp,particularly [[Tadashi Yamaguchi|Yamaguchi]] and [[Kōtarō Bokuto|Bokuto]]." Bible, Arc 3 outline, ch 44 row: "The moonrise night itself is Tsukishima and Yamaguchi's".
@@ -267,7 +267,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki. The soul entry is frozen at his Arc 1 self, and its only Sho line is "Notices Sho noticing." In Arc 3 his change belongs to Yamaguchi, Bokuto and Kuroo; the entry should say so, so nobody hands it to Sho.
   Old: - **Tsukishima:** won't care too much because his brother cared and got hurt. Plays smart, gives the minimum on purpose. Notices Sho noticing.
   New: - **Tsukishima:** won't care too much because his brother cared and got hurt. Plays smart, gives the minimum on purpose, and finds open effort annoying. Notices Sho noticing. At the Tokyo camp he starts to care, through Yamaguchi, Bokuto and Kuroo (the moonrise night, ch 44, is his); Sho is never the reason.
-  Status: open
+  Status: applied (Dec 12)
 - R027 | Bible vs wiki | Low
   File: story bible.md, Soul sheet, Nishinoya Yu, Tsukishima Kei, Yamaguchi Tadashi, Ennoshita Chikara (canon, short), - **Ennoshita:** ran from practice once
   Conflicts with: wiki Chikara_Ennoshita (as in R022).
@@ -275,7 +275,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki.
   Old: - **Ennoshita:** ran from practice once and came back. Watches everything; says little.
   New: - **Ennoshita:** ran from practice once and came back, and still feels it. Watches everything. Says little to the third years, and he's the one who makes Tanaka and Noya settle down.
-  Status: open
+  Status: applied (Dec 12)
 - R028 | Bible vs wiki | Low
   File: story bible.md, Canon voices (short notes), - **Hinata:** loud, short bursts
   Conflicts with: wiki Sh_y_Hinata: "he is also shown to be quite observant. He is capable of reading social cues and be incredibly empathetic toward others' struggles. As such, he often says just what others need to hear".
@@ -283,7 +283,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki. The note makes him noise only; the side of him that reads people is the one that meets Sho.
   Old: - **Hinata:** loud, short bursts, sound words ("the ball went whoosh"), lots of questions and "amazing!", honest, scared then fired up. Polite to seniors.
   New: - **Hinata:** loud, short bursts, sound words ("the ball went whoosh"), lots of questions and "amazing!", honest, scared then fired up. Polite to seniors. He reads people better than he seems to, and now and then says exactly what someone needs to hear.
-  Status: open
+  Status: applied (Dec 12)
 - R029 | Bible vs wiki | Low
   File: story bible.md, Voice sheet (early series), | Hinata | Kageyama (or "stupid King" when mad)
   Conflicts with: wiki Tobio_Kageyama, nicknames: "Bakageyama ... (by Shōyō Hinata". Chapters: ch 22:32 "I can't SET MYSELF, BAKAGEYAMA!"; "stupid King" appears in no chapter.
@@ -291,7 +291,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the wiki and the chapters.
   Old: | Hinata | Kageyama (or "stupid King" when mad), Tanaka-senpai, Sugawara-san, Daichi-san |
   New: | Hinata | Kageyama (or "Bakageyama" when mad), Tanaka-senpai, Sugawara-san, Daichi-san |
-  Status: open
+  Status: applied (Dec 12)
 - R030 | Bible vs wiki | Medium
   File: story bible.md, Canon voices (short notes), - **Takeda:** polite, earnest
   Conflicts with: no note exists for Yachi (9 chapters), Kinoshita (8) or Narita (15). Wiki Hitoka_Yachi: "paranoid with an overactive imagination"; Hisashi_Kinoshita: "very anxious when it comes to his own abilities"; Kazuhito_Narita: a "calm, friendly person who doesn't get riled up too easily".
@@ -305,7 +305,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   - **Kinoshita:** worried about his own play, warm to the team, quick to tease Tanaka from the bench.
   - **Narita:** calm and friendly, hard to rile.
   ```
-  Status: open
+  Status: applied (Dec 12)
 - R031 | Bible vs chapters | Low
   File: story bible.md, Original nouns: Sho and his eyes, Kiyose Sho, | Age / school | 15, Karasuno 1st year (class open) |
   Conflicts with: ch 2:18 "Kiyose Sho. 1-5."; ch 2:94 "the same third-floor classroom, 1-5"; handofff.md, Open threads: "Sho is in class 1-5 (Yachi's canon class)."
@@ -313,7 +313,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapters.
   Old: | Age / school | 15, Karasuno 1st year (class open) |
   New: | Age / school | 15, Karasuno 1st year, class 1-5 (Yachi's class) |
-  Status: open
+  Status: applied (Dec 12)
 - R032 | Stale decision | High
   File: story bible.md, Master prompt, HARD RULES, rule 11 "The heart of the story comes first"
   Conflicts with: planning/reviews/eye_and_sho/design.md, Sho's player identity: "**He never sets.**"; design.md, D11: "**Near-truths (decided, Question 12):** none, ever. Nobody suspects the other life, and the truth stays with Sho until he dies."
@@ -333,7 +333,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
      joke or otherwise.
   ```
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 - R033 | Stale decision | High
   File: story bible.md, The all-rounder (how his play changes, skill by skill), | Set | Only by accident |
   Conflicts with: design.md, Sho's player identity: "**He never sets.**"; bible, Who reads Sho: "sets for Sho and teaches him to decide late (ch 46; Sho never sets, Ganesh Dec 12)".
@@ -343,7 +343,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   New: | Set | Never (Ganesh, Dec 12) | When the 2nd ball breaks down he calls who takes it (ch 48) and hits or covers; Akaashi sets for him and teaches him to decide late (ch 46) | Calls the broken 2nd ball; never sets it |
   Pattern: P19
   Note (merge): Combined with reader 7b's finding on the same text; one fix covers both.
-  Status: open
+  Status: applied (Dec 12)
 - R034 | Stale decision | Medium
   File: story bible.md, Soul spine, the eye stops costing anything, the burning gone by the Saitama week
   Conflicts with: story bible.md, The eye: how it grows: "**Ganesh, Dec 12:** ... When he asks for it, it comes, and it always depends on his stamina. The cost lessens through Arc 3."
@@ -351,7 +351,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12. "Stops costing anything" tells a writer the eye is free from mid-Arc 3; Dec 12 says it always draws on his stamina (design.md says ch 49 shows the limit).
   Old: the eye stops costing anything, the burning gone by the Saitama week
   New: the eye costs less each day and the burning is gone by the Saitama week, though every ask still draws on his stamina and a long day slows it
-  Status: open
+  Status: applied (Dec 12)
 - R035 | Stale decision | Medium
   File: story bible.md, Master prompt, HARD RULES, rule 10, (see "POV chapters"; the 1st is ch 15, Suga)
   Conflicts with: handofff.md, Status: "ch 15 revised (light, -5.8%; stays in Sho's POV, Ganesh took the recommended option"; bible, POV chapters: "ch 7 "The sixth spot" (Ennoshita) and ch 21 "Don't wave goodbye" (Yamaguchi)"; ch 7 is titled "Chapter 7: The sixth spot (Ennoshita)", ch 15 "Chapter 15: Call for the ball" in Sho's POV.
@@ -365,7 +365,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   ```
      "POV chapters"; the 1st is ch 7, Ennoshita).
   ```
-  Status: open
+  Status: applied (Dec 12)
 - R036 | Stale decision | Low
   File: story bible.md, Revision of ch 1 to 36 (old 1 to 29), Decided (user, Nov 13), - **POVs before ch 30 are allowed.**
   Conflicts with: handofff.md, Status: ch 15 "stays in Sho's POV, Ganesh took the recommended option" (Dec 4).
@@ -373,7 +373,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 4. The line still reads as a live decision. The POV section's "**User, Nov 13:** ... (old ch 12, now ch 15, becomes a Suga POV)" is a dated quote and can stay as history once this line records the reversal.
   Old: - **POVs before ch 30 are allowed.** Old ch 12 "Call for the ball" (new ch 15) becomes a **Suga POV**. A Daichi POV during Golden Week stays optional.
   New: - **POVs before ch 30 are allowed.** Old ch 12 "Call for the ball" (new ch 15) was to become a **Suga POV**; on Dec 4 Ganesh kept it in Sho's POV. The first POV chapter is ch 7 "The sixth spot" (Ennoshita). A Daichi POV during Golden Week stays optional.
-  Status: open
+  Status: applied (Dec 12)
 - R037 | Decision review | High
   File: story bible.md, Arc 3 outline, ch 49 row, Tanaka: "FACE LIES!" Nekomata calls a timeout for #13.
   Conflicts with: ch 49:98 "THAT WAS A LIE!" Tanaka roared, across the whole court. "YOUR FACE LIED! FACE LIES!"; ch 49:102 "FEET, FACE, SAME THING!" Tanaka was beaming. "FACE LIES! I KNEW YOU HAD IT IN YOU!"; ch 49:134 "FACE LIES!" bellowed Tanaka, from the other end of the court, at nobody in particular, with his fists in the air.; ch 49:284 "with Tanaka on one side yelling "FACE LIES!" every ten meters for no reason at all".
@@ -383,7 +383,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   New: Tanaka sees the lie work and claims it once, in his own words. Nekomata calls a timeout for #13.
   Pattern: P20
   Note (merge): Combined with reader 7b's finding on the same text; one fix covers both.
-  Status: open
+  Status: applied (Dec 12)
 - R038 | Decision review | Low
   File: story bible.md, Eyes as a weapon, ### Weapons (private names, each used at most once in prose)
   Conflicts with: design.md, Part 3, item 7 (recommendation, not yet decided): drop "each used once in prose" and keep the names as planning labels only. Chapters: none of the ten Arc 3 names (Suzumushi, Byakugan, Kagemane, Hawk-Eye, Kawarimi, Blind Spot, Sogeking, Den Den Mushi, Kai as a weapon) appears in any chapter, which matches design E6 (the eye has no name in his head).
@@ -392,7 +392,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: ### Weapons (private names, each used at most once in prose)
   New: Question for Ganesh. Option A (design item 7): "### Weapons (planning labels only, never in prose)". Option B: keep as is.
   Note (merge): Combined with reader 7b's finding on the same text; one fix covers both.
-  Status: open
+  Status: applied (Dec 12)
 - R039 | Contradiction | High
   File: `story bible.md`, "Eyes as a weapon" > "The doctrine", point 4: "who sets the 2nd ball when he has to"
   Conflicts with: `planning/reviews/eye_and_sho/design.md`, "Sho's player identity": "**He never sets.**"; `planning/arc4/BRIEF.md`, hard rules: "Sho never sets, in any game (Ganesh, Dec 12)". Ch 48 now has Sho call the broken second ball for Daichi to set: "DAICHI-SAN! HIGH! LEFT!"
@@ -402,7 +402,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   New: 4. **It shows on the court, never in speeches.** The reader sees the eye in Sho's head; everyone else sees a 1st year who is always where the ball goes, whose passes get cleaner, whose blocks start landing, who calls the broken 2nd ball for the right man to take, who serves at the right person.
   Pattern: P19
   Note (merge): Combined with reader 7a's finding on the same text; one fix covers both.
-  Status: open
+  Status: applied (Dec 12)
 - R040 | Stale decision | Medium
   File: `story bible.md`, "Eyes as a weapon" > "The all-rounder", line under the table: "Ukai has a 1st year he can put in for anyone in the back row or on the wing."
   Conflicts with: design.md, Question 21 answer: Sho comes on "in Asahi's or Tanaka's place... Sometimes Tsukishima or Hinata come off for him to rest. Daichi never comes off (the captain), and Kageyama never does (the setter)." Bible "Sho's place on the team" already says the same.
@@ -411,7 +411,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: By Spring High prelims, Ukai has a 1st year he can put in for anyone in the back row or on the wing.
   New: By Spring High prelims, Ukai has a 1st year he can put in for Asahi or Tanaka, or to rest Tsukishima or Hinata, and never for Daichi or Kageyama (Ganesh, Dec 12).
   Note (merge): Combined with reader 7a's finding on the same text; one fix covers both.
-  Status: open
+  Status: applied (Dec 12)
 - R041 | Bible vs chapters | Medium
   File: `story bible.md`, "Arc 3 outline", row 46: "Akaashi teaches him hands."
   Conflicts with: ch 46: "So I'll set you, and when you're at the top I'll say one word, *line* or *cross*. Hit where I say." The bible's own "Who reads Sho" row was corrected Dec 12: "sets for Sho and teaches him to decide late (ch 46; Sho never sets, Ganesh Dec 12)".
@@ -421,7 +421,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   New: Phone call: tells Mio all of it. Akaashi sets for him and calls line or cross at the top, so he learns to decide late. Nekomata's tape
   Pattern: P19
   Note (merge): Combined with reader 7a's finding on the same text; one fix covers both.
-  Status: open
+  Status: applied (Dec 12)
 - R042 | Bible vs chapters | Low
   File: `story bible.md`, "Eyes as a weapon" > "Training (June to August)", progress markers: "Akaashi's sets read (6/20, then 13/20 once he reads the hitters instead)"
   Conflicts with: ch 46: "On the first twenty, six went where Akaashi said. On the second twenty, eleven. On the third... it was fourteen." `planning/arc4/08_continuity.md` already records "6/20, 11/20, 14/20" as the hitting lesson (Dec 12).
@@ -429,7 +429,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: ch 46. The marker describes a set-reading drill the book never wrote.
   Old: Akaashi's sets read (6/20, then 13/20 once he reads the hitters instead)
   New: Akaashi's line-or-cross calls hit (6/20, 11/20, 14/20, ch 46)
-  Status: open
+  Status: applied (Dec 12)
 - R043 | Decision review | Medium
   File: `story bible.md`, "Arc 4 outline" > "Power rules for Arc 4 (from 05)": "Weapons (private names, each used once in prose): Kagura Shingan (Field map, ch 55), Shunpo..., Mirage Tempo..., Getsuga..., Kage Bunshin..., Tekkai..."
   Conflicts with: design.md E6 and Part 3 item 7 (as R006). `planning/arc4/10_structure.md` writes each one into a chapter as "(once, as a thought)" (ch 55, 56, 65, 66, 71, 73), and the bible spine bolds "**Field map forms (Kagura Shingan)**".
@@ -438,7 +438,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: Weapons (private names, each used once in prose)
   New: Weapons (planning labels only; never in prose or in Sho's head)
   Note: FUTURE rule wording, not plot. The six "(once, as a thought)" notes in 10_structure follow when the Arc 4 work starts.
-  Status: open
+  Status: applied (Dec 12)
 - R044 | Stale decision | Medium
   File: `story bible.md`, "Arc 4 outline" > "Power rules for Arc 4 (from 05)": "The eye loses on the page in every match after Ougiminami."
   Conflicts with: design.md, Question 1 (answered Dec 12): "The eye comes in most matches and wins small things. The five-set final keeps the stamina fade." Its bible line (B22) was taken out of the apply and parked in "Future (after Arc 3)".
@@ -446,7 +446,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12, but Ganesh parked it on purpose. The bible section says "Where a report disagrees with this section, this section wins", so a writer starting Arc 4 from the bible gets the old rule as the authority.
   Old: - The eye loses on the page in every match after Ougiminami. If a draft has the eye winning a big point, rewrite it so the arms win.
   New: Question for Ganesh. (a) Recommended: keep the line and add after it: "(Superseded Dec 12, Question 1: the eye comes in most matches and wins small things; see `planning/reviews/eye_and_sho/design.md`, "Future (after Arc 3)", B22. Applied when the Arc 4 work starts.)" (b) Leave it until the future pass, as decided at 09:43.
-  Status: open
+  Status: applied (Dec 12)
 - R045 | Stale decision | Medium
   File: `story bible.md`, "Arc 4 outline" > "Sho's minutes": "Tanaka starts every match. Sho starts only 2 sets..."
   Conflicts with: design.md, "Sho's substitutions" (guidance Ganesh approved Dec 12): "Some matches pass with no Sho substitution at all, so he never pushes the canon players off the court." The minutes table puts Sho on court in all six prelim matches (Ougiminami set 2, Kakugawa set 1, Johzenji set 1, Wakutani set 3, every Seijoh set, sets 3 to 5 of the final).
@@ -454,7 +454,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12. Not tagged FUTURE in design.md, so it applies now.
   Old: Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader can repeat. Every canon ending has him off court or in the back row with nothing to do.
   New: Question for Ganesh. Which match passes with no Sho at all? Options: (a) Kakugawa, recommended: a short match where Daichi's soft-block call and Tsukishima's stuff are the story, and Sho's beat there can move to another match; (b) Johzenji, which loses the jump-float debut (it would then debut at Wakutani South); (c) keep all six and record that the guidance is met across the whole tournament.
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/PROJECT_INSTRUCTIONS.md
 
@@ -472,7 +472,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   - The eye is a partial awakening, an edge and never a superpower. When he asks for it, it comes, and every ask draws on his stamina; the cost lessens through Arc 3 (Dec 12).
   ```
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/arc3/07_soul.md
 
@@ -483,7 +483,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: ch 50 is the source of truth.
   New: ch 52 (today's numbering) is the source of truth.
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/arc3/BRIEF.md
 
@@ -500,7 +500,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   ```
   Note: the same banner, under each title, for `01_science.md` to `10_structure.md`.
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/arc4/01_canon.md
 
@@ -517,7 +517,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   ```
   Note: the same banner, under each file's own title, for `02_ace_science.md` to `09_divergence.md`.
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/arc4/06_soul.md
 
@@ -528,7 +528,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: > "The 1 from the back. At Fukurodani. At match point."
   New: Question for Ganesh (same options as R012). Option (a) here: > "The run from the back. At Fukurodani. At match point." / > "They believed it." / > "Next time I'm setting it."
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/arc4/10_structure.md
 
@@ -540,7 +540,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: written by the man who watched V.League strength coaches for 9 years.
   New: written by the man who watched V.League strength coaches for 8 years.
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 - R052 | Plan vs chapters | High
   File: planning/arc4/10_structure.md, "Ch 58: Land it (Sho)", conversation 2: "The 1 from the back. At Fukurodani." "Konoha dug it."
   Conflicts with: ch 51 after D051-03 (Dec 12): Sho's back-row run at 23-24 is a decoy ("It was the ball they'd run in practice and kept for a match, and Fukurodani had to believe it was coming"), Kageyama sets Tanaka, and "Konoha dug Tanaka". Sho hits no back-row ball at Fukurodani in ch 50 or 51.
@@ -550,7 +550,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   New: Question for Ganesh. (a) Recommended, rebased on ch 51's decoy: "The run from the back. At Fukurodani. At match point." "They believed it." "Next time I'm setting it. What do you want from it." (the plan's next line, "What do you want from it.", then drops); (b) rebase on ch 50's out-of-system kill at the net and drop "from the back"; (c) keep the beat and add a back-row swing to an earlier camp game in Arc 3 (a new chapter fact, so Ganesh's call).
   Note: the same exchange is in `planning/arc4/06_soul.md` (R022), and `08_continuity.md` item 25 still reads "Partly paid (back-row set at match point, ch 44...)".
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 - R053 | Plan vs chapters | Low
   File: planning/arc4/10_structure.md, "Ch 62: Ikkei (Sho)", "Canon anchor": "I want to see if he's done it."
   Conflicts with: ch 42 after D042-04: "Bring him back after the camp. I want to see which half he's in."
@@ -559,14 +559,14 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: "Bring him back after the camp. I want to see if he's done it." (08 item 13.)
   New: "Bring him back after the camp. I want to see which half he's in." (08 item 13; line as changed Dec 12, D042-04.)
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 - R054 | Plan vs chapters | Medium
   File: planning/arc4/10_structure.md, "Ch 62: Ikkei (Sho)", conversation 1: "(His old teammate on a broken ankle is on the page from Arc 3; never named here.)"
   Conflicts with: ch 42, Ikkei's only chapter: no teammate, ankle or injury story (grep "ankle", "broke", "teammate" across ch 37 to 52 finds nothing about Ikkei). The only near thing is "the man in the old team photo in Karasuno's club room, the one everybody looked at and nobody talked about".
   Current: ch 42. The plan's "Ikkei looks at Keishin, not at Sho, for a while" leans on a seed that was never planted, so the look would mean nothing to a reader.
   Old: (His old teammate on a broken ankle is on the page from Arc 3; never named here.)
   New: Question for Ganesh. (a) Recommended: replace with "(Nothing about Ikkei's past is on the page; the look at Keishin carries it alone.)"; (b) plant one line about the old teammate earlier in Arc 4 (ch 57 or 58, from Keishin), then keep the beat.
-  Status: open
+  Status: applied (Dec 12)
 - R055 | Plan vs chapters | Medium
   File: planning/arc4/10_structure.md, "Ch 59: Tanaka starts (Sho)", conversation 3: "Oh, it's the one who tooled Aone."
   Conflicts with: ch 25: Sho tooled "the right-side blocker" ("This time the right-side blocker was on time... Sho hit high off the outside hand"), while "the big one" stuffed him; ch 45: "Against Date Tech, after Aone, their big blocker, had stuffed him twice."
@@ -574,7 +574,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: Oh, it's the one who tooled Aone. Do it again, I dare you.
   New: Oh, it's the one who tooled our right side. Do it again, I dare you.
   Note: the same chapter's "Aone nods once after the tool" is a new tool in ch 59 and can stay.
-  Status: open
+  Status: applied (Dec 12)
 - R056 | Stale decision | High
   File: planning/arc4/10_structure.md, "Ch 69: 1 more (Sho)", "He does": "1 line of Osaka: a setter calling "Matsumoto!" and the hand staying down."
   Conflicts with: bible, "Arc 4 outline" > "Other decisions": "Every gym memory is in Sendai, at an away tournament the spring before the knee went (the 22-22 match, the setter calling *Matsumoto!*, floor wax). No gym in Osaka on the page (Ganesh, Dec 12)." Ch 52 ties the memory to Sendai too.
@@ -583,7 +583,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: 1 line of Osaka: a setter calling "Matsumoto!" and the hand staying down.
   New: 1 line of Sendai: a setter calling "Matsumoto!" and the hand staying down.
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 - R057 | Plan vs chapters | Medium
   File: planning/arc4/10_structure.md, "Ch 57: Behind Shimada Mart (Sho)", "He does": "Yamaguchi is already there, and goes still when he sees him."
   Conflicts with: ch 21: Sho brought Yamaguchi to Shimada and fetches him every week ("Kiyose had been at the bus stop at nine every Sunday since"), and Shimada coaches both of them ("Kiyose, you too"); design.md Question 7 (Dec 12): "Shimada's Sundays happen but are short". The plan stages Sho's arrival as a surprise intrusion on Yamaguchi's secret, and has Shimada size up Sho's serve as if for the first time.
@@ -591,7 +591,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the chapters. Yamaguchi's fear of the pinch-serve slot (the hook) still works; the surprise doesn't.
   Old: Sunday behind Shimada Mart: Yamaguchi is already there, and goes still when he sees him.
   New: Question for Ganesh. (a) Recommended: the next ordinary short Sunday, and the new thing is the jump: "Sunday behind Shimada Mart, the short session as always: Yamaguchi goes still when Sho goes back to the jump float."; (b) the Sundays lapsed over the camp summer and this is the first one back (needs one line saying so).
-  Status: open
+  Status: applied (Dec 12)
 - R058 | Dead weight | Medium
   File: planning/arc4/10_structure.md, "11. Canon checks for the canon agent (per chapter)"
   Conflicts with: the same file's section 5 and the bible spine (Dec 11 numbers): Ougiminami is ch 55, Kakugawa 56, Johzenji 65, Wakutani 66, Seijoh 67 to 69, the final 70 to 73, January 74. Section 11 still uses the Nov 14 numbers, two lower.
@@ -618,7 +618,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   - **74:** canon's camp invitations and when they're announced; who attends the Miyagi 1st-year camp.
   ```
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 - R059 | Dead weight | Low
   File: planning/arc4/10_structure.md, header: "Chapter numbers in this file were updated to the new numbering on Nov 14"
   Conflicts with: `planning/revision/CHAPTER_MAP.md`: "`planning/arc4/10_structure.md`... use the Dec 11 numbers", and section 1 of the same file: "Renumbered Dec 11".
@@ -626,7 +626,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: Chapter numbers in this file were updated to the new numbering on Nov 14 (see planning/revision/CHAPTER_MAP.md).
   New: Chapter numbers in this file use the current (Dec 11) numbering (see planning/revision/CHAPTER_MAP.md).
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 - R060 | Dead weight | Low
   File: planning/arc4/10_structure.md, "12. Continuity notes for the writers", "Already fixed in the text"
   Conflicts with: Dec 11 numbering and the current ch 52. The weight room is under the old gym in ch 45, 51 and 52 (Nov 14's 49 and 50), the arc3.md line numbers have moved, and ch 52's ledger now reads "*Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.*"
@@ -634,7 +634,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: the weight room is "under the old gym" in ch 45 (lines 3169, 3415), 49 and 50; Mio's ledger in ch 52 reads *Eyes: 3. 1 by itself. 2 asked.*
   New: the weight room is "under the old gym" in ch 45, 51 and 52; Mio's ledger in ch 52 reads *Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.*
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 - R061 | Dead weight | Medium
   File: planning/arc4/10_structure.md, header banners, first line after them: "**Dates moved Dec 10:**"
   Conflicts with: Ganesh's Dec 12 decisions (design.md Decisions log), which reach the `planning/arc4/` files only in two places (BRIEF.md's "Sho never sets" line and 08_continuity's Akaashi row): 8 analyst years, Satoshi 198 cm and about 330 reach, gym memories in Sendai, no near-truths, ch 51's match point now Tanaka's, the eye in most Arc 4 matches (Q1), and the substitution guidance. Section 5's intro still says "~1 per match, often 0".
@@ -649,7 +649,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   ```
   Note: the same banner belongs at the top of `planning/arc4/01` to `09` and BRIEF.md (BRIEF already has the sets line). It records decisions; it changes no plot.
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/arc4/BRIEF.md
 
@@ -661,7 +661,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: > **Old chapter numbers.** This brief was written before the Nov 14 renumbering, so every chapter number in it is OLD (for example "Ch 45 is the end of Arc 3" means today's ch 50, and "Oikawa (ch 25)" means today's ch 30). Read them through `planning/revision/CHAPTER_MAP.md`.
   New: > **Old chapter numbers.** This brief was written before the Nov 14 and Dec 11 renumberings, so its chapter numbers are OLD (for example "Ch 45 is the end of Arc 3" means today's ch 52, and "Oikawa (ch 25)" means today's ch 32). One is a Nov 14 number: "ch 50" for Mio naming the eye is today's ch 52. Read them through `planning/revision/CHAPTER_MAP.md`.
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 - R063 | Stale decision | Low
   File: planning/arc4/BRIEF.md, "Premise in brief": "9 years a V.League video analyst"
   Conflicts with: design.md Decisions log 28 (Dec 12): eight years.
@@ -669,7 +669,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: 9 years a V.League video analyst
   New: 8 years a V.League video analyst
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/automation/PUBLISHING.md
 
@@ -680,7 +680,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: webnovel_map.tsv and webnovel.py. "50 chapters = 100 releases" and the SPLITS.md workflow are superseded; SPLITS.md has rows for nine chapters.
   Old: Written Dec 4, 2026. Ganesh's plan: each chapter goes on Webnovel as Part 1 and Part 2 (50 chapters = 100 releases); paying Patreon members read ahead.
   New: Superseded (Dec 12): the Webnovel split now lives in planning/publishing/tools/webnovel_map.tsv and webnovel.py, and SPLITS.md is history. Written Dec 4, 2026. Ganesh's plan then: each chapter goes on Webnovel as Part 1 and Part 2; paying Patreon members read ahead.
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/automation/RUN.md
 
@@ -691,7 +691,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: handofff.md. The file says it "wins" over older files on scope, path limits and approval mode, which is a live override for a finished run.
   Old: Written Dec 4, 2026 for the `/goal` and `/loop` prompts in this folder.
   New: FINISHED (Dec 10): this run is over and no longer overrides any file. Kept for reference, with GOAL_PROMPT.md and HOOKS.md. Written Dec 4, 2026 for the `/goal` and `/loop` prompts in this folder.
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/editorial/HANDOFF_NOTES_THREAD.md
 
@@ -702,7 +702,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: handofff.md. The file says "Read this before anything else" and is a morning snapshot that the same day overtook.
   Old: - Ch 52's light pass was never started. Ganesh paused the pass ("Stop for now", Dec 5) and moved to his own line notes.
   New: - Ch 52's light pass was never started. Ganesh paused the pass ("Stop for now", Dec 5) and moved to his own line notes. (Later on Dec 10 the pass was closed: handofff.md "Next (editorial pass): done". This file is a snapshot of Dec 10 morning.)
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/editorial/STATE.md
 
@@ -713,7 +713,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 4.
   Old: 3. **Chapter 15 (Suga POV) is on hold.**
   New: 3. **Chapter 15 (settled Dec 4: stays in Sho's POV).**
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/future/LONG_TERM_DIRECTION.md
 
@@ -730,7 +730,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   **Dec 12:** Ganesh made more future decisions in the eye and Sho review: Asahi stays the ace at first-year nationals and Sho comes on only where a match needs him; the eye fully awakens at Inarizaki, and stamina is its only cost; the quarterfinal without Hinata is won as a team, with Sho one of them; Washijo invites Sho to the Miyagi first-year camp and gives him a strength program, so Sho is a monster of an ace in his second year. They are in `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log). Read them with this file; where they touch section C, the Dec 12 words are newer.
   ```
   Pattern: P19
-  Status: open
+  Status: applied (Dec 12)
 - R069 | Stale decision | Low
   File: planning/future/LONG_TERM_DIRECTION.md, "C. Conflicts with the old plans", item 7 (Hinata's fever): "Karasuno win narrowly without him, with Sho on court."
   Conflicts with: design.md Decisions log 18 (Dec 12): "They get through it as a team... with Sho one of them, never carrying them alone", and its note that this wording "should read as the team's win, not Sho's".
@@ -738,7 +738,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12. Ganesh's own quote above it stays; only the plain-terms summary changes.
   Old: The fever stays in the Kamomedai quarterfinal as in canon, Hinata is taken off, and Karasuno win narrowly without him, with Sho on court.
   New: The fever stays in the Kamomedai quarterfinal as in canon, Hinata is taken off, and Karasuno win narrowly without him, as a team (Tsukishima, Noya, Tanaka, Asahi and the rest, with Sho one of them; Ganesh, Dec 12).
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/future/PENDING_PASSES.md
 
@@ -749,7 +749,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: Dec 12. A thread that opens this file is told not to start work that is finished, and is sent to a brief whose open items (the nosebleed, the name, near-truths) are now decided elsewhere.
   Old: Status: **logged, not started.** Do not start either pass until Ganesh or the coordinator says so. Nothing here changes any chapter yet. More items get appended below as they come up.
   New: Status: **both passes run, Dec 12.** Ganesh ran the eye pass and the Sho depth pass together on Dec 12, and the fixes are applied to ch 1 to 52. Every decision is in `planning/reviews/eye_and_sho/design.md` (see its Decisions log); read that first. The notes below are the brief and the reader evidence those decisions answered. More items get appended below as they come up.
-  Status: open
+  Status: applied (Dec 12)
 - R071 | Dead weight | Low
   File: planning/future/PENDING_PASSES.md, "Final notes (Dec 12...)": "plus Mio's ch 50 line"
   Conflicts with: the file's own numbering (book chapter numbers, Dec 11) and ch 52, where Mio names it ("Like Observation Haki," said Mio).
@@ -757,7 +757,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: plus Mio's ch 50 line
   New: plus Mio's ch 52 line
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/reviews/eye_and_sho/README.md
 
@@ -768,7 +768,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: the bible and chapters. A reader trusting the README would treat applied fixes as still open.
   Old: Report only. Nothing in the chapters, the bible or any other file has been changed. Every finding here waits for Ganesh.
   New: Written as a report only. Ganesh answered on Dec 12 (design.md), and his answers have since gone into the bible and the chapters; TRACKER.md is the place to check what is applied.
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/reviews/eye_and_sho/design.md
 
@@ -780,7 +780,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Old: - **Reach, height, weight:** set up in ch 52. Fix 07_training.md, which cites "You're thinner" as ch 45; it is ch 52.
   New: - **Reach, height, weight:** set up in ch 52. 07_training.md cites "You're thinner" as ch 45, which is right in its old numbering (today's ch 52); it needs the old-numbers banner, not a change (see CHAPTER_MAP).
   Pattern: P21
-  Status: open
+  Status: applied (Dec 12)
 
 ## planning/revision/01_audit_ch01-05.md
 
@@ -796,7 +796,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
 
   > **Old chapter numbers.** This report uses the numbering before Nov 13: read every chapter number through `planning/revision/CHAPTER_MAP.md` (column "Dec 11 (current)"). Ganesh's Dec 12 decisions in `planning/reviews/eye_and_sho/design.md` also override it.
   ```
-  Status: open
+  Status: applied (Dec 12)
 
 ## .claude/loop.md
 
@@ -807,7 +807,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   Current: handofff.md. A bare /loop still starts a maker, a checker, commits and pushes on the next STATE.md row, and STATE.md's header still says "Last updated: Dec 4".
   Old: Second Serve editorial run: do exactly 1 chapter, then schedule the next iteration.
   New: FINISHED (Dec 10): the editorial run is over (handofff.md, "Next (editorial pass): done"). Do not run this loop unless Ganesh starts a new pass. Second Serve editorial run: do exactly 1 chapter, then schedule the next iteration.
-  Status: open
+  Status: applied (Dec 12)
 
 ## .claude/skills/editorial-review/SKILL.md
 
@@ -824,7 +824,7 @@ These change Ganesh's rules, so he approves them before anything else (see READM
   7k. **Volume and refrains.** Quote every all-caps line and any shout or catchphrase that comes back in the chapter or from an earlier one. Keep the one shout a scene needs; flag the rest.
   ```
   Pattern: P01
-  Status: open
+  Status: applied (Dec 12)
 
 ## arc1.md, Continuity blocks
 

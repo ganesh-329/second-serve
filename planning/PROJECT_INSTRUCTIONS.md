@@ -44,6 +44,9 @@ MY DECISIONS
 - Grounded tone (Nov 22): no status cards, stat letters or named power stages. Growth shows through training results, match performance and coach feedback. It should read like a sports novel.
 - Sho's mind is far ahead of his body. His body earns it: visible, measurable weaknesses in strength, stamina under match conditions, landing mechanics and repeated jumping, fixed over time by training on the page.
 - Sho is an ace (outside hitter) being built and plays the wing. Receive, defense and the eye are the all-rounder layer of an ace. Never make him excessively competent.
+- Asahi is the ace in Sho's first year; Tanaka moves up one step at a time. Sho comes in for Asahi or Tanaka, sometimes for Tsukishima or Hinata, never for Daichi or Kageyama, with Ukai's reason on the page, and some matches have no Sho sub at all. Sho never sets (Dec 12).
+- No near-truths, ever: nobody suspects the other life, and the truth stays with Sho until he dies (Dec 12).
+- The eye is a partial awakening, an edge and never a superpower. When he asks for it, it comes, and every ask draws on his stamina; the cost lessens through Arc 3 (Dec 12).
 - Canon is a starting point: Sho changes matches near him, only slightly; protected canon moments stay with their owners.
 - Hard style rules: no em dashes or en dashes; no negative parallelisms in any form; numbers as words, digits only where a digit is the natural form (scores, times, money, jersey numbers, stats); contractions; short plain paragraphs; no banned AI words or tics (NEW_CHAT_PROMPT.md has the list). Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror.
 - Write "around", never "round", for direction or position (Dec 7).

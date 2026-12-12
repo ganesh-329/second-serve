@@ -34,7 +34,7 @@ Both passes steer toward this. It is where Sho is going; chapters 1 to 52 only p
 
 The eye is a real skill with a light edge from the rebirth, "a combination, not too much", as Ganesh asked.
 
-- **The real part.** Nine years of tape gave Satoshi a head full of patterns. Sho's young eyes and nerves can now use that library live. He reads body cues: weight shifts, shoulder angles, the last step, the hips, where a player looks. He scans the court, he knows habits from film, and his footwork lets him recover when he guesses wrong. All of this is the kind of anticipation real players train.
+- **The real part.** Eight years of tape gave Satoshi a head full of patterns. Sho's young eyes and nerves can now use that library live. He reads body cues: weight shifts, shoulder angles, the last step, the hips, where a player looks. He scans the court, he knows habits from film, and his footwork lets him recover when he guesses wrong. All of this is the kind of anticipation real players train.
 - **The edge.** Sometimes all of that arrives at once. The gym noise drops away, time seems to slow for about a second, and he takes in one player whole and knows the move a blink before the body makes it. That speed and that wholeness are the part he can't explain. The ch 6 line stays exactly as it is and stays the only guess: "Maybe whatever had brought him back had done something to them too."
 - **What it reads.** One body, a blink early. It never shows a landing spot. Where the ball goes comes from the map or from his tape memory ("eight years of tape told him where a swing like that went"). The bible already says it best: the map says which door, the eye says which hand opens it.
 - **What he calls it.** He knows no anime names for it except the one joke in ch 5, and he never learns Emperor Eye. Haikyuu is not a manga in his world.
@@ -183,7 +183,7 @@ One fact sheet for every later chapter and plan file:
 - Matsumoto Satoshi, #5, wing spiker at a university team based in Osaka (the only time Osaka is named). Twelve years of volleyball from about eight. Good at nineteen, one good season at twenty.
 - 198 cm (Ganesh, Dec 12). With the 68 cm jump in ch 4, his spike reach was about 330, so the bible's 340 comes down. Sho is 182, sixteen centimeters shorter (D004-03).
 - Left knee: sore for three months at twenty, taped, told nobody. The Sendai away tournament was in spring. The knee snapped two months later in another gym, never named (D001-01, approved). Every gym memory except the snap is Sendai.
-- After the knee he never played again. A V.League club scouted him as an analyst (Ganesh, Dec 12). Nine years of watching so many players from the booth gave him what Ganesh calls "a God's perspective of the play": he knows the angles.
+- After the knee he never played again. A V.League club scouted him as an analyst (Ganesh, Dec 12). Eight years of watching so many players from the booth gave him what Ganesh calls "a God's perspective of the play": he knows the angles.
 - Eight years as the video analyst for one V.League club (Dec 12, 10:24: was nine; knee at twenty, a year of rehab, eight years, dead at twenty-nine): the camera booth, clips for the head coach, Tuesday meetings, one-page reports by eight, four head coaches in eight years (D020-01). A room with the blinds shut (D042-02). Never on the bench.
 - Died at twenty-nine at his desk, 3:14 a.m., thumb on rewind.
 - "Hardest hit in this life", not "either life" (D025-01). Ch 28's doubt comes from meeting rooms, not from fifteen-year-olds on pro tape (D028-01). The MRI thread closes in ch 43 (D043-01).
@@ -246,7 +246,7 @@ Steered to Sho's player identity (above). Every chapter keeps at least one line 
 
 - **Weight room:** ready (ch 45, 51, 52). Arc 4 opens in the room and does not discover it again.
 - **The list of fourteen:** lands harder with the ch 10 and ch 13 seeds above.
-- **Reach, height, weight:** set up in ch 52. Fix 07_training.md, which cites "You're thinner" as ch 45; it is ch 52.
+- **Reach, height, weight:** set up in ch 52. 07_training.md cites "You're thinner" as ch 45, which is right in its old numbering (today's ch 52); it needs the old-numbers banner, not a change (see CHAPTER_MAP).
 - **The knee week:** ready (hand-up rule, SHO 2's knee line).
 - **Food:** add one beat where Sho does it himself.
 - **Weekends:** Sunday rest with a short Shimada session; Saturday solo (D10).
@@ -471,6 +471,19 @@ My pick: 1 and 3 as the core, because each rests on something already on the pag
 
 The five beats proposed at 09:34 are withdrawn.
 
+### Added Dec 12 after the full review (Ganesh's calls)
+
+Recorded from his answers to the full review's questions (12:32 to 12:35 UTC). Planning only; nothing here changes a chapter now. The full list of his calls is in `planning/reviews/full_review/DECISIONS.md`.
+
+- **POV chapters (Ganesh, Dec 12).** Some main characters get POV chapters later, spread across the arcs, not all in one arc.
+- **Yachi POV (Ganesh, Dec 12).** A Yachi POV chapter comes later. Her courage scene with her mother waits for it; ch 38 doesn't change now.
+- **Yachi and Kiyoko (Ganesh, Dec 12).** Yachi's first-tournament moment with Kiyoko comes at the start of Arc 4.
+- **Mom and Dad (Ganesh, Dec 12).** Mom and Dad each get a want of their own, outside Sho, later. Some chapters may change for it. For now the bible gives each a want from the page.
+- **Ikkei's second visit (Ganesh, Dec 12).** Planned for Arc 4; `planning/arc4/10_structure.md` already has it as ch 62 ("Ikkei").
+- **Tsukishima POV (Ganesh, Dec 12).** Why Tsukishima stops staying late gets one passing beat in Arc 3 (the chapter pass picks where); the full scene, with Akiteru, waits for the later Tsukishima POV chapter, with the moonrise night above.
+- **Kakugawa (Ganesh, Dec 12).** Kakugawa is the prelim match with no Sho on court. The Arc 4 ch 56 beats that put him in for Tanaka move to another match when the Arc 4 work starts.
+- **Kageyama's back-row ball (Ganesh, Dec 12).** Arc 4 ch 58 (and `06_soul.md`) rebase the high back-row ball on ch 51's decoy run: "The run from the back. At Fukurodani. At match point." "They believed it." "Next time I'm setting it."
+
 ---
 
 ## Decisions log (Dec 12, IST = UTC + 5:30)
@@ -506,3 +519,5 @@ Every decision Ganesh made after the review was first reported, in his meaning. 
 27. **10:23, the re-check's four leftovers.** "Fix it." Ch 32 counts three costs ("Three times it had taken something back. Before today, only April had been worse than a sting."; E032-03, with the Continuity line C032-03). Ch 13's cart is no longer jammed (D013-04: "still beside the post with the cart"). Ch 45: Ukai owns "Your feet were late" from ch 15, and Nekoma's libero said it again (D045-01). Ch 2: "no volleyball," with no stray "it" (D002-02).
 28. **10:24, Satoshi's years.** "Let's Satoshi's analyst be Eight years." Knee at twenty, a year of rehab, eight years in the booth, dead at twenty-nine. Every "nine years" in chapters 1 to 52, the Continuity blocks, the bible and the handoff becomes eight (seven changed fixes, eighteen new chapter fixes, six Continuity entries, B26 to B29, T06). Editorial-pass logs, which record past edits, the style rule's example ("nine years") and the Decisions log stay as they are.
 29. **10:24, Webnovel 095.** "Yes, The next bad one". D050-03 renames 095_Either_life.md to 095_The_next_bad_one.md and its first line to "# The next bad one", the same way D044-06 renames 083. The apply now has 253 fixes; a full rerun on fresh copies passed (0 failed, verify 0 problems, 0 Webnovel files out of step, round trip OK, line endings kept).
+
+30. **12:32 to 12:35, the full review's answers.** He answered the review's questions (his calls are listed in `planning/reviews/full_review/DECISIONS.md`). "Change the bible whereever it needs to be changed. It is the upstream." "Fix those too": the rule and plan files follow. His future plans stay as he made them; the new future items are under "Added Dec 12 after the full review" in "Future (after Arc 3)". Entry 28 above is the record of the eight analyst years; entry 6 keeps the earlier "nine" as the record of what he said at 08:56.

@@ -1,6 +1,6 @@
 # Publishing notes: Webnovel parts and Patreon advance chapters
 
-Written Dec 4, 2026. Ganesh's plan: each chapter goes on Webnovel as Part 1 and Part 2 (50 chapters = 100 releases); paying Patreon members read ahead.
+Superseded (Dec 12): the Webnovel split now lives in planning/publishing/tools/webnovel_map.tsv and webnovel.py, and SPLITS.md is history. Written Dec 4, 2026. Ganesh's plan then: each chapter goes on Webnovel as Part 1 and Part 2; paying Patreon members read ahead.
 
 ## Split points (the run records them, Ganesh decides)
 

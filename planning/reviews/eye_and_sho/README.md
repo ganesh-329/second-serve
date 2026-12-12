@@ -1,6 +1,6 @@
 # Eye pass and Sho depth pass: review files
 
-Report only. Nothing in the chapters, the bible or any other file has been changed. Every finding here waits for Ganesh.
+Written as a report only. Ganesh answered on Dec 12 (design.md), and his answers have since gone into the bible and the chapters; TRACKER.md is the place to check what is applied.
 
 ## Versions the findings were made against
 

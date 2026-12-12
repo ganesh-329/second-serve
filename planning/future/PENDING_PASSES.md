@@ -1,6 +1,6 @@
 # Pending passes (logged Dec 11, 2026)
 
-Status: **logged, not started.** Do not start either pass until Ganesh or the coordinator says so. Nothing here changes any chapter yet. More items get appended below as they come up.
+Status: **both passes run, Dec 12.** Ganesh ran the eye pass and the Sho depth pass together on Dec 12, and the fixes are applied to ch 1 to 52. Every decision is in `planning/reviews/eye_and_sho/design.md` (see its Decisions log); read that first. The notes below are the brief and the reader evidence those decisions answered. More items get appended below as they come up.
 
 Timing (Ganesh): fire each pass "at appropriate places, not wait for everything." For example, when the Duet reader-review thread ("Apply the Duet reader reviews") finishes the arc a fix belongs to, or combine both passes. "REMEMBER TO FIRE THEM."
 
@@ -175,7 +175,7 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Everyone clocks Sho: Ikkei, Akaashi, Kenma and Oikawa all read him as special.
 - Sho overhears too many private talks.
 - The eye comes on request with no cost (ch 44, 48).
-- "Observation Haki" appears in Sho's own thoughts (arc1 twice, arc2 twice) plus Mio's ch 50 line, and reads as a shonen power name.
+- "Observation Haki" appears in Sho's own thoughts (arc1 twice, arc2 twice) plus Mio's ch 52 line, and reads as a shonen power name.
 - Ch 45 makes Sho too central (aces on purpose, tools a triple block, Tanaka benched).
 
 ### For the Duet full review

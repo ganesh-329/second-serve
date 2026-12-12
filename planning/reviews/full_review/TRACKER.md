@@ -4,82 +4,82 @@ Every finding, one row each. Status starts "open". Change it to "applied", "skip
 
 | ID | Chapter or file | WN file | Character | Category | Severity | Pattern | Status |
 |---|---|---|---|---|---|---|---|
-| R001 | CLAUDE.md | - | - | Stale decision | Medium | P19 | open |
-| R002 | CLAUDE.md | - | - | Stale decision | Medium | - | open |
-| R003 | NEW_CHAT_PROMPT.md | - | - | Stale decision | High | - | open |
-| R004 | NEW_CHAT_PROMPT.md | - | - | Stale decision | High | P19 | open |
-| R005 | NEW_CHAT_PROMPT.md | - | - | Stale decision | Medium | - | open |
-| R006 | NEW_CHAT_PROMPT.md | - | - | Stale decision | Low | - | open |
-| R007 | NEW_CHAT_PROMPT.md | - | - | Stale decision | Low | - | open |
-| R008 | handofff.md | - | - | Decision review | Medium | - | open |
-| R009 | handofff.md | - | - | Stale decision | Medium | P20 | open |
-| R010 | handofff.md | - | - | Stale decision | Medium | - | open |
-| R011 | handofff.md | - | - | Stale decision | Medium | - | open |
-| R012 | handofff.md | - | - | Plan vs chapters | Medium | - | open |
-| R013 | handofff.md | - | - | Plan vs chapters | Medium | - | open |
-| R014 | handofff.md | - | - | Stale decision | Medium | - | open |
-| R015 | handofff.md | - | - | Stale decision | Low | - | open |
-| R016 | handofff.md | - | - | Stale decision | Low | - | open |
-| R017 | handofff.md | - | - | Dead weight | Medium | - | open |
-| R018 | handofff.md | - | - | Stale decision | Low | - | open |
-| R019 | story bible.md | - | - | Bible vs wiki | High | P01 | open |
-| R020 | story bible.md | - | - | Bible vs wiki | High | P01 | open |
-| R021 | story bible.md | - | - | Bible vs wiki | Medium | - | open |
-| R022 | story bible.md | - | - | Bible vs wiki | Medium | - | open |
-| R023 | story bible.md | - | - | Bible vs wiki | Medium | - | open |
-| R024 | story bible.md | - | - | Bible vs wiki | Low | - | open |
-| R025 | story bible.md | - | - | Bible vs wiki | Medium | - | open |
-| R026 | story bible.md | - | - | Bible vs wiki | Medium | - | open |
-| R027 | story bible.md | - | - | Bible vs wiki | Low | - | open |
-| R028 | story bible.md | - | - | Bible vs wiki | Low | - | open |
-| R029 | story bible.md | - | - | Bible vs wiki | Low | - | open |
-| R030 | story bible.md | - | - | Bible vs wiki | Medium | - | open |
-| R031 | story bible.md | - | - | Bible vs chapters | Low | - | open |
-| R032 | story bible.md | - | - | Stale decision | High | P19 | open |
-| R033 | story bible.md | - | - | Stale decision | High | P19 | open |
-| R034 | story bible.md | - | - | Stale decision | Medium | - | open |
-| R035 | story bible.md | - | - | Stale decision | Medium | - | open |
-| R036 | story bible.md | - | - | Stale decision | Low | - | open |
-| R037 | story bible.md | - | - | Decision review | High | P20 | open |
-| R038 | story bible.md | - | - | Decision review | Low | - | open |
-| R039 | story bible.md | - | - | Contradiction | High | P19 | open |
-| R040 | story bible.md | - | - | Stale decision | Medium | - | open |
-| R041 | story bible.md | - | - | Bible vs chapters | Medium | P19 | open |
-| R042 | story bible.md | - | - | Bible vs chapters | Low | - | open |
-| R043 | story bible.md | - | - | Decision review | Medium | - | open |
-| R044 | story bible.md | - | - | Stale decision | Medium | - | open |
-| R045 | story bible.md | - | - | Stale decision | Medium | - | open |
-| R046 | planning/PROJECT_INSTRUCTIONS.md | - | - | Stale decision | Medium | P19 | open |
-| R047 | planning/arc3/07_soul.md | - | - | Dead weight | Low | P21 | open |
-| R048 | planning/arc3/BRIEF.md | - | - | Dead weight | Medium | P21 | open |
-| R049 | planning/arc4/01_canon.md | - | - | Dead weight | Medium | P21 | open |
-| R050 | planning/arc4/06_soul.md | - | - | Plan vs chapters | High | P19 | open |
-| R051 | planning/arc4/10_structure.md | - | - | Stale decision | Medium | P19 | open |
-| R052 | planning/arc4/10_structure.md | - | - | Plan vs chapters | High | P19 | open |
-| R053 | planning/arc4/10_structure.md | - | - | Plan vs chapters | Low | P19 | open |
-| R054 | planning/arc4/10_structure.md | - | - | Plan vs chapters | Medium | - | open |
-| R055 | planning/arc4/10_structure.md | - | - | Plan vs chapters | Medium | - | open |
-| R056 | planning/arc4/10_structure.md | - | - | Stale decision | High | P19 | open |
-| R057 | planning/arc4/10_structure.md | - | - | Plan vs chapters | Medium | - | open |
-| R058 | planning/arc4/10_structure.md | - | - | Dead weight | Medium | P21 | open |
-| R059 | planning/arc4/10_structure.md | - | - | Dead weight | Low | P21 | open |
-| R060 | planning/arc4/10_structure.md | - | - | Dead weight | Low | P21 | open |
-| R061 | planning/arc4/10_structure.md | - | - | Dead weight | Medium | P19 | open |
-| R062 | planning/arc4/BRIEF.md | - | - | Dead weight | Medium | P21 | open |
-| R063 | planning/arc4/BRIEF.md | - | - | Stale decision | Low | P19 | open |
-| R064 | planning/automation/PUBLISHING.md | - | - | Dead weight | Low | - | open |
-| R065 | planning/automation/RUN.md | - | - | Dead weight | Low | - | open |
-| R066 | planning/editorial/HANDOFF_NOTES_THREAD.md | - | - | Contradiction | Low | - | open |
-| R067 | planning/editorial/STATE.md | - | - | Stale decision | Low | - | open |
-| R068 | planning/future/LONG_TERM_DIRECTION.md | - | - | Plan vs long-term direction | Medium | P19 | open |
-| R069 | planning/future/LONG_TERM_DIRECTION.md | - | - | Stale decision | Low | - | open |
-| R070 | planning/future/PENDING_PASSES.md | - | - | Stale decision | Medium | - | open |
-| R071 | planning/future/PENDING_PASSES.md | - | - | Dead weight | Low | P21 | open |
-| R072 | planning/reviews/eye_and_sho/README.md | - | - | Stale decision | Low | - | open |
-| R073 | planning/reviews/eye_and_sho/design.md | - | - | Contradiction | Medium | P21 | open |
-| R074 | planning/revision/01_audit_ch01-05.md | - | - | Stale decision | Low | - | open |
-| R075 | .claude/loop.md | - | - | Dead weight | Medium | - | open |
-| R076 | .claude/skills/editorial-review/SKILL.md | - | - | Stale decision | High | P01 | open |
+| R001 | CLAUDE.md | - | - | Stale decision | Medium | P19 | applied |
+| R002 | CLAUDE.md | - | - | Stale decision | Medium | - | applied |
+| R003 | NEW_CHAT_PROMPT.md | - | - | Stale decision | High | - | applied |
+| R004 | NEW_CHAT_PROMPT.md | - | - | Stale decision | High | P19 | applied |
+| R005 | NEW_CHAT_PROMPT.md | - | - | Stale decision | Medium | - | applied |
+| R006 | NEW_CHAT_PROMPT.md | - | - | Stale decision | Low | - | applied |
+| R007 | NEW_CHAT_PROMPT.md | - | - | Stale decision | Low | - | applied |
+| R008 | handofff.md | - | - | Decision review | Medium | - | applied |
+| R009 | handofff.md | - | - | Stale decision | Medium | P20 | applied |
+| R010 | handofff.md | - | - | Stale decision | Medium | - | applied |
+| R011 | handofff.md | - | - | Stale decision | Medium | - | applied |
+| R012 | handofff.md | - | - | Plan vs chapters | Medium | - | applied |
+| R013 | handofff.md | - | - | Plan vs chapters | Medium | - | applied |
+| R014 | handofff.md | - | - | Stale decision | Medium | - | applied |
+| R015 | handofff.md | - | - | Stale decision | Low | - | applied |
+| R016 | handofff.md | - | - | Stale decision | Low | - | applied |
+| R017 | handofff.md | - | - | Dead weight | Medium | - | applied |
+| R018 | handofff.md | - | - | Stale decision | Low | - | applied |
+| R019 | story bible.md | - | - | Bible vs wiki | High | P01 | applied |
+| R020 | story bible.md | - | - | Bible vs wiki | High | P01 | applied |
+| R021 | story bible.md | - | - | Bible vs wiki | Medium | - | applied |
+| R022 | story bible.md | - | - | Bible vs wiki | Medium | - | applied |
+| R023 | story bible.md | - | - | Bible vs wiki | Medium | - | applied |
+| R024 | story bible.md | - | - | Bible vs wiki | Low | - | applied |
+| R025 | story bible.md | - | - | Bible vs wiki | Medium | - | applied |
+| R026 | story bible.md | - | - | Bible vs wiki | Medium | - | applied |
+| R027 | story bible.md | - | - | Bible vs wiki | Low | - | applied |
+| R028 | story bible.md | - | - | Bible vs wiki | Low | - | applied |
+| R029 | story bible.md | - | - | Bible vs wiki | Low | - | applied |
+| R030 | story bible.md | - | - | Bible vs wiki | Medium | - | applied |
+| R031 | story bible.md | - | - | Bible vs chapters | Low | - | applied |
+| R032 | story bible.md | - | - | Stale decision | High | P19 | applied |
+| R033 | story bible.md | - | - | Stale decision | High | P19 | applied |
+| R034 | story bible.md | - | - | Stale decision | Medium | - | applied |
+| R035 | story bible.md | - | - | Stale decision | Medium | - | applied |
+| R036 | story bible.md | - | - | Stale decision | Low | - | applied |
+| R037 | story bible.md | - | - | Decision review | High | P20 | applied |
+| R038 | story bible.md | - | - | Decision review | Low | - | applied |
+| R039 | story bible.md | - | - | Contradiction | High | P19 | applied |
+| R040 | story bible.md | - | - | Stale decision | Medium | - | applied |
+| R041 | story bible.md | - | - | Bible vs chapters | Medium | P19 | applied |
+| R042 | story bible.md | - | - | Bible vs chapters | Low | - | applied |
+| R043 | story bible.md | - | - | Decision review | Medium | - | applied |
+| R044 | story bible.md | - | - | Stale decision | Medium | - | applied |
+| R045 | story bible.md | - | - | Stale decision | Medium | - | applied |
+| R046 | planning/PROJECT_INSTRUCTIONS.md | - | - | Stale decision | Medium | P19 | applied |
+| R047 | planning/arc3/07_soul.md | - | - | Dead weight | Low | P21 | applied |
+| R048 | planning/arc3/BRIEF.md | - | - | Dead weight | Medium | P21 | applied |
+| R049 | planning/arc4/01_canon.md | - | - | Dead weight | Medium | P21 | applied |
+| R050 | planning/arc4/06_soul.md | - | - | Plan vs chapters | High | P19 | applied |
+| R051 | planning/arc4/10_structure.md | - | - | Stale decision | Medium | P19 | applied |
+| R052 | planning/arc4/10_structure.md | - | - | Plan vs chapters | High | P19 | applied |
+| R053 | planning/arc4/10_structure.md | - | - | Plan vs chapters | Low | P19 | applied |
+| R054 | planning/arc4/10_structure.md | - | - | Plan vs chapters | Medium | - | applied |
+| R055 | planning/arc4/10_structure.md | - | - | Plan vs chapters | Medium | - | applied |
+| R056 | planning/arc4/10_structure.md | - | - | Stale decision | High | P19 | applied |
+| R057 | planning/arc4/10_structure.md | - | - | Plan vs chapters | Medium | - | applied |
+| R058 | planning/arc4/10_structure.md | - | - | Dead weight | Medium | P21 | applied |
+| R059 | planning/arc4/10_structure.md | - | - | Dead weight | Low | P21 | applied |
+| R060 | planning/arc4/10_structure.md | - | - | Dead weight | Low | P21 | applied |
+| R061 | planning/arc4/10_structure.md | - | - | Dead weight | Medium | P19 | applied |
+| R062 | planning/arc4/BRIEF.md | - | - | Dead weight | Medium | P21 | applied |
+| R063 | planning/arc4/BRIEF.md | - | - | Stale decision | Low | P19 | applied |
+| R064 | planning/automation/PUBLISHING.md | - | - | Dead weight | Low | - | applied |
+| R065 | planning/automation/RUN.md | - | - | Dead weight | Low | - | applied |
+| R066 | planning/editorial/HANDOFF_NOTES_THREAD.md | - | - | Contradiction | Low | - | applied |
+| R067 | planning/editorial/STATE.md | - | - | Stale decision | Low | - | applied |
+| R068 | planning/future/LONG_TERM_DIRECTION.md | - | - | Plan vs long-term direction | Medium | P19 | applied |
+| R069 | planning/future/LONG_TERM_DIRECTION.md | - | - | Stale decision | Low | - | applied |
+| R070 | planning/future/PENDING_PASSES.md | - | - | Stale decision | Medium | - | applied |
+| R071 | planning/future/PENDING_PASSES.md | - | - | Dead weight | Low | P21 | applied |
+| R072 | planning/reviews/eye_and_sho/README.md | - | - | Stale decision | Low | - | applied |
+| R073 | planning/reviews/eye_and_sho/design.md | - | - | Contradiction | Medium | P21 | applied |
+| R074 | planning/revision/01_audit_ch01-05.md | - | - | Stale decision | Low | - | applied |
+| R075 | .claude/loop.md | - | - | Dead weight | Medium | - | applied |
+| R076 | .claude/skills/editorial-review/SKILL.md | - | - | Stale decision | High | P01 | applied |
 | R077 | arc1.md (ch 2 block) | 004_The_wig.md, 005_Half_the_lights.md | - | Continuity block wrong | Medium | - | open |
 | R078 | arc1.md (ch 2 block) | 004_The_wig.md, 005_Half_the_lights.md | - | Continuity block wrong | Low | - | open |
 | R079 | arc1.md (ch 3 block) | 006_Dawn_reps.md, 007_Take_my_spot.md | - | Continuity block wrong | Medium | - | open |

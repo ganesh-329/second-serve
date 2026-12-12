@@ -1,4 +1,4 @@
-Second Serve editorial run: do exactly 1 chapter, then schedule the next iteration.
+FINISHED (Dec 10): the editorial run is over (handofff.md, "Next (editorial pass): done"). Do not run this loop unless Ganesh starts a new pass. Second Serve editorial run: do exactly 1 chapter, then schedule the next iteration.
 
 1. Follow planning/automation/RUN.md (read it in the first iteration and after any compaction; it extends planning/editorial/ and wins where they differ). planning/editorial/EDITORIAL_REVISION_PROMPT.md is binding; read it in full in the first iteration.
 2. Run steps 1 to 8 of "One chapter per iteration" for the next chapter in planning/editorial/STATE.md: fresh maker agent, separate report-only checker agent, replace on APPROVE, SPLITS.md row, commit "Ch N done: ...", push, notify.

@@ -19,7 +19,7 @@ Ganesh reads the book and sends line notes per chapter, through the coordinator 
 ## The old editorial-pass drafts (ch 16 to 51): stale, not committed
 - Drafted, checked and fixed Dec 5, still awaiting Ganesh's OK. They exist only as uncommitted files in the old container and as copies in `/mnt/project-files/second-serve/`: `revised/chNN_revised.md` and `revised/chNN_changelog.md`, `pending/chNN_cont.md` and `pending/chNN_review.md`. The ledger with their rows and the "on approval" flags is `handoff/STATE_with_pending_drafts.md`. The committed STATE.md still says "queued" for ch 23 to 51.
 - Since Dec 5 the arc files changed a lot (around for direction, AI-pattern turn and flip sweeps, the "anyway" and repeated-phrase purges, Takeda-sensei, canon fixes, interludes). The drafts predate all of that. Never `chapter.py replace` one as it stands, or those fixes are lost. If Ganesh wants a draft, port its changes onto the current chapter text, or redo the chapter.
-- Ch 52's light pass was never started. Ganesh paused the pass ("Stop for now", Dec 5) and moved to his own line notes.
+- Ch 52's light pass was never started. Ganesh paused the pass ("Stop for now", Dec 5) and moved to his own line notes. (Later on Dec 10 the pass was closed: handofff.md "Next (editorial pass): done". This file is a snapshot of Dec 10 morning.)
 
 ## Gotchas
 - `chapter.py` tools: `stats`, `extract N OUTDIR`, `replace N PROSE CONT`, `check 1 52`, `facts N PROSE`. `planning/editorial/tools/lint.py FILE` runs the dash, tic and AI-pattern scans ("---" scene breaks are false hits).

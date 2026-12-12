@@ -1,5 +1,7 @@
 # Revision structure: ch 1 to 29 (agent 09, STRUCTURE)
 
+> **Old chapter numbers.** This report uses the numbering before Nov 13: read every chapter number through `planning/revision/CHAPTER_MAP.md` (column "Dec 11 (current)"). Ganesh's Dec 12 decisions in `planning/reviews/eye_and_sho/design.md` also override it.
+
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
 Sources read: `planning/revision/BRIEF.md`; bible "Arc 1 outline", "POV chapters", "Arc 2 outline", "Arc 3 outline", "Arc 4 outline" (calendar, minutes, spine, POV); `handofff.md` (status, threads, rules); `NEW_CHAT_PROMPT.md`; `planning/arc4/10_structure.md` (headings and spine); every scene opening and every Continuity block of `arc1.md` and `arc2.md`; word counts for all 45 chapters. Scene counts below are `---` breaks. Prose words leave out the Continuity block.

@@ -1,6 +1,8 @@
 # Agent 7: SOUL. Sho's emotional arc for Arc 3, through his eyes as a weapon
 
-> **Overridden in part (Ganesh, Dec 10): Mio's name for the eye is "Observation Haki" (from One Piece), not "fast-forward".** The rewind/fast-forward parallel below is retired; ch 50 is the source of truth.
+> **Old chapter numbers.** This file uses the OLD chapter numbers (for example "ch 22" for the forced eye is today's ch 29, and "ch 45" for the barbecue is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
+
+> **Overridden in part (Ganesh, Dec 10): Mio's name for the eye is "Observation Haki" (from One Piece), not "fast-forward".** The rewind/fast-forward parallel below is retired; ch 52 (today's numbering) is the source of truth.
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
