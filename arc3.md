@@ -1519,7 +1519,7 @@ He hadn't known anybody watched him in the yard.
 
 "Our manager filmed me," said Sho. "Yachi-san. All day. I'm going to watch it on the bus."
 
-"The doctor said an hour."
+"The doctor said an hour of screens."
 
 "I haven't used any today."
 
@@ -1583,7 +1583,7 @@ Then him.
 
 He was on the bench, at the end, with the towel on his knees and the pencil behind his ear. The picture rocked a little with Yachi's breathing. He watched himself watch the game: a tall boy sitting very straight, younger than he felt, with Satoshi's old habit of keeping a pencil behind the ear.
 
-The last tape of himself he'd ever watched was a university semifinal, the spring he was twenty, and he'd turned it off halfway through. He'd watched other people every day after that, for nine years. Something over 10,000 hours of them. He'd known what Kenma did with his hands at the top of a set before he'd ever met Kenma, because he'd known what fifty setters like Kenma did with theirs.
+The last tape of himself he'd ever watched was a university semifinal, the spring he was twenty, and he'd turned it off halfway through. He'd watched other people every day after that, for nine years. He'd known what Kenma did with his hands at the top of a set before he'd ever met Kenma, because he'd known what fifty setters like Kenma did with theirs.
 
 He fast-forwarded to 12-8, where the paddle went up and Asahi walked off and he walked on.
 
@@ -1615,7 +1615,7 @@ He watched it four times. Then he wrote:
 
 *Kenma waits at the top for my heels.*
 
-Then he found the rocking. On the tiny screen the figure with 13 on its back bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, like a boy outside the headmaster's office who needed the toilet. When Yamamoto's plain cross came, the figure was going back onto its heels at the wrong moment, and got to it late, and the ball went off its arms into the bench.
+Then he found the rocking. On the tiny screen the figure with 13 on its back bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, and never once stood still. When Yamamoto's plain cross came, the figure was going back onto its heels at the wrong moment, and got to it late, and the ball went off its arms into the bench.
 
 The third time through he had to put his hand over his mouth to keep from laughing out loud.
 
@@ -1677,7 +1677,7 @@ Mio was on the sofa, asleep on her side under the brown blanket, one arm hanging
 
 Sho picked it up.
 
-It was the cheap kind with a pale blue cover that every primary school child in Miyagi had a stack of. The first two pages had been torn out roughly, and the stubs still stuck out of the spine. On the front, in marker pen, in big careful letters, Mio had written:
+It was the cheap kind with a pale blue cover, the kind Mio used for school. The first two pages had been torn out roughly, and the stubs still stuck out of the spine. On the front, in marker pen, in big careful letters, Mio had written:
 
 *SHO*
 
@@ -1874,7 +1874,7 @@ Yachi switched the torch off. In the dark, the page was just a pale shape on Sho
 - **Day 2 results (invented scores; canon: Karasuno lose the weekend):** Nekoma 17-25, Ubugawa 22-25, Nekoma 20-25, Fukurodani 16-25. Weekend: 8 games, 8 losses, 8 flying-fall lengths.
 - **Nasukogen service area, 9:20, Mio call** (the flyer): "8 times on the floor." Laughed once. **Eyes: once, 1st game, gone before the end of the next rally ("Less than yesterday").** **Kenma: "0... You were right." "I said."** (pays her ch 39 line.) "I stop... My feet go still 1st." **Mio: "You do that in the yard. After dinner... I watch you from the kitchen. Mom said leave him alone."** (ch 30: the yard stance.) Dad folds the paper smaller when worried; Sho does his mouth when lying ("I told the nurse lady."; the nurse in ch 30's first-aid room at the Seijoh match; her notebook: *Told the nurse lady.*). Getting "a proper one. Like yours" (school notebook, 2 science pages torn out). **Doctor's rule (ch 35: an hour a day, not before bed): Mio: "Then stop at eleven. Eleven's the bus. Bed's after."** Takeda bought cold barley tea for everybody.
 - **Yachi and the camcorder (invented):** big silver *KARASUNO H.S. AV ROOM* camcorder, from Takeda, to film games for Ukai; she filmed Sho "This morning, and after lunch too" "because you stand still a lot. Just before things happen. So I could always find you again." Sho laughed. "Frame advance." "I used to have one."
-- **The tape (alarm set for 11:00):** last tape of himself Satoshi watched: a university semifinal the spring he was 20, turned off halfway. Over 10,000 hours of other people. **The stop: heels down both at once, then knees, then hands; head never moves; 3 frames (~0.1 s at 30 fps), then he goes** ("like a dog that has heard its name"). **Sunday morning: 7 stops before he started hiding them: 4 right (the Yamamoto dig + 3 unnoticed), 3 wrong (Kuroo quick, Kai pipe, dump; all after the timeout, all off Yamamoto's run).** Kenma's chin low toward the back row, holding 1 frame at the top for Sho's heels. The rocking: "a boy outside the headmaster's office who needed the toilet." The careful afternoon game: "never early, and never wrong, and never anything."
+- **The tape (alarm set for 11:00):** last tape of himself Satoshi watched: a university semifinal the spring he was 20, turned off halfway. Nine years of other people (the 10,000 hours line was cut, Dec 11 reader batch 8). **The stop: heels down both at once, then knees, then hands; head never moves; 3 frames (~0.1 s at 30 fps), then he goes** ("like a dog that has heard its name"). **Sunday morning: 7 stops before he started hiding them: 4 right (the Yamamoto dig + 3 unnoticed), 3 wrong (Kuroo quick, Kai pipe, dump; all after the timeout, all off Yamamoto's run).** Kenma's chin low toward the back row, holding 1 frame at the top for Sho's heels. The rocking: "a boy outside the headmaster's office who needed the toilet." The careful afternoon game: "never early, and never wrong, and never anything."
 - **11:04:** hunched, thumb on rewind; **the 11:00 alarm said *Alarm dismissed*; he'd turned it off himself without remembering** (Satoshi's 3:14 a.m. desk). Took his thumb off, sat back, near-far with the far lights ("He did the same thing at home for his eyes, with a long string and Dad holding the far end."; bible: Brock string, Dad holds the far end). Notebook: *Heels down, both at once. Then knees, then hands. Head never moves. 3 frames, then I go. / Kenma waits at the top for my heels. / 7 stops. 4 right. 3 wrong. The 3 wrong were all Kenma, all after he'd seen it. / The stop is where the early comes from. Rocking kills it. Being careful kills it too. / So keep it. Then what? / 11:04. Mio said 11.*
 - **Home:** bus at the gate 11:52; **Dad on foot** (never drives where he can walk), carried the bag; "Mio waited up." "Till 11:20." Mom (cardigan, cold tea) hand on his cheek, looked at his eyes, heated miso soup; after: "Bath."
 - **Mio's notebook** (pale blue, 2 pages torn out, *SHO* in marker): *THINGS HE DOES. 1. Mouth (when lying). Since flu in February. Told the nurse lady. 2. Rubs his eyes when they hurt. Right one more. Says it's nothing. 3. Puts his hand on his knee when he is thinking about something sad. (Which knee? LEFT.) 4. Feet stop before he knows where the ball is going. (The Tokyo setter saw. I knew already. The yard.)* *SCORE. Floor: 8. Eyes: Sat 1, Sun 1. Sat till next game. Sun 1 rally. LESS. Laughed: Sat 1, Sun 1. Film: stop at 11.* *5. Says "nothing" when it's something.* Sho had caught his hand on his knee at Fukurodani (ch 39); Satoshi's 3 months of knee pain at 20 ("He'd made sure nobody would look"). Put it back where it fell; carried her to bed (her fist in his T-shirt): "Number five's right."
