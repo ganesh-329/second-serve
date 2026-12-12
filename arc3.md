@@ -5661,7 +5661,7 @@ There was a knock on his door, a single knock with one knuckle, and Mio came in 
 
 "Here," she said, and put it on the desk.
 
-It was a notebook. The cheap kind with a pale blue cover, the kind Mio used for school. Brand new. Nothing torn out of it. On the front, in marker, in the same capitals as the page downstairs, she'd written *SHO 2*.
+It was a notebook, the same pale blue kind as the first one. Brand new. Nothing torn out of it. On the front, in marker, in the same capitals as the page downstairs, she'd written *SHO 2*.
 
 "I had three," said Mio. "That's the good one."
 
