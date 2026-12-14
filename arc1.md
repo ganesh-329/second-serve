@@ -1579,8 +1579,6 @@ Three days till Saturday.
 
 *Would that help?* Tsukishima had said, as if it were nothing. A match. Three on three, on a Saturday, with a net and a ball and people on the other side who wanted it, and his own middle blocker offering to give it away.
 
-He lay there and counted Hinata's run-up steps until he fell asleep.
-
 **Continuity (ch 3)**
 
 - Revised Nov 13 (revision pass of ch 1 to 31). No status card.
@@ -4540,8 +4538,6 @@ He looked at *Stop if it hurts* with his thumb on the page. Then he went on.
 
 > Guardian Deity. Coming back. Who?
 
-He turned off the light and lay in the dark with his legs aching under the quilt, thinking about a toss that went to the same place in the air every time.
-
 **Continuity (ch 10)**
 
 - Revised Nov 22 (revision pass of ch 1 to 36). Old ch 8 "Grand King". No status card (cards retired Nov 22).
@@ -6727,8 +6723,6 @@ On the next page:
 He set the alarm for 4:15. He lay in the dark and listened to the house, his father's TV low through the floor, Mio's door, the water heater ticking.
 
 He thought about the gym in Sendai, and the setter, and the ball he hadn't called for. This time his hand didn't go to his knee.
-
-He fell asleep thinking about Asahi calling for the ball.
 
 **Continuity (ch 15)**
 
