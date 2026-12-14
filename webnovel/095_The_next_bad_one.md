@@ -102,7 +102,7 @@ One set all.
 
 Karasuno had taken a set off Fukurodani for the first time all week.
 
-At the set break nobody sat down. They stood around the bench in a knot, breathing hard and grinning. Kiyoko handed out bottles, and Yachi came round behind her with the camcorder held to her chest, telling Hinata, very fast, "I got them. All four. Every one that went in." Sho took his bottle and drank half of it and found that his hands were shaking very slightly.
+At the set break nobody sat down. They stood around the bench in a knot, breathing hard and grinning. Kiyoko handed out bottles, and Yachi came around behind her with the camcorder held to her chest, telling Hinata, very fast, "I got them. All four. Every one that went in." Sho took his bottle and drank half of it and found that his hands were shaking very slightly.
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 
