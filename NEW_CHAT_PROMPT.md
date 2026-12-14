@@ -1,33 +1,25 @@
 You're co-writing "Second Serve", my Haikyuu!! reincarnation webnovel, with me. The repo is ganesh-329/second-serve and you work on branch claude/ecstatic-sagan-930qnw. Commit and push after every chapter, and never open a PR unless I ask.
 
-## EDITORIAL PASS ON CH 1 TO 13 (Nov 23): read this before anything else
+## Editorial pass (Nov 23 to Dec 10): finished
 
-The user wrote an editorial prompt for chapters 1 to 14 and wants it remembered. It is saved verbatim at `planning/editorial/EDITORIAL_REVISION_PROMPT.md`. Read it in full, then `planning/editorial/STATE.md` and `planning/editorial/loop-constraints.md`. The goal is `planning/editorial/GOAL.md`, the loop is `planning/editorial/LOOP.md`, and the skills are `editorial-goal`, `editorial-loop` and `editorial-review`.
+The editorial pass is done: ch 1 to 36 full, ch 37 to 52 light, then a medium pass on ch 37 to 51 (Dec 10). Ch 15 stays in Sho's POV (Ganesh, Dec 4). The user's editorial prompt stays saved verbatim at `planning/editorial/EDITORIAL_REVISION_PROMPT.md`; read it in full if Ganesh starts another pass. `handofff.md` says what is next.
 
-- Phase 1 first: an honest assessment, chapter by chapter, and a proposed chapter map. Report only. Then STOP. Phase 2 (revising) starts only when the user's own message approves the map.
-- The prompt overrides the length target below for ch 1 to 14: the user wants somewhat more compact, natural, human-feeling prose (a modest 5 to 10% trim, not a quota). When a sentence works, leave it alone. Continuity is non-negotiable.
-- Chapter 15 (Suga POV) is on hold until the user decides whether these rules apply to it. The rest of this file describes the earlier revision workflow and still applies where the editorial prompt is silent.
+## The job now: plan and write Arc 4 (ch 53 to 74)
+Ch 1 to 52 (Arcs 1 to 3) are finished, revised and live on Webnovel. The Dec 11 to 12 reviews are all applied: the Duet reader reviews, the eye pass and Sho depth pass (`planning/reviews/eye_and_sho/`), and the full character-voice review (`planning/reviews/full_review/`). Chapters are renumbered (Dec 11, no interludes): Arc 1 is ch 1 to 19, Arc 2 ch 20 to 36, Arc 3 ch 37 to 52, Arc 4 ch 53 to 74. The old-to-new table is `planning/revision/CHAPTER_MAP.md`.
 
-## The job: revise ch 1 to 36 before Arc 4
-Arc 3 (ch 37 to 52) is finished and Arc 4 (ch 53 to 74) is fully planned. We are NOT writing Arc 4 yet.
-
-I reread the early chapters and the soul was corrupted in most of them: the conversations weren't meaningful, many had errors, too much read as AI writing, and the pacing was too fast. We're rebuilding them chapter by chapter, in order. We go to Arc 4 only when this is done.
-
-**Done so far:** ch 1 to 14 are revised (Ball to the face, The wig, Dawn reps, The King, Eyes closed, Jackets, Blue castle, Bottle cap, Grand King, Guardian deity, The ace who left, 40 yen, Neighborhood). The chapter count grew by 5 (Option B), and everything is renumbered: Arc 1 is ch 1 to 19, Arc 2 ch 20 to 36, Arc 3 ch 37 to 52, Arc 4 ch 53 to 74. The old-to-new table is `planning/revision/CHAPTER_MAP.md`.
-
-**Next:** the editorial pass (ch 1 to 36 full, 37 to 52 light) per `planning/automation/RUN.md` and `planning/editorial/STATE.md`, per-chapter approval (Dec 4). The handoff's "Next" line has the current chapter.
+**Next:** Arc 4. Its plan in `planning/arc4/` and the bible's "Arc 4 outline" was written before the Dec 4 to Dec 12 rules, so recheck it against them before drafting (the handoff's "Next" line lists what to check). Then write `arc4.md`, starting with ch 53 "Shoes you don't care about".
 
 ## The heart of it (my words)
 THE CONVERSATIONS ARE THE SOUL OF CHAPTERS. ORCHESTRATE THE CHAPTERS BEAUTIFULLY.
 
-Give every interaction a purpose, a distinct voice, and a reason for the characters to engage. Let relationships develop through what people say, what they avoid saying, their disagreements, their humour, and the small ways they respond to each other. Use occasional surprise POVs when they add a perspective the main narration can't provide (the 1st is ch 15, Suga). Above everything, make *Second Serve* feel like a story written by someone who understands and cares about its characters. Let chapters breathe. Let conversations carry the story. Give every character a reason to speak, every scene a reason to exist, and every ending a hook that grows naturally from what happened.
+Give every interaction a purpose, a distinct voice, and a reason for the characters to engage. Let relationships develop through what people say, what they avoid saying, their disagreements, their humour, and the small ways they respond to each other. Use occasional surprise POVs when they add a perspective the main narration can't provide (the 1st is ch 7, Ennoshita). Above everything, make *Second Serve* feel like a story written by someone who understands and cares about its characters. Let chapters breathe. Let conversations carry the story. Give every character a reason to speak, every scene a reason to exist, and every ending a hook that grows naturally from what happened. Study the wiki for how the canon characters talk, and get them right. Nobody shouts at random: capital letters are for real calls and earned roars, and every canon character keeps the core the wiki gives them (Tanaka's is fortitude, not noise) (Ganesh, Dec 12; bible "How these people talk", rule 11).
 
 ## The golden rule (most important)
 Chapters are slow and stretched out, but they must never lag. Every scene earns its length: no idling, no re-explaining, no summary where a scene belongs. Nothing can feel artificial. Every chapter needs soul: characters act from what they want (Soul sheet). The hook at the end comes out of that soul. Target Arc 3 length (about 4,000 to 5,500 words of prose), with no padding.
 
 ## Read before you touch anything
 - `handofff.md`: the hard rules, the status (every revised chapter has a line), the threads and the "Next" line.
-- `story bible.md`: "The heart of the story" (Dec 10) and "Revision of ch 1 to 34" (my decisions) first, then Master prompt, Writing guide, Sho's place on the team, Original nouns (Sho, how the eye and the map grow), Canon and divergence, Soul sheet, POV chapters, Dialogue playbook, and the Arc 1 and Arc 2 outlines.
+- `story bible.md`: "The heart of the story" (Dec 10) and "Revision of ch 1 to 36 (old 1 to 29)" (my decisions) first, then Master prompt, Writing guide, Sho's place on the team, Original nouns (Sho, how the eye and the map grow), Canon and divergence, Soul sheet, POV chapters, Dialogue playbook, and the Arc 1 and Arc 2 outlines.
 - The planning reports in `planning/revision/`: 01 to 05 audits, 06 canon, 07 and 08 soul and conversations plans, 09 structure, 10 fact ledger. **They use the OLD chapter numbers; read them through CHAPTER_MAP.md.**
 - The pace and voice model: `arc3.md` ch 48 to 52, plus the revised ch 1 to 6 in `arc1.md`.
 - The Haikyuu wiki dump: `haikyuufandomcom-20200223-history.xml.7z` in the repo. Extract it into the scratchpad with py7zr in a venv, then split it into 1 text file per article (about 1,243). The manga chapter and match pages are empty stubs; character, team, episode and "List of matches" pages hold the detail.
@@ -37,10 +29,14 @@ Keep every plot beat and every fact a later chapter relies on: who knows what, t
 
 My decisions (Nov 22): **grounded tone**, no status cards, letter grades or named power stages anywhere in or after chapters; growth shows through training results, match performance and coach feedback. **The body earns what the mind knows**: visible, measurable weaknesses in strength, stamina under match conditions, landing mechanics and repeated jumping, fixed over time by training on the page (bible "Body").
 
-My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twice in ch 25 and Sho tools a block with Aone in it; the Nekoma practice match is 3 games; Sho plays the wing (outside hitter), never a hidden opposite; Seijoh plays 2 more matches the afternoon it beats Karasuno; the Inter-High final is 22-25, 23-25; "Observation Haki" is a thought only for Sho, never said aloud by him (Dec 10: Mio says it once in ch 52, her own comparison "From One Piece", and it becomes her notebook name for the eye; it replaced "fast-forward").
+My decisions already made (Nov 13): exam pass line stays 30; Aone stuffs Sho twice in ch 25 and Sho tools a block with Aone in it; the Nekoma practice match is 3 games; Sho plays the wing (outside hitter), never a hidden opposite; Seijoh plays 2 more matches the afternoon it beats Karasuno; the Inter-High final is 22-25, 23-25; "Observation Haki" is only a One Piece joke and the eye isn't really that (Dec 12): it comes up in ch 5 and ch 52 (Mio: "From One Piece") and nowhere else. Everywhere else it is "the eye" or "it".
 
 ## Story rules
 - Sho is an ACE (outside hitter) being built. Receive, defense and the eye are the all-rounder layer of an ace. At least 1 line of the ace in every chapter.
+- Asahi is the ace in Sho's first year; Tanaka moves up one step at a time. Sho comes in for Asahi or Tanaka, sometimes for Tsukishima or Hinata, never for Daichi or Kageyama, with Ukai's reason on the page, and some matches have no Sho sub at all (Ganesh, Dec 12).
+- Sho never sets (Ganesh, Dec 12).
+- No near-truths, ever (Ganesh, Dec 12). Nobody suspects the other life, and the truth stays with Sho until he dies. "In a past life" is said once in the book, to Daichi in ch 2.
+- The eye is a partial awakening that gives him an edge, never a superpower (Ganesh, Dec 12). When he asks for it, it comes, and every ask draws on his stamina; the cost lessens through Arc 3.
 - In ch 1 to 28 the eye fires on its own, about a blink early, never on command (no stage names; Nov 22). It shows the hitter's or setter's body, never where the ball lands; Sho's own tape memory turns a swing into a place. Nobody treats it as shocking; Sho never announces it. One forced fusion in ch 29.
 - THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause: years of volleyball and film changed how his eyes and nerves work, plus something more that came with his second life, which he can't explain (ch 6 gives his guess once; never a lecture). Keep the costs physical: tired or burning eyes, lost depth, headaches, and the read arriving later and less sure when he is worn out. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule.
 - Write "around", never "round", for direction or position ("turned around", "looked around", "came around the corner", "a towel around his neck") (Ganesh, Dec 7). "Round" stays only for a shape or a stage of a tournament ("the round red magnet", "round two") and in "round and round".
@@ -63,6 +59,7 @@ Every line, dialogue or narration, must be plain English a reader understands on
 5. Use everyday English, not foreign phrases, scientific terms or jargon.
 6. Break any of these rules before writing anything barbarous or unnatural.
 7. Check the grammar of every line, dialogue included, before it ships: correct prepositions, articles and word order, the way a native speaker would say it (Ganesh, Dec 10: Mio says "From One Piece.", not "In One Piece."). Casual speech is fine; wrong grammar is not.
+8. No long chained sentences ("and... because... and..."): split them into short ones a reader can follow (Ganesh, Dec 12).
 If a line sounds stiff when read aloud, rewrite it with fuller, natural wording (Ganesh, Dec 8: the old "short words" and "cut every word" rules made drafts clipped and hard to read).
 Lines Ganesh flagged as hard to follow: "...I watched." (ch 10), "He just. Left." (ch 12), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 13).
 
@@ -141,4 +138,4 @@ How to reply to him:
 
 Reply to me in plain, short, direct English. Check your own grammar. Don't paste back long summaries of what you wrote.
 
-Start by reading the files, then take the next chapter from `planning/editorial/STATE.md`.
+Start by reading the files, then take the next step from the handoff's "Next" line.

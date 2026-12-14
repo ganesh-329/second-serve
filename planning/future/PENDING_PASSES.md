@@ -1,6 +1,6 @@
 # Pending passes (logged Dec 11, 2026)
 
-Status: **logged, not started.** Do not start either pass until Ganesh or the coordinator says so. Nothing here changes any chapter yet. More items get appended below as they come up.
+Status: **both passes run, Dec 12.** Ganesh ran the eye pass and the Sho depth pass together on Dec 12, and the fixes are applied to ch 1 to 52. Every decision is in `planning/reviews/eye_and_sho/design.md` (see its Decisions log); read that first. The notes below are the brief and the reader evidence those decisions answered. More items get appended below as they come up.
 
 Timing (Ganesh): fire each pass "at appropriate places, not wait for everything." For example, when the Duet reader-review thread ("Apply the Duet reader reviews") finishes the arc a fix belongs to, or combine both passes. "REMEMBER TO FIRE THEM."
 
@@ -111,7 +111,7 @@ Dec 11, 12:02 UTC (Duet reviews thread):
 
 ## 3. Duet reader notes deferred to these passes
 
-Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 10 (Webnovel ch 91 to 99, book ch 48 to 52). Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
+Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 10 and the final notes (Dec 12; all Duet reader notes applied). The final notes are meant for a new Duet prompt covering the eye, the past life and Sho's depth. Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
 
 Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet.
 
@@ -169,6 +169,18 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 ### Canon notes
 
 - Batch 9: in canon Karasuno kept trying the new quick in camp games; the book's Ukai bans it until it works seven times out of ten. The review thread kept it because it drives ch 47 to 50.
+
+### Final notes (Dec 12, for the new eye / past life / Sho depth Duet prompt)
+
+- Everyone clocks Sho: Ikkei, Akaashi, Kenma and Oikawa all read him as special.
+- Sho overhears too many private talks.
+- The eye comes on request with no cost (ch 44, 48).
+- "Observation Haki" appears in Sho's own thoughts (arc1 twice, arc2 twice) plus Mio's ch 52 line, and reads as a shonen power name.
+- Ch 45 makes Sho too central (aces on purpose, tools a triple block, Tanaka benched).
+
+### For the Duet full review
+
+- Mio's ch 30 first half replays set two from the rail. Kept for now.
 
 ### Threads readers are waiting on (check they pay off)
 

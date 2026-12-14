@@ -1,11 +1,15 @@
 # 03 Ace tactics: how a READER becomes an ACE, skill by skill (Arc 4)
 
+> **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
+
+> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
 
-Agent 3 of 10. Subject: Kiyose Sho, 183 cm, 1st-year receiving outside hitter, Karasuno #13, sub ace for Asahi and Tanaka.
+Agent 3 of 10. Subject: Kiyose Sho, 188 cm, 1st-year receiving outside hitter, Karasuno #13, sub ace for Asahi and Tanaka.
 Stats in force (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C, Block D, Set D, Mentality A. Emperor's Eye: Conditioned (reads hitters and setters, a ghost a blink early, about 0.2s; never the ball after contact; currently not blockers). Meta Vision: Half map, Field map Lv1 planned at Ougiminami. Spike reach about 318 cm (bible), target 325 by the prelims.
 
 Tags: [web: URL] for a fact found in this research or in planning/arc3/04_tactics.md sources; [memory] for something I know but did not verify this session; [estimate] for my own numbers; [unsure] for things I could not pin down. Note for the author: WebFetch to goldmedalsquared.com failed (host not allowed in this session), so GMS material comes from search snippets only.

@@ -2,9 +2,11 @@
 
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
+> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+
 **Dates moved Dec 10:** the weight room opens Mon Aug 5 (ch 53), Obon rest mid-August, ch 54 is Mon Aug 19 to Fri Aug 23, and the 1st stage (ch 55 and 56) is Sat Aug 24 in the summer holidays. The bible's Arc 4 calendar is the current one; dates below that say Aug 19 for ch 53 or Aug 31 for the 1st stage are stale.
 
-Chapter numbers in this file were updated to the new numbering on Nov 14 (see planning/revision/CHAPTER_MAP.md).
+Chapter numbers in this file use the current (Dec 11) numbering (see planning/revision/CHAPTER_MAP.md).
 
 # Arc 4 structure: Spring High Miyagi prelims (agent 10, STRUCTURE)
 
@@ -24,7 +26,7 @@ Tags: [web] and [memory] facts come from the reports that found them (01, 04, 07
 6. **The jump float is the Shimada serve coming back** (he served 3 jump floats in ch 23 with no legs under them). Training from Sep 3; match debut at Johzenji; proven at Wakutani South (Serve C to B card); absent from the Seijoh chapter; once in the final. Decision 2.
 7. **The eye stays off blockers all arc** (05). Tendou is beaten once by the map's pattern break, then beats Sho. Decision 7.
 8. **Johzenji: Suga in for Kageyama and Narita in for Hinata** (09's reading reconciles the bible's "Narita in" with 01's "Suga"). Sho on the bench beside Hinata. Decision 5.
-9. **3 status cards** (05's plan): ch 55 Meta Vision Half map to Field map (Lv1); ch 66 Serve C to B and height 184; ch 74 Power C to B. Section 6.
+9. **3 status cards** (05's plan): ch 55 Meta Vision Half map to Field map (Lv1); ch 66 Serve C to B and height 189; ch 74 Power C to B. Section 6.
 10. **2 surprise POVs: ch 61 Takeda, ch 70 Mio.** An optional 3rd (Ennoshita, ch 66) is flagged and not recommended. Section 7.
 11. **Washijo's camp invitation is the arc's last hook** (Hinata's "And me?"), with Arc 5 deciding the rest. Decision 9.
 
@@ -44,7 +46,7 @@ Tags: [web] and [memory] facts come from the reports that found them (01, 04, 07
 | 4 | Mon Sep 9 to Sun Sep 15 | **1L** | Culture festival Sat-Sun 14-15 [design, optional]; Sun: 320 | opening of 58 |
 | 5 | Mon Sep 16 (holiday) to Sun Sep 22 | CW | Landings on tape earn depth jumps; Kageyama's high ball; Asahi's feet; 321 | 58 |
 | 6 | **Mon Sep 23 (Equinox)** to Sun Sep 29 | CW x3 | Practice match vs Date Tech [invented]; jump ledger 152; **Thu Sep 26: the knee**; Fri on: Takeda's clipboard | 59, 60, 61 |
-| 7 | Mon Sep 30 to Sun Oct 6 | inside 59 | Stairs 0; approach jumps back; Dad's pencil *184. Oct.* (Tue Oct 1); clubs stop Fri Oct 4 | 61 |
+| 7 | Mon Sep 30 to Sun Oct 6 | inside 59 | Stairs 0; approach jumps back; Dad's pencil *189. Oct.* (Tue Oct 1); clubs stop Fri Oct 4 | 61 |
 | 8 | Mon Oct 7 to Sun Oct 13 | **1L**, then CW | Midterms Tue 8 to Fri 11 (1L); Fri night Nordics on the tatami; **Sat Oct 12: Ikkei** | 62 |
 | 9 | Mon Oct 14 (Sports Day) to Sun Oct 20 | CW | High bad ball 6/10 on the whiteboard; Asahi; "That's 10. Go home."; 323 | 63 |
 | 10 | Mon Oct 21 to Thu Oct 24 | 1L, then short CW | Taper (1L); **Thu: porch light 325**; the night before | 64 |
@@ -118,7 +120,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 
 - **Date:** Mon Aug 19, 6:50 a.m. to evening. Summer break, last week.
 - **Canon anchor:** the gap after the camp (canon ch 98, content unconfirmed); canon shows Karasuno training for the 1st preliminary [memory].
-- **Sho wants:** the program his way, written by the man who watched V.League strength coaches for 9 years.
+- **Sho wants:** the program his way, written by the man who watched V.League strength coaches for 8 years.
 - **He does:** brings a list of 14 exercises to the room under the old gym (1 line places it: a half-basement under the back of Karasuno's 1st gym, the baseball club's before they moved; ch 45 and ch 51 already agree). Asks to cross out the stupid drills (the 100 jumps, the stairs with somebody on your back, sit-ups). Ukai lets him cross out those 3, then goes down Sho's own list and crosses out 1: the front squat. "Goblet. Dumbbell. Till I say." Goblet squat with a 10 kg plate, 3 x 8, Ukai watching the left knee on every rep. Takeda writes it down like a diploma. Ukai says the knee rule once, on record: "Anything hurts, you tell me. Before practice. Not after. I don't care if it's nothing." (07's gun on the wall.)
 - **Costs:** the expert gets overruled by the coach on his 1st morning, and takes it.
 - **Changes:** the ace program is on the page, and Ukai is the one deciding it. Ukai pays the line he has owed since ch 45.
@@ -153,7 +155,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Date:** week 2 as 1L at the open (2nd term, class 1-5, Tanaka's pointing drill 8/10 on Thursday, no weight room Friday: "Nothing heavy the day before."); then Sat Aug 31, the 1st stage, morning.
 - **Canon anchor:** ch 99 to 101; vs Ougiminami (wiki spelling Ohgiminami), round 2 after a bye, 25-16, 25-13 [web]; Towada meets Hinata in the toilets [web]; their only 3rd year retired, former captain Akimiya at the rail [web].
 - **Sho wants:** a whole official set on the wing, and the bad ball he has promised away.
-- **He does:** hears Ukai tell Tanaka on the bus (09: "Set 2 vs Ougiminami, Kiyose's in for you." "...Am I hurt?" "You're playing Kakugawa at 2. I want your legs." "Oi, Kiyose. Don't be bad." "I'll try to be a bit bad. So you look good." "DON'T BE NICE TO ME, IT'S WORSE."). Watches set 1 from the bench (25-16). Plays all of set 2. The gym is too loud for his ears; on a free ball he invites the eye on their setter (thin, no file), the eye fires, and for the afterglow a picture he didn't know he was holding stops: Noya a step left of him, Tanaka at the net, every Ougiminami player. Then it starts again, tick, and he moves out of Noya's way without looking (05's scene). Later a bad ball goes up between him and Hinata and the map shows him closer: he shouts "HINATA!" and goes up past it as a 183 cm decoy, and the block follows him. Hinata kills it.
+- **He does:** hears Ukai tell Tanaka on the bus (09: "Set 2 vs Ougiminami, Kiyose's in for you." "...Am I hurt?" "You're playing Kakugawa at 2. I want your legs." "Oi, Kiyose. Don't be bad." "I'll try to be a bit bad. So you look good." "DON'T BE NICE TO ME, IT'S WORSE."). Watches set 1 from the bench (25-16). Plays all of set 2. The gym is too loud for his ears; on a free ball he invites the eye on their setter (thin, no file), the eye fires, and for the afterglow a picture he didn't know he was holding stops: Noya a step left of him, Tanaka at the net, every Ougiminami player. Then it starts again, tick, and he moves out of Noya's way without looking (05's scene). Later a bad ball goes up between him and Hinata and the map shows him closer: he shouts "HINATA!" and goes up past it as a 188 cm decoy, and the block follows him. Hinata kills it.
 - **Costs:** 2 hitting errors, 1 stuffed, served at for 3 rotations; he gives away the ball he wants.
 - **Changes:** Field map Lv1 (the card); bad balls are open from here, so the Seijoh "1 more" will be entirely his.
 - **Eye / map:** 1 invited fire (thin), and the freeze that shows the map exists. Kagura Shingan, once, as a thought.
@@ -168,6 +170,8 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Card 1** after the chapter. Notebook line between matches, the only explanation: *Couldn't hear anything. Knew where Noya-san was anyway. / It stopped when the eye came. That's how I knew it was there.*
 
 ### Ch 56: Nobody measured it (Sho)
+
+> **Ganesh, Dec 12 (full review, call 36): Kakugawa is the prelim match with no Sho on court.** The match beats below (in for Tanaka, the stuff, the tip) move to another match when the Arc 4 work starts; which beats move, and where, is settled with him then.
 
 - **Date:** Sat Aug 31 afternoon, the bus home, Sun Sep 1 evening.
 - **Canon anchor:** ch 102 to 104; vs Kakugawa, group final; set 1 25-22 (Hyakuzawa pulls them within 2; Hinata's quick closes it), set 2 25-19 by inference, ending on **Hinata's block-out off Hyakuzawa's fingertips** (Bokuto's lesson) [web]. Hyakuzawa about 201 cm [memory]. Daichi's soft-block call; Tsukishima's stuff at 17-15 [web snippet via 09].
@@ -190,7 +194,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Date:** Tue Sep 3 to Sun Sep 8.
 - **Canon anchor:** gap. Canon: Shimada coaches Yamaguchi's jump float on Sundays (Arc 2, and Sho introduced them, arc2 ch 26 continuity).
 - **Sho wants:** the serve he parked. In ch 23 he served 3 jump floats with no legs under them ("Get it in. Don't get cute."); in Arc 3 he served a plain flat float because it went where he aimed. The weight room has started on the legs.
-- **He does:** Tuesday morning, toss only: 20 tosses that land on a chalk X in front of his lead foot, then a small hop float. Tanaka, there for his own line shots, chalks the wall without being asked. Saturday: Ukai's 10 bad balls from the far sideline against Narita and Kinoshita, 3/10 (1L: "3." "I know." "I'm telling you anyway."). Sunday behind Shimada Mart: Yamaguchi is already there, and goes still when he sees him. Sho asks Yamaguchi about the wrist. Yamaguchi, surprised to be asked, shows him: heel of the hand, wrist locked, stop the hand. Shimada watches 10 of Sho's and says it plainly: different serve. "Yours is flatter. Lower. A hitter's float."
+- **He does:** Tuesday morning, toss only: 20 tosses that land on a chalk X in front of his lead foot, then a small hop float. Tanaka, there for his own line shots, chalks the wall without being asked. Saturday: Ukai's 10 bad balls from the far sideline against Narita and Kinoshita, 3/10 (1L: "3." "I know." "I'm telling you anyway."). Sunday behind Shimada Mart, the short session as always: Yamaguchi goes still when Sho goes back to the jump float (Ganesh, Dec 12). Sho asks Yamaguchi about the wrist. Yamaguchi, surprised to be asked, shows him: heel of the hand, wrist locked, stop the hand. Shimada watches 10 of Sho's and says it plainly: different serve. "Yours is flatter. Lower. A hitter's float."
 - **Costs:** 4/10, mostly long; the old serve was a gimmick until his legs could carry it.
 - **Changes:** Serve is back in the program; Yamaguchi's float and Sho's are visibly different, said by Shimada, so nobody has to say it again.
 - **Eye / map:** none (1 line: in Saturday's 6 v 6 the map holds without his ears).
@@ -214,7 +218,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Ace beat:** landings 10/10; the back-row ball "higher, off the net"; 321.
 - **Conversations:**
   1. **Yachi and Sho on the step.** Yachi wants to be useful and to belong. She kept the week 1 tape without being asked. "I wasn't sure if I should keep it." "Please keep all of them."
-  2. **Kageyama and Sho at the net** (06 beat 7). Kageyama wants to be a setter people run for. "The 1 from the back. At Fukurodani." "Konoha dug it." "What do you want from it." "Higher. 30 centimeters. And off the net more when it comes from far. I decide at the top. I need the time." "That's slow." "It's slow." "...Tell me if it's wrong. Every time." "Again."
+  2. **Kageyama and Sho at the net** (06 beat 7). Kageyama wants to be a setter people run for. "The run from the back. At Fukurodani. At match point." "They believed it." "Next time I'm setting it. What do you want from it." "Higher. 30 centimeters. And off the net more when it comes from far. I decide at the top. I need the time." "That's slow." "It's slow." "...Tell me if it's wrong. Every time." "Again."
   3. **Asahi and Sho, hitting together.** "I'm copying your feet." "Um. Okay. They're not very good feet."
 - **Protected:** the team's synchronized attack is the team's; Sho is 1 of the approachers. The quick: no notes.
 - **Hook (Tanaka):** Takeda at the door, phone in hand: Date Tech said yes, Monday, the holiday. Ukai: "Kiyose starts set 1. On the wing." Tanaka, from the ball cart: "...Date Tech." He picks up a ball and goes to hit alone. What does Tanaka do with that?
@@ -231,7 +235,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Conversations:**
   1. **Ukai and Sho in the club room.** Ukai wants to be the coach who explains properly when it matters. "Tanaka starts. At the prelims. You know that." ... "When it goes wrong out there, they look at Tanaka. All of them. He yells, and they come back... You're the 1 I put in when I need something to change. That's a job." ... "You're going to want more than that. Good. Keep wanting it."
   2. **Tanaka and Sho at the mop.** Tanaka wants the spot and wants to be generous about it. "Coach told you." "Yes." "You wanted it." "Yes." "I'd want it too. I'm not giving it you." "I know, senpai." "When they've got me, you'll come in and do your weird thing, and I'll go sit down and be angry. And then I'll come back in."
-  3. **Futakuchi, Aone, Koganegawa** (small beats). Futakuchi: "Oh, it's the one who tooled Aone. Do it again, I dare you." Aone nods once after the tool. Koganegawa: "Your arms got bigger! Did they? They did!"
+  3. **Futakuchi, Aone, Koganegawa** (small beats). Futakuchi: "Oh, it's the one who tooled our right side. Do it again, I dare you." Aone nods once after the tool. Koganegawa: "Your arms got bigger! Did they? They did!"
 - **Protected:** Asahi broke Date Tech's wall in ch 25; if Asahi hits against Aone here, it's 1 line and his.
 - **Hook (Sho):** *SHO 2* that night. Under *Play all 3 sets. In a match that counts.* he writes nothing. In the back, the jump ledger: *Mon 23: 152.* Ukai's ceiling is 120.
 
@@ -269,8 +273,8 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 
 ### Ch 62: Ikkei (Sho)
 
-- **Date:** opening 1L: midterms Tue Oct 8 to Fri Oct 11 (Classical 68; Mio puts it on the fridge anyway). The 184 line is already on the door frame from Oct 1 (Mio insisted on the 1st of the month); Sho does the arithmetic once (1 cm in 6 weeks plus 152 jumps a day) and says nothing. Then Fri Oct 11 evening and Sat Oct 12.
-- **Canon anchor:** gap. Fic debt: Ikkei in ch 42: "Bring him back after the camp. I want to see if he's done it." (08 item 13.)
+- **Date:** opening 1L: midterms Tue Oct 8 to Fri Oct 11 (Classical 68; Mio puts it on the fridge anyway). The 189 line is already on the door frame from Oct 1 (Mio insisted on the 1st of the month); Sho does the arithmetic once (1 cm in 6 weeks plus 152 jumps a day) and says nothing. Then Fri Oct 11 evening and Sat Oct 12.
+- **Canon anchor:** gap. Fic debt: Ikkei in ch 42: "Bring him back after the camp. I want to see which half he's in." (08 item 13; line as changed Dec 12, D042-04.)
 - **Sho wants:** to show Ikkei the map, and to hear what the old man sees.
 - **He does:** Friday on the tatami, Dad kneeling on his ankles: the 1st Nordic all the way to the floor under control; Mio counts 3. Saturday Ukai drives him to the community gym with the green roof. Ikkei puts him in the back of the court while 15 children aged 7 to 10 hit whatever they want (Kota gets every ball; the girl in the yellow shirt flinches). Terrible hitters do things that can't happen: the map is right about the court and wrong about Kota twice, and Sho laughs (the seed for Johzenji). Ikkei watches his arm in the warm-up swings and says the word to Keishin, in front of Sho.
 - **Costs:** the map embarrassed by 8-year-olds.
@@ -278,7 +282,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Eye / map:** map vs chaos; no eye.
 - **Ace beat:** Nordic to the floor; Ikkei on the arm.
 - **Conversations:**
-  1. **Ikkei and Sho** (blanket over his knees, dry cough). Ikkei wants to coach again and is sharper than anyone near him. "You didn't look behind you." "I knew where they were." "Hm." Later, the left hand on the left knee, and Ikkei sees it: "Knee?" "It was sore. I told Coach. It's 0." Ikkei looks at Keishin, not at Sho, for a while. (His old teammate on a broken ankle is on the page from Arc 3; never named here.)
+  1. **Ikkei and Sho** (blanket over his knees, dry cough). Ikkei wants to coach again and is sharper than anyone near him. "You didn't look behind you." "I knew where they were." "Hm." Later, the left hand on the left knee, and Ikkei sees it: "Knee?" "It was sore. I told Coach. It's 0." Ikkei looks at Keishin, not at Sho, for a while. (Nothing about Ikkei's past is on the page; the look at Keishin carries it alone. Ganesh, Dec 12.)
   2. **Ikkei and Keishin, Sho present.** "Keishin. You've been using an ace as a passer." "Tanaka starts." "Then you've got 2." Keishin's want is to be good enough for the name; the old man just handed him a decision.
   3. **Dad and Sho on the tatami** (Friday). "Mm." Mio: "That's 1. To the floor." "That was 1." "Write it."
 - **Protected:** Ikkei's lessons to Hinata stay Hinata's (he isn't there today).
@@ -350,7 +354,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Protected:** Daichi's injury and the collision; Tanaka's guilt and his push to Ennoshita; Ennoshita's entrance, doubt, calls and late saves; Hinata vs Nakashima; the last points of set 3. Sho says nothing in huddles.
 - **Bend:** none to the score; set 3's path changes (Karasuno +3 during the serve run, Wakutani back when they serve Ennoshita again).
 - **Hook (Daichi):** outside the first-aid room, gauze on his face. "Ennoshita kept you in the back." "Yes, Captain." "Good. I'm playing tomorrow." "Did the doctor say?" Daichi smiles the smile that ends arguments. Sho goes to get him water.
-- **Card 2** after the chapter: Serve C to B; height 184.
+- **Card 2** after the chapter: Serve C to B; height 189.
 - **Optional POV note:** 09 suggests Ennoshita POV here. Not recommended: the card and the bad-ball swing want Sho's head, and ch 61 and 70 are the arc's surprises.
 
 ### Ch 67: Tall-kun (Sho)
@@ -393,7 +397,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Date:** Seijoh set 3; the corridor; the walk home; night.
 - **Canon anchor:** set 3 26-24 [unsure]; Oikawa brings out Kunimi in the tense stretch [web]; Oikawa's set from outside the court to Iwaizumi, Oikawa's last serve received by Daichi, the quick that ends it [memory]; after the match Karasuno collapse, Seijoh's coach tells Oikawa he played with a worthless team as a joke meaning the opposite [web].
 - **Sho wants:** the ball, after failing, in front of Oikawa.
-- **He does:** in for Asahi in the back row at 14-15. Oikawa's plan shows itself: Seijoh's free balls and digs push Karasuno's 2nd ball bad toward Sho's side, because on a bad ball his approach has to adjust and the adjustment tells. His pipe is stuffed by Iwaizumi and Kindaichi at 16-17. He digs Kyoutani once, into the ceiling lights (the eye on Kyoutani is noisy: the swing is honest and the ball is anywhere). A high back-row ball stuffed at 19-21. Oikawa holds up 2 fingers at the net, smiling. Ukai looks at the paddle. Asahi on the bench with the cap on his bottle. At 21-22, a long rally, the ball comes back ugly; Tanaka at the left calls "KAGEYAMA!"; Sho is behind the 3 m line, and 1 line of Osaka: a setter calling "Matsumoto!" and the hand staying down. His right arm goes up. **"KAGEYAMA! 1 MORE!"** Kageyama sets him the ball they built in September, higher, off the net. He decides at the top: Kyoutani is a step off his spot, the seam is open. It goes in. 22-22. He lands, knee over toe, and goes back to his spot. Asahi back at 23-23; the ending is the canon players'.
+- **He does:** in for Asahi in the back row at 14-15. Oikawa's plan shows itself: Seijoh's free balls and digs push Karasuno's 2nd ball bad toward Sho's side, because on a bad ball his approach has to adjust and the adjustment tells. His pipe is stuffed by Iwaizumi and Kindaichi at 16-17. He digs Kyoutani once, into the ceiling lights (the eye on Kyoutani is noisy: the swing is honest and the ball is anywhere). A high back-row ball stuffed at 19-21. Oikawa holds up 2 fingers at the net, smiling. Ukai looks at the paddle. Asahi on the bench with the cap on his bottle. At 21-22, a long rally, the ball comes back ugly; Tanaka at the left calls "KAGEYAMA!"; Sho is behind the 3 m line, and 1 line of Sendai: a setter calling "Matsumoto!" and the hand staying down. His right arm goes up. **"KAGEYAMA! 1 MORE!"** Kageyama sets him the ball they built in September, higher, off the net. He decides at the top: Kyoutani is a step off his spot, the seam is open. It goes in. 22-22. He lands, knee over toe, and goes back to his spot. Asahi back at 23-23; the ending is the canon players'.
 - **Costs:** 2 public failures in the 3rd years' last tournament, single elimination, his family watching; asking is playing into Oikawa's plan; he takes the ball from Tanaka, who called too; Ukai had looked at the paddle (06 section 5).
 - **Changes:** the 2nd of Satoshi's 2 silences ends. Nobody names it. *SHO 2* that night: he writes the date under *The bad ball. Ask for it.* and under *Play all 3 sets. In a match that counts.*
 - **Eye / map:** 1 on Kyoutani, noisy; the "1 more" is map and arms only.
@@ -499,7 +503,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 | Card | Chapter | Change | Earned on the page by |
 | --- | --- | --- | --- |
 | 1 | 55 | **Meta Vision: Half map to Field map (Lv1)** | Tanaka's pointing drill 6/10 to 8/10 (ch 54 to 55); his ears dead in a loud official gym; the freeze; Noya's rally; the notebook line |
-| 2 | 66 | **Serve: C to B**; **height 183 to 184** (Dad's pencil, Oct 1) | Shimada's serve back from Sep 3; Tanaka's chalk 4/10, 6/10, 8/10 in and 5/10 in the zone; the Johzenji debut (a break, an ace, a net); the Wakutani run (an ace, 2 broken passes) while Karasuno have no Daichi |
+| 2 | 66 | **Serve: C to B**; **height 188 to 189** (Dad's pencil, Oct 1) | Shimada's serve back from Sep 3; Tanaka's chalk 4/10, 6/10, 8/10 in and 5/10 in the zone; the Johzenji debut (a break, an ace, a net); the Wakutani run (an ace, 2 broken passes) while Karasuno have no Daichi |
 | 3 | 74 | **Power: C to B** | Takeda's log (10 kg goblet to 52.5 kg front squat; Nordics from falling at 30 degrees to the floor); 6/10 on the whiteboard; the "1 more" kill at Seijoh; the ball through Ohira's hands in set 4; the platform that held on Ushijima in set 5 |
 
 ```
@@ -673,19 +677,19 @@ Each has a recommendation and a short reason. Options are lettered; the recommen
 
 ## 11. Canon checks for the canon agent (per chapter)
 
-- **53:** Ougiminami venue, Towada and Akimiya details, the 1st quick of the tournament, the match point.
-- **54:** Kakugawa set 2 score; when Daichi calls the soft block; Tsukishima's 17-15 stuff; Hyakuzawa's position (wing, which side he blocks).
-- **63:** which set the nosebleed is in; Suga and Narita's order; Kiyoko's *ganbatte*; Futamata's position.
-- **64:** when in set 1 the collision happens; Nakashima's set 1 ace off Ennoshita; whether Daichi returns; set 3's last point.
-- **65 to 67:** Kyoutani's entry point; Yamaguchi's set 2 run and its end; Kunimi's late entry; Oikawa's off-court set; the last rally; Seijoh's coach's line.
-- **68 to 71:** Tsukishima's injury (set and score); Suga's double switch (set); Yamaguchi's serve in the final (set); Semi's pinch serves; Goshiki's net touch; the last rally and point; Akiteru and Saeko in the stands.
-- **72:** canon's camp invitations and when they're announced; who attends the Miyagi 1st-year camp.
+- **55:** Ougiminami venue, Towada and Akimiya details, the 1st quick of the tournament, the match point.
+- **56:** Kakugawa set 2 score; when Daichi calls the soft block; Tsukishima's 17-15 stuff; Hyakuzawa's position (wing, which side he blocks).
+- **65:** which set the nosebleed is in; Suga and Narita's order; Kiyoko's *ganbatte*; Futamata's position.
+- **66:** when in set 1 the collision happens; Nakashima's set 1 ace off Ennoshita; whether Daichi returns; set 3's last point.
+- **67 to 69:** Kyoutani's entry point; Yamaguchi's set 2 run and its end; Kunimi's late entry; Oikawa's off-court set; the last rally; Seijoh's coach's line.
+- **70 to 73:** Tsukishima's injury (set and score); Suga's double switch (set); Yamaguchi's serve in the final (set); Semi's pinch serves; Goshiki's net touch; the last rally and point; Akiteru and Saeko in the stands.
+- **74:** canon's camp invitations and when they're announced; who attends the Miyagi 1st-year camp.
 
 ---
 
 ## 12. Continuity notes for the writers (from 08, checked against arc3.md today)
 
-- **Already fixed in the text:** the weight room is "under the old gym" in ch 45 (lines 3169, 3415), 49 and 50; Mio's ledger in ch 52 reads *Eyes: 3. 1 by itself. 2 asked.* and "The last day you didn't"; ch 51 says "the night they left"; ch 49's "2 nights ago" is gone. 08's items 1, 4, 5 and 8 need no Arc 4 work.
+- **Already fixed in the text:** the weight room is "under the old gym" in ch 45, 51 and 52; Mio's ledger in ch 52 reads *Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.* and "The last day you didn't"; ch 51 says "the night they left"; ch 49's "2 nights ago" is gone. 08's items 1, 4, 5 and 8 need no Arc 4 work.
 - **Still open:** ch 47's Continuity bullet (line 4094) still says "the fight 2 weeks ago" (3 weeks); the stale bullets in ch 48, 49 and 50 (08 item 7); Sho's honorific for Noya ("Noya-san" in this outline); "1" for the pronoun everywhere in Arc 4.
 - **Say "Mio's notebook" for hers and *SHO 2* for his** every time (08 item 14).
 - **The red flags** (swelling, giving way, locking, night pain) are checked and absent on knee day; the word ACL never appears.

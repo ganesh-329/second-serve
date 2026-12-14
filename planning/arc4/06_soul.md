@@ -1,5 +1,9 @@
 # Agent 6: SOUL. Sho's emotional arc for Arc 4 (Spring High Miyagi prelims), and every main character's want in it
 
+> **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
+
+> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
 Sources read: planning/arc4/BRIEF.md; bible "Master prompt", "Writing guide", "Sho's place on the team", "Canon and divergence", "Soul sheet", "POV chapters", "Eyes as a weapon" (incl. "The ace path", "Soul spine", "Guardrails"), "Arc 3 outline", "Status card plan", "Dialogue playbook", canon timeline Arc 4 rows; handofff.md (status, hard rules, threads); arc3.md ch 39 to 45 in full; arc1.md lines on Osaka and Asahi (ch 1, ch 10, ch 12); arc2.md lines on the knee and Oikawa's brace (ch 22, ch 25, ch 28); planning/arc3/07_soul.md for format.
@@ -10,7 +14,7 @@ Tags: [bible], [ch N] = established in the fic. [memory] = canon detail from mem
 
 ## 0. The starting line (end of ch 45)
 
-- **Body:** 183 cm. Power C, Jump B. Spike reach about 318 (bible target; not yet measured on the page). The forearm bruise from Bokuto's last ball is the size of a hand, purple. His arms "gave a few degrees" [ch 44]. He knows exactly why.
+- **Body:** 188 cm. Power C, Jump B. Spike reach about 318 (bible target; not yet measured on the page). The forearm bruise from Bokuto's last ball is the size of a hand, purple. His arms "gave a few degrees" [ch 44]. He knows exactly why.
 - **Mind:** Mentality A. He laughed up the hill after losing. The eye is a muscle now (Conditioned), tired like legs, nothing more. He refused the analyst's job to Nekomata's face ("I'd rather play") and caught his thumb making the rewind motion [ch 39].
 - **What he said aloud for the 1st time in this life:** "Matsumoto. Number 5... His knee." To Hinata, on a step, with his left hand on his left knee [ch 45]. Hinata: "I'll remember him."
 - **Promises on the books:** hand up at the burning (barely used); Coach 1st, same day; Mom the same day; Mio "all of it" after; *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* (SHO 2, page 1).
@@ -186,8 +190,9 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 
 > "Oi."
 > "Yes."
-> "The 1 from the back. At Fukurodani. At match point."
-> "Konoha dug it."
+> "The run from the back. At Fukurodani. At match point."
+> "They believed it."
+> "Next time I'm setting it."
 > "What do you want from it."
 > "Higher. 30 centimeters. And off the net more when it comes from far. I decide at the top. I need the time."
 > Kageyama frowned at the net, as if it had said that. "That's slow."
@@ -215,7 +220,7 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 
 **Beat 11. Hinata's bad ball (day 1, vs Ougiminami)**
 - Field map Lv1 forms here (power agent). The map shows him the whole court, and in it, Hinata running for the bad ball. Sho is closer. The ball would be his.
-- He shouts "HINATA!" and goes up past it as the decoy, a 183 cm decoy, and Ougiminami's block follows him. Hinata kills it.
+- He shouts "HINATA!" and goes up past it as the decoy, a 188 cm decoy, and Ougiminami's block follows him. Hinata kills it.
 - Pays "the next bad 1 is mine" [ch 43, ch 44] in the 1st match that counts, freely. The giving costs him nothing he says; he wanted it.
 
 > Hinata landed and turned round and stared at him.
@@ -473,7 +478,7 @@ Hinata, mid-practice, sweating:
 - **Puddings:** 1 reversal (Mio pays him, beat 10). No new running ledger.
 - **Dad's chalk and boxes:** chalk (beat 2), 40 box (beat 3), 30 box "For landings" (beat 9). Dad in the stands at Seijoh and the final, newspaper folded small.
 - **Mom:** food is the program. Up earlier for a 2nd onigiri for after the 7 a.m. lift (never mentioned by anyone). "Left," on the knee morning. The calendar at the end.
-- **Dad's pencil:** a new door-frame line near the end (184?) only if the power agent wants a height change; otherwise skip.
+- **Dad's pencil:** a new door-frame line near the end (189?) only if the power agent wants a height change; otherwise skip.
 
 ---
 
