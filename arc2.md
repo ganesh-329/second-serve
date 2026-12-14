@@ -1476,8 +1476,6 @@ Then he went to Karasuno's box, the one that was empty except for one small dot,
 
 *Round two,* thought Sho. *The big guy has a face like a stone Buddha. I want to see Asahi-san hit against him.*
 
-He put the notebook away and went down the stairs.
-
 **Continuity (ch 23)**
 
 - Canon covered (ch 37 to 41, ep 14 to 16): Kageyama and Hinata's race to the gym (Kageyama claims 31 wins, 30 losses, 1 draw; Hinata says 32); Tanaka's bag for Hinata on the bus; Tokonami reading the board and calling Karasuno the Fallen Champions / Flightless Crows; Tanaka and Noya looming; Ikejiri (#4) spotting Daichi, Daichi walking on; the Salonpas smell; Date Tech in the hallway: Aone points at Asahi, Noya steps in, Asahi holds him back, captain Moniwa apologizes, Futakuchi pushes Aone away and says "be ready for the rematch"; Suga calls Asahi brave; Hinata's "shaving" for "shaking"; Asahi's scariest-experience advice and Hinata remembering Kageyama's face; Seijoh's arrival, Iwaizumi hitting Oikawa with a ball, Oikawa's cheerful greeting; Ukai's "who gets over nerves first"; Takeda's "flightless crows back in the air"; Tanaka scores first, the referee warns Daichi over Tanaka and Noya's yelling; Asahi through a 3-man block; the quick silences the arena; Hinata serves at 23-12, Ikejiri can't pass it (24-12), then Daichi and Tsukishima block Ikejiri for 25-12; set 2 at 17-8 with Kageyama's 5 aces; Tokonami's 2nd timeout at 21-12; 24-13 match point, Tokonami's quick for 24-14, Noya angry, Daichi "we'll get the next one"; Daichi's right-side spike for 25-14; Ikejiri asks Daichi to win for them (seen from a distance); Hinata staring at his hand.
@@ -1906,7 +1904,7 @@ Hinata went back to the middle, crouched, and put his hands up.
 
 Sho took the notebook out of his back pocket. Under Date Tech he'd written *read and commit* the night before, and crossed out *read* at the railing upstairs. He wrote it back in.
 
-He put the notebook away. On the far side, the big one crouched in the middle with his hands in front of his face, and the drum started up again.
+On the far side, the big one crouched in the middle with his hands in front of his face, and the drum started up again.
 
 **Continuity (ch 24)**
 
@@ -3228,8 +3226,6 @@ Sho took Suga's jacket off his shoulder and held it out. Suga took it. "Thanks, 
 On the other side of the court, Oikawa sat at the end of Seijoh's bench by himself, with a towel over his head and his elbows on his knees. The rest of Seijoh stood in a circle without him. When he lifted the towel he was looking at Suga.
 
 Sho opened his notebook. Under Seijoh he had four lines now, written small and close together. Ukai was crouched in front of Suga and Kageyama with the paper for the next set on his knee. There were maybe two minutes left.
-
-Sho closed the notebook and put it away.
 
 **Continuity (ch 27)**
 
