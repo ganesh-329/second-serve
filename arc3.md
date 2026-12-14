@@ -2959,7 +2959,7 @@ Everything about Bokuto came at him at once as Bokuto hung over the net. A blink
 
 He was already going, three steps back and to the right, toward the stage. He got there with time to turn around and wait, and look up, and watch the ball come off Kuroo's fingertips exactly where it had come off before, and look at it all the way down onto his arms, the long still look, Yaku's look. It fell into his arms and he gave with it, soft, and it went up, high and slow, to the setter's spot.
 
-Kuroo, coming down, didn't have to move. He caught it at chest height, and stood holding it, and turned around to look at Sho.
+Kuroo, coming down, didn't have to move. He caught it at chest height, and stood holding it.
 
 On the other side of the net, Akaashi had gone very still. Before Kuroo had rolled the ball back under the net, before Bokuto had started shouting, Akaashi was looking across the court at Sho, and he went on looking while Kuroo rolled the ball to his feet and while he picked it up.
 
