@@ -8,7 +8,7 @@ At dinner Tsukishima wasn't at Karasuno's table. Yamaguchi was, in his usual pla
 
 Sho saw it, ate his rice, and at 7:40 went to the third gym.
 
-He went the back way, past the side of the dorm. Round the corner, out of the light from the windows, Yamaguchi's voice came out of the dark, louder than Sho had ever heard it. "...so where's your pride, Tsukki?"
+He went the back way, past the side of the dorm. Around the corner, out of the light from the windows, Yamaguchi's voice came out of the dark, louder than Sho had ever heard it. "...so where's your pride, Tsukki?"
 
 Tsukishima answered without raising his voice at all. "It's just a club."
 
@@ -50,7 +50,7 @@ On the other side of the net, Akaashi had gone very still. Before Kuroo had roll
 
 "Three!" Bokuto roared. "THAT WAS MY BEST FINGERTIP ONE! AKAASHI, HE GOT MY BEST FINGERTIP ONE!"
 
-The noise came back. Sho stood by the stage with the ball's warmth still on his forearms. His eyes felt clear and wide, with no ache behind them.
+The noise came back. Sho stood by the stage with the ball's warmth still on his forearms. His eyes felt clear and wide, with no ache behind them. Then the tiredness came, all at once, down the backs of his legs, as if he'd played a set and not one dig.
 
 He didn't ask again. He dug three more that night off the edge of Kuroo's shadow, the ordinary way. Six in all.
 

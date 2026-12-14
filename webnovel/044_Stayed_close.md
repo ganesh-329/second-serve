@@ -170,6 +170,8 @@ At the net the big one stopped in front of Hinata and held out his hand. Hinata 
 
 In the hallway afterward the team stood around the vending machines in their track jackets with towels around their necks. Kiyoko went down the line collecting the bibs. Asahi was still red in the face. Nishinoya and Hinata were going on at him about the last ball, and he kept rubbing the back of his neck.
 
+*His foot,* thought Sho. *Match point, and Noya-san kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
+
 "I'm the ace, but..." Asahi said. "Everyone out there was a hero. Really."
 
 Hinata turned around to Suga. "That was Suga-san's idea! He told us before the match! Hold the jump half a beat and they go up too early!"
@@ -179,8 +181,6 @@ Suga was folding his towel. He smiled at Hinata, then looked back at the court t
 Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 
 "Yeah," said Suga, and pulled his jacket on.
-
-*His foot,* thought Sho. *Match point, and Noya-san kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
 
 ---
 

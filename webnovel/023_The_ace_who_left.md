@@ -140,10 +140,10 @@ Tanaka walked a few more steps. The bun was gone, and he folded the paper around
 
 "The bad one," he said. "When everything's gone wrong. Nobody's passed it right and Suga-san's running backward and he just throws it up as high as he can, out to the left, and everybody knows it's going to Asahi-san because there isn't anybody else. He used to shout for those. Suga-san's name. From the back of the court. You could hear him over everything."
 
+*The bad one. When everything's gone wrong.* Satoshi had hit that ball for years, the one you couldn't hide from, because there was nobody else to throw it to. A team had one of those. One person.
+
 Nobody spoke after that until the next corner.
 
 "Was he cool?" said Hinata. "When he hit those?"
 
 Tanaka laughed, a short real one, and put him in a headlock. "He was SO cool," he said, into Hinata's hair, and Hinata yelled, and Kageyama stepped around them both and kept walking, and Sho followed with the milk.
-
-*The bad one. When everything's gone wrong.* Satoshi had hit that ball for years, the one you couldn't hide from, because there was nobody else to throw it to. A team had one of those. One person.

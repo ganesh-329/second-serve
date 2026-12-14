@@ -208,6 +208,6 @@ Then Oikawa leaned in to the circle and talked, and the players around him nodde
 
 Hinata was drinking water. He didn't notice.
 
-Kageyama saw it. He had a bottle in his hand and wasn't drinking from it. He was staring across the net at the Seijoh circle.
+He watched the hitters, the way Ukai had said. Kindaichi, Iwaizumi, the number 3, Kunimi. They were all nodding.
 
-Sho noticed too. He watched the hitters, the way Ukai had said. Kindaichi, Iwaizumi, the number 3, Kunimi. They were all nodding.
+Kageyama saw it. He had a bottle in his hand and wasn't drinking from it. He was staring across the net at the Seijoh circle.

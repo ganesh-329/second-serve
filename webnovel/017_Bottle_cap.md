@@ -210,6 +210,6 @@ Kageyama ran under it and set Tanaka on the left, and Tanaka hit it straight dow
 
 16-15.
 
-Number 4 landed and looked across the net, past the block, at the back row. At Sho. He frowned. It was an honest frown, the frown of somebody who'd hit that ball cross a lot of times and seen it come back up less often than he liked.
+Sho's forearms were stinging. That hand going back behind the head, all the way, so nobody could see what it was going to do until it did it. *I'm having that again,* he thought.
 
-Sho looked back at him with his forearms stinging. That hand going back behind the head, all the way, so nobody could see what it was going to do until it did it. *I'm having that again,* he thought.
+Across the net, number 4 had landed and was looking past the block at the back row. At Sho. He frowned. It was an honest frown, the frown of somebody who'd hit that ball cross a lot of times and seen it come back up less often than he liked.

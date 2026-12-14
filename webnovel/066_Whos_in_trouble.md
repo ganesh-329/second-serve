@@ -106,7 +106,7 @@ Suga had to take a step in for it.
 
 "Keep calling," said Ukai, from the chair.
 
-Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Sho looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way round. "They're always short," he said.
+Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Sho looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way around. "They're always short," he said.
 
 The line went around again, and again. On the third time around Sho noticed that Noya, after each of his passes, turned his head a little toward the back of the court to wait for the call. When it came, "Noya-san, good," he punched the air, low, by his hip.
 

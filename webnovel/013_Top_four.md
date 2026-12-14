@@ -126,7 +126,7 @@ Then something older came up under it, from the analyst room at 2 a.m.: a patter
 
 He opened the gray notebook and wrote the date at the top of the first page. Under it he started to write a name, and wrote it in the wrong characters, 日名田, because he'd only ever heard it shouted, and crossed it out and wrote it again in kana. Under that he drew Hinata's run-up in arrows, three of them, the last two almost on top of each other.
 
-> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw everything on the hitter at once, hitting arm first. Knew the swing about 1 blink early. Body moved, too slow. Swing went deep left.
+> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw everything on the hitter at once, hitting arm first. Knew the swing about 1 blink early. Froze. Then moved, too slow. Swing went deep left.
 >
 > **Event 2.** Set 1, 23-20. *Hinata*, cut-across freak quick. Same thing. Moved before contact. Dug it.
 >

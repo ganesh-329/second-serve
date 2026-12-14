@@ -16,9 +16,9 @@ Hinata landed and stared at it.
 
 "YOU DID IT!" Bokuto picked Hinata up around the middle and swung him in a circle. "THAT'S IT! THAT'S THE ONE!"
 
-Tsukishima stood at the net and looked at the ball by the post, and then at Hinata, being swung around, and pushed his glasses up, and one corner of his mouth started to go up before he stopped it.
-
 On the stage, Sho found he was grinning so hard his face ached.
+
+Tsukishima stood at the net and looked at the ball by the post, and then at Hinata, being swung around, and pushed his glasses up, and one corner of his mouth started to go up before he stopped it.
 
 ---
 

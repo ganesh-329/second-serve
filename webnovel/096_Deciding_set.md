@@ -36,6 +36,8 @@ The second time Kageyama set him, at 5-6, Sho went up and saw the hands come, bi
 
 Bokuto rotated to the back row at 7-8. Sho had been waiting for that.
 
+He asked before the serve. *If you'd like to come.* Nothing came. The noise of two courts stayed exactly as loud, and Akaashi was only a setter at the net with his hands low.
+
 With Bokuto at the back, Akaashi stopped being a setter with one answer and became a setter with four. Three hitters at the net, and Bokuto himself from behind the three-meter line, a pipe up the middle, if he wanted it. Sho had a week of Bokuto in his head. Of the other three he had two sets.
 
 Akaashi seemed to know that. At 7-9 he set Konoha a ball that looked, all the way up, like it was going tight for cross. Sho went to the cross. The ball drifted out toward the antenna at the very top, and Konoha hit it down the line past Sho's right hand.
@@ -48,7 +50,7 @@ Sho stood there and breathed. He was in the back row. Fukurodani's server was wa
 
 He looked at Akaashi. Only at Akaashi: the hands, low and ready, the shoulders, the place where the ball would come down onto his fingers. He let the rest of the court go soft at the edges.
 
-*If you'd like to come.*
+*If you'd like to come,* he thought again.
 
 It came the way it had come twice already that day, slower now, like somebody he knew sitting down beside him on a bench, and the noise of two courts went thin, and everything about Akaashi, on the far side of the net, came at him at once.
 

@@ -20,7 +20,7 @@ Hinata was going to hit it hard, at an angle across the court, into the back cor
 
 It was like knowing the end of a sentence before someone finishes saying it. Nobody else had heard the gym go quiet.
 
-Sho was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. His legs went before he told them to, sprinting left along the back line toward the empty corner.
+Sho was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. For a long second his legs didn't move. He knew where it was going, and he stood there knowing it. Then they went all at once, sprinting left along the back line toward the empty corner.
 
 They were too slow.
 

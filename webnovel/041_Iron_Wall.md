@@ -208,7 +208,7 @@ Takeda-sensei wrote, saying it under his breath as he went. "Watch the set. Then
 
 Karasuno served. The rally came back to them, and Kageyama set Tsukishima a quick in the middle. The eye fired.
 
-It came the way it always did, on its own. The gym noise thinned out, and for a second everything about the big one reached Sho at once: his feet, his shoulders, his eyes on Tsukishima. Sho knew where his hands were going a blink before they went, up and over the tape.
+It came on its own. It always had, the times it came at all. The gym noise thinned out, and for a second everything about the big one reached Sho at once: his feet, his shoulders, his eyes on Tsukishima. Sho knew where his hands were going a blink before they went, up and over the tape.
 
 They were already on their way. Same feet, same hands, same height. The big one moved at the same moment Sho knew it, so knowing gave him nothing.
 

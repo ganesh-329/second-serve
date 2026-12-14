@@ -168,7 +168,7 @@ Sho held the milk. For eight years he had sat in a dark room watching other peop
 
 *One set,* he thought. *I said one set.*
 
-The buzzer went for the end of the break. Close, above and behind him, at the rail of the second floor right over Karasuno's bench, a long way around from where she'd stood all morning, over the drums and the girls and everything else, a voice he had known for ten years shouted his name.
+The buzzer went for the end of the break. Above and behind him, at the second-floor rail right over Karasuno's bench, a long way around from where she'd stood all morning, a voice he had known for ten years shouted his name over the drums.
 
 "SHO!"
 

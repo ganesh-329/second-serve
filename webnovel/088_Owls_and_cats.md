@@ -88,7 +88,7 @@ On the court, Akaashi was picking up balls. Bokuto was trying to teach Lev how t
 
 What was his?
 
-He couldn't say the eye. He had never named it out loud to anybody, and even Mio, who knew it was there and kept its score, only called it *eyes*.
+He couldn't say the eye. He had said it out loud to nobody but Mio, and even Mio, who knew it was there and kept its score, still called it *eyes*.
 
 "I'm good at receive," he started, and stopped. Hinata was looking at him the way he looked at a ball he was about to hit.
 

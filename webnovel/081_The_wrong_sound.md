@@ -50,7 +50,7 @@ He dug it. It went up wild, toward the bench, and Noya ran it down and scooped i
 
 Sho got up off the floor, stood in his spot and waited again.
 
-His eyes felt the way his legs felt after a good warm-up: used, and warm, and ready for more. The eye had let go of #1 now, the way it always did in the end, but it had held for two whole rallies, on its own, and there was nothing behind his eyes at all.
+His eyes felt fine, warm and used. His legs didn't. The eye had let go of #1 now, the way it always did in the end, but it had held for two whole rallies, on its own, and his thighs had gone heavy under him, as if those two rallies had been a whole set.
 
 Ubugawa won it 25-21. The rotation came around and Tanaka came back on for the last two points; Sho went to the bench, and Ukai, with his eyes still on the game, said, "Who told you to serve at number 9?"
 
@@ -88,13 +88,13 @@ The line went quiet.
 
 "Nowhere?"
 
-"Nowhere. Not after the first one, and not after the second."
+"Nowhere. Not after the first one, and not after the second. I was tired after, though. Like after a whole set."
 
 He heard her pencil. It went on longer than *nowhere* needed.
 
 "What did you write?"
 
-"Eyes: 2 rallies," Mio read out. "Hurt: 0." A pause. "And I drew a circle around the 0. A big circle."
+"Eyes: 2 rallies," Mio read out. "Hurt: 0. Tired: yes." A pause. "And I drew a circle around the 0. A big circle."
 
 ---
 

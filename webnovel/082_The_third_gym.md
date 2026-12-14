@@ -152,7 +152,7 @@ Sho had sulked like that, once. At nineteen, in a white shirt with a navy 5 on i
 
 Kuroo got up off the floor, dusting his shorts, and went back to the net.
 
-Twenty balls later Bokuto hit one through Lev's hands so hard, and afterward lay down flat on the floor with his arms out, grinning up at the lights. Lev asked him why he never tipped, when tipping was so much easier.
+Twenty balls later Bokuto hit one through Lev's hands, hard, and afterward lay down flat on the floor with his arms out, grinning up at the lights. Lev asked him why he never tipped, when tipping was so much easier.
 
 "I tip when it's boring," said Bokuto, to the lights. "The big one, you hit. That's the whole point of the big one."
 

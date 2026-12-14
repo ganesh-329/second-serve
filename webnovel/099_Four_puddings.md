@@ -138,13 +138,13 @@ Scratch. She wrote it down. He could read it upside down: *ARMS. Monday. Room. 1
 
 "What about your eyes?" said Mio.
 
-"It came three times. Once by itself, against Shinzen. The other two times I made it happen on purpose. It didn't hurt. The last one came slower. I was tired by then."
+"It came three times. Once by itself, against Shinzen. Twice when I asked. Once I asked and it didn't come at all. It didn't hurt. The last one came slower. I was tired by then."
 
 "Who on?"
 
 "Shinzen's setter. Nekoma's loud one. And Akaashi-san, Fukurodani's setter, in the third set."
 
-Scratch. *Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.*
+Scratch. *Eyes: 3. 1 by itself. 2 asked. 1 asked, didn't come. Didn't hurt.*
 
 "What does it look like?" said Mio.
 

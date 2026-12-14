@@ -126,7 +126,7 @@ Kenma rose. He waited at the top for Sho's heels. They came down, deep.
 
 Sho was already coming forward. He'd heard it before he'd seen the ball move, and his weight was already on the front of his feet, and he went three steps in and threw himself flat and got one arm under the ball a hand's width off the floor in front of Tsukishima's feet.
 
-It went up. Tsukishima, who had turned around to watch it drop, caught Sho's eye from above, once, and gave him a small nod, the first Sho had ever had from him, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
+It went up. Tsukishima, who had turned around to watch it drop, looked at the ball, then at Sho, with no expression at all, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
 
 15-15.
 
