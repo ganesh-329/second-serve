@@ -108,7 +108,7 @@ Suga had to take a step in for it.
 
 "Keep calling," said Ukai, from the chair.
 
-Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Sho looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way round. "They're always short," he said.
+Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Sho looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way around. "They're always short," he said.
 
 The line went around again, and again. On the third time around Sho noticed that Noya, after each of his passes, turned his head a little toward the back of the court to wait for the call. When it came, "Noya-san, good," he punched the air, low, by his hip.
 
@@ -1945,7 +1945,7 @@ Sho waited. Kageyama was one of those people you had to wait for.
 
 Tuesday, the evening Hinata had gone off in the van. Sho kept his face straight. He could tell there was more to it from how stiffly Kageyama was holding the bottle.
 
-"I asked him how to do it. He laughed. So I bowed." Kageyama's hand tightened on the bottle. "I kept bowing until he stopped laughing. He took a picture." "He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.' Then he asked about you."
+"I asked him how to do it. He laughed. So I bowed." Kageyama's hand tightened on the bottle. "I kept bowing until he stopped laughing. He took a picture. He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.' Then he asked about you."
 
 "About me?"
 
@@ -2628,7 +2628,7 @@ He dug it. It went up wild, toward the bench, and Noya ran it down and scooped i
 
 Sho got up off the floor, stood in his spot and waited again.
 
-His eyes felt the way his legs felt after a good warm-up: used, and warm, and ready for more. The eye had let go of #1 now, the way it always did in the end, but it had held for two whole rallies, on its own, and there was nothing behind his eyes at all.
+His eyes felt fine, warm and used. His legs didn't. The eye had let go of #1 now, the way it always did in the end, but it had held for two whole rallies, on its own, and his thighs had gone heavy under him, as if those two rallies had been a whole set.
 
 Ubugawa won it 25-21. The rotation came around and Tanaka came back on for the last two points; Sho went to the bench, and Ukai, with his eyes still on the game, said, "Who told you to serve at number 9?"
 
@@ -2666,13 +2666,13 @@ The line went quiet.
 
 "Nowhere?"
 
-"Nowhere. Not after the first one, and not after the second."
+"Nowhere. Not after the first one, and not after the second. I was tired after, though. Like after a whole set."
 
 He heard her pencil. It went on longer than *nowhere* needed.
 
 "What did you write?"
 
-"Eyes: 2 rallies," Mio read out. "Hurt: 0." A pause. "And I drew a circle around the 0. A big circle."
+"Eyes: 2 rallies," Mio read out. "Hurt: 0. Tired: yes." A pause. "And I drew a circle around the 0. A big circle."
 
 ---
 
@@ -2743,7 +2743,7 @@ He went.
 - **Day 2, 6 a.m.:** "Please bully me too. The same as Lev. I'll be quieter than him." "Why?" "Because you're the best receiver at this camp. And I'm not very good." **Yaku: "You're Karasuno's 13. The one who goes still... Kenma told Kuroo on the train, and Kuroo told everybody."** **Lev: "Are you sure you're a first year? You play like an old man." "Thank you."** (Lev's line, used once.)
 - **Yaku's 10** (tape a little right of center; a miss = back to 1; Lev's record two, "It's three!"). Day 2 best 3. **Yaku: "You see it fine... Your feet are late... Everybody stops. Liberos stop. But we stop *there*. Where it's going to land. You go while you're still looking. Feet first. You stop when you get there... look at it again. Once. A long look."** (Squares with Ikkei: the stop is fine; where you stop matters.) Satoshi's reports: *Good reader. Feet late.* about 100 receivers; drew the arrow and left it there.
 - **Ubugawa, day 2 afternoon (canon: jump-serve school; captain: "a hundred serves each after practice. Every day."):** Sho heard #9 (2nd year, stocky) "thud" about 1 in 3. **In at 14-17 for Tanaka (legs gone from the hill), serving on entry (Sogeking debut): ace off #9 (15-17); 2nd serve a meter long (15-18).** **Counter: Ubugawa served the new sub: shank into the net (15-19), high off the net (15-20; Noya: "Feet!"), then a pass to Kageyama (16-20).** **The eye: 19-22, #1 (3rd year ace) cross; Sho ruled out line and tip; the eye read cross and Sho read the depth from the arm; dug; Asahi scored 20-22; no sting. Karasuno served; Ubugawa set #1 again; the eye was still on #1 ("faint, the gym still a little quieter than it should be"); line; Sho dug it wild; Noya kept it; Ubugawa scored 20-23. No sting: "used, and warm, and ready for more."** Ubugawa won 25-21; Tanaka back for the last points. Ukai: "Who told you to serve at number 9?" "His platform sounds wrong in warm-up." "Sounds." "Hm. Keep doing it. And get your feet sorted. They found you in two serves." Sho muttering his footwork up the hill (Dec 12, V043-06).
-- **Day 2 call (9:30, bench outside the dining hall, moths):** 5 games, 5 lost, 5 hills. Mio wanted Lev's height in centimeters, to write down (Dec 12, V043-07). **"It stayed for 2 rallies. On its own. It's never done 2 on its own."** (ch 29's forced 11 rallies were forced.) "Where did it hurt?" **"Nowhere."** Mio: *Eyes: 2 rallies. Hurt: 0.* (a big circle around the 0).
+- **Day 2 call (9:30, bench outside the dining hall, moths):** 5 games, 5 lost, 5 hills. Mio wanted Lev's height in centimeters, to write down (Dec 12, V043-07). **"It stayed for 2 rallies. On its own. It's never done 2 on its own."** (ch 29's forced 11 rallies were forced.) "Where did it hurt?" **"Nowhere."** "I was tired after, though. Like after a whole set." Mio: *Eyes: 2 rallies. Hurt: 0. Tired: yes.* (a big circle around the 0).
 - **Day 3, 6:05: Yaku's 10 complete** (feet first; heels down when already there; the 9th the hardest serve of the week at his chest; the 10th rolled half a step off the tape). Lev: "WHAT? In a ROW?" **Yaku: "Again tomorrow. Or it was luck."**
 - **Night 3, the 3rd gym (canon venue; Kuroo mentioned it at the gate as bait):** Bokuto: "HEY! YOU! 13!... The one who got my best one in Tokyo!... We need a digger! Kuroo's useless at it and your tall blond one with the glasses won't stay!... You stood in the wrong place three times on the first day, I saw!... I'll give you fifty of them!" Akaashi: "Bokuto-san. He's just had a bath." "He can have another one!" **Sho went.**
 - Bible note: Kagemane (Kuroo's "stand in my shadow") now debuts in ch 44.
@@ -2907,7 +2907,7 @@ Sho had sulked like that, once. At nineteen, in a white shirt with a navy 5 on i
 
 Kuroo got up off the floor, dusting his shorts, and went back to the net.
 
-Twenty balls later Bokuto hit one through Lev's hands so hard, and afterward lay down flat on the floor with his arms out, grinning up at the lights. Lev asked him why he never tipped, when tipping was so much easier.
+Twenty balls later Bokuto hit one through Lev's hands, hard, and afterward lay down flat on the floor with his arms out, grinning up at the lights. Lev asked him why he never tipped, when tipping was so much easier.
 
 "I tip when it's boring," said Bokuto, to the lights. "The big one, you hit. That's the whole point of the big one."
 
@@ -2923,7 +2923,7 @@ At dinner Tsukishima wasn't at Karasuno's table. Yamaguchi was, in his usual pla
 
 Sho saw it, ate his rice, and at 7:40 went to the third gym.
 
-He went the back way, past the side of the dorm. Round the corner, out of the light from the windows, Yamaguchi's voice came out of the dark, louder than Sho had ever heard it. "...so where's your pride, Tsukki?"
+He went the back way, past the side of the dorm. Around the corner, out of the light from the windows, Yamaguchi's voice came out of the dark, louder than Sho had ever heard it. "...so where's your pride, Tsukki?"
 
 Tsukishima answered without raising his voice at all. "It's just a club."
 
@@ -2965,7 +2965,7 @@ On the other side of the net, Akaashi had gone very still. Before Kuroo had roll
 
 "Three!" Bokuto roared. "THAT WAS MY BEST FINGERTIP ONE! AKAASHI, HE GOT MY BEST FINGERTIP ONE!"
 
-The noise came back. Sho stood by the stage with the ball's warmth still on his forearms. His eyes felt clear and wide, with no ache behind them.
+The noise came back. Sho stood by the stage with the ball's warmth still on his forearms. His eyes felt clear and wide, with no ache behind them. Then the tiredness came, all at once, down the backs of his legs, as if he'd played a set and not one dig.
 
 He didn't ask again. He dug three more that night off the edge of Kuroo's shadow, the ordinary way. Six in all.
 
@@ -3998,7 +3998,7 @@ On the court, Akaashi was picking up balls. Bokuto was trying to teach Lev how t
 
 What was his?
 
-He couldn't say the eye. He had never named it out loud to anybody, and even Mio, who knew it was there and kept its score, only called it *eyes*.
+He couldn't say the eye. He had said it out loud to nobody but Mio, and even Mio, who knew it was there and kept its score, still called it *eyes*.
 
 "I'm good at receive," he started, and stopped. Hinata was looking at him the way he looked at a ball he was about to hit.
 
@@ -4042,9 +4042,9 @@ Hinata landed and stared at it.
 
 "YOU DID IT!" Bokuto picked Hinata up around the middle and swung him in a circle. "THAT'S IT! THAT'S THE ONE!"
 
-Tsukishima stood at the net and looked at the ball by the post, and then at Hinata, being swung around, and pushed his glasses up, and one corner of his mouth started to go up before he stopped it.
-
 On the stage, Sho found he was grinning so hard his face ached.
+
+Tsukishima stood at the net and looked at the ball by the post, and then at Hinata, being swung around, and pushed his glasses up, and one corner of his mouth started to go up before he stopped it.
 
 ---
 
@@ -4568,7 +4568,7 @@ Kenma rose. He waited at the top for Sho's heels. They came down, deep.
 
 Sho was already coming forward. He'd heard it before he'd seen the ball move, and his weight was already on the front of his feet, and he went three steps in and threw himself flat and got one arm under the ball a hand's width off the floor in front of Tsukishima's feet.
 
-It went up. Tsukishima, who had turned around to watch it drop, caught Sho's eye from above, once, and gave him a small nod, the first Sho had ever had from him, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
+It went up. Tsukishima, who had turned around to watch it drop, looked at the ball, then at Sho, with no expression at all, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
 
 15-15.
 
@@ -5048,6 +5048,8 @@ The second time Kageyama set him, at 5-6, Sho went up and saw the hands come, bi
 
 Bokuto rotated to the back row at 7-8. Sho had been waiting for that.
 
+He asked before the serve. *If you'd like to come.* Nothing came. The noise of two courts stayed exactly as loud, and Akaashi was only a setter at the net with his hands low.
+
 With Bokuto at the back, Akaashi stopped being a setter with one answer and became a setter with four. Three hitters at the net, and Bokuto himself from behind the three-meter line, a pipe up the middle, if he wanted it. Sho had a week of Bokuto in his head. Of the other three he had two sets.
 
 Akaashi seemed to know that. At 7-9 he set Konoha a ball that looked, all the way up, like it was going tight for cross. Sho went to the cross. The ball drifted out toward the antenna at the very top, and Konoha hit it down the line past Sho's right hand.
@@ -5060,7 +5062,7 @@ Sho stood there and breathed. He was in the back row. Fukurodani's server was wa
 
 He looked at Akaashi. Only at Akaashi: the hands, low and ready, the shoulders, the place where the ball would come down onto his fingers. He let the rest of the court go soft at the edges.
 
-*If you'd like to come.*
+*If you'd like to come,* he thought again.
 
 It came the way it had come twice already that day, slower now, like somebody he knew sitting down beside him on a bench, and the noise of two courts went thin, and everything about Akaashi, on the far side of the net, came at him at once.
 
@@ -5422,7 +5424,7 @@ Sho lay in the grass a little longer, with his red arms on his chest, and listen
 
 - Sho POV, day 8 (last day) of the Shinzen camp, the camp final vs Fukurodani, set 3. **Fukurodani won set 3, 25-23 (Karasuno-first 23-25), and the match 2 sets to 1 (canon result: Fukurodani wins the final; canon set scores not found, all scores here are fic).** Sho played all 3 sets: set 1 back-row sub for Asahi, sets 2 and 3 Asahi's whole spot (right side) after Asahi's back. No status card.
 - **Opening (fic):** Bokuto: "13! I'M BLOCKING YOU!" (his left side faces Sho's right side; Konoha's face in his hand). "Please go easy on me, Bokuto-san." "No!" Fukurodani served 1st. **Set 3 start: Karasuno with Sho at position 3, Fukurodani with Bokuto at position 4. Bokuto stuffed Sho's first swing: 0-1. "One!... That's one each, 13!"** (Sho's set-2 kill through his hands is Sho's one). Bokuto's hands a hand's width above the top of Sho's reach; Sho's arms "swinging seriously for four months." Sho grinned; Bokuto grinned back. **5-6: Sho tooled Bokuto's outside (left) little finger into the chairs (Komi in the second row): 6-6.** "HEY, THAT WAS GOOD!"
-- **Bokuto to the back row at 7-8 (Fukurodani front: Konoha, Onaga, Sarukui). Sho back row from 6-6 (his own rotation) to 9-11, defending right back.** Akaashi disguised sets: Konoha's line past Sho's right hand (7-9); Sarukui cut a short sharp cross off Sho's foot (7-10; was 8-10 before the editorial pass, see the rotation note). Noya: "Kiyose." **Sho invited the eye on Akaashi between serves ("*If you'd like to come.*"); it came easily; the read: wrists pushing out late (out = line, Sho's ch 39 read); Tsukishima hit (was Hinata before the editorial pass; Hinata is back row in this rotation), Akaashi set Konoha; Sho dug Konoha's line; Daichi scored: 8-10 (was 9-10). From 9-11 to 23-23 Sho is front row and Kageyama back row.** Eyes "used, the way his legs did after the hill, and warm at the corners." **Akaashi turned his hands over once, palms up;** then set Bokuto the pipe.
+- **Bokuto to the back row at 7-8 (Fukurodani front: Konoha, Onaga, Sarukui). Sho back row from 6-6 (his own rotation) to 9-11, defending right back.** Akaashi disguised sets: Konoha's line past Sho's right hand (7-9); Sarukui cut a short sharp cross off Sho's foot (7-10; was 8-10 before the editorial pass, see the rotation note). Noya: "Kiyose." **Sho asked at 7-8 and nothing came ("*If you'd like to come.*"); after 7-10 he asked again between serves ("*If you'd like to come,* he thought again."); it came, slower; the read: wrists pushing out late (out = line, Sho's ch 39 read); Tsukishima hit (was Hinata before the editorial pass; Hinata is back row in this rotation), Akaashi set Konoha; Sho dug Konoha's line; Daichi scored: 8-10 (was 9-10). From 9-11 to 23-23 Sho is front row and Kageyama back row.** Eyes "used, the way his legs did after the hill, and warm at the corners." **Akaashi turned his hands over once, palms up;** then set Bokuto the pipe.
 - **The new quick (Hinata and Kageyama's):** landed at 11-11 past Onaga, Sho watching from the net (12-11); **at 13-14 Washio jumped a whole beat late on purpose and stuffed it: 13-15.** Sho gave no notes. "AGAIN!" "Obviously."
 - **Ukai's timeout at 19-21** (Fukurodani pulled ahead while Bokuto was back row: Washio twice, Konoha off the block, a Bokuto pipe off Sho's hands into the ceiling lights; Bokuto just back to the front): "Bokuto's just come up front. He's there till the end of the set, near enough. Tsukishima... You've stopped him twice today. Keep doing the thing you're doing." "I wasn't planning to change it." New quick: "use it when you want." **Daichi's hand on Sho's back: "Last set of the summer... Next time we're in Tokyo, it's January... So let's get some practice in."** Sho thought of Mio's round red magnet on August.
 - **Endgame rotations:** Tanaka's straight past Akaashi's outside hand (his line shot since June) sided out: 20-21. **Karasuno front row: Sho (R), Tsukishima (M), Tanaka (L); Hinata served ("Noya came off for Tsukishima": Noya had been in for Tsukishima, who now rotates to the front).** Daichi dug Washio; Tanaka off Washio's hands 21-21; Bokuto a meter long 22-21 (Karasuno's only lead late; Akaashi: "Bokuto-san"); Washio's quick 22-22. Akaashi served; Bokuto past Tsukishima at Noya's feet 22-23. **Akaashi served again: Tsukishima's quick touched, Konoha dug, Akaashi set Bokuto; Sho took the line, Tsukishima the cross (his block; Sho didn't call it); Bokuto hit cross into Tsukishima's hands, straight down: 23-23.** Yamaguchi: "*Tsukki*."
@@ -5705,13 +5707,13 @@ Scratch. She wrote it down. He could read it upside down: *ARMS. Monday. Room. 1
 
 "What about your eyes?" said Mio.
 
-"It came three times. Once by itself, against Shinzen. The other two times I made it happen on purpose. It didn't hurt. The last one came slower. I was tired by then."
+"It came three times. Once by itself, against Shinzen. Twice when I asked. Once I asked and it didn't come at all. It didn't hurt. The last one came slower. I was tired by then."
 
 "Who on?"
 
 "Shinzen's setter. Nekoma's loud one. And Akaashi-san, Fukurodani's setter, in the third set."
 
-Scratch. *Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.*
+Scratch. *Eyes: 3. 1 by itself. 2 asked. 1 asked, didn't come. Didn't hurt.*
 
 "What does it look like?" said Mio.
 
@@ -5848,7 +5850,7 @@ Downstairs the television was on, low, and Mom was saying something to Dad. Outs
 - **The Little Giant (user approved, used once):** on the step, yakisoba. "Tonight. You said." "I know." **"Matsumoto. Number 5." "Matsumoto who?" "Nobody's heard of him." "Was he good?" "He was good at nineteen... He wanted the bad ball... put his hand up and shout for it." "Like you did." "Where does he play now?" "He doesn't." "Why?" "His knee." "Where did you see him?" "In a gym in Sendai. A long time ago." "I'll remember him."** Sho had never said the name aloud in this life. **His left hand on his left knee (Mio's #3); he left it there.** Never explained.
 - **Home (next day):** bus 9 a.m., Karasuno a little after 3. **Sakanoshita: 4 custard puddings; "I owe them to my sister... I told her everything. Except once." Ukai: "Monday. 7 in the morning. The room under the old gym. Bring shoes you don't care about."** Meat bun still 120 ("I've lost a lot of weight. For the team." "It's 120, Kiyose."); bought 1.
 - **Mio at the genkan:** checked knees, forearms (bruise purple, dark edges: "Who did that?" "Bokuto-san."), then his eyes, his face in both hands (sticky, popsicle). "Okay." Mom: "Dinner before the bath." "You're thinner."
-- **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And then it went in the bench." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 on purpose. Didn't hurt.* **1st time she asks what it looks like; Sho: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like Observation Haki. From One Piece."** (Mio: "From One Piece." She's been reading the manga all summer. It's her comparison, not what the eye is: Sho: "A very small one. It only lasts a second, and only on one person." Mio: "It still counts." Sho never calls it Haki himself.) **Mio's page: *OBSERVATION HAKI* in a box; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
+- **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And then it went in the bench." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 asked. 1 asked, didn't come. Didn't hurt.* **1st time she asks what it looks like; Sho: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like Observation Haki. From One Piece."** (Mio: "From One Piece." She's been reading the manga all summer. It's her comparison, not what the eye is: Sho: "A very small one. It only lasts a second, and only on one person." Mio: "It still counts." Sho never calls it Haki himself.) **Mio's page: *OBSERVATION HAKI* in a box; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
 - **The magnet:** Spring High prelims in the autumn in Sendai; nationals in Tokyo in January (Daichi). **The fridge calendar is 1 year on 1 sheet (June, July and the first few days of August crossed out in red); Mio's round red bank magnet moved from August to the bare fridge door below December: "January."** Dad: "Mm."
 - **Dad's pencil:** kitchen door frame, *188. Aug.* (April and June marks 1 cm lower, one on top of the other; heights moved up 5 cm, Ganesh, Dec 12; *Sho 4* at hip height). "Your sister wants to know how high you can reach. She wants to mark it on the garage wall." "I'll find some chalk." (Reach page seed.)
 - **The old notebook is full** (last line on the bus: *Bokuto: line at match point. Correct. Platform: no.*; Hinata asleep on his shoulder). The June page reread. **Mio's gift: a new pale blue notebook, *SHO 2* on the cover ("I had 3. That's the good 1." "Don't put sad things on the 1st page.").**

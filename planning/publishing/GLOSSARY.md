@@ -120,6 +120,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Cross / line.** A hit angled across the court (cross) or straight down the sideline (line).
 
+**Decoy.** A player who runs in and jumps as if the ball is coming to them, to pull the block away from the real hitter.
+
 **Deuce.** At 24-24 or later, play goes on until one team is two points ahead.
 
 **Dig.** Saving a hard-hit ball before it touches the floor.
@@ -135,6 +137,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 **First tempo.** The fastest attack timing: the hitter jumps before or as the setter touches the ball. Hinata and Kageyama's quick is one.
 
 **Float serve.** A serve hit with no spin, so it wobbles and drops unpredictably. A *jump float* is hit from a small jump.
+
+**Freak quick.** Hinata and Kageyama's quick: Hinata runs and swings with his eyes shut, and Kageyama puts the ball into his hand.
 
 **Jump serve.** A serve hit hard from a full run-up and jump, usually with topspin.
 
@@ -179,5 +183,7 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 **Tip.** A soft touch over or around the block instead of a hard hit.
 
 **Topspin.** Forward spin that makes a hit or serve dip down fast.
+
+**V.League.** Japan's top professional volleyball league.
 
 **Zones.** The court is split into six numbered spots. Zone 1 is the back right, where the server stands; zone 5 is the back left.

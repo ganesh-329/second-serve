@@ -2197,7 +2197,7 @@ Hinata was going to hit it hard, at an angle across the court, into the back cor
 
 It was like knowing the end of a sentence before someone finishes saying it. Nobody else had heard the gym go quiet.
 
-Sho was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. His legs went before he told them to, sprinting left along the back line toward the empty corner.
+Sho was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. For a long second his legs didn't move. He knew where it was going, and he stood there knowing it. Then they went all at once, sprinting left along the back line toward the empty corner.
 
 They were too slow.
 
@@ -2539,7 +2539,7 @@ Sho pulled the towel off, blinked until the lights stopped stinging, and stood u
 - Canon: the 1st freak quick (Kageyama's fast flat set, Hinata swinging with his eyes closed); the reveal that his eyes were shut ("If I look at it, I can't stop looking at it!"; Kageyama: "I said don't LOOK at it. I didn't say close your..."); "It hit right here. Right in the middle."; the next try hits Hinata in the face and Kageyama smiles ("Don't laugh!"); Tsukishima: "It worked once. Lucky." and "Stop setting to him"; Tsukishima cheats his block and Tanaka scores in the gap; Hinata stands beside Kageyama; Tsukishima pulls Yamaguchi into the block and leaves the back court; the cut-across freak quick; Tanaka scores the last point of set 1 down the line; set 1 to Hinata's side 25-23 (canon score).
 - Divergence (ours): Sho is in Daichi's spot; Daichi says it first from the sideline ("His eyes were closed"), and Sho saw it too (Dec 12). On the cut-across, where canon Daichi lunged and missed [memory, unverified], Sho digs it; Yamaguchi pushes a free ball over and Hinata scores on the next quick anyway.
 - Servers (3 on 3, rally scoring): Yamaguchi at 20-16 (the 1st quick, 20-17); Hinata at 20-17 (the ball hits Hinata's face, 21-17); Sho at 21-17 (Hinata early into the net, 22-17) and 22-17 (the quick works with Sho flat-footed, 22-18); Tanaka at 22-18 (Sho reads the direction on his own, short, 22-19; Tsukishima's shifted block, Tanaka in the gap, 22-20; Sho's low line through the gap under Hinata's outside elbow, 23-20); Tsukishima at 23-20 (Hinata beside Kageyama; the cut-across; the dig; Yamaguchi's free ball; Hinata, 23-21); Kageyama at 23-21 (misread serve 23-22; Tsukishima covers Sho, Sho swings late into the net 23-23; Hinata 23-24; set point, Tanaka down the line past Sho's block, 23-25).
-- Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug; for about a second Sho takes in everything about Hinata at once, shoulder, hips, arm, where he looks, his gut adds it up, time seems to slow, and he knows the swing 1 blink early; nobody else notices; grounded eye rule, Dec 4; from the back right corner Sho's legs go on their own, too slow; the ball lands deep left 2 m short of his arms). Firing 2 at 23-20 on the cut-across (it comes again at once: the swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Sho moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost: burning dry eyes, a thumb of pressure behind them, watering; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
+- Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug; for about a second Sho takes in everything about Hinata at once, shoulder, hips, arm, where he looks, his gut adds it up, time seems to slow, and he knows the swing 1 blink early; nobody else notices; grounded eye rule, Dec 4; from the back right corner Sho freezes for a long second, then his legs go, too slow; the ball lands deep left 2 m short of his arms). Firing 2 at 23-20 on the cut-across (it comes again at once: the swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Sho moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost: burning dry eyes, a thumb of pressure behind them, watering; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
 - At 22-20 Sho sees Tsukishima's block shift and the gap open, and keeps "Tsukishima, left" in his mouth (ch 4: "Don't do that again.").
 - "Observation Haki" is a thought only; Sho never says it aloud (bible, ledger and handoff updated Nov 13). Tsukishima: "Are you concussed?" "Maybe." "Get up. You're in the way." Yamaguchi: "How did you know?" "I didn't." "Your eyes are red." (ch 29 echo) "Allergies."
 - Sho laughs on the floor after the dig (the origin of the habit; ch 39, 40 and 44).
@@ -2888,7 +2888,7 @@ Then something older came up under it, from the analyst room at 2 a.m.: a patter
 
 He opened the gray notebook and wrote the date at the top of the first page. Under it he started to write a name, and wrote it in the wrong characters, 日名田, because he'd only ever heard it shouted, and crossed it out and wrote it again in kana. Under that he drew Hinata's run-up in arrows, three of them, the last two almost on top of each other.
 
-> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw everything on the hitter at once, hitting arm first. Knew the swing about 1 blink early. Body moved, too slow. Swing went deep left.
+> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw everything on the hitter at once, hitting arm first. Knew the swing about 1 blink early. Froze. Then moved, too slow. Swing went deep left.
 >
 > **Event 2.** Set 1, 23-20. *Hinata*, cut-across freak quick. Same thing. Moved before contact. Dug it.
 >
@@ -3885,9 +3885,9 @@ Kageyama ran under it and set Tanaka on the left, and Tanaka hit it straight dow
 
 16-15.
 
-Number 4 landed and looked across the net, past the block, at the back row. At Sho. He frowned. It was an honest frown, the frown of somebody who'd hit that ball cross a lot of times and seen it come back up less often than he liked.
+Sho's forearms were stinging. That hand going back behind the head, all the way, so nobody could see what it was going to do until it did it. *I'm having that again,* he thought.
 
-Sho looked back at him with his forearms stinging. That hand going back behind the head, all the way, so nobody could see what it was going to do until it did it. *I'm having that again,* he thought.
+Across the net, number 4 had landed and was looking past the block at the back row. At Sho. He frowned. It was an honest frown, the frown of somebody who'd hit that ball cross a lot of times and seen it come back up less often than he liked.
 
 ---
 
@@ -3905,7 +3905,7 @@ Sho drank. The water had gone warm.
 
 ---
 
-After the timeout Tanaka went back to serve and put two in a row deep into the corner, hard and flat and angry, and Seijoh passed both of them off the court. He served the third into the net, 21-17, and stood at the end line with both hands on his head, saying something to himself that Daichi pretended not to hear.
+After the timeout Kageyama's next serve went long, 18-16. Seijoh's server put his into the net, 19-16, and Tanaka went back to serve and put two in a row deep into the corner, hard and flat and angry, and Seijoh passed both of them off the court. He served the third into the net, 21-17, and stood at the end line with both hands on his head, saying something to himself that Daichi pretended not to hear.
 
 Seijoh came back with two straight points off their right side, both over a block Sho got to late, with his hands still rising when the ball went past them. Then Daichi got a high ball on the right and put it off the tape and down, 22-19, and Tsukishima went back to serve.
 
@@ -5219,13 +5219,13 @@ Tanaka walked a few more steps. The bun was gone, and he folded the paper around
 
 "The bad one," he said. "When everything's gone wrong. Nobody's passed it right and Suga-san's running backward and he just throws it up as high as he can, out to the left, and everybody knows it's going to Asahi-san because there isn't anybody else. He used to shout for those. Suga-san's name. From the back of the court. You could hear him over everything."
 
+*The bad one. When everything's gone wrong.* Satoshi had hit that ball for years, the one you couldn't hide from, because there was nobody else to throw it to. A team had one of those. One person.
+
 Nobody spoke after that until the next corner.
 
 "Was he cool?" said Hinata. "When he hit those?"
 
 Tanaka laughed, a short real one, and put him in a headlock. "He was SO cool," he said, into Hinata's hair, and Hinata yelled, and Kageyama stepped around them both and kept walking, and Sho followed with the milk.
-
-*The bad one. When everything's gone wrong.* Satoshi had hit that ball for years, the one you couldn't hide from, because there was nobody else to throw it to. A team had one of those. One person.
 
 ---
 

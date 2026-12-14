@@ -1716,7 +1716,7 @@ Takeda-sensei wrote, saying it under his breath as he went. "Watch the set. Then
 
 Karasuno served. The rally came back to them, and Kageyama set Tsukishima a quick in the middle. The eye fired.
 
-It came the way it always did, on its own. The gym noise thinned out, and for a second everything about the big one reached Sho at once: his feet, his shoulders, his eyes on Tsukishima. Sho knew where his hands were going a blink before they went, up and over the tape.
+It came on its own. It always had, the times it came at all. The gym noise thinned out, and for a second everything about the big one reached Sho at once: his feet, his shoulders, his eyes on Tsukishima. Sho knew where his hands were going a blink before they went, up and over the tape.
 
 They were already on their way. Same feet, same hands, same height. The big one moved at the same moment Sho knew it, so knowing gave him nothing.
 
@@ -2263,6 +2263,8 @@ At the net the big one stopped in front of Hinata and held out his hand. Hinata 
 
 In the hallway afterward the team stood around the vending machines in their track jackets with towels around their necks. Kiyoko went down the line collecting the bibs. Asahi was still red in the face. Nishinoya and Hinata were going on at him about the last ball, and he kept rubbing the back of his neck.
 
+*His foot,* thought Sho. *Match point, and Noya-san kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
+
 "I'm the ace, but..." Asahi said. "Everyone out there was a hero. Really."
 
 Hinata turned around to Suga. "That was Suga-san's idea! He told us before the match! Hold the jump half a beat and they go up too early!"
@@ -2272,8 +2274,6 @@ Suga was folding his towel. He smiled at Hinata, then looked back at the court t
 Daichi was walking beside him. "I'm glad you still want to fight for it, Suga."
 
 "Yeah," said Suga, and pulled his jacket on.
-
-*His foot,* thought Sho. *Match point, and Noya-san kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
 
 ---
 
@@ -2784,9 +2784,9 @@ Then Oikawa leaned in to the circle and talked, and the players around him nodde
 
 Hinata was drinking water. He didn't notice.
 
-Kageyama saw it. He had a bottle in his hand and wasn't drinking from it. He was staring across the net at the Seijoh circle.
+He watched the hitters, the way Ukai had said. Kindaichi, Iwaizumi, the number 3, Kunimi. They were all nodding.
 
-Sho noticed too. He watched the hitters, the way Ukai had said. Kindaichi, Iwaizumi, the number 3, Kunimi. They were all nodding.
+Kageyama saw it. He had a bottle in his hand and wasn't drinking from it. He was staring across the net at the Seijoh circle.
 
 **Continuity (ch 26)**
 
@@ -3880,7 +3880,7 @@ Sho held the milk. For eight years he had sat in a dark room watching other peop
 
 *One set,* he thought. *I said one set.*
 
-The buzzer went for the end of the break. Close, above and behind him, at the rail of the second floor right over Karasuno's bench, a long way around from where she'd stood all morning, over the drums and the girls and everything else, a voice he had known for ten years shouted his name.
+The buzzer went for the end of the break. Above and behind him, at the second-floor rail right over Karasuno's bench, a long way around from where she'd stood all morning, a voice he had known for ten years shouted his name over the drums.
 
 "SHO!"
 
