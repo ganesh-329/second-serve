@@ -4,7 +4,7 @@
 
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
-> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
@@ -39,7 +39,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 | T9 | Head tilt toward a sound | New tell, Kenma found it (ch 45) | Kenma only | Offstage until Arc 5 |
 | T11 | The notebook (*SHO 2*, pale blue) | Always on the bench | Everyone in Miyagi who's seen him | Wakutani and Johzenji players see it and joke [proposal] |
 | A1 | **The approach.** Line and cross from 2 different approaches (the Arc 3 attack) | Being rebuilt in the weight-room weeks: the same approach for both (05's Kage Bunshin) | Oikawa saw the Arc 2 approach; Bokuto, Akaashi the summer one | Tendou reads the old approach; the new one is half built by the final [proposal] |
-| A2 | **The light arms.** Bokuto's ball through his platform (ch 44) | Weight room since late August | Fukurodani only | Washijo sees the arms first: "Thin." [proposal] |
+| A2 | **The light arms.** Bokuto's ball through his platform (ch 44) | Weight room since late July | Fukurodani only | Washijo sees the arms first: "Thin." [proposal] |
 
 **What opponents believe.** Each theory is a little wrong in a way that fits the person (the Arc 3 rule, kept):
 - Oikawa: "He reads bodies. Faster than anyone, and it runs out." (05 has the same.) He thinks it's a battery.
@@ -95,7 +95,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 2. Stops blocking him and stands where the ball goes: Shunpo (05): dig, 4 steps out, a full transition approach. That's how he gets a swing at all.
 3. Hits at the 2 m block: stuffed once, flat. Then hits high off the top of Hyakuzawa's hands and out (a tool off the highest hand in Miyagi), which only works because his contact point is higher than it was in August. The reach number earns its page.
 
-**What Hyakuzawa teaches him as an ACE: reach.** Reach is the 1 thing reading can't buy. Sho's reach (05 and the bible: about 318 cm in August, 325 by the prelims) against a beginner who outreaches him without knowing how. The soul beat: Hyakuzawa has never been measured.
+**What Hyakuzawa teaches him as an ACE: reach.** Reach is the 1 thing reading can't buy. Sho's reach (05 and the bible: about 324 cm at the end of July, 330 by the prelims) against a beginner who outreaches him without knowing how. The soul beat: Hyakuzawa has never been measured.
 
 **Sample lines (plain).**
 - Sho, at the vending machines between matches (shameless, polite): "Excuse me. What's your spike reach?" Hyakuzawa: "...My what?" "How high you can touch. Running." "I don't know. Nobody measured it." Sho (thought): *Nobody measured it.* Out loud: "You should. It's a good number."

@@ -4,7 +4,7 @@
 
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
-> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
@@ -248,7 +248,7 @@ Rules unchanged from Arc 3: a thought in Sho's head, never said aloud; 1 name pe
 | **Mirage Tempo** | One Piece (Nami's mirage: the thing you see isn't where it is) | His own jump float. Wobbles late; readers can't read it because the server can't. (Yamaguchi owns Karasuno's float; Sho's is a jump float, louder toss, lower over the tape, visibly a different serve) | Match debut **Johzenji** (1 ace, 1 net); proves itself at **Wakutani South** | Nets it under pressure; a good libero reads the toss height (Yamagata in the final) |
 | **Getsuga** | Bleach (Getsuga Tensho, from the back) | The back-row attack as a weapon: pass, then pipe from behind the 3 m line | **Wakutani South**, set 3, after Daichi's injury (Sho in back-row receive; Ennoshita leads and calls it: his leadership) | Dug once by Wakutani's libero; Oikawa serves him so he can't run it |
 | **Kage Bunshin** | Naruto (shadow clones: which one is real?) | The same approach for line and cross: the ace pillar "an approach nobody can read" | **Final**, vs Tendou | Tendou guesses wrong once, laughs, then guesses right twice. Tendou keeps the edge |
-| **Tekkai** | One Piece (CP9 iron body) | The platform that holds: arms from the weight room under a ball that broke them in August | **Final**, Ushijima, set 5 | Set 1: the same ball goes through him (Arc 3's Bokuto ball repeated) |
+| **Tekkai** | One Piece (CP9 iron body) | The platform that holds: arms from the weight room under a ball that broke them at the camp in July | **Final**, Ushijima, set 5 | Set 1: the same ball goes through him (Arc 3's Bokuto ball repeated) |
 
 Not weapons (never named): the "1 more"; the knee moment; the high bad ball; the eye fading in set 5; the Field map's freeze.
 
@@ -286,7 +286,7 @@ Start (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C,
 | --- | --- | --- | --- |
 | 1 | End of the **Ougiminami** chapter | **Meta Vision: Half map to Field map (Lv1)** | Tanaka's pointing drill 9/10; the radio noise drill; Yachi's top-down tape; the freeze in the match; the Noya rally; the notebook line |
 | 2 | End of the **Wakutani South** chapter | **Serve: C to B** | Jump float built over September and October: Mio counts on the garage wall (tape square, 10 tosses) and Takeda counts in the gym: in zone 3/10, then 6/10, then 8/10. Match debut at Johzenji (1 ace, 1 net). At Wakutani, a run of 4 serves in set 3, 1 ace, 2 that break the pass, while Karasuno are without Daichi. Ukai: "Again." |
-| 3 | End of the **final** (end of Arc 4) | **Power: C to B**; height 188 to 189 (Dad's pencil, *189. Nov.*) | The weight room log (squat and Nordic numbers in SHO 2; goblet squat to front squat; push-ups to light bench; 3 x 40 min a week for 10 weeks; knee told to Coach 1st in October and handled); the reach mark (318 to 325 on the garage wall, Mio's chalk); in the final: Tekkai holds Ushijima's spike in set 5, the "1 more" kill in set 4, a tool off a real Shiratorizawa block. Power B means "a volleyball arm swing that holds and hits through", earned as both |
+| 3 | End of the **final** (end of Arc 4) | **Power: C to B**; height 188 to 189 (Dad's pencil, *189. Nov.*) | The weight room log (squat and Nordic numbers in SHO 2; goblet squat to front squat; push-ups to light bench; 3 x 40 min a week for 10 weeks; knee told to Coach 1st in October and handled); the reach mark (324 to 330 on the garage wall, Mio's chalk); in the final: Tekkai holds Ushijima's spike in set 5, the "1 more" kill in set 4, a tool off a real Shiratorizawa block. Power B means "a volleyball arm swing that holds and hits through", earned as both |
 
 Card 3 sample:
 
@@ -304,7 +304,7 @@ Meta Vision: Field map (Lv1)
 
 **What does NOT change in Arc 4, and why:**
 - **Emperor's Eye stays Conditioned.** Full awakening is Inarizaki's. The card is the reader's proof the eye didn't grow.
-- **Jump stays B.** Reach 318 to 325 is real but B to A is the 2nd year (bible).
+- **Jump stays B.** Reach 324 to 330 is real but B to A is the 2nd year (bible).
 - **Reception stays C.** Ushijima and Semi's serves beat him on the page; B is earned at Nationals.
 - **Block stays D.** Tsukishima's Ushijima block is his; Sho must not out-block anyone in the final.
 - **Set stays D.** Kageyama's and Oikawa's setter story is theirs.

@@ -590,9 +590,9 @@ These are the story's own rules. Canon never overrides them, and they never over
 
 Players only: Sho and the Karasuno roster. Added Dec 12 at Ganesh's request. Canon numbers come from each character's wiki page in the repo's dump (infobox: April 2012 and a mid-November 2012 profile). Canon gives no summer number, so the after-Arc-3 column carries April forward, and the nationals column (January) carries the November profile forward. Sho's numbers are Ganesh's (Dec 12): 187 in April, 1 cm under Tsukishima; his April and August numbers are on the page as Dad's pencil lines.
 
-| Player | Start (April, 1st year) | After Arc 3 (August) | Nationals (January) |
+| Player | Start (April, 1st year) | After Arc 3 (end of July) | Nationals (January) |
 | --- | --- | --- | --- |
-| Kiyose Sho | 187 (ch 2, *187. Apr.*) | 188 (ch 52, *188. Aug.*) | 190 (Ganesh, Dec 12) |
+| Kiyose Sho | 187 (ch 2, *187. Apr.*) | 188 (ch 52, *188. Jul.*) | 190 (Ganesh, Dec 12) |
 | Sawamura Daichi | 176.8 (Apr) | 176.8 (carried) | 176.7 (Nov) |
 | Sugawara Koushi | 174.3 (Apr) | 174.3 (carried) | 174.6 (Nov) |
 | Azumane Asahi | 184.7 (Apr) | 184.7 (carried) | 186.4 (Nov) |
@@ -608,9 +608,9 @@ Players only: Sho and the Karasuno roster. Added Dec 12 at Ganesh's request. Can
 
 Prose rounds these to whole centimeters (Hinata 163, Tsukishima 188). Daichi's November number is 0.1 below April in canon; keep it as canon has it.
 
-Sho's growth (Ganesh, Dec 12): he starts 1 cm under Tsukishima and is level with him by nationals. Only Dad and the family track the numbers, on the kitchen door frame; nobody at the club needs to know them. Dad's door-frame measurings are a small, wholesome thread for readers, dropped in now and then. The pencil lines for the page: *187. Apr.* (ch 2), *187. Jun.* (ch 35, on top of April's line), *188. Aug.* (ch 52); Arc 4 plans: *189. Oct.* (Oct 1); nationals 190.
+Sho's growth (Ganesh, Dec 12): he starts 1 cm under Tsukishima and is level with him by nationals. Only Dad and the family track the numbers, on the kitchen door frame; nobody at the club needs to know them. Dad's door-frame measurings are a small, wholesome thread for readers, dropped in now and then. The pencil lines for the page: *187. Apr.* (ch 2), *187. Jun.* (ch 35, on top of April's line), *188. Jul.* (ch 52, the day after the camp); Arc 4 plans: *189. Oct.* (Oct 1); nationals 190.
 
-| Sho | April | August | January (nationals) |
+| Sho | April | End of July | January (nationals) |
 | --- | --- | --- | --- |
 | 1st year | 187 | 188 | 190 |
 | 2nd year (proposed) | 190 | 191 | 191 |
@@ -1025,7 +1025,7 @@ Nobody names the eye. Everybody explains it as something else. "What they still 
 
 **Team counters:** Nekoma's synchronized attack beats a 1-player read (every hitter really swings). Fukurodani's disguised sets and Bokuto's power beat what a read is worth. Ubugawa serves the weakest passer (him, at first). Shinzen is plain, and it's where he quietly plays a whole game as an all-rounder.
 
-### Training (June to August)
+### Training (June to July)
 
 The doctor's limits from ch 35 lift as the eyes adapt: Brock string with Dad holding the far end and Mio's beads; screens 1 hour a day (no match tape for the ex-analyst, so the map is built live); 5 a.m. eyes-shut sound reads with Tanaka (chalk scores); English with Suga on Wednesdays (traded for occlusion calls); Sunday walks with Dad. At camp, 4 to 6 sets a day on court. **Progress markers someone counts on the page:** players held in 1 look (4, then 6, then 8), Tanaka's chalk sound reads (7/10 to 9/10), Suga's occlusion calls (5/10 to 8/10), clean passes off jump serves (3/10 to 7/10), Bokuto digs a night (1, 3, 6), Akaashi's line-or-cross calls hit (6/20, 11/20, 14/20, ch 46).
 
@@ -1046,11 +1046,11 @@ The doctor's limits from ch 35 lift as the eyes adapt: Brock string with Dad hol
 | Pillar | What, concretely | Markers someone counts |
 | --- | --- | --- |
 | **Strength** (gym, 3 x 40 min a week, off court, logged) | Technique before load. Lower: goblet squat to front squat, Romanian deadlift, split squats, step-downs, hip thrusts, calf raises. **Knee armor (the ACL lesson):** Nordic hamstring curls, single-leg landings held 3 seconds, lateral band walks, deceleration and cutting drills, knees tracking over toes (never caving in). Upper: push-ups to light bench, rows, pull-ups. **Shoulder armor (an ace's shoulder takes 1000s of swings):** band external rotations, Y-T-W raises, scapular work, thoracic mobility. Core: anti-rotation holds, rotational medicine-ball throws (the arm swing's power comes from the hips and trunk) | Squat and Nordic numbers in the notebook; Mio counts reps at home |
-| **Jump** | The 4-step approach and its penultimate step; arm drive; low-volume plyometrics (box jumps; depth jumps only once the landing is perfect); approach jumps measured against a tape mark on the gym wall | **Spike reach**: about 318 cm now, 325 by the Spring High prelims, 335 in his 2nd year (Satoshi, 198 cm, peaked at about 330 in college). Mio's notebook gets a *REACH* page |
+| **Jump** | The 4-step approach and its penultimate step; arm drive; low-volume plyometrics (box jumps; depth jumps only once the landing is perfect); approach jumps measured against a tape mark on the gym wall | **Spike reach** (canon's scale, Ganesh, Dec 14): about 324 cm now, 330 by the Spring High prelims, 331 to 332 at first-year nationals (still under Asahi's 333), about 338 in his 2nd year, about 345 in his 3rd (Satoshi, 198 cm, peaked at about 345 in college; was 330). Hang time is honest physics: he hits at the peak of the jump. Standing reach 247. Mio's notebook gets a *REACH* page |
 | **Arm swing and hitting** | Bow and arrow, high elbow, contact at full reach in front of the hitting shoulder, wrist snap. **The same approach for line and cross** (he knows tells, so he builds an approach nobody can read: the mirror of Kenma and Akaashi reading him). Tool the block (wipe off the outside hand: he did it to Kuroo in arc 1). Roll shot and off-speed (Blind Spot). **The high ball out of system**, the ace's real job: kill the bad set when everything's gone wrong (Asahi's soul). **Back-row attack** (pipe and D), because he lives in the back row: pass, then attack from behind the 3 m line. Transition footwork after a dig | Kills off bad sets out of 10; hitting error rate; tooled blocks |
 | **Serve** | Float targeting now (Sogeking). **Jump float** in Arc 4, his own (Asahi owns Karasuno's jump spin serve; Yamaguchi owns the float). A jump spin serve in his 2nd year | Serves in out of 10, aimed |
 | **The eye and the map, for attack** | Reading the block instead of the hitter (Arc 4 rule, Nov 12: the eye never reads blockers in Arc 4; the map reads the block; blocker reads wait for Inarizaki). Original seed: the blockers' hands a blink early (Arc 4 seed; the eye stays rare and uninvited there). At Inarizaki the eye may start reading a blocker, if training has earned it (no levels). The map shows the hole; the arm finds it. "The ace who sees" | (story beats, not numbers) |
-| **Body and recovery** | Food (Mom's rice and onigiri, protein, "eat, that's training" from Ukai); sleep; growth (187 cm in April, 188 in August, 190 by nationals, about 192 by 3rd year; see Player heights); the knee rule above; eye rest stays as before | Height on the kitchen door frame (Dad's pencil) |
+| **Body and recovery** | Food (Mom's rice and onigiri, protein, "eat, that's training" from Ukai); sleep; growth (187 cm in April, 188 at the end of July, 190 by nationals, about 192 by 3rd year; see Player heights); the knee rule above; eye rest stays as before | Height on the kitchen door frame (Dad's pencil) |
 
 **Who helps (each from their own want; protected moments stay with their owners).**
 - **Ukai:** approves and cuts the program; builds the on-court ace work; decides minutes. His want: to be a real coach. Planting an ace is coach's work his grandfather would respect. Gets the weight-room key through Takeda.
@@ -1122,10 +1122,10 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 
 ### Other decisions (structure report's picks; change them here if needed)
 
-- **Calendar (moved Dec 10 to fit canon and the July camp):** weight room opens Mon Aug 5, the Monday Ukai names in ch 52; Obon break mid-August; 1st stage Sat Aug 24 (Ougiminami, Kakugawa), the last weekend of the summer holidays (canon's 1st stage is earlier, Sat Aug 11, about two weeks after a camp that ends in late July, per fan timelines built from the Jump chart; ours comes later because our camp runs into the first days of August; checked Dec 14); 2nd term starts Mon Aug 26; representative round Fri Oct 25 (Johzenji, Wakutani South), Sat Oct 26 (Seijoh), Sun Oct 27 (final). Sourced only by an official-timeline snippet (07); weekdays are the fic's.
-- **The jump float is Shimada's serve coming back** (Arc 1 cues, 3 jump floats in ch 23). Back in training Sep 3 with Yamaguchi there; match debut at Johzenji; proven at Wakutani set 3; absent from the Seijoh chapters (Yamaguchi's floaters are his); once in the final.
+- **Calendar (canon's year, 2012; Ganesh, Dec 14: "IT SHOULD HAVE BEEN 2012"):** the Shinzen camp runs Sun Jul 22 to Sat Jul 28 and the bus comes home Sun Jul 29 (ch 52); the weight room opens Mon Jul 30, the Monday Ukai names in ch 52; 1st stage Sat Aug 11 (Ougiminami, Kakugawa), with all 16 teams known on Sun Aug 12, as in canon; Obon break after it, about Mon Aug 13 to Thu Aug 16; 2nd term starts Mon Aug 27; representative round Thu Oct 25 (Johzenji, Wakutani South), Fri Oct 26 (Seijoh), Sat Oct 27 (final), as in canon. Canon dates are from the Weekly Shonen Jump timeline chart as fan timelines give it (Namu Wiki timeline; Privatter 339621; Yahoo Chiebukuro). The weekday split of the three days is ours, in canon's match order. The full canon-vs-ours table is in `planning/arc4/10_structure.md`.
+- **The jump float is Shimada's serve coming back** (Arc 1 cues, 3 jump floats in ch 23). Back in training Tue Sep 4 with Yamaguchi there; match debut at Johzenji; proven at Wakutani set 3; absent from the Seijoh chapters (Yamaguchi's floaters are his); once in the final.
 - **Johzenji:** Suga in for Kageyama after the nosebleed, Narita in for Hinata; Sho on the bench beside Hinata.
-- **The knee:** Thu Sep 26 (week 6), early patellar tendon pain under the left kneecap (2/10 on stairs, no swelling, no giving way), 3 days after a practice match vs Date Tech (invented) on the Sep 23 holiday that pushes his jump count to 152. Told to Ukai at the gym door before practice. Ukai: "Show me." No praise, no clinic. No jumping for a few days, Spanish squat holds, Takeda logs morning pain numbers to 0/0 in about 8 days. It never comes back.
+- **The knee:** Wed Sep 26 (week 6), early patellar tendon pain under the left kneecap (2/10 on stairs, no swelling, no giving way), 3 days after a practice match vs Date Tech (invented) on Sun Sep 23, the day after the Equinox holiday, that pushes his jump count to 152. Told to Ukai at the gym door before practice. Ukai: "Show me." No praise, no clinic. No jumping for a few days, Spanish squat holds, Takeda logs morning pain numbers to 0/0 in about 8 days. It never comes back.
 - **Satoshi's home is Osaka** (his university team). Every gym memory is in Sendai, at an away tournament the spring before the knee went (the 22-22 match, the setter calling *Matsumoto!*, floor wax). No gym in Osaka on the page (Ganesh, Dec 12).
 - **Sub rules (FIVB):** a sub enters once per set, for 1 starter, and only that starter brings him back; starting a set is a lineup choice and costs no sub. Rotation order when Sho takes Asahi's spot stays Arc 3's.
 - **Canon to check before Arc 4** (Dec 10: the wiki dump in the repo now works; older "wiki blocked" notes are stale): final set 3 is 20-25 per the wiki (the fic plays 21-25 on purpose); when Tsukishima is hurt, Suga's double switch in the final, whether Daichi returns at Wakutani, Kakugawa/Johzenji set 2 scores.
@@ -1134,20 +1134,21 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 
 | Week | Dates | Weight | What happens | Chapter |
 | --- | --- | --- | --- | --- |
-| 0 | Mon Aug 5 to Sun Aug 11 | CW | Weight room opens (Ukai's "Monday. 7 in the morning"); garage wall 318 | 53 |
-| Obon | about Tue Aug 13 to Fri Aug 16 | rest | Obon, the mid-August holiday when families visit their ancestors' graves and the club takes a few days off (the word goes in the glossary, Dec 11) | (a line in 54) |
-| 1 | Mon Aug 19 to Sun Aug 25 | CW | Tanaka finds the room; Asahi's back; Dad's 40 box; Tanaka's pointing drill 6/10; light taper; **Sat Aug 24: Ougiminami, Kakugawa** (still summer holidays); Sun: 318 "same" | 54, 55, 56 |
-| 2 | Mon Aug 26 to Sun Sep 1 | 1L, then CW | 2nd term starts Mon 26 (1L) | (gap) |
-| 3 | Mon Sep 2 to Sun Sep 8 | CW | Jump float back (Tanaka's chalk 4/10); 10 bad balls 3/10; Sunday behind Shimada Mart | 57 |
-| 4 | Mon Sep 9 to Sun Sep 15 | **1L** | Culture festival Sat-Sun 14-15 [design, optional]; Sun: 320 | opening of 58 |
-| 5 | Mon Sep 16 (holiday) to Sun Sep 22 | CW | Landings on tape earn depth jumps; Kageyama's high ball; Asahi's feet; 321 | 58 |
-| 6 | **Mon Sep 23 (Equinox)** to Sun Sep 29 | CW x3 | Practice match vs Date Tech [invented]; jump ledger 152; **Thu Sep 26: the knee**; Fri on: Takeda's clipboard | 59, 60, 61 |
-| 7 | Mon Sep 30 to Sun Oct 6 | inside 59 | Stairs 0; approach jumps back; Dad's pencil *189. Oct.* (Tue Oct 1); clubs stop Fri Oct 4 | 61 |
-| 8 | Mon Oct 7 to Sun Oct 13 | **1L**, then CW | Midterms Tue 8 to Fri 11 (1L); Fri night Nordics on the tatami; **Sat Oct 12: Ikkei** | 62 |
-| 9 | Mon Oct 14 (Sports Day) to Sun Oct 20 | CW | High bad ball 6/10 on the whiteboard; Asahi; "That's 10. Go home."; 323 | 63 |
-| 10 | Mon Oct 21 to Thu Oct 24 | 1L, then short CW | Taper (1L); **Thu: porch light 325**; the night before | 64 |
-| Prelims | Fri Oct 25 to Sun Oct 27 | CW x9 | Johzenji, Wakutani South; Seijoh; Shiratorizawa | 65 to 73 |
-| After | Sun Oct 27 night to Mon Oct 28 | CW | Home; the magnet; Sakanoshita | 74 |
+| 0 | Mon Jul 30 to Sun Aug 5 | CW | Weight room opens (Ukai's "Monday. 7 in the morning"); garage wall 324 | 53 |
+| 1 | Mon Aug 6 to Sun Aug 12 | CW | Tanaka finds the room; Asahi's back; Dad's 40 box; Tanaka's pointing drill 6/10; light taper; **Sat Aug 11: Ougiminami, Kakugawa** (summer holidays); Sun Aug 12: 324 "same" | 54, 55, 56 |
+| Obon | about Mon Aug 13 to Thu Aug 16 | rest | Obon, the mid-August holiday when families visit their ancestors' graves and the club takes a few days off (the word goes in the glossary, Dec 11); now after the 1st stage (2012, Dec 14) | (a line in 57) |
+| Holidays | Fri Aug 17 to Sun Aug 26 | CW | The rest of the summer holidays | (gap) |
+| 2 | Mon Aug 27 to Sun Sep 2 | 1L, then CW | 2nd term starts Mon 27 (1L) | (gap) |
+| 3 | Mon Sep 3 to Sun Sep 9 | CW | Jump float back (Tanaka's chalk 4/10); 10 bad balls 3/10; Sunday behind Shimada Mart | 57 |
+| 4 | Mon Sep 10 to Sun Sep 16 | **1L** | Culture festival Sat-Sun 15-16 [design, optional]; Sun: 326 | opening of 58 |
+| 5 | Mon Sep 17 (holiday) to Sun Sep 23 | CW | Landings on tape earn depth jumps; Kageyama's high ball; Asahi's feet; 327; Sat Sep 22 Equinox (holiday); **Sun Sep 23: practice match vs Date Tech [invented]**, jump ledger 152 | 58, 59 |
+| 6 | Mon Sep 24 to Sun Sep 30 | CW x3 | **Wed Sep 26: the knee**; Thu on: Takeda's clipboard | 60, 61 |
+| 7 | Mon Oct 1 to Sun Oct 7 | inside 59 | Stairs 0; approach jumps back; Dad's pencil *189. Oct.* (Mon Oct 1); clubs stop Fri Oct 5 | 61 |
+| 8 | Mon Oct 8 (Sports Day) to Sun Oct 14 | **1L**, then CW | Midterms Tue 9 to Fri 12 (1L); Fri night Nordics on the tatami; **Sat Oct 13: Ikkei** | 62 |
+| 9 | Mon Oct 15 to Sun Oct 21 | CW | High bad ball 6/10 on the whiteboard; Asahi; "That's 10. Go home."; 329 | 63 |
+| 10 | Mon Oct 22 to Wed Oct 24 | 1L, then short CW | Taper (1L); **Wed: porch light 330**; the night before | 64 |
+| Prelims | Thu Oct 25 to Sat Oct 27 | CW x9 | Thu: Johzenji, Wakutani South; Fri: Seijoh; Sat: Shiratorizawa | 65 to 73 |
+| After | Sat Oct 27 night to Sun Oct 28 | CW | Home; the magnet; Sakanoshita | 74 |
 
 ### Sho's minutes (all under the sub rules)
 
@@ -1175,28 +1176,28 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 
 | Ch | Title | POV | Date | Canon | Eye / map | Ace beat | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 53 | Shoes you don't care about | Sho | Mon Aug 5 | gap after ch 97 to 98 | None | The room; goblet 10 kg; 318 | |
-| 54 | The light was on | Sho | Mon Aug 19 to Fri Aug 23 | gap | Map: Tanaka's pointing drill 6/10 | Tanaka's numbers; Asahi's bad balls; the 40 box | |
-| 55 | Group 4 | Sho | Sat Aug 24 a.m. | 99 to 101, Ougiminami | 1 invited, thin; **Field map forms (Kagura Shingan)** | His 1st official full set; 1 OOS kill | |
-| 56 | Nobody measured it | Sho | Sat Aug 24 p.m. to Sun Aug 25 | 102 to 104, Kakugawa | 0 to 1 noisy read; map on the block's shape; Shunpo | Stuffed by 2 m; high hands; **the tipped bad ball** | |
-| 57 | Behind Shimada Mart | Sho | Tue Sep 3 to Sun Sep 8 | gap | None | Jump float back, 4/10; bad balls 3/10 | |
-| 58 | Land it | Sho | Mon Sep 16 to Sun Sep 22 | gap | None (Yachi's tape: the head tilt) | Landings 10/10; the high back-row ball, rebased on ch 51's decoy run when the Arc 4 work starts (Ganesh, Dec 12); 321 | |
-| 59 | Tanaka starts | Sho | Mon Sep 23 | gap (fic practice match) | Map vs a read block | High hands vs Aone; ledger 152 | |
-| 60 | Before practice | Sho | Thu Sep 26 | gap | None | **The knee**, told before practice | |
-| 61 | Clipboard | **Takeda** | Fri Sep 27 to Fri Oct 4 | gap | None | The log; numbers to 0; squat held at 40 | |
-| 62 | Ikkei | Sho | Fri Oct 11 to Sat Oct 12 | gap | Map vs 15 children | Nordic to the floor; Ikkei says "ace" | |
-| 63 | 10 bad balls | Sho | Mon Oct 14 to Sun Oct 20 | gap | Field map snapshot on the penultimate step | **6/10 on the whiteboard**; "That's 10. Go home."; 323 | |
-| 64 | Porch light | Sho | Thu Oct 24 | gap | None (20 min of tape, shut at 9) | 325 | |
-| 65 | Playground | Sho | Fri Oct 25 a.m. | ~108 to 115, Johzenji | 1 read that splits two ways, wrong; the freeze costs a point | **Jump float debut (Mirage Tempo)**; pipe late, then in; he laughs | |
-| 66 | Ennoshita's set | Sho | Fri Oct 25 p.m. | ~116 to 125, Wakutani South | 0; map on where tools go | 4-serve run; **swings at the bad ball (Getsuga)** | |
-| 67 | Tall-kun | Sho | Sat Oct 26 a.m., set 1 | ~126 to 148, Seijoh | 1 on Oikawa, late | Passes Oikawa; aced by his own tell | |
+| 53 | Shoes you don't care about | Sho | Mon Jul 30 | gap after ch 97 to 98 | None | The room; goblet 10 kg; 324 | |
+| 54 | The light was on | Sho | Mon Aug 6 to Fri Aug 10 | gap | Map: Tanaka's pointing drill 6/10 | Tanaka's numbers; Asahi's bad balls; the 40 box | |
+| 55 | Group 4 | Sho | Sat Aug 11 a.m. | 99 to 101, Ougiminami | 1 invited, thin; **Field map forms (Kagura Shingan)** | His 1st official full set; 1 OOS kill | |
+| 56 | Nobody measured it | Sho | Sat Aug 11 p.m. to Sun Aug 12 | 102 to 104, Kakugawa | 0 to 1 noisy read; map on the block's shape; Shunpo | Stuffed by 2 m; high hands; **the tipped bad ball** | |
+| 57 | Behind Shimada Mart | Sho | Tue Sep 4 to Sun Sep 9 | gap | None | Jump float back, 4/10; bad balls 3/10 | |
+| 58 | Land it | Sho | Mon Sep 17 to Sat Sep 22 | gap | None (Yachi's tape: the head tilt) | Landings 10/10; the high back-row ball, rebased on ch 51's decoy run when the Arc 4 work starts (Ganesh, Dec 12); 327 | |
+| 59 | Tanaka starts | Sho | Sun Sep 23 | gap (fic practice match) | Map vs a read block | High hands vs Aone; ledger 152 | |
+| 60 | Before practice | Sho | Wed Sep 26 | gap | None | **The knee**, told before practice | |
+| 61 | Clipboard | **Takeda** | Thu Sep 27 to Fri Oct 5 | gap | None | The log; numbers to 0; squat held at 40 | |
+| 62 | Ikkei | Sho | Fri Oct 12 to Sat Oct 13 | gap | Map vs 15 children | Nordic to the floor; Ikkei says "ace" | |
+| 63 | 10 bad balls | Sho | Mon Oct 15 to Sun Oct 21 | gap | Field map snapshot on the penultimate step | **6/10 on the whiteboard**; "That's 10. Go home."; 329 | |
+| 64 | Porch light | Sho | Wed Oct 24 | gap | None (20 min of tape, shut at 9) | 330 | |
+| 65 | Playground | Sho | Thu Oct 25 a.m. | ~108 to 115, Johzenji | 1 read that splits two ways, wrong; the freeze costs a point | **Jump float debut (Mirage Tempo)**; pipe late, then in; he laughs | |
+| 66 | Ennoshita's set | Sho | Thu Oct 25 p.m. | ~116 to 125, Wakutani South | 0; map on where tools go | 4-serve run; **swings at the bad ball (Getsuga)** | |
+| 67 | Tall-kun | Sho | Fri Oct 26 a.m., set 1 | ~126 to 148, Seijoh | 1 on Oikawa, late | Passes Oikawa; aced by his own tell | |
 | 68 | The hand stays there | Sho | Seijoh set 2 | | Map vs Iwaizumi's promise | Chin bait once; stuffed at 21-21 | |
 | 69 | 1 more | Sho | Seijoh set 3, evening | | 1 on Kyoutani, noisy | **"KAGEYAMA! 1 MORE!"** | |
-| 70 | The magnet | **Mio** | Sun Oct 27, sets 1 and 2 | ~149 to 190, final | Seen only as behavior, from the stands | REACH page: *USHIJIMA?* at the arrow | |
+| 70 | The magnet | **Mio** | Sat Oct 27, sets 1 and 2 | ~149 to 190, final | Seen only as behavior, from the stands | REACH page: *USHIJIMA?* at the arrow | |
 | 71 | Guess | Sho | Final set 3 | | Invited on Shirabu, 3 good ones; "Not him!"; Kage Bunshin | His full set vs Tendou; stuffed by Ushijima | |
 | 72 | Arms | Sho | Final set 4 | | Mid-rally ask, late | "Again?" "Yes." Through Ohira's hands | |
 | 73 | 21-19 | Sho | Final set 5 | | 1, on its own, no lead; Tekkai | Jump float; the dig holds | |
-| 74 | January | Sho | Sun Oct 27 night to Mon Oct 28 | (Arc 5 opens) | Mio's columns 3, 1, 1 | *Arms* half ticked; *5.* | |
+| 74 | January | Sho | Sat Oct 27 night to Sun Oct 28 | (Arc 5 opens) | Mio's columns 3, 1, 1 | *Arms* half ticked; *5.* | |
 
 ### Power rules for Arc 4 (from 05)
 

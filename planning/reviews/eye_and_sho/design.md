@@ -210,7 +210,7 @@ One fact sheet for every later chapter and plan file:
 - Died at twenty-nine at his desk, 3:14 a.m., thumb on rewind.
 - "Hardest hit in this life", not "either life" (D025-01). Ch 28's doubt comes from meeting rooms, not from fifteen-year-olds on pro tape (D028-01). The MRI thread closes in ch 43 (D043-01).
 
-Decided Dec 12: Questions 8, 9 and 11. Planning note: Sho's own reach in his second year (335 in the Arc 4 plans) passes Satoshi's 330, which fits the climb to the ace.
+Decided Dec 12: Questions 8, 9 and 11. Planning note: Sho's own reach in his second year (335 in the Arc 4 plans) passes Satoshi's 330, which fits the climb to the ace. (Dec 14, canon's scale, Ganesh: Sho about 324 at the end of July, 330 by the prelims, 331 to 332 at first-year nationals, about 338 in 2nd year, about 345 in 3rd; Satoshi's peak is now about 345, so Sho reaches his old self's mark in his 3rd year.)
 
 ### D3. The analyst years on the page (Proposed)
 
@@ -463,7 +463,7 @@ Decided by Ganesh at 09:34 UTC (he picked option one of three: power coach after
 - The Arc 4 plan already ends on this invite (bible, Arc 4 outline, "The arc's last hook"; `planning/arc4/10_structure.md`, decision 9). Washijo nods at 13 in the final (ch 72), Takeda reports it (ch 74), and the letter arrives at Sakanoshita with Hinata at the counter: "...And me?" "No." Today's decision builds on that hook and changes none of it.
 - The camp comes after the Miyagi final and before nationals, so the program starts in Sho's first-year winter and pays off in his second year. That fits Ganesh's earlier call that Sho doesn't have Bokuto's power at first-year nationals.
 - Arc 4's opponents report (`planning/arc4/04_opponents.md` 6.3) has Washijo look at Sho's arms before his eyes ("Thin arms. Real swing.") and despise reading as tricks. That fits: Washijo builds the jump and the arm, and Ikkei already taught the reading.
-- The ch 62 plan ("Ikkei", Sat Oct 12, `10_structure.md`) has Ikkei call Sho an ace and tell Keishin, "You've been using an ace as a passer." Washijo comes to the same view after the final, on his own.
+- The ch 62 plan ("Ikkei", Sat Oct 13, `10_structure.md`) has Ikkei call Sho an ace and tell Keishin, "You've been using an ace as a passer." Washijo comes to the same view after the final, on his own.
 - Ch 44 already shows Keishin's side. Watching Nekomata borrow Sho, he wants to "tell the old cat to leave his first year alone." The same feeling meets Washijo, and Keishin works through it as the coach.
 - `LONG_TERM_DIRECTION.md` has Karasuno lose twice to Iwaizumi's side in Sho's second year. A monster ace still has to lose those two believably, so the power should help Karasuno without making the second year easy.
 
@@ -490,6 +490,8 @@ If fix D042-04 is applied, the dialogue becomes: "That one sees the hit before t
 5. **The payoff rally (second year, Ganesh's world-building).** One rally where both men's work shows at once: Sho crosses out the line and the tip the way Ikkei taught him, stands in what's left, and when the ball comes back to his side he goes up higher than he could a year ago and hits through the block. Nobody on the page has to name either coach; the rally shows what each of them gave him.
 
 My pick: 1 and 3 as the core, because each rests on something already on the page (the notebook and crossing out, ch 44's Keishin), and beat 3 keeps the decision with the coach. Beat 4 is the light moment between the two old men. Beat 2 fits if the knee thread stays in Arc 4. Beat 5 is for Ganesh when he writes the second year.
+
+**Decided Dec 14 (Ganesh, 13:52 UTC: "I agree with you"):** beats 1 (the program sheet), 3 (Keishin decides the schedule) and 4 (the tomatoes) go into the plan now, for the Miyagi first-year camp and the weeks after it (after Arc 4's final, before nationals). Beat 5 (the second-year rally) comes later, when Ganesh writes the second year. Beat 2 (Takeda-sensei's knee log) is out. Planning only; no chapter prose. Logged in `planning/future/LONG_TERM_DIRECTION.md`.
 
 The five beats proposed at 09:34 are withdrawn.
 
