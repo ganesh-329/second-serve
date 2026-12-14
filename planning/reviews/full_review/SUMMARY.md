@@ -1,5 +1,7 @@
 # Summary
 
+Status (Dec 14): closed. Every finding is handled in TRACKER.md (358 applied, 8 changed, 2 skipped) and pushed on Dec 12. The counts below describe the review as written.
+
 Full character and rules review of Second Serve, ch 1 to 52, made against claude/ecstatic-sagan-930qnw at b28d5c6 (book) and duet/webnovel at d79734a. Seven readers, a book-wide auditor, then four second-pass readers (caps, names, repeats, faded characters) and a merge.
 
 ## Totals

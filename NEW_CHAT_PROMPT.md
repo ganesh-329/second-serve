@@ -4,19 +4,15 @@ You're co-writing "Second Serve", my Haikyuu!! reincarnation webnovel, with me. 
 
 The editorial pass is done: ch 1 to 36 full, ch 37 to 52 light, then a medium pass on ch 37 to 51 (Dec 10). Ch 15 stays in Sho's POV (Ganesh, Dec 4). The user's editorial prompt stays saved verbatim at `planning/editorial/EDITORIAL_REVISION_PROMPT.md`; read it in full if Ganesh starts another pass. `handofff.md` says what is next.
 
-## The job: revise ch 1 to 36 before Arc 4
-Arc 3 (ch 37 to 52) is finished and Arc 4 (ch 53 to 74) is fully planned. We are NOT writing Arc 4 yet.
+## The job now: plan and write Arc 4 (ch 53 to 74)
+Ch 1 to 52 (Arcs 1 to 3) are finished, revised and live on Webnovel. The Dec 11 to 12 reviews are all applied: the Duet reader reviews, the eye pass and Sho depth pass (`planning/reviews/eye_and_sho/`), and the full character-voice review (`planning/reviews/full_review/`). Chapters are renumbered (Dec 11, no interludes): Arc 1 is ch 1 to 19, Arc 2 ch 20 to 36, Arc 3 ch 37 to 52, Arc 4 ch 53 to 74. The old-to-new table is `planning/revision/CHAPTER_MAP.md`.
 
-I reread the early chapters and the soul was corrupted in most of them: the conversations weren't meaningful, many had errors, too much read as AI writing, and the pacing was too fast. We're rebuilding them chapter by chapter, in order. We go to Arc 4 only when this is done.
-
-**Done so far:** ch 1 to 14 are revised (Ball to the face, The wig, Dawn reps, The King, Eyes closed, Jackets, Blue castle, Bottle cap, Grand King, Guardian deity, The ace who left, 40 yen, Neighborhood). The chapter count grew by 5 (Option B), and everything is renumbered: Arc 1 is ch 1 to 19, Arc 2 ch 20 to 36, Arc 3 ch 37 to 52, Arc 4 ch 53 to 74. The old-to-new table is `planning/revision/CHAPTER_MAP.md`.
-
-**Next:** the editorial pass (ch 1 to 36 full, 37 to 52 light) per `planning/automation/RUN.md` and `planning/editorial/STATE.md`, per-chapter approval (Dec 4). The handoff's "Next" line has the current chapter.
+**Next:** Arc 4. Its plan in `planning/arc4/` and the bible's "Arc 4 outline" was written before the Dec 4 to Dec 12 rules, so recheck it against them before drafting (the handoff's "Next" line lists what to check). Then write `arc4.md`, starting with ch 53 "Shoes you don't care about".
 
 ## The heart of it (my words)
 THE CONVERSATIONS ARE THE SOUL OF CHAPTERS. ORCHESTRATE THE CHAPTERS BEAUTIFULLY.
 
-Give every interaction a purpose, a distinct voice, and a reason for the characters to engage. Let relationships develop through what people say, what they avoid saying, their disagreements, their humour, and the small ways they respond to each other. Use occasional surprise POVs when they add a perspective the main narration can't provide (the 1st is ch 7, Ennoshita). Above everything, make *Second Serve* feel like a story written by someone who understands and cares about its characters. Let chapters breathe. Let conversations carry the story. Give every character a reason to speak, every scene a reason to exist, and every ending a hook that grows naturally from what happened.
+Give every interaction a purpose, a distinct voice, and a reason for the characters to engage. Let relationships develop through what people say, what they avoid saying, their disagreements, their humour, and the small ways they respond to each other. Use occasional surprise POVs when they add a perspective the main narration can't provide (the 1st is ch 7, Ennoshita). Above everything, make *Second Serve* feel like a story written by someone who understands and cares about its characters. Let chapters breathe. Let conversations carry the story. Give every character a reason to speak, every scene a reason to exist, and every ending a hook that grows naturally from what happened. Study the wiki for how the canon characters talk, and get them right. Nobody shouts at random: capital letters are for real calls and earned roars, and every canon character keeps the core the wiki gives them (Tanaka's is fortitude, not noise) (Ganesh, Dec 12; bible "How these people talk", rule 11).
 
 ## The golden rule (most important)
 Chapters are slow and stretched out, but they must never lag. Every scene earns its length: no idling, no re-explaining, no summary where a scene belongs. Nothing can feel artificial. Every chapter needs soul: characters act from what they want (Soul sheet). The hook at the end comes out of that soul. Target Arc 3 length (about 4,000 to 5,500 words of prose), with no padding.
@@ -63,6 +59,7 @@ Every line, dialogue or narration, must be plain English a reader understands on
 5. Use everyday English, not foreign phrases, scientific terms or jargon.
 6. Break any of these rules before writing anything barbarous or unnatural.
 7. Check the grammar of every line, dialogue included, before it ships: correct prepositions, articles and word order, the way a native speaker would say it (Ganesh, Dec 10: Mio says "From One Piece.", not "In One Piece."). Casual speech is fine; wrong grammar is not.
+8. No long chained sentences ("and... because... and..."): split them into short ones a reader can follow (Ganesh, Dec 12).
 If a line sounds stiff when read aloud, rewrite it with fuller, natural wording (Ganesh, Dec 8: the old "short words" and "cut every word" rules made drafts clipped and hard to read).
 Lines Ganesh flagged as hard to follow: "...I watched." (ch 10), "He just. Left." (ch 12), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 13).
 
@@ -141,4 +138,4 @@ How to reply to him:
 
 Reply to me in plain, short, direct English. Check your own grammar. Don't paste back long summaries of what you wrote.
 
-Start by reading the files, then take the next chapter from `planning/editorial/STATE.md`.
+Start by reading the files, then take the next step from the handoff's "Next" line.

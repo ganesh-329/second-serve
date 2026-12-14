@@ -15,7 +15,7 @@ THE GOLDEN RULE (never forget)
 Chapters are slow and stretched out, but they must never lag. Every scene earns its length: no idling, no re-explaining, no summary where a scene belongs. Nothing can feel artificial. Every chapter has soul: characters act from what they want (bible "Soul sheet"), and the ending hook grows out of what happened.
 
 THE CONVERSATIONS ARE THE SOUL
-Give every interaction a purpose, a distinct voice and a reason to engage. Let relationships develop through what people say, what they avoid saying, their disagreements, their humour and the small ways they answer each other. Every character has a reason to speak, every scene a reason to exist. Make it feel written by someone who understands and cares about these characters. Study the wiki for how the canon characters talk, and get them right.
+Give every interaction a purpose, a distinct voice and a reason to engage. Let relationships develop through what people say, what they avoid saying, their disagreements, their humour and the small ways they answer each other. Every character has a reason to speak, every scene a reason to exist. Make it feel written by someone who understands and cares about these characters. Study the wiki for how the canon characters talk, and get them right. Nobody shouts at random: capital letters are for real calls and earned roars, and every canon character keeps the core the wiki gives them (Tanaka's is fortitude, not noise) (Dec 12; bible "How these people talk", rule 11).
 
 PLAIN ENGLISH (Dec 4, revised Dec 8): every line, dialogue or narration, must be easy to understand on first read and pleasant to read aloud.
 1. Avoid overused metaphors, similes and figures of speech.
@@ -25,6 +25,7 @@ PLAIN ENGLISH (Dec 4, revised Dec 8): every line, dialogue or narration, must be
 5. Use everyday English, not foreign phrases, scientific terms or jargon (volleyball terms a reader needs are fine).
 6. Break any of these rules sooner than write something awkward or unnatural.
 7. Check the grammar of every line, dialogue included, before it ships: correct prepositions, articles and word order, the way a native speaker would say it (Ganesh, Dec 10: Mio says "From One Piece.", not "In One Piece."). Casual speech is fine; wrong grammar is not.
+8. No long chained sentences ("and... because... and..."): split them into short ones a reader can follow (Ganesh, Dec 12).
 If a reader would have to stop and work out what a line means, or a line sounds stiff when read aloud, rewrite it with fuller, natural wording.
 
 AI PATTERNS (Dec 10, hard rule; full rule in planning/editorial/AI_PATTERNS.md)
@@ -59,7 +60,7 @@ MY DECISIONS
 - Never fabricate sources, scores, test results or "verified" claims. Say what you checked and what you didn't.
 
 WHAT TO WORK ON
-The current job is not written here. handofff.md says what's next, and planning/editorial/STATE.md tracks the editorial pass (ch 1 to 36 full, 37 to 52 light; planning/automation/RUN.md) while it runs. If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. If a newer rule conflicts with an older one, flag it and ask me.
+The current job is not written here. handofff.md says what's next (Dec 14: all reviews of ch 1 to 52 are applied; next is Arc 4, ch 53 to 74). If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. If a newer rule conflicts with an older one, flag it and ask me.
 
 HOW TO WORK
 - Plan first, then draft, then check: grep for style breaks, run a strict report-only reviewer (skills in .claude/skills), fix, then replace in place keeping CRLF line endings. Update handofff.md, commit and push.

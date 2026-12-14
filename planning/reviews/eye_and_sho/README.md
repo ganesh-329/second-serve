@@ -24,7 +24,7 @@ Ganesh answered Questions 3 to 20 (17 with the substitution rules). design.md ca
 - `by_chapter/ch01.md` to `by_chapter/ch52.md`: the findings, one file per book chapter, in the order the lines appear. Each finding has its ID, the line, why it matters, the design point it follows, the Webnovel file that holds the same text, the exact Old text and a drafted New. A chapter with no findings still has a file that says so.
 - `drafts/`: new scenes he approved on Dec 12, drafted for his review. Each says where it goes.
 - `apply/`: `fixes.json` (every edit as exact Old and New, for the book, the Continuity blocks, the bible and the Webnovel files), `apply_fixes.py` (applies and verifies them on both branches), `PROMPT.md` (the Claude Code prompt) and `DANGERS.md` (what was checked).
-- `TRACKER.md`: one row per finding. Open findings say "open"; the six withdrawn on Dec 12 say so and need no change.
+- `TRACKER.md`: one row per finding. All are applied (Dec 12, b28d5c6; marked Dec 14); the ones withdrawn on Dec 12 say so and needed no change.
 - `readers/`: the four blind readers' full reports (eye tracker, past-life reader, Sho depth reader, skeptical fan). They are the evidence. Their temporary IDs (like r1-029-01) were replaced by the real IDs when the findings were merged; the "Found by" note on each finding names the reader.
 
 ## IDs

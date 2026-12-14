@@ -8,7 +8,7 @@ Chapters are slow and stretched out, but they must never lag. Every scene earns 
 
 ## The conversations are the soul of chapters
 
-Every interaction has a purpose, a distinct voice, and a reason for the characters to engage. Relationships grow through what people say, what they avoid saying, their disagreements, their humour, and the small ways they answer each other. Scenes and conversations flow into each other. Every character has a reason to speak, every scene a reason to exist, and every ending a hook that grows from what happened.
+Every interaction has a purpose, a distinct voice, and a reason for the characters to engage. Relationships grow through what people say, what they avoid saying, their disagreements, their humour, and the small ways they answer each other. Scenes and conversations flow into each other. Every character has a reason to speak, every scene a reason to exist, and every ending a hook that grows from what happened. Study the wiki for how the canon characters talk, and get them right. Nobody shouts at random: capital letters are for real calls and earned roars, and every canon character keeps the core the wiki gives them (Tanaka's is fortitude, not noise) (Ganesh, Dec 12; bible "How these people talk", rule 11).
 
 ## Grounded tone (user, Nov 22)
 
@@ -25,6 +25,7 @@ Every line, dialogue or narration, must be plain English a reader understands on
 5. Use everyday English, not foreign phrases, scientific terms or jargon.
 6. Break any of these rules before writing anything barbarous or unnatural.
 7. Check the grammar of every line, dialogue included, before it ships: correct prepositions, articles and word order, the way a native speaker would say it (Ganesh, Dec 10: Mio says "From One Piece.", not "In One Piece."). Casual speech is fine; wrong grammar is not.
+8. No long chained sentences ("and... because... and..."): split them into short ones a reader can follow (Ganesh, Dec 12).
 If a line sounds stiff when read aloud, rewrite it with fuller, natural wording (Ganesh, Dec 8: the old "short words" and "cut every word" rules made drafts clipped and hard to read).
 Lines Ganesh flagged as hard to follow: "...I watched." (ch 10), "He just. Left." (ch 12), "for two balls" as a time span, "Wednesday. The third high one. When I held it." with its setup too far back, "small, and a little wet" for a laugh, and a line that assumes something the characters can't know yet (ch 13).
 

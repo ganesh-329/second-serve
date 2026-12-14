@@ -1,5 +1,7 @@
 # Summary
 
+Status (Dec 14): closed. Every finding is applied (b28d5c6) and marked in TRACKER.md. The counts below describe the review as written.
+
 **Scope (Ganesh, Dec 12):** the current pass covers chapters 1 to 52 (Arcs 1 to 3) only. Everything after Arc 3 is future: it is gathered in design.md under "Future (after Arc 3)" or tagged [FUTURE] where it sits, and none of it feeds the fixes or the Claude Code prompt.
 
 ## The design in ten lines
