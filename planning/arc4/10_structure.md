@@ -364,7 +364,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 
 ### Ch 67: Tall-kun (Sho)
 
-- **Date:** Fri Oct 26, morning to the end of set 1. Mom, Dad and Mio in the stands (a school and work day in 2012; open question).
+- **Date:** Fri Oct 26, morning to the end of set 1. Family not there: a school and work day (Ganesh, Dec 14). Mom, Dad and Mio come Saturday for the final only.
 - **Canon anchor:** ~ch 126 on; vs Seijoh, set 1 25-23 [web]; **Kyoutani's debut, in for Kunimi, as Karasuno close in on set 1** [web]; Oikawa's knee brace [memory; fic ch 32].
 - **Sho wants:** all 3 sets, and to show Oikawa what he looks like when he can see.
 - **He does:** at the vending machines, Oikawa (06 beat 14). In warm-up he sees the brace; Oikawa sees him see it: "Don't stare, it's rude." Set 1 at 11-12 he goes in for Asahi in the back row as Oikawa walks to serve. Oikawa looks once at the seam between Sho and Noya (the tell Sho traded him at the sink), walks in, and serves the line behind Daichi. Ace. He smiles at Sho (04). The next serve the eye comes on Oikawa late, tell and man almost together, and Sho passes it anyway; Daichi kills. Oikawa watches his face at every dead ball for the squint, and it never comes. Asahi back at 18-17. Kyoutani comes on for Kunimi late in the set; from the bench Sho's map has nothing on him (*No habits. He hits like he's angry at the ball.*). 25-23.
@@ -403,7 +403,7 @@ Format, as in Arc 3: date; canon anchor; what Sho wants, does, what it costs, wh
 - **Canon anchor:** set 3 26-24 [unsure]; Oikawa brings out Kunimi in the tense stretch [web]; Oikawa's set from outside the court to Iwaizumi, Oikawa's last serve received by Daichi, the quick that ends it [memory]; after the match Karasuno collapse, Seijoh's coach tells Oikawa he played with a worthless team as a joke meaning the opposite [web].
 - **Sho wants:** the ball, after failing, in front of Oikawa.
 - **He does:** in for Asahi in the back row at 14-15. Oikawa's plan shows itself: Seijoh's free balls and digs push Karasuno's 2nd ball bad toward Sho's side, because on a bad ball his approach has to adjust and the adjustment tells. His pipe is stuffed by Iwaizumi and Kindaichi at 16-17. He digs Kyoutani once, into the ceiling lights (the eye on Kyoutani is noisy: the swing is honest and the ball is anywhere). A high back-row ball stuffed at 19-21. Oikawa holds up 2 fingers at the net, smiling. Ukai looks at the paddle. Asahi on the bench with the cap on his bottle. At 21-22, a long rally, the ball comes back ugly; Tanaka at the left calls "KAGEYAMA!"; Sho is behind the 3 m line, and 1 line of Sendai: a setter calling "Matsumoto!" and the hand staying down. His right arm goes up. **"KAGEYAMA! 1 MORE!"** Kageyama sets him the ball they built in September, higher, off the net. He decides at the top: Kyoutani is a step off his spot, the seam is open. It goes in. 22-22. He lands, knee over toe, and goes back to his spot. Asahi back at 23-23; the ending is the canon players'.
-- **Costs:** 2 public failures in the 3rd years' last tournament, single elimination, his family watching; asking is playing into Oikawa's plan; he takes the ball from Tanaka, who called too; Ukai had looked at the paddle (06 section 5).
+- **Costs:** 2 public failures in the 3rd years' last tournament, single elimination, the 3rd years watching; asking is playing into Oikawa's plan; he takes the ball from Tanaka, who called too; Ukai had looked at the paddle (06 section 5).
 - **Changes:** the 2nd of Satoshi's 2 silences ends. Nobody names it. *SHO 2* that night: he writes the date under *The bad ball. Ask for it.* and under *Play all 3 sets. In a match that counts.*
 - **Eye / map:** 1 on Kyoutani, noisy; the "1 more" is map and arms only.
 - **Ace beat:** the "1 more".
@@ -601,7 +601,7 @@ Meta Vision: Field map (Lv1)
 | 34 | Mio's THINGS HE DOES #9 | 58 or 60 | Head tilt toward sounds |
 | 35 | OBSERVATION HAKI page | 74 | Columns 3, 1, 1 |
 | 36 | REACH page and garage wall | 53, 56, 58, 62, 63, 64, 70, 74 | 324, 324, 326, 327, (knee), 327, 329, 330, *USHIJIMA?*, *ARMS: did it* |
-| 40 | Dad watched in secret (Arc 2) | 69, 70 | In the stands openly; "The 1 where you shouted." |
+| 40 | Dad watched in secret (Arc 2) | 70 | In the stands openly (final only; Seijoh is a weekday); "The 1 where you shouted." |
 | 41 | Dad's string (never shown) | 62 (optional) | 1 line after the Nordics, or leave offstage |
 | SHO 2 page 1 | *Reach* / *Weight room* / *Knees* / *Arms* / *The bad ball* / *1 more* / *Play all 3 sets* | 53, 53, 60, 74, 66 and 69, 69, 69 and 74 | Each line paid on the page; *5.* is the new open line |
 
