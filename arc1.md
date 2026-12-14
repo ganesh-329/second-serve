@@ -2393,13 +2393,7 @@ Tsukishima looked down at him with his face perfectly flat.
 
 "Get up," he said. "You're in the way."
 
-Sho got up.
-
-Yamaguchi was at his elbow. "Kiyose. That dig. That was, um." He waved a hand at the floor. "How did you know?"
-
-Sho looked at the spot. His head throbbed once, low and slow.
-
-"I didn't," he said, and wasn't sure if he was lying.
+Sho got up. His head throbbed once, low and slow.
 
 ---
 
@@ -2541,7 +2535,7 @@ Sho pulled the towel off, blinked until the lights stopped stinging, and stood u
 - Servers (3 on 3, rally scoring): Yamaguchi at 20-16 (the 1st quick, 20-17); Hinata at 20-17 (the ball hits Hinata's face, 21-17); Sho at 21-17 (Hinata early into the net, 22-17) and 22-17 (the quick works with Sho flat-footed, 22-18); Tanaka at 22-18 (Sho reads the direction on his own, short, 22-19; Tsukishima's shifted block, Tanaka in the gap, 22-20; Sho's low line through the gap under Hinata's outside elbow, 23-20); Tsukishima at 23-20 (Hinata beside Kageyama; the cut-across; the dig; Yamaguchi's free ball; Hinata, 23-21); Kageyama at 23-21 (misread serve 23-22; Tsukishima covers Sho, Sho swings late into the net 23-23; Hinata 23-24; set point, Tanaka down the line past Sho's block, 23-25).
 - Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug; for about a second Sho takes in everything about Hinata at once, shoulder, hips, arm, where he looks, his gut adds it up, time seems to slow, and he knows the swing 1 blink early; nobody else notices; grounded eye rule, Dec 4; from the back right corner Sho freezes for a long second, then his legs go, too slow; the ball lands deep left 2 m short of his arms). Firing 2 at 23-20 on the cut-across (it comes again at once: the swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Sho moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost: burning dry eyes, a thumb of pressure behind them, watering; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
 - At 22-20 Sho sees Tsukishima's block shift and the gap open, and keeps "Tsukishima, left" in his mouth (ch 4: "Don't do that again.").
-- "Observation Haki" is a thought only; Sho never says it aloud (bible, ledger and handoff updated Nov 13). Tsukishima: "Are you concussed?" "Maybe." "Get up. You're in the way." Yamaguchi: "How did you know?" "I didn't." "Your eyes are red." (ch 29 echo) "Allergies."
+- "Observation Haki" is a thought only; Sho never says it aloud (bible, ledger and handoff updated Nov 13). Tsukishima: "Are you concussed?" "Maybe." "Get up. You're in the way." Yamaguchi: "Your eyes are red." (ch 29 echo) "Allergies."
 - Sho laughs on the floor after the dig (the origin of the habit; ch 39, 40 and 44).
 - Tanaka: "That's the set, rookie." "Thank you for the lesson, senpai." (his grin wobbles).
 - Set break: Daichi: "Drink." "That dig." "Lucky." "Mm." "You moved before he hit it." (ch 16 Kageyama, ch 42 Ikkei repeat it). Sho tells nobody. Tsukishima: "Did it help? Staring." "Once." "You were standing in the wrong place." Hinata at the net post: "You were trying your hardest!" "I promised." "I'm still going to win. Just so you know." "I know."
@@ -2669,8 +2663,6 @@ Daichi waited.
 "Three of their points in set 1 came off your receive."
 
 "Four," said Sho. "You're being generous."
-
-Daichi looked at him a bit longer than he needed to.
 
 "Mm," he said. "Good."
 
@@ -2942,7 +2934,7 @@ Tomorrow was Sunday. He set his alarm for 4:15, and looked at number 4 in the no
 
 - Revised Nov 14 (revision pass of ch 1 to 31). Title changed from "One touch". No status card.
 - Canon: set 2 to Hinata's side 25-21 (3v3 won 2-0, 25-23 and 25-21); Kageyama uses Hinata to drag the block and frees Tanaka; Tsukishima: "We can't block both. So we pick." [memory, unverified]; the forced handshake and Tsukishima's list (ignored the captain, started their own match, knocked off the wig); Daichi to Tsukishima: "You got pretty serious out there, though."; 10 plus 10 vs 10 times 10 [memory, unverified wording]; team jackets from Kiyoko; Takeda's entrance and the Seijoh practice match next Tuesday, with the condition that Kageyama sets the whole match; Kageyama bows to Sugawara (unheard).
-- Divergence (ours): Daichi asks Sho too. Sho: "I wanted to win. More than I thought I would." "I was late on every quick but one. And I couldn't pass Kageyama's serve." "Four. You're being generous." "Mm. Good." (Daichi notices the missing half and lets it go.) Set 2 rallies are the fic's own: 8-10 to 10-10 (Sho's line, roll shot); 10-13 Tsukishima stuffs Tanaka; 11-13 Tsukishima serves, the decoy, 11-14; "we pick"; 11-15 Hinata over Yamaguchi; 12-15 antenna; 14-17 Tsukishima stuffs Tanaka; 16-19 Sho digs Tanaka's line on a read, 17-19; 21-24 match point on Tanaka's serve, Hinata cross, 21-25.
+- Divergence (ours): Daichi asks Sho too. Sho: "I wanted to win. More than I thought I would." "I was late on every quick but one. And I couldn't pass Kageyama's serve." "Four. You're being generous." "Mm. Good." (Daichi lets it go.) Set 2 rallies are the fic's own: 8-10 to 10-10 (Sho's line, roll shot); 10-13 Tsukishima stuffs Tanaka; 11-13 Tsukishima serves, the decoy, 11-14; "we pick"; 11-15 Hinata over Yamaguchi; 12-15 antenna; 14-17 Tsukishima stuffs Tanaka; 16-19 Sho digs Tanaka's line on a read, 17-19; 21-24 match point on Tanaka's serve, Hinata cross, 21-25.
 - The eye: never fires in set 2; at match point (21-24) Sho asks it and gets nothing (no later chapter quotes this moment). He moves "ready for both", a step short both ways. Sho never calls Tsukishima's blocks (ch 4); he reads Tanaka on his own and digs him at 16-19.
 - Yamaguchi on the bench: "I set badly." "Nobody asked you to set before Friday." "Every point I scored today came off your sets. All five." "I'm not good at anything. Tsukki's good at blocking... I'm just... there." "You were good at mopping." "You beat me by four meters on Wednesday." "You're so weird." "The thirtieth was better than the first." Tsukishima turns his music down.
 - Seijoh news: Sugawara: "That's fine. That's good, actually. It's Seijoh. They want our best setter. So they'll get him." (hand on Kageyama's shoulder; Kageyama can't look at him). Takeda: a team "is decided in all the days before, by who turns up... You've all been turning up at five in the morning... Sawamura-kun told me."
