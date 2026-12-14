@@ -283,5 +283,3 @@ He turned to a new page.
 He looked at *Stop if it hurts* with his thumb on the page. Then he went on.
 
 > Guardian Deity. Coming back. Who?
-
-He turned off the light and lay in the dark with his legs aching under the quilt, thinking about a toss that went to the same place in the air every time.

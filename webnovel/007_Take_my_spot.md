@@ -267,5 +267,3 @@ In bed he lay on his back with his arm on top of the covers, still cold.
 Three days till Saturday.
 
 *Would that help?* Tsukishima had said, as if it were nothing. A match. Three on three, on a Saturday, with a net and a ball and people on the other side who wanted it, and his own middle blocker offering to give it away.
-
-He lay there and counted Hinata's run-up steps until he fell asleep.

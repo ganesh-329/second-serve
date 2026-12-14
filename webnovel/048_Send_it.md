@@ -207,5 +207,3 @@ Sho took Suga's jacket off his shoulder and held it out. Suga took it. "Thanks, 
 On the other side of the court, Oikawa sat at the end of Seijoh's bench by himself, with a towel over his head and his elbows on his knees. The rest of Seijoh stood in a circle without him. When he lifted the towel he was looking at Suga.
 
 Sho opened his notebook. Under Seijoh he had four lines now, written small and close together. Ukai was crouched in front of Suga and Kageyama with the paper for the next set on his knee. There were maybe two minutes left.
-
-Sho closed the notebook and put it away.

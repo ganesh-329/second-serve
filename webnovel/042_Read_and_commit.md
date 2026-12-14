@@ -166,4 +166,4 @@ Hinata went back to the middle, crouched, and put his hands up.
 
 Sho took the notebook out of his back pocket. Under Date Tech he'd written *read and commit* the night before, and crossed out *read* at the railing upstairs. He wrote it back in.
 
-He put the notebook away. On the far side, the big one crouched in the middle with his hands in front of his face, and the drum started up again.
+On the far side, the big one crouched in the middle with his hands in front of his face, and the drum started up again.
