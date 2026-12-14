@@ -1,6 +1,6 @@
 # Who's in trouble
 
-*Late June, a week after Seijoh. End-of-term exams next week, and then Tokyo.*
+*Late June, three weeks after Seijoh. End-of-term exams next week, and then Tokyo.*
 
 Tanaka was already on the step when Sho came up the hill on Monday, sitting on it with the key on its red string hanging from one finger and his chin on his fist, watching the bottom of the path.
 

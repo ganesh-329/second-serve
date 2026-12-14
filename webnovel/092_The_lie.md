@@ -20,7 +20,7 @@ Ukai looked from him to Kenma across the court. Kenma had stopped tossing and wa
 
 "Your old stop," said Ukai. "The dot. The one from Tokyo. You can still do that?"
 
-"I've been doing the other one for three weeks. I think I can do the old one on purpose."
+"I've been doing the other one for two weeks. I think I can do the old one on purpose."
 
 "You think."
 
@@ -74,7 +74,7 @@ He looked across the net at Kenma. Kenma was looking at the floor.
 
 At 9-12 Sho lied.
 
-Yamamoto came in loud from the left, the stampede. Sho had seen it thirty times in four weeks: on the court in Tokyo, on Yachi's camcorder on the bus in the dark, from the bench, from the back row. Yamamoto ran in like that whether the ball was coming to him or not. On Nekoma, every hitter swung for real. And when Yamamoto ran in like that, and Sho went still, Kenma sent it somewhere else.
+Yamamoto came in loud from the left, the stampede. Sho had seen it thirty times in three weeks: on the court in Tokyo, on Yachi's camcorder on the bus in the dark, from the bench, from the back row. Yamamoto ran in like that whether the ball was coming to him or not. On Nekoma, every hitter swung for real. And when Yamamoto ran in like that, and Sho went still, Kenma sent it somewhere else.
 
 So Sho went still for Yamamoto.
 

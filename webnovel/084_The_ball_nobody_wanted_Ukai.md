@@ -24,7 +24,7 @@ Ukai put the cigarette back behind his ear and went to wake his team.
 
 At breakfast Hinata and Kageyama were shouting at each other.
 
-Ukai stopped in the doorway of the dining hall with his tray and felt his shoulders come down. It was the first time in three weeks he'd heard them do it.
+Ukai stopped in the doorway of the dining hall with his tray and felt his shoulders come down. It was the first time in two weeks he'd heard them do it.
 
 "...you said you'd SET it! You said if I came early you'd SET it!"
 

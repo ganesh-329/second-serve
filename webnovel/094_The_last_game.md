@@ -78,7 +78,7 @@ Sho caught his breath in the back row and got ready for Karasuno's serve.
 
 On the bench, Takeda-sensei had stopped writing, with his pen still in the air. Ukai sat very straight, with his arms folded, and he'd stopped blinking.
 
-"Three weeks of the net," said Takeda-sensei, to Ukai or to nobody, "and they kept trying it every single day."
+"Two weeks of the net," said Takeda-sensei, to Ukai or to nobody, "and they kept trying it every single day."
 
 ---
 

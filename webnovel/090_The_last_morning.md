@@ -2,7 +2,7 @@
 
 On the last morning Yaku served ten at him at 6:05, and Sho passed ten, and Yaku served the eleventh at Lev's face and went on serving at Lev's face for the rest of the half hour.
 
-At breakfast Hinata ate four bowls of rice and said "Shinzen" between every one, the way he'd said "tempo" three weeks ago.
+At breakfast Hinata ate four bowls of rice and said "Shinzen" between every one, the way he'd said "tempo" two weeks ago.
 
 At 8:15 Ukai read the lineup in the corner of the main gym.
 

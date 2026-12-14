@@ -170,7 +170,7 @@ Takeda-sensei was quiet.
 
 He finished the cigarette and put it out carefully on the tin.
 
-"My grandfather said a thing," he said. "When I took him over there. *That one sees the hit before the hitter does.* I've been working on it for three weeks. I thought he meant the eyes."
+"My grandfather said a thing," he said. "When I took him over there. *That one sees the hit before the hitter does.* I've been working on it for two weeks. I thought he meant the eyes."
 
 "Didn't he?"
 

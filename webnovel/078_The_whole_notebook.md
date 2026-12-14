@@ -174,6 +174,6 @@ He pulled up at the school gate at 8:20, by the dead lamp post, and Sho turned o
 
 Then, under that, because Takeda-sensei had pinned the camp letter to the club room door that morning and he'd counted the days on the way out:
 
-*Saitama: 16 days.*
+*Saitama: 9 days.*
 
 Ukai leaned over and read it upside down, and grunted, and turned the roof light off.
