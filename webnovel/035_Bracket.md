@@ -1,6 +1,6 @@
 # Bracket
 
-*Mid-May, the week after Golden Week. A few weeks before the Inter-High prelims.*
+*Early May, the week after Golden Week. A few weeks before the Inter-High prelims.*
 
 Ukai came into the gym on the Monday after Nekoma in sandals, with a cigarette he wasn't allowed to light tucked behind his ear, and announced it like he was reading a weather report.
 

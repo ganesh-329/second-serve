@@ -180,11 +180,11 @@ He looked at the two words in their box. He couldn't think of anything to say ag
 
 "When's the next one?" said Mio. "The next big game."
 
-"The Spring High prelims. They start at the end of this month, and the last rounds are in October, in Sendai." He hesitated. "If we win those, the nationals are in Tokyo. In January. Daichi-san said it in the timeout. *Next time we're in Tokyo, it's January.*"
+"The Spring High prelims. They start in two weeks, and the last rounds are in October, in Sendai." He hesitated. "If we win those, the nationals are in Tokyo. In January. Daichi-san said it in the timeout. *Next time we're in Tokyo, it's January.*"
 
 Mio put her spoon down.
 
-She got up and went to the fridge. The calendar was still there, the whole year on one sheet, with every day of June and July crossed out in red marker, and the first few days of August. Her magnet, the round red one from the bank, was still sitting on August.
+She got up and went to the fridge. The calendar was still there, the whole year on one sheet, with every day of June and nearly all of July crossed out in red marker. Her magnet, the round red one from the bank, was still sitting on August.
 
 She took it off. She looked at the bottom of the calendar, where it ran out at December.
 
@@ -204,7 +204,7 @@ Dad didn't say what it was for. He never did. He stood by the kitchen door frame
 
 Sho stood with his back to the frame and his heels against the wood. Dad put the flat of a book on his head, pressed it down, and drew a line under it. Then he took the book away, and took the tape measure from his pocket, and measured, and wrote beside the line.
 
-*188. Aug.*
+*188. Jul.*
 
 The line below it, April's and June's drawn one on top of the other, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Sho's hip with *Sho 4* beside it in faded pencil.
 
