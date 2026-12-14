@@ -1,8 +1,10 @@
 # 03 Ace tactics: how a READER becomes an ACE, skill by skill (Arc 4)
 
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Sho sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
-> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
@@ -10,7 +12,7 @@
 
 
 Agent 3 of 10. Subject: Kiyose Sho, 188 cm, 1st-year receiving outside hitter, Karasuno #13, sub ace for Asahi and Tanaka.
-Stats in force (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C, Block D, Set D, Mentality A. Emperor's Eye: Conditioned (reads hitters and setters, a ghost a blink early, about 0.2s; never the ball after contact; currently not blockers). Meta Vision: Half map, Field map Lv1 planned at Ougiminami. Spike reach about 318 cm (bible), target 325 by the prelims.
+Stats in force (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C, Block D, Set D, Mentality A. Emperor's Eye: Conditioned (reads hitters and setters, a tell a blink early, about 0.2s; never the ball after contact; currently not blockers). Meta Vision: Half map, Field map Lv1 planned at Ougiminami. Spike reach about 324 cm (bible), target 330 by the prelims.
 
 Tags: [web: URL] for a fact found in this research or in planning/arc3/04_tactics.md sources; [memory] for something I know but did not verify this session; [estimate] for my own numbers; [unsure] for things I could not pin down. Note for the author: WebFetch to goldmedalsquared.com failed (host not allowed in this session), so GMS material comes from search snippets only.
 
@@ -98,7 +100,7 @@ Sho was read in Tokyo by stillness, chin, ears and feet. As an attacker the same
 
 ### A realistic eye sequence for Sho [estimate, built from the above]
 1. **Before the serve:** the map. Which blocker is in front of him this rotation, bunch or spread, who's the weak hand.
-2. **Pass in the air:** the setter (or whoever will set). This is where **the eye is legal and useful** (it reads setters): a ghost of Kageyama's hips and hands, or of Daichi's platform on a bump set, tells him a blink early whether it's tight, high, or off the net. He starts his approach a hair earlier, which is worth more to an OH on a bad ball than anything at the top.
+2. **Pass in the air:** the setter (or whoever will set). This is where **the eye is legal and useful** (it reads setters): a tell in Kageyama's hips and hands, or of Daichi's platform on a bump set, tells him a blink early whether it's tight, high, or off the net. He starts his approach a hair earlier, which is worth more to an OH on a bad ball than anything at the top.
 3. **Set in the air:** the ball. 1 snapshot of the block on the penultimate step: how many, where the middle is, whether the outside hand is turned in.
 4. **At the top:** the ball, the block in the edges. Wrist and hand change only (as the arc3 report already set).
 
@@ -252,16 +254,16 @@ Power B should mean: **he can hit a hard ball through a 2-man high school block'
 | Stage | When | What changes | Marker someone counts |
 |---|---|---|---|
 | 1. The swing is fine, the speed isn't | Ch 46 to the 1st week | Weight room; rotational med-ball throws (power from hips and trunk); band external rotation; "technique 1st" | Med-ball throw distance against the wall (Takeda's tape measure); squat numbers in *SHO 2* |
-| 2. Reach | Weeks 1 to 4 | Approach work, penultimate step, arm drive | Mio's chalk: 318, 320, 322 |
+| 2. Reach | Weeks 1 to 4 | Approach work, penultimate step, arm drive | Mio's chalk: 324, 326, 328 |
 | 3. Shot menu with a count | Weeks 2 to 5 | 10 tools, 10 high hands, 10 rolls (blocks of 10 are a real coaching format [arc3 S28]) | Tooled 6 of 10 by week 5 |
 | 4. Unreadable approach | Weeks 3 to 6 | Same 45 degrees, shoulder turn only for line | Tsukishima's calls on tape: 14/20 to 11/20 |
 | 5. The bad ball | Weeks 2 to 8 and every match | "10 bad balls" drill | 2/10 to 4/10 kills |
 | 6. The swing after a block | Wakutani and Seijoh | He gets stuffed and asks for the next one | "Swing after block" stat: kill on the next swing |
-| 7. Power B | End of Arc 4 (after the final) | The swing goes through Ohira's hands or deep off Tendou's | Reach 325; OOS 36% across the prelims |
+| 7. Power B | End of Arc 4 (after the final) | The swing goes through Ohira's hands or deep off Tendou's | Reach 330; OOS 36% across the prelims |
 
 **Realism check on reach:** +7 cm of spike reach across about 8 to 10 weeks for a 15-year-old who is still growing, with a new strength and plyo program and a better approach, is plausible but on the high side [estimate; I couldn't confirm a study figure this session]. Part of it should come from technique (the penultimate step and arm drive), which is fast to improve, and part from 1 cm of height growth (Dad's pencil). Splitting it like that on the page keeps it honest.
 
-**The knee moment fits stage 2:** a sore left knee after depth jumps, told to Ukai before practice, depth jumps cut for a week, box jumps only. Reach stalls at 320 for 2 weeks (Mio writes *320* twice). Nothing dramatic happens; the stall is the evidence.
+**The knee moment fits stage 2:** a sore left knee after depth jumps, told to Ukai before practice, depth jumps cut for a week, box jumps only. Reach stalls at 326 for 2 weeks (Mio writes *326* twice). Nothing dramatic happens; the stall is the evidence.
 
 ---
 
@@ -326,7 +328,7 @@ Seijoh knows him. Iwaizumi: "Next time you look at my hand, I'll leave it there.
 - Kageyama after the late pipe: "Earlier. Or tell me later."
 - Noya in receive: "Seam's mine. You hit."
 - Tsukishima, calling the tape: "Line." (Sho hit cross.) "...Again."
-- Mio at the garage wall: "320. Again 320." "It's fine." "I didn't say it wasn't."
+- Mio at the garage wall: "326. Again 326." "It's fine." "I didn't say it wasn't."
 - Sho, his call on the bad ball: "High! Here!" (and nothing else).
 
 ---

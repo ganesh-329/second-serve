@@ -1,8 +1,10 @@
 # Agent 4: Opponents and counters (Arc 4, Spring High Miyagi prelims)
 
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Sho sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
-> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
@@ -37,7 +39,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 | T9 | Head tilt toward a sound | New tell, Kenma found it (ch 45) | Kenma only | Offstage until Arc 5 |
 | T11 | The notebook (*SHO 2*, pale blue) | Always on the bench | Everyone in Miyagi who's seen him | Wakutani and Johzenji players see it and joke [proposal] |
 | A1 | **The approach.** Line and cross from 2 different approaches (the Arc 3 attack) | Being rebuilt in the weight-room weeks: the same approach for both (05's Kage Bunshin) | Oikawa saw the Arc 2 approach; Bokuto, Akaashi the summer one | Tendou reads the old approach; the new one is half built by the final [proposal] |
-| A2 | **The light arms.** Bokuto's ball through his platform (ch 44) | Weight room since late August | Fukurodani only | Washijo sees the arms first: "Thin." [proposal] |
+| A2 | **The light arms.** Bokuto's ball through his platform (ch 44) | Weight room since late July | Fukurodani only | Washijo sees the arms first: "Thin." [proposal] |
 
 **What opponents believe.** Each theory is a little wrong in a way that fits the person (the Arc 3 rule, kept):
 - Oikawa: "He reads bodies. Faster than anyone, and it runs out." (05 has the same.) He thinks it's a battery.
@@ -93,7 +95,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 2. Stops blocking him and stands where the ball goes: Shunpo (05): dig, 4 steps out, a full transition approach. That's how he gets a swing at all.
 3. Hits at the 2 m block: stuffed once, flat. Then hits high off the top of Hyakuzawa's hands and out (a tool off the highest hand in Miyagi), which only works because his contact point is higher than it was in August. The reach number earns its page.
 
-**What Hyakuzawa teaches him as an ACE: reach.** Reach is the 1 thing reading can't buy. Sho's reach (05 and the bible: about 318 cm in August, 325 by the prelims) against a beginner who outreaches him without knowing how. The soul beat: Hyakuzawa has never been measured.
+**What Hyakuzawa teaches him as an ACE: reach.** Reach is the 1 thing reading can't buy. Sho's reach (05 and the bible: about 324 cm at the end of July, 330 by the prelims) against a beginner who outreaches him without knowing how. The soul beat: Hyakuzawa has never been measured.
 
 **Sample lines (plain).**
 - Sho, at the vending machines between matches (shameless, polite): "Excuse me. What's your spike reach?" Hyakuzawa: "...My what?" "How high you can touch. Running." "I don't know. Nobody measured it." Sho (thought): *Nobody measured it.* Out loud: "You should. It's a good number."
@@ -123,7 +125,7 @@ Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **F
 
 **Canon.** Karasuno won in straight sets [web: 4]; one roster page gives **25-21, 25-20** [web: 4] (the bible's timeline says only "Won 2-0"; use 25-21, 25-20 unless a canon check disagrees). **Kageyama's nosebleed:** he blocks a spike from **Futamata** with his face; the block works, he bleeds, Takeda calls a timeout [web: 4, season 2 episode 15]. **Narita** comes on, scores a quick in set 1, and reminds Tanaka he's the same way sometimes after Terushima's ace celebration angers him [web: 4]. **Terushima Yuji**: captain, wing spiker, 2nd year, about 178 cm, flashy offense-first play [bible Noun KB]. My memory: tongue piercing, flirts with Kiyoko, the team plays "for fun" with lots of improvised plays, everyone switching roles, alley-style tricks, and they treat the match like a party until Karasuno's structure grinds them down; Terushima's line about wanting to have more fun [memory]. Other Johzenji names [unsure]: I won't name the setter.
 
-**Style.** Chaos with skill: tricky combinations, unplanned plays, setters who aren't setters, a celebrating server. **The anti-map**: the map rules options out by what a team usually does, and Johzenji don't usually do anything. The eye still reads them (honest bodies, they don't hide) but 05 has the right counter: their 2nd hitter really swings, and while the eye is on 1 body the board freezes and the other one scores (05's fire log: doubled ghost, wrong).
+**Style.** Chaos with skill: tricky combinations, unplanned plays, setters who aren't setters, a celebrating server. **The anti-map**: the map rules options out by what a team usually does, and Johzenji don't usually do anything. The eye still reads them (honest bodies, they don't hide) but 05 has the right counter: their 2nd hitter really swings, and while the eye is on 1 body the board freezes and the other one scores (05's fire log: doubled tell, wrong).
 
 **How they notice Sho.** Terushima notices immediately because he likes noticing people. Sho digs his 1st line shot standing still. Terushima laughs at the net.
 
@@ -191,7 +193,7 @@ Semifinal, the revenge match; Karasuno won **25-23, 26-28, 26-24** [web: 8]. **K
 | **Wakutani, watched live** [web: 7, Oikawa watched] | Sho in back-row receive for 3 sets; the back-row attack (Getsuga); Nakashima pulling his hand; Sho not squinting at the end of set 3 | 1 day old |
 | The gap tell he fixed | He knows Sho reads *his* serve routine | Oikawa's own weapon now |
 
-Oikawa's theory: "He reads bodies, faster than anyone, and it runs out. He's had a summer to make the battery bigger." That's wrong in a useful way: the cost now is fatigue, never a battery that empties in 1 set, and in a 3-set match it doesn't run out (05: costs nothing in a 2- or 3-set match except a little time).
+Oikawa's theory: "He reads bodies, faster than anyone, and it runs out. He's had a summer to make the battery bigger." That's half right (CORE, Dec 14): the eye drains Sho's stamina and he can't hold it for a full match, so he spends it on the rallies that matter. What Oikawa misses is that Sho rations it on purpose, so it never empties when Oikawa expects it to.
 
 ### 5.3 Oikawa's plan (in order, as the match escalates)
 
@@ -220,7 +222,7 @@ He promised. When Sho attacks the right side, Iwaizumi puts his outside hand whe
 
 Kyoutani didn't play Seijoh's earlier matches and wasn't on court at the Inter-High [web: 8; fic]. **The map has nothing on him.** No tape, no history, no tendencies to rule out. And his own setter can't plan him, because he doesn't follow plans [memory]. Field map Lv1 is useless for the 1st 10 rallies he plays.
 
-**The eye on Kyoutani.** He's honest in a violent way: his body commits to a full swing every time, and the ghost shows it clearly. The trouble is the ball: he hits so hard and so wild that knowing the swing doesn't tell Sho where it's going to end up (high off the block, out, into the 2nd row, a hand's width inside the line). 05 calls it a noisy ghost. Kyoutani's errors are real; so are his kills. Sho can't predict which.
+**The eye on Kyoutani.** He's honest in a violent way: his body commits to a full swing every time, and the tell shows it clearly. The trouble is the ball: he hits so hard and so wild that knowing the swing doesn't tell Sho where it's going to end up (high off the block, out, into the 2nd row, a hand's width inside the line). 05 calls it a noisy tell. Kyoutani's errors are real; so are his kills. Sho can't predict which.
 
 **How Sho adapts.** Like Arc 3's Bokuto: forget the read, play the percentages, and get his platform under the ball as fast as possible. He digs 1 Kyoutani spike in the match and it goes straight into the ceiling lights.
 
@@ -339,7 +341,7 @@ Very little, and they don't want more. Shiratorizawa watch Karasuno because Kara
 
 **How Ushijima notices Sho.** He doesn't, for a long time. He notices strength, Oikawa and (canon) Hinata. Sho becomes visible to him only through the ball: the 1st time Sho's platform holds (05: Tekkai, set 5) or Sho hits past his block.
 
-**The eye vs Ushijima.** The honest body at maximum. The ghost is clear and useless (05). The eye says cross; the ball arrives with lefty spin before the platform is set, and it bends off the arms toward the bench. Set 1: through him like Bokuto's. Over the match he learns the **soft dig** (give with the arms, send it up high instead of trying to stop it) and the weight-room arms hold once in set 5. The dig goes to the ceiling; someone else scores off it (05's recommendation: the dig doesn't score directly).
+**The eye vs Ushijima.** The honest body at maximum. The tell is clear and useless (05). The eye says cross; the ball arrives with lefty spin before the platform is set, and it bends off the arms toward the bench. Set 1: through him like Bokuto's. Over the match he learns the **soft dig** (give with the arms, send it up high instead of trying to stop it) and the weight-room arms hold once in set 5. The dig goes to the ceiling; someone else scores off it (05's recommendation: the dig doesn't score directly).
 
 **Sho attacking Ushijima.** Ushijima blocks big and simple. He stuffs Sho once, hard, in set 2. In set 4, the "1 more" ball (section 6.8) goes past Ushijima's hands or Tendou's: 05 leaves the exact block to the match agent. My preference: **past Ushijima**, off the top of his hand and out, because the 1st real "1 more" should go through the best ace in the prefecture, and a tool off the highest hand is an honest ace's kill.
 

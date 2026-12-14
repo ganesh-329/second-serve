@@ -1,5 +1,27 @@
 # Design: the eye pass and the Sho depth pass
 
+> **Dec 14: CORE replaces the eye model in this file.** Where this file says "when he asks, it comes", that the cost falls through Arc 3, or that it fully awakens by stages, CORE wins. This file is the Dec 12 record.
+
+## CORE: Sho and the eye (Ganesh, Dec 14, hard rule)
+
+Ganesh's standing decision (Dec 14, 5:30 PM IST; source: `CORE_SHO_AND_EYE.md` in the project files). It sits beside the other hard rules and wins over every older eye description in this file and in the plan files (ghosts, points of light, levels, status cards, "when he asks for it, it comes", "the cost lessens through Arc 3").
+
+**The eye.**
+- Sho got it the moment the volleyball hit his face in ch 1, along with his memories of Satoshi's life. Nobody knows why it came, and the story never explains it: that part stays mystical. Satoshi never had it. It's an upgrade that came with the second chance.
+- What it does is grounded. It's a zone, a hyper-concentrated state like the one good athletes have, but in Sho it goes further than in normal adult players. In it his vision becomes extraordinary, and he sees the tells a beat early. It's the IQ, vision and talent that can't normally be taught, on top of what he read and studied in eight years as an analyst cum scout. He's still improving, so he's a cut above the rest.
+- It drains his stamina. His body is still developing, so he can't hold it for a full match until his stamina improves and he grows up. Even then it puts big mental pressure on him. So he uses it occasionally and practically, on the rallies that matter.
+- It never leaves him bleeding or out of a match. The ch 29 nosebleed is the one time he pushed it too far, and after that it's part of him.
+- The first time he uses it, he freezes (ch 5). Before nationals it's a probability event: sometimes it fires, sometimes it doesn't, even when he wants it (ch 51, Akaashi at 7-8). At nationals it becomes active control: he wishes, and it comes.
+- Because he spends it carefully, what the team sees most is his steady presence: even under pressure he coordinates with his teammates calmly. That's the seed for him becoming captain.
+
+**Sho as the centre.**
+- The story is told through his eyes, so he has to be in the room, and each meeting has a reason (his old analyst eye, his place on the bench). Keep him central. Screen time isn't the problem; the test is who walks out of a scene bigger.
+- Three habits make Sho walk out bigger, and none of them needs him to step back:
+  1. Clever people keep noticing him (Kuroo, Kenma, Oikawa, Ikkei, Ukai, Nekomata). One at a time is fine; stacked up they read as the author praising the MC. Ration it, and let one or two stay unimpressed for a whole arc. Tsukishima is perfect for that. Praise reads truer when it's rare.
+  2. He hears every private talk. Being the POV doesn't mean being in the room. Let some talks happen without him, so he only feels the result the next day.
+  3. The last line of a scene. When his read sets up Tanaka's kill, give Tanaka the last line, not Sho's thought about it.
+- Test each chapter: who leaves this scene bigger? If it's Sho three chapters in a row, give the next one away. The POV chapters planned for later are the other release valve.
+
 One plan for both passes. Every point below is **Proposed** until Ganesh decides it, and nothing changes in the chapters until he approves it. The findings in `by_chapter/` follow these points and Sho's player identity (approved by Ganesh, Dec 12), and each finding names the point it follows (E1 to E9 for the eye, D1 to D12 for depth). Where a point needs Ganesh's own answer, it says so and points to a numbered question at the end.
 
 **Guiding principle (Ganesh, Dec 12).** Sho is the main character of this story, so being central is fine. The line is that he never overpowers it: no Karasuno player is put down, sidelined or made smaller so that Sho can shine. Keep Haikyuu's spirit: no lasting villain, and everyone pushes everyone to become their best. Every depth finding uses this test: does another character lose something (their moment, their read, their rivalry, their job)? "Sho gets a lot of attention" alone is not a problem.
@@ -44,13 +66,13 @@ Findings: E005-01, E019-02, E029-01, E029-04. Landing-spot wording is Question 5
 
 ### E2. Cost and stamina (Proposed, revised Dec 12)
 
-**Ganesh's rule (Dec 12):** the eye is a partial awakening. It is an edge that puts Sho a cut above the rest, never a burden and never a superpower. When he asks for it, it comes. What it costs is stamina, and that cost gets smaller through Arc 3. In the qualifiers it comes more and more often. At nationals it fully awakens and he can control it, and it still depends on his stamina.
+**Ganesh's rule (Dec 12):** the eye is a partial awakening. It is an edge that puts Sho a cut above the rest, never a burden and never a superpower. When he asks for it, it comes. What it costs is stamina, and that cost gets smaller through Arc 3. (Dec 14: replaced by CORE. Before nationals it's a probability event; the cost is stamina and mental pressure, which ease only as his body grows.) In the qualifiers it comes more and more often. At nationals it fully awakens and he can control it, and it still depends on his stamina.
 
 **How the page shows it:**
 
 - **Arcs 1 and 2: the price is high.** It is new and wild. It mostly comes on its own, and when he forces it the body pays at once: burning, lost depth, the fist and the nail behind the eyes. Ch 29 is the top of that ladder: he holds it all set and pulls it once more at set point, it comes, and the nosebleed is the bill.
 - **Arc 3: the price falls, and the page earns it.** The doctor's "They've adapted. Like any muscle you train." (ch 43) is the reason, with drills, rest and the cost he paid in Tokyo behind it. Fresh, one read costs almost nothing. What is left is stamina: by the third ask of a long day it comes slower and leaves his eyes tired and warm at the corners (ch 51). He spends it, and the choice is when.
-- **When he is run down, it gives out.** It comes later, thinner, or not at all (ch 29 at 22-21). That is the body running out, never the eye refusing him at random.
+- **When he is run down, it gives out.** It comes later, thinner, or not at all (ch 29 at 22-21). That is the body running out. (Dec 14, CORE: before nationals it can also fail to come when he's fresh; ch 51 shows it.)
 - [FUTURE] **Arc 4: more often, same price in kind.** The plan's cost already fits: no pain, and in a long match the read comes later and less sure as the eyes tire (the five-set final).
 - [FUTURE] **Nationals: full awakening.** He can call it mid-rally and it comes on time; stamina is still the limit.
 - **Never a number on the page.** No counts of reads, no levels, no "Hurt: 0" from the narrator. Mio's columns stay hers.
@@ -70,7 +92,7 @@ Findings: E018-03, E039-01, E043-02, E051-01, E051-02, E052-03. Withdrawn Dec 12
 
 ### E3. Asking, and how it grows into control (Proposed, revised Dec 12)
 
-**When he asks, it comes.** Asking is spending: each ask draws on his stamina, so the drama is in when he asks and when he holds it back, never in whether it obeys. Every ask and scene stays, including Mio's "ask it nicely".
+**When he asks, it usually comes (Dec 14, CORE: before nationals, sometimes not).** Asking is spending: each ask draws on his stamina, so the drama is in when he asks and when he holds it back, and sometimes in whether it comes. Every ask and scene stays, including Mio's "ask it nicely".
 
 - **Arc 1 (ch 6, 19):** it isn't his yet. It comes on its own or not at all, and asking does nothing ("So the eye didn't take requests." "Don't ask it. Be ready for both."). Keep: this is the partial awakening before he learns how.
 - **Arc 2 (ch 29):** he can force it, at a high price. At 22-21 he is run down and nothing comes; at set point he pulls, it comes, and the nail and the nosebleed pay for it. Keep as written.
@@ -181,14 +203,14 @@ Ganesh's points: Sho always had the skills and his body couldn't keep up; his mi
 One fact sheet for every later chapter and plan file:
 
 - Matsumoto Satoshi, #5, wing spiker at a university team based in Osaka (the only time Osaka is named). Twelve years of volleyball from about eight. Good at nineteen, one good season at twenty.
-- 198 cm (Ganesh, Dec 12). With the 68 cm jump in ch 4, his spike reach was about 330, so the bible's 340 comes down. Sho is 182, sixteen centimeters shorter (D004-03).
+- 198 cm (Ganesh, Dec 12). With the 68 cm jump in ch 4, his spike reach was about 330, so the bible's 340 comes down. Sho is 182, sixteen centimeters shorter (D004-03). (Height changed Dec 12: 187 in April, so eleven centimeters shorter.)
 - Left knee: sore for three months at twenty, taped, told nobody. The Sendai away tournament was in spring. The knee snapped two months later in another gym, never named (D001-01, approved). Every gym memory except the snap is Sendai.
 - After the knee he never played again. A V.League club scouted him as an analyst (Ganesh, Dec 12). Eight years of watching so many players from the booth gave him what Ganesh calls "a God's perspective of the play": he knows the angles.
 - Eight years as the video analyst for one V.League club (Dec 12, 10:24: was nine; knee at twenty, a year of rehab, eight years, dead at twenty-nine): the camera booth, clips for the head coach, Tuesday meetings, one-page reports by eight, four head coaches in eight years (D020-01). A room with the blinds shut (D042-02). Never on the bench.
 - Died at twenty-nine at his desk, 3:14 a.m., thumb on rewind.
 - "Hardest hit in this life", not "either life" (D025-01). Ch 28's doubt comes from meeting rooms, not from fifteen-year-olds on pro tape (D028-01). The MRI thread closes in ch 43 (D043-01).
 
-Decided Dec 12: Questions 8, 9 and 11. Planning note: Sho's own reach in his second year (335 in the Arc 4 plans) passes Satoshi's 330, which fits the climb to the ace.
+Decided Dec 12: Questions 8, 9 and 11. Planning note: Sho's own reach in his second year (335 in the Arc 4 plans) passes Satoshi's 330, which fits the climb to the ace. (Dec 14, canon's scale, Ganesh: Sho about 324 at the end of July, 330 by the prelims, 331 to 332 at first-year nationals, about 338 in 2nd year, about 345 in 3rd; Satoshi's peak is now about 345, so Sho reaches his old self's mark in his 3rd year.)
 
 ### D3. The analyst years on the page (Proposed)
 
@@ -441,7 +463,7 @@ Decided by Ganesh at 09:34 UTC (he picked option one of three: power coach after
 - The Arc 4 plan already ends on this invite (bible, Arc 4 outline, "The arc's last hook"; `planning/arc4/10_structure.md`, decision 9). Washijo nods at 13 in the final (ch 72), Takeda reports it (ch 74), and the letter arrives at Sakanoshita with Hinata at the counter: "...And me?" "No." Today's decision builds on that hook and changes none of it.
 - The camp comes after the Miyagi final and before nationals, so the program starts in Sho's first-year winter and pays off in his second year. That fits Ganesh's earlier call that Sho doesn't have Bokuto's power at first-year nationals.
 - Arc 4's opponents report (`planning/arc4/04_opponents.md` 6.3) has Washijo look at Sho's arms before his eyes ("Thin arms. Real swing.") and despise reading as tricks. That fits: Washijo builds the jump and the arm, and Ikkei already taught the reading.
-- The ch 62 plan ("Ikkei", Sat Oct 12, `10_structure.md`) has Ikkei call Sho an ace and tell Keishin, "You've been using an ace as a passer." Washijo comes to the same view after the final, on his own.
+- The ch 62 plan ("Ikkei", Sat Oct 13, `10_structure.md`) has Ikkei call Sho an ace and tell Keishin, "You've been using an ace as a passer." Washijo comes to the same view after the final, on his own.
 - Ch 44 already shows Keishin's side. Watching Nekomata borrow Sho, he wants to "tell the old cat to leave his first year alone." The same feeling meets Washijo, and Keishin works through it as the coach.
 - `LONG_TERM_DIRECTION.md` has Karasuno lose twice to Iwaizumi's side in Sho's second year. A monster ace still has to lose those two believably, so the power should help Karasuno without making the second year easy.
 
@@ -469,6 +491,8 @@ If fix D042-04 is applied, the dialogue becomes: "That one sees the hit before t
 
 My pick: 1 and 3 as the core, because each rests on something already on the page (the notebook and crossing out, ch 44's Keishin), and beat 3 keeps the decision with the coach. Beat 4 is the light moment between the two old men. Beat 2 fits if the knee thread stays in Arc 4. Beat 5 is for Ganesh when he writes the second year.
 
+**Decided Dec 14 (Ganesh, 13:52 UTC: "I agree with you"):** beats 1 (the program sheet), 3 (Keishin decides the schedule) and 4 (the tomatoes) go into the plan now, for the Miyagi first-year camp and the weeks after it (after Arc 4's final, before nationals). Beat 5 (the second-year rally) comes later, when Ganesh writes the second year. Beat 2 (Takeda-sensei's knee log) is out. Planning only; no chapter prose. Logged in `planning/future/LONG_TERM_DIRECTION.md`.
+
 The five beats proposed at 09:34 are withdrawn.
 
 ### Added Dec 12 after the full review (Ganesh's calls)
@@ -494,7 +518,7 @@ Recorded from his answers to the full review's questions (12:32 to 12:35 UTC). P
 
 Every decision Ganesh made after the review was first reported, in his meaning. Times are UTC, as the chat shows them.
 
-1. [partly FUTURE: the qualifiers and nationals] **08:22, the eye rule.** It is a partial awakening that helps Sho and is never a burden. The cost lessens in Arc 3; in the qualifiers it comes more and more often; it is not absurd or plot-breaking; it fully awakens at nationals and he can control it; it depends on his stamina. (E1 to E5, bible B05.)
+1. [partly FUTURE: the qualifiers and nationals] **08:22, the eye rule.** It is a partial awakening that helps Sho and is never a burden. The cost lessens in Arc 3; in the qualifiers it comes more and more often; it is not absurd or plot-breaking; it fully awakens at nationals and he can control it; it depends on his stamina. (E1 to E5, bible B05.) (Dec 14: CORE replaces the "cost lessens" and "comes more and more often" parts: before nationals it's a probability event, and the cost is stamina and mental pressure.)
 2. **08:23, asking.** When Sho asks for it, it comes. If it didn't, it would be "a waste of a power". It is not a superpower; it gives Sho "an edge, a cut above the rest". (E3, bible B01, B06.)
 3. [FUTURE] **08:25 and 08:27, Sho's player identity.** He asked what kind of player Sho is at nationals. Sho is not as powerful as Bokuto at first-year nationals; he trains a lot to get stronger, and at the end of his third year he is "the ace, the perfect ace". His game is not raw power, the highest jump or setting. (Sho's player identity.)
 4. **08:28, approval.** "Yes, add it": the player identity section went into this file.

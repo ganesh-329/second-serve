@@ -1,8 +1,10 @@
 # Agent 6: SOUL. Sho's emotional arc for Arc 4 (Spring High Miyagi prelims), and every main character's want in it
 
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Sho sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
-> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
@@ -14,7 +16,7 @@ Tags: [bible], [ch N] = established in the fic. [memory] = canon detail from mem
 
 ## 0. The starting line (end of ch 45)
 
-- **Body:** 188 cm. Power C, Jump B. Spike reach about 318 (bible target; not yet measured on the page). The forearm bruise from Bokuto's last ball is the size of a hand, purple. His arms "gave a few degrees" [ch 44]. He knows exactly why.
+- **Body:** 188 cm. Power C, Jump B. Spike reach about 324 (bible target; not yet measured on the page). The forearm bruise from Bokuto's last ball is the size of a hand, purple. His arms "gave a few degrees" [ch 44]. He knows exactly why.
 - **Mind:** Mentality A. He laughed up the hill after losing. The eye is a muscle now (Conditioned), tired like legs, nothing more. He refused the analyst's job to Nekomata's face ("I'd rather play") and caught his thumb making the rewind motion [ch 39].
 - **What he said aloud for the 1st time in this life:** "Matsumoto. Number 5... His knee." To Hinata, on a step, with his left hand on his left knee [ch 45]. Hinata: "I'll remember him."
 - **Promises on the books:** hand up at the burning (barely used); Coach 1st, same day; Mom the same day; Mio "all of it" after; *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* (SHO 2, page 1).
@@ -38,7 +40,7 @@ These 2 silences are the same silence. Arc 4 breaks both, in that order, and the
 Arc 3 asked what he becomes when the talent is his. The answer was an all-rounder who can be on the court and enjoy it. Arc 4 asks the ace's question, which is about **asking**. Satoshi's whole wound is 2 things he never said: that the knee hurt, and that he wanted the ball. He went quiet on both at once. Sho's shamelessness has always been about cheap asks (meat buns, tosses in practice, "teach me that"). He has never yet made an expensive ask: one that can fail in front of everyone, in a match that counts.
 
 **The answer, and the twist that keeps it from being predictable:**
-1. **The knee turns out to be the easy one.** Readers have been primed since ch 1 to expect the knee to be the climax. It comes in week 5 of the program, on a Thursday, on the stairs. He tells Ukai before practice. Ukai says "Show me", looks, says no jumping till Monday, and goes to put the net up. Nothing happens. That is where Satoshi's wound heals, and the narration never says so.
+1. **The knee turns out to be the easy one.** Readers have been primed since ch 1 to expect the knee to be the climax. It comes in week 5 of the program, on a Wednesday (2012 calendar, Dec 14), on the stairs. He tells Ukai before practice. Ukai says "Show me", looks, says no jumping till Monday, and goes to put the net up. Nothing happens. That is where Satoshi's wound heals, and the narration never says so.
 2. **The ball is the hard one.** At Seijoh, late in set 3, Oikawa has made Sho's bad balls the weak link on purpose and Iwaizumi has stuffed him twice. The 3rd bad ball goes up. Every reason in the world says let Tanaka have it. His hand goes up and he shouts "KAGEYAMA! 1 MORE!" This is the 1st real "1 more", and it is the climax of his arc, a full 2 matches before the climax of the team's.
 3. **The final belongs to other people, and he's fine on the bench.** Against Shiratorizawa he plays a smaller job (back-row receive, a pinch serve, 1 rotation on the wing). His one big play is a dig on Ushijima where his arms hold. Most of the 5 sets he is on the bench, shouting, holding bottles. "Every minute on a bench feels like that room" [Soul sheet] has quietly stopped being true. Mio sees it (POV option).
 
@@ -72,9 +74,9 @@ The 1st is told at the door of the 2nd gym with 2 adults present. The 2nd is sho
 
 ## 3. The soul beats (Arc 4 in 17 beats)
 
-Chapter numbers are placeholders from ch 46; the structure agent sets real ones. Canon dates [unsure]: about 8 to 9 weeks between the camp's end (late August) and the prelims' representative round (late October or early November [memory, unsure]); the canon agent should confirm which matches fall on which day.
+Chapter numbers are placeholders from ch 46; the structure agent sets real ones. Canon dates [unsure]: about 13 weeks between the camp's end (Sat Jul 28, 2012, canon; this line said late August before Dec 14) and the prelims' representative round (late October or early November [memory, unsure]); the canon agent should confirm which matches fall on which day.
 
-### Act 1: The program (late August to October). Engine: minutes, the body, Tanaka.
+### Act 1: The program (late July to October). Engine: minutes, the body, Tanaka.
 
 **Beat 1. "Act like it." (ch 46, Monday 7 a.m., the room under the old gym)**
 - Who: Ukai, Takeda (the key on a ring with a paper tag), Sho. Shoes he doesn't care about.
@@ -104,7 +106,7 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 
 **Beat 2. The wall (same chapter or ch 47, evening, the garage)**
 - Who: Mio (notebook open to a new page, *REACH* in capitals, pressing hard), Dad on a stepladder with the tape measure, chalk on Sho's fingertips. Mom at the kitchen window.
-- He jumps and slaps the wall. Dad reads it. "318." Mio writes *318. Aug.* and draws a line.
+- He jumps and slaps the wall. Dad reads it. "324." Mio writes *324. Jul.* and draws a line (Mon Jul 30, 2012).
 - Mio: "How high does the best one go?" "Higher." She draws an arrow off the top of the page. No label yet.
 - Dad says nothing, watches 6 jumps, goes in.
 - Hook: Sunday, the sound of a saw in the yard.
@@ -203,7 +205,7 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 
 - The "1 more" habit is born here, cheap: every drill Sho says "1 more, please" and Kageyama gives it. It's a rep request. Same 2 words as later, nothing riding on them. (1 use per chapter at most.)
 
-**Beat 8. THE KNEE (ch 50 or 51, a Thursday in late September, week 5 of the program).** Full design in section 4.
+**Beat 8. THE KNEE (ch 50 or 51, a Wednesday in late September, week 5 of the program; the bible has ch 60, Wed Sep 26).** Full design in section 4.
 
 **Beat 9. Monday (same chapter's end, or opening of the next)**
 - 6:30 a.m. The stairs. Nothing. He goes down them 2 at a time. Mio is at the top of the stairs in her pajamas, watching, and goes back to bed without a word.
@@ -213,7 +215,7 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 **Beat 10. The night before (ch 53 or so, the night before tournament day 1)**
 - The shadow. Yachi gave him the camcorder with Seijoh's Inter-High tape (and Ougiminami if she found any). 10:40 p.m. His thumb on the rewind. It's the best feeling he knows, alone, at night, a screen, a cold drink going colder.
 - He catches the thumb. He shuts the camcorder at 11:00 exactly, puts it in his bag, and turns off the lamp. *Sleep is training* [Ukai, bible]. No interior speech.
-- Before that, the garage: Mio's last reach mark before the tournament. Optional moment: the chalk is a hair under 325; Dad squints at the tape; Mio says "Dad"; Dad says "Chalk's thick. 325." Mio pays her own pudding bet for the 1st time ever (she bet him he couldn't reach 325 before the tournament). She puts the pudding by his bowl with *SHO* on the lid. Nobody comments. (Flag: if the author wants the reach number to stay strict, Dad reads 324 honestly and Mio pays anyway "because it's nearly". Either way the reversal is that she pays him.)
+- Before that, the garage: Mio's last reach mark before the tournament. Optional moment: the chalk is a hair under 330; Dad squints at the tape; Mio says "Dad"; Dad says "Chalk's thick. 330." Mio pays her own pudding bet for the 1st time ever (she bet him he couldn't reach 330 before the tournament). She puts the pudding by his bowl with *SHO* on the lid. Nobody comments. (Flag: if the author wants the reach number to stay strict, Dad reads 329 honestly and Mio pays anyway "because it's nearly". Either way the reversal is that she pays him.)
 - Hook: Mio, in the doorway: "Is the magnet allowed to come?" She means to the gym. "Ask Mom." Mom, from downstairs: "It stays on the fridge." (It comes anyway, in her pocket, on the final day; see beat 16.)
 
 ### Act 2: The tournament (days 1 and 2). Engine: single elimination, the 3rd years' clock, Hinata's claim, Oikawa.
@@ -309,9 +311,9 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 
 ## 4. The knee moment, designed scene by scene
 
-**Placement:** week 5 of the program, a Thursday in late September, about 4 weeks before the tournament. Far enough that the tournament isn't about the knee; close enough that readers feel a small chill.
+**Placement:** week 5 of the program, a Wednesday in late September (Wed Sep 26, 2012), about 4 weeks before the tournament. Far enough that the tournament isn't about the knee; close enough that readers feel a small chill.
 
-**Cause:** Wednesday was the 1st session of box jumps off Dad's 40 cm box at volume (or the 1st depth jumps Ukai approved). Thursday morning the left knee is sore just below the kneecap, going downstairs. It's the patellar tendon, the most ordinary complaint a jumping 15-year-old has. Sore, 2 out of 10, gone in days with less load. The ace agent can confirm the realism. It must never be the ACL and never be dramatic.
+**Cause:** Tuesday was the 1st session of box jumps off Dad's 40 cm box at volume (or the 1st depth jumps Ukai approved). Wednesday morning the left knee is sore just below the kneecap, going downstairs. It's the patellar tendon, the most ordinary complaint a jumping 15-year-old has. Sore, 2 out of 10, gone in days with less load. The ace agent can confirm the realism. It must never be the ACL and never be dramatic.
 
 **Scene A. The stairs (6:40 a.m.)**
 - The 3rd step from the bottom tells him. 1 beat of interior: a concrete stairwell in an Osaka dormitory, and 3 months of going down it sideways. 1 sentence, then gone.
@@ -473,7 +475,7 @@ Hinata, mid-practice, sweating:
 
 ## 7. Home thread (keep it thin and true: 1 home beat per 2 or 3 chapters)
 
-- **REACH page:** 318 (Aug, beat 2), about 320 to 321 (Sept), a gap in late September (the knee week; Mio writes *(knee)* in the gap), about 323 (Oct), 325 the night before (beat 10). Numbers from the ace agent; the gap is soul. Mio's arrow off the top of the page gets a label at some point: she asks how high Ushijima reaches and writes *USHIJIMA?* at the arrow [canon reach unsure; she doesn't need the number].
+- **REACH page:** 324 (Jul 30, beat 2), about 326 to 327 (Sept), a gap in late September (the knee week; Mio writes *(knee)* in the gap), about 329 (Oct), 330 the night before (beat 10). Numbers from the ace agent; the gap is soul. Mio's arrow off the top of the page gets a label at some point: she asks how high Ushijima reaches and writes *USHIJIMA?* at the arrow [canon reach unsure; she doesn't need the number].
 - **The magnet:** fridge door below December (start) -> Mio's pocket on the final day -> the printed January on the new bank calendar (end). 3 moves in the whole arc, no more.
 - **Puddings:** 1 reversal (Mio pays him, beat 10). No new running ledger.
 - **Dad's chalk and boxes:** chalk (beat 2), 40 box (beat 3), 30 box "For landings" (beat 9). Dad in the stands at Seijoh and the final, newspaper folded small.

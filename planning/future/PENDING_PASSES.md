@@ -1,5 +1,7 @@
 # Pending passes (logged Dec 11, 2026)
 
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Sho sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+
 Status: **both passes run, Dec 12.** Ganesh ran the eye pass and the Sho depth pass together on Dec 12, and the fixes are applied to ch 1 to 52. Every decision is in `planning/reviews/eye_and_sho/design.md` (see its Decisions log); read that first. The notes below are the brief and the reader evidence those decisions answered. More items get appended below as they come up.
 
 Timing (Ganesh): fire each pass "at appropriate places, not wait for everything." For example, when the Duet reader-review thread ("Apply the Duet reader reviews") finishes the arc a fix belongs to, or combine both passes. "REMEMBER TO FIRE THEM."
@@ -15,7 +17,7 @@ When a pass starts, its thread reads this file in full, then follows the normal 
 - The eye matters, but following canon sidetracks it, so readers may forget it. Make it prominent across the book and make clear how it works.
 - It is a **combination**: mostly grounded, real anticipation, plus a light supernatural edge from the rebirth. "Not too much." Ganesh: "surprise me."
 - Grounded side, from his message: reading body cues (weight shifts, shoulder angles, footwork, rhythm); pattern recognition and game IQ from studying habits and tendencies (film study); peripheral scanning and court vision; footwork and balance so he can recover when he guesses wrong; reaction and pattern drills that train it.
-- Not allowed: future sight, Emperor Eye-style precision, reading every micro-movement like a supercomputer. Matches the existing hard rule "THE EYE IS GROUNDED" (no ghosts, lights, gridlines; only what he notices and knows).
+- Not allowed: future sight, Emperor Eye-style precision, reading every micro-movement like a supercomputer. Matches the existing hard rule "THE EYE IS GROUNDED" (no tells, lights, gridlines; only what he notices and knows).
 - Keep the ch 6 line "Maybe whatever had brought him back had done something to them too." It is the light supernatural edge.
 - Duet reader reviews will likely mention the eye; fold those notes in.
 
