@@ -1,5 +1,7 @@
 # 07: Training calendar. Sho's ace program from the Monday after camp to the Spring High Miyagi final
 
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Sho sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
 > **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
@@ -44,6 +46,8 @@ Agent 7 of 10. Tags: [web: URL] = found in a search result or page this session;
 | National holidays | Respect for the Aged Day (3rd Monday of September), Autumnal Equinox (about Sep 23), Sports Day (2nd Monday of October) | [memory] | Mon Sep 15, Tue Sep 23, Mon Oct 13 |
 
 **Calendar year.** The fic has no fixed year. I lay the weeks on a calendar where Aug 18 is a Monday and Oct 25 is a Saturday (2014 has that shape) [design]. That fits ch 45 ("August half done", home a few days before "Monday, 7 in the morning").
+
+**Dates moved (bible, Dec 10; noted here Dec 14):** the weight room opens Mon Aug 5 (ch 53), Obon rest mid-August, the 1st stage is Sat Aug 24 (still summer holidays), the 2nd term starts Mon Aug 26, and the representative round is Fri Oct 25 to Sun Oct 27. The week dates in this file were laid out before that move, so take dates from the bible's Arc 4 calendar (10 now matches it). The order and content of the weeks stand. Standing reach is 247 at 188 cm (02, Dec 14), not 238.
 
 **What canon puts in this window that isn't Sho's** [memory]: Karasuno's post-camp team attack (the synchronized attack, everyone approaching, including back-row hitters) grows in this stretch; Tsukishima's blocking work; Hinata's and Kageyama's new quick; Asahi's jump serve; Yamaguchi's float. Sho's back-row attack sits *inside* the team system and never claims it. His jump float is visibly different from Yamaguchi's float and never takes Yamaguchi's pinch slot.
 
@@ -93,7 +97,7 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | Day | What | Counter, number |
 | --- | --- | --- |
 | **Mon 18** | **7:00, the room under the old gym.** Squat rack from about 1990, rusty plates, a bench with tape on the seat, 1 window at ground level so the light comes in at ankle height. Takeda's key on a red cord. Sho brings a list of 14 exercises; Ukai crosses out 5 (the 2 Satoshi put in to see if Ukai would notice, and 3 real ones: "Not this year."). **Goblet squat holding a 10 kg plate, 3 x 8.** Ukai watches the left knee on every rep | **Takeda: "10 kilos. 3 sets of 8." He writes it down like a diploma** |
-| Mon 18 evening | **Garage wall.** Standing reach first (Dad's tape measure from the concrete: **238**). Then 2-step approach on the driveway, chalk on the fingertips, 3 jumps. Mio stands on the step stool and squints | **Mio: 318.** *REACH* page, line 1: *Aug 18. 318. (Standing 238.) Chalk: Dad's.* |
+| Mon 18 evening | **Garage wall.** Standing reach first (Dad's tape measure from the concrete: **238**). Then 2-step approach on the driveway, chalk on the fingertips, 3 jumps. Mio stands on the step stool and squints | **Mio: 318.** *REACH* page, line 1: *Aug 5. 318. (Standing 247.) Chalk: Dad's.* |
 | Tue 19 | Morning practice. Sho asks Ukai for the jump float; Ukai: "After the 1st stage." Standing float only | 1L |
 | Wed 20 | Weight room B. **Nordic curls: Takeda holds his ankles; Sho falls forward after about 30 degrees, every time** | Takeda: "0." Sho: "Write 0." |
 | Fri 22 | Weight room A. **Front squat with the empty 20 kg bar, 3 x 5** | Takeda, 1L |
@@ -265,7 +269,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 | Landings | Left 6/10, right 9/10 | **Left 10/10** (wk 5) | | Holds | Yachi's camcorder |
 | Upper body | Push-ups; bench bar 20 kg; pull-ups 4 | Bench 30 kg; pull-ups 6 | Unchanged | **Bench 45 kg 3 x 6; pull-ups 9** | Takeda |
 | Shoulder armor | Bands 3 x 15 | Daily | Daily | Daily (never missed; Mio's check marks fill a page) | Mio |
-| Spike reach | **318** (standing 238) | 318, 320, 321 | No jump | 321, 323, **325** | Mio, garage wall |
+| Spike reach | **318** (standing 247) | 318, 320, 321 | No jump | 321, 323, **325** | Mio, garage wall |
 | Height | 188 (Aug) | | **189 (Oct 1)** | 189 | Dad's pencil |
 | Weight | 69.0 | 69.6, 70.4 | | 71.2, 71.8 (Ukai's "5 kilos" isn't reached; 3 is honest) | Mom, fridge calendar |
 | Jump float | Standing only | Hop 4/10 in; 3-step 6/10 | Standing float, toss fixed: 7/10 in zone | **8/10 in, 5/10 in the zone** | Tanaka's chalk |
@@ -280,7 +284,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 
 - **The screen rule, checked against the chapters:** Arc 2's doctor limited screens to 1 hour a day, never before bed, which meant no match tape for the ex-analyst (Arc 3 report, section 1). At the pre-camp check (ch 35 to 36) it rose to **2 hours a day, still not before bed** (arc3.md: "You can have 2 hours of screens now. Still not before bed."). Nekomata showed him tape at camp and Ukai said "Don't use them all." So **match tape is allowed now, within 2 hours, never at night.**
 - **Arc 4 rule (Sho's own, written on page 2 of *SHO 2*)** [design]: *Tape: 20 min a day. Kitchen timer. Never after 9.* The danger isn't his eyes any more; it's 3:14 a.m. and the rewind button (ch 34: he dismissed his own alarm without noticing). Mom's rule covers the night; the timer covers him. Takeda brings Inter-High footage of Seijoh and Shiratorizawa in October; Sho watches it in 20-minute pieces at the kitchen table where Mom can see the screen.
-- **The eye itself:** no training. It's Conditioned (end of Arc 3): it comes most rallies when he's settled, he can invite it, tired eyes after a long day and nothing more. The ace seed (reading blockers' hands a blink early) stays rare and uninvited in Arc 4 (bible). No drill targets it.
+- **The eye itself:** no training. Before nationals it's a probability event (CORE, Dec 14): it comes often when he's settled, he can ask for it and sometimes it doesn't come, and it drains stamina and puts mental pressure on him, so he spends it on the rallies that matter. The ace seed (reading blockers' hands a blink early) stays rare and uninvited in Arc 4 (bible). No drill targets it.
 - **The map:** Field map Lv1 forms at Ougiminami (week 2). After that it's kept by playing: 6 v 6 and scrimmages. No more pudding cups.
 - **Traffic Light (Brock string):** down to 2 minutes, only on long-screen days, Dad at the far end. 1 line in the whole arc is plenty.
 - **Sunday walks with Dad:** the hill road every Sunday, about 1 hour. Dad walks; Sho walks. In Arc 3 he counted cars at the edge of his eyes; in Arc 4 the walk becomes the knee's test (week 6) and one conversation, the only one in the arc where Dad starts it. Sample: Dad: "Your sister measures you." "On Sundays." "Mm." A long stretch of road. "She keeps the chalk in her pencil case." That's the scene.

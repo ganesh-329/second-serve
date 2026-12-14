@@ -2,6 +2,26 @@
 
 Read `NEW_CHAT_PROMPT.md` first and follow it. Then `handofff.md` and the bible sections it lists.
 
+## CORE: Sho and the eye (Ganesh, Dec 14, hard rule)
+
+Ganesh's standing decision (Dec 14, 5:30 PM IST; source: `CORE_SHO_AND_EYE.md` in the project files). It sits beside the other hard rules and wins over every older eye description in this file and in the plan files (ghosts, points of light, levels, status cards, "when he asks for it, it comes", "the cost lessens through Arc 3").
+
+**The eye.**
+- Sho got it the moment the volleyball hit his face in ch 1, along with his memories of Satoshi's life. Nobody knows why it came, and the story never explains it: that part stays mystical. Satoshi never had it. It's an upgrade that came with the second chance.
+- What it does is grounded. It's a zone, a hyper-concentrated state like the one good athletes have, but in Sho it goes further than in normal adult players. In it his vision becomes extraordinary, and he sees the tells a beat early. It's the IQ, vision and talent that can't normally be taught, on top of what he read and studied in eight years as an analyst cum scout. He's still improving, so he's a cut above the rest.
+- It drains his stamina. His body is still developing, so he can't hold it for a full match until his stamina improves and he grows up. Even then it puts big mental pressure on him. So he uses it occasionally and practically, on the rallies that matter.
+- It never leaves him bleeding or out of a match. The ch 29 nosebleed is the one time he pushed it too far, and after that it's part of him.
+- The first time he uses it, he freezes (ch 5). Before nationals it's a probability event: sometimes it fires, sometimes it doesn't, even when he wants it (ch 51, Akaashi at 7-8). At nationals it becomes active control: he wishes, and it comes.
+- Because he spends it carefully, what the team sees most is his steady presence: even under pressure he coordinates with his teammates calmly. That's the seed for him becoming captain.
+
+**Sho as the centre.**
+- The story is told through his eyes, so he has to be in the room, and each meeting has a reason (his old analyst eye, his place on the bench). Keep him central. Screen time isn't the problem; the test is who walks out of a scene bigger.
+- Three habits make Sho walk out bigger, and none of them needs him to step back:
+  1. Clever people keep noticing him (Kuroo, Kenma, Oikawa, Ikkei, Ukai, Nekomata). One at a time is fine; stacked up they read as the author praising the MC. Ration it, and let one or two stay unimpressed for a whole arc. Tsukishima is perfect for that. Praise reads truer when it's rare.
+  2. He hears every private talk. Being the POV doesn't mean being in the room. Let some talks happen without him, so he only feels the result the next day.
+  3. The last line of a scene. When his read sets up Tanaka's kill, give Tanaka the last line, not Sho's thought about it.
+- Test each chapter: who leaves this scene bigger? If it's Sho three chapters in a row, give the next one away. The POV chapters planned for later are the other release valve.
+
 ## The golden rule (never forget)
 
 Chapters are slow and stretched out, but they must never lag. Every scene earns its length: no idling, no re-explaining, no summary where a scene belongs. Nothing can feel artificial. Every chapter needs soul: characters act from what they want (bible "Soul sheet"). The hook at the end comes out of that soul. Target about 4,000 to 5,500 words of prose, with no padding.
@@ -35,7 +55,7 @@ Don't pile Japanese words up (Ganesh, Dec 14; this updates the Dec 11 rule below
 
 ## The eye is grounded (user, Dec 4, hard rule)
 
-THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause: years of volleyball and film changed how his eyes and nerves work, plus something more that came with his second life, which he can't explain (ch 6 gives his guess once; never a lecture). Keep the costs physical: tired or burning eyes, lost depth, headaches, and the read arriving later and less sure when he is worn out. It is a partial awakening that gives him an edge, never a superpower (Ganesh, Dec 12): when he asks for it, it comes, and every ask draws on his stamina. The cost lessens through Arc 3.
+THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause (CORE, Dec 14): it came with the ball to the face in ch 1, along with Satoshi's memories. Nobody knows why, Satoshi never had it, and the book never explains it (ch 6 gives Sho's guess once; never a lecture). What it works with is grounded: his IQ and vision, and eight years of reading tape as an analyst cum scout. Its cost is stamina and mental pressure: heavy legs, a tired head, and the read arriving later and less sure when he is worn out. In Arcs 1 and 2 his eyes also burn and lose depth while his body adjusts. It never leaves him bleeding or out of a match, except the ch 29 nosebleed. It gives him an edge, never a superpower (Ganesh, Dec 12). The first time he uses it, he freezes. Before nationals it's a probability event: sometimes it comes when he asks, sometimes it doesn't. At nationals it becomes active control. He uses it occasionally, on the rallies that matter (CORE, Dec 14).
 
 ## Sho on the team (Ganesh, Dec 12)
 

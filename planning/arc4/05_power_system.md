@@ -1,5 +1,7 @@
 # 05: Power system for Arc 4 (Emperor's Eye + Meta Vision, Spring High Miyagi prelims)
 
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Sho sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
 > **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 330 cm reach. Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
@@ -19,7 +21,7 @@ Sections marked **Author mechanics** are for the planning docs only. Sho never l
 
 ## 0. The 1-paragraph version
 
-Arc 3 made the eye cheap. Arc 4 makes it **ordinary and small next to the ace.** The Conditioned eye stays exactly what the ch 45 card says: about 1 blink ahead (author: about 0.2 s), 1 player, hitters and setters only, mostly on his own when he's settled and the player is studied, invitable only in dead time (between rallies). It costs nothing in a 2-set match and costs **time** in a 5-set final: the ghost arrives later and thinner as his eyes tire, so the lead shrinks toward nothing by set 5 and he stops asking. That is the arc's quiet engine: **the eye runs out, the arms don't.** Meanwhile the map grows a level. At Ougiminami, in a loud official gym where his ears are useless, Half map becomes **Field map Lv1**: both sides of the net in 1 silent top-down picture, updated on every touch. He discovers it by its absence: the eye fires, the board freezes, and in the afterglow he realizes there was a board. For attack the eye does almost nothing directly (blockers stay unreadable by rule, with a mechanical reason: at 1 blink, a blocker's ghost arrives after Sho has already left the floor). It helps the ace indirectly: an early dig buys the steps for a full transition approach. The map is the ace's tool (where the hole is); the weight room is what goes through it. Arc 4 ends with Power C to B and Serve C to B on the card, the eye still Conditioned, the map at Field map Lv1, and 3 notebook lines that make Inarizaki's on-command awakening feel inevitable: *Blockers decide after I go. I see them too late.* / *Asked it in a rally. It came. Late.* / *3 good ones a set. Then it's tired.*
+Arc 3 made the eye familiar (CORE, Dec 14: it still costs stamina and mental pressure, and sometimes it doesn't come when he asks). Arc 4 makes it **ordinary and small next to the ace.** The Conditioned eye stays exactly what the ch 45 card says: about 1 blink ahead (author: about 0.2 s), 1 player, hitters and setters only, mostly on his own when he's settled and the player is studied, invitable only in dead time (between rallies). It costs stamina and mental pressure in every match (CORE, Dec 14), so he spends it on the rallies that matter, and in a 5-set final it also costs **time**: the tell arrives later and thinner as his eyes tire, so the lead shrinks toward nothing by set 5 and he stops asking. That is the arc's quiet engine: **the eye runs out, the arms don't.** Meanwhile the map grows a level. At Ougiminami, in a loud official gym where his ears are useless, Half map becomes **Field map Lv1**: both sides of the net in 1 silent top-down picture, updated on every touch. He discovers it by its absence: the eye fires, the board freezes, and in the second after it he realizes there was a board. For attack the eye does almost nothing directly (blockers stay unreadable by rule, with a mechanical reason: at 1 blink, a blocker's tell arrives after Sho has already left the floor). It helps the ace indirectly: an early dig buys the steps for a full transition approach. The map is the ace's tool (where the hole is); the weight room is what goes through it. Arc 4 ends with Power C to B and Serve C to B on the card, the eye still Conditioned, the map at Field map Lv1, and 3 notebook lines that make Inarizaki's on-command awakening feel inevitable: *Blockers decide after I go. I see them too late.* / *Asked it in a rally. It came. Late.* / *3 good ones a set. Then it's tired.*
 
 ---
 
@@ -38,12 +40,12 @@ Every eye use from ch 30 to 45 (from the Continuity blocks):
 | 36 | Ubugawa #1, 2 rallies in a row | On its own, held | Cross (ruled out line and tip), then line | 1 dug, Asahi scored; 1 dug wild, lost | **No sting.** "Used, and warm, and ready for more" |
 | 37 | Bokuto, ball after 16, night 5 | **Invited, 1st time** ("*If you'd like to come, now would be a good time.*") | Bokuto's turn and high wrist; memory of ball 16 supplied the corner | Perfect dig | None. Eyes "clear and wide" |
 | 38 | (Ukai POV) | | The stop, 2 steps early | Hand halfway up, "Burning?" "...No." "Then stay on." | None |
-| 41 | Shinzen's setter, then ace | On its own, agreeing with the map | Setter's ghost to the ace; ace's ghost off Tsukishima's outside edge | Dig, Sho calls Daichi, Daichi sets Tanaka, 25-23 | None |
+| 41 | Shinzen's setter, then ace | On its own, agreeing with the map | Setter's tell to the ace; ace's tell off Tsukishima's outside edge | Dig, Sho calls Daichi, Daichi sets Tanaka, 25-23 | None |
 | 42 | Yamamoto (Kenma's bait) | Invited, last rally | Full real cross swing | Kenma dumped into the 1 spot the map ruled out, 24-26 | None |
 | 43 | none on the bad ball | | "Map only (the eye shows hitters and setters)" | Kill through the seam, 25-23 | |
 | 44 | Akaashi, between serves | Invited, came easily | Wrists pushed out late (line) | Dug Konoha's line, 9-10 | "Used, and fine" |
 | 44 | Bokuto's last ball | **Left alone on purpose** | Map only | Right read, right place, platform gave a few degrees: 23-25 | Eyes tired like legs after a hill |
-| 45 | (told to Mio) | | "A bit of them goes on ahead... like a ghost" | *Eyes: 1. Asked. Didn't hurt. Setter.* / *OBSERVATION HAKI* | |
+| 45 | (told to Mio) | | Plain words, no image (CORE) | *Eyes: 1. Asked. Didn't hurt. Setter.* / *OBSERVATION HAKI* | |
 
 Lore lines in force: "The eye shows where. The body has to get there." "The map says which door. The eye says which hand opens it." "Then ask it nicely." It shows a body, so a decoy who really swings fools it, and it never shows the ball after contact. Arc 3 rate: about 1 played fire per match day, often 0.
 
@@ -56,7 +58,7 @@ Lore lines in force: "The eye shows where. The body has to get there." "The map 
 | Lead | About 1 blink (author: 0.2 s, never higher in Arc 4). Never a number in prose |
 | Targets | **Hitters and setters only.** A server is a hitter (the toss arm and hitting shoulder). Blockers, liberos and diggers give nothing: the eye simply doesn't land on them |
 | Players at once | 1 |
-| Look (unchanged) | The gym goes quiet; a skeleton of points of light; the acting limb brightest; the ghost peels off 1 blink early; short afterglow |
+| Look (CORE, Dec 14) | Nothing is seen that isn't there: the gym goes quiet, he sees the real body's tells a beat early, then the sound comes back |
 | Never shows | Where the ball goes after contact (float wobble, net cord, block deflection, tooled balls, a tip that changes in the hand) |
 | On its own | Most rallies he's settled in, on players he has studied, when the ball is coming at him or his zone. In Arc 4 that's **defense and serve receive** first |
 | Invited | Only in dead time: between rallies, during the opponent's walk to the end line, on a known setter or server. "If you'd like to come." It comes most times when he's fresh. **It cannot be invited mid-rally** in Arc 4 (1 exception, section 5) |
@@ -77,9 +79,9 @@ Lore lines in force: "The eye shows where. The body has to get there." "The map 
 | Opponent's ace swinging at his zone, studied | Often | No need | Stakes + studied + quiet head (Arc 3 gate) |
 | Opponent's setter, Sho in back row | Sometimes | **Yes, between rallies** | The Arc 3 Akaashi pattern; now routine |
 | Server he has scouted | Rarely | Yes, when he's the target | Serve receive is the 2nd-best use |
-| Opponent he has never seen (round 1, Ougiminami) | Almost never | Comes weakly | Long-Term Strategic Scrutiny feeds the eye; no file, thin ghost |
-| A raw or improvising body (Kakugawa's Hyakuzawa, Johzenji, Kyoutani) | Comes | Comes | The ghost is noisy or doubles; the body itself hasn't decided. Useless or misleading |
-| A disguising setter (Oikawa) | Comes late | Comes late | Oikawa's body tells nothing until the last instant; ghost and man nearly together |
+| Opponent he has never seen (round 1, Ougiminami) | Almost never | Comes weakly | Long-Term Strategic Scrutiny feeds the eye; no file, thin tell |
+| A raw or improvising body (Kakugawa's Hyakuzawa, Johzenji, Kyoutani) | Comes | Comes | The tell is noisy or doubles; the body itself hasn't decided. Useless or misleading |
+| A disguising setter (Oikawa) | Comes late | Comes late | Oikawa's body tells nothing until the last instant; tell and move nearly together |
 | An honest body (Ushijima, Shirabu, Iwaizumi) | Comes clean | Comes clean | Clear and nearly worthless: knowing doesn't put arms under 120 km/h [memory, approximate speed, flag unsure] |
 | Sho attacking | Never on the block | Pointless | Rule; see 2.2 |
 | Sho serving | Never | Never | Nobody to read |
@@ -90,10 +92,10 @@ This is the table that keeps it small. Every Arc 4 opponent already has a body t
 
 | Opponent | Best eye target | What the eye gives | What beats it | Who wins the exchange on the page |
 | --- | --- | --- | --- | --- |
-| Ougiminami [web: haikyuu.fandom.com/wiki/Karasuno_vs_Ohgiminami, via search snippet: Karasuno's 1st Spring High prelim match, straight sets] | Their setter | Thin ghosts (no file) | Nothing needs beating: 25-16, 25-13 | The map, which forms here |
-| Kakugawa (Hyakuzawa, about 2 m, a beginner [memory]) | Hyakuzawa | A ghost "that doesn't know where it's going" (raw, like Lev in Arc 3) | His reach. Height beats reading at the net | Kakugawa on the block; Sho on the floor once |
-| Johzenji (Terushima, "play hard", improvised plays [memory]) | Terushima | Doubled ghosts: they change their minds in the air for fun | Improvisation itself | Even. Sho laughs at a ball the ghost swore was cross |
-| Wakutani South (Nakashima, small ace who uses the block [memory]) | Nakashima | Clean ghost of the swing | **The tool:** the eye shows the swing, the block decides where it goes | The map wins (where tools go off which hand) |
+| Ougiminami [web: haikyuu.fandom.com/wiki/Karasuno_vs_Ohgiminami, via search snippet: Karasuno's 1st Spring High prelim match, straight sets] | Their setter | Thin tells (no file) | Nothing needs beating: 25-16, 25-13 | The map, which forms here |
+| Kakugawa (Hyakuzawa, about 2 m, a beginner [memory]) | Hyakuzawa | A tell "that doesn't know where it's going" (raw, like Lev in Arc 3) | His reach. Height beats reading at the net | Kakugawa on the block; Sho on the floor once |
+| Johzenji (Terushima, "play hard", improvised plays [memory]) | Terushima | Doubled tells: they change their minds in the air for fun | Improvisation itself | Even. Sho laughs at a ball the tell swore was cross |
+| Wakutani South (Nakashima, small ace who uses the block [memory]) | Nakashima | Clean tell of the swing | **The tool:** the eye shows the swing, the block decides where it goes | The map wins (where tools go off which hand) |
 | Aoba Johsai | Oikawa, Kyoutani, Iwaizumi | Oikawa late; Kyoutani noisy; Iwaizumi clean and useless | Oikawa's months of thinking about "the strange one" | Oikawa, more than once. Karasuno wins the match (canon) |
 | Shiratorizawa | Ushijima; Shirabu; Semi's serve; Goshiki | Ushijima clean; Shirabu honest (it all goes to Ushijima anyway); Goshiki eager and readable | Ushijima's power; Tendou's guesses (eye can't see blockers); 5 sets of fatigue | Arms and the map do the scoring; the eye fades out |
 
@@ -107,7 +109,7 @@ This is the table that keeps it small. Every Arc 4 opponent already has a body t
 
 ### 2.2 Why blockers stay dark (author mechanics, never stated in prose)
 
-A blocker decides after the setter, and Sho's own swing is decided at the plant. At 1 blink of lead, a blocker's ghost would arrive after Sho has left the floor with his arm already back. The information exists too late to use. So at Conditioned the eye doesn't bother: it lands on whoever's body is deciding the rally's next touch, and when Sho attacks, that body is his own. This gives the Arc 5 change a real reason: at 0.5 s on command, a blocker's ghost arrives during Sho's approach, in time to change the shot. The author never has to explain this; the reader feels it when the Inarizaki moment works and nothing in Arc 4 did.
+A blocker decides after the setter, and Sho's own swing is decided at the plant. At 1 blink of lead, a blocker's tell would arrive after Sho has left the floor with his arm already back. The information exists too late to use. So at Conditioned the eye doesn't bother: it lands on whoever's body is deciding the rally's next touch, and when Sho attacks, that body is his own. This gives the Arc 5 change a real reason: at 0.5 s on command, a blocker's tell arrives during Sho's approach, in time to change the shot. The author never has to explain this; the reader feels it when the Inarizaki moment works and nothing in Arc 4 did.
 
 ### 2.3 How the eye serves an attacker anyway (3 indirect ways)
 
@@ -143,7 +145,7 @@ A wordless picture of the **opponent's side**, with dark places where things can
 | Own teammates | Heard | **Known without looking**, "the way you know where your own hand is" |
 | Ruling out | Yes | Yes, both sides: he also knows where his own side can't cover |
 | Future | None | **None.** It shows now. Where players are about to go is Lv2 (Predictive, Nationals) |
-| With the eye | The switch (Kai): drop the map, take the ghost, rebuild by ear | **The freeze:** the board stops on its last tick while the eye fires and through the afterglow, then picks up again. It doesn't have to be rebuilt; it has gaps |
+| With the eye | The switch (Kai): drop the map, take the tell, rebuild by ear | **The freeze:** the board stops on its last tick while the eye fires and through the second after it, then picks up again. It doesn't have to be rebuilt; it has gaps |
 | Cost | Little | Mental fatigue in long rallies (every touch is a tick). Shrinks back to Half map when tired (own side goes 1st) |
 
 ### 3.3 Why it forms at Ougiminami (the conditions, all on the page)
@@ -158,7 +160,7 @@ A wordless picture of the **opponent's side**, with dark places where things can
 
 ### 3.4 How it looks the 1st time (scene sample, prose guidance)
 
-Karasuno lead set 2 by a lot. Sho is back row, right. Noya is behind him, left, and the gym is too loud to hear anyone's feet. A free ball comes over. Sho invites the eye on Ougiminami's setter during the dead ball before it (it comes, thin, no file on this setter). The eye fires on the next set: the setter's ghost goes back-set. And for the length of the afterglow **something stops**: a picture he didn't know he was holding, Noya a step left of him, Tanaka at the net, Kageyama running in, every Ougiminami player, all of it frozen like a paused screen. Then the ghost fades and the picture starts again, tick, with Noya already moving. He moves out of Noya's way without looking. Noya digs. Later, between rallies, he tries to see it on purpose and can't (it's wordless, it doesn't come when you look at it). He finds it again by not looking: it's there whenever he stops checking.
+Karasuno lead set 2 by a lot. Sho is back row, right. Noya is behind him, left, and the gym is too loud to hear anyone's feet. A free ball comes over. Sho invites the eye on Ougiminami's setter during the dead ball before it (it comes, thin, no file on this setter). The eye fires on the next set: the setter's tell goes back-set. And for a second after it **something stops**: a picture he didn't know he was holding, Noya a step left of him, Tanaka at the net, Kageyama running in, every Ougiminami player, all of it frozen like a paused screen. Then the moment passes and the picture starts again, tick, with Noya already moving. He moves out of Noya's way without looking. Noya digs. Later, between rallies, he tries to see it on purpose and can't (it's wordless, it doesn't come when you look at it). He finds it again by not looking: it's there whenever he stops checking.
 
 Sample notebook line that night, the only explanation the reader gets:
 *Ougiminami. Couldn't hear anything. Knew where Noya-senpai was anyway. / It stopped when the eye came. That's how I knew it was there.*
@@ -190,11 +192,11 @@ Canon scores kept (bible): 16-25, 31-29, 18-25, 29-27, 21-19 [bible canon timeli
 | --- | --- | --- | --- |
 | 1 (16-25) | Full blink; comes when invited, comes on its own on Ushijima | Field map | Reads right, arms lose: Ushijima's spike through his platform once (the Bokuto ball again). Tendou stuffs him twice |
 | 2 (31-29) | Full blink early; by deuce, invitations come about 3 times in 4 | Field map, the long deuce rallies cost | He counts "3 good ones" in the set, then the 4th is thin |
-| 3 (18-25) | Ghost thinner, a little later | Field map, own side flickering | He leaves the eye alone more; Shiratorizawa serve him |
-| 4 (29-27) | **Half a blink. Ghost and man nearly together.** The mid-rally ask (section 5) comes late, once | Own side gone: Half map + what ears he has | The "1 more" (section 4.2) |
+| 3 (18-25) | Tell thinner, a little later | Field map, own side flickering | He leaves the eye alone more; Shiratorizawa serve him |
+| 4 (29-27) | **Half a blink. Tell and move nearly together.** The mid-rally ask (section 5) comes late, once | Own side gone: Half map + what ears he has | The "1 more" (section 4.2) |
 | 5 (21-19) | He doesn't ask. It comes once on its own, on Ushijima, almost no lead | Half map; snapshot before serves | Arms, the map he has left, and the ace's ball |
 
-**Why time and not pain:** the user's rule is that the eye is talent and doesn't hurt. A muscle that's tired doesn't hurt; it's slower. A slower eye is the cleanest visual cost: the ghost and the body arrive closer together until they're 1 thing. In prose: "The ghost came. It was barely ahead of him now, like a shadow at noon." Nothing more.
+**Why time and not pain:** the user's rule is that the eye is talent and doesn't hurt. A muscle that's tired doesn't hurt; it's slower. A slower eye is the cleanest visual cost: the tell and the move arrive closer together until they're 1 thing. In prose: "It came. It was barely ahead of him now." Nothing more. (CORE, Dec 14: the cost is stamina and mental pressure, never pain or blood.)
 
 ### 4.2 The "1 more" sits on top of the eye running out (recommendation)
 
@@ -203,9 +205,9 @@ The ace path plans Sho's 1st real "1 more" late in a tight big set. I recommend 
 Sample, after the point (plain):
 - Kageyama, at the next dead ball: "Again?" Sho: "Yes." (Kageyama's "Again" from ch 43, now a question.)
 
-### 4.3 The eye in set 5: one clean ghost with no lead
+### 4.3 The eye in set 5: one clean tell with no lead
 
-Once in set 5 the eye comes on its own on Ushijima, with nearly no lead. The ghost and Ushijima's arm are the same arm. Sho is already where he decided to be from the map and Shiratorizawa's file (Ushijima's best ball in a tight 5th). The arms hold: weapon Tekkai, the pay-off of "Enough to hold Bokuto's line". The dig goes up. Whether Karasuno score off it is the match agents' call; my recommendation is that it doesn't score directly (a teammate's ball does), so the dig is an ace's arms, never a cheat.
+Once in set 5 the eye comes on its own on Ushijima, with nearly no lead. The tell and Ushijima's arm come at the same moment. Sho is already where he decided to be from the map and Shiratorizawa's file (Ushijima's best ball in a tight 5th). The arms hold: weapon Tekkai, the pay-off of "Enough to hold Bokuto's line". The dig goes up. Whether Karasuno score off it is the match agents' call; my recommendation is that it doesn't score directly (a teammate's ball does), so the dig is an ace's arms, never a cheat.
 
 ### 4.4 Ukai sees the curve
 
@@ -229,7 +231,7 @@ Full awakening Lv1 = **on command, mid-rally, 1 player, about 0.5 s ahead; cost:
 | ~3 clean reads per set | Takeda's tally and Sho's own count in the final: about 3 good invited reads a set before thin ones | Final, set 2 onward | *3 good ones a set. Then it's tired.* |
 | Fatigue as the cost | The 5-set curve itself | Final | (shown, never written) |
 
-**What Arc 4 must never do:** an on-time mid-rally command; any lead longer than 1 blink; 2 players at once; a blocker's ghost; a fusion of eye inside the full map (that's pro era; ch 22's forced fusion stays the only one).
+**What Arc 4 must never do:** an on-time mid-rally command; any lead longer than 1 blink; 2 players at once; a blocker's tell; a fusion of eye inside the full map (that's pro era; ch 22's forced fusion stays the only one).
 
 **The emotional set-up:** Arc 4 ends with the ace winning with arms while the eye fades. So when the eye arrives on command at Inarizaki, it reads as Sho finally getting a tool he's earned the right to, after proving he can win without it.
 
@@ -260,7 +262,7 @@ Rule for all of Arc 4: **nobody names it, nobody gets proof, each near-miss is 1
 
 | Person | What they've seen | Their theory | What they do | Max line in Arc 4 | Closest to |
 | --- | --- | --- | --- | --- | --- |
-| **Oikawa** | Arc 2 "strange one"; Kageyama's "He sees it early"; the squint; months to think | "He reads bodies. Faster than anyone." Correct mechanism, no name | **Stops showing him things:** sets from the same body every time (his best skill), serves at Sho so he passes and can't run Getsuga, sets Kyoutani (noisy ghost) when Sho is back row | After the match, at a sink or a corridor: "You were early on everyone today, Tall-kun. Except me." (beat) "I've been working on that since June." And he keeps "play all 3 sets" paid: "All 3. Good." Then: "I still want to see what you look like when you can see." No more | **The mechanism** (bodies) |
+| **Oikawa** | Arc 2 "strange one"; Kageyama's "He sees it early"; the squint; months to think | "He reads bodies. Faster than anyone." Correct mechanism, no name | **Stops showing him things:** sets from the same body every time (his best skill), serves at Sho so he passes and can't run Getsuga, sets Kyoutani (noisy tell) when Sho is back row | After the match, at a sink or a corridor: "You were early on everyone today, Tall-kun. Except me." (beat) "I've been working on that since June." And he keeps "play all 3 sets" paid: "All 3. Good." Then: "I still want to see what you look like when you can see." No more | **The mechanism** (bodies) |
 | **Tendou** | Sho going still before the swing; the early dig on Ushijima | "A reader. Like me, but he waits. Boring." He thinks it's guessing done slowly | Teases from the block, sings; guesses Sho's line twice (Kage Bunshin beats him once) | During the match, through the net: "Do you guess, 13? ... No. You wait. Waiting's boring~." After the set 5 dig on Ushijima: "Huh. That one wasn't a guess." He shrugs it off | **The kind** (another reader) |
 | **Washijo** | A 188 cm 1st year who holds Ushijima's spike and hits through a block | Height and power; dismisses reading as tricks | Notices only the ace | To his assistant: "Karasuno's 13. Where did he play in middle school?" (Sho didn't.) The man who only believes in power is the one who sees an ace. He never sees the eye | **The ace** (and nothing else, which is the joke) |
 | **Ukai** | Everything; Takeda's "early" tally by set | IQ, plus "tired eyes" | Uses it: who to sub for receive, when to stop relying on it | "You're later on him than in the 1st." "Tired eyes." "Eyes." ... "Then hit." He's close to knowing it's a thing that tires. He chooses not to ask | **The cost** |
@@ -270,7 +272,7 @@ Rule for all of Arc 4: **nobody names it, nobody gets proof, each near-miss is 1
 | Yachi | Films him "because you stand still a lot" | No theory | Films from the gallery rail (the top-down tape that helps the map) | None needed | |
 | Kenma, Akaashi, Kuroo | Offstage in Arc 4 | | Kenma's "Next time I'll watch your ears" waits for Arc 5 | None | |
 
-**Rule for Mio:** she can know "Observation Haki" (her name for it, from One Piece; Sho never says it), the counts and that it gets tired. Sho still never describes the skeleton of light or the map from above to anyone, Mio included. She gets kid-level words: "a bit of them goes on ahead."
+**Rule for Mio:** she can know "Observation Haki" (her name for it, from One Piece; Sho never says it), the counts and that it gets tired. Sho still never describes the eye or the map from above to anyone, Mio included. She gets kid-level words: "a bit of them goes on ahead."
 
 ---
 
@@ -320,11 +322,11 @@ Keep about 1 eye moment per match on the page, often 0. Each one changes nothing
 | Match | Eye on the page | Map on the page | Ace on the page |
 | --- | --- | --- | --- |
 | Ougiminami | 1, invited, thin (the freeze) | **Field map forms** | 1 swing a set at least; the reach number before the match |
-| Kakugawa | 0 or 1 noisy ghost on Hyakuzawa | Field map, used for the block's shape | Shunpo; hit off a 2 m block (tool) |
-| Johzenji | 1, doubled ghost, wrong | Freeze costs him (2nd hitter) | Mirage Tempo match debut (1 ace, 1 net) |
+| Kakugawa | 0 or 1 noisy tell on Hyakuzawa | Field map, used for the block's shape | Shunpo; hit off a 2 m block (tool) |
+| Johzenji | 1, doubled tell, wrong | Freeze costs him (2nd hitter) | Mirage Tempo match debut (1 ace, 1 net) |
 | Wakutani South | 0 (Nakashima tools; the eye can't help) | Map wins: where tools go | Getsuga; Serve B card |
 | Seijoh | 2: Oikawa late; Kyoutani noisy (both cost points) | Map against Oikawa's reads of him | All 3 sets played (Oikawa's line paid) |
-| Final | Set 1 clean, sets 2 to 4 fading, mid-rally ask once (late), set 5 one ghost with no lead | Field map shrinks to Half by set 4 | Kage Bunshin vs Tendou; "1 more" in set 4; Tekkai in set 5; Power B card |
+| Final | Set 1 clean, sets 2 to 4 fading, mid-rally ask once (late), set 5 one tell with no lead | Field map shrinks to Half by set 4 | Kage Bunshin vs Tendou; "1 more" in set 4; Tekkai in set 5; Power B card |
 
 ---
 
@@ -332,14 +334,14 @@ Keep about 1 eye moment per match on the page, often 0. Each one changes nothing
 
 ### Power creep
 - **Hard caps for Arc 4:** lead 1 blink, never more; 1 player; hitters and setters only; invitation in dead time only (1 late mid-rally exception in the final); map tops out at Field map Lv1; 3 cards.
-- **The eye loses on the page in every match after Ougiminami:** noisy ghosts (Kakugawa, Johzenji, Kyoutani), the tool (Wakutani), the late body (Oikawa), the wall it can't see (Tendou), the power it can't stop (Ushijima set 1), fatigue (sets 3 to 5).
+- **The eye loses on the page in every match after Ougiminami:** noisy tells (Kakugawa, Johzenji, Kyoutani), the tool (Wakutani), the late body (Oikawa), the wall it can't see (Tendou), the power it can't stop (Ushijima set 1), fatigue (sets 3 to 5).
 - **Canon results stand** (bible): Karasuno win all 6, Seijoh 2-1, Shiratorizawa 3-2 with canon set scores. Sho changes rallies, never the winners.
 - **Every rank change needs a counted marker and a match moment** (section 8). No growth during a montage.
 
 ### Eye as a cheat
 - **Never** shows the ball after contact; never shows a blocker; never decides a match point alone. Big points are arms plus map.
 - **Never** touches Hinata and Kageyama's quick, Tsukishima's blocks (his Ushijima block above all), Hinata vs Ushijima, Yamaguchi's floaters, Asahi's jump serve, Ennoshita's leadership, Kyoutani's debut, Oikawa and Kageyama's setter story. Sho can stand at the edge of Tsukishima's shadow (Kagemane, Arc 3), but he never calls the block.
-- Ushijima's clean ghost must be shown as useless without arms (set 1) before it's useful with them (set 5).
+- Ushijima's clean tell must be shown as useless without arms (set 1) before it's useful with them (set 5).
 - Opponents stay smart: Oikawa adapts, Tendou guesses right more than wrong, Washijo's plan (serve the passer, feed Ushijima) works on Sho more than once.
 
 ### Explaining too much
@@ -350,7 +352,7 @@ Keep about 1 eye moment per match on the page, often 0. Each one changes nothing
 - Never explain the hand (off for the eye in Arc 2 and 3, up to ask in Arc 4), the Satoshi parallels, or the Hinata mirror.
 
 ### Secrecy
-- Nobody names it; nobody sees the ghost; 1 near-miss per chapter; every near-miss off court, ending on a question.
+- Nobody names it; nobody sees anything; 1 near-miss per chapter; every near-miss off court, ending on a question.
 - Ukai's "IQ" once in Arc 4 at most; "Tired eyes." "Eyes." "Then hit." is his whole step forward.
 
 ### The ace wins the arc

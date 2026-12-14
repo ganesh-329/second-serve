@@ -2,6 +2,26 @@
 # Second Serve: story bible
  
 Oct 28, 2026 · @Ganesh Krishna
+
+## CORE: Sho and the eye (Ganesh, Dec 14, hard rule)
+
+Ganesh's standing decision (Dec 14, 5:30 PM IST; source: `CORE_SHO_AND_EYE.md` in the project files). It sits beside the other hard rules and wins over every older eye description in this file and in the plan files (ghosts, points of light, levels, status cards, "when he asks for it, it comes", "the cost lessens through Arc 3").
+
+**The eye.**
+- Sho got it the moment the volleyball hit his face in ch 1, along with his memories of Satoshi's life. Nobody knows why it came, and the story never explains it: that part stays mystical. Satoshi never had it. It's an upgrade that came with the second chance.
+- What it does is grounded. It's a zone, a hyper-concentrated state like the one good athletes have, but in Sho it goes further than in normal adult players. In it his vision becomes extraordinary, and he sees the tells a beat early. It's the IQ, vision and talent that can't normally be taught, on top of what he read and studied in eight years as an analyst cum scout. He's still improving, so he's a cut above the rest.
+- It drains his stamina. His body is still developing, so he can't hold it for a full match until his stamina improves and he grows up. Even then it puts big mental pressure on him. So he uses it occasionally and practically, on the rallies that matter.
+- It never leaves him bleeding or out of a match. The ch 29 nosebleed is the one time he pushed it too far, and after that it's part of him.
+- The first time he uses it, he freezes (ch 5). Before nationals it's a probability event: sometimes it fires, sometimes it doesn't, even when he wants it (ch 51, Akaashi at 7-8). At nationals it becomes active control: he wishes, and it comes.
+- Because he spends it carefully, what the team sees most is his steady presence: even under pressure he coordinates with his teammates calmly. That's the seed for him becoming captain.
+
+**Sho as the centre.**
+- The story is told through his eyes, so he has to be in the room, and each meeting has a reason (his old analyst eye, his place on the bench). Keep him central. Screen time isn't the problem; the test is who walks out of a scene bigger.
+- Three habits make Sho walk out bigger, and none of them needs him to step back:
+  1. Clever people keep noticing him (Kuroo, Kenma, Oikawa, Ikkei, Ukai, Nekomata). One at a time is fine; stacked up they read as the author praising the MC. Ration it, and let one or two stay unimpressed for a whole arc. Tsukishima is perfect for that. Praise reads truer when it's rare.
+  2. He hears every private talk. Being the POV doesn't mean being in the room. Let some talks happen without him, so he only feels the result the next day.
+  3. The last line of a scene. When his read sets up Tanaka's kill, give Tanaka the last line, not Sho's thought about it.
+- Test each chapter: who leaves this scene bigger? If it's Sho three chapters in a row, give the next one away. The POV chapters planned for later are the other release valve.
  
 ## The heart of the story (Ganesh, Dec 10)
 
@@ -78,14 +98,14 @@ HARD RULES
    and divergence".
 2. Sho has no system. No windows, quests or status screens in the
    story. All growth comes from training and matches shown on the page.
-3. The eye is grounded (Dec 4). It first fires at Hinata's first
+3. The eye is grounded (Dec 4; CORE, Dec 14). It first fires at Hinata's first
    freak quick in the 3v3. After that it fires on its own, about a
-   blink ahead, and training slowly lets him invite it. He sees
+   blink ahead, and training slowly lets him invite it (it doesn't always answer). He sees
    nothing that isn't there: he reads real tells (shoulders, hips,
    wrists, weight, where a player looks), and for a moment time seems
    to slow. He has no name for it. "Observation Haki" is only a kid's
    One Piece joke (ch 5, ch 52), and it isn't really that (Dec 12).
-   When he asks for it, it comes, and each ask draws on his stamina. No named stages or levels (Nov 22). See
+   Before nationals it's a probability event: sometimes it comes when he asks, sometimes not; every use draws on his stamina (CORE, Dec 14). No named stages or levels (Nov 22). See
    "The eye: how it grows" in the KB.
 4. Sho is the sub ace until Nationals. Asahi stays the ace in the
    first year. Sho comes in for Asahi or Tanaka, and for Tsukishima or
@@ -627,13 +647,13 @@ Modeled on Lloyd Frontera from The Greatest Estate Developer.
  
 ### The eye: how it grows
  
-**THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause: years of volleyball and film changed how his eyes and nerves work, plus something more that came with his second life, which he can't explain (ch 6 gives his guess once; never a lecture). Keep the costs physical: tired or burning eyes, lost depth, headaches, and the read arriving later and less sure when he is worn out. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule.**
+**THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause (CORE, Dec 14): it came with the ball to the face in ch 1, along with Satoshi's memories. Nobody knows why, Satoshi never had it, and the book never explains it (ch 6 gives Sho's guess once; never a lecture). What it works with is grounded: his IQ and vision, and eight years of reading tape as an analyst cum scout. Its cost is stamina and mental pressure: heavy legs, a tired head, and the read arriving later and less sure when he is worn out. In Arcs 1 and 2 his eyes also burn and lose depth while his body adjusts. It never leaves him bleeding or out of a match, except the ch 29 nosebleed. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule.**
 
 Sho never learns the name. The name is an author's label for planning only; since Nov 22 it never appears in a chapter or after one. In the prose it's just something his eyes do.
 
-**User, Oct 30:** the eye is pure talent, not a debuff. It works like any muscle: the more he uses it, the more it adapts, and as his body and training catch up it becomes his to control. The early burning is a body meeting a new demand, and it fades. Nobody treats it as shocking, and Sho never announces it; it shows as his play changing, as he becomes an all-rounder. Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See "Eyes as a weapon".
+**User, Oct 30:** the eye is pure talent, not a debuff. It works like any muscle: the more he uses it, the more it adapts, and as his body and training catch up it becomes his to control. The early burning is a body meeting a new demand, and it fades. (Dec 14, CORE: what stays is the stamina cost and the mental pressure, and control comes only at nationals.) Nobody treats it as shocking, and Sho never announces it; it shows as his play changing, as he becomes an all-rounder. Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See "Eyes as a weapon".
 
-**Ganesh, Dec 12:** the eye is a partial awakening that gives Sho an edge, a cut above the rest, never a superpower. When he asks for it, it comes, and it always depends on his stamina. The cost lessens through Arc 3. What comes after Arc 3 is future planning, kept in `planning/reviews/eye_and_sho/design.md` under "Future (after Arc 3)".
+**Ganesh, Dec 12 (updated Dec 14 by CORE):** the eye gives Sho an edge, a cut above the rest, never a superpower. Before nationals it's a probability event: sometimes it comes when he asks, sometimes it doesn't. It always draws on his stamina and puts pressure on his head, so he can't hold it for a whole match while his body is still growing. Active control comes at nationals. What comes after Arc 3 is future planning, kept in `planning/reviews/eye_and_sho/design.md` under "Future (after Arc 3)".
  
 Growth in plain terms (Nov 22 and Dec 10: the old ladder's levels, from "Full awakening (Lv1)" at Inarizaki up to "Lv4 National team", are retired):
 
@@ -641,9 +661,9 @@ Growth in plain terms (Nov 22 and Dec 10: the old ladder's levels, from "Full aw
 | --- | --- | --- |
 | Ch 1 to 4 | Nothing yet. Satoshi's analyst habits only (film brain) | None |
 | 3v3 (ch 5) to ch 35 | Fires on its own, rarely: for about a second he takes in one player all at once and knows the next move a blink ahead. Can't be called. Misses Hinata's 1st quick, digs the cut-across | Unreliable; Sho can't plan around it, so Ukai can't either. Burning eyes and lost depth when he forces it (ch 29) |
-| Arc 3 | Fires more often, mostly on players he has studied; holds for 2 or 3 rallies | Soreness that fades, then stops |
-| End of Arc 3 on | Fires most rallies when he's settled and the player is studied; he can invite it in calm moments | Tired eyes after a long day; the read comes later and less sure when he's worn out |
-| Later (Nationals and after) | Grows only as far as training on the page earns. Planned in `planning/future/` when that work starts | Stays physical and limited; no power scaling |
+| Arc 3 | Fires more often, mostly on players he has studied; holds for 2 or 3 rallies; an ask can still fail (ch 51) | Stamina (heavy legs, as after a long set); the eye soreness fades |
+| End of Arc 3 to nationals | He invites it in calm moments on studied players; sometimes it doesn't come. Used occasionally, on the rallies that matter | Stamina and mental pressure; can't hold it for a whole match; the read comes later and less sure when he's worn out |
+| Nationals and after | Active control: he wishes, and it comes (CORE). Grows only as far as training on the page earns. Planned in `planning/future/` | Still stamina and mental pressure; no power scaling |
  
 ### Meta Vision: how the map grows
  
@@ -909,7 +929,7 @@ POV chapters are not scheduled (see "POV chapters"). Use one when a moment needs
 
 ## Eyes as a weapon: the Arc 3 master plan (Oct 30, revised)
 
-Built from 10 planning reports (science, source powers, canon, tactics, power system, opponents, soul, training, continuity audit, structure), saved in `planning/arc3/` in the repo, then **revised by the user's direction**: the reports treat the eye's cost as a lasting limit. The user overruled that. Where a report disagrees with this section, this section wins.
+Built from 10 planning reports (science, source powers, canon, tactics, power system, opponents, soul, training, continuity audit, structure), saved in `planning/arc3/` in the repo, then **revised by the user's direction**: the reports treat the eye's cost as a lasting limit. The user overruled that. Where a report disagrees with this section, this section wins. Where this section disagrees with CORE (top of this file, Dec 14), CORE wins: the eye drains stamina and puts mental pressure on him, before nationals it's a probability event, and control comes at nationals.
 
 ### The user's direction (Oct 30, verbatim in spirit)
 
@@ -921,7 +941,7 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 
 ### The doctrine
 
-1. **The talent adapts.** Each use conditions the eye. In Arc 3 the soreness fades, the eye fires more often, holds longer, and by the end he can invite it. When he asks, it comes; each ask draws on his stamina, and late in a long day it comes slower (Dec 12).
+1. **The talent adapts.** Each use conditions the eye. In Arc 3 the soreness fades, the eye fires more often, holds longer, and by the end he can invite it. When he asks, it often comes, and sometimes it doesn't (CORE, Dec 14); each ask draws on his stamina, and late in a long day it comes slower.
 2. **The map and the eye grow together.** Long-Term Strategic Scrutiny (scouting, sound, memory, ruling options out) tells him which player matters; Elite Observational Genius shows what that player's body is about to do. *The map says which door. The eye says which hand opens it.*
 3. **Eyes can lie.** Once the map does the looking, his eyes are free to send false signals. He fakes the stillness opponents learn to read. That is the arc's showcase.
 4. **It shows on the court, never in speeches.** The reader sees the eye in Sho's head; everyone else sees a 1st year who is always where the ball goes, whose passes get cleaner, whose blocks start landing, who calls the broken 2nd ball for the right man to take, who serves at the right person.
@@ -930,7 +950,7 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 
 ### Emperor's Eye (Elite Observational Genius): Arc 3 rules
 
-- **What it shows:** what a body will do, felt, never seen as an image. THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause: years of volleyball and film changed how his eyes and nerves work, plus something more that came with his second life, which he can't explain (ch 6 gives his guess once; never a lecture). Keep the costs physical: tired or burning eyes, lost depth, headaches, and the read arriving later and less sure when he is worn out. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule. A decoy who really swings fools it, and it never tells him where the ball goes after contact.
+- **What it shows:** what a body will do, felt, never seen as an image. THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause (CORE, Dec 14): it came with the ball to the face in ch 1, along with Satoshi's memories. Nobody knows why, Satoshi never had it, and the book never explains it (ch 6 gives Sho's guess once; never a lecture). What it works with is grounded: his IQ and vision, and eight years of reading tape as an analyst cum scout. Its cost is stamina and mental pressure: heavy legs, a tired head, and the read arriving later and less sure when he is worn out. In Arcs 1 and 2 his eyes also burn and lose depth while his body adjusts. It never leaves him bleeding or out of a match, except the ch 29 nosebleed. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule. A decoy who really swings fools it, and it never tells him where the ball goes after contact.
 - **What raises it:** players he has studied (Long-Term Strategic Scrutiny feeds the eye), a quiet head, high stakes.
 - **The adaptation curve (the heart of Arc 3):**
 
@@ -938,8 +958,8 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 | --- | --- | --- | --- |
 | First firings | Ch 5 to 35 | Fires on its own, rarely; holding it was beyond his body (ch 29) | Burning; depth loss when held |
 | **Adapting** | Arc 3, first trip to the middle of the Saitama week | Fires more often, mostly on studied players; he can hold it 2 or 3 rallies | Soreness that fades by the next morning, then by the next set |
-| **Conditioned** | End of Arc 3 | Fires most rallies he's settled and the player is studied; he can **invite** it in calm moments (between serves, on a known setter) and it often comes | Tired eyes after a long day, like tired legs. Nothing more |
-| Later | Nationals and after | Grows only as far as training on the page earns (planning/future); no levels | Physical and limited |
+| **Conditioned** | End of Arc 3 | Fires most rallies he's settled and the player is studied; he can **invite** it in calm moments (between serves, on a known setter) and it often comes, not always | Stamina and mental pressure; tired eyes after a long day |
+| Later | Nationals and after | Active control (CORE); grows only as far as training on the page earns (planning/future); no levels | Stamina and mental pressure |
 
 - **The doctor thread closes quietly:** at a check-up before the Saitama week, the fly test is clean and the convergence numbers are better than in June. "Your eyes have adapted. Like any muscle you train." No MRI. The hand-up rule from ch 33 stays on the books and is barely used (see ch 45).
 - **The secret stays a secret because nobody needs to ask:** Ukai, Takeda, the team and the Tokyo coaches see reading, anticipation, reflexes. Oikawa's "strange one" becomes, to Kageyama, "he sees it early". Only Ikkei comes close, and he never names it.
@@ -1102,7 +1122,7 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 
 ### Other decisions (structure report's picks; change them here if needed)
 
-- **Calendar (moved Dec 10 to fit canon and the July camp):** weight room opens Mon Aug 5, the Monday Ukai names in ch 52; Obon break mid-August; 1st stage Sat Aug 24 (Ougiminami, Kakugawa), the last weekend of the summer holidays, as in canon; 2nd term starts Mon Aug 26; representative round Fri Oct 25 (Johzenji, Wakutani South), Sat Oct 26 (Seijoh), Sun Oct 27 (final). Sourced only by an official-timeline snippet (07); weekdays are the fic's.
+- **Calendar (moved Dec 10 to fit canon and the July camp):** weight room opens Mon Aug 5, the Monday Ukai names in ch 52; Obon break mid-August; 1st stage Sat Aug 24 (Ougiminami, Kakugawa), the last weekend of the summer holidays (canon's 1st stage is earlier, Sat Aug 11, about two weeks after a camp that ends in late July, per fan timelines built from the Jump chart; ours comes later because our camp runs into the first days of August; checked Dec 14); 2nd term starts Mon Aug 26; representative round Fri Oct 25 (Johzenji, Wakutani South), Sat Oct 26 (Seijoh), Sun Oct 27 (final). Sourced only by an official-timeline snippet (07); weekdays are the fic's.
 - **The jump float is Shimada's serve coming back** (Arc 1 cues, 3 jump floats in ch 23). Back in training Sep 3 with Yamaguchi there; match debut at Johzenji; proven at Wakutani set 3; absent from the Seijoh chapters (Yamaguchi's floaters are his); once in the final.
 - **Johzenji:** Suga in for Kageyama after the nosebleed, Narita in for Hinata; Sho on the bench beside Hinata.
 - **The knee:** Thu Sep 26 (week 6), early patellar tendon pain under the left kneecap (2/10 on stairs, no swelling, no giving way), 3 days after a practice match vs Date Tech (invented) on the Sep 23 holiday that pushes his jump count to 152. Told to Ukai at the gym door before practice. Ukai: "Show me." No praise, no clinic. No jumping for a few days, Spanish squat holds, Takeda logs morning pain numbers to 0/0 in about 8 days. It never comes back.
