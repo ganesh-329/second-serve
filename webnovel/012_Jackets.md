@@ -120,8 +120,6 @@ Daichi waited.
 
 "Four," said Sho. "You're being generous."
 
-Daichi looked at him a bit longer than he needed to.
-
 "Mm," he said. "Good."
 
 He went to talk to Tanaka.

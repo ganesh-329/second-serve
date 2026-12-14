@@ -54,13 +54,7 @@ Tsukishima looked down at him with his face perfectly flat.
 
 "Get up," he said. "You're in the way."
 
-Sho got up.
-
-Yamaguchi was at his elbow. "Kiyose. That dig. That was, um." He waved a hand at the floor. "How did you know?"
-
-Sho looked at the spot. His head throbbed once, low and slow.
-
-"I didn't," he said, and wasn't sure if he was lying.
+Sho got up. His head throbbed once, low and slow.
 
 ---
 
