@@ -344,7 +344,7 @@ KEEP
 - Sho tells Kageyama/Hinata only what he saw (Hinata's feet); KEEP Oikawa "talked to each blocker" (P4/04:227).
 - KEEP-WORDING Ukai's talk by the drainpipe, unlit cigarette: "I left you on for the rest of the set, because we were winning and I wanted it." (a3:3429 echoes "because we were winning and I wanted it"), "You're 15. That's why it's not your call. It was mine, and I got it wrong." Hand-up rule: right hand flat to shoulder height, the second it starts, comes off, no questions in front of anybody, "*Especially* then." (a3:3195, a3:3295-3321).
 - KEEP-WORDING: "Next time, me 1st. Before your notebook. Before anybody." (P4/08:105).
-- Dad's big black umbrella, house 10 minutes from school, Dad walks everywhere (P4/08:74).
+- Dad's big black umbrella, house a twenty-minute walk from school (Ganesh, Dec 15; was 10, and ch 1 said six), Dad walks everywhere (P4/08:74).
 - Frozen edamame on a dish towel; Mom "I didn't know you could be happy like this. You weren't, before... you tell me... the same day. Promise me." "I promise." (P4/08:106).
 - Mio's terms: "After still counts. If you tell me after. All of it. What it was like, and how long, and where it hurt." 5 puddings (a3:3744 "You win. 5 puddings.").
 - Sho turns off the 4:15 alarm, wakes at 4:14, stays in bed (Tanaka's ch 27 morning depends).
