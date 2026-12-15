@@ -58,7 +58,7 @@ Sugawara held out his hand, still smiling, and waited. Sho looked at the ball, a
 
 ---
 
-Home was six minutes. He ran it in four.
+Home was a twenty-minute walk. He ran it in twelve.
 
 His legs wanted to, so he let them. He ran up the hill past the dry cleaner's, the shrine with the one stone fox and the house with the dog that barked at everybody, with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. A year of soccer and a year of swimming laps had left his lungs in better shape than the rest of him, and he noticed that, and kept going.
 

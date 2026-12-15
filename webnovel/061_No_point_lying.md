@@ -40,7 +40,7 @@ He went back down the awning to the others.
 
 ---
 
-Dad came with the big black umbrella, walking, because the house was ten minutes away and he'd never once driven anywhere he could walk. He stopped at the edge of the awning and held the umbrella out, and Sho stepped under it, and they started home.
+Dad came with the big black umbrella, walking, because the house was twenty minutes away and he'd never once driven anywhere he could walk. He stopped at the edge of the awning and held the umbrella out, and Sho stepped under it, and they started home.
 
 It was a big umbrella, and still too small for two. Dad held it tilted over toward Sho. By the end of the first block Sho could hear the rain drumming on Dad's left shoulder, and by the corner by the shrine Dad's whole left sleeve was dark. Sho tried to push the handle back toward him. Dad let him, and then a few steps later it had tilted back again.
 

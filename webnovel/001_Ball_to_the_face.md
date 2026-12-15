@@ -94,7 +94,7 @@ A face came into the sky. Orange hair, wide brown eyes, mouth open.
 
 Sho lay on the concrete outside the second gym and didn't move, because he was busy.
 
-He was Kiyose Sho. He was fifteen. He lived in a two-story house six minutes from the school gate with his mother, who packed too much rice, and his father, who hummed in the bathroom while he shaved, and his sister, who hid his phone charger whenever she was losing an argument. He was in class 1-5, first year, fifth class. He'd quit kendo. He knew all of that the way he knew which stair at home creaked.
+He was Kiyose Sho. He was fifteen. He lived in a two-story house twenty minutes' walk from the school gate with his mother, who packed too much rice, and his father, who hummed in the bathroom while he shaved, and his sister, who hid his phone charger whenever she was losing an argument. He was in class 1-5, first year, fifth class. He'd quit kendo. He knew all of that the way he knew which stair at home creaked.
 
 He was also Matsumoto Satoshi. He'd been twenty-nine. He'd been a wing spiker, a hitter on the outside of the net, at university until the knee, and then he'd watched tape for a living, and then he'd been sitting at his desk at 3:14 in the morning with his thumb on a button.
 

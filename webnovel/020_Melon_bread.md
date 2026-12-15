@@ -202,7 +202,7 @@ Sho drew it in the back of Takeda-sensei's notebook, with the bus going over eve
 
 ---
 
-It was a short walk home from school, and it had never been longer.
+It was a twenty-minute walk home from school, and it had never been longer.
 
 His legs had stiffened on the bus. On the hill they went from aching to something heavier, a slow, deep tiredness that started at the knees and went all the way up.
 
