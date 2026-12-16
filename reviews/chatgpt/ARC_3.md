@@ -144,13 +144,13 @@ Yaku is the libero. Practice serves to Lev are fine, game service would conflict
 
 Bokuto rotates to serve at 7–8. The 7–9 Konoha kill makes 7–10, the Sarukui shank makes 7–11, and Daichi then makes 8–11. Move the two attacks to the rallies starting 7–8 and 7–9. Preserve the failed request at 7–8, later success and Akaashi's 8–10 callback in 097.
 
-### SS-045 · Lineup · Major · Strongly supported
+### SS-045 · Lineup · Minor · Requires verification
 
 [webnovel/096_Deciding_set.md](../../webnovel/096_Deciding_set.md)
 
 > Three hitters at the net, and Bokuto himself from behind the three-meter line
 
-Akaashi himself is described at the net. If all three other attackers are front, he is back. By 22–22 he goes from position 2 to serve, so at the preceding side-out bringing Bokuto to 4 he was 2 and one rotation earlier 3. Track his front-row dump as one option or specify a second rear attack. Also check 097's last receive. After Sho serves from 1, Kageyama enters 4 and the previous 4 moves to 3. Give Tsukishima and Tanaka a legal stagger before switching if necessary. The serve order alone does not prove overlap.
+A legal card exists. At 7–8 Bokuto goes to 1 with Akaashi at 5. Three service recoveries put them at 4 and 2 by 19–21, then 3 and 1 at 22–22, then 2 and 6 at 23–24. Thus Akaashi at the net at 7–8 must be penetrating from the back or waiting during his own service with legal depth relative to 4. Clarify transition if needed. On Karasuno’s side at 20–21 Sho 2, Tsukishima 3, Tanaka 4, Kageyama 5, Daichi 6 and Hinata 1 work. After Sho rotates to serve, 097 needs Tanaka 3 to the left of Tsukishima 2 and to the right of Kageyama 4 at contact. Allow a compressed stagger before switching. No proven fault.
 
 ### SS-046 · Ability continuity · Major · Confirmed
 
