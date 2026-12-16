@@ -34,7 +34,7 @@ Fukurodani 21–25, 25–23, 23–25. Treat all sets to 25 as a camp format, wor
 |093|Request succeeds on decoy. Accurate swing, wrong selection|One rally, hard breathing, no isolated recovery shown|
 |096–099|7–8 request fails. Retry succeeds slowly, Akaashi release implies Konoha line. Dig to Daichi kill|Through serve and attack, warmth, tired by hill. No request on last ball|
 
-The three final-day successes and one refusal reconcile. The Origin remains open by design. Costs change form. The ending would benefit from fatigue affecting one ordinary choice before the last ball, without introducing another injury.
+The three final-day successes and one refusal reconcile. The origin remains open by design. Costs change form. The ending would benefit from fatigue affecting one ordinary choice before the last ball, without introducing another injury.
 
 ## Character, prose and canon
 
@@ -54,7 +54,7 @@ Repair 044, 042, 034, 046 and 037 first. Then stage 041, 050 and 057. Finally tr
 
 > Late June, three weeks after Seijoh.
 
-063 puts light return eight days after Sunday's loss. 064–065 set up Saturday and Monday. The one-week absence in 066 fits that first Monday, the heading puts it two weeks later. If there is a gap, show the extra restriction or time off and date the permission slip. Protect the interval to exams and medical clearance.
+063 puts light return eight days after Sunday's loss. In 064 Ukai sets that Monday as the deadline and 065 explicitly schedules the light drill. 064–065 set up Saturday and Monday. The one-week absence in 066 fits that first Monday, the heading puts it two weeks later. Keep the late June exam lead-in but separate the first light session from a later exam check, moving the deadline accordingly. Protect the interval to exams and medical clearance.
 
 ### SS-034 · School policy · Major · Confirmed
 
@@ -110,7 +110,7 @@ The view shows the 13 on his back. A novice tracking him from one angle cannot r
 
 > U #9. Sound wrong. 1 in 3.
 
-He writes a usable weakness and acts on it before Ukai asks in 081, despite 060 and 078. Rival exchange in 087 and planned deception in 092 do go through the coach. Distinguish private hypotheses from actionable tips or let the coach catch the lapse. Keep the ace followed by a long miss.
+He writes a usable weakness and acts on it before Ukai asks in 081, despite 061 and 078. Rival exchange in 087 and planned deception in 092 do go through the coach. Distinguish private hypotheses from actionable tips or let the coach catch the lapse. Keep the ace followed by a long miss.
 
 ### SS-041 · Physical credibility · Major · Strongly supported
 
