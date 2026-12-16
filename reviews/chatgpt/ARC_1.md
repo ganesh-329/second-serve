@@ -40,7 +40,9 @@ Repair contact windows and eyewitness chronology first, then rotations and score
 
 > At 10-24, Karasuno got the serve back on a Tanaka spike off the block, and the rotation brought Hinata to the end line again.
 
-If the spike starts at 10–24 the serve error ends it 11–25. The text scores 10–25. Mark 10–24 as the result of Tanaka's kill or start it at 9–24. Keep the loss and serve gag. This is an ambiguous score anchor, not an impossible final score.\n\n### SS-012 · Object continuity · Minor · Confirmed
+If the spike starts at 10–24 the serve error ends it 11–25. The text scores 10–25. Mark 10–24 as the result of Tanaka's kill or start it at 9–24. Keep the loss and serve gag. This is an ambiguous score anchor, not an impossible final score.
+
+### SS-012 · Object continuity · Minor · Confirmed
 
 [webnovel/020_Melon_bread.md](../../webnovel/020_Melon_bread.md)
 
@@ -86,7 +88,9 @@ Kageyama adds “Not once. Not on my sets.” Tsukishima stuffs Hinata in 009 at
 
 > Sugawara went back to serve. Asahi came around to the front row on the left.
 
-Reconstruction corrects an initial suspicion. Sugawara starts at 3, Asahi 6, libero 5, fourth alumnus 1. After one side-out Noya must yield position 4, then he can replace a different back-row player after a completed rally. The first two servers each have multiple rallies, so a legal exchange is possible. A later issue is Noya covering at 7–7, after four side-outs. Confirm his new slot on the card, or establish relaxed practice rules. No textual correction needed if the exchange is implicit.\n\n### SS-018 · Score clarity · Minor · Strongly supported
+Reconstruction corrects an initial suspicion. Sugawara starts at 3, Asahi 6, libero 5, fourth alumnus 1. After one side-out Noya must yield position 4, then he can replace a different back-row player after a completed rally. The first two servers each have multiple rallies, so a legal exchange is possible. A later issue is Noya covering at 7–7, after four side-outs. Confirm his new slot on the card, or establish relaxed practice rules. No textual correction needed if the exchange is implicit.
+
+### SS-018 · Score clarity · Minor · Strongly supported
 
 [webnovel/029_Call_for_the_ball.md](../../webnovel/029_Call_for_the_ball.md)
 
