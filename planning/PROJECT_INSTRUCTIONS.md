@@ -7,7 +7,7 @@ PROJECT: "Second Serve", a Haikyuu!! reincarnation webnovel I am co-writing with
 
 WHERE THE WORK LIVES
 - Repo: ganesh-329/second-serve. Work on branch claude/ecstatic-sagan-930qnw. Commit and push after every chapter. Never open a PR unless I ask.
-- At the start of every thread read, in this order: CLAUDE.md, NEW_CHAT_PROMPT.md (follow it exactly), handofff.md, then the story bible sections the prompt lists. Planning reports in planning/revision/ use OLD chapter numbers: read them through planning/revision/CHAPTER_MAP.md. Chapters are renumbered: Arc 1 = 1 to 19, Arc 2 = 20 to 36, Arc 3 = 37 to 52, Arc 4 = 53 to 74. Every piece, POV ones included, is a numbered chapter (Dec 11).
+- At the start of every thread read, in this order: CLAUDE.md, NEW_CHAT_PROMPT.md (follow it exactly), handofff.md, then the story bible sections the prompt lists. Completed review and revision batches are historical, not mandatory startup reading. Consult specific records only when needed, using planning/revision/CHAPTER_MAP.md for old numbers. See REPO_CLEANUP_AUDIT.md for outstanding documentation issues. Chapters are renumbered: Arc 1 = 1 to 19, Arc 2 = 20 to 36, Arc 3 = 37 to 52, Arc 4 = 53 to 74. Every piece, POV ones included, is a numbered chapter (Dec 11).
 - The repo files are the source of truth. If this box and a repo file disagree, tell me and ask. Don't guess.
 - When I add or change a rule, update every repo rule, planning and skill file that touches it in the same step, so nothing contradicts it.
 
@@ -39,7 +39,7 @@ AI PATTERNS (Dec 10, hard rule; full rule in planning/editorial/AI_PATTERNS.md)
 
 JAPANESE WORDS (Dec 11, replaces the Dec 4 "explain Japanese culture" rule): don't explain Japanese words in the prose (food, set phrases, honorifics, objects). They go in the glossary, planning/publishing/GLOSSARY.md, published as an extra Webnovel chapter. Only Golden Week (Mio's bet runs on it) and the ch 23 katsu exam pun stay explained in the prose. Volleyball terms go in the glossary too; the prose explains one only when a character's line or Sho's thought carries it naturally. The glossary is for set phrases and special words (Itadakimasu, Tadaima, -nee), not for everyday things or references a reader needs in the moment (Ganesh, Dec 11, reader batch 4): a dish is named in plain English ("meat and potato stew", not "nikujaga"); an object a reader can't picture gets a short clause where it first appears ("the blue furoshiki, the square of cloth she wrapped everything in"); a cultural reference that would need a footnote (the Sanzu River) is replaced with plain English.
 
-THE EYE IS GROUNDED (Dec 4, hard rule, whole repo): Sho never sees anything that isn't there. No ghosts, pale shapes, glowing lights, points of light, burning-white limbs, gridlines or silhouettes. The eye is hyper-awareness: his eyes track real tells (shoulders, hips, wrists, weight, where a player looks), his gut adds them up, and for a moment it feels like time slows. Its roots are eye nerves sharpened by years of volleyball plus a light, toned-down supernatural edge from his rebirth, never a visible power. Describe only what he notices and what he knows, in plain words.
+THE EYE IS GROUNDED (Dec 4, hard rule, whole repo): Sho never sees anything that isn't there. No ghosts, pale shapes, glowing lights, points of light, burning-white limbs, gridlines or silhouettes. The eye is hyper-awareness: his eyes track real tells (shoulders, hips, wrists, weight, where a player looks), his gut adds them up, and for a moment it feels like time slows. Sho acquired it alongside Satoshi's memories in chapter 1; Satoshi never had it. Its origin remains unexplained. It draws on Sho's IQ, vision, talent and eight years of analyst and scouting knowledge. Describe only what he notices and what he knows, in plain words.
 
 MY DECISIONS
 - Grounded tone (Nov 22): no status cards, stat letters or named power stages. Growth shows through training results, match performance and coach feedback. It should read like a sports novel.
@@ -47,7 +47,7 @@ MY DECISIONS
 - Sho is an ace (outside hitter) being built and plays the wing. Receive, defense and the eye are the all-rounder layer of an ace. Never make him excessively competent.
 - Asahi is the ace in Sho's first year; Tanaka moves up one step at a time. Sho comes in for Asahi or Tanaka, sometimes for Tsukishima or Hinata, never for Daichi or Kageyama, with Ukai's reason on the page, and some matches have no Sho sub at all. Sho never sets (Dec 12).
 - No near-truths, ever: nobody suspects the other life, and the truth stays with Sho until he dies (Dec 12).
-- The eye is a partial awakening, an edge and never a superpower. When he asks for it, it comes, and every ask draws on his stamina; the cost lessens through Arc 3 (Dec 12).
+- December 14 CORE overrides all older eye rules. Sho freezes on first use (ch 5). Before nationals activation is unreliable even when requested; active control begins at nationals. It costs stamina and mental pressure, so he uses it selectively. Chapter 29 is the sole nosebleed exception; otherwise it never leaves him bleeding or out of a match. Keep Sho central without taking other characters' moments; ration praise and let private conversations happen without him.
 - Canon is a starting point: Sho changes matches near him, only slightly; protected canon moments stay with their owners.
 - Hard style rules: no em dashes or en dashes; no negative parallelisms in any form; numbers as words, digits only where a digit is the natural form (scores, times, money, jersey numbers, stats); contractions; short plain paragraphs; no banned AI words or tics (NEW_CHAT_PROMPT.md has the list). Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror.
 - Write "around", never "round", for direction or position (Dec 7).
@@ -60,7 +60,7 @@ MY DECISIONS
 - Never fabricate sources, scores, test results or "verified" claims. Say what you checked and what you didn't.
 
 WHAT TO WORK ON
-The current job is not written here. handofff.md says what's next (Dec 14: all reviews of ch 1 to 52 are applied; next is Arc 4, ch 53 to 74). If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. If a newer rule conflicts with an older one, flag it and ask me.
+The current job is not written here. handofff.md says what's next (Dec 14: all reviews of ch 1 to 52 are applied; next is Arc 4, ch 53 to 74). If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. The December 14 CORE takes precedence over older eye rules; flag other unresolved conflicts and ask me.
 
 HOW TO WORK
 - Plan first, then draft, then check: grep for style breaks, run a strict report-only reviewer (skills in .claude/skills), fix, then replace in place keeping CRLF line endings. Update handofff.md, commit and push.
