@@ -80,15 +80,13 @@ After the 006 vending-machine coincidence, a prop again keeps Sho within earshot
 
 Kageyama adds “Not once. Not on my sets.” Tsukishima stuffs Hinata in 009 at 2–6, 6–7 and 9–9. Limit to the eyes-closed quick, protecting Inuoka's later breakthrough.
 
-### SS-017 · Rotation · Major · Confirmed
+### SS-017 · Libero rotation · Minor · Requires verification
 
 [webnovel/027_Neighborhood.md](../../webnovel/027_Neighborhood.md)
 
 > Sugawara went back to serve. Asahi came around to the front row on the left.
 
-Asahi can enter position 4 here. Two subsequent Neighborhood side-outs before 7–7 move him to 2, still front. However the initial server, Asahi already back and Nishinoya also back (replacing a regular) leave no back slot for Sugawara to enter service on the third service turn. Move Asahi’s front arrival earlier or have Nishinoya enter after the opening rotation. Rebuild both cards before changing who blocks.
-
-### SS-018 · Score clarity · Minor · Strongly supported
+Reconstruction corrects an initial suspicion. Sugawara starts at 3, Asahi 6, libero 5, fourth alumnus 1. After one side-out Noya must yield position 4, then he can replace a different back-row player after a completed rally. The first two servers each have multiple rallies, so a legal exchange is possible. A later issue is Noya covering at 7–7, after four side-outs. Confirm his new slot on the card, or establish relaxed practice rules. No textual correction needed if the exchange is implicit.\n\n### SS-018 · Score clarity · Minor · Strongly supported
 
 [webnovel/029_Call_for_the_ball.md](../../webnovel/029_Call_for_the_ball.md)
 
