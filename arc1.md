@@ -12,7 +12,7 @@ Arc 2 chapters: https://claude.ai/artifact/Vb8jKuNfrZmwMYVo927Uwv
 
 Kiyose Nagi had one rule for club recruitment week, and it was to keep walking.
 
-It was the first Monday of it, and Karasuno's corridors were full of people who wanted his name. A second year with a trumpet case stood at the top of the stairs saying "Brass band, brass band" to every first year who passed. The calligraphy club had a table by the shoe lockers with a brush and an ink stone on it and a sign that said TRY IT! in very good handwriting. A boy in full kendo armor bowed at him from the doorway of the old judo room.
+It was Monday, the first day of it, and Karasuno's corridors were full of people who wanted his name. A second year with a trumpet case stood at the top of the stairs saying "Brass band, brass band" to every first year who passed. The calligraphy club had a table by the shoe lockers with a brush and an ink stone on it and a sign that said TRY IT! in very good handwriting. A boy in full kendo armor bowed at him from the doorway of the old judo room.
 
 Nagi bowed back. He took the flyer. He put it in the bin by the vending machines, folded once, on top of the brass band.
 
@@ -32,9 +32,9 @@ Mio had looked up from her cereal. She was ten and still had her pajama top on o
 
 "So?"
 
-He hadn't had an answer to that. The entry form had come home in his bag on Friday, and it was in his blazer pocket now, folded in four, blank. Every first year got one. You were supposed to hand it in by the end of the month.
+He hadn't had an answer to that. His homeroom teacher had handed out the entry forms today, and his was in his blazer pocket now, folded in four, blank. Every first year got one. You were supposed to hand it in by the end of the month.
 
-He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini by the station would still have nikuman this late in the season.
+He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini by the shrine near home would still have nikuman this late in the season.
 
 Shouting came out of the second gym.
 
@@ -46,7 +46,7 @@ Shouting came out of the second gym.
 
 "Because you served it weird!"
 
-The big sliding door was half open. Nagi slowed down, because it was the way to the gate and the voices were in the way, and because one of them sounded about to cry.
+The big sliding door was half open. Nagi slowed down. The door was on his way to the gate, and one of the voices sounded about to cry.
 
 He looked in.
 
@@ -104,7 +104,7 @@ Nagi lay on the concrete outside the second gym and didn't move, because he was 
 
 He was Kiyose Nagi. He was fifteen. He lived in a two-story house twenty minutes' walk from the school gate with his mother, who packed too much rice, and his father, who hummed in the bathroom while he shaved, and his sister, who hid his phone charger whenever she was losing an argument. He was in class 1-5, first year, fifth class. He'd quit kendo. He knew all of that the way he knew which stair at home creaked.
 
-He was also Matsumoto Satoshi. He'd been twenty-nine. He'd been a wing spiker, a hitter on the outside of the net, at university until the knee, and then he'd watched tape for a living, and then he'd been sitting at his desk at 3:14 in the morning with his thumb on a button.
+He was also Matsumoto Satoshi. He'd been twenty-nine. He'd been a wing spiker at university until the knee, and then he'd watched tape for a living, and then he'd been sitting at his desk at 3:14 in the morning with his thumb on a button.
 
 And then he hadn't been.
 
@@ -238,7 +238,7 @@ At ten to six, Kageyama walked to the net and tossed a ball straight up, high, f
 
 Hinata went after it.
 
-He ran in from the three-meter line, painted across the floor that far back from the net. Three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Nagi watched him go up. A hundred and sixty-three centimeters of kid, maybe. His hand went up past the tape, and past it, until his whole head was above the net, and at the top his hand came around and slapped the ball down into the floor on the other side. The bang went around the roof.
+He ran in from the three-meter line. Three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Nagi watched him go up. A hundred and sixty-three centimeters of kid, maybe. His hand went up past the tape, and past it, until his whole head was above the net, and at the top his hand came around and slapped the ball down into the floor on the other side. The bang went around the roof.
 
 Satoshi knew what a good jump looked like. Nagi sat on the step with the tissues in his nose and tried to work out where that one had come from, and the numbers wouldn't add up.
 
@@ -268,9 +268,7 @@ Home was a twenty-minute walk. He ran it in twelve.
 
 His legs wanted to, so he let them. He ran up the hill past the dry cleaner's, the shrine with the one stone fox and the house with the dog that barked at everybody, with the tissues still in his nose and his bag banging on his back. He wasn't out of breath at the top. A year of soccer and a year of swimming laps had left his lungs in better shape than the rest of him, and he noticed that, and kept going.
 
-At the corner by the vending machine the streetlight had just come on. He stopped under it and looked at his hands again. Normal hands. A bit big. No calluses.
-
-He walked the rest of the way.
+At the corner by the vending machine the streetlight had just come on, and he slowed to a walk for the rest of the way.
 
 "Tadaima," he called.
 
@@ -328,7 +326,7 @@ She looked at him. He picked up his own spoon and started eating. After a while 
 
 The TV went on talking about rain in Kyushu.
 
-His father had been about to say something. Nagi saw it before it happened: his father's mouth started to open and his eyes came up from his plate, and then he closed his mouth again and looked at Nagi.
+His father had been about to say something. Nagi saw it coming: his father's mouth started to open and his eyes came up from his plate, and then he closed his mouth again and looked at Nagi.
 
 His mother put her own spoon down.
 
@@ -430,7 +428,7 @@ He couldn't sleep.
 
 He lay in bed with the light off and both lives going around in his head, the clock at 3:14 and the clock on his own desk, which said 10:31, then 10:36, then 10:40. At 10:40 he gave up and got up and went downstairs in his socks.
 
-The hall cupboard had the vacuum in it and the umbrellas and the box of things that didn't have a place. Under the box, flat and soft and gray with dust, was a ball. A volleyball, an old soft one, from a beach trip when he was seven. He remembered his father throwing it to him in the shallow water and him missing every time and crying, and his father laughing and saying it didn't matter.
+The hall cupboard had the vacuum in it and the umbrellas and the box of things that didn't have a place. Under the box, flat and soft and gray with dust, was a ball. A volleyball, an old one, from a beach trip when he was seven. He remembered his father throwing it to him in the shallow water and him missing every time and crying, and his father laughing and saying it didn't matter.
 
 He found the bike pump by the back door and pumped it until it was hard and took it out to the side of the house, where the wall had no windows, only the drainpipe and the gas meter and the light from the kitchen coming around the corner.
 
@@ -470,7 +468,7 @@ He had no idea how long she'd been there.
 
 "The wall."
 
-She looked at the wall. She looked at him, with his red arms and the ball under one of them, standing in the light from the kitchen at 11:20 on a school night.
+She looked at the wall. She looked at him, with his red arms, standing in the light from the kitchen at 11:20 on a school night.
 
 "So weird," she said, and pulled her head in, and drew the curtain.
 
@@ -510,16 +508,18 @@ Then he folded the form in four and put it in his bag where he'd see it in the m
 
 **Continuity (ch 1)**
 
+- Rewrite Dec 17 (prompt 05, LIGHT): line fixes for H-001, H-002, H-106; "wing spiker" and "three-meter line" no longer defined inline (glossary); the streetlight stop cut to one line.
 - Revised Nov 13 (revision pass of ch 1 to 31). Status card removed Nov 22 (grounded tone). Old version's red-car bit is cut; ch 6 must drop "Red car still on?". Ch 11 must drop "I also wrote that I was 190" (the form has no height line).
 - Canon: Hinata and Kageyama clash at Karasuno on the 1st days of club recruitment (Hinata will beat Kageyama and be Karasuno's ace; "You can't even receive"); Kageyama's hard serve, Hinata's bad receive; Hinata is from Yukigaoka (3 1st years joined, 2 borrowed players, 1 official match in 3rd year, lost to Kitagawa Daiichi with Kageyama setting); Hinata's jump. Heights: Hinata about 163, Kageyama about 180.
 - Divergence (ours): the ball off Hinata's receive hits Nagi in the face (in canon the ball comes off Hinata and knocks off the vice principal's wig; the fic moves the wig to ch 2, next morning). Only Sugawara is with them today; Daichi and Tanaka don't appear and nobody calls Kageyama "King" yet. Daichi named, not met. Suga: club starts properly once the forms are in.
-- Invented: the 1st Monday of recruitment week, early April; Nagi looks in at about 4:15 and sits on the gym step watching till 6; cherry buds a week from opening. Nagi in class 1-5 (Yachi's canon class; ch 34 and 38). The house is a twenty-minute walk from the school gate; he runs it in twelve (Ganesh, Dec 15: was six minutes, which clashed with ch 23's 4:30 to 4:50 and ch 33's ten; ch 9 and ch 33 now say twenty). Hinata 1-1. Nagi quit soccer at 9 (friend Daisuke moved to Nagoya), swimming at 10, kendo at 11 for 4 months (a 13-year-old's hit to the wrist), in July, when Mio was 6. Mio's friend Kaho (brother 19, in a band). Dad hums while he shaves; Mio hides Nagi's phone charger when she's losing an argument; the hot-pot burn mark on the table; Dad's newspaper folded small.
+- Invented: Monday, April 2, 2012, the first day of recruitment week; the entry forms are handed out in homeroom that day (H-002); Nagi looks in at about 4:15 and sits on the gym step watching till 6; cherry buds a week from opening. Nagi in class 1-5 (Yachi's canon class; ch 34 and 38). The house is a twenty-minute walk from the school gate; he runs it in twelve (Ganesh, Dec 15: was six minutes, which clashed with ch 23's 4:30 to 4:50 and ch 33's ten; ch 9 and ch 33 now say twenty). Hinata 1-1. Nagi quit soccer at 9 (friend Daisuke moved to Nagoya), swimming at 10, kendo at 11 for 4 months (a 13-year-old's hit to the wrist), in July, when Mio was 6. Mio's friend Kaho (brother 19, in a band). Dad hums while he shaves; Mio hides Nagi's phone charger when she's losing an argument; the hot-pot burn mark on the table; Dad's newspaper folded small.
 - Satoshi's memory (every noun kept for later chapters): a gym in Sendai (an away tournament; his home and university team were in Osaka; Dec 12), floor wax, a setter shouting "Matsumoto!", the ball high and soft, the left knee at 20 (heard by the bench), crutches, "recreational level", 8 years as a tape analyst (Dec 12: was 9; knee at 20, a year of rehab, 8 years, dead at 29), 3 monitors, cold coffee, thumb on rewind, 3:14 a.m. on the middle screen, his heart. The cleaner came at 6. 12 years of playing.
 - Nosebleed: Sugawara's tissues, 2 plugs, head forward; Mio sees the tissue in his nose at the door (ch 30 relies on this). Mom: "What happened to your FACE?" Frozen edamame in a dish towel as the ice pack (the family habit; ch 3, ch 33). Mio: "Did a girl hit you?" (ch 30).
 - Nagi says "Itadakimasu" properly for the 1st time; Mio stops with her spoon in the air (ch 30: the polite voice and *thank you for the food* started in April). Nagi sees Dad about to speak before he speaks (ch 30: "the looking").
 - The bet (kept wording): "Bet." / "Your pudding cups... All of them." / "Deal. And if you quit, I get your room." Nagi wins her 4 caramel pudding cups if he's still going after Golden Week. Mio puts the bank's round red magnet on Golden Week on the fridge calendar: the free bank calendar, whole year on 1 sheet, Matsushima photo (ch 16: "a magnet on Golden Week. Since April."; ch 51: "the round red 1 from the bank"; ch 52 moves it below December).
 - Dad: box curry on Mondays, extra potato, big carrots; "Mm."; "That's the one with the net." Shoes and knee pads asked for politely; "Saturday." Mom: "We'll see on Saturday."
-- Night: wall passes with the old beach ball (from a trip when Nagi was 7) at the windowless side wall, 200 passes, about 40 clean; thighs shaking by 120, a sit on the back step, then the rest (body behind the brain, Nov 22). Mom: "it is a SCHOOL NIGHT." Mio at her window: "What are you doing." "Passing." "To who?" "The wall." "So weird."
+- The konbini by the shrine near home (nikuman; ch 3). The shrine with the one stone fox is on his hill, near home, not on the school path (H-106).
+- Night: wall passes with the old beach ball (from a trip when Nagi was 7) at the windowless side wall, 200 passes, about 40 clean (the ball is in the hedge when Mio looks, H-001); thighs shaking by 120, a sit on the back step, then the rest (body behind the brain, Nov 22). Mom: "it is a SCHOOL NIGHT." Mio at her window: "What are you doing." "Passing." "To who?" "The wall." "So weird."
 - Bathroom: his left hand rests on his left knee on its own (Mio's list, ch 41; ch 52). Never explained.
 - Entry form: Name, Class 1-5, Volleyball, *Ace* in the "Position (if known)" line (ch 2: Daichi reads it aloud). Alarm 5:45.
 - Ace line: *Ace* on the form, written after Hinata said it twice. A team has 1.

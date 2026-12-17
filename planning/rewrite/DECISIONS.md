@@ -96,3 +96,8 @@ Corrections found while carding, my calls (none changes a fact later chapters re
 9. Kenma never holds the ball (rule 9.2.2, MAT1-05): he gets under it late and holds his hands up a beat before it arrives. The notebook line becomes *He waits 1 beat to make me look.*
 10. Ch 20 club room (H-027 knock-on): Tanaka no longer asks for "the foot thing"; the line shot stays his own wish.
 Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eight rotation logs, all clean, NOTICERS.md). Knock-ons for later arcs: planning/rewrite/KNOCK_ON.md.
+
+### Ch 1 (LIGHT), Dec 17
+- Applied: H-001, H-002 (forms handed out in homeroom on Monday, April 2; "Monday, the first day of it"), H-106 (konbini by the shrine near home); "wing spiker" and "three-meter line" lose their inline definitions (glossary, Dec 11 rule); checker's line fixes (the gate sentence, "saw it coming", one "soft", the streetlight stop cut to one line, since it repeated the hand on the step).
+- Kept against checker notes: "Every first year got one." (it tells the reader the form isn't special to him); the "five more" after 200 (Mom's window comes after the count); "A team had one of those." (a turn by shape, but it is the plot: the hook).
+- Hit list kept: "His legs wanted to, so he let them." (a body want, allowed); "flat and soft and gray with dust" (plain description).
