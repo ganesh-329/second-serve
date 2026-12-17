@@ -167,3 +167,11 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Card beat 4 (a separate lunch with Hinata) folded into the existing Asahi visit.
 - Checker fixes: five sorries cut to four; the rubbed patch seen as he signs, not from his seat; Hinata's question fits Takeda-sensei's "practice match"; a "didn't add anything" line cut; "Her seat was"; tense and "uniform" in the memory.
 - For ch 13: "I've had it since Thursday" becomes "since Friday" (he only brought the coins on Friday).
+
+### Ch 13 (REVISE), Dec 17
+- Sunday: Dad at lunch, "Your mother says it's three bowls now." "Two and a half." "Mm... Make it three." Chosen over Mio's knee check (already in ch 10 to 12) and over a look at the measuring drawer (that would spend new ch 20's "Give it till June.").
+- The clipboard: Ukai brings his grandfather's board (KARASUNO scratched into the back) before the first ball, draws *Name. Pass. Good. Bad. Ugly.*, and gives it to Takeda-sensei with a reason for each column. It returns under the hook as "his grandfather's clipboard".
+- H-015: Hinata comes over because he out-jumped Nagi at the tape, and shouts the ACE news to Nishinoya with it, so Noya's line has a cause on the page.
+- The card's beat 4 calls the left foot H-027; that finding is Tanaka's foot lesson (new ch 21). The ch 13 left foot stays as Ukai's one cue; the Satoshi line now names Satoshi and ties to ch 11's knee.
+- "Ask me again Wednesday." stays for new ch 16 (H-016). "since Friday" matches ch 12.
+- Checker fixes: Hinata no longer retells ch 2; "Nishinoya-senpai"; a chained clipboard sentence split; "drew" for "ruled"; Takeda-sensei holds the clipboard and his own notebook at the quick; new chapter numbers in the Continuity block.

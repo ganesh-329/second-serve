@@ -5653,7 +5653,19 @@ Nagi put the 40 yen back in his pocket. He'd pay it on Monday.
 
 ## Chapter 13: 40 yen
 
-Sunday was his rest day, and he rested, which was harder than training. He lay on the floor of his room with his legs up the wall and read the notebook from the first page to the last, twice, and on Monday morning at 4:15 his legs came down the stairs like legs again.
+Sunday was his rest day, and he rested, which was harder than training. He lay on the floor of his room with his legs up the wall and read the notebook from the first page to the last, twice.
+
+At lunch his father watched him go back to the rice cooker.
+
+"Your mother says it's three bowls now."
+
+"Two and a half."
+
+"Mm." His father turned a page of the newspaper. "Make it three."
+
+Nagi made it three.
+
+On Monday morning at 4:15 his legs came down the stairs like legs again.
 
 Toss and catch. Eleven in a row, and then the twelfth went behind his head.
 
@@ -5667,7 +5679,7 @@ Tanaka was sitting on the gym step with the key on its red string around his fin
 
 They went in. Hinata and Kageyama came at 5:10, arguing about something to do with milk, and the four of them had the gym till seven. Tanaka spent most of it hitting cross. Nagi spent most of it passing Kageyama's serves, and the coins in his pocket clinked every time he got down into *shu*.
 
-"What's that noise?" said Tanaka, at 6:30, with his hands on his knees.
+"What's that noise?" said Tanaka, at 6:30, between balls.
 
 "40 yen, senpai."
 
@@ -5717,13 +5729,23 @@ Ukai walked past Nagi toward the bench. He didn't stop.
 
 "You owe me 40 yen," he said, going past.
 
-"I've had it since Thursday, Coach," said Nagi. He had his hand in his pocket already.
+"I've had it since Friday, Coach," said Nagi. He had his hand in his pocket already.
 
 "Put it away." Ukai dropped his bag on the bench. "It's on your tab."
 
 Nagi stood there with the coins in his hand. Tanaka, beside him, looked from Nagi to Ukai, and back, and opened his mouth.
 
 "Receive," said Ukai, and clapped once. "Line up. All of you."
+
+Before the first ball, he took a clipboard out of his bag. It was old. The brass clip had gone dark and the corners were worn smooth. Somebody had scratched *KARASUNO* deep into the back of it, a long time ago. Ukai drew five columns down a clean sheet with a stub of pencil and wrote at the top: *Name. Pass. Good. Bad. Ugly.*
+
+Takeda-sensei was looking at the back of the board. "Ukai-kun. Was that...?"
+
+"My grandfather's. It was in the shop." Ukai held it out to him. "Every pass. You mark it."
+
+Takeda-sensei took it in both hands. "How do I tell which is which?"
+
+"Good, the setter doesn't have to move. Bad, he moves. Ugly, he can't get to it." Ukai picked a ball out of the cart. "If you can't tell, it's bad."
 
 ---
 
@@ -5747,7 +5769,7 @@ Nishinoya was in the line too, between Tanaka and Yamaguchi, and every ball Ukai
 
 He hit at Yamaguchi. Yamaguchi's first went off the side of his arm and into the bleachers. His second went up, high and wobbly, near enough. Ukai's eyes stayed on him for the ball after that, too, and Yamaguchi passed that one as well, and looked at the floor afterward as if he'd been caught at something.
 
-Every so often Ukai got down off the chair and went over to Takeda-sensei on the bench and said something short, and Takeda-sensei wrote it down with his tongue between his teeth. Nagi, waiting in the line, caught some of them.
+Every so often Ukai got down off the chair and went over to Takeda-sensei on the bench and said something short, and Takeda-sensei wrote it at the bottom of the clipboard with his tongue between his teeth. Nagi, waiting in the line, caught some of them.
 
 "Tsukishima. Arms are fine. Doesn't want it."
 
@@ -5803,7 +5825,7 @@ They did it again. It went in again. Ukai watched it with his mouth a little ope
 
 Nagi stood at the back of the hitting line and watched Ukai watch it. That one belonged to Hinata and Kageyama. He waited for his turn.
 
-On the bench, Takeda-sensei had his notebook open and his pen up. "Ukai-kun. What's special about it? I can see that it is. Everybody's face does that thing. But I don't know why."
+On the bench, Takeda-sensei had the clipboard on his knee and his own notebook open. "Ukai-kun. What's special about it? I can see that it is. Everybody's face does that thing. But I don't know why."
 
 "Normal quick, the setter watches the hitter and puts it where he's going," said Ukai. "That's hard enough. That one, the kid's in the air before the setter's even touched it. Eyes shut. He swings at a place in the air." He jerked his chin at Kageyama. "And that one puts it there. Every time. If he's off by the width of a hand, the kid hits nothing, or gets it in the face." He stopped. "I've never seen anybody do that."
 
@@ -5829,7 +5851,7 @@ The gym kept going around them. Hinata was still talking. Somebody's shoe squeak
 
 Ennoshita had told him on the bus. *When you're nervous about a ball coming to you, your left foot turns out.* Nagi had written it down as nerves.
 
-At twenty, the left foot had set down soft on the first step, every approach, every morning, for two months. He'd thought nobody could see.
+When Satoshi was twenty, his left foot had set down soft on the first step of every approach, every morning, for the two months before the knee went. He'd thought nobody could see.
 
 "It's shy, Coach," Nagi said. "It doesn't like first steps."
 
@@ -5907,11 +5929,11 @@ His own list from Tuesday night was a few lines up, four exercises long. Ukai's 
 
 Hinata appeared at his elbow before he'd closed the notebook.
 
-"Kiyose! Tanaka-senpai said you wrote ACE on your form!"
+"Kiyose! I jumped higher than you!"
 
-"I did."
+"You did."
 
-"I'M going to be the ace!"
+"And you wrote ACE on your form! I'M going to be the ace!"
 
 "I know. You told me on the stairs."
 
@@ -5919,11 +5941,13 @@ Hinata appeared at his elbow before he'd closed the notebook.
 
 "I'd still like to," said Nagi.
 
-Hinata stared at him with his mouth open, trying to work out whether that was allowed.
+Hinata stared at him with his mouth open, trying to work out whether that was allowed. Then he turned around to the stage.
+
+"Nishinoya-senpai! Kiyose wrote ACE on his form, and I jumped higher than him!"
 
 "Both of you," said Kageyama, from the water cooler, "are idiots."
 
-Nishinoya had been half-listening from the stage. He hopped down. He'd come to practice every day since his return, and every day he'd said he wasn't playing in matches, and every day he'd stayed until the lights went off.
+Nishinoya hopped down from the stage. He'd come to practice every day since his return, and every day he'd said he wasn't playing in matches, and every day he'd stayed until the lights went off.
 
 "A first year writing ACE?" he said, grinning up at Nagi. "I like your guts!"
 
@@ -5931,7 +5955,7 @@ Then the grin went, and his voice went flat.
 
 "But Karasuno's ace is Asahi-san."
 
-Nagi thought about the stairwell, and the juice carton, and the hands in the pockets.
+Nagi remembered the big third year on the landing, with his shoulders hunched in, holding a juice carton he hadn't opened.
 
 "Then we'll both have to fight him for it," he said. "Hinata and me. When he's back."
 
@@ -6065,7 +6089,7 @@ Nishinoya put his bag down.
 
 He walked onto the court and took his place in the back row of the Neighborhood side, right behind Asahi. He stood low and ready, the way he stood behind every ball he'd ever received.
 
-On the Karasuno side, Kageyama was flexing his fingers. Hinata was staring through the net at Asahi with his whole face. Daichi had gone to stand beside Ukai at the sideline, and Ukai was writing names on a clipboard with a stub of pencil, and Daichi was nodding.
+On the Karasuno side, Kageyama was flexing his fingers. Hinata was staring through the net at Asahi with his whole face. Daichi had gone to stand beside Ukai at the sideline, and Ukai was writing names on his grandfather's clipboard with the stub of pencil, and Daichi was nodding.
 
 Nagi stood by the Karasuno bench and looked across the net at the ace who'd stopped asking for the ball.
 
@@ -6075,17 +6099,19 @@ Ukai's pencil stopped. His eyes went along the Karasuno side, and stopped, and h
 
 **Continuity (ch 13)**
 
+- Rewrite Dec 17 (prompt 05, REVISE): Sunday lunch with Dad ("Make it three."); Ukai brings his grandfather's clipboard and the pass tally (H-013 plant); H-015 Hinata knows ACE from ch 2 and shouts it for Noya; "since Friday" (ch 12 brings the coins Friday); the Satoshi left-foot line names Satoshi and ties to ch 11's knee; banned repeats cut. Scene plan in the card.
 - Revised Nov 22 (revision pass of ch 1 to 36). Old ch 10, scenes 5 to 9 (Option B split): Sunday (rest day) and Monday, 4:15 a.m. to the start of the Neighborhood match at 6:30 p.m. No status card (cards retired Nov 22).
 - Canon: Ukai Keishin agrees to coach "until the Nekoma match" (Nekomata's return is the lure; canon order kept); Hinata recognizes the shop guy; Ukai is old Coach Ukai's grandson (Kageyama came to Karasuno for the grandfather); Ukai's 1st practice; his awe at the quick ("What the hell was that"); the match that evening against his Neighborhood Association (4 Karasuno alumni after work); Suga goes to Ukai's side to set and tells Kageyama he was relieved not to have to set for Asahi after Date Tech, and wants to set to him again; Ukai recruits Noya as libero ("a game with my friends from the shopping street"); Hinata spots Asahi through the window; Ukai pulls him in as "tall guy". Unverified: 6:30; the exact wording.
-- Sunday rest (legs up the wall, the notebook twice). Monday 4:15: toss-and-catch best run **11**. Dawn with Tanaka ("Early." "EARLIER THAN YOU."), Hinata and Kageyama at 5:10; the 40 yen clinks in his track pants ("I owe it to somebody."); Tanaka: Takeda's 6th visit on Saturday, "Sensei always comes out smiling. That's what's scary about him."; Daichi at 7: "Mop that before sensei sees it."
+- Sunday rest (legs up the wall, the notebook twice). **Lunch: Dad: "Your mother says it's three bowls now." "Two and a half." "Mm... Make it three." Nagi makes it three.** (No measuring: the drawer stays shut until new ch 20's "Give it till June.") Monday 4:15: toss-and-catch best run **11**. Dawn with Tanaka ("Early." "EARLIER THAN YOU."), Hinata and Kageyama at 5:10; the 40 yen clinks in his track pants ("I owe it to somebody."); Tanaka: Takeda's 6th visit on Saturday, "Sensei always comes out smiling. That's what's scary about him."; Daichi at 7: "Mop that before sensei sees it."
 - Ukai arrives (black tracksuit, headband, cigarette behind the ear); Hinata: "THE SHOP GUY?!"; **Kageyama: "Ukai. Like... Coach Ukai?" "My grandfather." The deep bow. "Don't. I run a shop."**; "Until the Nekoma match... After that, we'll see."; the Golden Week sheet in his tracksuit pocket (ch 12); "Nekomata's coming out for this. The old cat himself."
-- **The tab: "You owe me 40 yen." "I've had it since Thursday, Coach." "Put it away. It's on your tab."** (the 40 yen stays owed; a quiet Ukai-Nagi thread).
+- **The tab: "You owe me 40 yen." "I've had it since Friday, Coach." "Put it away. It's on your tab."** (the 40 yen stays owed; a quiet Ukai-Nagi thread).
+- **The clipboard (NEW, Dec 17):** old, brass clip gone dark, corners worn smooth, *KARASUNO* scratched deep into the back; columns *Name. Pass. Good. Bad. Ugly.* "My grandfather's. It was in the shop." Takeda-sensei marks every pass: "Good, the setter doesn't have to move. Bad, he moves. Ugly, he can't get to it... If you can't tell, it's bad." Ukai's short notes go at the bottom of the clipboard. Returns (new numbers): ch 16 tally and Wednesday check, ch 23 counter, ch 44 Ikkei, ch 47, ch 54.
 - Receive (Ukai on the chair): "Elbows." x2 to Hinata; Noya in the line, Ukai hits him harder ("Hm."); **Yamaguchi: 1 into the bleachers, the next up, Ukai watches the 3rd too**; notes to Takeda ("Tsukishima. Arms are fine. Doesn't want it." / "The small one. Hinata. Hopeless. But he's fast. Write that down." / "Tanaka. Good. Loud."); Nagi: 1 up short of the setter's spot, 1 into the net, 1 up; **"Who taught you to cheat like that?" "Nishinoya-senpai." "Good. Keep cheating. You're guessing wrong half the time. Guess wrong faster."**
 - The quick; **Ukai to Takeda: "...the kid's in the air before the setter's even touched it. Eyes shut... If he's off by the width of a hand, the kid hits nothing, or gets it in the face... I've never seen anybody do that." "So it's trust." "It's a stupid kid and a scary kid. Write that."**
-- **The left foot:** Nagi lands on 1 foot (2 days off, he'd done both feet since set 2 at Seijoh; was "all through Seijoh", corrected Dec 4 editorial pass, Phase 1 D2: ch 8 has 1-foot landings in set 1, ch 9 "You didn't, in set 1."); **"Your left foot. On your first step. Why are you babying it?"** (Satoshi at 20: the left foot set down soft on the 1st step for 2 months; never explained) **"It's shy, Coach. It doesn't like first steps." "Tch. Smart-ass. Fix it. And you land like a bag of rice. On one leg. You've got two. Use both. Every time."** Retraining: straight foot "like writing with the wrong hand", better by the 4th.
+- **The left foot:** Nagi lands on 1 foot (2 days off, he'd done both feet since set 2 at Seijoh; was "all through Seijoh", corrected Dec 4 editorial pass, Phase 1 D2: ch 8 has 1-foot landings in set 1, ch 9 "You didn't, in set 1."); **"Your left foot. On your first step. Why are you babying it?"** (Satoshi at 20: the left foot set down soft on the 1st step for the 2 months before the knee went, ch 11; never explained) **"It's shy, Coach. It doesn't like first steps." "Tch. Smart-ass. Fix it. And you land like a bag of rice. On one leg. You've got two. Use both. Every time."** Retraining: straight foot "like writing with the wrong hand", better by the 4th.
 - **The reach test (masking tape by the stage door, 2 m to past 3 m; Takeda writes numbers, never printed):** Tsukishima highest standing; Tanaka; Hinata lowest standing, jumps above Daichi and Tanaka; Nagi's standing reach above Hinata's by more than a forearm, a finger under Tsukishima's (Dec 12, 187 cm), his 1st jump above Tanaka's, a little below Hinata's; **5 in a row: Nagi's 5th a hand below his 1st; Hinata's 5th about the same as his 1st.** "What'd you play before this?" "Soccer. Swimming. Kendo, for four months." "And since?" "Nothing, Coach." **"Your legs are a kid's who sat in a chair for three years. That gets fixed with work. Months of it. You won't have it by Nekoma."**
-- **Nagi asks (ch 10: "Somebody has to watch the left knee"): "What do I do? Starting today." Ukai's program: walk the hill every day, up, down, up, slow on the way down; land on both feet every time, everywhere; sleep. "Ask me again Wednesday."** Later chapters must show this work and the Wednesday follow-up. Notebook: *Coach saw it too. 1st step. Straight. Land on 2.* / the 2 tape numbers and the gap / *Hill. Slow down. Both feet. Sleep. Wednesday.*
-- Water break: "Kiyose! Tanaka-senpai said you wrote ACE on your form!" "I did." "I'M going to be the ace!" "I know. You told me on the stairs." "So you can't!" "I'd still like to." Kageyama: "Both of you are idiots." Noya: "A first year writing ACE? I like your guts!... But Karasuno's ace is Asahi-san." **Nagi: "Then we'll both have to fight him for it. Hinata and me. When he's back." Noya: "...When he's back."** (Replaces the ledger's "Forms are a manifesto" / "Then I'll be the opposite. Literally.": Nagi plays the wing, Nov 13; "190 on the form" is gone too.)
+- **Nagi asks (ch 10: "Somebody has to watch the left knee"): "What do I do? Starting today." Ukai's program: walk the hill every day, up, down, up, slow on the way down; land on both feet every time, everywhere; sleep. "Ask me again Wednesday."** Later chapters must show this work; the Wednesday follow-up is new ch 16, Wednesday April 18 (H-016): "Better. Still no. Ask me next month." Notebook: *Coach saw it too. 1st step. Straight. Land on 2.* / the 2 tape numbers and the gap / *Hill. Slow down. Both feet. Sleep. Wednesday.*
+- Water break: "Kiyose! I jumped higher than you!" "You did." "And you wrote ACE on your form! I'M going to be the ace!" "I know. You told me on the stairs." "So you can't!" "I'd still like to." **Hinata to the stage: "Nishinoya-senpai! Kiyose wrote ACE on his form, and I jumped higher than him!"** (H-015; the cause is the tape test minutes before) Kageyama: "Both of you are idiots." Noya: "A first year writing ACE? I like your guts!... But Karasuno's ace is Asahi-san." Nagi remembers the big third year on the landing (ch 12), shoulders hunched, the unopened juice. **Nagi: "Then we'll both have to fight him for it. Hinata and me. When he's back." Noya: "...When he's back."** (Replaces the ledger's "Forms are a manifesto" / "Then I'll be the opposite. Literally.": Nagi plays the wing, Nov 13; "190 on the form" is gone too.)
 - Suga goes to Ukai's side. **Kageyama: "Is it because of me? That you're going over there." Suga: "...After Date Tech. Every set I gave him, they were waiting. And when you came... Part of me was relieved... Relieved, Kageyama. That's a terrible thing for a setter to feel... But I still want to set to him again. If Asahi ever comes back, I want to be a setter he can trust. I can't get there sitting on the bench. Over there, I get to play."** Kageyama's short stiff bow. **Suga to Nagi: "You noticed, didn't you. On Wednesday. The third high set I gave you. My hands held on to it." "I didn't tell anybody." "...Why?" "It was your set, senpai."** The wet laugh; 2 pats, too hard.
 - Yamaguchi: "Do you think he'll put us on?" "He watched you in the receive line..." "Don't tell Tsukki I asked." (ch 14: Ukai crosses Yamaguchi off for Nagi.)
 - 6:20: the alumni in work clothes go straight to the club room (ch 14 describes them). Noya by the door: "I'm not playing matches." "It's not a match. It's a game with my friends from the shopping street." "Just tonight." Hinata: "ASAHI-SAN!" Ukai: "You! Tall guy! You play?" **Daichi brings Asahi a spare practice shirt; it's too tight across the shoulders (ch 14, where it's now "the borrowed shirt").** Asahi passes Nagi (the meat bun 3 days ago). Suga's hand on his arm. **Noya puts his bag down and stands behind Asahi.**
