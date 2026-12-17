@@ -102,13 +102,13 @@ At the water break Ennoshita came over with the basket of loose balls.
 
 Nagi held the ball he'd been about to put in the basket.
 
-"Someone said that once," he said.
+"Do I?" he said.
 
-"Thought so." Ennoshita took the ball out of his hand and put it in the basket. "I watch a lot, from the line."
+"Thought you didn't know." Ennoshita took the ball out of his hand and put it in the basket. "I watch a lot, from the line."
 
 He carried the basket off toward the cart.
 
-Oikawa had said it after Seijoh, in the hallway by the vending machines, while Nagi held a cold can of melon soda against his eye. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, with Oikawa's serve coming at him and his whole head gone quiet.
+Nagi had felt it himself on the days the eye fired. At Seijoh, with Oikawa's serve coming at him and his whole head gone quiet, everything had stopped before he moved, and he'd thought the stop belonged to the eye.
 
 Today the eye hadn't fired. It had been an ordinary drill with ordinary floats, and he'd gone still every time, clearly enough for Ennoshita to see it from the side of the court.
 

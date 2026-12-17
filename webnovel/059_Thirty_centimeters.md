@@ -22,7 +22,7 @@ Mio had come around Dad's side. She was looking up the hallway at the corner whe
 
 "What did he want?"
 
-"To talk about serves," said Nagi.
+"To see how my eyes were," said Nagi.
 
 Mio looked up the hallway a while longer with her mouth flat. Then she took the can out of his hand, felt that it was still cold, and gave it back.
 

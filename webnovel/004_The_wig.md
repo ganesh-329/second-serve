@@ -242,7 +242,7 @@ Arms locked. Platform flat. The ball went up in a soft arc and came down into Su
 
 Nagi stood very still with his arms out.
 
-It was a beginner's pass. A normal, boring, beginner's pass, the kind Satoshi used to do 1,000 of before breakfast. He wanted to run around the gym shouting.
+It was a beginner's pass. A normal, boring, beginner's pass, the kind Satoshi used to do before breakfast without thinking about it. He wanted to run around the gym shouting.
 
 "Next," said Daichi.
 
@@ -252,7 +252,7 @@ He went to the back of the line.
 
 Then spiking, and for about three seconds Nagi thought it was going to be his day.
 
-Sugawara set. Nagi ran in the way Satoshi had run in 10,000 times: left, right, left, arms swinging back, plant, up.
+Sugawara set. Nagi ran in the way Satoshi had always run in: left, right, left, arms swinging back, plant, up.
 
 The floor went away.
 

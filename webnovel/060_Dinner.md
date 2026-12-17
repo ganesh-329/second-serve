@@ -148,4 +148,6 @@ Ukai stared at him.
 
 "Yes. I'm sorry."
 
-"...And who else knows?"
+Ukai swore, once, under his breath, and looked out at the rain coming off the awning. When he looked back, the worst of it had gone out of his face.
+
+"Who else knows?"

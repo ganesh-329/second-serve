@@ -156,9 +156,9 @@ Tanaka glanced at the far court, where Hinata was diving at a ball and missing i
 
 ---
 
-It turned out Tanaka couldn't explain it.
+Tanaka had decided he was teaching, so he tried to explain it.
 
-He tried. He stood at the net on a chair from the stage, with a ball in his left hand, and tossed it up for himself and hit it standing on the chair, and the ball went across the court sharp, cross, into the far corner. "Like that," he said.
+He stood at the net on a chair from the stage, with a ball in his left hand, and tossed it up for himself and hit it standing on the chair, and the ball went across the court sharp, cross, into the far corner. "Like that," he said.
 
 "Can you do it slower?"
 
@@ -178,7 +178,7 @@ Tanaka looked at his own hand as if it had betrayed him. "...When you touch it. 
 
 "Yes, senpai. Sorry."
 
-But it was enough. Nagi had the swing in his head already, the whole shape of it, from 10,000 of his own. What he hadn't had was Tanaka's turn at the very top, so late it looked like an afterthought. He stood on the chair, the way Tanaka had, and tossed for himself, and hit it straight into the net.
+He'd wanted to hear how it felt from inside Tanaka's arm. The swing itself was in his head already, the late turn at the top included, from Satoshi's years of hitting it. His arm had never done it. He stood on the chair, the way Tanaka had, and tossed for himself, and hit it straight into the net.
 
 "No," said Tanaka.
 

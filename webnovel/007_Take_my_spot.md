@@ -50,7 +50,7 @@ At 3:50 that afternoon, before warm-ups, Hinata and Kageyama were at the gym doo
 
 They stood outside on the step in their gym clothes with their school bags at their feet, because they weren't allowed in, and when Daichi came across the court to the door, Kageyama bowed. He bowed low, from the waist, and stayed there. Hinata bowed beside him, so fast he nearly fell down the step.
 
-"Please let us play a match," said Kageyama, to the concrete. "Against the second years. Us two. If we win, let us in the club."
+"Please let us play a match," said Kageyama, to the concrete. "Against the upperclassmen. Us two. If we win, let us in the club."
 
 "Please!" said Hinata.
 
@@ -108,9 +108,9 @@ They went. The blond boy watched them go, and came up the step, and gave Daichi 
 
 ---
 
-Tsukishima Kei was 188 centimeters, which Nagi found out by asking.
+Nagi took the spot beside Tsukishima Kei for the stretches and found that their eyes were level. Tsukishima sat up a little straighter.
 
-"Kiyose. First year," he said, during the stretches, because he was sitting next to him, and because a first year who could look down on you from the same height was the most interesting thing that had happened all afternoon. "Did you play middle in junior high?"
+"Kiyose. First year," Nagi said. "Did you play middle in junior high?"
 
 Tsukishima looked at him for about as long as a blink.
 
@@ -120,15 +120,9 @@ Tsukishima looked at him for about as long as a blink.
 
 "That's what a middle does."
 
-"How tall are you?"
+"Do you watch the setter's hands, or the hitter?"
 
-"Tall enough." Tsukishima put his headphones on, then took them off again, as if he'd remembered the captain was there. "One eighty-eight. Why? Are you measuring the whole team?"
-
-"Yes. Sorry. I'm one eighty-seven."
-
-Tsukishima lifted his chin a little and looked at him over the top of his glasses, from one centimeter up, as if it were twenty.
-
-"Great," said Tsukishima.
+"Whichever's less work." Tsukishima put his headphones on, then took them off again, as if he'd remembered the captain was there.
 
 "Tsukki was the best blocker at our junior high!" said Yamaguchi, from Tsukishima's other side. "He..."
 
@@ -136,7 +130,13 @@ Tsukishima lifted his chin a little and looked at him over the top of his glasse
 
 "Sorry, Tsukki!"
 
-Nagi was grinning and couldn't stop. One eighty-eight and a middle for three years, and he answered every question with the smallest piece of it he could get away with, and he'd read Nagi in a blink and wanted nothing from him at all.
+Tsukishima glanced at the top of Nagi's head, then at the wall. "I've been the tallest first year everywhere I've played," he said. "Since I was twelve."
+
+"Okay," said Nagi.
+
+"I'm just saying."
+
+*Whichever's less work.* So he watched both, every time, and picked.
 
 "I like you," Nagi said.
 

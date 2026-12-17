@@ -80,9 +80,11 @@ Ukai looked down the bench. His eyes went past Ennoshita and stopped on Nagi.
 
 Nagi was already standing.
 
-"You know why it's you?" said Ukai. "Your receive's the worst on this bench, and he knows it. He watched you pass at the practice match. If I put Ennoshita on, Oikawa looks around for somebody else to pick on, and I don't know who. If I put you on, he serves you. Every ball. Then I know where it's going." He turned to Noya. "Noya. Cheat toward him before the toss. You take everything you can reach."
+Takeda-sensei looked from one of them to the other. "Is this the something for later, Ukai-kun?"
 
-"Kiyose, you just get a piece of it. Anything. Ugly's fine. Noya does the rest."
+"Part of it." Ukai kept his eyes on Nagi. "Oikawa watched you pass at the practice match. If I put Ennoshita on, he looks around for somebody else to pick on, and I don't know who. If I put you on, he serves you. Every ball. Then I know where it's going." He turned to Noya. "Noya. Cheat toward him before the toss. You take everything you can reach."
+
+"Your receive's still the worst on this bench, Kiyose. It's also twice what it was in April. So you just get a piece of it. Anything. Ugly's fine. Noya does the rest." He tapped his own temple with the pencil. "And if you're still out there when you get to the net, you've got their end blocker's hand."
 
 "Yes."
 

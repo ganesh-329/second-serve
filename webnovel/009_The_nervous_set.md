@@ -10,9 +10,9 @@ He came down. The ball came down after him, bounced off his forearm and dribbled
 
 Nagi stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he couldn't do on Friday night.
 
-The timing he was using had been built for a different body, eleven centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 86 centimeters on a good day, with a bad knee waiting. Nagi's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Nagi's legs ran ahead of it.
+The timing he was using had been built for a different body, eleven centimeters taller. Satoshi dropped low on his last step, and on a good day he jumped 86 centimeters. Nagi's legs didn't drop at all. They left quick and shallow and topped out lower. Every approach since Tuesday had been timed for Satoshi's legs, and Nagi's left the floor sooner, so he reached the top before the ball did.
 
-So: wait. Watch the ball go up. Watch it stop. Count one. Then go.
+So he had to wait. Watch the ball go up. Watch it stop. Count one. Then go.
 
 He tried to picture doing it. It was like being asked to hold your breath while somebody counted very slowly.
 
@@ -34,7 +34,7 @@ Yamaguchi's careful underhand serve won a point when Tanaka hit into Tsukishima'
 
 Tsukishima's first block on Hinata came at 2-6.
 
-Hinata served, a plain overhand that came in high and slow. Yamaguchi set Nagi, and Nagi was early again and hit it off his own fingertips into Hinata's side, where Kageyama dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
+Hinata served, a plain overhand that came in high and slow. Yamaguchi set Nagi, and Nagi was early again and hit it off his own fingertips into Hinata's side, where Tanaka dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
 
 Hinata ran in from the three-meter line and jumped. He went up higher than anybody had a right to expect, high enough that Daichi's eyebrows went up on the sideline.
 
@@ -52,7 +52,7 @@ Nagi served next. It was his first serve in a game in this body, and it went int
 
 He did it again at 6-7, the same way: Hinata up, Tsukishima waiting, Tsukishima late, the ball down. Tsukishima was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit. It was cold and patient and very good.
 
-At 7-8, while Yamaguchi chased a stray ball into the corner, Tsukishima turned to Hinata at the net as if they'd been chatting.
+At 7-7, while Yamaguchi chased a stray ball into the corner, Tsukishima turned to Hinata at the net as if they'd been chatting.
 
 "You know why they call him King?" he said. "His own teammates gave him that name. In junior high. He shouted at them every rally. *Faster. Higher. Why can't you keep up.* And in his last match, they stopped jumping for his tosses. He set the ball, and nobody went. They just let it fall." He smiled. "I heard about it from someone who was there."
 
@@ -70,7 +70,7 @@ Nagi was three meters from Kageyama. He saw Kageyama's face before Kageyama coul
 
 ---
 
-Tsukishima blocked Hinata a third time at 9-9, and Hinata clenched his fists. Tanaka tied it at 10-10, and Kageyama served an ace into the corner. On the next one, Nagi got his feet there first and his arms flat, and passed it high, nearly to Yamaguchi. Yamaguchi set Tsukishima, who tipped it over Hinata's head into the empty middle. 11-11.
+Tsukishima blocked Hinata a third time at 9-7, and Hinata clenched his fists. Hinata's side took the next three, the last of them Tanaka's, to tie it at 10-10. Then Kageyama served an ace into the corner. On the next one, Nagi got his feet there first and his arms flat, and passed it high, nearly to Yamaguchi. Yamaguchi set Tsukishima, who tipped it over Hinata's head into the empty middle. 11-11.
 
 Nobody cheered the pass.
 
@@ -96,7 +96,7 @@ It was the first ball he'd hit right in this body. His palm stung. He could feel
 
 "Nice kill!" Yamaguchi yelled, and then looked startled that he'd yelled it.
 
-Tanaka shook his hand out and stared at it. Then he looked at Nagi through the net, and his face went from shock to outrage to an enormous, gleeful grin.
+Tanaka shook his hand out and stared at it. Then he looked at Nagi through the net and started to grin.
 
 "You used me," Tanaka said. "You *used* my hand."
 
@@ -118,9 +118,9 @@ He landed and pointed at Nagi with both index fingers.
 
 "THAT'S how it's done, rookie!"
 
-"Please teach me that one too, senpai."
+"I went too early," said Nagi.
 
-Tanaka walked back to his place grinning at the floor.
+"You go early on *everything*." Tanaka walked back to his place grinning at the floor.
 
 ---
 
@@ -270,4 +270,4 @@ Hinata was already running.
 
 Before Kageyama had touched the ball. A small orange blur tore in from the left at full speed toward a place in the air where there was no ball yet, no set, nothing at all, and his eyes were shut.
 
-The analyst in Nagi, the one who'd rewound 10,000 rallies, looked at that run and found nothing to hold.
+The analyst in Nagi, the one who'd rewound more rallies than he could count, looked at that run and found nothing to hold.

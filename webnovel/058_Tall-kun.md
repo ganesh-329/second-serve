@@ -20,65 +20,11 @@ Nagi held it against his left eye. The cold went through the lid into the ache b
 
 "Yes. A bit."
 
-"You were looking at my ear at the handshake." He opened his own can, a coffee, and drank some. Up close he looked tired. His hair was damp at the front, and there was a red mark on his forearm the shape of a ball. "And at 21 all in set 2 you stopped looking at people. Only the ball, after that. Like an ordinary player. I've watched you look at everybody for two days, Tall-kun, and then at 21 all you stopped. That's when I knew something was wrong with you."
+Oikawa opened his own can, a coffee, and drank some. Up close he looked tired. His hair was damp at the front, and there was a red mark on his forearm the shape of a ball.
 
 Down at the far end of the hallway a figure had come around the corner with two bags over his shoulder and stopped there, leaning on the wall. Spiky hair. Iwaizumi. He didn't come any closer. Oikawa had his back to him and didn't seem to know he was there.
 
-"My fourth serve," said Oikawa. "At 17-20. You moved before I hit it."
-
-"I'd watched you serve a lot. Yesterday, and this morning."
-
-"About forty girls upstairs have watched me serve a lot." Oikawa turned the coffee can in his fingers. "You moved after I tossed and before I hit. Iwa-chan doesn't do that, and he's watched me serve for twelve years. Tobio-chan doesn't." He looked at Nagi over the can. "I thought about it all through set 3. I'm going to think about it in the bath."
-
-Nagi could tell him some of it. The eye he'd keep to himself. The rest, the notebook part, was only work, and Oikawa of all people would know it was only work.
-
-"You look at the gap," said Nagi.
-
-Oikawa stopped turning the can.
-
-"When you're going to serve at a seam between two people, you look at it once. Before you start walking in. Then you look at nothing, and you don't look at it again." Nagi lowered the can. "I wrote it down yesterday, from the rail, in your first match. You did it six times. You did it in set 1 to Tanaka-senpai. You did it at 17-17 today."
-
-He heard himself say *17-17*, and stopped.
-
-At 17-17 Oikawa had looked at the seam between Asahi and Daichi, and Nagi had been sitting on the bench with his pen out, and he hadn't said anything to Ukai. Oikawa had served three times. Karasuno had lost all three. It had taken a timeout and Ukai looking down the bench before Nagi stood up.
-
-And now he'd handed it to Oikawa across a sink, before he'd told his own coach.
-
-Oikawa was quiet.
-
-"Do I," he said.
-
-"Every time I saw."
-
-Oikawa laughed. It came out of him all at once, short, surprised, and he put the back of his wrist against his mouth when it was over.
-
-"Three years," he said. "My coach never said it. Iwa-chan never said it." He looked at Nagi. "Why would you tell me?"
-
-"Because I want something for it."
-
-"Ah." Oikawa's face went bright. "Of course you do."
-
-"You said I stopped looking at people at 21 all. What else did you see? In set 2."
-
-Oikawa leaned his shoulder on the vending machine. The light from the machine's front made the side of his face blue.
-
-"When you're fresh, you look at everybody before every rally. Very fast. You only move your eyes. It's hard to see." He tapped his own temple. "I only caught it because I do it. And in set 2, after you came on, there was something else. You'd look at one person. Just one. Right before they did anything, you'd go still and look at them, and you'd already be moving. Like somebody had told you where to go."
-
-His smile went away while he said it, the way a light goes off on a timer.
-
-"That one's strange," said Oikawa. "I don't know what that one is."
-
-Nagi kept the can on his eye.
-
-"And when it goes, you squint," said Oikawa, and the smile came back, the ordinary one. "At 21 all you started squinting before you jumped. By the end you were blocking with your hands up too early. You hit me at 24-23 with your eyes half shut." He drank some coffee. "That was a good hit. Rude, but good."
-
-"Thank you."
-
-"Now you'll be thinking about squinting. Every time you jump." Oikawa smiled at him over the can. "It's very hard to hit when you're thinking about squinting."
-
-Oikawa's eyes went to the back pocket where the notebook was. Then to Nagi's face.
-
-"Whatever the strange one was, it cost you. You couldn't find your bench. You sat through set 3 holding a cold thing on your face. And you knew, and you kept going. How many rallies? Ten?"
+"You were squinting from 21 all," said Oikawa. "Before every jump. By the end you couldn't find your own bench." He turned the coffee can in his fingers. "You sat through set 3 holding a cold thing on your face. And you knew it in set 2, and you kept going. How many rallies? Ten?"
 
 "Eleven."
 
@@ -88,7 +34,7 @@ Nagi knew what was under there. A white brace, with a hole for the kneecap and s
 
 He looked at the knee now, close, with his bad eyes, and his own left knee went cold. Satoshi's knee. The one that had clicked every time he landed, for three months, until it stopped clicking and gave.
 
-"Second year," said Oikawa. "Ask Iwa-chan about it sometime. He tells it better than I do. Meaner, too." He smiled down at the knee, the ordinary smile, like it was a story he'd told a lot of times and didn't much like. "The girls upstairs think it's a fashion choice." He took his hand away.
+"Second year," said Oikawa. "Ask Iwa-chan about it sometime. He tells it better than I do. Meaner, too." He smiled down at the knee, his usual smile, like it was a story he'd told a lot of times and didn't much like. "The girls upstairs think it's a fashion choice." He took his hand away.
 
 The water in the pipe behind the sink ticked.
 
@@ -118,7 +64,7 @@ He walked off up the hallway. Oikawa went after him, and stopped, and turned aro
 
 "Ushijima," said Nagi. "I know."
 
-"So I'll fix the looking thing tonight." He lifted the coffee can at Nagi like a toast. "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
+Oikawa lifted the coffee can at Nagi like a toast. "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
 
 He went around the corner after Iwaizumi. Nagi heard Iwaizumi say something short, and Oikawa say "*Iwa-chan,*" and then a door.
 
@@ -126,6 +72,6 @@ Nagi stood with the melon can against his left eye.
 
 *Play all three sets.*
 
-He'd just given away Oikawa's tell for nothing but a list of his own faults. Oikawa would fix it tonight. Ushijima would never know about it. And Ukai, who'd told him to say things right away, still didn't know it existed.
+Oikawa always looked at the gap. When he was going to serve at a seam between two people, he looked at it once, before he started walking in, and never again. Nagi had seen it six times from the rail yesterday. He'd seen it at 17-17 today too, from the bench with his pen out. Oikawa served three times, and Karasuno lost all three before Nagi stood up. Ukai, who'd told him to say things right away, still didn't know about the look. Oikawa didn't either.
 
 He took the notebook out of his back pocket and held it close to his face and wrote, crooked, across the bottom of the Seijoh page: *Oikawa looks at the gap. Tell Coach.* Then, under that: *I squint.*

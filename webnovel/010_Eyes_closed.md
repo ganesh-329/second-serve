@@ -102,8 +102,6 @@ Nagi was waiting for the quiet to come back.
 
 Nothing since. No silence, no second where everything came at once. Twice Hinata had gone up, and twice Nagi had seen a small boy jumping too high, and nothing more.
 
-*Observation Haki,* said a voice in his head, the part of him that had grown up on One Piece. He told it to be quiet.
-
 ---
 
 He served again at 22-17. It went in. Tanaka passed it high, and Kageyama ran under it, and Hinata was already going.

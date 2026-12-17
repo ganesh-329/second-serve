@@ -78,7 +78,21 @@ Behind him, Yamaguchi made a small noise. Then he leaned around Tsukishima's arm
 
 ---
 
-The bakery by the station sold strawberry shortcake by the slice for 380 yen. On Friday Nagi bought one on the way to school and carried it all morning in its plastic box inside his bag, and at lunch he moved it into the shade under his desk because the window row got the sun. At four, before practice, he held it out to Tsukishima at the gym door with both hands, and bowed.
+The bakery by the station near home sold strawberry shortcake by the slice for 380 yen. On Thursday evening Nagi bought the last one and carried it home flat in both hands, and put it on the top shelf of the fridge.
+
+Mio found it in ten minutes. She stood in the light of the open fridge and looked at the box, and then at him.
+
+"Who's that for?"
+
+"A first year on the team. He doesn't like me."
+
+"You're bribing him."
+
+"Yes."
+
+Mio shut the fridge. "Mom," she called, "he's bribing people."
+
+On Friday, at seven o'clock morning practice, he held it out to Tsukishima at the gym door with both hands, and bowed.
 
 Tsukishima looked at the box for longer than he looked at most things.
 
@@ -88,7 +102,7 @@ Tsukishima looked at the box for longer than he looked at most things.
 
 Tsukishima took the box. He put it on the bench by his bag, unopened, and went to warm up. Yamaguchi, passing the bench, looked at it as if it might get up and leave.
 
-After practice, Tsukishima stayed. He stood by the net with his arms folded while everybody else rolled the balls in, and when Daichi had gone and Sugawara had gone and it was the three of them in the gym, he stayed ten minutes, which Yamaguchi said afterward was ten minutes longer than he stayed for anyone.
+After practice that evening, Tsukishima stayed. He stood by the net with his arms folded while everybody else rolled the balls in. Daichi went, and Sugawara went, and then it was the three of them on the court. Tanaka sat on the stage steps with the key, facing the wall so he wouldn't see what they were planning for Saturday, humming loudly. Tsukishima stayed ten minutes, which Yamaguchi said afterward was ten minutes longer than he stayed for anyone.
 
 He spent them telling Nagi how bad his receiving was.
 
@@ -124,7 +138,7 @@ Yamaguchi looked at his hands.
 
 "Tsukki," he said.
 
-"It's three on three," said Tsukishima. "Nobody cares." He picked up his bag and the cake box and went to the door. "That was ten minutes."
+"It's three on three," said Tsukishima. "Nobody cares." He picked up his bag and went to the door. "That was ten minutes."
 
 The door slid shut behind him.
 
@@ -142,7 +156,11 @@ Yamaguchi laughed, short, surprised. He turned the ball over. Then he threw it u
 
 "Again," said Nagi.
 
-They did thirty. Yamaguchi's sets went everywhere, high, low, tight, loopy, a rainbow every time. Nagi was early on almost all of them, and couldn't work out why, which bothered him more than the sets. By the end Yamaguchi's sets were coming down roughly where he aimed about half the time, and he'd stopped apologizing after each one. At 7:10 the caretaker put his head in and switched off the far lights to tell them to go home.
+They did thirty. Yamaguchi's sets went everywhere, high, low, tight, loopy, a rainbow every time. Nagi was early on almost all of them, and couldn't work out why, which bothered him more than the sets. By the end Yamaguchi's sets were coming down roughly where he aimed about half the time, and he'd stopped apologizing after each one.
+
+Then Tanaka stood up from the stage steps and switched off the far lights. He stood under the near ones with the key on its red string around his finger.
+
+"Home," he said. "I didn't see any of that. On Saturday I'll see all of it."
 
 At the door, putting his shoes on, Yamaguchi said, "Don't tell Tsukki we stayed."
 
@@ -156,7 +174,7 @@ At the door, putting his shoes on, Yamaguchi said, "Don't tell Tsukki we stayed.
 
 His father was reading the volleyball rules off his phone at dinner.
 
-He'd found them on Thursday, on a website with a blue background and a lot of diagrams, and he'd been reading them in the evenings since, and tonight he'd decided to share. He held the phone at arm's length because his reading glasses were upstairs.
+He'd found them on Tuesday, on a website with a blue background and a lot of diagrams, and he'd been reading them in the evenings since, and tonight he'd decided to share. He held the phone at arm's length because his reading glasses were upstairs.
 
 "'A team scores a point by grounding the ball on the opponent's court,'" his father read. "'The team that wins the rally serves.'" He looked up. "So if you win, you serve."
 

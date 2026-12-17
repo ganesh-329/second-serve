@@ -162,6 +162,8 @@ He smoked half the cigarette. Takeda-sensei waited.
 
 Takeda-sensei was quiet.
 
+Putting him there in May hadn't been stupid. Back then the hole in Karasuno was serve receive, and every team in the prefecture knew which seam to serve. Then this kid turned up who moved to the ball before it was over the net. His legs left the floor too early when he jumped, and his arm was a size behind the rest of him. Passing let his head do the work while his body caught up. Ukai would make that call again in May. It was June and July he'd like back. In March he'd been minding his family's shop, and some nights he wondered what a coach with ten years in him would have seen by now.
+
 "He needs five kilos," said Ukai. "Maybe more. Legs, shoulders. A year of somebody putting bad balls up for him. And the weight room, if there is one."
 
 "I'll find the key."

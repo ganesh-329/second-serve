@@ -1,34 +1,20 @@
 # No point lying
 
-There was no point lying about it.
+"Nobody. Oikawa-san came to the sink after the match. I didn't tell him."
 
-"Oikawa-san," said Nagi. "I told him. At the sink. After. I wanted to know what he'd seen in me, and he wouldn't have told me for nothing."
+Ukai held up one finger.
 
-Ukai's mouth opened, and nothing came out.
+"Let me get this straight. You found the one bad habit the best server in Miyagi has got." A second finger. "You sat next to me with it for a whole set." A third. "And then you stood in a hallway with the man himself and kept it." He looked at the three fingers and added them up. "What did he want?"
 
-"You told *Oikawa*," he said. "His own serve. The night before he plays Ushijima." He swore, once, under his breath, and put his hand over his eyes and held it there. "Unbelievable."
+"To see how my eyes were." Nagi looked at the wet concrete. "He gave me a melon soda."
 
-Then he took the hand away and held up one finger.
+"A melon soda," said Ukai.
 
-"Let me get this straight. You found the one bad habit the best server in Miyagi has got." A second finger. "You sat next to me with it for a whole set." A third. "And then you walked up to him in a hallway and gave it to him."
+"It was cold. For my eyes. I didn't give him anything back."
 
-"He told me what he'd seen in me. It was a trade."
+Ukai laughed, once, through his nose. "Good." He put the hand down. "Spring High qualifiers. If we get far enough, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap. So it stays in your notebook, and you tell nobody else."
 
-"Oh, good. A trade." Ukai threw both hands up. "And what else did you get for it? His autograph?"
-
-Nagi looked at the wet concrete.
-
-"...A melon soda."
-
-Ukai stared at him.
-
-"A melon soda," he said.
-
-"It was cold. For my eyes."
-
-"For your *eyes*." Ukai turned all the way around on the wet concrete, as if he wanted somebody else to hear this. Ukai turned back. "Spring High qualifiers are in August. If we get far enough, we see that serve again, and it won't have a tell anymore, because a first year off my own bench sold it for a can of *melon soda*."
-
-"I'm sorry."
+"Yes. I'm sorry."
 
 "Stop saying sorry." Ukai rubbed his face with both hands. When he took them away he looked tired, more than angry. "Next time, me first. Before your notebook. Before anybody. Got it?"
 

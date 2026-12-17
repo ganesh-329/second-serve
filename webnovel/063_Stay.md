@@ -12,7 +12,7 @@ The article moved on to the girls' final.
 
 Nagi read it twice. Then he folded it back along Dad's creases and put it beside his bowl.
 
-*So I'll fix the looking thing tonight.* Whether Oikawa had stopped looking at the gap before he served, and whether it had made any difference against a left-handed ace with that arm, the paper didn't say.
+Nobody had told Oikawa about the gap. Whether he'd found it for himself by now, and whether it would have made any difference against a left-handed ace with that arm, the paper didn't say.
 
 "Is that the face one's team?" said Mio, across the table.
 

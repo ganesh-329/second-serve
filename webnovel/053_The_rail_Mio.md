@@ -118,9 +118,9 @@ Mio sat down. Dad had put his hand flat on the newspaper and was holding it ther
 
 After that Nagi was shouting.
 
-Mio had never heard him shout. At home he talked normally, or he talked to Mom in his polite voice, the one he'd started using in April, after the ball hit him in the face and he came home with a swollen nose and started saying *thank you for the food* properly. He didn't even shout at her when she took his stuff.
+Mio had never seen him shout. At home he talked normally, or he talked to Mom in his polite voice, the one he'd started using in April, after the ball hit him in the face and he came home with a swollen nose and started saying *thank you for the food* properly. He didn't even shout at her when she took his stuff.
 
-On the court he was pointing at the net and shouting things, and his voice came all the way across the gym, and other players moved when he shouted. The orange-haired one ran where Nagi pointed. The short one in the different shirt ran where Nagi shouted. Once Nagi jumped and hit the ball, and it went right past the boy with spiky hair on the other side, and the loud one with no hair grabbed Nagi by both shoulders and shook him like a vending machine that had eaten his money.
+On the court he was pointing at the net with his mouth wide open. Mio couldn't hear a word of it over the drums and the girls. The orange-haired one ran where Nagi pointed. The short one in the different shirt ran where Nagi's arm sent him. Once Nagi jumped and hit the ball, and it went right past the boy with spiky hair on the other side, and the loud one with no hair grabbed Nagi by both shoulders and shook him like a vending machine that had eaten his money.
 
 "What did he do?" said the ribbon girl. "Iwaizumi-san moved his hand, and then..."
 

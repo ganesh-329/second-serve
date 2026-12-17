@@ -2,9 +2,7 @@
 
 The second time he waited too long, and the ball dropped past his hand while he was still on his way up.
 
-The third time, he caught it right. He met it lower than he wanted, below the top of his reach, but he met it with the whole hand, and it left his hand with a sound like a door slamming. It hit the floor near the end line and kicked up and hit the back wall so hard the sound came back off it.
-
-It was about a meter out.
+The third time, he caught it right. He met it lower than he wanted, below the top of his reach, but he met it with the whole hand, and it left his hand with a sound like a door slamming. It landed about a meter past the end line and kicked up into the back wall so hard the sound came back off it.
 
 Tanaka had stopped laughing. He was looking at the back wall, then at Nagi, and his jaw had gone tight. It was the look of a hitter who wanted to hit one harder.
 
@@ -16,13 +14,13 @@ He landed, turned, and grinned at Nagi with every tooth.
 
 "That's how it's done, rookie."
 
-Nagi had already stopped hearing him. He was watching the place in the air where the wrist had turned. Late snap, high contact, the wrist rolling over the top at the last instant so the ball went across the body. That snap was worth stealing.
+Nagi had already stopped hearing him. He was watching the place in the air where the wrist had turned. Late snap, high contact, the wrist rolling over the top at the last instant so the ball went across the body. Satoshi had hit that shot for years, and his head knew every part of it. This arm was new. It would learn fastest with somebody watching the wrist from outside, somebody whose own wrist did it.
 
-"Teach me," Nagi said.
+"Senpai," Nagi said. "Will you watch my arm?"
 
 Tanaka blinked. "Huh?"
 
-"That. The cross. The thing your wrist does at the end." He bowed, properly, from the waist. "Please teach me, Tanaka-senpai."
+"When I hit cross. Watch my wrist and tell me when it's wrong. I can't see it from in here." He bowed, properly, from the waist. "Please, Tanaka-senpai."
 
 Tanaka stared at him, and around at the others, and back. His mouth moved.
 
@@ -154,7 +152,7 @@ Hinata saw him first. "Ball-to-the-face guy! You made the team?"
 
 Kageyama caught the ball and held it with both hands, close to his chest.
 
-"We're going to ask for a match," Kageyama said. "Tomorrow. Us against the second years. If we win, he has to let us in."
+"We're going to ask for a match," Kageyama said. "Tomorrow. Us against the upperclassmen. If we win, he has to let us in."
 
 "And then we're going to WIN," said Hinata.
 
