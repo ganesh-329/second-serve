@@ -1,0 +1,16 @@
+# Example 1: six a side, with a libero and a pinch server. Not from the book.
+team A Karasuno
+team B Seijoh
+A: Sugawara Tanaka Asahi Daichi Tsukishima Hinata
+B: Oikawa Iwaizumi Matsukawa Hanamaki Kindaichi Kunimi
+libero A Nishinoya
+first B
+libero A for Tsukishima
+B ; server Oikawa ; expect 0-1
+A ; server Oikawa ; expect 1-1 ; note Asahi off the block
+sub A Yamaguchi for Tanaka                # pinch server
+A ; server Yamaguchi ; expect 2-1
+B ; server Yamaguchi ; expect 2-2
+sub A Tanaka for Yamaguchi                # Tanaka back to his own place
+A ; server Iwaizumi ; expect 3-2
+check 3-2
