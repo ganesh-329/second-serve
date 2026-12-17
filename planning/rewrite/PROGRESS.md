@@ -21,4 +21,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Step A3: planning/publishing/RENAME_NOTE.md (author's note and the re-upload list) (this commit).
 - Part B: notes B1 to B20 in the book, one commit per chapter (506ae24, 9d116f3, 3c3231f, 10f19f0, e2f8d90, c409a44, 7e11b07, 848e4a3, fb552e2, 276e20b, a6f7559) and the bible, handofff and Arc 4 plan (575f705). Checks: aipatterns per chapter (no new hits in changed lines), chapter.py check 1 52 round trip OK, no dashes, rotation.py on set 1 clean. editorial-review checker: REJECT on nine one-line fixes, all made, recheck approved.
 - Part B (Webnovel): main merged into duet/webnovel, 16 files updated, map rewritten (WN 060/061 cut moved two paragraphs, WN 009 ending anchor), webnovel.py check: 0 files differ (0feba48).
-- Part B: DEC17_NOTES_DONE.md, decisions, re-upload list and handofff Status line (this commit).
+- Part B: DEC17_NOTES_DONE.md, decisions, re-upload list and handofff Status line (cd197d9).
+- Follow-ups (Ganesh's six answers, Dec 17): ch 4, 10, 15 and 41, bible and handofff (15090e5, 625d28b, 6ab0046, 38cd577, a763fbc); Webnovel 0392b17 (WN 058/059 cut moved, WN 059 "Off the page"); webnovel.py check: 0 files differ; CORE project file says Nagi; logs (this commit).

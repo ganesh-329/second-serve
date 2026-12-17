@@ -31,10 +31,19 @@ One or two lines each: date, prompt, file, the options, the choice, why. "Left f
 - Dec 17, 02 Webnovel. WN 058 "Tall-kun" is now 906 words (was 1,515), because the sink scene is shorter. Moving the 058/059 cut to "He reached out and pinched the wings flat against the paper." would make both about 1,470 words, but WN 059's title "Thirty centimeters" comes from its first line and would need a new title. Left for Ganesh.
 - Dec 17, 02 Webnovel. webnovel.py map rewrote every anchor to its exact 60 characters (some rows had a 61st); no cut moved except WN 060/061.
 
-### Left for Ganesh (from prompt 02)
+### Left for Ganesh (from prompt 02; all six answered Dec 17, see below)
 1. WN 058 at 906 words: move the cut and retitle WN 059, or keep it short.
 2. Ch 4 cake: add a line saying when Tsukishima ate it, or leave it.
 3. Arc 3 "fast-forwarded past it 10,000 times" (ch 47 area): cut the count like B13, or keep.
 4. Ch 1 Hinata and ch 13 Noya hear his height in centimeters, against the bible's rule that only family knows the numbers.
 5. Nagi still says "teach me" to Noya (receive), Oikawa (serve) and Shimada; B2 and B12 only covered Tanaka.
 6. The project file CORE_SHO_AND_EYE.md and planning/editorial/loop-constraints.md still say Sho (history, left by RENAME_MAP).
+
+### Ganesh's answers (Dec 17, 1:27 PM IST) and how they went in
+- Ganesh's decision, Arc 4 gap tell: option (b) stands. Oikawa finds the tell himself on his own Inter-High tape and turns it into bait, which keeps him a genius without anyone telling him.
+- Answer 1 (WN 058): move the cut. New title for WN 059: "Off the page", from Mio's line in its first scene ("Off the page. Like it's real."). The old title came from the old first line.
+- Answer 2 (cake): Ganesh's line, put where Yamaguchi and Nagi are alone after Tsukishima's ten minutes. Nagi answers "It was." so Tsukishima's word comes back once and the scene moves on to Yamaguchi's nerves.
+- Answer 3 (10,000 times): the line is in ch 41, not ch 47. "Eight years" is Satoshi's analyst time, which the book already uses, so it is a plain fact and no count.
+- Answer 4 (heights): bible line only, as he asked.
+- Answer 5 (teach me): Oikawa's ask is now for the toss, and Nagi's set 3 thought gives the reason (Satoshi's toss drifted). It was already the toss he watched ("watching the toss for the second time"), so no other scene changed; Kageyama's "He won't teach you" still fits. Shimada's pitch keeps its cut-off joke with no "teach me" in it. No Dec 15 note on the toss is in the repo; Ganesh's message gave the fix.
+- Found while logging: handofff's prompt series line read "Kiyose Nagi becomes Kiyose Nagi", a slip from the rename commit 252cc2b. Now "Kiyose Sho becomes Kiyose Nagi".

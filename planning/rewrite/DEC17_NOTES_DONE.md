@@ -21,3 +21,15 @@ One line per note: where, what changed, the commit. Book branch commits are on `
 - **B18** ch 45 (arc3.md): one Ukai paragraph on why the passer call was right in May, "June and July he'd like back", and one line of first-year doubt. a6f7559
 - **B19** ch 4 (arc1.md) and the set 1 log: "At 7-7" and "at 9-7"; rotation.py rerun on all of set 1 is clean (TOOL_TEST.md section 4). 3c3231f
 - **B20** bible Arc 4 table and the Arc 4 plan (01, 03, 04, 09, 10): the Shiratorizawa final is c 150 to 189 with set 3 at 20-25 per the wiki; the fic's 21-25 stays and is marked deliberate. 575f705
+
+## Follow-ups (Ganesh's answers to prompt 02's six questions, Dec 17, 1:27 PM IST)
+
+Book commits on `claude/ecstatic-sagan-930qnw`; the Webnovel copy is one commit on `duet/webnovel`, 0392b17.
+
+- **F1** WN 058 and 059: the cut moved to "He reached out and pinched the wings flat against the paper." WN 058 "Tall-kun" is now 1,471 words, and WN 059 is now "Off the page" (1,475 words), named for its new first scene, where Mio sees the fly's wings come up off the page. Map rewritten. 0392b17
+- **F2** ch 4 (arc1.md): after Tsukishima's ten minutes, Yamaguchi: "Tsukki ate it at lunch," "The cake. All of it. He called it bribery the whole time." Nagi: "It was." Continuity updated. 15090e5
+- **F3** ch 41 (arc3.md; the questions called it ch 47): "He'd spent eight years fast-forwarding past it." for "10,000 times". Continuity updated. 38cd577
+- **F4** bible (Nagi's growth): no chapter change. The line now says the family tracks his growth on the door frame and nobody at the club keeps those marks, and a teammate asking "How tall are you?" (Hinata ch 1, Noya ch 13, the ch 4 Tsukishima scene) stays natural. a763fbc
+- **F5** "teach me": Noya's ask stays (Satoshi was never a libero). Ch 15 (arc1.md): Shimada's pitch is now "...and in exchange, I'd like to stand next to you while you serve, and ask about every ball, and copy the..." 6ab0046. Ch 10 (arc1.md): Nagi asks Oikawa "Please teach me your toss. For the jump serve. I'll pay.", set up in set 3 with "Satoshi's own had drifted left, or come down short, and his feet had chased it on every jump serve he ever hit."; the notebook says "asked to learn his toss"; Continuity and handofff updated. 625d28b, a763fbc
+- **F6** project file CORE_SHO_AND_EYE.md: Sho is now Nagi, with a dated note at the top; the file name stays so old links work. (Project files, not the repo.)
+- **Arc 4** the gap tell: Ganesh's call is that option (b) stands (Oikawa finds the tell on his own Inter-High tape and turns it into bait). Logged in DECISIONS.md.

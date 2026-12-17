@@ -71,7 +71,7 @@ Prompt 02's line notes (Part B) change a few more chapters after this; `planning
 - `056_Set_three.md`
 - `057_The_old_way.md`
 - `058_Tall-kun.md`
-- `059_Thirty_centimeters.md`
+- `059_Off_the_page.md` (was `059_Thirty_centimeters.md`: the 058/059 cut moved and the chapter has a new title, so replace 058 and 059 together)
 - `060_Dinner.md`
 - `061_No_point_lying.md`
 - `063_Stay.md`
