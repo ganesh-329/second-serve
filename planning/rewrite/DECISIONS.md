@@ -101,3 +101,7 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Applied: H-001, H-002 (forms handed out in homeroom on Monday, April 2; "Monday, the first day of it"), H-106 (konbini by the shrine near home); "wing spiker" and "three-meter line" lose their inline definitions (glossary, Dec 11 rule); checker's line fixes (the gate sentence, "saw it coming", one "soft", the streetlight stop cut to one line, since it repeated the hand on the step).
 - Kept against checker notes: "Every first year got one." (it tells the reader the form isn't special to him); the "five more" after 200 (Mom's window comes after the count); "A team had one of those." (a turn by shape, but it is the plot: the hook).
 - Hit list kept: "His legs wanted to, so he let them." (a body want, allowed); "flat and soft and gray with dust" (plain description).
+
+### Ch 2 (LIGHT), Dec 17
+- Applied: "He'd known it for a week" cut (H-002); two banned repeats removed (Tanaka's arms folded at the wall, hands on knees after the run); checker's fixes: "Nagi found" behind the gym (the "he" read as Tanaka), Satoshi's list split into plain sentences, the key sentence split, Suga biting his cheek at the wig, "The fifteen-year-old in him knew all of it.", two small decode fixes.
+- My call: Nagi's thought behind the gym ("If somebody ever put a set exactly where that kid's hand was going to be...") imagined the eyes-shut quick before Suga and Kageyama find it in the 3 on 3. Now "He didn't know yet what a team would do with a jump like that." The quick stays theirs.

@@ -571,7 +571,7 @@ The face held. Then something went out of it.
 
 "Oh." Nagi bowed. "Sorry. You looked like him."
 
-The second year stared at him. His ears went red at the tops. He turned around, walked three steps away and stood facing the wall with his arms folded.
+The second year stared at him. His ears went red at the tops. He walked three steps away and stood facing the wall.
 
 "Technically," he said, to the wall.
 
@@ -617,7 +617,7 @@ At eight they rolled the balls back into the cart, and Hinata and Kageyama ran f
 
 School was strange.
 
-It was the same school as yesterday: the same third-floor classroom, 1-5, the window row, at the back, with the radiator that knocked and a view of the hill behind the gyms. The same teacher, a woman in her fifties who said "Well then" before everything. The same boy in front of him, Okada, who slept through homeroom with his head on his arms. Nagi knew all of it. He'd known it for a week.
+It was the same school as yesterday: the same third-floor classroom, 1-5, the window row, at the back, with the radiator that knocked and a view of the hill behind the gyms. The same teacher, a woman in her fifties who said "Well then" before everything. The same boy in front of him, Okada, who slept through homeroom with his head on his arms. The fifteen-year-old in him knew all of it.
 
 But the twenty-nine-year-old in him hadn't sat in a high school classroom for eleven years, and he kept noticing things. How small the desks were. The smell of chalk. How every one of the thirty people in the room was so young that it was almost hard to look at, their faces round and soft and worried about the math quiz, and how he was one of them, and his own hands on the desk were the same.
 
@@ -631,7 +631,7 @@ He was standing in front of the machine with a 100-yen coin, looking at the milk
 
 Nagi waited behind him. Kageyama pushed a button. A carton of milk dropped. He took it out and turned around and saw Nagi and stopped.
 
-"...Kiyose," he said. He said it carefully, like a word in a test.
+"...Kiyose," he said. He said it carefully, like a word he might get wrong on a test.
 
 "Kageyama-kun," Nagi said.
 
@@ -697,7 +697,7 @@ It went up, turning over once, a small brown shape against the ceiling lights, a
 
 Nobody breathed.
 
-Hinata had gone white. Kageyama stood behind the end line with his serving hand still up. Tanaka had both hands over his mouth and his shoulders were shaking, and his eyes were full of water. Sugawara was looking at a spot on the floor with his whole face. The girl with the clipboard had stopped writing.
+Hinata had gone white. Kageyama stood behind the end line with his serving hand still up. Tanaka had both hands over his mouth and his shoulders were shaking, and his eyes were full of water. Sugawara had his eyes fixed on a spot on the floor and was biting the inside of his cheek. The girl with the clipboard had stopped writing.
 
 Nagi kept his face still.
 
@@ -833,7 +833,7 @@ Tanaka turned to the net with his fists clenched at his sides. "DAICHI-SAN. He w
 
 The last part of practice was running.
 
-By lap ten, Nagi's lungs had a taste in them like an old coin. By lap fifteen, Tanaka was swearing at the floor and Nagi was in the back half with Kinoshita, who was a second year and was being kind about it. By lap twenty, his legs had stopped belonging to him below the knee. By lap twenty-five, even Daichi was breathing through his mouth, and Nagi came in second to last and stood bent over at the line with his hands on his knees and sweat running off the end of his nose onto the boards.
+By lap ten, Nagi's lungs had a taste in them like an old coin. By lap fifteen, Tanaka was swearing at the floor and Nagi was in the back half with Kinoshita, who was a second year and was being kind about it. By lap twenty, his legs had stopped belonging to him below the knee. By lap twenty-five, even Daichi was breathing through his mouth, and Nagi came in second to last and stood bent over at the line, sweat running off the end of his nose onto the boards.
 
 Ennoshita was lying flat on his back on the stage steps with his arm over his eyes. He lifted the arm and looked at Nagi upside down.
 
@@ -851,7 +851,7 @@ He got down off the bench.
 
 "What?" he said, to Narita, who was looking at him.
 
-Nagi's legs were shaking. Satoshi's half of his head was already making the list: no volleyball, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Landing. It was a long list. He'd seen worse lists turn into players. It had taken them a year.
+Nagi's legs were shaking. Satoshi's half of his head was already making a list. This body had never played volleyball. It had quit swimming at ten. Everything it could do, it got from being tall. It needed passing, legs and landing. He'd watched players start from worse, and it had taken them a year.
 
 Sugawara came over, still breathing hard, and handed him a bottle of water from the crate.
 
@@ -883,7 +883,7 @@ Daichi turned his head. "You? Early?"
 
 "I'm turning over a new leaf."
 
-Daichi looked at him. Tanaka looked at the ceiling. Then Daichi took the key off the hook by the door, a single brass key on a red string with a plastic tag that said *Gym 2*, and dropped it into Tanaka's hand, and didn't ask why, and Tanaka didn't offer. He went and sat on the stage steps with his bag to wait for them to finish.
+Daichi looked at him. Tanaka looked at the ceiling. Then Daichi took the key off the hook by the door, a single brass key on a red string with a plastic tag that said *Gym 2*, and dropped it into Tanaka's hand. He didn't ask why, and Tanaka didn't explain. He went and sat on the stage steps with his bag to wait for them to finish.
 
 Nagi saw Sugawara see it. Sugawara was at the cart with a ball in each hand, and he watched Tanaka sit down on the steps with the key in his fist, and smiled, and put the balls in the cart.
 
@@ -925,7 +925,7 @@ Nagi mopped the whole floor twice while Tanaka sat on the steps and complained a
 
 ---
 
-Behind the gym, under the one light that worked, he found Hinata and Kageyama.
+Behind the gym, under the one light that worked, Nagi found Hinata and Kageyama.
 
 They hadn't gone home. There was a strip of bare dirt between the back of the gym and the fence, and the light on the wall above the fire door made a circle on it, and they were in the circle. Kageyama was hitting balls at Hinata from six meters away, hard, one after another, and Hinata was chasing every one he didn't get his arms on across the dirt, falling, scraping his knees and getting up again. Their school bags were in a heap against the wall. Hinata's form was sticking out of the top of his.
 
@@ -967,9 +967,9 @@ Nagi moved to the wall, by the bags. Kageyama hit the next one. It came off Hina
 
 Nagi stood by the wall and watched them for twenty minutes.
 
-He was supposed to be taking it apart. That was what his head did. It went to Kageyama's hands, which were perfect even when all they were doing was hitting a ball at somebody, and it kept coming back to the jump, which it couldn't sort at all.
+He was supposed to be taking it apart. That was what his head did. It went to Kageyama's hands, which were perfect even when all they were doing was hitting a ball at somebody, and it kept coming back to the jump, which it couldn't make sense of at all.
 
-If somebody ever put a set exactly where that kid's hand was going to be...
+He didn't know yet what a team would do with a jump like that.
 
 "Oi," said Kageyama, at seven, catching the ball. "Kiyose."
 
@@ -1013,6 +1013,7 @@ Tomorrow, Kageyama was going to ask for his match.
 
 **Continuity (ch 2)**
 
+- Rewrite Dec 17 (prompt 05, LIGHT): "known it for a week" cut (day one is Monday April 2, H-002); banned repeats removed (arms folded, hands on knees); checker's line fixes (Nagi named behind the gym, Satoshi's list split, the key sentence split, Suga biting his cheek at the wig); Nagi's thought about Hinata's jump no longer imagines the set that finds it (the quick stays Kageyama's and Suga's in the 3 on 3).
 - Revised Nov 13 (revision pass of ch 1 to 31). No status card.
 - Canon: Hinata and Kageyama argue at the gym; Kageyama serves at Hinata while the vice principal is in the gym; the ball comes off Hinata and knocks off the vice principal's wig, which lands on Daichi's head; Daichi returns it with a bow, then hands Hinata and Kageyama back their forms and throws them out until they act like teammates; they pound on the door, promise to get along, and Kageyama says he'd still rather spike, toss and receive by himself. Kageyama comes up with challenging the upperclassmen to a match (Dec 17: canon word, was "the second years") (theirs, not Nagi's). Tanaka asks Daichi for the gym key, and Sugawara notices. Tanaka announces at the window that nobody uses the gym before 7 (canon: so the 2 hear it).
 - Divergence (ours): the wig happens at after-school practice, the day after the ball hits Nagi (canon: club day 1); the ball comes off Hinata's forearms (ch 1 used the face). Hinata and Kageyama were at morning practice before the wig. Daichi warns them at 6:50 a.m. ("This club is a team"); in canon he says it when he throws them out. Ennoshita, Narita and Kinoshita appear at this practice (canon introduces Ennoshita at the 3v3). Kiyoko sits at the side with a clipboard, unnamed to Nagi (her introduction is ch 4).
