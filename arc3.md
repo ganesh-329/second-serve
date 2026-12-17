@@ -1818,15 +1818,15 @@ He pressed the button, and the small man went on into the dark.
 
 ## Chapter 43: Tape
 
-The bus left Fukurodani at 6:05 on Sunday evening, and for the first hour nobody talked at all.
+The bus left Nekoma High at 6:05 on Sunday evening, and for the first hour nobody talked at all.
 
-Most of them would sleep later. For now it was the quiet of a busload of people who'd lost eight games in two days and done eight lengths of a gym floor on their chests, and who had nothing to say about it that wouldn't make it worse. Tokyo went by the windows in orange lights and train bridges. Tanaka sat with his jaw set, looking at the seat in front of him. Noya had his knees up and his chin on them. Daichi and Suga, in the front row, were talking with their heads close together, the way they did when they were deciding something for everybody.
+Most of them would sleep later. For now it was the quiet of a busload of people who'd lost seven games out of eight in two days and done seven lengths of a gym floor on their chests, and who had nothing to say about it that wouldn't make it worse. Tokyo went by the windows in orange lights and train bridges. Tanaka sat with his jaw set, looking at the seat in front of him. Noya had his knees up and his chin on them. Daichi and Suga, in the front row, were talking with their heads close together, the way they did when they were deciding something for everybody.
 
 Hinata was in the third row on the right, by the window, with his forehead against the glass.
 
 Kageyama was in the back row on the left, as far from the third row on the right as the bus allowed.
 
-Nagi had the window seat halfway down. Yamaguchi had fallen asleep against his arm at the first set of traffic lights, the only one on the bus who could. Nagi let him be.
+Nagi had the window seat halfway down. Yamaguchi had fallen asleep against his arm at the first set of traffic lights, the only one on the bus who could.
 
 He had his notebook on his knee, open to the page with *Fukurodani Academy Group. Day 1.* at the top, the lines about Akaashi under it, and under those, from this morning, in the pencil he'd had behind his ear on the bench against Nekoma, three more:
 
@@ -1836,13 +1836,13 @@ He had his notebook on his knee, open to the page with *Fukurodani Academy Group
 
 *Tried to keep moving. Worse.*
 
-He'd read the three lines maybe twenty times since 2:10. He knew what they said. He hadn't seen it for himself.
+He'd read the three lines maybe twenty times since 2:10.
 
 He closed the notebook.
 
 ---
 
-The bus pulled into Nasukogen service area at 9:20, for the toilets and the vending machines. Ukai went straight to the smoking corner. Takeda-sensei went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't. "You played all weekend," Takeda-sensei told him, feeding coins into the machine. "All I did was sit and write things down. Let me do the part I can do."
+The bus pulled into Nasukogen service area at 9:20, for the toilets and the vending machines. Ukai went straight to the smoking corner. Takeda-sensei went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't.
 
 Nagi walked to the end of the car park, where the light from the shop didn't reach and the trucks stood in a long dark row with their engines ticking, and called home.
 
@@ -1856,13 +1856,13 @@ Mio answered before it rang.
 
 He told her. Nekoma, 17 to 25, in the morning. Ubugawa, 22 to 25. Nekoma again after lunch, 20 to 25. Fukurodani at the end, when everybody was tired, 16 to 25.
 
-"You lost all of them again."
+"You lost all of them."
 
 "All four."
 
-"That's eight." Her pencil scratched. "Eight times on the floor."
+"That's seven." Her pencil scratched. "Seven times on the floor."
 
-"Eight."
+"Seven."
 
 "Did you laugh?"
 
@@ -1876,11 +1876,7 @@ He told her. Nekoma, 17 to 25, in the morning. Ubugawa, 22 to 25. Nekoma again a
 
 He leaned against a lamp post that had no bulb in it and looked at the trucks.
 
-"Eyes," he said, because eyes came after the scores; that was her order. "Once, in the first game. A little. It went before the end of the next rally."
-
-"Where?"
-
-"Same place. Behind them."
+"Eyes," he said, because eyes came after the scores; that was her order. "Once, in the first game. They went heavy for a bit. It went before the end of the next rally."
 
 "Less than yesterday."
 
@@ -1901,14 +1897,6 @@ Nagi looked down at his trainers on the dark tarmac.
 "I stop," he said. "Just before I know where the ball's going. I go still. My feet go still first. He watches my feet, and when they stop, he knows I've decided, and he sends it somewhere else."
 
 The line went quiet. A truck engine started somewhere down the row, ran, and stopped again.
-
-"You do that in the yard," said Mio.
-
-"What?"
-
-"After dinner. When you think nobody's looking. You stand like that with your hands out and you don't move, and then you move." She said it the way she said seven times eight was fifty-six. "I watch you from the kitchen. Mom said leave him alone."
-
-He hadn't known anybody watched him in the yard.
 
 "Dad folds the paper smaller when he's worried," said Mio. "You do your mouth when you're lying. I told the nurse lady. And your feet." Scratch, scratch. "I'm writing it down."
 
@@ -1948,25 +1936,13 @@ She came carefully, the way she did everything on the team so far. She had the c
 
 Yachi's face went red, then white, then red again.
 
-"You were the easiest," she said, very small. "To keep in the picture. Everybody else runs everywhere. Hinata was out of the picture before I even pointed at him. But you stand still a lot. Just before things happen. So I could always find you again."
+"You were the easiest," she said, very small. "To keep in the picture. Everybody else runs everywhere. Hinata was out of the picture before I even pointed at him. But you stand still a lot. So I could always find you again."
 
 Nagi laughed. It came out of him low, so as not to wake Yamaguchi, and kept going until his shoulders shook with it, and Yachi stared at him with her mouth open.
 
-"Sorry," he said. "That's a very good reason. It's the best reason anybody's given me today." He held out his hands. "May I?"
+"Sorry," he said. "That's a very good reason." He held out his hands. "May I?"
 
 She handed over the camcorder with both hands, very carefully. Then she showed him, with her finger hovering above the buttons, how to flip out the little screen, and play, and pause, and which was rewind, and that if you paused it and then pressed the fast-forward button it went one picture at a time.
-
-"Frame advance," said Nagi.
-
-"Is that what it's called?"
-
-"That's what it's called."
-
-"How do you know that?"
-
-He looked at the little rubber buttons, the play and the rewind worn shiny by other people's thumbs.
-
-"I used to have one," he said.
 
 She went back to her seat at the front, beside Kiyoko, who was asleep with her glasses folded in her lap. Nagi moved Yamaguchi's head off his arm and onto the headrest, and Yamaguchi said something about pizza and didn't wake up.
 
@@ -1976,7 +1952,7 @@ He got his phone out and set an alarm for 11:00, because Mio had said eleven and
 
 ---
 
-The first thing on the tape was Fukurodani's ceiling, very bright, for four seconds, while Yachi worked out which way up to hold it. Then the floor, then a corner of Karasuno's bench with Takeda-sensei's knee and a water bottle, and then the court.
+The first thing on the tape was the gym ceiling, very bright, for four seconds, while Yachi worked out which way up to hold it. Then the floor, then a corner of Karasuno's bench with Takeda-sensei's knee and a water bottle, and then the court.
 
 Then him.
 
@@ -1986,27 +1962,27 @@ The last tape of himself he'd ever watched was a university semifinal, the sprin
 
 He fast-forwarded to 12-8, where the paddle went up and Asahi walked off and he walked on.
 
-At 13-9 Yamamoto went up on the left, and on the screen, in the middle of the back row, the figure in black with *13* on its back stopped.
+At 13-9 Kuroo went up on the left, and on the screen, in the middle of the back row, the figure in black with *13* on its back stopped.
 
 Nagi paused it, and went forward one picture at a time.
 
-He found the moment as Yamamoto's arm went back. The figure that was him had been doing what receivers do, little shifts, knees, weight to one foot and back. Then, between one picture and the next, his heels came down. Both of them, flat, together. Then his knees stopped, then his hands. His head had been still the whole time. His head was always still. Three pictures of nothing at all, and then he went.
+He found the moment as Kuroo's arm went back. The figure that was him had been doing what receivers do, little shifts, knees, weight to one foot and back. Then, between one picture and the next, his heels came down. Both of them, flat, together. Then his knees stopped, then his hands. His head had been still the whole time. His head was always still. Three pictures of nothing at all, and then he went.
 
 Three frames. About a tenth of a second.
 
-He went back and watched it again, and again. Heels, knees, hands, three frames, go. From where Yachi had been sitting it looked like a dog that has heard its name.
+He went back and watched it again, and again. Heels, knees, hands, three frames, go.
 
 He let the tape run and found the next one, and the next, and counted them in the margin, a line for each, the way he used to count a setter's choices for a coach who wanted it on one page by 8 a.m.
 
 There were seven stops while he was on court in the morning, before he'd started trying to hide them.
 
-He went back through the seven and marked where the ball had gone. Four times he'd gone where it went. One was the dig on Yamamoto's cross, the one with the warm sting afterward. The other three he hadn't even noticed at the time; they'd just been him, playing, a step early.
+He went back through the seven and marked where the ball had gone. Four times he'd gone where it went. One was the dig on Kuroo's cross. The other three he hadn't even noticed at the time; they'd just been him, playing, a step early.
 
 Three times he'd gone where it didn't go: Kuroo's quick, Kai's pipe and Kenma's dump, all three after the timeout and off the same loud run.
 
 He slowed the first of the three right down.
 
-Yamamoto coming in, enormous, arm back. Kenma under the ball with his shoulders square to Yamamoto. Across the net, Nagi watching Kenma's hands, then a flick of his eyes to Yamamoto's arm, then his heels coming down. And Kenma, at the top, with the ball almost in his fingers, holding there one frame longer than he needed. Kenma's chin was low, tilted down under the net, toward Karasuno's back row. He was waiting for Nagi's feet.
+Yamamoto coming in, enormous, arm back. Kenma under the ball with his shoulders square to Yamamoto. Across the net, Nagi's heels coming down. And Kenma, at the top, with the ball almost in his fingers, holding there one frame longer than he needed. He was waiting for Nagi's feet.
 
 He watched it four times. Then he wrote:
 
@@ -2020,7 +1996,7 @@ The third time through he had to put his hand over his mouth to keep from laughi
 
 Then he skipped to the afternoon, the careful game. There was nothing to circle in it. The figure stood with quiet feet and watched the setter and dug what came at it and missed what didn't, and was never early, and never wrong, and never anything.
 
-He knew that figure. He'd spent eight years fast-forwarding past it. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning. Nobody gave that player the ball at twenty-four all.
+He knew that figure. He'd spent eight years fast-forwarding past it. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning.
 
 He paused it and found he was leaning closer.
 
@@ -2036,7 +2012,7 @@ He remembered a desk in a dark room, a thumb on a button, and a clock in the cor
 
 He took his thumb off the button.
 
-He closed the screen and put the camcorder down on his knee and sat back until he could feel the seat along his whole back. He looked out of the window at the far orange of a town and then at the glass in front of his nose, and then at the town again. Near, far. Near, far. He did the same thing at home for his eyes, with a long string and Dad holding the far end.
+He closed the screen and put the camcorder down on his knee and sat back until he could feel the seat along his whole back. He looked out of the window at the far orange of a town and then at the glass in front of his nose, and then at the town again. Near, far. Near, far.
 
 Then he opened the notebook and wrote, slowly, sitting back:
 
@@ -2047,10 +2023,6 @@ Then he opened the notebook and wrote, slowly, sitting back:
 He looked at that until the letters stopped meaning anything. Then he wrote the line he'd been turning over and over since the fountain:
 
 *So keep it. Then what?*
-
-Under it, smaller:
-
-*11:04. Mio said 11.*
 
 He closed the notebook on the pencil and put the camcorder in its case and didn't open either of them again. Across the aisle and down the bus, Yachi's head had fallen sideways onto Kiyoko's shoulder.
 
@@ -2064,7 +2036,21 @@ Parents' cars were parked along the school wall with their engines running and t
 
 "Hi, Dad."
 
-Dad took the bag off his shoulder without asking and put it on his own. They walked. The street was empty and smelled of somebody's mosquito coil. At the corner by the shrine Dad said, "Mio waited up."
+Dad took the bag off his shoulder without asking and put it on his own. They walked. The street was empty and smelled of somebody's mosquito coil. Halfway up their hill Dad started humming, very low, the same few notes over and over.
+
+"What's that one?"
+
+Dad stopped. "The festival song." He walked on a few steps. "They have a stage at the festival. Every August. Anybody can go up and sing."
+
+"Have you?"
+
+"I walk past it."
+
+"You should."
+
+"Mm."
+
+At the corner by the shrine he said, "Mio waited up."
 
 "It's midnight."
 
@@ -2086,15 +2072,15 @@ The first page had a heading underlined twice: *THINGS HE DOES.* Under it was a 
 
 *1. Mouth (when lying). Since flu in February. Told the nurse lady.*
 
-*2. Rubs his eyes when they hurt. Right one more. Says it's nothing.*
+*2. Rubs his eyes when they go heavy. Right one more. Says it's nothing.*
 
 *3. Puts his hand on his knee when he is thinking about something sad. (Which knee? LEFT.)*
 
-*4. Feet stop before he knows where the ball is going. (The Tokyo setter saw. I knew already. The yard.)*
+*4. Feet stop before he knows where the ball is going. (The Tokyo setter saw.)*
 
 Under that, a line, and a second heading: *SCORE.*
 
-*Floor: 8.*
+*Floor: 7.*
 
 *Eyes: Sat 1, Sun 1. Sat till next game. Sun 1 rally. LESS.*
 
@@ -2102,25 +2088,17 @@ Under that, a line, and a second heading: *SCORE.*
 
 *Film: stop at 11.*
 
-At the bottom of the page, after a gap, in smaller writing, there was one more line:
-
-*5. Says "nothing" when it's something.*
-
 Nagi stood in the living room in his socks with the notebook in his hands.
 
-Number three. He'd caught himself at it on Saturday, at Fukurodani, looking at a 5 on somebody else's back, and taken his hand away, and thought that was the end of it.
+Number three. He'd caught himself at it on Saturday, in Tokyo, looking at a 5 on somebody else's back, and taken his hand away, and thought that was the end of it.
 
 For three months, at twenty, Satoshi had trained on a knee that hurt every single day. He'd put his hand on it on the bench, and on the bus, and in the changing room, over and over, and nobody on that team had ever written it down. He'd made sure nobody would look.
 
 Behind him Mom set a bowl on the table. He closed the notebook and put it back on the floor exactly where it had fallen, by Mio's hand, cover up, *NAGI* on top.
 
-Then he got one arm under Mio's knees and one under her back and picked her up, blanket and all. She was heavier than the last time, and she didn't wake. She made a small cross noise into his shoulder, the noise she made when Mom turned her light on in the mornings, and her hand closed on a fistful of his T-shirt and stayed there.
+Then he got one arm under Mio's knees and one under her back and picked her up, blanket and all. She was heavier than the last time, and she didn't wake. She made a small cross noise into his shoulder.
 
-He carried her up the stairs one at a time, slowly, and put her down on her bed and pulled the covers up over the brown blanket, and unhooked her hand from his shirt, one finger at a time.
-
-At the door he stopped.
-
-"Number five's right," he said.
+He carried her up the stairs one at a time, slowly, and put her down on her bed and pulled the covers up over the brown blanket.
 
 Then he went down and ate his soup. Mom sat across from him with her cold tea and watched him eat, and when he'd finished she took the bowl and said, "Bath," and he went.
 
@@ -2140,7 +2118,7 @@ Across the net, Kageyama's face stayed exactly as it was.
 
 Suga set it again. Hinata went up with his eyes open again. The ball went into the block.
 
-"I'll keep giving you the same one," said Suga. "Exactly the same, every time. That way the only thing that changes is you."
+"I'll keep giving you the same one," said Suga. "Exactly the same, every time."
 
 "Again."
 
@@ -2156,15 +2134,13 @@ Nagi had given Yachi the camcorder back before practice, at the club room door, 
 
 He'd been about to ask.
 
-"Yes," he'd said. "Please."
+"Film everyone," Kiyoko had said, from the club room door behind them. "Each person looks at himself first. Then Coach."
 
-Yachi had gone pink to the ears and run into the gym, and filmed the whole six-on-six, standing on the bench in the corner with her elbows tucked in.
+"Yes," Yachi had said, to both of them, and gone pink to the ears and run into the gym, and filmed the whole six-on-six, standing on the bench in the corner with her elbows tucked in.
 
 ---
 
-At 7:30, after practice, Nagi sat on the concrete step by the side door with the camcorder and the notebook and an alarm set for 8:15. The light over the side door had been broken since June. Yachi held the torch from Takeda-sensei's car over the page for him, a little too high, the way she held everything, while he counted stops in the margin.
-
-Inside, the gym lights went off bank by bank. Somebody was still in there; Nagi could hear a ball thudding against a wall. Then the side door opened, and Kageyama came out with his bag on his shoulder, and Hinata came out after him, fast.
+At ten to eight the gym lights went off bank by bank. The lamp over the side door had been broken since June. Kageyama came out under it with his bag on his shoulder, and Hinata came out after him, fast.
 
 "Kageyama."
 
@@ -2186,19 +2162,13 @@ Kageyama kept walking.
 
 "It doesn't need you to see!"
 
-Beside Nagi, Yachi was holding her breath, and the torch had gone still, pointing at the step.
-
-Nagi shut the camcorder. His hand had closed on the strap so hard his knuckles had gone white. He made it open.
-
 Hinata grabbed the front of Kageyama's shirt.
 
-Kageyama grabbed Hinata's arm. They stood there holding on, glaring, and Nagi thought it might stop there. Then Kageyama shoved, and Hinata shoved back, and they went sideways together into the bike rack with a crash that shook every bike in it, and Hinata swung, and Kageyama caught it on the shoulder, and they were on the ground.
-
-Nagi was on his feet. He'd put the camcorder into Yachi's hands without deciding to and gone two steps off the concrete.
+Kageyama grabbed Hinata's arm. They stood there holding on, glaring. Then Kageyama shoved, and Hinata shoved back, and they went sideways together into the bike rack with a crash that shook every bike in it, and Hinata swung, and Kageyama caught it on the shoulder, and they were on the ground.
 
 "OI!"
 
-Tanaka came out of the dark from the club room at a flat run, in his school trousers and his practice shirt with his tie in his fist, and yelled once, across the whole car park. Then he was on them. He got one hand in the back of Hinata's collar and the other in the back of Kageyama's, and stood up with both of them, and pulled them apart like two cats, and held them at arm's length while they kicked.
+Tanaka came around the corner of the gym at a flat run, in his school trousers and his practice shirt with his tie in his fist, and yelled once, across the whole car park. Then he was on them. He got one hand in the back of Hinata's collar and the other in the back of Kageyama's, and stood up with both of them, and pulled them apart, and held them at arm's length while they kicked.
 
 "Enough," said Tanaka, and this time it was quiet.
 
@@ -2216,37 +2186,15 @@ Tanaka let go of him too. Then he sat down on the kerb by the bike racks, heavil
 
 "Sit," he said.
 
-Hinata sat.
+Hinata sat, and put his head down on his knees. Tanaka stayed there next to him in the dark with his tie in his hand, looking at the gate.
 
-Tanaka stayed there next to him in the dark with his tie in his hand, looking at the gate.
-
-Nagi went back to the step and sat down next to Yachi, who was holding the camcorder against her chest so hard he thought the case might crack.
-
-"Are they going to be okay?" Yachi whispered.
-
-Nagi looked at the two shapes on the kerb. Hinata had put his head down on his knees. Tanaka had put one hand on the back of Hinata's neck and left it there.
-
-"They'll both be at practice tomorrow," said Nagi. "Still angry."
-
-"Is that good?"
-
-"It's better than one of them not coming."
-
-Yachi thought about that. Then she held the camcorder out to him.
-
-"Do you want to finish counting?"
-
-He took it, and opened the screen, and Monday's six-on-six came back up, frozen where he'd stopped it: a tiny figure in the back row with 13 on its back, heels coming down.
-
-He pressed play, and counted.
+At 8:10 Ukai came around the side of the gym with the keys, saw the two of them on the kerb, and stopped. He stood over them and said something to Hinata, quietly. Then he said, "Tanaka. Walk him home," at a normal volume, and Tanaka got up and picked up both bags, his own and Hinata's, and Hinata got up too, and they went out of the gate together, Hinata with his head down, Tanaka talking loudly about ramen.
 
 ---
 
-Ukai came out of the club room at 8:10 with the keys, saw the two of them on the kerb, and stopped.
+Nagi had been in the club room since half past seven, at the low table under the light, with the notebook, an alarm set for 8:15 and the camcorder, which Yachi had handed back to him after practice. Monday's six-on-six was frozen on the little screen where he'd stopped it: a tiny figure in the back row with 13 on its back, heels coming down. He pressed play, and counted stops in the margin.
 
-He went over to Tanaka and Hinata first and stood above them and said something too low for Nagi to hear. Then he said, "Tanaka. Walk him home," at a normal volume, and Tanaka got up and picked up both bags, his own and Hinata's, and Hinata got up too, and they went out of the gate together, Hinata with his head down, Tanaka talking loudly about ramen.
-
-Then Ukai came to the step.
+The door opened. Ukai came in with the keys.
 
 "Kiyose." He looked at the camcorder, at the notebook, at the pencil marks down the margin. "What's that?"
 
@@ -2254,11 +2202,11 @@ Then Ukai came to the step.
 
 "Stops."
 
-"Before I know where it's going, I go still. Their setter in Tokyo saw it and waited for it." Nagi turned the notebook so Ukai could read it in the torchlight. "Four out of seven right on Sunday. The three wrong were all him. Today, thirteen out of fourteen. But nobody today was looking for it."
+"Before I know where it's going, I go still. Their setter in Tokyo saw it and waited for it." Nagi turned the notebook around so Ukai could read it. "Four out of seven right on Sunday. The three wrong were all him. Today, thirteen out of fourteen. But nobody today was looking for it."
 
 Ukai read the margin all the way down, Sunday and Monday both. He stopped at the bottom of Sunday's page, where it said *So keep it. Then what?*, and stayed on it.
 
-Then he took the cigarette from behind his ear and turned it over in his fingers, the way he did when he was deciding whether a thing was worth the trouble.
+Then he took the cigarette from behind his ear and turned it over in his fingers.
 
 "Thursday," he said. "After practice. Bring that page."
 
@@ -2266,29 +2214,22 @@ Then he took the cigarette from behind his ear and turned it over in his fingers
 
 "My grandfather's." He put the cigarette back behind his ear and tapped the bottom line of the page once with one finger, *Then what?*, and went to lock the gym.
 
-Yachi switched the torch off. In the dark, the page was just a pale shape on Nagi's knee, and the last line on it was too small to read, and he didn't need to read it.
-
 **Continuity (ch 43)**
 
-- Nagi POV, Sunday evening (trip 1 ends) to Monday night. No eye. No status card.
-- **Bus home:** left Fukurodani 6:05. Hinata 3rd row right by the window; Kageyama back row left. Yamaguchi asleep on Nagi's arm from the 1st traffic lights. Notebook lines from Sunday: *Kenma saw it. Yesterday. Akaashi probably 1st. / 3 in a row off the same run. I went still on Yamamoto every time. Kuroo, Kai, then the dump. / Tried to keep moving. Worse.*
-- **Day 2 results (invented scores; canon: Karasuno lose the weekend):** Nekoma 17-25, Ubugawa 22-25, Nekoma 20-25, Fukurodani 16-25. Weekend: 8 games, 8 losses, 8 flying-fall lengths.
-- **Nasukogen service area, 9:20, Mio call** (the flyer): "8 times on the floor." Laughed once. **Eyes: once, 1st game, gone before the end of the next rally ("Less than yesterday").** **Kenma: "0... You were right." "I said."** (pays her ch 41 line.) "I stop... My feet go still 1st." **Mio: "You do that in the yard. After dinner... I watch you from the kitchen. Mom said leave him alone."** (ch 31: the yard stance.) Dad folds the paper smaller when worried; Nagi does his mouth when lying ("I told the nurse lady."; the nurse in ch 31's first-aid room at the Seijoh match; her notebook: *Told the nurse lady.*). Getting "a proper one. Like yours" (school notebook, 2 science pages torn out). **Doctor's rule (ch 36: an hour a day, not before bed): Mio: "Then stop at eleven. Eleven's the bus. Bed's after."** Takeda bought cold barley tea for everybody.
-- **Yachi and the camcorder (invented):** big silver *KARASUNO H.S. AV ROOM* camcorder, from Takeda, to film games for Ukai; she filmed Nagi "This morning, and after lunch too" "because you stand still a lot. Just before things happen. So I could always find you again." Nagi laughed. "Frame advance." "I used to have one."
-- **The tape (alarm set for 11:00):** last tape of himself Satoshi watched: a university semifinal the spring he was 20, turned off halfway. Eight years of other people (the 10,000 hours line was cut, Dec 11 reader batch 8; Dec 17, Ganesh's answer to 02: the tidy receiver is "He'd spent eight years fast-forwarding past it.", no count). **The stop: heels down both at once, then knees, then hands; head never moves; 3 frames (~0.1 s at 30 fps), then he goes** ("like a dog that has heard its name"). **Sunday morning: 7 stops before he started hiding them: 4 right (the Yamamoto dig + 3 unnoticed), 3 wrong (Kuroo quick, Kai pipe, dump; all after the timeout, all off Yamamoto's run).** Kenma's chin low toward the back row, holding 1 frame at the top for Nagi's heels. The rocking: the figure "bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, and never once stood still." The careful afternoon game: "never early, and never wrong, and never anything."
-- **11:04:** hunched, thumb on rewind; **the 11:00 alarm said *Alarm dismissed*; he'd turned it off himself without remembering** (Satoshi's 3:14 a.m. desk). Took his thumb off, sat back, near-far with the far lights ("He did the same thing at home for his eyes, with a long string and Dad holding the far end."; bible: Brock string, Dad holds the far end). Notebook: *Heels down, both at once. Then knees, then hands. Head never moves. 3 frames, then I go. / Kenma waits at the top for my heels. / 7 stops. 4 right. 3 wrong. The 3 wrong were all Kenma, all after he'd seen it. / The stop is where the early comes from. Rocking kills it. Being careful kills it too. / So keep it. Then what? / 11:04. Mio said 11.*
-- **Home:** bus at the gate 11:52; **Dad on foot** (never drives where he can walk), carried the bag; "Mio waited up." "Till 11:20." Mom (cardigan, cold tea) hand on his cheek, looked at his eyes, heated miso soup; after: "Bath."
-- **Mio's notebook** (pale blue, 2 pages torn out, *NAGI* in marker): *THINGS HE DOES. 1. Mouth (when lying). Since flu in February. Told the nurse lady. 2. Rubs his eyes when they hurt. Right one more. Says it's nothing. 3. Puts his hand on his knee when he is thinking about something sad. (Which knee? LEFT.) 4. Feet stop before he knows where the ball is going. (The Tokyo setter saw. I knew already. The yard.)* *SCORE. Floor: 8. Eyes: Sat 1, Sun 1. Sat till next game. Sun 1 rally. LESS. Laughed: Sat 1, Sun 1. Film: stop at 11.* *5. Says "nothing" when it's something.* Nagi had caught his hand on his knee at Fukurodani (ch 41); Satoshi's 3 months of knee pain at 20 ("He'd made sure nobody would look"). Put it back where it fell; carried her to bed (her fist in his T-shirt): "Number five's right."
-- **Monday practice:** flat. Ukai put Hinata and Kageyama on opposite teams. Suga set Hinata a flat fast quick; **Hinata's eyes-open swings: into the net, into the block, 6 tries; Kageyama's face didn't move**; Ukai moved everybody around. Nagi returned the camcorder with a bow; Yachi: "Should I... film it again? This week?" "Yes. Please." She filmed the 6-on-6 standing on the bench.
-- **The fight (canon ch 82, Hinata's and Kageyama's; wording invented), 7:30 to 8:00 outside, side-door light broken since June:** Yachi holding Takeda's torch; Nagi had an alarm for 8:15. Hinata: "Just once more. With my eyes open." Kageyama: "The quick works because you don't look... It's impossible... I'm not changing it." Hinata: "Then I'll never be able to fight by myself!... I want to see." "It doesn't need you to see!" Physical (shirt, shove, bike rack, ground). Nagi's hand white on the strap; 2 steps off the step. **Tanaka: "OI!" at a run, then both collars: "Enough... Not with your hands... Kageyama. Go home."** Kageyama left (red mark on his cheekbone). Tanaka sat on the kerb with Hinata, hand on his neck. Nagi went back to the step. Yachi: "Are they going to be okay?" "They'll both be at practice tomorrow. Still angry." "Is that good?" "It's better than one of them not coming."
-- **Monday tape: 13 of 14 stops right** (nobody looking for it).
-- **Ukai 8:10:** went to the kerb 1st ("Tanaka. Walk him home."; Tanaka carried both bags, talked loudly about ramen). Read Nagi's margin; stopped on *So keep it. Then what?* **"Thursday. After practice. Bring that page." "Where are we going?" "My grandfather's."** Tapped *Then what?*
-- Next: Ch 44 "Ikkei" (Nagi): Thursday at Ukai Ikkei's (Hinata's own tempo lessons with Ikkei are canon and separate; Keishin takes Hinata). Ikkei on looking at what can't happen; the stop. Kageyama back from Oikawa: "He asked if you still squint." Hinata and Kageyama not speaking (canon: about 3 weeks).
-- Editorial pass (Dec 5, light): numbers to words per the Dec 4 rule (jersey "13", scores, clock times, "8 a.m.", and the notebook entries keep digits; notebook lines word for word). Fixes: "nobody talked at all" (for "nobody said anything at all"); "the pencil he'd had behind his ear on the bench against Nekoma" (for "onto the Nekoma bench", which read as Nekoma's bench); "He hadn't seen it for himself."; the trucks "stood in a long dark row" (for "were parked in a long sleeping row"); Mio "I told the nurse lady." (setup is far back; her notebook's word); Mio "Eleven's the bus. Bed's after." (for "That's not bed. 11's the bus.", a negative parallelism); Yachi hands over the camcorder "with both hands, very carefully" (for "as if it might be sick on him"); "as if somebody had cut the strings" cut (strained figure); the rocking rally now matches ch 42 ("got there late, and the ball went off its arms into the bench", for "reached, and missed"); "He was holding the camcorder up close to his face." (active); "He did the same thing at home for his eyes, with a long string and Dad holding the far end." (the old "The way Dad held the string at the other end." had no setup on the page); "Nagi shut the camcorder." (two "closed" in a row); "Number five's right," he said. (cut "to the dark room"). Attempt 2 (checker): "for nine years" kept; Hinata "shaking all over." (simile cut); "still tired from the weekend, in their heads as much as their legs"; "the kind no coach ever asked about on a Tuesday morning"; "got to it late"; "six-on-six" (three).
-- Count check against ch 42: Sunday's seven stops (four right, three wrong) fit ch 42's rallies. The four right: the 12-8 rally (Nagi serving), Kai's pass and Tora's kill at 12-9, the 13-9 dig, and the 14-10 rally; ch 42's cooldown test at 14-9 has no stop. Kenma's "seen it twice now" at the 15-10 timeout counts the 13-9 dig and Bokuto's ball on Saturday; he wasn't watching Nagi's feet in the other three. The three wrong are 16-10, 17-10, 18-10; the rocking is 19-10.
-- **The eye is grounded (Dec 4 rule):** the eye never fires on the page. Nagi tells Mio it fired once in the first game (ch 42's 13-9 dig; the cost was a warm sting, two hard blinks and a thumb to the right eye), gone before the end of the next rally. The tape shows only his body: heels, knees, hands, three frames. No image, no "ghost"; nobody notices anything. "a pale shape" in the last paragraph is the notebook page in the dark.
-- Cultural and volleyball first uses: nothing new needs a gloss. Service area (the scene says what it's for), barley tea, miso soup, mosquito coil, -kun, -san, -sensei, club room, quick, pipe, dump, flying falls were plain or explained earlier; "frame advance" is said in the scene ("it went one picture at a time").
-- Medium editorial pass (Dec 10): plainer narration (a few decorative figures cut, filler gestures and repeated stage business trimmed, fragment runs joined, one passive and one hard-to-read line fixed, Asahi named at the 12-8 substitution); every quoted line above and the notebook entries untouched.
+- Nagi POV, Sunday July 8 evening (trip 1 ends) to Monday July 9 night; one short scene of Hinata, Kageyama and Tanaka's own (the fight), Nagi not in it. No eye on the page. No status card.
+- **Bus home:** left **Nekoma High** 6:05 (H-068: **lost seven games out of eight**, won game 4 on Saturday; **seven lengths** of flying falls). Hinata 3rd row right by the window; Kageyama back row left. Yamaguchi asleep on Nagi's arm. Notebook lines from Sunday: *Kenma saw it. Yesterday. Akaashi probably 1st. / 3 in a row off the same run. I went still on Yamamoto every time. Kuroo, Kai, then the dump. / Tried to keep moving. Worse.*
+- **Sunday results (invented scores):** Nekoma 17-25, Ubugawa 22-25, Nekoma 20-25, Fukurodani 16-25.
+- **Nasukogen service area, 9:20, Mio call:** "You lost all of them." "That's seven... Seven times on the floor." **Eyes: "They went heavy for a bit"** (Sunday, first game, gone within a rally). Kenma: "You were right." "I said." "I stop... My feet go still first." Mio: Dad folds the paper smaller when worried; Nagi does his mouth when lying ("I told the nurse lady."); "And your feet. I'm writing it down." **Doctor's rule (ch 36): "Then stop at eleven. Eleven's the bus. Bed's after."** Takeda-sensei bought cold barley tea for everybody.
+- **Yachi and the camcorder:** big silver *KARASUNO H.S. AV ROOM* camcorder from Takeda-sensei, to film games for Ukai. "You were the easiest... you stand still a lot. So I could always find you again." Nagi laughed.
+- **The tape (alarm 11:00):** first frames the gym ceiling. Last tape Satoshi watched of himself: a university semifinal at 20, turned off halfway. "He'd spent eight years fast-forwarding past it." **The stop: heels down both at once, then knees, then hands; head never moves; 3 frames, then he goes.** H-071: the tape shows heels and timing only, filmed from Karasuno's side; nothing of eyes or Kenma's gaze. H-070: it confirms his guess. Sunday morning: 7 stops before he started hiding them: 4 right, 3 wrong (all Kenma, all after he'd seen it, all off Yamamoto's run). Kenma at the top "holding there one frame longer than he needed. He was waiting for Nagi's feet." "One was the dig on Kuroo's cross." The rocking rally; the careful afternoon game.
+- **11:04:** hunched, thumb on rewind; *Alarm dismissed* (he'd turned it off himself). Notebook ends *So keep it. Then what?*
+- **Home (FAMILY, Ganesh's festival-song beat):** bus at the gate 11:52; Dad on foot, carried the bag, humming up the hill. "What's that one?" "The festival song." "They have a stage at the festival. Every August. Anybody can go up and sing." "Have you?" "I walk past it." "You should." "Mm." **H-106:** at the corner by the shrine (their hill, near home): "Mio waited up." "Till 11:20." Mom: cold tea, miso soup, "Bath."
+- **Mio's notebook** (pale blue, *NAGI* in marker): *THINGS HE DOES. 1. Mouth (when lying). Since flu in February. Told the nurse lady. 2. Rubs his eyes when they go heavy. Right one more. Says it's nothing. 3. Puts his hand on his knee when he is thinking about something sad. (Which knee? LEFT.) 4. Feet stop before he knows where the ball is going. (The Tokyo setter saw.)* *SCORE. Floor: 7. Eyes: Sat 1, Sun 1. Sat till next game. Sun 1 rally. LESS. Laughed: Sat 1, Sun 1. Film: stop at 11.* Satoshi's three months on a bad knee at 20 ("He'd made sure nobody would look"). Nagi put the notebook back where it fell and carried her to bed.
+- **Monday practice:** Ukai put Hinata and Kageyama on opposite teams. Suga set Hinata a flat fast quick: "I'll keep giving you the same one. Exactly the same, every time." Hinata's eyes-open swings failed. Nagi gave Yachi the camcorder back with a bow; "Should I... film it again?" **H-108: Kiyoko: "Film everyone. Each person looks at himself first. Then Coach."** Yachi filmed the six-on-six from the bench, handed the camcorder back after practice.
+- **The fight (canon ch 82; theirs; Nagi not there), 7:50, bike racks under the side-door lamp (broken since June):** "Just once more. With my eyes open." / "The quick works because you don't look... It's impossible... I'm not changing it." / "Then I'll never be able to fight by myself!... I want to see." / "It doesn't need you to see!" Shirt, shove, bike rack, ground. **Tanaka came around the gym at a run: "OI!", both collars, "Enough... Not with your hands... Kageyama. Go home."** Kageyama left (red mark on his cheekbone). Tanaka sat on the kerb with Hinata. **Ukai 8:10** said something quietly to Hinata; "Tanaka. Walk him home." (both bags, ramen). Nagi learns of it later (ch 44: they aren't speaking).
+- **Club room:** Nagi counting since 7:30, alarm 8:15; Monday 13 of 14 stops right ("nobody today was looking for it"). Ukai with the keys read the margin, stopped on *So keep it. Then what?*; **"Thursday. After practice. Bring that page." "Where are we going?" "My grandfather's."** Tapped *Then what?*, went to lock the gym.
+- **Dec 17 gate cuts:** Mio's yard lines and "I knew already. The yard."; Yachi's "Just before things happen."; Kenma's chin toward the back row (a camcorder can't show it); *11:04. Mio said 11.*; Mio's fist in his T-shirt; "Nobody gave that player the ball at twenty-four all."; Nagi and Yachi on the step watching the fight, "They'll both be at practice tomorrow" / "better than one of them not coming", the torch; Takeda-sensei's speech, the frame-advance exchange, "Number five's right", the dog simile, the string line, the final torch paragraph.
+- Next: Ch 44 "Ikkei" (Nagi): Thursday at Ukai Ikkei's. Kageyama back from Oikawa: "He asked if you still squint." Hinata and Kageyama not speaking (canon: about three weeks).
 
 ## Chapter 44: Ikkei
 
@@ -2314,7 +2255,7 @@ Noya gave this serious thought. "So tempo's a bit."
 
 He didn't tell anybody else. He said the word all through Wednesday, to the ball, to the wall, to his own hands in the receive line. He jumped differently, too, in the spike drills, a little later than before, as if he was listening for something before he went. Sometimes it worked and mostly it didn't, and every time it didn't he went straight back to the end of the line without a word to anybody.
 
-He and Kageyama still weren't speaking. They were at practice, both of them, every morning and every evening, just as Nagi had told Yachi they'd be, except on Tuesday evening, when Kageyama had left early too, separately, ten minutes after the van. They worked hard at not speaking. If Kageyama was setting at the near court, Hinata hit at the far one. If they passed each other at the water bottles, they both looked at the bottles.
+He and Kageyama still weren't speaking. They were at practice, both of them, every morning and every evening, except on Tuesday evening, when Kageyama had left early too, separately, ten minutes after the van. They worked hard at not speaking. If Kageyama was setting at the near court, Hinata hit at the far one. If they passed each other at the water bottles, they both looked at the bottles.
 
 Nagi kept out of it.
 

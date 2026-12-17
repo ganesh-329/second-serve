@@ -476,3 +476,8 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 ### Ch 42 (Read, Kenma)
 - Host is Nekoma High (H-065): Kenma's corner in his own gym, the train home, Nekoma's first years on the net. H-069: the 12-9 to 13-9 kill is Fukunaga's, the later dig is off Tora. Kenma's "failing a test" (H-060).
 - Invented-beat gate: cut Yachi at the door and Kenma's "She's been filming you" handover (ch 43 has Yachi give Nagi the camcorder herself), Kuroo's warmth, the controller simile mid-rally, the May feet callback, the across-the-gym hearing, "the way Nekomata stood", the mind-reading line in game 2, Nekomata's "Play your own game." Kept: "So it's not mine." / "Maybe not."; "It was fun." / "It was a penalty." / "I know."; "the most boring 13 had ever been."
+
+### Ch 43 (Tape)
+- The fight was seen from the step by Nagi and Yachi (chance witnessing; Nagi explaining it after). Now a short scene of theirs; Nagi is in the club room for his own reason (counting stops) and meets the result later. Options: (a) keep Nagi on the step, (b) fight off the page, (c) their own scene. Chose (c): it is a canon turning point that belongs to Hinata, Kageyama and Tanaka.
+- Three stacked clues to the stop (Kenma, Mio's yard, Yachi) cut to one: Kenma, on the tape.
+- Dad's walk uses Ganesh's approved festival-song beat, three lines, "You should." "Mm."
