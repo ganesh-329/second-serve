@@ -1,6 +1,6 @@
 # Sources for RULES_2012.md
 
-All read on Dec 17, 2026 through a web reader. **No copies are saved here.** Ganesh has a standing rule, "Ask me before this: Download anything", so I read the PDFs online and recorded what I read instead of downloading them (prompt 01 allows this: "If you can't download it, record the URL and what you read"). If Ganesh says yes, the four PDFs marked * can be saved here in a later commit.
+All read on Dec 17, 2026 through a web reader. **No copies are saved here.** Ganesh has a standing rule, "Ask me before this: Download anything", so I read the PDFs online and recorded what I read instead of downloading them (prompt 01 allows this: "If you can't download it, record the URL and what you read"). Ganesh said yes on Dec 17, but this session's network refuses the four hosts marked * (403, host not allowed), so the files are still missing. They can be saved here once those hosts are allowed for this environment, or from copies Ganesh drops in the project files.
 
 | Short name | What it is | URL |
 | --- | --- | --- |
