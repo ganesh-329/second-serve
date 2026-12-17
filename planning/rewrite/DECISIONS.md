@@ -121,3 +121,10 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - H-004: kept the freeze and the miss; he now gets two steps and the ball lands "a long way past Nagi's reaching arms", so the first firing shows he can't act on it yet (CORE: he freezes the first time).
 - H-005: the rally at 22-20 had Hinata's side attacking off Nagi's side's serve receive. Chose Yamaguchi's nerves as the cause ("came off his arms too hard and went straight back over the net, an easy free ball"), since his nerves are already on the page; the score is unchanged.
 - Banned repeats removed ("walked back to his spot", "went back to his own spot", "For a long second"); Continuity's eye entry updated to match.
+
+### Ch 6 (REVISE), Dec 17
+- The search sits before dinner and starts as Satoshi's habit of putting a match on; the trigger is a four-season-old V.League match full of faces he should know. Club and university give nothing; the setter's name gives a namesake. Scene plan with the options is in the card.
+- Kept the namesake in Kobe (SATOSHI.md, approved). The checker noted Kobe is near Satoshi's Osaka; nothing on the page suggests a relative, and the club and university finding nothing settles it.
+- Length 4,099 against a card target of about 4,500: the new scene and wall beat earn about 600 words, and nothing else in the chapter needed more. No padding.
+- Plan item 1 is now 200 wall passes a day (was 300), to match ch 1's two hundred and the ladder's /200.
+- Checker fixes: "these new eyes" (the guess, once), "Mio came into his room", "Hinata's cut in set 1", the old volleyball from the hall cupboard (not "beach ball"), the PC scene reordered, three "the way" comparisons cut to one, "Jump too early on almost every set".

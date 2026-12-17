@@ -2652,7 +2652,7 @@ Hinata lunged, grabbed his hand with both of his, and shook it hard. "GOOD GAME!
 
 "Tsukki!" Yamaguchi hovered beside them, looking from one to the other.
 
-Nagi stood there and laughed until his stomach hurt. It was the first time since 20-16 in set 1 that his eyes felt normal.
+Nagi stood there and laughed until his stomach hurt. It was the first time since Hinata's cut in set 1 that his eyes felt like his own.
 
 Daichi walked over from the sideline and looked at Tsukishima, who'd got his hand back and was wiping it on his shorts.
 
@@ -2682,7 +2682,7 @@ Daichi waited.
 
 "Four," said Nagi. "You're being generous."
 
-"Mm," he said. "Good."
+"Mm," said Daichi. "Good."
 
 He went to talk to Tanaka.
 
@@ -2702,9 +2702,9 @@ Nagi sat down beside him.
 
 "I'm not good at anything," he said, fast and low, to the towel. "Tsukki's good at blocking. He's always been good. I'm just... there."
 
-Nagi thought about what to say to that. A coach would have had a speech. Satoshi had heard every speech there was, and none of them had ever helped.
+A coach would have had a speech ready for that. Satoshi had heard every speech there was, and none of them had ever helped.
 
-"You were good at mopping," he said.
+"You were good at mopping," Nagi said.
 
 Yamaguchi made a sound that was nearly a laugh.
 
@@ -2762,7 +2762,7 @@ Hinata already had his on and was running laps of the gym with his arms out like
 
 The gym door banged open.
 
-A small man in glasses and a cardigan over a shirt and tie came in at a near run, waving a sheet of paper. His hair was a mess. He was about Hinata's height and looked barely older than the third years, though he was apparently a teacher.
+A small man in glasses and a cardigan over a shirt and tie came in at a near run, waving a sheet of paper. His hair was a mess. He wasn't much taller than Hinata, and he looked barely older than the third years, though he was apparently a teacher.
 
 "Everyone! I have news!"
 
@@ -2832,7 +2832,7 @@ His father looked at the price on the box. He took his wallet out and counted it
 
 "Knee pads," said his father again, to the man, and the man brought down a pair in black.
 
-On the way home, at the konbini by the shrine, Nagi stopped. "One minute," he said, and went in, and came out with a cheap gray notebook with a plain cover, 120 yen. His father didn't ask.
+On the way home, at the konbini by the shrine near the top of their hill, Nagi stopped. "One minute," he said, and went in, and came out with a cheap gray notebook with a plain cover, 120 yen. His father didn't ask.
 
 They walked the rest of the way with the bag between them. At the top of the hill, outside the house with the dog, his father said, "Did you win?"
 
@@ -2842,7 +2842,7 @@ They walked the rest of the way with the bag between them. At the top of the hil
 
 "21 to 25. In the second set. We lost the first one too."
 
-"Mm. Four points." His father thought about it. "You only need to win by two."
+"Mm. Four points." His father did the sum in his head. "You only need to win by two."
 
 "I know."
 
@@ -2854,9 +2854,45 @@ His father nodded at the gate. Then he went in.
 
 ---
 
-His mother put an extra piece of grilled mackerel on his plate at dinner. Mio watched him eat it with narrowed eyes. She'd seen the new jacket on the back of his chair and the shoe bag by the door.
+The family computer lived on a low desk in the corner of the living room, beside the phone. It was old and loud, and it took most of a minute to wake up. In the kitchen the mackerel was spitting under the grill, and Mio was setting out the bowls with a lot more noise than bowls needed.
 
-She came into his room at nine without knocking, in her pajamas, with a pudding cup she was clearly planning to eat in front of him.
+On a video site he clicked the first V.League match that ran longer than an hour, whoever was playing. It was four seasons old by the date under it, filmed by somebody high in the stands, and the sound was mostly one drum.
+
+It was the oldest habit he had. For eight years Satoshi had come home from wherever he'd been and put a match on, the way other people put on the radio.
+
+He watched most of a set with his chin on his hand. The players were good. He didn't know any of them.
+
+At 19-17 he paused it on a hitter's shoulder, as he'd paused ten thousand hitters, and looked at the frozen picture. The arm was halfway back. The number on the shirt was 4. The face was the face of a man he had never seen.
+
+Every new analyst learned the league's old seasons from the tape the club kept in a cupboard, and Satoshi had too. A match from four years ago should have been full of faces he knew.
+
+He opened a new window and typed the name of Satoshi's club, the one that had phoned after the rehab year. He pressed Enter.
+
+There was nothing that was a volleyball club.
+
+He typed the name of the university. The search gave him a list of other universities with names a little like it, and nothing else.
+
+He sat back. In the kitchen his mother turned the fish over, and it hissed.
+
+There was one more name. He typed it slowly: the setter, who had looked at him across a gym and decided he was the one. For two years Satoshi had said that name more often than his own.
+
+This time there was a result. A man of about fifty in a gray suit stood smiling in front of an office building in Kobe. He sold insurance, for families and small businesses. He had the same name, written in the same characters. He had a kind, ordinary face and a tie with small anchors on it.
+
+Nagi looked at the photo. The man went on smiling at him.
+
+"Nagi!" Mio called from the kitchen. "Dinner!"
+
+He didn't move. In the other window, the hitter was still waiting with his arm halfway back.
+
+"NAGI. Mom says now."
+
+He closed the window with the man in it. Then he closed the match. The screen went back to the blue desktop and the clock in the corner, and he got up and went to the table.
+
+His mother put an extra piece of grilled mackerel on his plate. Mio watched him eat it with narrowed eyes. She'd seen the new jacket on the back of his chair and the shoe bag by the door.
+
+After dinner he took the old volleyball from the hall cupboard out to the side of the house and did his two hundred against the wall by the gas meter. He had played two sets that morning and practiced all afternoon, and he felt it in his thighs every time he bent his knees. He counted the clean ones under his breath.
+
+Mio came into his room at nine without knocking, in her pajamas, with a pudding cup she was clearly planning to eat in front of him.
 
 He was at his desk. The jacket was hanging on his chair. She looked at it.
 
@@ -2886,9 +2922,9 @@ Nagi looked at her. She was looking at the tag.
 
 When she'd gone, he sat at the desk with his hands flat on it and looked at them.
 
-They were steady. His eyes felt fine now, just tired. He thought about the gym going quiet, and everything about Hinata reaching him at once, and his own eyes, which he'd asked at match point and which had given him nothing.
+They were steady. His eyes felt fine now, just tired. He went over it again: the gym going quiet, and everything about Hinata reaching him at once, and his own eyes, which he'd asked at match point and which had given him nothing.
 
-His eyes had always been good. Eight years of watching film had made them better, and maybe all that work had changed something behind them. But this was more than work could do. Maybe whatever had brought him back had done something to them too. He couldn't tell which, and there was nobody he could ask.
+Satoshi's eyes had always been good, and eight years of watching film had trained the way he saw. This was more than training could do. Maybe whatever had brought him back had done something to these new eyes as well. He couldn't tell, and there was nobody he could ask.
 
 His heart went fast, once, hard, against his ribs. He let it.
 
@@ -2898,7 +2934,7 @@ Then something older came up under it, from the analyst room at 2 a.m.: a patter
 
 He opened the gray notebook and wrote the date at the top of the first page. Under it he started to write a name, and wrote it in the wrong characters, 日名田, because he'd only ever heard it shouted, and crossed it out and wrote it again in kana. Under that he drew Hinata's run-up in arrows, three of them, the last two almost on top of each other.
 
-> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw everything on the hitter at once, hitting arm first. Knew the swing about 1 blink early. Froze. Then moved, too slow. Swing went deep left.
+> **Event 1.** Set 1, 20-16. *Hinata*, freak quick, 1st time. Gym went silent. Saw everything on the hitter at once, hitting arm first. Knew the swing about 1 blink early. Froze. Then 2 steps. Ball landed deep left, well past me.
 >
 > **Event 2.** Set 1, 23-20. *Hinata*, cut-across freak quick. Same thing. Moved before contact. Dug it.
 >
@@ -2912,11 +2948,15 @@ He sat back.
 
 So it came when something outran his head. He couldn't train it directly. Fine. He'd train everything around it.
 
+He turned the page and wrote down the rest of what was wrong with him.
+
+> **Slow.** Feet late on every serve. Platform opens on the left. Jump too early on almost every set. Legs gone by the middle of set 2. *Wall: 118/200.*
+
 > **Plan.**
 >
-> 1. **It shows the swing. The body has to get there.** Receiving: 300 wall passes a day. Footwork: last 2 steps, 100 reps. Before school and after.
+> 1. **It shows the swing. The body has to get there.** Receiving: 200 wall passes a day. Footwork: last 2 steps, 100 reps. Before school and after.
 > 2. **Read without it.** Watch the setter's hands, then the hitters' shoulders and feet. Played the ball I could see at 22-19 and 16-19. Chart 1 hitter every practice.
-> 3. **Make the model faster,** so less outruns it. Old V.League pro matches on the family PC. 10 minutes off every hour, for the eyes.
+> 3. **Make the model faster,** so less outruns it. Old V.League matches on the family PC, any teams. 10 minutes off every hour, for the eyes.
 > 4. **Recovery is training.** 8 hours of sleep. Rice every meal, more than I want. Milk or eggs within an hour of practice. No canned coffee. 1 rest day a week.
 > 5. **Approach.** Wait for the ball to stop. Count 1. 50 swings at the side wall every night.
 
@@ -2950,15 +2990,18 @@ Tomorrow was Sunday. He set his alarm for 4:15, and looked at number 4 in the no
 
 **Continuity (ch 6)**
 
+- Rewrite Dec 17 (prompt 05, REVISE): H-103 (Ganesh's call), the search, H-106 (the konbini by the shrine near the top of their hill), GENIUS_GAP ladder line *Wall: 118/200.* under *Slow.*, and line fixes (Takeda-sensei "wasn't much taller than Hinata"; Dad "did the sum in his head"; "Hinata's cut in set 1"; the eyes guess now "these new eyes", given once).
+- The search (NEW, H-103; SATOSHI.md): Saturday before dinner, the family computer on a low desk in the living-room corner beside the phone. Satoshi's oldest habit: he clicks the first V.League match over an hour long on a video site, any teams, four seasons old, filmed from the stands, one drum. He knows none of the players; paused at 19-17 on a hitter's shoulder (shirt number 4). He types Satoshi's club (the one that phoned after the rehab year): no volleyball club. The university: only a list of names a little like it. The setter's name: a stranger, a man of about fifty in a gray suit in front of an office building in Kobe, selling insurance to families and small businesses, same name in the same characters, a tie with small anchors. Mio calls him to dinner twice ("NAGI. Mom says now."). He closes the man's window, then the match, and goes to the table. No line says what it means; nobody names anyone; nobody sees; he never looks again (plants ch 54 "Nobody's heard of him"; Arc 4 continuity "nobody looks him up").
+- After dinner: his two hundred with the old volleyball from the hall cupboard at the side wall by the gas meter (ch 1), counting the clean ones under his breath; the number appears only in the notebook.
 - Revised Nov 14 (revision pass of ch 1 to 31). Title changed from "One touch". No status card.
-- Canon: set 2 to Hinata's side 25-21 (3v3 won 2-0, 25-23 and 25-21); Kageyama uses Hinata to drag the block and frees Tanaka; Tsukishima: "We can't block both. So we pick." [memory, unverified]; the forced handshake and Tsukishima's list (ignored the captain, started their own match, knocked off the wig); Daichi to Tsukishima: "You got pretty serious out there, though."; 10 plus 10 vs 10 times 10 [memory, unverified wording]; team jackets from Kiyoko; Takeda's entrance and the Seijoh practice match next Tuesday, with the condition that Kageyama sets the whole match; Kageyama bows to Sugawara (unheard).
+- Canon: set 2 to Hinata's side 25-21 (3v3 won 2-0, 25-23 and 25-21); Kageyama uses Hinata to drag the block and frees Tanaka; Tsukishima: "We can't block both. So we pick." [memory, unverified]; the forced handshake and Tsukishima's list (ignored the captain, started their own match, knocked off the wig); Daichi to Tsukishima: "You got pretty serious out there, though."; 10 plus 10 vs 10 times 10 [memory, unverified wording]; team jackets from Kiyoko; Takeda-sensei's entrance and the Seijoh practice match next Tuesday, with the condition that Kageyama sets the whole match; Kageyama bows to Sugawara (unheard).
 - Divergence (ours): Daichi asks Nagi too. Nagi: "I wanted to win. More than I thought I would." "I was late on every quick but one. And I couldn't pass Kageyama's serve." "Four. You're being generous." "Mm. Good." (Daichi lets it go.) Set 2 rallies are the fic's own: 8-10 to 10-10 (Nagi's line, roll shot); 10-13 Tsukishima stuffs Tanaka; 11-13 Tsukishima serves, the decoy, 11-14; "we pick"; 11-15 Hinata over Yamaguchi; 12-15 antenna; 14-17 Tsukishima stuffs Tanaka; 16-19 Nagi digs Tanaka's line on a read, 17-19; 21-24 match point on Tanaka's serve, Hinata cross, 21-25.
 - The eye: never fires in set 2; at match point (21-24) Nagi asks it and gets nothing (no later chapter quotes this moment). He moves "ready for both", a step short both ways. Nagi never calls Tsukishima's blocks (ch 4); he reads Tanaka on his own and digs him at 16-19.
 - Yamaguchi on the bench: "I set badly." "Nobody asked you to set before Friday." "Every point I scored today came off your sets. All five." "I'm not good at anything. Tsukki's good at blocking... I'm just... there." "You were good at mopping." "You beat me by four meters on Wednesday." "You're so weird." "The thirtieth was better than the first." Tsukishima turns his music down.
-- Seijoh news: Sugawara: "That's fine. That's good, actually. It's Seijoh. They want our best setter. So they'll get him." (hand on Kageyama's shoulder; Kageyama can't look at him). Takeda: a team "is decided in all the days before, by who turns up... You've all been turning up at five in the morning... Sawamura-kun told me."
+- Seijoh news: Sugawara: "That's fine. That's good, actually. It's Seijoh. They want our best setter. So they'll get him." (hand on Kageyama's shoulder; Kageyama can't look at him). Takeda-sensei: a team "is decided in all the days before, by who turns up... You've all been turning up at five in the morning... Sawamura-kun told me."
 - Kiyoko: "Kiyose." "Thank you, Shimizu-senpai." (He says "Kiyoko-san" by arc 3.) Satoshi's navy university jacket, name on the sleeve, 2 years, then the hospital, then a box at the back of a cupboard (ch 39's #5 navy on white).
 - Dad keeps the shoe promise: waits at the gate at 5:40; the sports shop on the 2nd floor over a pharmacy by the station; size 28; "Wing spiker. I want to be. I jump a lot."; Dad pays in notes, buys the knee pads too ("Knee pads," twice). "Did you win?" "Lost." "By how much?" "21 to 25. In the second set. We lost the first one too." "Mm. Four points." "You only need to win by two." (he's been reading the rules). Practice ran till 5:30. "Thank you, Dad. For the shoes."
-- The notebook: cheap gray, 120 yen, the konbini by the shrine (ch 28, ch 35). Page 1: the date; Hinata's name 1st written in the wrong characters (日名田), crossed out, then kana. Event 1, Event 2, Cost (about 3 minutes of depth), Never fired (including when asked at match point), Pattern (both on Hinata; faster than his model; after he'd stopped watching for it), the Plan: 1 receiving (300 wall passes, 100 footwork reps), 2 read without it, 3 film with 10-minute eye breaks, 4 "Recovery is training" underlined twice, 5 approach (count 1, 50 swings a night). *Aoba Johsai. Tuesday. They asked for Kageyama by name.* (5 plan items; the ledger's 4 is not cited later.) Run-up arrows on page 1 (ch 35). Alarm 4:15 set for Monday (Sunday off, per item 4).
+- The notebook: cheap gray, 120 yen, the konbini by the shrine (ch 28, ch 35). Page 1: the date; Hinata's name 1st written in the wrong characters (日名田), crossed out, then kana. Event 1 (froze, then 2 steps, the ball deep left well past him; matches ch 5), Event 2, Cost (about 3 minutes of depth), Never fired (including when asked at match point), Pattern (both on Hinata; faster than his model; after he'd stopped watching for it), *Slow.* (feet late on every serve, platform opens on the left, jumps too early on almost every set, legs gone by the middle of set 2, *Wall: 118/200.*; faults only, never fixes, GENIUS_GAP), the Plan: 1 receiving (200 wall passes a day, 100 footwork reps), 2 read without it, 3 old V.League matches on the family PC, any teams, with 10-minute eye breaks, 4 "Recovery is training" underlined twice, 5 approach (count 1, 50 swings a night). *Aoba Johsai. Tuesday. They asked for Kageyama by name.* (5 plan items; the ledger's 4 is not cited later.) Run-up arrows on page 1 (ch 35). Alarm 4:15 set for Monday (Sunday off, per item 4).
 - Satoshi's knee: trained through 3 months of pain and told nobody (Soul sheet; ch 29).
 - Mio: "Do they take it back if you quit?" "Probably." "So you have to keep it." "Golden Week's in three weeks." The diary: "Of my enemies." "Am I in it?" "Page one." "Good."
 - Alarm now 4:15 (Arc 2, Arc 3).
