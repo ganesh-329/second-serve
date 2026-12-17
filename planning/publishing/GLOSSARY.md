@@ -130,6 +130,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Dump.** The setter tipping the ball over on the second touch instead of setting it.
 
+**End blocker.** The blocker at either end of a block, nearest the antenna. Hitters aim at his outside hand to tool the block.
+
 **End line.** The back line of the court. Players serve from behind it.
 
 **Feint.** Swinging as if to hit hard, then tipping the ball softly at the last moment.

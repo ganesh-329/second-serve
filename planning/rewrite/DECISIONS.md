@@ -132,3 +132,10 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 ### Ch 7 (KEEP), Dec 17
 - Knock-on check only. Ennoshita's memory of set 2 matches ch 6; nothing from ch 6's private PC scene, wall count or notebook reaches him; "He's been here a week." "Eight days." fits April 2; no "first week" slip. No text change.
 - Its Continuity block cites ch 17 and ch 20 by old numbers; those move to 18 and 21 in the Arc 1 renumbering commit.
+
+### Ch 8 (LIGHT), Dec 17
+- H-006: the 4-9 block is Seijoh's other middle ("a broad boy with thick eyebrows", Matsukawa, unnamed) and the 5-10 tool goes off the end blocker, their setter. Kindaichi sits at Seijoh's bench while the libero plays his back-row spot, so Kageyama's talk about him still has him in view.
+- Checker's knock-ons applied: Ennoshita's "The one off his fingers" had pointed at Kindaichi, now "The one you hit off their setter's fingers"; "three meters from that blocker all set" became "for the whole long rally", since Nagi faced Kindaichi only there now.
+- The match card's Seijoh set 1 placeholders had the setter front row at 7-17 while the page has the opposite hitting from Seijoh's right. Swapped Yahaba and Hanamaki in the card and log; rotation.py: 6 orders fit, exit 0. Not on the page.
+- "End blocker" added to GLOSSARY.md (ch 8, 9 and 10 use it). The Webnovel glossary copy follows in prompt 06.
+- H-007 as the audit proposed. Banned repeats out: "went back to his spot", Tanaka's "elbows on his knees".

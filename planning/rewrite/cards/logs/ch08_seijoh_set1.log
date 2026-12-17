@@ -5,10 +5,13 @@
 # Seijoh's order is not on the page. Placeholder [unsure]: the order that fits every
 # set 2 anchor, with Kindaichi in the middle front at the start (he blocks at 0-3).
 # Seijoh's libero (Watari) is left out: the text gives no swaps.
+# Dec 17 (ch 8 rewrite): Yahaba and Hanamaki swapped, so the setter is back row at 7-17
+# and the opposite who hits from Seijoh's right is front row (the setter's opposite
+# is always on the other line).
 team A Karasuno
 team B Seijoh
 A: Nagi Hinata Kageyama Tanaka Tsukishima Daichi
-B: Iwaizumi Yahaba Kindaichi Kunimi Hanamaki Matsukawa
+B: Iwaizumi Hanamaki Kindaichi Kunimi Yahaba Matsukawa
 first B
 
 B ; expect 0-1 ; note Hinata cuts in front of Daichi
@@ -23,7 +26,7 @@ B ; server Tanaka ; expect 4-8 ; note Tanaka serves, Seijoh sides out (Continuit
 rot A Tanaka Tsukishima Daichi Nagi Hinata Kageyama
 B ; expect 4-9 ; note Seijoh serving to Daichi, Nagi front left, late, into Matsukawa's hands (H-006: Seijoh's other middle)
 B ; expect 4-10
-A ; expect 5-10 ; note Nagi tools Matsukawa's outside hand (H-006)
+A ; expect 5-10 ; note Nagi tools the end blocker's outside hand (Yahaba at P2, H-006)
 A ; server Tsukishima ; expect 6-10
 B ; server Tsukishima ; expect 6-11
 fill 6-14
@@ -31,7 +34,7 @@ A ; expect 7-14 ; note side-out (Continuity notes only)
 server A Daichi
 B ; server Daichi ; expect 7-15
 fill 7-17
-B ; expect 7-18 ; note the long rally, Daichi at P1, number 4 past Kageyama
+B ; expect 7-18 ; note the long rally, Daichi at P1, Kindaichi quick, opposite from the right, number 4 past Kageyama
 fill 7-20
 A ; expect 8-20 ; note side-out (Continuity notes only)
 A ; server Nagi ; expect 9-20 ; note (Continuity notes only)

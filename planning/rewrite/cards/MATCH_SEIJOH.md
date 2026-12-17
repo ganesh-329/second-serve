@@ -8,14 +8,14 @@ Canon: Karasuno 13-25, 25-22, 25-23 [wiki: Karasuno vs. Aobajohsai (Practice Mat
 - Set 3: as set 1. Seijoh serves first.
 
 ## Seijoh (not on the page; placeholders that fit every prose fact)
-- Set 1: Iwaizumi, Yahaba (setter), Kindaichi, Kunimi, Hanamaki, Matsukawa. Watari (libero) left out: the text gives no swaps.
+- Set 1: Iwaizumi, Hanamaki, Kindaichi, Kunimi, Yahaba (setter), Matsukawa. Watari (libero) left out: the text gives no swaps. (Dec 17, ch 8: Yahaba and Hanamaki swapped so the setter is back row at 7-17, when the opposite hits from Seijoh's right.)
 - Set 2: Yahaba, Iwaizumi, Kindaichi, Kunimi, Hanamaki, Matsukawa.
 - Set 3: Matsukawa, Yahaba, Iwaizumi, Kindaichi, Kunimi, Hanamaki; Oikawa for Kunimi at 24-21.
 - Iwaizumi wears 4. The page calls him "number 4" until he's named.
 
 ## Set 1 (ch 8): 10-25
-0-1 Hinata cuts in front of Daichi; 0-2; 0-3 Kindaichi slides from the middle and stuffs Tanaka; 1-3 Tanaka tools Kindaichi; Hinata serves, 1-4 Kindaichi's quick; ... 4-8 Tanaka serves, Seijoh side out; **4-9 and 5-10: Nagi, front left for the first time, hits into Matsukawa, Seijoh's other middle (H-006).** Kindaichi is back row there and keeps his stare from the back line. 5-10 Nagi tools Matsukawa's outside hand; 6-10 Tsukishima serves; ... 7-18 the long rally (Daichi at P1, number 4 past Kageyama); 9-21 Nagi nets; **"A Tanaka spike off the block made it 10-24." (H-007)**; Hinata serves into the back of Kageyama's head, 10-25.
-- Log: logs/ch08_seijoh_set1.log. Result: 6 orders fit; no errors. By hand: at 4-9 Seijoh's front row is Hanamaki P2, Matsukawa P3, Iwaizumi P4.
+0-1 Hinata cuts in front of Daichi; 0-2; 0-3 Kindaichi slides from the middle and stuffs Tanaka; 1-3 Tanaka tools Kindaichi; Hinata serves, 1-4 Kindaichi's quick; ... 4-8 Tanaka serves, Seijoh side out; **4-9 and 5-10: Nagi, front left for the first time, hits into Matsukawa, Seijoh's other middle (H-006).** Kindaichi is back row there and keeps his stare from the back line. 5-10 Nagi tools the end blocker's outside hand (Yahaba); 6-10 Tsukishima serves; ... 7-18 the long rally (Daichi at P1, number 4 past Kageyama); 9-21 Nagi nets; **"A Tanaka spike off the block made it 10-24." (H-007)**; Hinata serves into the back of Kageyama's head, 10-25.
+- Log: logs/ch08_seijoh_set1.log. Result: 6 orders fit; no errors. By hand: at 4-9 Seijoh's front row is Yahaba P2, Matsukawa P3, Iwaizumi P4; at 7-17 it is Iwaizumi P2, Hanamaki P3, Kindaichi P4.
 
 ## Set 2 (ch 9): 25-22
 Tsukishima serves; 1-2 the quick lands; 2-2 Daichi serving, Nagi kills against one blocker; Nagi serves at 3-3; 4-4 Tanaka behind the decoy; 8-7 the read rally (Ennoshita's bottle-cap read is his; **H-008: "and the boy had gone up once, late."**); 10-9 Kindaichi stuffs Nagi; 13-12 Kindaichi back row, Nagi off Kunimi's hand; 15-14 the Tsukishima and Kageyama argument; 15-15 Iwaizumi through the gap; 16-15 Nagi digs number 4's cross; Kageyama serves 17-15, 18-15 (timeout), 18-16 long; 19-16 Seijoh nets; Tanaka serves 20-16, 21-16; 21-18 Seijoh's right side over Nagi's late block; 22-19 Daichi off the tape; Tsukishima serves 23-19 (overpass), 24-19 (tape ace), 24-20; 24-22 Seijoh serve at Nagi; 25-22 Nagi as decoy, Hinata's quick past Kindaichi.
