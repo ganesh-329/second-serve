@@ -1,6 +1,6 @@
 # Prompt 01: Research (rules, match mechanics, canon spine, Satoshi's world)
 
-Read `planning/rewrite/prompts/00_START_HERE.md` in full first. This prompt changes no chapter. Everything goes in `planning/research/` on main, then main is merged into duet/webnovel.
+Read `planning/rewrite/prompts/00_START_HERE.md` in full first. This prompt changes no chapter. **Do this research in full (Ganesh, Dec 17).** It exists so the story never has a plot hole in the rules. It never goes into the prose as a lecture: chapters must not bore readers with rules. Everything goes in `planning/research/` on main, then main is merged into duet/webnovel.
 
 Ganesh's ask: "research the rules in 2012, 2013 and everything of volleyball: how match point is taken, how rotation happens, everything, and compile it to a folder." Also: the wiki is our source for canon. The story is set in canon's 2012 school year (April 2012 to January 2013), with 2012's real weekdays (Ganesh, Dec 14: "IT SHOULD HAVE BEEN 2012"; bible, "Calendar"). The rules changed between the 2011 to 2012 and 2013 to 2016 editions, so research both and say which applied when.
 
