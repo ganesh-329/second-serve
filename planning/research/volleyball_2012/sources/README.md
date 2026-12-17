@@ -20,6 +20,9 @@ Not found: the JVA 2012 rulebook text; a 2012 national high school federation ru
 
 ## Saved files
 
+The 2009-12 rule text that could be read is written out in `FIVB_2009-2012_rule_text.md` (Ganesh, Dec 17), with pages, since the PDF itself could not be saved.
+
+
 | File | Source (short name) | Link fetched | Fetched | SHA-256 |
 | --- | --- | --- | --- | --- |
 | fivb_rules_changes_2014_highlighted.pdf | vbahk comparison | https://www.vbahk.org.hk/items/media/Refereeing/vbrules_of_the_game__pertinent_changes_2014__en_highlighted.pdf | Dec 17, 2026, 06:56 UTC | 7423c3df1c8698142ecdbc0377ec0dfefddeebbaccb8775a955be41f60701840 |
