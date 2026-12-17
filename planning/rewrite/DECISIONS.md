@@ -359,3 +359,10 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Glossary rule: the narrated deuce definition now rides on Nagi's memory of telling Mio ("she'd said it was a stupid rule").
 - Checker (REJECT on one line, fixed): the 24-24 and-chain split, with the back row put on Asahi ("jumped from behind the three-meter line"). Nice-to-haves taken: Iwaizumi "from the back row" at 20-20 and 22-22; Tanaka digs (back row) at 30-31; "which meant... which meant" chain and colon cut; the monitor image made plain ("one second early was no use to anyone. It was the dark video room all over again.").
 - Continuity: the Dec 4 Seijoh middle path (Kunimi tipping from the front at 13-14) replaced by a pointer to the log.
+
+### Ch 33 (Tall-kun, LIGHT)
+- H-049: "It was the one the nurse had phoned, the only eye clinic in Sendai open on a Sunday. It didn't open until four, so they'd waited three hours..." and the headache is "down to a dull push behind his eyes" (the nurse's hospital rule was "if the headache gets worse").
+- KNOCK_ON #8: the count of the eye's four days now matches Arc 1 (three minutes of depth in April; heavy eyes and a headache at Nekoma; heavy eyes for a few rallies at Date Tech); "sting" gone.
+- Checker (REJECT, two lines, fixed): "for most of a set" became "for the end of a set" (eleven rallies); the "open... to open" sentence split. Knock-on taken: ch 31's "A few times. Usually it's a few minutes." to the nurse became "Once. It was a few minutes." to match line 177.
+- Left as approved: the cluster of Oikawa's "You talk first now", Iwaizumi's "I fell for it" and "play all three sets" (concern and rivalry, the card allows it).
+- Tanaka's "tell me after" is still owed: KNOCK_ON #16. Ganesh's relayed note on medical detail at the Wednesday clinic: KNOCK_ON #17 (ch 36).
