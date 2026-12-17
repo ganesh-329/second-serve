@@ -15,3 +15,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 
 ## Prompt 02: Rename and Dec 17 notes (started Dec 17, 2026)
 - Step 0: backups pushed: backup/before-nagi = eda6a1a (main), backup/before-nagi-webnovel = e1ae843 (duet/webnovel). Webnovel check before start: 0 files differ.
+- Step A1: rename map written (planning/rewrite/RENAME_MAP.md), committed alone.
