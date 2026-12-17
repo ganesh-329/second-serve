@@ -20,7 +20,7 @@ The book never says any of this. It puts a memory next to a present moment and l
 
 These settle the seven open points in planning/research/satoshi_world/BACKGROUND.md. None of the names below ever appear in the prose; that is how "nobody looks him up" stays true.
 
-1. **Years.** Born 1995. The knee in spring 2015, at twenty. Rehab through 2016. Analyst from 2016. Dead in early 2024, at twenty-nine. This keeps "V.League" as the right name for his whole working life (the SV.League starts with the 2024-25 season), and puts his childhood in the years of the anime the bible gives him.
+1. **Years.** Born in January 1995, dead in February 2024, so he is twenty-nine. The knee in spring 2015, at twenty. Rehab through 2016. Analyst from 2016. This keeps "V.League" as the right name for his whole working life (the SV.League starts with the 2024-25 season), and puts his childhood in the years of the anime the bible gives him.
 2. **Childhood.** A children's home from about age three. No foster family. The prose gives the home at most two images (a long dining table, a Saturday gym) and never the parents.
 3. **University.** A sports recommendation from his high school to a university in the Kansai league, with a place in the dormitory. Care leavers leave at eighteen (BACKGROUND section 4), so the recommendation was the way out as well as the way up. The university is never named.
 4. **Degree.** He finished it in five years, the last ones while he watched tape for the club. Off the page.
