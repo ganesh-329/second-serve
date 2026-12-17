@@ -5368,7 +5368,7 @@ At the head of the table Ukai looked up and saw him in the doorway. He looked at
 
 Nagi put his bag down by the door with the others and went down the long table to the gap.
 
-The bench was the long kind, a plank with a cushion on it, and to get to the gap he had to step over the end of it behind Noya and Ennoshita and Narita with one hand on the wall. Tanaka slid along to make the gap wider. Suga moved his elbow.
+The bench was the long kind, a plank with a cushion on it. To get to the gap he had to squeeze along behind Noya, Ennoshita and Narita with one hand on the wall, and then step over the bench. Tanaka slid along to make the gap wider. Suga moved his elbow.
 
 Nagi sat. In front of him there was a plate of ginger pork, thick slices in sauce with shredded cabbage on the side, a bowl of rice, miso, and a little dish of pickles. The steam came up off it into his face. It smelled so good his stomach hurt.
 
@@ -5378,7 +5378,7 @@ At the head of the table Ukai had his arms folded, and Takeda-sensei sat beside 
 
 The cook came out from behind the counter with a teapot, filled every cup down the table without asking, and went back. The griddle hissed. It was the only sound.
 
-Takeda-sensei stood up. He did it with both hands on the edge of the table, as if he needed them, and then he took them off and held them together in front of him, and looked down the table at every face, one by one.
+Takeda-sensei stood up. He pushed himself up with both hands on the edge of the table, as if he needed them. Then he held them together in front of him and looked down the table at every face, one by one.
 
 "I've been thinking about something since the last whistle," said Takeda-sensei. "I want to say it before we eat, because I think after we eat I'll lose my nerve." He pushed his glasses up. "People say losing is proof that you're weak. That the team that lost was the weaker team, and that's what a loss means."
 
@@ -5398,7 +5398,7 @@ Ukai unfolded his arms.
 
 Nobody moved.
 
-"Oi. I'm paying for this, and it's getting cold." Ukai picked up his own chopsticks and pointed them down the table at all of them. "You can't get stronger on an empty stomach. You want to beat them next time? Eat. A bit at a time if you have to. But eat all of it."
+"Oi. I'm paying for this, and it's getting cold." Ukai picked up his own chopsticks and pointed them down the table at all of them. "You can't get stronger on an empty stomach. Eat. A bit at a time if you have to. But eat all of it."
 
 Daichi picked up his chopsticks, took a slice of pork, put it on his rice and ate it, chewing steadily with his eyes on his bowl. Then he did it again. Suga picked his up next. Asahi took his face out of his hands.
 
@@ -5406,13 +5406,13 @@ Then Tanaka picked up his bowl in one hand and his chopsticks in the other and s
 
 "Iff goob," he said, through it. "Iff really goob."
 
-Across the table Hinata was eating with his head down so far his fringe nearly went in the miso. His shoulders were shaking. Noya was crying out loud with his mouth full and eating faster than anyone. Kageyama ate without stopping, fast and steady, his eyes on a point in the middle of the table and his face perfectly still, and his ears had gone dark red, and every so often he wiped his face on his sleeve without putting his chopsticks down.
+Across the table Hinata was eating with his head down so far his fringe nearly went in the miso. His shoulders were shaking. Noya was crying out loud with his mouth full and eating faster than anyone. Kageyama ate without stopping, fast and steady, with his eyes on a point in the middle of the table and his face perfectly still. His ears had gone dark red. Every so often he wiped his face on his sleeve without putting his chopsticks down.
 
 At the far end Yamaguchi was crying into his miso with his hand over his eyes. Tsukishima had put his glasses back on and was eating his pickles one by one, and when Yamaguchi's hand came down from his eyes, Tsukishima pushed the pickle dish across to him and went on eating.
 
 Nagi ate.
 
-The pork was sweet and salty and hot, with ginger in it that went up his nose. The rice was the sticky good kind. There were little cubes of tofu in the miso. He'd had nothing since an onigiri at ten in the morning, and he'd played eleven rallies that felt like a hundred, and his body wanted the food more than it had ever wanted anything.
+The pork was sweet and salty and hot, with ginger in it that went up his nose. The rice was the sticky good kind. There were little cubes of tofu in the miso. He'd had nothing since an onigiri at ten in the morning, and he'd played the eleven hardest rallies of his life, and his body wanted the food more than it had ever wanted anything.
 
 He'd lost bigger than this. Satoshi had lost a whole career in the time it took a ligament in his knee to snap. And after the surgery he'd eaten dinner alone in a hospital bed, off a tray with a plastic lid, rice gone hard at the edges, while a TV on a bracket showed a match he should have been playing in.
 
@@ -5444,17 +5444,15 @@ Later, when the plates were mostly empty and the crying had died down, Kageyama 
 
 Hinata's chopsticks stopped.
 
-"Yes," said Nagi. "One second before. Too late to say."
+"Yes," said Nagi. "One second before, from the bench. Too late to say."
 
-"What did they do."
+Kageyama looked at him a moment longer. Then he looked at the middle of the table, and his jaw moved.
 
-Nagi put his chopsticks down.
+"It was the right set," he said.
 
-"Before the serve, Oikawa-san talked to each of his blockers. Then when the pass went up, they stopped watching your hands." He looked at Kageyama, and at Hinata. "They watched Hinata's feet. Only his feet."
+He picked up his chopsticks and finished his rice in four mouthfuls and sat with his hands on his thighs again.
 
-Hinata's mouth had come open. Kageyama stared at the middle of the table, and his jaw moved. Then he picked up his chopsticks and finished his rice in four mouthfuls and sat with his hands on his thighs again.
-
-Beside him Hinata was looking down, under the table, at his own feet, as if he'd never seen them before.
+Beside him Hinata hadn't picked his chopsticks back up. He sat looking at his right hand, the hand he'd swung at the last ball with his eyes shut.
 
 ---
 
@@ -5474,7 +5472,7 @@ He went to the end of the awning, away from the others, where the drainpipe came
 
 "My eyes are healthy. Tired. The muscles stopped working together. Three days, no sports, no screens. Back on Wednesday. If it happens again this bad, I get a scan. An MRI."
 
-Ukai rubbed his face with his whole hand.
+Ukai let a long breath out through his nose.
 
 "I saw you miss that free ball at 21-20," he said. "I saw you blink at it. And I left you on for the rest of the set, because we were winning and I wanted it." He was looking at the rain. "You're fifteen. That's why I make the call. It was mine, and I got it wrong."
 
@@ -5500,7 +5498,7 @@ Ukai looked at him and nodded, once, and turned to go back to the others.
 
 Ukai stopped.
 
-Nagi took the notebook out of his back pocket and held it close to his face and found the crooked line at the bottom of the Seijoh page. He made himself say it before he could decide not to.
+Nagi got his notebook out, held it close to his face and found the crooked line at the bottom of the Seijoh page. He made himself say it before he could decide not to.
 
 "Oikawa-san looks at the gap. When he's going to serve at a seam. Once, before he walks in, and then never again. I saw it yesterday. And at 17-17 today, before his three serves." He swallowed. "I didn't tell you. I'm sorry."
 
@@ -5530,7 +5528,7 @@ Ukai held up one finger.
 
 "It was cold. For my eyes. I didn't give him anything back."
 
-Ukai laughed, once, through his nose. "Good." He put the hand down. "Spring High qualifiers. If we get far enough, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap. So it stays in your notebook, and you tell nobody else."
+Ukai laughed, once, through his nose. "Good." He put the hand down. "The Spring High qualifiers. If we get far enough in those, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap. So it stays in your notebook, and you tell nobody else."
 
 "Yes. I'm sorry."
 
@@ -5584,13 +5582,15 @@ Nagi sat at the table and held the edamame against his eyes. It was cold and sme
 
 In the living room the TV came on, low, and then went off again.
 
-"I had a nosebleed," said Nagi. "At the end of the second set. And my eyes stopped working properly. Depth. I couldn't tell how far away things were. They took me to the first aid room, and then Dad took me to an eye doctor by the station. She said my eyes are healthy, just very tired. I can't play for three days, and I have to go back on Wednesday."
+"I had a nosebleed," said Nagi. "At the end of the second set. And my eyes stopped working together, so I couldn't tell how far away things were."
+
+He told her the rest: the first aid room, the eye doctor by the station, eyes healthy but very tired, three days of no sports, and back to the clinic on Wednesday.
 
 "Wednesday. I'll take you."
 
 The kettle started to tick, heating up.
 
-He'd had *a couple of times* ready since the first aid room. He took the edamame off his eyes. Mom was a blur across the table with her hands folded on the cloth. He found her face and kept his eyes on it.
+*Tell her four,* Dad had said at the traffic light. He took the edamame off his eyes. Mom was a blur across the table with her hands folded on the cloth. He found her face and kept his eyes on it.
 
 "It's happened four times," said Nagi. "Since April. Today was the worst. The doctor said if it happens again like this, I get an MRI."
 
@@ -5648,23 +5648,19 @@ The pages stopped.
 
 "I'm sorry. If it's the last set of something, and it's the only way, I don't know what I'll do. I'd be lying if I said I knew, and you'd know I was lying." He looked at the circle of orange light on the wall. "Coach made a rule tonight. If I feel it start, I put my hand up, and he takes me off. And Mom made me promise to tell her the same day. And I'll tell you."
 
-Mio thought about it. He could hear her thinking about it.
+Mio thought about it.
 
-"If you put your hand up, you come off," she said. "So you can't do it."
+"If you put your hand up, you come off," she said. "So you can't do it on purpose."
 
-"...Unless I put it up after."
-
-"After."
-
-"After it's started. If I've already done it."
+"Unless I only put it up after. Once I've already done it."
 
 Mio was quiet. The bed creaked as she moved.
 
-"After still counts," she said. "If you tell me after. All of it. What it was like, and how long, and where it hurt. Everything."
+"Then it doesn't count as quitting," she said. "As long as you tell me after. All of it. What it was like, and how long, and where it hurt. Everything."
 
 "And if I don't tell?"
 
-"Then I win. Five puddings."
+"Then it counts, and I win. Five puddings."
 
 Something cold touched the top of his head. It was a pudding cup. She was holding it on his head like a crown.
 
@@ -5672,7 +5668,7 @@ Something cold touched the top of his head. It was a pudding cup. She was holdin
 
 She dropped the pudding cup in his lap.
 
-"That's for holding," said Mio. "Put it back in the fridge."
+"That's the bet. It's not for eating," said Mio. "Put it back in the fridge."
 
 He sat with it. Then he got up. At the door he turned around, and Mio was a blur of orange light and pajamas, with the manga still open on her knees.
 
@@ -5700,21 +5696,22 @@ It was the hardest thing he'd done all weekend.
 
 **Continuity (ch 34)**
 
-- Nagi POV, Sunday evening into Monday 4:14 a.m. Canon kept (via web search; wording invented): Ukai pays for dinner after the Seijoh loss and tells them to eat to get stronger (Dec 4: now "Eat. A bit at a time if you have to. But eat all of it.", the canon shape, 05 audit; was "Eat. All of it. Eat till you're sick, and tomorrow eat more."); the team cries while eating. Takeda's speech is built on his canon question (is losing proof of weakness?), in invented words and set at the dinner [unverified: canon's exact setting and wording].
+- Nagi POV, Sunday evening into Monday 4:14 a.m. Canon kept (via web search; wording invented): Ukai pays for dinner after the Seijoh loss and tells them to eat to get stronger (Dec 4: now "You can't get stronger on an empty stomach. Eat. A bit at a time if you have to. But eat all of it." (Dec 17: the trailer question "You want to beat them next time?" cut, slogan rule), the canon shape, 05 audit; was "Eat. All of it. Eat till you're sick, and tomorrow eat more."); the team cries while eating. Takeda's speech is built on his canon question (is losing proof of weakness?), in invented words and set at the dinner [unverified: canon's exact setting and wording].
 - Dinner at the restaurant across from the back gate: ginger pork, cabbage, rice, tofu miso, pickles. Order of eating: Daichi, Suga, Asahi, Tanaka ("Iff goob."). Hinata nearly in the miso; Noya crying out loud, eating fastest; Kageyama steady, ears dark red, wiping his face on his sleeve; Yamaguchi crying into his miso; Tsukishima cleaning 1 lens, then pushing his pickles to Yamaguchi. Kiyoko's plate untouched at first.
 - Nagi ate; his eyes ran and he let them. Thought: Satoshi ate alone after the knee surgery off a hospital tray while a TV showed a match. "Nobody had bought him dinner. Nobody had told him to eat." Tanaka gave him a slice of pork ("You eat too. You played. Eat... Eat MORE."); Suga added another without a word.
-- Kageyama asked what Seijoh did on the last ball. Nagi only said what he saw: Oikawa talked to each blocker; they stopped watching Kageyama's hands and watched Hinata's feet. Kageyama said nothing more; Hinata looked at his own feet under the table. What they do with it is theirs (canon quick rework later).
+- Kageyama asked if Nagi saw the last ball. Nagi: "Yes. One second before, from the bench. Too late to say." (H-054, H-055, Dec 17 rewrite: Nagi tells nobody about the blockers watching Hinata's feet.) Kageyama: "It was the right set." and finished his rice. Hinata sat looking at his right hand, the hand he'd swung at the last ball with his eyes shut. His wish to keep his eyes open is his own (ch 35).
 - Ukai's talk (end of the awning, by the drainpipe, unlit cigarette): "I saw you miss that free ball at 21-20" (Dec 4: was "at 21 all"; ch 30 plays the free ball at 21-20). "I left you on for the rest of the set, because we were winning and I wanted it... You're fifteen. That's why I make the call. It was mine, and I got it wrong." (Dec 4: was "That's why it's not your call."; negative-parallelism rule, same meaning.) "I wanted it too." "Yeah. Doesn't matter." **Hand-up rule:** right hand flat to shoulder height the second it starts, mid-rally if needed; he comes off, no argument, no questions in front of anybody; "*Especially* then" (when winning). Nagi: "I'll put my hand up. When it starts."
-- Nagi stopped Ukai unprompted and told him Oikawa's look-at-the-gap tell (seen yesterday and at 17-17). He did NOT tell Oikawa (Dec 17, Ganesh: the old sink trade is cut). Ukai's irritation is short and real ("but not that much"): he swears once under his breath and looks at the rain, then counts on three fingers what they've got ("You found the one bad habit the best server in Miyagi has got." "You sat next to me with it for a whole set." "And then you stood in a hallway with the man himself and kept it."). "What did he want?" "To see how my eyes were. He gave me a melon soda." "A melon soda." "It was cold. For my eyes. I didn't give him anything back." Ukai laughs once through his nose: "Good." The tell stays in Nagi's notebook, told to nobody else: "Spring High qualifiers. If we get far enough, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap." (Seijoh never reaches the Spring High nationals in canon; the payoff is the Miyagi qualifiers.) "Stop saying sorry... Next time, me first. Before your notebook. Before anybody. Got it?" (Dec 4 number rule: the ledger's "me 1st" is spelled out; same words.) "Go home. Sleep."
+- Nagi stopped Ukai unprompted and told him Oikawa's look-at-the-gap tell (seen yesterday and at 17-17). He did NOT tell Oikawa (Dec 17, Ganesh: the old sink trade is cut). Ukai's irritation is short and real ("but not that much"): he swears once under his breath and looks at the rain, then counts on three fingers what they've got ("You found the one bad habit the best server in Miyagi has got." "You sat next to me with it for a whole set." "And then you stood in a hallway with the man himself and kept it."). "What did he want?" "To see how my eyes were. He gave me a melon soda." "A melon soda." "It was cold. For my eyes. I didn't give him anything back." Ukai laughs once through his nose: "Good." The tell stays in Nagi's notebook, told to nobody else: "The Spring High qualifiers. If we get far enough in those, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap." (Seijoh never reaches the Spring High nationals in canon; the payoff is the Miyagi qualifiers.) "Stop saying sorry... Next time, me first. Before your notebook. Before anybody. Got it?" (Dec 4 number rule: the ledger's "me 1st" is spelled out; same words.) "Go home. Sleep."
 - Dad walked over with the big black umbrella (the house is a twenty-minute walk from school, ch 1; Ganesh, Dec 15; Dad never drives where he can walk) and held it tilted over Nagi; his left sleeve got soaked. Waited for the green man at the empty crossing by the post office. "Did you eat?" "Ginger pork. Tanaka-senpai gave me some of his." "Mm."
-- Mom at the door; Dad: "Mm." Mio had left frozen edamame on a folded dish towel on the table half an hour earlier ("She said you'd need it for your eyes."). Dad had called Mom from the station: "He'll tell you." Nagi told Mom everything, then "It's happened four times. Since April... if it happens again like this, I get an MRI." Mom will take him on Wednesday. Mom: "I know you're happy. Since April. I didn't know you could be happy like this. You weren't, before... You can keep playing. But you tell me... the same day. Promise me." (Dec 4: was "I'm not telling you to stop. But you tell me."; reworded to clear the negative-parallelism rule, same meaning.) "I promise."
-- **Mio's terms:** Nagi can't promise never; Coach's hand-up rule and Mom's promise. Mio: "If you put your hand up, you come off. So you can't do it." "...Unless I put it up after." "After still counts. If you tell me after. All of it. What it was like, and how long, and where it hurt." If he doesn't tell: Mio wins 5 puddings (prose: "Then I win. Five puddings."). Pudding cup on his head like a crown; "That's for holding. Put it back in the fridge." "Go to bed. You smell like a restaurant." Mio was on the stairs when he told Mom.
+- Mom at the door; Dad: "Mm." Mio had left frozen edamame on a folded dish towel on the table half an hour earlier ("She said you'd need it for your eyes."). Dad had called Mom from the station: "He'll tell you." Nagi told Mom the nosebleed and the depth in his own words; the rest (clinic, three days, Wednesday) is narrated. Dad's "Tell her four" (ch 33) in his head, then "It's happened four times. Since April... if it happens again like this, I get an MRI." Mom will take him on Wednesday. Mom: "I know you're happy. Since April. I didn't know you could be happy like this. You weren't, before... You can keep playing. But you tell me... the same day. Promise me." (Dec 4: was "I'm not telling you to stop. But you tell me."; reworded to clear the negative-parallelism rule, same meaning.) "I promise."
+- **Mio's terms:** Nagi can't promise never; Coach's hand-up rule and Mom's promise. Mio: "If you put your hand up, you come off. So you can't do it on purpose." "Unless I only put it up after. Once I've already done it." "Then it doesn't count as quitting, as long as you tell me after. All of it. What it was like, and how long, and where it hurt." If he doesn't tell: "Then it counts, and I win. Five puddings." (ch 31: doing it on purpose counts as quitting.) Pudding cup on his head like a crown; "That's the bet. It's not for eating. Put it back in the fridge." "Go to bed. You smell like a restaurant." Mio was on the stairs when he told Mom.
 - Nagi turned off the 4:15 alarm for the 1st time since April. At 4:14 his eyes opened by themselves; he thought of Tanaka unlocking the gym and turning around on the step to see who was coming; he stayed in bed: "It was the hardest thing he'd done all weekend."
 - Owed: Monday at school (3 days no sports, no screens); Wednesday clinic with Mom; Kageyama and Hinata and the quick; the 3rd years' decision; Seijoh vs Shiratorizawa result.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Spoken lines changed: number words only ("One second before.", "Three days, no sports, no screens.", "You're fifteen.", "his three serves", "me first", "the second set", "three days", "four times", "Four.", "Five puddings."), Ukai's "Eat" line (canon shape, above) and Mom's "You can keep playing." Kept as digits: scores (21-20, 17-17), "set 2", clock times (4:15, 4:14). Narration: Takeda's stand trimmed (his hands once, not three times); "the way rain goes quiet without quite stopping" is "the crying had died down"; "the rain making a curtain" is "the rain falling"; "coming down properly now" (ch 33's words) is "heavier now"; "a ligament to make a sound" is "a ligament in his knee to snap"; the plastic stars no longer "smell"; Hinata is "Beside him" (was "Across from him", which pointed at Kageyama) and "in their indoor shoes" is cut (gym shoes at a restaurant); the tics "Nothing came out of it for a while" and "Mio was quiet for a while"; "After a while he picked up" is "Then he picked up"; "Across town, Tanaka would be walking" was to become "In half an hour" (at 4:14 Tanaka isn't out yet; ch 35 has him on the step at 4:51); the fix is not on the page, and the prose still says "Across town, Tanaka would be walking up the path" (open: apply it in the chapter). "It was going off anyway." (kept below) is not on the page either. Kept on purpose: "Nobody had bought him dinner. Nobody had told him to eat." (ledger), "that free ball at 21-20" (Dec 4: was "at 21 all"; ch 30 plays the free ball at 21-20; ch 47 flagged by the coordinator), "like a crown", "You smell like a restaurant.", "It was the hardest thing he'd done all weekend." (ledger).
 - The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. "One second before. Too late to say." is Nagi seeing Seijoh's blockers turn to Hinata's feet from the bench (ch 32); no image. Costs stay physical: eyes not pointing together, the phone and notebook held close to read, Mom and Mio a blur, the edamame on his eyes.
 - Cultural references (grepped arc1, arc2, revised/): genkan (ch 10; glossed in planning/publishing/GLOSSARY.md since the Dec 11 rule, not in the prose), "Tadaima" / "Okaeri" (ch 1, ch 3), konbini, onigiri, edamame, miso, barley tea, pudding cups, senpai, -san, "Oi" are explained earlier. Ginger pork, pickles, tofu, the red curtain, the awning, chopsticks, "free ball" (ch 29, ch 30), the MRI are plain in the sentence. Nothing new needs a clause.
 - No status card.
+- Rewrite (Dec 17, prompt 05): H-054/H-055 (above); Ukai's hand-up rule says "the second it starts" and the sign is defined by the doctor in ch 36 (heavy eyes; KNOCK_ON #8); no sting or burn anywhere. Long chains split (the bench, Takeda-sensei standing, Kageyama eating). "eleven rallies that felt like a hundred" is "the eleven hardest rallies of his life". "Across town, Tanaka" is "Soon, across town" (ch 35: 4:51 on the step). Tanaka's "tell me after" (ch 28) is paid in ch 35, his POV (KNOCK_ON #16).
 
 ## Chapter 35: The key (Tanaka)
 

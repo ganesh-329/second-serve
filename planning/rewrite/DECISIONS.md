@@ -366,3 +366,11 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Checker (REJECT, two lines, fixed): "for most of a set" became "for the end of a set" (eleven rallies); the "open... to open" sentence split. Knock-on taken: ch 31's "A few times. Usually it's a few minutes." to the nurse became "Once. It was a few minutes." to match line 177.
 - Left as approved: the cluster of Oikawa's "You talk first now", Iwaizumi's "I fell for it" and "play all three sets" (concern and rivalry, the card allows it).
 - Tanaka's "tell me after" is still owed: KNOCK_ON #16. Ganesh's relayed note on medical detail at the Wednesday clinic: KNOCK_ON #17 (ch 36).
+
+### Ch 34 (Dinner, LIGHT)
+- H-054/H-055 (Ganesh's 03 call: Hinata's own memory): options were (a) Nagi says only "too late" and Kageyama closes it with "It was the right set.", (b) cut the exchange, (c) Kageyama asks what they did and Nagi refuses. Chosen (a): it is honest, it gives Kageyama the canon stubbornness that starts the quick fight, and Hinata's look at the hand he swung with his eyes shut seeds his own ask in ch 35.
+- Slogan rule: Ukai's "You want to beat them next time? Eat." lost the trailer question; the canon line "You can't get stronger on an empty stomach." stays.
+- KNOCK_ON #8: the hand-up rule stays "the second it starts"; the doctor names the first sign (heavy eyes) in ch 36, answering Mom's "How will he know when to stop?". No sting or burn in ch 34.
+- KNOCK_ON #14: Ukai's talk names only the free ball at 21-20; nothing refers to a dig at 25-23.
+- KNOCK_ON #16 (Tanaka's "tell me after"): paid in ch 35, Tanaka's POV, where he can find the rest himself.
+- Checker (REJECT, three small lines, fixed): Mio's new bet said plainly (doing it on purpose counts as quitting, ch 31; telling her after means it doesn't); "That's for holding" became "That's the bet. It's not for eating."; long chains split (the bench, Takeda-sensei standing, Kageyama eating). Nice-to-haves taken: "a couple of times" became Dad's "Tell her four" from ch 33; the doctor recap to Mom narrated; "He could hear her thinking about it." and "eleven rallies that felt like a hundred" cut. Kept: "It was the hardest thing he'd done all weekend." (ledger) and the umbrella line.

@@ -16,25 +16,25 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 ## Prompt 02: Rename and Dec 17 notes (started Dec 17, 2026)
 - Step 0: backups pushed: backup/before-nagi = eda6a1a (main), backup/before-nagi-webnovel = e1ae843 (duet/webnovel). Webnovel check before start: 0 files differ.
 - Step A1: rename map written (planning/rewrite/RENAME_MAP.md), committed alone.
-- Step A2: book and bible renamed (6a4346b): arc1 1,218, arc2 977, arc3 989 names, bible 317; Shoyo and every other sho- word unchanged; line endings kept; chapter.py check 1 52 round trip OK. Rules, plans, research, tools, skills renamed (this commit).
+- Step A2: book and bible renamed (6a4346b): arc1 1,218, arc2 977, arc3 989 names, bible 317; Shoyo and every other sho- word unchanged; line endings kept; chapter.py check 1 52 round trip OK. Rules, plans, research, tools, skills renamed (0c5ad0b).
 - Step A2 (Webnovel): main merged into duet/webnovel, 92 files renamed (dcc4a01), webnovel.py check: 0 files differ.
-- Step A3: planning/publishing/RENAME_NOTE.md (author's note and the re-upload list) (this commit).
+- Step A3: planning/publishing/RENAME_NOTE.md (author's note and the re-upload list) (0c5ad0b).
 - Part B: notes B1 to B20 in the book, one commit per chapter (506ae24, 9d116f3, 3c3231f, 10f19f0, e2f8d90, c409a44, 7e11b07, 848e4a3, fb552e2, 276e20b, a6f7559) and the bible, handofff and Arc 4 plan (575f705). Checks: aipatterns per chapter (no new hits in changed lines), chapter.py check 1 52 round trip OK, no dashes, rotation.py on set 1 clean. editorial-review checker: REJECT on nine one-line fixes, all made, recheck approved.
 - Part B (Webnovel): main merged into duet/webnovel, 16 files updated, map rewritten (WN 060/061 cut moved two paragraphs, WN 009 ending anchor), webnovel.py check: 0 files differ (0feba48).
 - Part B: DEC17_NOTES_DONE.md, decisions, re-upload list and handofff Status line (cd197d9).
-- Follow-ups (Ganesh's six answers, Dec 17): ch 4, 10, 15 and 41, bible and handofff (15090e5, 625d28b, 6ab0046, 38cd577, a763fbc); Webnovel 0392b17 (WN 058/059 cut moved, WN 059 "Off the page"); webnovel.py check: 0 files differ; CORE project file says Nagi; logs (this commit).
+- Follow-ups (Ganesh's six answers, Dec 17): ch 4, 10, 15 and 41, bible and handofff (15090e5, 625d28b, 6ab0046, 38cd577, a763fbc); Webnovel 0392b17 (WN 058/059 cut moved, WN 059 "Off the page"); webnovel.py check: 0 files differ; CORE project file says Nagi; logs (0c5ad0b).
 
 ## Prompt 03: Plot-hole audit (started Dec 17, 2026; report only, no chapter changed)
-- Step 1: audit/CHATGPT_CHECK.md, 108 claims checked (35 confirmed, 12 unexplained, 3 already fixed, 43 not a hole, 15 preference), with its score logs (this commit).
-- Step 2.1: audit/CLOCK.md, calendar of the whole book and 11 findings (9 confirmed, 2 unexplained; 1 Major) (this commit).
-- Step 2.3: audit/PLACES.md, maps from book quotes and 10 items (3 unexplained, 2 already fixed, 5 not a hole) (this commit).
-- Step 2.2: audit/KNOWLEDGE.md, fact ledger and 9 findings (3 confirmed, 3 unexplained; no Major; overheard talks checked, none unearned) (this commit).
-- Step 2.7: audit/THREADS.md, 40 threads tracked and 8 findings (2 confirmed, 3 dropped with no plan) (this commit).
-- Step 2.5: audit/CANON.md, canon results and every canon event touched, 25 rows (8 confirmed, 2 unexplained; 3 Major: Tanaka's foot-says-cross, Kageyama's set 2 read, the Shinzen win; voices hold) (this commit).
-- Step 2.6: audit/NAGI.md, eye, ace line, praise, asks, numbers and Satoshi checks, 9 findings (4 confirmed, 5 unexplained; 1 Major) (this commit).
-- Step 2.8: audit/PEOPLE.md, page time and arcs for the cast, 6 items (4 unexplained gaps, no contradiction) (this commit).
-- Step 2.4: audit/MATCHES.md, every match and set in ch 1 to 52 run through rotation.py (logs and helper scripts in audit/logs and audit/tools), 41 open findings (31 confirmed, 10 unexplained; 2 Major) (this commit).
-- Step 3: audit/AUDIT.md, the master list: 108 open findings H-001 to H-108 after merging duplicates (69 confirmed: 7 Major, 41 Minor, 21 Cosmetic; 39 unexplained), five root causes give 84 of them, six items left for Ganesh, preference list (this commit). Prompt 03 done; the book is unchanged.
+- Step 1: audit/CHATGPT_CHECK.md, 108 claims checked (35 confirmed, 12 unexplained, 3 already fixed, 43 not a hole, 15 preference), with its score logs (0c5ad0b).
+- Step 2.1: audit/CLOCK.md, calendar of the whole book and 11 findings (9 confirmed, 2 unexplained; 1 Major) (0c5ad0b).
+- Step 2.3: audit/PLACES.md, maps from book quotes and 10 items (3 unexplained, 2 already fixed, 5 not a hole) (0c5ad0b).
+- Step 2.2: audit/KNOWLEDGE.md, fact ledger and 9 findings (3 confirmed, 3 unexplained; no Major; overheard talks checked, none unearned) (0c5ad0b).
+- Step 2.7: audit/THREADS.md, 40 threads tracked and 8 findings (2 confirmed, 3 dropped with no plan) (0c5ad0b).
+- Step 2.5: audit/CANON.md, canon results and every canon event touched, 25 rows (8 confirmed, 2 unexplained; 3 Major: Tanaka's foot-says-cross, Kageyama's set 2 read, the Shinzen win; voices hold) (0c5ad0b).
+- Step 2.6: audit/NAGI.md, eye, ace line, praise, asks, numbers and Satoshi checks, 9 findings (4 confirmed, 5 unexplained; 1 Major) (0c5ad0b).
+- Step 2.8: audit/PEOPLE.md, page time and arcs for the cast, 6 items (4 unexplained gaps, no contradiction) (0c5ad0b).
+- Step 2.4: audit/MATCHES.md, every match and set in ch 1 to 52 run through rotation.py (logs and helper scripts in audit/logs and audit/tools), 41 open findings (31 confirmed, 10 unexplained; 2 Major) (0c5ad0b).
+- Step 3: audit/AUDIT.md, the master list: 108 open findings H-001 to H-108 after merging duplicates (69 confirmed: 7 Major, 41 Minor, 21 Cosmetic; 39 unexplained), five root causes give 84 of them, six items left for Ganesh, preference list (0c5ad0b). Prompt 03 done; the book is unchanged.
 
 ## Prompt 04: Rewrite design (started Dec 17, 2026; plans only, ends at a hard stop)
 - Inputs read; Ganesh's six answers to prompt 03 logged in DECISIONS.md; bible camp dates now match the book (d9d254b) (a992d95).
@@ -94,4 +94,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Ch 30 "Set 2" (REVISE): H-043 (serve notes from the rail and warm-up), H-044 ("four in a row"), H-045 ("TIP!" alone), H-046 (shut left eye), H-047 (25-23 is Kageyama and Tsukishima's block on Iwaizumi's back-row swing; Nagi only sees it), H-048 (the one ask that worked, and its cost); KNOCK_ON #8 for ch 30 (heavy eyes, headache, legs; nothing burns); "Your eyes are red." became "You're squinting."; rotation and libero explanations cut; Continuity rewritten (60b8053).
 - Ch 31 "The rail" (LIGHT, Mio): Mio's 20-20 and 25-23 now match ch 30 (Noya's own dig; Kageyama and Tsukishima's block, Nagi never touches it); H-050 (Ukai's arms); H-049 (nurse: "Stay sitting up. Lean forward. Keep pinching.", he never lies down, she phones around for a Sunday eye clinic); KNOCK_ON #8 ("red all around the edges" became heavy, half-shut eyelids); checker ACCEPT (17dfd54).
 - Ch 32 "Set 3" (REVISE): H-051 (Shimada heard when the screaming died), H-052 (Kunimi's two tells are back-row ones), H-053 ("gone before the block had left the floor"), H-054 (Nagi sees the blockers' eyes drop to Hinata's feet only as the pass goes up, matching ch 33); KNOCK_ON #8 (heavy eyes, dull headache; "burning" cut) and #15 (the nurse found the clinic); Iwaizumi's and Asahi's back-row attacks marked; deuce carried by Mio's memory; Continuity rotation bullet now points to the log (0ed9623).
-- Ch 33 "Tall-kun" (LIGHT): H-049 (the nurse's clinic, the only one open on a Sunday, opening at four; headache down to a dull push); KNOCK_ON #8 (Nagi's count matches Arc 1: no "sting"); his answer to the doctor says "the end of a set"; ch 31's "A few times." to the nurse became "Once." to match; checker REJECT on two lines, both fixed (this commit).
+- Ch 33 "Tall-kun" (LIGHT): H-049 (the nurse's clinic, the only one open on a Sunday, opening at four; headache down to a dull push); KNOCK_ON #8 (Nagi's count matches Arc 1: no "sting"); his answer to the doctor says "the end of a set"; ch 31's "A few times." to the nurse became "Once." to match; checker REJECT on two lines, both fixed (0c5ad0b).
+- Ch 34 "Dinner" (LIGHT): H-054/H-055 (Nagi says only "Too late to say."; Kageyama: "It was the right set."; Hinata looks at the hand he swung with his eyes shut); Ukai's trailer question cut (slogan rule); hand-up rule left as "when it starts" for the ch 36 doctor to define (KNOCK_ON #8); Mio's new bet said plainly; three long chains split; checker REJECT on three small lines, fixed (this commit).
