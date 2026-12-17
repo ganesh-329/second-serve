@@ -5385,37 +5385,25 @@ Ukai stared at him.
 
 "Yes. I'm sorry."
 
-"...And who else knows?"
+Ukai swore, once, under his breath, and looked out at the rain coming off the awning. When he looked back, the worst of it had gone out of his face.
 
-There was no point lying about it.
+"Who else knows?"
 
-"Oikawa-san," said Nagi. "I told him. At the sink. After. I wanted to know what he'd seen in me, and he wouldn't have told me for nothing."
+"Nobody. Oikawa-san came to the sink after the match. I didn't tell him."
 
-Ukai's mouth opened, and nothing came out.
+Ukai held up one finger.
 
-"You told *Oikawa*," he said. "His own serve. The night before he plays Ushijima." He swore, once, under his breath, and put his hand over his eyes and held it there. "Unbelievable."
+"Let me get this straight. You found the one bad habit the best server in Miyagi has got." A second finger. "You sat next to me with it for a whole set." A third. "And then you stood in a hallway with the man himself and kept it." He looked at the three fingers and added them up. "What did he want?"
 
-Then he took the hand away and held up one finger.
+"To see how my eyes were." Nagi looked at the wet concrete. "He gave me a melon soda."
 
-"Let me get this straight. You found the one bad habit the best server in Miyagi has got." A second finger. "You sat next to me with it for a whole set." A third. "And then you walked up to him in a hallway and gave it to him."
+"A melon soda," said Ukai.
 
-"He told me what he'd seen in me. It was a trade."
+"It was cold. For my eyes. I didn't give him anything back."
 
-"Oh, good. A trade." Ukai threw both hands up. "And what else did you get for it? His autograph?"
+Ukai laughed, once, through his nose. "Good." He put the hand down. "Spring High qualifiers. If we get far enough, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap. So it stays in your notebook, and you tell nobody else."
 
-Nagi looked at the wet concrete.
-
-"...A melon soda."
-
-Ukai stared at him.
-
-"A melon soda," he said.
-
-"It was cold. For my eyes."
-
-"For your *eyes*." Ukai turned all the way around on the wet concrete, as if he wanted somebody else to hear this. Ukai turned back. "Spring High qualifiers are in August. If we get far enough, we see that serve again, and it won't have a tell anymore, because a first year off my own bench sold it for a can of *melon soda*."
-
-"I'm sorry."
+"Yes. I'm sorry."
 
 "Stop saying sorry." Ukai rubbed his face with both hands. When he took them away he looked tired, more than angry. "Next time, me first. Before your notebook. Before anybody. Got it?"
 
@@ -5588,7 +5576,7 @@ It was the hardest thing he'd done all weekend.
 - Nagi ate; his eyes ran and he let them. Thought: Satoshi ate alone after the knee surgery off a hospital tray while a TV showed a match. "Nobody had bought him dinner. Nobody had told him to eat." Tanaka gave him a slice of pork ("You eat too. You played. Eat... Eat MORE."); Suga added another without a word.
 - Kageyama asked what Seijoh did on the last ball. Nagi only said what he saw: Oikawa talked to each blocker; they stopped watching Kageyama's hands and watched Hinata's feet. Kageyama said nothing more; Hinata looked at his own feet under the table. What they do with it is theirs (canon quick rework later).
 - Ukai's talk (end of the awning, by the drainpipe, unlit cigarette): "I saw you miss that free ball at 21-20" (Dec 4: was "at 21 all"; ch 29 plays the free ball at 21-20). "I left you on for the rest of the set, because we were winning and I wanted it... You're fifteen. That's why I make the call. It was mine, and I got it wrong." (Dec 4: was "That's why it's not your call."; negative-parallelism rule, same meaning.) "I wanted it too." "Yeah. Doesn't matter." **Hand-up rule:** right hand flat to shoulder height the second it starts, mid-rally if needed; he comes off, no argument, no questions in front of anybody; "*Especially* then" (when winning). Nagi: "I'll put my hand up. When it starts."
-- Nagi stopped Ukai unprompted and told him Oikawa's look-at-the-gap tell (seen yesterday and at 17-17), and that he'd told Oikawa at the sink. Ukai swore under his breath: "You told *Oikawa*. His own serve. The night before he plays Ushijima." "Stop saying sorry... Next time, me first. Before your notebook. Before anybody. Got it?" (Dec 4 number rule: the ledger's "me 1st" is spelled out; same words.) "Go home. Sleep."
+- Nagi stopped Ukai unprompted and told him Oikawa's look-at-the-gap tell (seen yesterday and at 17-17). He did NOT tell Oikawa (Dec 17, Ganesh: the old sink trade is cut). Ukai's irritation is short and real ("but not that much"): he swears once under his breath and looks at the rain, then counts on three fingers what they've got ("You found the one bad habit the best server in Miyagi has got." "You sat next to me with it for a whole set." "And then you stood in a hallway with the man himself and kept it."). "What did he want?" "To see how my eyes were. He gave me a melon soda." "A melon soda." "It was cold. For my eyes. I didn't give him anything back." Ukai laughs once through his nose: "Good." The tell stays in Nagi's notebook, told to nobody else: "Spring High qualifiers. If we get far enough, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap." (Seijoh never reaches the Spring High nationals in canon; the payoff is the Miyagi qualifiers.) "Stop saying sorry... Next time, me first. Before your notebook. Before anybody. Got it?" (Dec 4 number rule: the ledger's "me 1st" is spelled out; same words.) "Go home. Sleep."
 - Dad walked over with the big black umbrella (the house is a twenty-minute walk from school, ch 1; Ganesh, Dec 15; Dad never drives where he can walk) and held it tilted over Nagi; his left sleeve got soaked. Waited for the green man at the empty crossing by the post office. "Did you eat?" "Ginger pork. Tanaka-senpai gave me some of his." "Mm."
 - Mom at the door; Dad: "Mm." Mio had left frozen edamame on a folded dish towel on the table half an hour earlier ("She said you'd need it for your eyes."). Dad had called Mom from the station: "He'll tell you." Nagi told Mom everything, then "It's happened four times. Since April... if it happens again like this, I get an MRI." Mom will take him on Wednesday. Mom: "I know you're happy. Since April. I didn't know you could be happy like this. You weren't, before... You can keep playing. But you tell me... the same day. Promise me." (Dec 4: was "I'm not telling you to stop. But you tell me."; reworded to clear the negative-parallelism rule, same meaning.) "I promise."
 - **Mio's terms:** Nagi can't promise never; Coach's hand-up rule and Mom's promise. Mio: "If you put your hand up, you come off. So you can't do it." "...Unless I put it up after." "After still counts. If you tell me after. All of it. What it was like, and how long, and where it hurt." If he doesn't tell: Mio wins 5 puddings (prose: "Then I win. Five puddings."). Pudding cup on his head like a crown; "That's for holding. Put it back in the fridge." "Go to bed. You smell like a restaurant." Mio was on the stairs when he told Mom.
