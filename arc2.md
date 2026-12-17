@@ -170,7 +170,7 @@ On the walk to the club room afterward, Tanaka hung his towel around his neck an
 
 "Senpai?"
 
-"My left foot. It points where I'm going to hit. Every single time. It took me four days of staring at it." He scowled up at the ceiling while he said it. "So I'm going to make it lie. Plant it like I'm going cross, and then my hand goes line." "Foot lies. Hand tells the truth."
+"My left foot. It points where I'm going to hit. Every single time. It took me four days of staring at it." He scowled up at the ceiling while he said it. "So I'm going to make it lie. Plant it like I'm going cross, and then my hand goes line." He said the next part slowly, as if he was trying it on. "Foot lies. Hand tells the truth."
 
 "That's good, senpai."
 
@@ -1411,7 +1411,7 @@ A ball boy rolled the ball back to Nagi, which meant he was still serving.
 
 He bounced it once. Somewhere on the bench, he could hear Tanaka yelling "THAT'S MY SERVE! HE'S SERVING MY SERVES!" and Ukai telling him to sit down.
 
-Second serve. Same toss, same jump, same freeze. This one went deep, into the back right corner. Their libero passed it clean, Tokonami's setter went to the #4, and the #4 hit it with everything he had into Daichi's arms. Daichi dug it straight up. Kageyama set Asahi, coming from the back row. Asahi hit it so hard the Tokonami bench flinched.
+Second serve. He arched back a little to reach the toss, and this one floated long, deep into the back right corner. Their libero passed it clean, Tokonami's setter went to the #4, and the #4 hit it with everything he had into Daichi's arms. Daichi dug it straight up. Kageyama set Asahi, coming from the back row. Asahi hit it so hard the Tokonami bench flinched.
 
 24-13. Match point.
 
@@ -1575,7 +1575,7 @@ Then he went to Karasuno's box, the one that was empty except for one small dot,
 - Next: Ch 25 "Iron Wall", Date Tech. Ukai corrects Nagi's read ("He's reading."); the late end blocker Nagi saw from the rail.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every quoted line kept. Numbers follow the Dec 4 rule as in ch 21 and 23 (thirty-one wins, three puddings, the countdown "*Eight.*" to "*One.*", "twenty-eight degrees", "round two", "three bags"). Kept as digits: clock times ("4:15", "4:52", "10.", "The train isn't till 8.", "At 4 in the morning?"), scores, jersey numbers (#4, #6), "Zone 5", "190 centimeters plus", the heart-rate stats, "100 percent", "It could be an 8" (a numeral Mio is reading).
 - The bracket talk at the rail is "in May" (was "last week" in three lines): "You said all that in May." "In May it was television. This is live. Two sources." "And Coach Ukai drew it on a whiteboard." Ch 21's talk is the week after Nekoma, about four weeks before the prelims.
-- The jump float is on the page: after the toss Nagi "took two steps and jumped low" (serve 2: "Same toss, same jump, same freeze."). This makes the block's "all jump floats" and ch 30's "the way he'd stolen it from Yamaguchi at Tokonami, took 2 steps, jumped low" true of ch 24's prose. "Three steps back behind the line" is where he stands, not the approach.
+- The jump float is on the page: after the toss Nagi "took two steps and jumped low" (serve 2: he arches back to reach the toss and it floats long; Shimada names this in ch 26). This makes the block's "all jump floats" and ch 30's "the way he'd learned it from Yamaguchi on Shimada's lot, took two steps, jumped low" true of ch 24's prose. "Three steps back behind the line" is where he stands, not the approach.
 - Rotation (bookkeeping, not in the text). Set 1 serving order: Tanaka, Hinata, Daichi, Asahi, Tsukishima, Kageyama. Tokonami serves first; Karasuno receives with Kageyama at 1 and Tanaka, Hinata, Daichi in front (Tanaka's first point), then Tanaka serves with Hinata, Daichi, Asahi in front (Daichi and Hinata on the #4, Noya in for Tsukishima, Asahi through three, Hinata's quick). At 23-12 Hinata serves with Daichi, Asahi, Tsukishima in front (the Daichi and Tsukishima block for 25-12). Set 2 serving order (new line-up sheet): Tanaka, Daichi, Tsukishima, Hinata, Kageyama, Asahi. Asahi serves at 21-12 (Tanaka, Daichi, Tsukishima in front: Tsukishima's touch for 21-13, Daichi scores for 22-13); then Nagi serves for Tanaka with Daichi, Tsukishima, Hinata in front and Kageyama and Asahi in the back row. So Hinata kills the overpass at the net, Asahi's kill for 24-13 is a back-row attack ("Kageyama set Asahi, coming from the back row."), Tokonami's quick goes off Tsukishima's block for 24-14, and Daichi hits from the right for 25-14. Noya is off court in that rotation (no middle in the back row). Ch 25 to 32 use their own orders (ch 26 "Same guys, new order."; ch 28 to 32 serving order Tsukishima, Kageyama, Hinata, Tanaka, Asahi, Daichi); a team may change its order between sets and matches.
 - Plain English (Ganesh, Dec 4, since reworded): "Sendai got its sunrise early in June and its rain late, and the rainy season, the month of June rain that the weather service announces every year, hadn't been declared yet."; Hinata on the bus "was white and sweating" (was "looked like a boiled egg"); Tanaka "still on his phone" (was "without looking up"); "*He only points at people he means to stop.*"; "Kageyama gave him the set."; "*Three blockers... And none of them even got off the floor.*" (was the shadow-clone line, which had the blockers jumping when the prose says the middle hadn't finished bending his knees); "Set 1 went on like that, all the way to 23-12."; "Daichi scored on the next one." (was "sided out"); "It was the ceiling that did it"; "*Kageyama said to serve him.*"; "*Ennoshita's on ten.* Wipe. *Eleven. Fine.*" (cut "He likes round numbers."; the whole line cut Dec 12 with the count).
 - Bible rule 7 (no adult or analyst words in teenage mouths) and the Plain English rule (Dec 4): "That's inflation, Mio." is now "It was two." (ch 9's bet was two puddings; Mio's "It's interest." became "It's three now." (Dec 12)); "That's peer review." is now "Then I agreed with a professional. On my own."; the in-rate and sample-size run is now "All three went in. That's a perfect record." "Out of three. And they killed the last one."; Ukai: "So it comes down to who gets over them first."; "Kageyama set Asahi, coming from the back row."
@@ -2224,7 +2224,7 @@ Karasuno sided out on a Tsukishima tip that dropped behind the block, and they r
 
 This time the right-side blocker was on time. His feet were set out on the line, and his outside hand was turned in toward the court. The big one was there too, right beside him.
 
-*Foot lies. Hand tells the truth,* Tanaka had said in May, about his own feet.
+*Foot lies. Hand tells the truth,* Tanaka had said in May, about hitters. It held for blockers too. Go by the hand.
 
 Nagi hit high off the outside hand. The ball came off the right-side blocker's fingertips and went flying wide past the sideline into the advertising boards. The line judge flicked her flag up and touched the top of it with her other hand, the sign that the ball had come off a blocker on its way out. 15-15.
 
@@ -2414,7 +2414,7 @@ Oikawa got the ball back from the ball boy and walked back to the end line. Thre
 
 The Seijoh girls were chanting Oikawa's name in two halves now, one row starting it and the next finishing it. Yamaguchi kept watching the court.
 
-"Shimada-san," he said. "On Sunday. Can we just do the toss? The whole time?"
+"Shimada-san," he said. "Next Sunday. Can we just do the toss? The whole time?"
 
 "The whole two hours?"
 
@@ -3355,7 +3355,7 @@ The notebook was a cheap one from the konbini by the shrine, 120 yen, with a gra
 
 Kageyama had seen before anybody that Seijoh were reading the calls, and Suga had beaten them with one finger. Everybody on the bench knew about the last two lines now. Only the second line was Nagi's, and nobody knew about it.
 
-The end blocker didn't move his outside hand until the hitter looked at it. Oikawa had said so himself at the sink that morning. *When a hitter looks at the hand, they move it.* It worked the other way around too. A hitter who knew could look at the hand on purpose, with his eyes or with his chin, and then hit where the hand had been.
+What Oikawa had said at the sink worked the other way around too. A hitter who knew could look at the hand on purpose, with his eyes or with his chin, and then hit where the hand had been.
 
 Satoshi had cut that clip a dozen times for V.League coaches, a blocker who read the hitter's eyes instead of the ball. You put it on the screen in a Tuesday meeting with a red circle around the hand.
 
@@ -3491,9 +3491,9 @@ Takeda-sensei bent down to him. "That was the finger, wasn't it, Ukai-kun? Hinat
 
 "Yeah. That's it." Ukai rubbed his mouth. "You ever watch baseball, Sensei? Picture a pitcher who yells *fastball!* before every fastball. That was Hinata, all of set 1.
 
-"*Bring it! Send it!*
+"*Bring it! Send it!*"
 
-"The tall kid didn't have to read a thing. He just listened." He put one finger down by his hip, the way Suga had. "Kageyama worked it out, and Suga swapped all that shouting for this."
+He put one finger down by his hip, the way Suga had. "Kageyama worked it out, and Suga swapped all that shouting for this."
 
 "A pitcher who announces his pitches." Takeda-sensei sounded delighted. He wrote it down.
 
@@ -3501,7 +3501,7 @@ Takeda-sensei bent down to him. "That was the finger, wasn't it, Ukai-kun? Hinat
 
 Takeda-sensei waited for the rest of it, pen up, and Ukai didn't give it to him. Down the bench, Nagi held very still.
 
-"Now he doesn't know," said Ukai. "So he has to pick. He jumps with Hinata every time, he's in the air too early on the plain one and comes down while Hinata's going up. He waits every time, he can't touch the fast one. He's guessing now."
+"Now he doesn't know," said Ukai. "If he jumps with Hinata, he's too early on the plain one. If he waits, he can't touch the fast one. He's guessing now."
 
 Takeda-sensei turned the page.
 
@@ -3760,8 +3760,6 @@ The set came out flat and quick to the left, out toward the antenna, the way Kag
 
 *When a hitter looks at the hand, they move it.*
 
-Oikawa had said it that morning, at the sink by the vending machines, with a can in his hand. He'd meant it as a warning, or a joke, or a thing to get stuck in Nagi's head. All three, probably.
-
 Nagi looked at the hand. He turned his chin to it, down and to the side, so that anyone watching his face would know where he wanted to hit.
 
 Iwaizumi saw. He pulled his outside hand in toward the middle, to take away the shot off his hand, the one Nagi had just told him was coming. It was the right block for that look. It closed the angle off the hand and opened the line beside it, down the sideline, a ball's width inside the antenna.
@@ -3848,7 +3846,7 @@ It hit him in the forearms and the chest at the same time and went up. Ugly. Up.
 
 22-21.
 
-Karasuno rotated. Hinata went back to serve, and Nagi moved from the left side into the middle of the front row. Hinata's serve was a plain one, safe, and Seijoh passed it easily. Oikawa set Hanamaki on the left, and Nagi went up to block him a beat late. The ball went past his hands, cross, and Daichi got a forearm on it, and it flew off into the boards.
+Karasuno rotated. Hinata went back to serve, and Nagi moved from the left side into the middle of the front row. Hinata's serve was a plain one, safe, and Seijoh passed it easily. Oikawa set Hanamaki, their number 3, on the left, and Nagi went up to block him a beat late. The ball went past his hands, cross, and Daichi got a forearm on it, and it flew off into the boards.
 
 22-22.
 
@@ -3918,7 +3916,7 @@ The gym was loud enough to feel in his teeth. He could hear the Seijoh girls, an
 
 *Yamaguchi's toss,* thought Nagi. *Low. In front. Don't think.*
 
-He threw it up low and in front, the way he'd learned it from Yamaguchi at Tokonami, took two steps, jumped low, and hit the middle of the ball with a flat hand. A float. Nothing on it. It went over the tape flat and dropped toward Seijoh's libero, who passed it perfectly, because it was an easy serve.
+He threw it up low and in front, the way he'd learned it from Yamaguchi on Shimada's lot, took two steps, jumped low, and hit the middle of the ball with a flat hand. A float. Nothing on it. It went over the tape flat and dropped toward Seijoh's libero, who passed it perfectly, because it was an easy serve.
 
 Oikawa set.
 
@@ -3976,7 +3974,7 @@ Ukai had put his other hand up. Nagi looked at it. There were fingers. There wer
 
 "...Three. Or four."
 
-Ukai breathed out through his nose.
+Ukai rubbed his face with one hand.
 
 "You're done," he said.
 
@@ -4028,7 +4026,7 @@ Nagi took the towel off. The light came in like a slap, and he couldn't find her
 - 21-21: Seijoh dig Tanaka's spike; Nagi misjudges a short free ball at the three-meter line (depth). Daichi: "Don't mind!" Ukai unfolds his arms and leaves him on.
 - 22-21: Iwaizumi's jump serve at Nagi; Nagi reaches for the eye, nothing comes; he passes it off arms and chest the old way; Kageyama's finger, Hinata's fast quick past Kindaichi. 22-22: Hinata serves; Hanamaki cross past Nagi's late block (Nagi now middle front), Daichi's touch out. 23-22: Kindaichi serves; Kageyama sets Tanaka high on the right ("higher", as Tanaka asked in ch 29), Tanaka hits line. Tsukishima back on for Noya (Noya's place reached the front): "You're squinting." "It's the lights." (was "Your eyes are red."). 23-23: Tanaka serves; Matsukawa (the number 2) quick off Nagi's fingertips (Nagi right front).
 - 24-23: Kageyama asks Nagi, "My tosses. What do you want." "Flat. Out to the antenna. Like Date Tech." Oikawa, left front, stays on the left to block Nagi himself and doesn't swap with his hitter. No eye; the film-room read. Nagi sees two of Oikawa's hands and shuts his left eye at the top of the jump (H-046); chin to the hand, Oikawa holds it still to seal the line, Nagi tools the outer edge past the antenna. Tanaka from the back row: "He touched it! That's OURS!" Oikawa: "Rude."
-- 25-23 (H-047, Ganesh's call): Nagi serves a jump float (Yamaguchi's toss, learned at Tokonami); before it he sees a small figure standing on a seat on the far second floor near the Seijoh girls (Mio; he can't make out her face). Rotation: Karasuno Nagi 1, Daichi 2, Tsukishima 3, Kageyama 4 (switches to right front after the serve), Hinata 5, Tanaka 6, no libero on court. Seijoh Kunimi 1, Hanamaki 2, Matsukawa 3, Oikawa 4 (sets from the right), Iwaizumi 5, Kindaichi 6. Nagi asks the eye against his own notebook and pulls, and it comes: the one ask that works before nationals, and the push that costs the nosebleed (H-048, Arc 3 ch 44 owes one line on it). He sees Iwaizumi's back-row swing coming through the middle at the right back corner. Kageyama, who has known Oikawa since middle school and knows who he gives the ball to on a set point, lets Hanamaki go and calls "Tsukishima!"; they block Iwaizumi's back-row attack together; the ball falls on Seijoh's side. Afterwards Tsukishima says something to Kageyama, who answers without taking his eyes off Oikawa (not heard). Kageyama and Tsukishima own the point; Nagi only saw it.
+- 25-23 (H-047, Ganesh's call): Nagi serves a jump float (Yamaguchi's toss, learned on Shimada's lot, first used at Tokonami); before it he sees a small figure standing on a seat on the far second floor near the Seijoh girls (Mio; he can't make out her face). Rotation: Karasuno Nagi 1, Daichi 2, Tsukishima 3, Kageyama 4 (switches to right front after the serve), Hinata 5, Tanaka 6, no libero on court. Seijoh Kunimi 1, Hanamaki 2, Matsukawa 3, Oikawa 4 (sets from the right), Iwaizumi 5, Kindaichi 6. Nagi asks the eye against his own notebook and pulls, and it comes: the one ask that works before nationals, and the push that costs the nosebleed (H-048, Arc 3 ch 44 owes one line on it). He sees Iwaizumi's back-row swing coming through the middle at the right back corner. Kageyama, who has known Oikawa since middle school and knows who he gives the ball to on a set point, lets Hanamaki go and calls "Tsukishima!"; they block Iwaizumi's back-row attack together; the ball falls on Seijoh's side. Afterwards Tsukishima says something to Kageyama, who answers without taking his eyes off Oikawa (not heard). Kageyama and Tsukishima own the point; Nagi only saw it.
 - After: the nosebleed on the floor (bright drops on the yellow wood). Tanaka: "Oi. OI. Kiyose. Your nose." Hinata: "ARE YOU DYING?!" Kiyoko's tissues: "Keep your head down. Don't swallow it." (head forward, as Mom taught him at six). Ukai's bottle: Nagi misses it by a hand's width. "How many fingers." "...Three. Or four." Ukai: "You're done for today." "You knew. Out there. You knew it was costing you, and you kept going." "Yes." "I saw you miss that one. And I left you on. So we're both going to talk about it. Later. Sit down." (The talk is ch 34's.)
 - Break: end of the bench, cold towel over his eyes, ice from Kiyoko's cooler on his neck; the blood slows, the headache doesn't. Hinata stands in front of him and leaves without a word. Kageyama puts a carton of milk with the straw in on his knee: "Drink it." *One set. I said one set.*
 - Hook: at the buzzer for the end of the break, from the second-floor rail right above Karasuno's bench, Mio: "NAGI!" (her voice cracks); Dad: "Mio. Mio, wait." Someone small runs down concrete stairs. Kiyoko turns Nagi toward the rail; he can't make her out. First time anyone in the family has shown they were there. Ch 31 (Mio POV) shows the first-aid room (H-049 lives there) and must match the new 25-23 (KNOCK_ON #14).
@@ -4221,7 +4219,7 @@ Mio saw the boy with the face laugh, a short one, with his hand still up in the 
 
 Then Nagi walked to the back to serve.
 
-The whole place was screaming, both sides, and the drums on Nagi's side were going, and a man somewhere over there was yelling *KIYOSE* in a big voice. Mio stood on her seat with both hands on the rail. Nagi took the ball. He dropped it. Somebody threw it to him again and he caught it.
+The whole place was screaming, both sides, and the people on Nagi's side were up and yelling, and a man somewhere over there was yelling *KIYOSE* in a big voice. Mio stood on her seat with both hands on the rail. Nagi took the ball. He dropped it. Somebody threw it to him again and he caught it.
 
 Then he looked up.
 
@@ -4672,7 +4670,7 @@ Number 13 was standing in Seijoh's back row, a little apart from the others, wit
 
 Nagi remembered the warm-up that morning, before any of this. Kunimi jumping about half as high as he could and putting the ball exactly where it needed to go. Nagi had thought: *Kunimi's saving it. I'd like to know what for.* He'd thought it and never written it down.
 
-Then set 2. Ennoshita on the bench: *He's been doing that since it got close.* Tipping. Tips were soft. You didn't need to jump all the way to tip.
+Then set 2. Ennoshita on the bench: *He only does that when it's close.* Tipping. Tips were soft. You didn't need to jump all the way to tip.
 
 All match, Kunimi had been playing at seventy percent. Maybe sixty. On purpose. Oikawa had let him, so Oikawa must have told him to. You only saved something like that for the end of the third set, when everybody on the other side was tired and had stopped watching the quiet one.
 
@@ -4758,7 +4756,7 @@ The ball fell back. On Karasuno's side.
 
 17-20.
 
-The Seijoh girls screamed. On Karasuno's side the drums stopped in the middle of a beat. When the screaming died, Nagi heard Shimada's voice above and behind him, low: "Don't mind. Don't mind, Yamaguchi."
+The Seijoh girls screamed. On Karasuno's side the shouting stopped in the middle of a word. When the screaming died, Nagi heard Shimada's voice above and behind him, low: "Don't mind. Don't mind, Yamaguchi."
 
 Yamaguchi stood at the end line with his hand still out in front of him.
 
@@ -4860,7 +4858,7 @@ Kunimi landed and looked at Tsukishima's hands. Tsukishima walked back to his sp
 
 ---
 
-Deuce. In May Nagi had told Mio that from here a team had to win by two, and she'd said it was a stupid rule.
+Deuce. Since Dad's dinner reading in April, Mio had known that from here a team had to win by two, and she still thought it was a stupid rule.
 
 Tsukishima went back to serve. It was a good float, deep, and Seijoh passed it up, and Oikawa set Kunimi on the left again. Kunimi hit cross. Nagi heard the slap of it, and Suga's "Daichi... no," and the ball hitting the floor.
 
@@ -5122,7 +5120,7 @@ Nagi stood with the melon can against his left eye.
 
 *Play all three sets.*
 
-Oikawa always looked at the gap. When he was going to serve at a seam between two people, he looked at it once, before he started walking in, and never again. Nagi had seen it six times from the rail yesterday. He'd seen it at 17-17 today too, from the bench with his pen out. Oikawa served three times, and Karasuno lost all three before Nagi stood up. Ukai, who'd told him to say things right away, still didn't know about the look. Oikawa didn't either.
+Oikawa always looked at the gap. When he was going to serve at a seam between two people, he looked at it once, before he started walking in, and never again. Nagi had seen it six times from the rail yesterday. He'd seen it at 17-17 today too, from the bench with his pen out, and he'd wanted to see it once more before he said anything, to be sure. Oikawa served three times, and Karasuno lost all three before Nagi stood up. Ukai, who'd told him to say things right away, still didn't know about the look. Oikawa didn't either.
 
 He took the notebook out of his back pocket and held it close to his face and wrote, crooked, across the bottom of the Seijoh page: *Oikawa looks at the gap. Tell Coach.* Then, under that: *I squint.*
 
@@ -5472,7 +5470,7 @@ He went to the end of the awning, away from the others, where the drainpipe came
 
 "My eyes are healthy. Tired. The muscles stopped working together. Three days, no sports, no screens. Back on Wednesday. If it happens again this bad, I get a scan. An MRI."
 
-Ukai let a long breath out through his nose.
+Ukai pushed his hair band back and held it there.
 
 "I saw you miss that free ball at 21-20," he said. "I saw you blink at it. And I left you on for the rest of the set, because we were winning and I wanted it." He was looking at the rain. "You're fifteen. That's why I make the call. It was mine, and I got it wrong."
 
@@ -5510,7 +5508,7 @@ Ukai stared at him.
 
 "And at 17-17 you were sitting right next to me."
 
-"Yes. I'm sorry."
+"Yes. I wanted to see it once more first, to be sure. Then he'd served three."
 
 Ukai swore, once, under his breath, and looked out at the rain coming off the awning. When he looked back, the worst of it had gone out of his face.
 
@@ -6227,7 +6225,7 @@ She turned her chair to face Mom.
 
 "An onigiri at ten," said Nagi. "And some water."
 
-"So the muscles that do that work got tired, and then they gave out," said the doctor. "When they give out, the eyes drift apart, and the two pictures stop matching. So the brain stops using one of them. That's why he didn't see double. With only one picture, it can't judge how far away things are. That was the depth. The headache came from the same work. It's an eye-strain headache, behind and around the eyes."
+"So the muscles that do that work got tired, and then they gave out," said the doctor. "When they give out, the eyes drift apart, and the two pictures stop matching. Then he sees two of everything. That was the double vision. The brain doesn't like two pictures, so after a while it stops using one of them, and with only one picture it can't judge how far away things are. That was the depth. The headache came from the same work. It's an eye-strain headache, behind and around the eyes."
 
 "And the nosebleed?"
 
@@ -6291,7 +6289,7 @@ She bought two. They stood at the edge of the pavement and ate them out of the p
 
 She ate her taiyaki and waited.
 
-"I'll put my hand up when it comes," said Nagi. "Coach made a rule. When I put my hand up, he takes me off, and I don't argue. So I'll stop at it."
+"Then I stop," said Nagi. "Coach already has a rule for it. He takes me off, and I don't argue."
 
 Mom ate the last of hers, the crisp tail end, and folded the paper into a small square, the way Dad did.
 
@@ -6469,7 +6467,7 @@ Practice matches meant set after set, all day long. He went back to the top of t
 - **Clinic, Wednesday 4:30 (rewritten Dec 17 on Ganesh's note: real checks and a plausible conclusion said to a parent; research in planning/research/medical/EYE_CLINIC.md, sources EyeWiki Convergence Insufficiency, AAO EyeNet red flags, Don't Forget the Bubbles epistaxis).** History first: a little headache Monday morning, gone by lunch, better every day; none worse on waking; no vomiting, no double vision at rest, no more nosebleeds; Mom: "He's been sleeping. A lot." Checks and what each shows: acuity, each eye, to the bottom line; swinging light (pupils equal and quick) and eye movements into the corners (the nerves that work the eyes are fine); cover test far and near (up close his eyes still drift a little); near point with a card on a ruler (Sunday more than twenty centimeters, today eight; she wants six or closer); the fly stands up off the page (depth back); the back of the eye with the room dark (optic nerve flat, clear edges; no sign of pressure inside the head).
 - **The doctor's conclusion, to Mom:** near and far focusing, hundreds of times, as hard as he could, a hot gym, little food ("An onigiri at ten. And some water."); the inward-turning and focusing muscles tired, then gave out; the eyes drifted apart, two pictures stopped matching, so the brain stopped using one (no double vision) and lost depth; the headache is an eye-strain headache from the same work. The nosebleed is separate: small vessels at the front of the nose, dry gym air, hard breathing, rubbing his face; an ear, nose and throat clinic if they come often or one won't stop after ten minutes of pinching. Empty legs from about mid-set: playing hard on one onigiri; proper breakfast and a drink between sets on match days. Mom: "He'll eat." **No MRI for now** (nerves and backs of the eyes healthy, depth came back with rest; rest wouldn't fix something pressing from behind); because of the April ball, a same-day scan if it happens like Sunday again. **Red flags, same day, volleyball or not:** a headache that keeps getting worse, one worst on waking or that makes him sick, double vision at rest, one pupil bigger. Mom writes the list on the back of the appointment card. **Cleared:** light practice from Monday; nothing hard till the end of next week; screens one hour a day, not before bed. **Homework:** a pencil with a tiny letter on top, brought slowly to his nose and kept single, five minutes twice a day ("It trains those muscles like any other muscle"). Doctor: "Your husband and the little one were very good." Nobody suspects anything about the eye beyond tired muscles (CORE).
 - **Warning sign (KNOCK_ON #8, Ganesh Dec 17 cost rule):** heavy eyes ("As if I hadn't slept for two days", ch 30's words), then a headache behind them ("like a thumb pushing"), then depth. Doctor: "That's the usual order... Stop when they go heavy. Every time." Nagi: the heaviness came on the first serve he took at 17-20 (Oikawa's, which he passed for 18-20; before the line shot, before the block); he held on eleven rallies (17-20 to 25-23, ch 30).
-- Taiyaki (red bean, two). Mom: "The heaviness," and waited. Nagi: "I'll put my hand up when it comes... So I'll stop at it." Mom folded the paper small like Dad. Mio will come to watch Saturday practice.
+- Taiyaki (red bean, two). Mom: "The heaviness," and waited. Nagi: "Then I stop. Coach already has a rule for it." (the hand-up wording stays in the text to Ukai and the notebook) Mom folded the paper small like Dad. Mio will come to watch Saturday practice.
 - Nagi texted Ukai from the train (depth back, no scan, light practice from Monday, "Heavy eyes come before the rest, so she says stop then. I'll put my hand up when they go heavy."). Ukai: *Good. Watch Thursday. Stage only.*
 - Thursday: stage only. Nagi begged Ukai for soft tosses ("Five. Underhand." "Three?"); Ukai: "Stage." *Eyes back... Still on the stage.* (Dec 17: was "Best eyes in the gym... Benched.", self-praise) Hinata and Kageyama still not speaking, running the old quick.
 - 4:50: Takeda fetched Daichi, Suga, Asahi and Kiyoko out of practice. Nagi listened with his eyes shut, heard Tanaka's left arm, and told Ukai straight away ("Tell Coach first"); Ukai: "I know. Working on it." and called "Tanaka. Left arm. Up." Tanaka: "Yes, Coach!" (Ukai already knew: his read, his call)
@@ -6694,7 +6692,7 @@ Yamaguchi looked up at him.
 
 "Should I hit it harder?"
 
-"No. The same serve, a little higher over the tape. Between now and Tokyo I don't care how fast it goes. I want every one over." Shimada found Nagi at the back of the crowd around the box. "Same for you. You're still tossing yours behind you."
+"No. The same serve, a little higher over the tape. Between now and Tokyo I don't care how fast it goes. I want every one over." Shimada found Nagi at the back of the crowd around the box. "Same for you. Your toss drifts behind you when you get tired."
 
 "Yes," said Nagi.
 
@@ -6948,7 +6946,7 @@ The Nekoma page was two pages long, in his old writing, smaller and more cramped
 
 In May his checks had been his whole head turning, setter, middle, Kuroo, Yamamoto, the setter again, twelve snapshots in about five seconds, like a lighthouse beam going around. Kenma had watched the beam go around and simply waited for it to point the other way. Since Golden Week the looks had moved to his eyes, quick and small. Since Tuesday on the step, he'd been learning to do some of it with his ears.
 
-Oikawa had still seen it. *You only move your eyes. It's hard to see.* Hard to see still meant somebody could see it.
+Oikawa had still caught his chin. *Your eyes stopped. Your chin didn't.* If one setter could see it, another one could.
 
 Kenma was better at seeing than Oikawa. Nagi was fairly sure of that.
 

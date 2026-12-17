@@ -97,7 +97,7 @@ Both started late. Hinata had a body that jumps and no one to teach him; Nagi ha
 Mirror beats, placed close together and never compared on the page:
 - **Ch 1 and ch 3:** Nagi's 40 of 200 at the wall; Hinata's receive in the dawn reps, worse than Nagi's and louder about it. Both yell "NICE!" for each other.
 - **Ch 20:** the receive drill. Hinata learns from Noya by feel ("Bam, then whoosh"); Nagi learns by counting on Ukai's clipboard. Same drill, two ways in.
-- **Ch 34 and 35:** in the same week Hinata decides to open his eyes (his own memory, H-055) and Nagi decides to stop at the burning. Two boys making a rule about their own bodies. Nobody links them.
+- **Ch 34 and 35:** in the same week Hinata decides to open his eyes (his own memory, H-055) and Nagi decides to stop when his eyes go heavy. Two boys making a rule about their own bodies. Nobody links them.
 - **Ch 42:** Ikkei teaches both. Hinata goes on Tuesday (canon, off the page, "Tempo"); Nagi goes on Wednesday ("Look at what can't happen"). Same teacher, opposite lessons, and Nagi only sees Hinata's lesson in its results.
 - **Ch 50:** Hinata's new quick lands (his); then Hinata gives Nagi the bad ball and yells "I GAVE IT TO YOU!" (his choice, his line).
 

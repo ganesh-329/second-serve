@@ -582,7 +582,7 @@ Format, as in Arc 3: date; canon anchor; what Nagi wants, does, what it costs, w
 | 25 | Kageyama: "I'll set you so many" (ch 27) | 58, 63, 69, 72 | The high ball built and used |
 | 27 | Suga's English Wednesdays | 57 or 58 (1L) | 1 Wednesday line per month |
 | 28 | Yamaguchi: "I'm going to get it in. Next time." | 68 | His run vs Seijoh, Nagi holding his jacket |
-| 29 | Futakuchi: "Be ready for the rematch." | 59 | The practice match |
+| 29 | Futakuchi: "Guess we're the ones who want a rematch now." (V2 ch 26) | 59 | The practice match |
 | 31 | Pudding bet A (tell all) | 55, 60, 66, 69, 74 | Same-day telling at dinner after each match day |
 | 32 | Pudding bet B (quit) | 60 | "Does it mean you stop?" "It means I stop jumping till Monday." |
 | 33 | The magnet | 64, 70, 73, 74 | 3 moves: fridge door, pocket, January |

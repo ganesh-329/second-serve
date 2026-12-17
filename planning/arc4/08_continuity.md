@@ -66,7 +66,7 @@ Format: thread / where it was set / who owes what / status at the end of ch 45 /
 | 26 | Kageyama: "Again." (shares bottle) / "You were there. All 3." | ch 43, 44 | — | Closed | — |
 | 27 | Suga's English: Wednesdays (Center Exam), Nagi helps; Classical 58 | Arc 2 ch 28, ch 30 to 31 | Nagi owes Suga English | Ongoing (3rd years stayed) | 1 Wednesday library beat in Arc 4 keeps the 3rd years human |
 | 28 | Yamaguchi: "I'm going to get it in. Next time." (pinch serve hit the tape at Seijoh) | Arc 2 ch 24 [handoff 108] | Yamaguchi owes himself | Unpaid; protected moment | Spring High vs Seijoh pinch serve is Yamaguchi's (protected). Nagi stays quiet. He learned his toss height from Yamaguchi (Arc 2) |
-| 29 | Futakuchi (Date Tech): "Be ready for the rematch." Aone pointed at Asahi | Arc 2 [handoff 96] | — | Unpaid | [unsure] whether Karasuno meets Date Tech in canon Spring High prelims (bible table lists Ougiminami, Wakutani South, Seijoh, Shiratorizawa). Practice match or hallway beat only |
+| 29 | Date Tech's number 6 (Futakuchi) after the loss: "Nice last ball. Really annoying... Guess we're the ones who want a rematch now." (V2 ch 26; rewrite Dec 17, H-031) | Arc 2 [handoff 96] | — | Unpaid (Date Tech want it) | [unsure] whether Karasuno meets Date Tech in canon Spring High prelims (bible table lists Ougiminami, Wakutani South, Seijoh, Shiratorizawa). Practice match or hallway beat only |
 | 30 | Ennoshita: "You go still. Right before. Every time." | ch 31 (606) | — | Closed | Ennoshita's leadership vs Wakutani South is protected |
 
 ### 1b. Family
