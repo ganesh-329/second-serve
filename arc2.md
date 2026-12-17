@@ -373,11 +373,11 @@ Kiyose was waiting at the bus stop on the main road, under an umbrella so big it
 
 "Good morning," said Kiyose.
 
-"Morning. You didn't have to come get me. I know where it is now."
+"Morning. You're early again."
 
-"I said I would," said Kiyose, as if that settled it, and turned toward the shopping street.
+"You said not to be late," said Kiyose, and turned toward the shopping street.
 
-He'd said it at the end of the Neighborhood Association match, the week before Golden Week. *Sundays. Behind Shimada Mart. I'll come get you.* Yamaguchi had been sure he'd forget. Kiyose had been at the bus stop at nine every Sunday since, except the one that fell during the training camp. They never stayed past eleven. Sunday was his rest day, Kiyose said, and two hours behind a shop was as much of it as he'd give away.
+Yamaguchi had said it, at the vending machine by the gym on a Friday in April, with two cartons of milk, one of them Tsukki's. *Nine o'clock. The bus stop on the main road. Don't be late.* He'd said it fast and walked off before Kiyose could answer. Kiyose had been at the bus stop before nine every Sunday since, except the one that fell during the training camp. They never stayed past eleven. Sunday was his rest day, Kiyose said, and two hours behind a shop was as much of it as he'd give away.
 
 They walked. The rain made a soft noise on Kiyose's umbrella and a louder one on Yamaguchi's, which was a cheap clear one from the konbini with a bent rib.
 
@@ -437,7 +437,7 @@ Shimada was standing under the roof of the loading dock in his SHIMADA MART polo
 
 "Good?" said Yamaguchi.
 
-"A wet ball's heavy and it slips. If your toss works with a wet ball, it'll work in a gym." Shimada put his mug down on the edge of the dock. "Warm up. Shoulders first. Kiyose, you too. I saw you skip it last week."
+"A wet ball's heavy and it slips. If your toss works with a wet ball, it'll work in a gym." Shimada put his mug down on the edge of the dock. "Warm up. Shoulders first. Kiyose, you too. I saw you skip it last time."
 
 "I warmed up at home, Shimada-san."
 
@@ -477,7 +477,7 @@ They did it for twenty minutes. Kiyose stood under the dock roof between his own
 
 When it was Kiyose's turn, his serves were bad.
 
-He knew what to do. Yamaguchi could tell from how he stood. But his toss went too high and drifted back over his head, so he had to arch backward to reach it, and then his arm swung all the way through, and the ball spun and sailed long and did nothing on the way over. One went over the fence into the garden. Shimada went to get it himself, under a bin bag held over his head, apologizing to somebody through the hedge.
+It was his third Sunday trying the jump float. His toss went too high and drifted back over his head, so he had to arch backward to reach it, and then his arm swung all the way through, and the ball spun and sailed long and did nothing on the way over. One went over the fence into the garden. Shimada went to get it himself, under a bin bag held over his head, apologizing to somebody through the hedge.
 
 When he came back, Kiyose was standing at the mark with the next ball in both hands.
 
@@ -661,14 +661,15 @@ Tsukki never asked what anybody was doing. Yamaguchi stood on the step and read 
 
 **Continuity (ch 22)**
 
+- Rewrite Dec 17 (prompt 05, LIGHT): KNOCK_ON #1 (the bus stop is Yamaguchi's), H-028 (Shimada: "I saw you skip it last time.", since last Sunday was the camp), the jump float new to Nagi's arm. Everything else kept.
 - Placement: between ch 21 "Bracket" and ch 23 "Fly". Sunday morning, about 9:00 to 11:00, the Sunday after Ukai went official (ch 21's Monday). Ch 23 opens on "the last Saturday" before the prelims, which comes after this Sunday. Close third on Yamaguchi, past tense. No chapter numbers change.
 - Canon (wiki, "Tadashi Yamaguchi", "Makoto Shimada"): Yamaguchi trains the jump float with Shimada; Shimada is 26 and runs Shimada Mart; Takinoue runs Takinoue Electronics. The lot behind the store and its layout, the net between a light pole and a hook in the warehouse wall, the painted far-side lines (end line nine meters from the net, half-width sidelines), the near-side chalk serving mark, the loading dock and the bread truck at 10:30 are the fic's (ch 15: "There's a lot behind it. I practice there.").
-- Nagi comes to get Yamaguchi every Sunday at nine at the bus stop on the main road (ch 15: "I'll come get you."), "except the one at the training camp" (Sunday May 6, the match day, was the camp's last day; camp May 2 to 6).
+- Nagi meets Yamaguchi every Sunday at nine at the bus stop on the main road. Yamaguchi set it himself at the vending machine by the gym on Friday April 20 (new ch 16: *Nine o'clock. The bus stop on the main road. Don't be late.*), "said it fast and walked off before Kiyose could answer." "Morning. You're early again." "You said not to be late." Sundays so far: April 22, April 29, today (May 13); "except the one that fell during the training camp" (Sunday May 6, the match day, was the camp's last day; camp May 2 to 6). Rewritten Dec 17 (KNOCK_ON #1): the old offer at the end of the Neighborhood Association match is gone.
 - The library on Sundays with Tsukishima since middle school (invented). Texts: *Library at 10?* / *Sorry Tsukki! Busy today!* / *Ok.* / *Library next Saturday? After practice?* / **Tsukishima: *Busy with what?*** (his longest text of the year). Yamaguchi doesn't answer. The secret still holds (ch 21, ch 24, ch 32): Tsukishima knows he's busy on Sundays, not with what.
 - Nekoma (ch 19 and 20): Yamaguchi on the bench all day in his jacket with the new 12 jersey under it (jackets carry no numbers, ch 10; jerseys from ch 18). Nagi played "in pieces" in every game; the kill down the line came in the first one, off Ennoshita's read of the libero (ch 19, ch 20 Continuity). Nagi counted Yamaguchi refilling the bottles eleven times ("I count everything. It's a problem.").
 - Yamaguchi's serve: walks back four steps counting, two-step approach, low toss in front of the right shoulder "about a forearm above his head", with a small stop at the top; the eleventh row of the warehouse blocks (ch 21 "same height every time... same little stop at the top"; ch 24 "1 forearm above my head"; ch 32 "walked back his steps, 1, 2, 3, 4", "took 2 steps", "the toss he'd built with Shimada on Sunday mornings"). He practices the toss at home beside a row of tiles on the house wall. Yamaguchi brings his own ball; Shimada's two are old, one going soft (ch 26: "Bring the ball. Mine's flat.").
 - Shimada's cues: "Jump straight up and keep the jump under you." "Smack it and freeze." (ch 15 "Up, not out", "Smack it and freeze. Don't wave goodbye."). "If your toss works with a wet ball, it'll work in a gym."
-- Nagi's toss goes to the fourteenth row and drifts back behind his head, so he arches (ch 26: "tossing the float behind you again"). Yamaguchi: "You're throwing it too hard... Like you're putting it on a shelf." Nagi gets it to the eleventh row once. "Thank you," with a little bow, as to a senior. This is where Nagi starts using Yamaguchi's toss (ch 21 "I'm going to steal it"; ch 24 "Use it right." "My toss."; ch 32 "You used my toss.").
+- "It was his third Sunday trying the jump float." (Dec 17, SIDE_STORIES risk: the jump float is new to Nagi's arm too; his plain standing float dates from the three on three.) Nagi's toss goes to the fourteenth row and drifts back behind his head, so he arches (ch 26: "tossing the float behind you again"). Yamaguchi: "You're throwing it too hard... Like you're putting it on a shelf." Nagi gets it to the eleventh row once. "Thank you," with a little bow, as to a senior. This is where Nagi starts using Yamaguchi's toss (ch 21 "I'm going to steal it"; ch 24 "Use it right." "My toss."; ch 32 "You used my toss.").
 - **The umbrella** (pays ch 24's "I was there. I held the umbrella." "You held it over yourself."): Nagi's big dark blue umbrella with a wooden handle, held over himself.
 - Nagi from outside: watches the hand, the toss, the feet, then the ball; left hand on left knee on the dock, unaware (Mio's list, ch 43). Yamaguchi doesn't know what it means. Nagi never asks why it's a secret. "I won't tell him. It's yours."
 - Takinoue: "So this is why you don't answer your phone on Sunday mornings. I thought you had a girlfriend." "I have a business." "Does Kei-chan know you're doing this?" "Keishin knows I've got a lot." Whether Ukai knows stays open.

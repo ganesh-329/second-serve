@@ -256,3 +256,9 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **Checker (sub-agent) fixes taken:** the clipboard line no longer has Nagi know what he can't read; Tanaka's swings now read as sounds he hears ("The first caught the tape..."); Yamaguchi comes back "once the gym had emptied out" and Nagi finds him after his fifty, so the two don't clash; "his turn to do the watching"; Nagi's "I would've won, though." cut so Hinata and Kageyama keep their race; Tanaka's shouting cut from six capitals to four; the hedge "He didn't mean anything by it." reworded; "Friday morning" added so "That's twice today" has its setup.
 - **Checker fixes not taken:** none of the MUST items left. GENIUS_GAP's Hinata and Noya receive mirror stays where its design places it, not added here.
 - **Ch 20 Continuity block:** "Tanaka's 'foot thing' lessons are open threads" now reads "Tanaka's line shot (his own, ch 21)".
+
+### Ch 22 "Don't wave goodbye" (Yamaguchi POV, LIGHT)
+- **KNOCK_ON #1 done:** Yamaguchi remembers setting the bus stop himself at the vending machine (ch 16, word for word); "Morning. You're early again." "You said not to be late." The old "I'll come get you" and "I said I would" are gone; no week count, so H-002 cannot come back here.
+- **H-028:** Shimada's "I saw you skip it last time." (last Sunday was the camp).
+- **The jump float is new to Nagi's arm** (SIDE_STORIES risk): "It was his third Sunday trying the jump float." Not "floats": Nagi has served a plain standing float since ch 4.
+- **Checker fixes taken:** two cartons of milk (no dangling "other hand"); "before nine" to square with "early again"; "only" dropped so the count doesn't read as an excuse.
