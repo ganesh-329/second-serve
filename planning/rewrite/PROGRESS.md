@@ -124,3 +124,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Dec 17: ch 49 Owls and cats: H-085 (freeze then dig), H-086 (before the camp; Nagi never heard the ch 43 fight), NEW canon beat (Asahi and Hinata collide, theirs), H-068 hook kept; gate cuts in the Continuity block.
 - Dec 17: ch 50 4 into 1: H-068 ("We haven't won one all week"; trip 1's Tokyo win stands), H-082, H-087 (serves the ace at 6-7), H-107 (Narita's rotation and stuff), heavy eyes after the eye; gate cuts in the Continuity block.
 - Ch 51 "The lie" (Dec 17): H-082, H-088 to H-095, SIDE_STORIES 3 (Yamaguchi's two float points, "Next time" / "Shorter"); Asahi starts and wins 4-1, Nagi in at 5-8; fitting rotation in the continuity block; gate run, 15 invented beats cut; check 1 54 OK, CRLF OK.
+- Ch 52 "The last game" (Dec 17): H-096, H-097 (13-13; the 15-17 block is Hinata's); gate run, 13 invented beats cut; check 1 54 OK, CRLF OK.

@@ -5019,7 +5019,7 @@ It was a plain loss, and it went quickly. Ubugawa served the way they always ser
 
 Nagi passed their jump serves, though. Six of them came at him, the new boy, the sub, the one they'd found in two serves on the second day, and he went feet first, while he was still looking, and stopped where the ball was going to land, and looked at it again, all the way onto his arms. Five of the six went up to the setter's spot. Ubugawa's server, the third year with the huge jump, stopped serving at him after the sixth and went back to Daichi.
 
-They went up the hill. Nagi went up it third, behind Tanaka and Noya, and at the top, getting his breath, he looked back down at the school and thought about the second day, when Ubugawa had served him off the court and Ukai had said *They found you in two serves*, and found that he was grinning.
+They went up the hill. Nagi went up it third, behind Tanaka and Noya, and at the top, getting his breath, he looked back down at the school.
 
 ---
 
@@ -5037,11 +5037,9 @@ Kageyama put his chopsticks down.
 
 Hinata stopped chewing.
 
-Ukai looked at them both, the two of them who'd spent every evening of the camp in a corner of the main gym shouting at each other over a ball that wouldn't stop.
+Ukai looked at them both, the two of them. Every evening since they'd started shouting at each other again, they'd been in a corner of the main gym with a ball that wouldn't stop.
 
 "Up from two on the first night," said Ukai. "Then today, when it misses, nobody looks at the bench."
-
-Hinata grabbed Kageyama's sleeve under the table.
 
 ---
 
@@ -5067,9 +5065,9 @@ On the other side of the net, landing from his serve, Bokuto pointed at him.
 
 ---
 
-Fukurodani were better, and they played like it: Akaashi's sets disguised, Bokuto hitting everything, Komi, their libero, digging balls that should have been in the floor. Karasuno hung on. Asahi hit two jump serves in, which made Tanaka scream so loud a Shinzen player on the next court dropped a ball. Tsukishima blocked Bokuto once, a clean stuff, and Bokuto stood at the net staring at his own hands, and Tsukishima pushed his glasses up and turned away before anybody could see his face, and Kuroo, watching from the side with the rest of Nekoma, laughed out loud.
+Fukurodani were better, and they played like it: Akaashi's sets disguised, Bokuto hitting everything, Komi, their libero, digging balls that should have been in the floor. Karasuno hung on. Asahi hit two jump serves in. Tsukishima blocked Bokuto once, a clean stuff, and Bokuto stood at the net staring at his own hands, and Tsukishima turned away before anybody could see his face, and Kuroo, watching from the side with the rest of Nekoma, laughed out loud.
 
-"Kuroo-san will talk about that all through dinner," said Tsukishima, to nobody.
+"Kuroo-san will talk about that all through dinner," said Tsukishima.
 
 Hinata and Kageyama tried the new quick six times in the first set.
 
@@ -5089,9 +5087,7 @@ Then Hinata landed and screamed. Kageyama stood at the net with his hands still 
 
 Nagi caught his breath in the back row and got ready for Karasuno's serve.
 
-On the bench, Takeda-sensei had stopped writing, with his pen still in the air. Ukai sat very straight, with his arms folded, and he'd stopped blinking.
-
-"Two weeks of the net," said Takeda-sensei, to Ukai or to nobody, "and they kept trying it every single day."
+On the bench, Takeda-sensei had stopped writing, with his pen still in the air. Ukai sat very straight, and he'd stopped blinking.
 
 ---
 
@@ -5107,7 +5103,7 @@ Ukai looked up at him.
 
 "It went on the last jump serve," said Asahi. "Small. I can feel it when I land." He swallowed. "I'm telling you now. Before."
 
-The bench had gone quiet around them. Suga had stopped with a towel halfway to his face. Noya, who was never quiet, was quiet.
+The bench had gone quiet around them. Suga had stopped with a towel halfway to his face.
 
 "Good," said Ukai. "Sit down. Ice it. You're done for today."
 
@@ -5133,9 +5129,9 @@ He served. He served at Konoha, Fukurodani's other wing, in the front row, to ma
 
 In the back row he stood at the edge of Tsukishima's shadow. Twice the ball came off Tsukishima's fingertips to him, and twice he was there.
 
-And the new quick landed again. At 9-9, at 14-13, at 19-19. Each time the ball stopped at the top, on its shelf, and Hinata, with his eyes open, chose, and hit it past whoever was in front of him, and Kageyama turned away as if nothing had happened, with his ears red.
+And the new quick landed again. At 9-9, at 13-13, at 19-19. Each time the ball stopped at the top, and Hinata, with his eyes open, chose, and hit it past whoever was in front of him.
 
-It went point for point. Fukurodani led, and Karasuno caught them, and Karasuno led, and Fukurodani caught them. Bokuto sulked once, at 15-17, after Tsukishima blocked him again, and Nagi, in the front row, heard him say "*Here!*" for the set instead of "*Akaashi!*" on the rally before, and saw Akaashi hear it too. Konoha only sighed, said "Here we go," to nobody, and moved half a step over to cover Bokuto's side of the court.
+It went point for point. Fukurodani led, and Karasuno caught them, and Karasuno led, and Fukurodani caught them. Bokuto sulked once, at 15-17, after Hinata blocked him, and Nagi, in the front row, heard him say "*Here!*" for the set instead of "*Akaashi!*" on the rally before, and saw Akaashi hear it too. Konoha only sighed, said "Here we go," and moved half a step over to cover Bokuto's side of the court.
 
 Akaashi set Bokuto the high slow ball, the one that only told him to come. Bokuto came back. 15-18.
 
@@ -5205,7 +5201,7 @@ Hinata came down out of his decoy jump screaming and didn't stop moving and went
 
 Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run the ball down into the wall, came and stood over the pile with his hands on his knees, breathing hard, and laughing out loud.
 
-From underneath all of them Nagi could see, upside down, a slice of the bench. Asahi on his feet with the ice on his back, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
+From underneath all of them Nagi could see, upside down, a slice of the bench. Asahi on his feet with the ice on his back, both fists in the air. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
 
 And Ukai was standing. He'd stood up off the bench at some point and stayed up. His arms hung at his sides. He was looking at the pile on the floor, at all of them in it.
 
@@ -5216,8 +5212,6 @@ On the other side of the net, Bokuto was standing with his hands on his hips, st
 "HEY," said Bokuto, slowly. Then louder. "HEY. HEY HEY HEY!" He spun around to Akaashi. "AKAASHI! 13 GOT THE BAD ONE! THROUGH ME! THROUGH MY HANDS!"
 
 "Between your hand and Washio-san's, Bokuto-san," said Akaashi.
-
-He was looking across the net, past Bokuto, at the pile on Karasuno's floor, and then at Hinata climbing off the top of it, still shouting about the next bad one. Akaashi's face did almost nothing. Then he looked at Nagi, getting up off the floor at the bottom of the pile, and gave him a small nod.
 
 ---
 
@@ -5232,8 +5226,6 @@ Kageyama came and stood next to him and drank from his own bottle. He looked acr
 His right hand was opening and closing at his side, slowly, the fingers spreading and coming back together, as if they could still feel the ball.
 
 "It stopped," he said, to nobody. "At the top."
-
-Nagi had seen it from the back row, the ball hanging over the tape as if somebody had put it on a shelf.
 
 "I saw," said Nagi.
 
@@ -5252,6 +5244,8 @@ Nagi had seen it from the back row, the ball hanging over the tape as if somebod
 - **One set all; the goal done.** Nagi's hands shaking very slightly. **Kageyama, still watching Fukurodani's bench, his right hand opening and closing: "It stopped. At the top." (the new quick) Nagi: "I saw." (Dec 12: replaces the shared bottle, out of character per reader B). "Again," said Kageyama, under his breath.**
 - Ace path: passed Bokuto's jump serve; hit Asahi's spot for a whole set; the bad ball, finally his (Hinata gave it). Asahi told Coach first (the ace's hand going up; unstated mirror).
 - **Review fixes (Oct 30):** set 1: Nagi came in for Asahi after Asahi's serve (2 rotations); Tanaka hit off Nagi's pass of Bokuto's serve; the new quick tried 6 times (1 in). Set 2: new quick at 9-9, 14-13, 19-19; Bokuto's sulk at 15-17, back at 15-18; Nagi blocked with Hinata on the last rally (Tsukishima back row); **the eye did not fire on the bad ball: map only** (the eye shows hitters and setters). Kageyama alone says "Again."
+- **Dec 17 rewrite (H-096, H-097):** Ukai's look at Hinata and Kageyama: "Every evening since they'd started shouting at each other again, they'd been in a corner of the main gym with a ball that wouldn't stop." The new quick lands at 9-9, **13-13**, 19-19; the block before Bokuto's sulk at 15-17 is **Hinata's** (was Tsukishima's), so the older notes' "14-13" and "Tsukishima blocked him again" are superseded. No eye in this chapter.
+- Dec 17 gate cuts (invented beats): Hinata grabbing Kageyama's sleeve under the table; the Ubugawa hill grin and the second-day callback; Tanaka's scream making a Shinzen player drop a ball; Tsukishima's glasses push; Ukai's folded arms; Takeda-sensei's "Two weeks of the net..."; "Noya, who was never quiet, was quiet."; Suga's towel and Takeda-sensei crying in the pile view; Akaashi watching the pile and nodding to Nagi; "on its shelf" and Kageyama turning away in set 2; the repeated shelf line at the set break; two "to nobody" tags. Kept: "Kuroo-san will talk about that all through dinner", "Bokuto-san. The ball.", "Hinata had nothing.", "I got them. All four.", Bokuto's *Here!* tell (paid from ch 48).
 - Next: Ch 53 "Last ball" (Nagi): set 3; Fukurodani wins (canon result: Fukurodani wins the final); **"Map right on Bokuto's last ball; arms not enough"**; Kageyama: "You were there. All 3."; Bokuto, Akaashi; penalty, laughing on the floor/hill.
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added; no line added. Numbers as words in prose (Dec 4 rule); digits kept for scores (21-25, 17-25, 18-22, 9-9, 14-13, 19-19, 15-17, 15-18, 23-23, 24-23, 25-23), the jersey numbers (#9, 13) and Ukai's "7 out of 10" in this block's older notes. Line edits: Bokuto's serve loses "like something thrown out of a window"; Hinata "shook out his hand" (was "stared at his own fingertips"); "From behind, Nagi saw his head turn and his chin lift. His eyes were open. He was looking." (Nagi can't see Hinata's eyes from behind); Ukai's second "looked up at Asahi, at his pale face" cut ("Good," said Ukai.); "In the other life he'd only known afterward, in the dark, watching it back." (the "on tape" tic); "Hinata had seen it from the middle." (stacked "too"); "He left the ball to Nagi." ("He went past it" read as the block, and he never gets past the ball); Komi "had moved over toward the line" (was "shading"); "The whole bow, hips and trunk and shoulder and arm last" ("every bit of his arm" doubled "arm"); "the left knee straight over the toe" (was "tracking"; ch 47's wording); Kageyama's third "eyes on Fukurodani's bench" cut; "Again," said Kageyama, under his breath. ("To the court." cut: no speech target).
 - The eye is grounded (Dec 4 rule): the eye does not fire in this chapter. Bokuto's serve is plain watching ("He saw the toss... He saw the shoulder."); the bad ball is the map only. No image, no "ghost".
