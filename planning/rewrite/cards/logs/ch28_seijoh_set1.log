@@ -15,15 +15,15 @@ server A Kageyama
 B ; server Kageyama ; expect 1-3 ; note long by a meter
 server B Oikawa
 A ; server Oikawa ; expect 2-3 ; note Hinata's quick past Kindaichi
-fill 3-4
-check 3-4
+B ; server Tanaka ; expect 2-4 ; note Kindaichi's high jump, Hinata's ball into the net (ch 27)
+A ; server Iwaizumi ; expect 3-4 ; note 'Karasuno won the serve back', Asahi off Oikawa's forearms, then Seijoh time-out (ch 27)
 # Asahi's kill at Oikawa must be the side-out that gives Hinata the serve; Seijoh timeout
 server A Hinata
 B ; server Hinata ; expect 3-5 ; note Hanamaki hits it down
 server B Kindaichi
 B ; server Kindaichi ; expect 3-6 ; note at Asahi
 B ; server Kindaichi ; expect 3-7 ; note again. FIX: 'ahead by four' at 2908
-A ; expect 4-7 ; note Tanaka's cross
+A ; expect 4-7 ; note Asahi's cross (Tanaka is back row here, he yells from the back)
 B ; expect 4-8 ; note Karasuno served and lost the serve right back, Kageyama's dump blocked
 fill 7-10
 B ; server Kageyama ; expect 7-11 ; note 'then it was Kageyama's turn to serve', soft serve, Seijoh sides out
@@ -33,8 +33,13 @@ B ; server Oikawa ; expect 7-13 ; note Kindaichi
 B ; server Oikawa ; expect 7-14 ; note past the antenna
 B ; server Oikawa ; expect 7-15 ; note Tanaka blocked. Karasuno timeout 2
 A ; server Oikawa ; expect 8-15 ; note Tanaka down the line
-fill 11-19
-check 11-19
+B ; server Tanaka ; expect 8-16 ; note 'Send it!', Kindaichi waits and touches it
+B ; server Iwaizumi ; expect 8-17 ; note Kageyama's sets faster, Hinata swings at nothing
+A ; server Iwaizumi ; expect 9-17 ; note long rally, Tanaka's dig, Asahi's cross
+B ; server Hinata ; expect 9-18 ; note Asahi set tight, end blocker's hand turns in late
+A ; server Kindaichi ; expect 10-18 ; note while Suga warms up
+B ; server Asahi ; expect 10-19 ; note while Suga warms up
+A ; server Kunimi ; expect 11-19 ; note while Suga warms up
 server A Daichi
 B ; server Daichi ; expect 11-20 ; note the joust, Kageyama's toss to nobody
 sub A Sugawara for Kageyama
@@ -44,7 +49,7 @@ A ; server Tsukishima ; expect 13-20 ; note Hinata blocks
 A ; server Tsukishima ; expect 14-20 ; note Suga's finger, Hinata
 B ; server Tsukishima ; expect 14-21 ; note 3152
 A ; expect 15-21 ; note 'Karasuno got the next one. Suga went back to serve'
-B ; server Sugawara ; expect 15-22 ; note Iwaizumi, 22-15
+B ; server Sugawara ; expect 15-22 ; note Iwaizumi, 15-22
 B ; server Oikawa ; expect 15-23 ; note between Noya and Tanaka
 B ; server Oikawa ; expect 15-24 ; note short
 B ; server Oikawa ; expect 15-25 ; note Hinata's block goes out

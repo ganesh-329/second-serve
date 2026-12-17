@@ -2935,17 +2935,17 @@ Hinata blinked at him. "Eh?"
 
 "I *know* you always yell!"
 
-Ukai rubbed his jaw. "This early, though. If he's worked it out, why tell us?"
+"This early, though," said Ukai. "If he's worked it out, why tell us?"
 
 "So I'll think about it," said Kageyama. His knuckles had gone white around the bottle.
 
-"Then don't." Ukai looked from one of them to the other. "You can't change your calls in the middle of a set. Hinata would get lost. Play the way you've played all year." He pointed his chin across the court. "And the tall first year. Last time you went up, he went up with you. You feel that?"
+"Then don't." Ukai looked from one of them to the other. "You can't change your calls in the middle of a set. Hinata would get lost. Play the way you've played since April." He pointed his chin across the court. "And the tall first year. Last time you went up, he went up with you. You feel that?"
 
 "He was really high."
 
 "He was high because he left when you left. Oikawa put a hand on his shoulder and pointed at the ceiling, so he jumped. Expect him up there again."
 
-*They sat behind our bench yesterday,* thought Nagi. *Oikawa said so at the sink.* And for two days they'd heard Hinata yell before every quick, the same as everyone in the building. Nagi had stopped noticing the yelling weeks ago. Kageyama had noticed what Oikawa did with it.
+*They sat behind our bench yesterday,* thought Nagi. *Oikawa said so at the sink.* For two days Seijoh had heard Hinata yell before every quick, the same as everyone in the building. It had taken Kageyama to see what Oikawa did with it.
 
 Hinata stood there with his mouth open and water running off his chin. Nagi held out a towel. Hinata took it and scrubbed his whole face and gave it back wet.
 
@@ -2977,7 +2977,7 @@ Kageyama looked at him. "...Un."
 
 "It missed a lot more back then. But I took it!" Nishinoya hit his own chest. "So leave it to me. Let him serve at me all day. I'll take every single one."
 
-"Okay, Noya," said Daichi. He gave Nagi his empty bottle and looked around the circle. "Receive first. Like last night. Get it up and give it to Kageyama. We worry about the rest after that."
+"Okay, Noya," said Daichi. He gave Nagi his empty bottle and looked around the circle. "Receive first, like we did last night. We worry about the rest after that."
 
 The whistle went. They walked back on, and Nagi picked up what they'd left behind: Tsukishima's bottle, Tanaka's, Asahi's with one mouthful gone. Kageyama was the last one on. He went to his spot and stood there looking across the net at Kindaichi, who was looking at Hinata.
 
@@ -2993,15 +2993,15 @@ Kindaichi did it again. The same ball, the same place. Asahi lifted a hand towar
 
 "Sorry! I was watching him run..."
 
-"Not on you, Asahi!" Ukai shouted. He rubbed his jaw. "Tch. He served the path."
+"Not on you, Asahi!" Ukai shouted. "Tch. He served the path."
 
 Takeda-sensei had his notebook open on his knee. "The path?" He looked from Kageyama in the back row to the net and back again, and his pen moved. "Because Kageyama-kun has to run up to set. Every time."
 
 "Yeah," said Ukai, and looked at him. "Same line every time, right across the front of Asahi." Ukai drew it in the air with one finger. "They put the ball on the line. Either Kageyama's in the way, or Asahi's busy watching him run and the ball goes by."
 
-On the scoreboard Seijoh was ahead by three.
+On the scoreboard Seijoh was ahead by four.
 
-The next rally Tanaka hit a cross past the end of the block and yelled so loud the bench jumped. Yamaguchi laughed out loud. Ennoshita clapped twice, hard. Tanaka came down with both fists up and pointed at the bench, and Nagi put his own fist up, because it seemed like the thing to do.
+The next rally Asahi hit a cross past the end of the block. Tanaka, in the back row, yelled so loud the bench jumped. Yamaguchi laughed out loud. Ennoshita clapped twice, hard. Tanaka turned to the bench with both fists up, and Nagi put his own fist up, because it seemed like the thing to do.
 
 Karasuno served and lost the serve right back. Kageyama was in the front row now, and Hinata had rotated into the back row, so Kageyama had only two hitters in front with him, and Seijoh's blockers knew it. He took the second ball off the net and tried a dump, and Seijoh's other tall middle came across and blocked it flat. Oikawa watched from under the net with his head a little to one side. Kageyama's face stayed the same. His ears had gone red.
 
@@ -3031,7 +3031,7 @@ They came in fast. Ukai didn't crouch this time.
 
 "Yes."
 
-"You're trying to beat him. I can see it from here. The dump, the serves, how fast you're going. All of it's for that guy." Ukai pointed across the net with his whole arm. "Stop playing him. Play with these guys."
+"You're trying to beat him. I can see it from here. The dump, the serves, how fast you're going. All of it's for that guy." Ukai pointed across the net with his whole arm. "Set your hitters. Asahi and Tanaka high, Hinata when the pass is good. Leave Oikawa to them."
 
 Kageyama held his bottle with both hands. "...I lost my cool."
 
@@ -3101,15 +3101,19 @@ The towel came up off Tanaka's face. "Oi! I can take my own, I'm not..." He stop
 
 The whistle went. Tanaka stood, pulled the towel off and held it out, and Nagi took it. It was wet all the way through.
 
-"Kiyose."
+"Oi, Kiyose."
 
 "Yes?"
 
-Tanaka opened his mouth and shut it. He hit Nagi on the shoulder with the flat of his hand, once, and went back on.
+Tanaka looked at him. "Whatever you saw out there, tell me after. Not now."
+
+"Yes, senpai."
+
+Tanaka hit him on the shoulder with the flat of his hand, once, and went back on.
 
 Oikawa served him again.
 
-Tanaka took it on his chest. It was not a good pass. It went up crooked and high, and Hinata ran after it and got his hands under it just before it crossed the net, and Kageyama put it over. Oikawa chased it down on the other side. Seijoh's libero put it up for the number 3, who hit it hard cross-court. Nishinoya was under it. He got it to Kageyama, and Kageyama put it up high on the left.
+Tanaka took it on his chest. It was not a good pass. It went up crooked and high, and Hinata ran after it and got his hands under it just before it crossed the net and pushed it over. Oikawa chased it down on the other side. Seijoh's libero put it up for Iwaizumi, who hit it hard cross-court. Nishinoya was under it. He got it to Kageyama, and Kageyama put it up high on the left.
 
 Tanaka was coming in. Nagi saw his feet before he saw the ball. They were pointed across the court, at the cross, and the block went up for the cross.
 
@@ -3131,7 +3135,7 @@ Nagi took out his notebook and wrote it under Seijoh. *Kindaichi: jumps with H o
 
 Kageyama's sets got faster.
 
-Nagi could see it from the bench. Every set left Kageyama's hands sooner and flatter than the one before, and Hinata got to each one later. Karasuno served, and when the ball came back over, Hinata swung at nothing, and the ball went past his hand and out over the end line.
+Nagi could see it from the bench. Every set left Kageyama's hands sooner and flatter than the one before, and Hinata got to each one later. On Seijoh's next serve Nishinoya passed it up, and Hinata swung at nothing, and the ball went past his hand and out over the end line.
 
 "Faster!" Kageyama was at the net with his hands open. "You're late! Get up faster!"
 
@@ -3139,11 +3143,11 @@ Nagi could see it from the bench. Every set left Kageyama's hands sooner and fla
 
 *He's trying to beat the call,* thought Nagi. *If the set's fast enough, it won't matter what they heard.*
 
-Karasuno got one back on a long rally, Nishinoya's dig and a Tanaka cross, and Tanaka didn't yell this time. He ran back to his spot.
+Karasuno got one back on a long rally. Tanaka dug it from the back row, and Asahi hit the cross. Tanaka didn't yell this time.
 
-The next serve went to Asahi's side, and Kageyama set him so tight to the net that Asahi had to hit it straight down into the block. Nagi watched the end blocker's hands. As Asahi went up on the left, the outside hand was open, out by the antenna, and at the top of the jump, when Asahi's head turned toward it, the hand turned in. Asahi hit it into the middle of the block.
+Hinata served. When Seijoh's attack came back over, Kageyama set Asahi so tight to the net that Asahi had to hit it straight down into the block. Nagi watched the end blocker's hands. As Asahi went up on the left, the outside hand was open, out by the antenna, and at the top of the jump, when Asahi's head turned toward it, the hand turned in. Asahi hit it into the middle of the block.
 
-Nagi found his own chin had turned down and to the right as Asahi jumped, toward a hand he wasn't hitting. He put it back. He took out his notebook and wrote under Seijoh: *end guy moves the outside hand late. After the hitter looks.* The eye had stayed quiet so far. He hadn't asked it.
+Nagi found his own chin had turned down and to the right as Asahi jumped, toward a hand he wasn't hitting, the way Oikawa had shown him at the sink. He put it back. He took out his notebook and wrote under Seijoh: *end guy moves the outside hand late. After the hitter looks.* The eye had stayed quiet so far. He hadn't asked it.
 
 "Suga," said Ukai.
 
@@ -3165,7 +3169,7 @@ Suga stepped out behind the bench and swung his arms in big circles, forward and
 
 "I know." He gave a short laugh and shook them out. "I've been sitting on them, maybe."
 
-Behind him Seijoh kept scoring, and by the time Suga had finished warming up, the scoreboard said 19-11 to Seijoh. On the court Kageyama stood at the net with his hands on his hips.
+The points went back and forth behind him, and by the time Suga had finished warming up, the scoreboard said 11-19. On the court Kageyama stood at the net with his hands on his hips.
 
 "Kiyose," said Suga.
 
@@ -3177,11 +3181,11 @@ Nagi nodded.
 
 Suga swung his arms again, slower. He was watching Kageyama. "He's going to hate this," he said.
 
-Karasuno served. Seijoh's attack went at Daichi, and he dug it up, and the ball came to Kageyama just off the net. He got under it. Oikawa was across the net at the same time, up on his toes with both hands over the tape, waiting. Kageyama saw him. He went for the dump and stopped halfway up, and what came out of his hands was a toss that went to where nobody was, behind Hinata, out toward the antenna.
+Karasuno served. Seijoh's attack went at Daichi, and he dug it up, and the ball came to Kageyama just off the net. He got under it. Oikawa was across the net at the same time, up on his toes with both hands over the tape, waiting. Kageyama saw him. He went for the dump and stopped halfway up, and what came out of his hands was a toss that went to where nobody was, out past Tanaka toward the antenna.
 
-Oikawa landed with a blank face and walked back to his spot.
+Oikawa landed with a blank face.
 
-Nagi looked at the scoreboard. 20-11.
+Nagi looked at the scoreboard. 11-20.
 
 Ukai put a hand up to the referee. Suga went to the substitution zone at a jog, the buzzer went, and the second referee waved him on. Kageyama looked over. Then he walked off.
 
@@ -3191,7 +3195,7 @@ Suga said something to him as they passed, short, with a hand on his arm. Nagi c
 
 Kageyama kept walking.
 
-Ukai stopped him at the end of the bench. "Sit. Watch Suga. Learn something from a third year."
+Ukai stopped him at the end of the bench. "Sit. Watch how Suga runs it."
 
 "...Yes."
 
@@ -3235,7 +3239,7 @@ The other tall middle went up with him, late, with his arms half out. He'd been 
 
 Nagi wrote it down. *Suga: finger. H says nothing. Their middle late.*
 
-Across the net Oikawa had walked up to the tall middle and Iwaizumi, and he said something to them with two fingers up. Iwaizumi shook his head.
+Across the net Oikawa had walked up to their other middle and Iwaizumi, and he said something to them with two fingers up. Iwaizumi shook his head.
 
 "He talks to them," said Kageyama. "Every time."
 
@@ -3251,19 +3255,19 @@ They watched the next rally. Seijoh won it, and the girls on the second floor st
 
 Kageyama looked at the bottle in his hands. After a while he picked the towel up off the bench and wiped his face with it, and kept it in his lap.
 
-Karasuno got the next one. Suga went back to serve. Kageyama sat forward. It was a plain float, a good one, and Seijoh took it and Oikawa set the left, and Iwaizumi put it into the floor. The scoreboard said 22-15.
+Karasuno got the next one. Suga went back to serve. Kageyama sat forward. It was a plain float, a good one, and Seijoh took it and Oikawa set the left, and Iwaizumi put it into the floor. The scoreboard said 15-22.
 
-The drums stopped. Mio was on her feet. Oikawa bounced the ball three times and held it out in front of him with both hands.
+The drums stopped. Mio was still up on her seat. Oikawa bounced the ball three times and held it out in front of him with both hands.
 
 The first one went into the space between Nishinoya and Tanaka. "Mine!" "Mine!" They both said it, and neither of them touched it. It hit the floor behind them and bounced up into the boards.
 
 The second was short. It dropped just over the tape, where nobody was standing, and Hinata lunged at it and landed on his stomach with his hand out, short of the ball.
 
-24-15. The Seijoh girls screamed so loud the bench felt it.
+15-24. The Seijoh girls screamed so loud the bench felt it.
 
-The third one Daichi got. It was a hard serve, with the whole of Oikawa's weight in it, and Daichi went down on one knee and brought it up. Suga set. The ball went over and came back, over and back again, four times across the net with every hitter in the building working, and the last was Kindaichi, high and hard from the left. Hinata went up in front of it, and his hands got to it. The ball came off his fingertips and sailed out past the end line, and the whistle went.
+The third one Daichi got. It was a hard serve, with the whole of Oikawa's weight in it, and Daichi went down on one knee and brought it up. Suga set. The ball went over and came back, over and back again, four times across the net with every hitter on the court working, and the last was Kindaichi, high and hard from the left. Hinata went up in front of it, and his hands got to it. The ball came off his fingertips and sailed out past the end line, and the whistle went.
 
-25-15.
+15-25.
 
 Hinata landed on his feet and stood there with both hands still up in the air. Then he put them down.
 
@@ -3273,7 +3277,7 @@ The teams changed ends. Nagi picked up the carrier and the bottles and went down
 
 Ukai stood in the middle and let them come to him.
 
-"Okay," he said. "The last part was good. You kept up with them." He looked at Daichi, and at Asahi, and at Tanaka, whose face still had faint red marks on it. "Oikawa's serve isn't going to stop. We know that now. We'll be ready for it next set. Receive's going to be better, I'm going to make sure of that."
+"Okay," he said. "The last part was good. You kept up with them." He looked at Daichi, and at Asahi, and at Tanaka, whose face still had faint red marks on it. "Oikawa's serve isn't going to stop. Nishinoya, you take more of the court on his serve. Tanaka, only what's in front of you."
 
 "Yes!" said Nishinoya.
 
@@ -3285,7 +3289,7 @@ Kageyama had stood up from the bench with the towel in his hand. He was looking 
 
 "When you went in," said Kageyama. "Why were they late on him?"
 
-"Because he didn't yell." Suga set the bottle down. "Bring it, send it. I told him to shout those back in April, so you'd know which ball he wanted. He never needed them with me. I just point, and he runs." He put his right hand down by his hip and held up one finger, the way he had on court. "This. I didn't even think about it until their middle went up late."
+"Because he didn't yell." Suga set the bottle down. "Bring it, send it. I told him to shout those back in April, so you'd know which ball he wanted. He never needed them with me. I just point, and he runs." He put his right hand down by his hip and held up one finger, the way he had on court. "This. I always did it that way with him. When their middle went up late, I knew it was working."
 
 Kageyama looked at the finger. "...So the calls were only ever for me."
 
@@ -3323,18 +3327,20 @@ Nagi opened his notebook. Under Seijoh he had four lines now, written small and 
 
 **Continuity (ch 28)**
 
-- Canon covered (ch 49 to 55, ep 19 to 21), checked against fetched wiki pages: Seijoh's early timeout; Noya and Tanaka teasing Kageyama's face, Tanaka telling him his sets help, Noya recalling a junior-high serve that was Oikawa's (the exact words are invented); Hinata serving first after the timeout and Seijoh's number 3 (Hanamaki) hitting it down; Kindaichi's 2 serves at Asahi aimed at the gap Kageyama crosses; Kageyama's blocked dump; Tanaka scoring a cross; Kindaichi waiting on Hinata's "send it" and read-blocking it (here moved later in the set, when Hinata is back in the front row); Kageyama's near-foul serve hit with the base of the palm and the soft return to him; Oikawa serving at Tanaka; Karasuno's first timeout (Ukai tells Kageyama to calm down and play with the team); more bad Tanaka receives and a spike blocked out; Karasuno's second timeout (Tanaka slaps his face, says he wasn't playing properly; Ukai impressed); Tanaka's chest receive and straight spike; the setter joust and Kageyama's bad toss at 20-11; Suga for Kageyama; Hinata shouting at Kageyama; Ukai telling him to watch and learn from a 3rd year; Suga touching teammates and telling Daichi he's been quiet; Suga's first 3 rallies (Daichi's receive, parallel toss to Tanaka, Tsukishima swapping in to block Iwaizumi; Tsukishima serving; Hinata blocking the other tall middle; Suga's hand signal to Hinata, and Seijoh waiting for a call Hinata only makes for Kageyama); Oikawa's final 3 serves (the gap between Noya and Tanaka, the front court, then a rally ending with Hinata's block going out); 25-15; Ukai praising the team and promising better receive; Kageyama comparing notes with Suga on Seijoh's read (canon: Hinata only uses the spoken signals with Kageyama), Suga admitting he was scared, that they compete for the same spot and he won't give it up, and that having Kageyama on the team helps against strong opponents; Hinata asking if Kageyama is depressed and Kageyama's promise; Oikawa sitting apart from his team.
-- Invented or unverified: every score except 20-11 (sub) and 25-15 (final); the rally order between the timeout and 20-11 (built to satisfy rotation, see below); the bench dialogue (Tanaka/Hinata exchange, Ukai's lines on Kindaichi going up with Hinata and on "the path", Ukai's lines to Kageyama and Tanaka, Yamaguchi/Ennoshita/Suga's bench lines, Shimada's "Hang on!", Kiyoko's towels); Suga's exact words to Kageyama at the sub (unheard); Kageyama sitting in Suga's seat next to Nagi; Kageyama (not Hinata or Daichi) setting the ball Tanaka gets blocked on; Mio's cameo; Nagi holding Suga's jacket; Nagi's notebook entries; Tanaka's straight spike landing in the corner (the wiki page ends before the result).
-- Rotation bookkeeping (not in the text), for later chapters: at Seijoh's timeout the score was 3-3 and Oikawa was in position 6 (back row, consistent with ch 27: he served Noya, then Seijoh sided out once). Between the timeout and 20-11 Karasuno won 8 rallies and Seijoh 17 (9 Seijoh side-outs, so Oikawa came back to serve after Kageyama's lost serve and was in the front row for the joust). After the sub, Suga takes Kageyama's rotation spot; Hanamaki serves at 20-11, Tsukishima serves the next 3 rallies, Suga serves at 21-15, Oikawa serves at 22-15 and wins the last 3 points. Karasuno: Hinata served after the timeout (he was in position 1); Kageyama served once (back-row setter, needed 4 side-outs).
+- Canon covered (ch 49 to 55, ep 19 to 21), checked against fetched wiki pages: Seijoh's early timeout; Noya and Tanaka teasing Kageyama's face, Tanaka telling him his sets help, Noya recalling a junior-high serve that was Oikawa's (the exact words are invented); Hinata serving first after the timeout and Seijoh's number 3 (Hanamaki) hitting it down; Kindaichi's 2 serves at Asahi aimed at the gap Kageyama crosses; Kageyama's blocked dump; Tanaka scoring a cross; Kindaichi waiting on Hinata's "send it" and read-blocking it (here moved later in the set, when Hinata is back in the front row); Kageyama's near-foul serve hit with the base of the palm and the soft return to him; Oikawa serving at Tanaka; Karasuno's first timeout (Ukai tells Kageyama to calm down and play with the team; here as instructions: "Set your hitters. Asahi and Tanaka high, Hinata when the pass is good. Leave Oikawa to them."); more bad Tanaka receives and a spike blocked out; Karasuno's second timeout (Tanaka slaps his face, says he wasn't playing properly; Ukai impressed); Tanaka's chest receive and straight spike; the setter joust and Kageyama's bad toss at 20-11; Suga for Kageyama; Hinata shouting at Kageyama; Ukai telling him to watch and learn from a 3rd year (here: "Sit. Watch how Suga runs it."); Suga touching teammates and telling Daichi he's been quiet; Suga's first 3 rallies (Daichi's receive, parallel toss to Tanaka, Tsukishima swapping in to block Iwaizumi; Tsukishima serving; Hinata blocking the other tall middle; Suga's hand signal to Hinata, and Seijoh waiting for a call Hinata only makes for Kageyama); Oikawa's final 3 serves (the gap between Noya and Tanaka, the front court, then a rally ending with Hinata's block going out); 25-15; Ukai praising the team and promising better receive; Kageyama comparing notes with Suga on Seijoh's read (canon: Hinata only uses the spoken signals with Kageyama), Suga admitting he was scared, that they compete for the same spot and he won't give it up, and that having Kageyama on the team helps against strong opponents; Hinata asking if Kageyama is depressed and Kageyama's promise; Oikawa sitting apart from his team.
+- Invented or unverified: every score except 20-11 (sub) and 25-15 (final); the rally order between the timeout and 20-11 (built to satisfy rotation, see below); the bench dialogue (Tanaka/Hinata exchange, Ukai's lines on Kindaichi going up with Hinata and on "the path", Ukai's lines to Kageyama and Tanaka, Yamaguchi/Ennoshita/Suga's bench lines, Shimada's "Hang on!", Kiyoko's towels); Suga's exact words to Kageyama at the sub (unheard); Kageyama sitting in Suga's seat next to Nagi; Kageyama (not Hinata or Daichi) setting the ball Tanaka gets blocked on; Hinata pushing Tanaka's chest pass over; Mio's cameo; Nagi holding Suga's jacket; Nagi's notebook entries; Tanaka's straight spike landing in the corner (the wiki page ends before the result).
+- Rallies (logs/ch28_seijoh_set1.log, every rally explicit, 1 order fits; Karasuno's score first): time-out at 3-4 (ch 27); 3-5 Hinata serves, Hanamaki hits it down; 3-6, 3-7 Kindaichi serves the path at Asahi ("ahead by four", H-037); 4-7 Asahi's cross, Tanaka yelling from the back row; 4-8 Kageyama's dump blocked by Matsukawa; side-outs to 7-10; 7-11 Kageyama's soft serve; 7-12 to 7-15 Oikawa at Tanaka (time-outs at 7-12 and 7-15); 8-15 Tanaka down the line; 8-16 "Send it!", Kindaichi waits; 8-17 Hinata swings at nothing; 9-17 Tanaka's dig from the back row, Asahi's cross; 9-18 Asahi into the block, the end blocker's late hand; 11-19 while Suga warms up; 11-20 the joust (Daichi serving, Oikawa and Kageyama front); Suga in; 12-20 Tsukishima blocks Iwaizumi; 13-20 Hinata blocks Matsukawa; 14-20 the finger; 14-21; 15-21; 15-22 Suga serves, Iwaizumi; 15-23 to 15-25 Oikawa's serves.
 - "Bring it" and "send it" (fixed Dec 10 against the wiki, ep 20 and 21): Hinata shouts them as he runs in. "Bring it" = the fast quick; "send it" = a slower ball that may go to him or someone else (echoing his "Bring it to me again" in ch 25; Asahi's "Bring it!" for a high set in ch 26 is a separate ordinary use). Oikawa decoded them before his early timeout (ch 27) and let Karasuno see it; Kageyama said so at the timeout ("They know your calls"); Ukai: "You can't change your calls in the middle of a set." Kageyama's sets sped up to beat the read (Nagi: *He's trying to beat the call*). Hinata never calls for Suga; he watches Suga's finger, so Seijoh's middle was late. Nagi noticed none of this first; Kageyama did.
-- Nagi: the eye stayed silent the whole set; he didn't ask it. He caught his chin turning toward a hand he wasn't hitting while watching Asahi. Notebook under Seijoh: *watch the hitters* (ch 27), *end guy moves the outside hand late. After the hitter looks.*, *Kindaichi: jumps with H on "bring it." Waits on "send it."*, *Suga: finger. H says nothing. Their middle late.*
-- Mio and Dad in the stands behind the Seijoh girls: Mio stood on her seat, and was on her feet for his last run (her sitting down when the girls scream is ch 31's, not narrated here; Ganesh's note). Nobody mentioned it.
+- Nagi: the eye stayed silent the whole set; he didn't ask it. He caught his chin turning toward a hand he wasn't hitting while watching Asahi, "the way Oikawa had shown him at the sink" (ch 27). Notebook under Seijoh: *watch the hitters* (ch 27), *end guy moves the outside hand late. After the hitter looks.*, *Kindaichi: jumps with H on "bring it." Waits on "send it."*, *Suga: finger. H says nothing. Their middle late.*
+- Mio and Dad in the stands behind the Seijoh girls: Mio stood on her seat, and was still up on it for his last run (her sitting down when the girls scream is ch 31's, not narrated here; Ganesh's note). Nobody mentioned it.
 - Timeouts in set 1: Seijoh 1 (early), Karasuno 2 (both used). Substitutions: Suga for Kageyama (1). Kageyama can return only for Suga and only once; the set 2 line-up resets.
-- Tanaka: slapped his face in the 2nd timeout ("I wasn't playing right... That's on me."), "YES" to Ukai, hit Nagi on the shoulder once, straight spike down the line. Nagi gave him no volleyball advice.
-- Set break: Kageyama: "Why were they late on him?" Suga: "Because he didn't yell... I told him to shout those back in April, so you'd know which ball he wanted... I just point, and he runs." (canon: Suga thought up "bring it" and "send it", wiki Sugawara page). "...So the calls were only ever for me." "We're after the same spot, you and me. I'm not going to hand it to you."
+- Tanaka: slapped his face in the 2nd timeout ("I wasn't playing right... That's on me."), "YES" to Ukai, then "Oi, Kiyose... Whatever you saw out there, tell me after. Not now." "Yes, senpai." and a hit on the shoulder; straight spike down the line (his feet pointed cross; Nagi sees it and thinks nothing about it). Nagi gave him no volleyball advice. Pay-off owed: Tanaka asks after (ch 33 dinner or ch 35, with KNOCK_ON #10).
+- Set break: Ukai: "Oikawa's serve isn't going to stop. Nishinoya, you take more of the court on his serve. Tanaka, only what's in front of you." Kageyama: "Why were they late on him?" Suga: "Because he didn't yell... I told him to shout those back in April, so you'd know which ball he wanted... I just point, and he runs... I always did it that way with him. When their middle went up late, I knew it was working." (canon: Suga thought up "bring it" and "send it", wiki Sugawara page). "...So the calls were only ever for me." "We're after the same spot, you and me. I'm not going to hand it to you."
 - Kageyama beside Nagi: "Don't need it" (towel), "Hinata was late" (Nagi thought: *He wasn't*), "He talks to them. Every time." "What did Suga-san say to you? Before." "To give you water." Then at the set break: "When I'm back, I'll set you so many you'll be sick of hitting."
 - Next: Ch 29 "One finger" (Nagi): the end of the set break; Nagi takes his own notebook read to Ukai (Seijoh's end blocker moves his outside hand late, after the hitter looks); Suga's hand signals; Kageyama comes back. Set 2 itself is ch 30 "Set 2". (Dec 10: this line still had the plan from before the Nov 14 split, with old numbers.)
 - No status card.
+- Rewrite Dec 17 (prompt 05, LIGHT): H-037 "ahead by four"; H-027 (Tanaka's old line about Nagi teaching him) replaced by "tell me after. Not now."; every rally made legal by the explicit log (Asahi's crosses while Tanaka is back row; Iwaizumi, not the back-row number 3, after Tanaka's chest pass; Hinata pushes the chest pass over; the joust toss goes out past Tanaka); scores Karasuno first; slogan screen on Ukai (three lines made into instructions); Suga's finger owned ("I knew it was working").
+- Seam: ch 29 opens on the same last paragraph (Ukai crouched, two minutes, the four lines); fix in ch 29.
 ## Chapter 29: One finger
 
 The notebook was a cheap one from the konbini by the shrine, 120 yen, with a gray cover gone soft at the corners from his back pocket. Nagi had it on his knee with his thumb in the Seijoh page.

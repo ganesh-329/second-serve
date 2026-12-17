@@ -88,4 +88,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Slogan fix (Ganesh, Dec 17): ch 24 Ukai's circle in plain instructions; ch 21 Daichi and ch 22 Shimada lines plainer; rule in CLAUDE.md; ch 21 to 24 screened (53453ac).
 - Ch 25 "Iron Wall" (REVISE): H-032 and H-034, Nagi's ask at 3-2 with Ukai's reason, eye cost, 12-6 to Tanaka; log passes (7660ad9).
 - Ch 26 "Ace" (LIGHT): H-031 hallway line, H-033 and H-034, the motto named as Tanaka's, noticers trimmed; logs pass (4e9dcbf).
-- Ch 27 "Scouting Seijoh" (LIGHT): KNOCK_ON #11 (the chin), H-036 wording, Asahi from the back row, slogan screen on Ukai, Oikawa credits the coach; log passes (cd21f58). Arc 3 slogan sweep added to prompt 05 (Step 1b) and KNOCK_ON #12 (cd21f58); logs and card plan (this commit).
+- Ch 27 "Scouting Seijoh" (LIGHT): KNOCK_ON #11 (the chin), H-036 wording, Asahi from the back row, slogan screen on Ukai, Oikawa credits the coach; log passes (cd21f58). Arc 3 slogan sweep added to prompt 05 (Step 1b) and KNOCK_ON #12 (cd21f58); logs and card plan (9652ed6).
+- Ch 28 "Set 1" (LIGHT): H-027, H-037; every rally made explicit and legal in the log; slogan screen on Ukai; Tanaka's "tell me after. Not now." (this commit).

@@ -317,3 +317,9 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Oikawa no longer says Kageyama set a ball "because it's easier for someone": the flat set was Ukai's plan (ch 26), and Kageyama's setting growth is Suga's (ch 29).
 - 3-4 named at the time-out so ch 28's "ahead by four" has a base (H-037).
 - Arc 3 slogan sweep written into prompt 05 Step 1b and KNOCK_ON #12 (Ganesh, Dec 17: "So that it's not forgotten").
+
+### Ch 28 (Set 1, LIGHT)
+- Slogan screen: "Stop playing him. Play with these guys." became "Set your hitters. Asahi and Tanaka high, Hinata when the pass is good. Leave Oikawa to them."; "Learn something from a third year." became "Watch how Suga runs it."; the set-break pep lines became who takes Oikawa's serve.
+- Kept Tanaka's "I wasn't playing right... That's on me." (canon) and Suga's set-break speech (canon, his voice).
+- Kept the two scanner doublets ("flat and low", "easy and low"): they describe real balls.
+- The joust toss now goes "out past Tanaka": Hinata is in the back row at 11-20.
