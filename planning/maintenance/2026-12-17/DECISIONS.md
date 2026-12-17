@@ -41,3 +41,11 @@ Every call made during the Dec 17 run, with the options weighed and why. Any of 
 - **WN 089 ending.** Options: move the cut back one scene, end on Hinata deciding, or write a new line. Chose moving the cut: no new prose, and WN 089 ends on "Karasuno hadn't won a game all week." The Webnovel tool keeps each file inside one book chapter, so the futon scene moves from the end of book ch 47 to the start of ch 48, word for word, with its Continuity line. Ending on Hinata would need Tanaka's sleep-talk moved or cut (dialogue is never cut).
 - **WN 099 Ushijima beat.** Options: one *SHO 2* line, a line after the magnet, or Sho keeping the newspaper square. Chose the *SHO 2* line: no new scene, uses what is on the page, and keeps the magnet as the arc's last image. Left out "Left-handed", because the Arc 4 plan has Sho meet the left-handed spin on court.
 - **Knock-on:** ch 52 Continuity and planning/arc4/06_soul.md line 23 (SHO 2, page 1) get *Ushijima.* in Step 5.
+
+## Step 5: applied to the book
+
+- **Two cuts from the proposal were put back while applying ch 4.** "said Kageyama's name, quietly" (without it, the shouting stops for no reason the reader can see) and "Tanaka tied it at 10-10, and Kageyama served an ace into the corner" (without it the score jumped from 9-9 to 10-11, and the ch 4 Continuity block lists both). WN 009 ends at 2,376 words, 36 over "about 2,340". I chose a clear rally over the last 36 words.
+- **Ch 4 Continuity:** "Satoshi jumped 68 cm" corrected to 86 cm, matching the prose (Ganesh's Dec 14 call), and the 12-12 and 13-12 note now says those rallies are told in one line.
+- **Ch 47 and 48:** the futon scene moved with its Continuity line; ch 48's first Continuity line says the chapter opens on night 7.
+- **Ch 52:** *Ushijima.* added to page 1 of *SHO 2* in the prose, the ch 52 Continuity block and planning/arc4/06_soul.md line 23.
+- **Commits:** 2dc4535 (ch 4), 4b6bace (ch 47 and 48), 811127b (ch 52), bdd5267 (handofff). `chapter.py check 1 52`: round trip OK.
