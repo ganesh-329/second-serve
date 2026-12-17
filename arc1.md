@@ -5238,7 +5238,7 @@ Nagi, with a ball in each hand, looked at Takeda-sensei's face. It was the face 
 
 "A practice match," said Daichi. "Nothing rides on it. The tournament's in June. The Inter-High prelims."
 
-"The Grand King said only one team from Miyagi goes."
+"The Great King said only one team from Miyagi goes."
 
 "He's right." Daichi said it to the first years, without raising his voice. "Win Miyagi and we go to the national tournament in the summer. Lose once and the third years are done."
 
@@ -5416,7 +5416,7 @@ Nagi finished his meat bun. He folded the paper sleeve in half and in half again
 
 Hinata and Kageyama came back down five minutes later. Hinata's face had gone very still, the way it never was. Kageyama was frowning.
 
-"He said he's not the ace," said Hinata. "I told him about the Little Giant, on TV, at Nationals, and how he was small like me, and how I want to be the ace like him, and everybody says he's the ace, so I wanted to see him. Sugawara-san said my name. And then he just said it. 'I'm not the ace.'"
+"He said he's not the ace," said Hinata. "I told him about the Little Giant, on TV, at Nationals, and how he was small like me, and how I want to be the ace like him, and everybody says he's the ace, so I wanted to see him. He already knew my name. Sugawara-san must have told him about us. And then he just said it. 'I'm not the ace.'"
 
 "I heard a chair go," said Nagi. "From down here."
 
@@ -5632,7 +5632,7 @@ Nagi put the 40 yen back in his pocket. He'd pay it on Monday.
 - Revised Nov 22 (revision pass of ch 1 to 36). Old ch 10, scenes 1 to 4 (Option B split): Thursday 4:15 a.m. to Friday evening. No status card (cards retired Nov 22).
 - Canon: Takeda announces a Golden Week training camp with a practice match against Nekoma on the last day, "I'm hoping it gets someone's attention" (the lure for Ukai); Tanaka's Battle at the Garbage Dump; Hinata and Kageyama visit Asahi on the 3rd-year floor, Suga introduces them, Asahi says he isn't the ace and leaves; Suga tells the Date Tech story (Iron Wall, every spike blocked, the fight with Noya, Asahi stopped coming); Takeda bows to Ukai at Sakanoshita day after day; Ukai is a former Karasuno setter and old Coach Ukai's grandson; Nekomata has come back to coach Nekoma (rival of old Ukai). Asahi about 185 cm. Invented: the exact wording throughout; the Golden Week sheet Ukai keeps; the rumor about Asahi's age.
 - Thursday: legs worse (backs, calves, hips); porch light on again; toss-and-catch best run **9** (on his hand over the *6*). Receive: *shu* shakes on the 3rd ball; **Noya fixes his hips ("Like there's a chair!" "There's an INVISIBLE chair!")**, he holds it for 5; **11 of 30 up**; Daichi: "Better than yesterday." "Still bad."
-- Takeda's sheet: a ruled table, days across the top (the Golden Week sheet). Hinata: "Does it count for anything? Like for nationals?" Daichi: "A practice match. Nothing rides on it. The tournament's in June. The Inter-High prelims." Hinata: "The Grand King said only one team from Miyagi goes." (ch 10) Daichi: "He's right... Win Miyagi and we go to the national tournament in the summer. Lose once and the third years are done." Daichi: "If we're playing Nekoma, we'll want a libero who plays matches." (Noya looks at the wall.) Hinata: "And the ace'll be back by then, right? Asahi-san?" Nobody answers. "Then I'll go ask him."
+- Takeda's sheet: a ruled table, days across the top (the Golden Week sheet). Hinata: "Does it count for anything? Like for nationals?" Daichi: "A practice match. Nothing rides on it. The tournament's in June. The Inter-High prelims." Hinata: "The Great King said only one team from Miyagi goes." (ch 10; "Great King" as in ch 9 to 11, Dec 17 reader pass) Daichi: "He's right... Win Miyagi and we go to the national tournament in the summer. Lose once and the third years are done." Daichi: "If we're playing Nekoma, we'll want a libero who plays matches." (Noya looks at the wall.) Hinata: "And the ace'll be back by then, right? Asahi-san?" Nobody answers. "Then I'll go ask him."
 - **Sakanoshita, Thursday: Nagi is 40 yen short (bun 120 + milk 120, 200 yen). Ukai sweeps the coins, gives him both. Nagi: "Sir, that's 40..." Ukai: "Next."** (ch 13, "40 yen": Ukai calls it in on Monday; Nagi has the coins.)
 - The walk: Tanaka on Asahi (people scared of him; the rumor he was 20 and held back twice; "He looks like he's done time. And if you yell at him, he cries."; "the softest guy in the club"; stayed late to hit at Tanaka when Tanaka was a 1st year). **Nagi: "What's the set he likes?" Tanaka: "The bad one. When everything's gone wrong... he used to shout for those. Suga-san's name. From the back of the court."** (ch 15 delivers the words; arc 3's "the bad ball is the ace's ball"). Hinata: "Was he cool?" "He was SO cool."
 - Home: Mio: "It went up." "By three." "Still bad." "Yes." "To twenty?" "That's eleven more... That's ages." Knees again. "Your milk's dripping." Notebook: *Nekoma. Golden Week, last day. / Asahi-san. Best ball: the bad one. Used to shout for it.*
@@ -7907,7 +7907,7 @@ Kuroo had caught him at it.
 
 Daichi glanced back. "He does that to all of us," he said. "You get used to it."
 
-Nagi met Kuroo's eyes and smiled pleasantly.
+Nagi met Kuroo's eyes and smiled back.
 
 "Thank you," Nagi said. "I'm also very handsome."
 
@@ -8083,7 +8083,7 @@ Then he sat down on the bench, and Nagi heard him yell "Kiyose, nice!" before Na
 
 Across the net, Kuroo was waiting at the antenna with his hands on his hips.
 
-"Oi, notebook," he said pleasantly. "Do I come out handsome?"
+"Oi, notebook," he said, smiling. "Do I come out handsome?"
 
 "Eight out of ten," said Nagi.
 

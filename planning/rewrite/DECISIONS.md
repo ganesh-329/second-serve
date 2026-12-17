@@ -230,3 +230,10 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Not renumbered, on purpose: canon chapter and episode numbers, historical notes that quote old numbers ("revision pass of ch 1 to 31", "was ch 26"), and the bible's Option B history line. Arc 1 lines written today were already in V2 numbers and kept.
 - Left for prompt 06 (RUN_PLAN.md scope): CLAUDE.md, the CORE file, handofff.md, STATE.md and the Arc 4 plan files still use Dec 11 numbers. CHAPTER_MAP.md says so.
 - The staged copy planning/rewrite/new_chapters/ch16_both_feet.md stays; deleting it needs Ganesh's OK.
+
+### Arc 1 checks and reader pass, Dec 17
+- **Great King:** ch 9 to 11 use "Great King"; Hinata's ch 12 "Grand King" was the odd one out, so it follows them.
+- **Suga in Hinata's story (ch 12):** the reader couldn't tell why Suga's name came up, since he wasn't on the stairs. Hinata now guesses aloud: "He already knew my name. Sugawara-san must have told him about us."
+- **"pleasantly" (ch 18, 19):** cut where it repeated; kept in ch 3 (Tsukishima) and ch 17 (Daichi), where it carries the tone.
+- **Bible:** Arc 1 outline and table now match the twenty V2 chapters (ch 7 Ennoshita's POV, new ch 16); Soul sheet entries for Yamaguchi, Ennoshita, Ukai, Mio, Dad and Mom follow what the chapters now show.
+- **handofff.md:** a Dec 17 Status line for the Arc 1 run; Next says Arc 2 starts after Ganesh's reading notes and OK. The rest of the file keeps Dec 11 numbers until prompt 06.

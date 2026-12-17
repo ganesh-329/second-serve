@@ -288,9 +288,9 @@ Long term, Nagi becomes Karasuno's ace once Asahi graduates, with Tanaka as the 
  
 ## Arc 1 outline (chapters 1 to 20)
  
-Arc 1 covers canon Ch 1 to 34 in 18 chapters and ends with the Nekoma loss. Nagi knows nothing about Haikyuu's plot. He just loves volleyball, so every canon event is new to him. Chapter titles are working titles.
+Arc 1 covers canon Ch 1 to 34 in 20 chapters (V2, Dec 17: ch 7 is Ennoshita's POV, ch 16 is new) and ends with the Nekoma loss. Nagi knows nothing about Haikyuu's plot. He just loves volleyball, so every canon event is new to him. Chapter titles are working titles.
  
-**The 3v3 swap:** Nagi takes Daichi's spot on Tsukishima and Yamaguchi's side, and Daichi watches as captain. When Hinata's first freak quick comes, the eye fires for the first time and Nagi digs it on instinct. **Hinata's side still wins.** If Nagi's side won, Kageyama would lose the setter spot and canon would fall apart. The eye doesn't fire again that match, and Nagi can't make it.
+**The 3v3 swap:** Nagi takes Daichi's spot on Tsukishima and Yamaguchi's side, and Daichi watches as captain. When Hinata's first freak quick comes, the eye fires for the first time and Nagi freezes, gets two steps, and the ball lands well beyond him. It fires once more on the cut-across, and he digs that one. **Hinata's side still wins.** If Nagi's side won, Kageyama would lose the setter spot and canon would fall apart. After that it won't come when he waits for it, and he can't make it.
  
 | Ch | Working title | Canon ch | What happens | Nagi's beat |
 | --- | --- | --- | --- | --- |
@@ -298,21 +298,22 @@ Arc 1 covers canon Ch 1 to 34 in 18 chapters and ends with the Nekoma loss. Nagi
 | 2 | The wig | 2 | A receive knocks off the vice principal's wig; Daichi throws Hinata and Kageyama out. Nagi signs up | First practice: his body shanks passes his brain knows cold. He asks Daichi for extra reps without shame |
 | 3 | Dawn reps | 3 to 4 | Hinata and Kageyama practice at dawn with Suga's and Tanaka's help; Tsukishima and Yamaguchi mock them | Nagi trains in the same gym and talks Suga into tossing for him too. Daichi puts him on Tsukishima's side for the 3v3 |
 | 4 | The King | 5 to 7 | 3v3 starts; Tsukishima needles Kageyama with "King of the Court" | Nagi vs Tanaka at the net, first healthy rivalry beat. The ace instincts are there, the technique isn't |
-| 5 | Eyes closed | 7 to 8 | The freak quick is born | The eye fires for the first time: Nagi reads Hinata's next swing a blink early; misses the 1st quick, digs the cut-across. No name for it (Dec 17: the Observation Haki thought is cut; the name comes only in ch 54, from Mio) |
-| 6 | Jackets | 9 | Hinata's side wins; all 4 first years join; jerseys handed out; Seijoh match announced | The eye won't fire again. Nagi's first loss in this life; team jackets only (jersey numbers come before the Nekoma match). Rattled for a minute, then the notebook and a plan to train twice as hard |
+| 5 | Eyes closed | 7 to 8 | The freak quick is born | The eye fires for the first time: Nagi reads Hinata's next swing a blink early and freezes; misses the 1st quick, digs the cut-across. No name for it (Dec 17: the Observation Haki thought is cut; the name comes only in ch 54, from Mio) |
+| 6 | Jackets | 9 | Hinata's side wins; all 4 first years join; team jackets handed out; Seijoh match announced | The eye won't fire again. Nagi's first loss in this life; team jackets only (jersey numbers come before the Nekoma match). Rattled for a minute, then the notebook and a plan to train twice as hard. One evening he searches for Satoshi's club and setter, finds strangers, and stops (H-103) |
+| 7 | The sixth spot (Ennoshita) | (fic; before canon 10) | The day before Seijoh, in Ennoshita's POV: Daichi tells him Kiyose starts in his spot | Seen from outside: the left hand on the left knee, the feet behind the shoulders. Ennoshita keeps the real flaw back the day before a match |
 | 8 | Blue castle | 10 to 13 | Seijoh practice match: Sakanoshita, the bus, set 1 (lost); Hinata's nerves, serve to Kageyama's head | Nagi starts in the 6th spot (Ennoshita's in canon) beside Daichi, Tanaka, Tsukishima, Hinata, Kageyama. Asahi and Noya aren't back yet |
 | 9 | Bottle cap | 10 to 13 | Set 2 | Nagi on the wing; Ennoshita's read on Kindaichi drifting toward Kageyama; Nagi uses it to score off Kunimi |
-| 10 | Grand King | 14 | Set 3; Oikawa pinch serves at 24-21; Karasuno wins 25-23 | Oikawa clocks something in Nagi's eyes. Nagi asks Oikawa to teach him that serve, to his face |
+| 10 | Grand King | 14 | Set 3; Oikawa pinch serves at 24-21; Karasuno wins 25-23 | Oikawa watches the whole team's receive. Nagi asks Oikawa to teach him his toss, to his face, and gets nothing. Mio's bet moves to summer |
 | 11 | Guardian deity | 16 | Nishinoya returns from suspension and receives everything | Nagi can't hit through Noya, so he begs Noya to teach him receiving |
-| 12 | The ace who left | 18 to 19 | Takeda courts Ukai; Asahi's backstory (Suga's story) | Satoshi knows what it's like to get blocked until you quit. Nagi haggles for meat buns |
-| 13 | 40 yen | 18 to 19 | Ukai Keishin agrees to coach; his 1st practice; the Neighborhood guys arrive | Ukai notices Nagi's footwork (the left-foot tell) |
-| 14 | Neighborhood | 20 to 22 | Match vs the Neighborhood Association; Suga steps aside; Asahi on the other side | Nagi and Asahi face off, ace against ace |
-| 15 | Call for the ball | 23 to 24 | Asahi's spike gets blocked, Noya saves it, Asahi calls for it again and scores; Asahi and Noya rejoin. Neighborhood wins 2-0 | Asahi's moment stays his. Nagi watches from across the net |
+| 12 | The ace who left | 18 to 19 | Takeda courts Ukai; Asahi's backstory (Suga's story) | Satoshi knows what it's like to get blocked until you quit. Class duty with Yachi (the crow in the log). A meat bun for Asahi on the stairs. Forty yen short at Sakanoshita; Nagi learns the clerk is Ukai |
+| 13 | 40 yen | 18 to 19 | Ukai Keishin agrees to coach; his 1st practice; the Neighborhood guys arrive | Ukai notices the left-foot tell and gives him a program with no gym in it (hill, both feet, sleep). Suga tells Kageyama why he goes to the other side; Nagi kept the held set to himself |
+| 14 | Neighborhood | 20 to 22 | Match vs the Neighborhood Association; Suga steps aside; Asahi on the other side | Ukai puts Nagi on the left for his reach. His roll shot uses Noya's own first step; he calls Asahi's tip out loud and Tanaka grabs his shirt for it. Ends with the ball still falling |
+| 15 | Call for the ball | 23 to 24 | Asahi's spike gets blocked, Noya saves it, Asahi calls for it again and scores; Asahi and Noya rejoin. Neighborhood wins 2-0 | Asahi's moment stays his: Nagi is on the block that Asahi breaks. Shimada agrees to teach the jump float before Nagi finishes asking; Yamaguchi doesn't get up |
 | 16 | Both feet | (fic; between canon 24 and 25) | Ukai's first weeks as coach, April 17 to 27 | NEW (Dec 17). Ukai's Wednesday check: "Better. Still no." Yamaguchi goes to Shimada alone and sets his own terms for Nagi's Sundays. Home: the covered plate (*Before the bath.*), Dad humming with the TV off. Mio's magnet still on Golden Week |
-| 17 | Rice cooker | 25 to 28 | Golden Week camp, days 1 to 3; stories of Ikkei's old training | Training grind. Neck-check drills (the Meta Vision seed) |
-| 18 | Prime number | 25 to 28 | Last camp day; Hinata gets #10; Nekoma arrives | Receive and neck-check drills pay off on the page (no status card). Gets #13; bench for Nekoma |
-| 19 | Garbage Dump | 29 to 32 | Nekoma practice match; Inuoka learns to block the quick | Kenma reads Nagi. Too many neck checks overload him and Nagi freezes mid-rally |
-| 20 | Not a Team Yet | 33 to 34 | Nekoma wins 25-22, 25-23 and every rematch; Ukai: strong individuals, no team; promise to meet at Nationals | Hook: Inter-High is coming, and the eye fires when it wants, never when he asks |
+| 17 | Rice cooker | 25 to 28 | Golden Week camp, days 1 to 3; the camp's one school day in tracksuits | Training grind. Neck-check drills (the Meta Vision seed). The rice cooker and the children's home table (Satoshi's first ball). Mio reads the wall count on the payphone; Dad asks about a number |
+| 18 | Prime number | 25 to 28 | Last camp day; Ennoshita tells how the three ran from Ikkei's training; Hinata gets #10; Nekoma arrives | Five good passes in nine (no status card). Ennoshita's story; Nagi asks him to feed receive balls. Gets #13 and mails Dad "13". Kuroo catches him watching; Kenma looks back |
+| 19 | Garbage Dump | 29 to 32 | Nekoma practice match; Inuoka learns to block the quick | Kenma reads Nagi and sets into his checks. The eye fires on top of the scan, two answers, and Nagi freezes mid-rally. Out, then the notebook: see less, earlier |
+| 20 | Not a team yet | 33 to 34 | Nekoma wins 25-22, 25-23 and every rematch; Ukai: strong individuals, no team; promise to meet at Nationals | Hook: Inter-High is coming, and the eye fires when it wants, never when he asks |
  
 **Settled:** In canon, Ennoshita filled the 6th spot against Seijoh ([wiki](<https://haikyuu.fandom.com/wiki/Karasuno_vs_Aoba_Johsai_(Practice_Match)>)). Nagi takes it instead. Ennoshita's real arc comes later at Wakutani South, so nothing he loses here matters.
  
@@ -847,15 +848,15 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 
 - **Noya:** wants to be the guardian behind everyone. Loud certainty is how he keeps people steady.
 - **Tsukishima:** won't care too much because his brother cared and got hurt. Plays smart, gives the minimum on purpose, and finds open effort annoying. Notices Nagi noticing. At the Tokyo camp he starts to care, through Yamaguchi, Bokuto and Kuroo (the moonrise night is his, told in his later POV chapter); Nagi is never the reason.
-- **Yamaguchi:** wants to matter on court before Tsukki notices he's trying. His float is a secret. Canon makes him captain in his 3rd year; in the fic Nagi is captain (Ganesh, Dec 10), so Yamaguchi's growth needs a path of its own (planning/future).
-- **Ennoshita:** ran from practice once and came back, and still feels it. Watches everything. Says little to the third years, and he's the one who makes Tanaka and Noya settle down.
+- **Yamaguchi:** wants to matter on court before Tsukki notices he's trying. His float is a secret. In ch 16 he goes to Shimada alone and sets his own terms for Nagi's Sundays ("If I'm bad at it, I'm bad at it on my own."). Canon makes him captain in his 3rd year; in the fic Nagi is captain (Ganesh, Dec 10), so Yamaguchi's growth needs a path of its own (planning/future).
+- **Ennoshita:** ran from practice once and came back, and still feels it. Watches everything. Says little to the third years, and he's the one who makes Tanaka and Noya settle down. Scouts from the bench (ch 19: the libero's first step; "Your feet stopped before your eyes did.") and feeds Nagi receive balls after the camp (ch 18).
 
 ### Ukai Keishin (canon)
 
 - **Wants:** to be a real coach, and to be good enough for the name on the gym's history.
 - **Wound:** the grandson of the great Ukai, playing at being a coach in a convenience-store apron.
 - **Never says:** he's not sure he's good enough.
-- **Shows it:** gruff, short, cares through instructions. When he explains, he explains properly. Pulls a player the moment health is at risk.
+- **Shows it:** gruff, short, cares through instructions. When he explains, he explains properly. Pulls a player the moment health is at risk. A first-time coach in Arc 1, with a reason on the page for every call (ch 13's program with no gym in it; ch 16: "I'm not doing that to a fifteen-year-old's knee. Ask me next month.").
 - **Nagi to him:** a 1st year who sees things a coach should've seen. Ukai's pride and his honesty fight about that, and honesty wins.
 
 ### Takeda Ittetsu (canon)
@@ -877,20 +878,20 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 
 ### Kiyose Mio (fic)
 
-- **Wants:** her brother to keep doing the thing that made him come alive this spring. Also 3 puddings.
+- **Wants:** her brother to keep doing the thing that made him come alive this spring. Also to win the pudding bet (four cups on Golden Week, then two on summer).
 - **Wound (unspoken):** before the hit, Nagi quit every sport by 12. Then he came home one day different. She checks his knees and forearms at the door when she thinks nobody sees. She's scared something will take it away again.
 - **Never says:** any of that. "Only if you quit. I said fair."
-- **Shows it:** frozen edamame for his arm. Standing on her seat. Sitting down when the crowd screams for the other team.
+- **Shows it:** frozen edamame for his arm. Standing on her seat. Sitting down when the crowd screams for the other team. Reads his wall count under the gas meter and gives it to him on the camp payphone (ch 16, 17). Moves the magnet to August without a word.
 
 ### Dad (fic)
 
 - **Wants:** Nagi safe and still playing, without fuss (from the page, Ganesh Dec 12).
-- Quiet. Folds the newspaper small. Looked up libero rules on his phone. Moved his fan to dry Nagi's jersey. Came to watch without telling anyone. Says "Mm."
+- Quiet. Folds the newspaper small. Sings a slow song alone after nine, with a high part he can't reach, and stops when the key turns (ch 16); asks for the jersey number and answers "13." (ch 17, 18). Looked up libero rules on his phone. Moved his fan to dry Nagi's jersey. Came to watch without telling anyone. Says "Mm."
 
 ### Mom (fic)
 
 - **Wants:** Nagi fed, rested and honest with the family (from the page, Ganesh Dec 12).
-- Up at 4:40 making onigiri. Rarely asks him straight out; when she does, he dodges, so she watches and asks around him. Notices everything. Covered plates, "Before the bath."
+- Up at 4:40 making onigiri. Rarely asks him straight out; when she does, he dodges, so she watches and asks around him. Notices everything. Covered plates, "Before the bath." (the note starts in ch 16, after he falls asleep in the bath).
 
 **FUTURE (Ganesh, Dec 12):** give Dad and Mom each a want of their own, outside Nagi. Some chapters may change for it later.
 
