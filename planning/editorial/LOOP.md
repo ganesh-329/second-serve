@@ -21,7 +21,7 @@ Pre-flight each time: `STATE.md` says `structure_approved: yes`, `paused: no`, a
 3. **Test, mechanical.** `lint.py` (includes the AI-pattern scan, `planning/editorial/AI_PATTERNS.md`); `chapter.py stats` for the word delta; `chapter.py facts N <revised>`. Explain every missing line (replaced, moved, or cut with a reason) in the change log.
 4. **Test, checker.** Spawn a report-only agent with the `editorial-review` rubric and the chapter's must-survive list. It never edits and is never the maker. Verdict: APPROVE, REJECT (numbered findings) or ESCALATE_HUMAN.
 5. **Reflect and improve.** On REJECT, fix the cause and re-run steps 3 and 4. Maximum 3 attempts per chapter; after that, mark the chapter `escalated` and stop for the user.
-6. **Deliver.** Save the complete revised chapter to `revised/chNN.md` and the change log to `changelog/chNN.md` (significant cuts, structural changes, continuity adjustments, flags). Update `STATE.md`.
+6. **Deliver.** Save the complete revised chapter to `revised/chNN.md` (a new pass makes the `revised/` folder again; the Dec 4 drafts in it were deleted on Dec 17) and the change log to `changelog/chNN.md` (significant cuts, structural changes, continuity adjustments, flags). Update `STATE.md`.
    - If `chapter_approval: per-chapter` (the default), commit and push these files, show the user the paths and the change log, and STOP. When the user says OK, run `chapter.py replace N ...`, run `chapter.py check`, update `handofff.md`, commit and push.
    - If `chapter_approval: batch`, replace in `arc1.md` after checker APPROVE, then continue to the next chapter.
 7. Always: commit and push after each chapter. Never open a PR.
