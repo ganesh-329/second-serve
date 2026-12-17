@@ -15,6 +15,7 @@ The rule for a fix: one line, in Ukai's voice, said where it happens. Ukai is sh
 - **His tool, NEW: the clipboard.** In ch 13 he turns up with a clipboard older than he is, with *KARASUNO* scratched into the back, and starts a tally: name, pass, good, bad, ugly. It carries the genius-gap evidence (GENIUS_GAP.md), so the numbers come from Ukai's want to do the job right, never from Nagi.
 - **Beats:**
   1. Ch 13: "until Nekoma"; the clipboard appears.
+  1b. NEW chapter after old 15 (April 17 to 27, "Both feet"): his first weeks as a coach, seen from the floor. The Wednesday check (H-016), the first tally sheet, and a drill he stops halfway, looks at the clipboard, and starts again from the top without a word. Nagi sees the stop and never learns what it was.
   2. Ch 22, NEW ("Fly"): Nagi stops at Sakanoshita at eight in the evening for a meat bun. Through the window he sees Ukai at the counter with the clipboard, a stack of old tapes and three lineups crossed out. Ukai: "Buy your bun and go." Nagi goes. That's the whole beat. It is a private moment Nagi only sees from outside (CORE habit 2).
   3. Ch 33: he owns the ch 29 call. "You're fifteen. That's why I make the call."
   4. Ch 42: Ikkei looks at the clipboard on the dashboard. "That's mine." "You weren't using it." Then the drive and "I've been working out what it means for fourteen years."
@@ -30,7 +31,7 @@ The rule for a fix: one line, in Ukai's voice, said where it happens. Ukai is sh
 | 12 | Lets the 40 yen go: "It's on your tab." | Implied (he likes the haggling) | Paid off in ch 52 (H-014) |
 | 13 | Coaches "until the Nekoma match" | Yes ("Don't. I run a shop.") | None; ch 45 can add the real reason once, in his own head |
 | 13 | "Keep cheating. Guess wrong faster." | Yes | None |
-| 13 | Left foot fix; walk the hill; "Ask me again Wednesday" | Yes for the foot; **H-016**, the Wednesday is never followed | Ch 14 opens on the Wednesday. Nagi asks again. Ukai looks at him land twice and writes on the clipboard. "Better. Still no. Ask me next month." It is the clipboard's first use on the page |
+| 13 | Left foot fix; walk the hill; "Ask me again Wednesday" | Yes for the foot; **H-016**, the Wednesday is never followed | In the NEW chapter after old 15, on Wednesday April 18. Nagi asks again. Ukai looks at him land twice and writes on the clipboard. "Better. Still no. Ask me next month." (The first draft put this in ch 14, which is the same Monday as ch 13; corrected.) |
 | 14 | Crosses Yamaguchi off for Nagi on the left | **No** | Said where Yamaguchi can hear: "Kiyose, left side, for his reach. Yamaguchi, I've got nothing for you to do in a match yet. Get me something." It stings, and it starts the float (SIDE_STORIES.md) |
 | 15 | Hinata to middle blocker | Yes ("He's built like a middle schooler") | None |
 | 16 | Pulls Nagi out for water | Implied (Nagi reads it as a rest given without saying so) | None; Ukai's silence is the point |
@@ -54,7 +55,8 @@ The rule for a fix: one line, in Ukai's voice, said where it happens. Ukai is sh
 | 31 | Yamaguchi in for Hinata's serve | **No** | Canon's pinch serve, with its canon reason: "Yamaguchi. Serve. Something Oikawa hasn't seen today." |
 | 33 | Owns the call; the hand-up rule | Yes | None (the talk deferred in ch 32, "Eat first.", lands here) |
 | 35 | "Stage only." Refuses tosses | **No** for the refusal | "Doctor said light. Light means you watch." |
-| 36 | Monday light practice; calling passes from the end line | Yes | **H-059:** the "Monday" becomes "the Monday before exam week" (WORLD.md) |
+| 36 | Light practice until the Monday before exam week | Yes | **H-059:** the deadline becomes "the Monday before exam week" (WORLD.md); the light weeks are the NEW chapter after old 36 |
+| NEW after 36 | Nagi calls passes from the end line; Ukai tallies them for two weeks and doesn't show him | Implied (Ukai to Takeda-sensei, overheard) | None |
 | 38 | Hinata and Kageyama on one net | **No** | "You two. One net. Either you find each other or you annoy each other. Either way I learn something." (Ukai saw the fight coming; the reader sees he did) |
 | 39 | Sub at 14-18 | **No** | "Kiyose, for Tanaka. They're serving him off the court." |
 | 39 | Starts Nagi against Fukurodani, sits Asahi | Yes ("I want you looking at him before you have to hit against him") | Trip 1 is now at Nekoma High (H-065); the game itself stays |

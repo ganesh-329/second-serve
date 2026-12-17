@@ -1,5 +1,17 @@
 # The Arc 1 to 3 rewrite design: one page for Ganesh
 
+**Approved by Ganesh on Dec 17, with changes (DECISIONS.md, dab7140, b13298b, d402954).** The design now has 54 chapters. CHAPTER_MAP_V2.md is the source of truth for numbering, ratings and word counts; where this page and the map differ, go by the map. The page below is kept as it was asked, with the outcome of each question added under "What you decided".
+
+## What you decided
+1. Satoshi: approved, and the four-sentence cap is gone. Real short scenes for the ch 6 search, the children's home gym (ch 17), his first number (ch 18), the rehab clinic (ch 36) and the club that watched him (ch 37).
+2. The gap: approved. Nagi doesn't see it in Arcs 1 to 3.
+3. The two weeks after Seijoh: a NEW chapter, ch 38 "Light work".
+4. Webnovel: no stretched files. Files split by the Dec 11 rules, about 112 in all, renumbered from WN 031; prompt 06 writes the re-upload guide.
+5. Mom's July exam and Dad's festival song: approved, as real scenes with dialogue.
+6. Moonrise: kept for later.
+7. The four facts: approved.
+Also a second NEW chapter, ch 16 "Both feet" (April 17 to 27): the first design put the Wednesday check and Yamaguchi's own visit to Shimada in ch 14 and 15, which are the same Monday as ch 13, so they could not happen there.
+
 ## The shape in five lines
 1. The same 52 chapters, with the same numbers. One is kept as it is, 24 get line fixes, and 27 get new or rewritten scenes.
 2. Nagi stays at the centre, and the new scenes widen the world around him: the team, his family, Ukai and Satoshi.
@@ -36,4 +48,4 @@
 6. **Tsukishima's moonrise.** Keep it for the planned Tsukishima chapter after Arc 3, or bring it into the camp. *I recommend keeping it for later, as you planned on Dec 12.*
 7. **Facts later chapters rely on.** Yamaguchi goes to Shimada before Nagi does (ch 15), Asahi plays set 1 in ch 49, Ikkei is sixty-eight, and Nekomata says "either stupid or an ace" where Nagi can't hear it. *I recommend all four. Each is listed with the files it touches in CHAPTER_MAP_V2.md.*
 
-Nothing in prompt 05 starts until you approve this design in your own words.
+Prompt 05 started after your approval.

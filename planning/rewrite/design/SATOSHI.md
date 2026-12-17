@@ -1,6 +1,6 @@
 # SATOSHI: Matsumoto Satoshi's life and his dream (proposal for Ganesh)
 
-Prompt 04, step 2. **Everything in this file waits for Ganesh's approval.** Chapter numbers are the book's current (old) numbers; CHAPTER_MAP_V2.md gives the new ones.
+Prompt 04, step 2. **Approved by Ganesh on Dec 17, with one change: the four-sentence cap is gone.** His words: give real short scenes to the ch 6 search and to the children's home gym or his first number, and more where a memory earns it. Chapter numbers are the book's current (old) numbers; CHAPTER_MAP_V2.md gives the new ones.
 
 ## Goal
 
@@ -16,7 +16,7 @@ Nagi makes the dream his own by doing the one thing Satoshi never did: he says t
 
 The book never says any of this. It puts a memory next to a present moment and lets the reader see both.
 
-## Proposed facts (for Ganesh to approve)
+## The facts (approved Dec 17)
 
 These settle the seven open points in planning/research/satoshi_world/BACKGROUND.md. None of the names below ever appear in the prose; that is how "nobody looks him up" stays true.
 
@@ -44,7 +44,8 @@ These settle the seven open points in planning/research/satoshi_world/BACKGROUND
 
 Rules for every beat:
 - **A memory comes only when something on the page sets it off** (a sound, a smell, a place, a word). Never as a flashback chapter.
-- **Short:** four sentences at most, one memory per chapter at most.
+- **A real short scene when it earns one** (Ganesh, Dec 17; the four-sentence cap is dropped). A scene has a place, a voice or a sound, and what Satoshi wanted in that moment, and it lasts as long as it earns: usually a few paragraphs, about 150 to 450 words. A memory that only needs a line stays a line. The page goes back to the present at the end, and the present moment gets the last word.
+- **The people in a memory are never named** (the volunteer, the coach, the setter), so nobody from his life can be found in Nagi's world.
 - **No lecture, no explanation.** The book never says what the memory means, and never points out the parallel.
 - **No near-truth.** Nobody suspects. "In a past life" is said once, to Daichi, in ch 2.
 - **Nobody from his life appears or is named,** and apart from the ch 6 beat Ganesh asked for, nobody searches for anyone.
@@ -52,20 +53,20 @@ Rules for every beat:
 | Old ch | Trigger on the page | Beat | New or kept |
 |---|---|---|---|
 | 1 | The ball to the face | The setter, the knee, rehab, the tape room, 3:14 a.m. (H-001 fix nearby, the hedge) | KEPT |
-| 6 | Old V.League matches on the family PC (already in his plan, arc1.md:2915) | **H-103, Ganesh's call.** He types the name of Satoshi's club. Nothing. The university: nothing. One name he knew, the setter's: a stranger, a man selling insurance in Kobe. He stops. He closes the window, and the match he was watching is still paused on a hitter's shoulder. Mio calls him for dinner. No line says what it means | NEW |
+| 6 | Old V.League matches on the family PC (already in his plan, arc1.md:2915) | **H-103, Ganesh's call, as a real short scene.** He types the name of Satoshi's club. Nothing. The university: nothing. One name he knew, the setter's: a stranger, a man selling insurance in Kobe, smiling in a photo. He sits with that for a while, and the match he was watching is still paused on a hitter's shoulder. Mio calls him for dinner twice. He closes the window and goes down. No line says what it means, and he never looks again | NEW scene |
 | 12 | Suga tells Asahi's story | Satoshi stopped asking for the ball once too. One line; Nagi says nothing | KEPT (bible) |
 | 15 | His hand on his knee | "A gym in Sendai. Floor wax. A setter calling his name and him not raising his hand." | KEPT |
-| 16 | The team eating together at the camp, the rice cooker | A long table, a lot of children, and a Saturday gym where someone threw him the ball on purpose for the first time. Three sentences | NEW |
-| 17 | Kiyoko hands out the jerseys; 13 | His first number at fifteen, and the inside cover of a notebook with three things written on it that he showed nobody. The words themselves are not given; the reader has the bible's dream through Nagi later | NEW |
+| 16 | The team eating together at the camp, the rice cooker | **Real short scene:** the long table at the children's home, a lot of children and one rice cooker. Then a Saturday at a primary school gym, a volunteer with a whistle and a bag of balls, and the first ball anyone threw to him on purpose, with his name called before it. What he wanted after that was simple: for it to happen again | NEW scene |
+| 17 | Kiyoko hands out the jerseys; 13 | **Real short scene:** his first number at fifteen, handed over in a cold gym, and that night the inside cover of a new notebook with three lines in a fifteen-year-old's hand: *Pro. National team. Best in the world.* He showed nobody. The page doesn't say that these are Nagi's dream too; the reader sees it when Nagi's own dream is said later (Arc 4, Ganesh's call when) | NEW scene |
 | 29 | His eyes burning in set 2 | "Three months is what took the knee. This is one set." | KEPT |
-| 35 | Mom waiting at the ticket gate in her office clothes | The rehab clinic, the year he went alone, every time. One sentence. The page then goes straight back to Mom watching his feet | NEW |
-| 36 | Takeda-sensei's Tokyo message | The summer a club came to watch him. One line, and he puts the phone down | NEW |
+| 35 | Mom waiting at the ticket gate in her office clothes | **Short scene:** the rehab clinic, the year he went alone, every time; the waiting-room chairs, the other patients' mothers. The page then goes straight back to Mom watching his feet | NEW scene |
+| 36 | Takeda-sensei's Tokyo message | **Short scene:** the summer a V.League club came to watch him, the man in the top row with a clipboard, and the setter looking at him first. Then he puts the phone down | NEW scene |
 | 39 | The bus road south of Fukushima | The same road at twenty, going north to Sendai, the knee sore and nothing he'd tell anyone. The chapter's other Satoshi lines are thinned so this is the only one (digest weak spot: memories stack) | KEPT, trimmed |
 | 41 | His alarm dismissed during the tape | 3:14 a.m. He takes his thumb off the button | KEPT |
 | 46 | Nekomata: "You'd make a fine analyst." | Satoshi said yes to that offer before the man had finished. Then: "Thank you, sir. I'd rather play." The dream becomes Nagi's here | NEW line before a kept line |
 | 52 | Hinata asks about the number 5 | "Matsumoto. Number 5." "A long time ago." "Nobody's heard of him." "I'll remember him." **H-102, Ganesh's call:** "Sendai" is dropped from this exchange | KEPT, one cut |
 
-That is four new memory beats (ch 16, 17, 35, 36), two new lines (ch 6 search, ch 46), and one trim (ch 39). The total stays under about a page of Satoshi across the three arcs.
+That is five real short scenes (ch 6 search, 16, 17, 35, 36), one new line (ch 46), and one trim (ch 39). Prompt 05 can give another memory a short scene where one earns it, under the same rules.
 
 ## Plan files this touches
 
@@ -75,7 +76,7 @@ That is four new memory beats (ch 16, 17, 35, 36), two new lines (ch 6 search, c
 
 ## Risks
 
-- **Sad turns heavy.** The children's home is two images, never a story. No line feels sorry for him.
+- **Sad turns heavy.** The children's home is one short scene about a ball, never a story about being alone. No line feels sorry for him.
 - **The search breaks the rule.** It happens once, by Ganesh's call, in Arc 1, and it ends the subject: after ch 6 he never looks again.
 - **Too much Satoshi in Arc 3.** Ch 39 is trimmed to make room for ch 46.
-- **The dream said too plainly.** The three words are never written in the prose in Arcs 1 to 3. When Nagi first says his dream out loud is a question for Arc 4 and Ganesh (FUTURE).
+- **The dream said too plainly.** The three lines appear once, in Satoshi's notebook at fifteen, and nobody comments on them. Nagi never says his own dream out loud in Arcs 1 to 3; when he first does is a question for Arc 4 and Ganesh (FUTURE).

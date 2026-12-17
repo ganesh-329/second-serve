@@ -17,9 +17,9 @@ From the bible soul sheet:
 
 The bible marks a FUTURE item (Ganesh, Dec 12): give Dad and Mom each a want of their own, outside Nagi. Prompt 04 asks for more of both, so this file proposes one small want each, shown in Arcs 1 to 3 in two or three beats and never turned into a plot.
 
-**For Ganesh: Dad's and Mom's own wants.**
-- **Mom (recommended): she is studying for a work qualification at the kitchen table at night**, a bookkeeping or similar office exam in July. It sits beside the kids' exam week (ch 37 to 38): three of them at the table with books, Dad with the paper. It gives her a want, a date, and a reason to understand Nagi's July. Her exam result can land the same week as the make-up tests.
-- **Dad (recommended): he sings, badly and only when he thinks nobody is listening** (ch 1 already has him humming in the bathroom while he shaves), and the neighbourhood summer festival has a singing stage he has walked past for years. In Arc 3 Mio catches him practising. Whether he gets up on the stage is Arc 4's (the festival is August). It is small, funny and his.
+**Dad's and Mom's own wants (approved by Ganesh, Dec 17; their beats are real scenes with dialogue).**
+- **Mom: she is studying for a work qualification at the kitchen table at night**, a bookkeeping or similar office exam on Sunday, July 1. The book first shows it on the eve of the prelims (old ch 22), it takes over a corner of the table in the light weeks (NEW chapter after old 36), it sits beside the kids' exam week (old ch 37), Nagi makes her rice balls on the exam morning (old ch 38), and she tells him she passed on the camp call (old ch 46).
+- **Dad: he sings, badly and only when he thinks nobody is listening** (ch 1 already has him humming in the bathroom while he shaves), and the neighbourhood summer festival has a singing stage he has walked past for years. Nagi hears him hum it in the NEW chapter after old 15; on the midnight walk home after trip 1 (old ch 41) Dad tells him about the stage; by old ch 52 he practises in the garage. Whether he gets up on the stage is Arc 4's (the festival is August). It is small, funny and his.
 - Other options considered: Dad repairs an old bicycle in the garage (too close to the plyo box he builds for Nagi in Arc 4); Mom wants to go back to a sport she played (too close to Nagi's story).
 
 ## The pudding ledger (one source of truth)
@@ -51,14 +51,15 @@ KEEP means the scene stays as it is apart from audit fixes. NEW means a new scen
 | 4 | Shortcake bribe; Dad reads the rules on his phone | KEEP | Dad's care without words | Dad |
 | 6 | Shoe shop with Dad; the notebook "Of my enemies"; Mio at nine with her pudding | KEEP, plus the H-103 tape beat (SATOSHI.md) | Dad's "Mm" as a yes | Dad, Mio |
 | 10 to 11 | "Did you quit yet?" "We won."; Mom's celebration meal (H-011) | RESHAPE: ch 11 opens with the meal Mom promised: his favourite, and Mio's new bet still on the table between them | Mom keeps her promises, so the reader trusts her "Promise me" in ch 33 | Mom |
-| 13 or 14 | NEW: a weeknight. Nagi comes home late from Ukai's first week. Everyone has eaten. Mom left a covered plate with a note: *Before the bath.* Dad is in the other room, humming the festival song with the TV off, and stops the moment Nagi's key turns. Mio, from the stairs: "He does that." | NEW | The family has lives of their own; Dad's want seeded in one line | Dad, Mio |
+| NEW after 15 | NEW scene: a weeknight. Nagi comes home late from Ukai's first week. Everyone has eaten. Mom left a covered plate with a note: *Before the bath.* Dad is in the other room, humming the festival song with the TV off, and stops the moment Nagi's key turns. Mio, from the stairs: "He does that." | NEW | The family has lives of their own; Dad's want seeded in one line | Dad, Mio |
 | 16 | Golden Week: payphone call home, magnet to August | KEEP | The bet moves | Mio |
-| 19 | NEW home close to Arc 1: after the Nekoma loss Mio is in the doorway with a pudding cup (kept, arc1.md:7987). Add Dad standing up from the table and taking the pencil off the shelf for the door frame, and Nagi saying "It's not May yet." Dad puts the pencil back. "Mm." | RESHAPE (one beat) | Dad measures in months, and Nagi knows it; sets up *187. Jun.* | Dad |
+| 19 | Home close to Arc 1, as a scene at the table: after the Nekoma loss Mio is in the doorway with a pudding cup (kept, arc1.md:7987). Dad stands up and takes the pencil off the shelf for the door frame, and Nagi says "It's not May yet." Dad puts the pencil back. "Mm." | RESHAPE (a short scene) | Dad measures in months, and Nagi knows it; sets up *187. Jun.* | Dad |
 
 ### Arc 2
 
 | Old ch | Scene | New or kept | What it shows | Owner |
 |---|---|---|---|---|
+| 22 | NEW scene, short: the eve of the prelims. Mom has a thick exam book open on the table. "July," she says. Mio wants to know if there's a pudding in it | NEW | Mom's want seeded, with a date | Mom, Mio |
 | 23 | "Then I want three puddings." | KEEP | | Mio |
 | 26 | The rule about a better team | KEEP | | Mio |
 | 30 | Mio POV, the rail | KEEP (H-050 fix: "had had his arms crossed since Nagi went on") | The model POV chapter | Mio |
@@ -71,12 +72,16 @@ KEEP means the scene stays as it is apart from audit fixes. NEW means a new scen
 
 | Old ch | Scene | New or kept | What it shows | Owner |
 |---|---|---|---|---|
-| 37 to 38 | NEW: exam week at the kitchen table. Nagi with Classical, Mio with kanji, Mom with her own exam book, Dad with the paper he isn't reading. Mom asks Nagi to quiz her; he can't answer a single question, and she enjoys that. One scene, about a page | NEW | Mom's want; the family as a team at the same table; gives the exam week warmth (digest weak spot) | Mom |
+| NEW after 36 | NEW, in the light weeks: Mom's exam book takes over a corner of the table; Dad takes Nagi to the clinic on the Saturday, and it clears him. In the waiting room Dad reads the clinic's magazines from the back, one after another | NEW | The family's ordinary weeks while he can't play | Mom, Dad |
+| 37 | NEW scene: exam week at the kitchen table. Nagi with Classical, Mio with kanji, Mom with her own exam book, Dad with the paper he isn't reading. Mom asks Nagi to quiz her; he can't answer a single question, and she enjoys that | NEW | Mom's want; the family as a team at the same table; gives the exam week warmth (digest weak spot) | Mom |
 | 39 | Mio's "Then don't let him." | KEEP | | Mio |
 | 41 | Dad walks him home; Mio's THINGS HE DOES | KEEP | | Dad, Mio |
 | 43 | Mom's clinic afternoon off; Mio's door check in front of the team, "Your sister's scary." | KEEP | | Mom, Mio |
 | 43 to 51 | The 9:30 calls | KEEP, H-101 fix: in ch 52 he skips the 9:30 call on the barbecue night and says so to Mio at home | | Mio |
 | 46 | "So your hand's scared." Four puddings | KEEP | | Mio |
+| 38 | NEW scene: Mom's exam morning, Sunday July 1. Nagi is up at 4:14 anyway, as every day, and makes her rice balls for once, badly. She eats every one. "They're square." "They're mine." | NEW | The first time he looks after her; a turn of the 4:40 rice balls she has made since April | Mom |
+| 41 | NEW scene: Dad walks him home from the school gate at midnight after trip 1, humming. Nagi asks what it is. The festival stage, every August; Dad has walked past it for years. "You should." "Mm." | NEW | Dad's want said out loud, once | Dad |
+| 46 | NEW lines: on the 9:30 call Mom takes the phone herself. "I passed." Mio, behind her, wants a pudding for it | NEW | Mom's want paid in Arc 3 | Mom |
 | 52 | Home: puddings paid, *188. Jul.*, Observation Haki, NAGI 2, magnet to January. NEW: Mio says Dad practises the festival song in the garage now. Dad says "Mm." and folds the paper smaller | RESHAPE (one line) | Dad's want, handed to Arc 4 | Dad, Mio |
 
 ## Payoffs
@@ -88,5 +93,5 @@ KEEP means the scene stays as it is apart from audit fixes. NEW means a new scen
 ## Risks
 
 - **Too many home endings.** Ch 52 already has several (digest weak spot). The new Dad line replaces a line; it doesn't add an ending.
-- **Wants turn into plots.** Mom's exam and Dad's singing get two or three beats each in Arcs 1 to 3 and never a scene of their own until Ganesh says so.
+- **Wants turn into plots.** Ganesh asked for real scenes (Dec 17). Each is short and sits inside a chapter about something else: Mom's exam gets the table, the exam morning and "I passed"; Dad's song gets the humming, the walk and the garage. Neither gets a chapter, and neither changes what Nagi does.
 - **Satoshi's shadow.** No line says "he never had this". The covered plate does the work.

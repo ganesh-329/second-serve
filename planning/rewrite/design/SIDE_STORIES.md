@@ -28,7 +28,7 @@ Each person below: what they want (bible soul sheet), what the book gives them n
 - **Book now:** POV ch 21 (the float), the serve into the tape in ch 31, crossed off a lineup in ch 14 with no reason.
 - **Beats:**
   1. Ch 14, RESHAPE: Ukai's reason for crossing him off is said where he can hear it (UKAI.md). It stings, and it is the start of the float.
-  2. Ch 15, RESHAPE (H-021): Yamaguchi goes to Shimada alone, first, at night. Nagi finds out two days later at the Shimada Mart counter, when Shimada says "Your friend was here." Nagi asks Yamaguchi, not Shimada, if he can watch. Yamaguchi's POV in ch 21 then reads as his own road, with Nagi as the guest.
+  2. Ch 15 and the NEW chapter after it, RESHAPE (H-021): at the gym door Nagi makes his pitch to Shimada; Yamaguchi watches from the bench and doesn't get up. The next night Yamaguchi goes to Shimada alone. Nagi finds out at the Shimada Mart counter, when Shimada says "Your friend was here." Nagi asks Yamaguchi, not Shimada, whether he can come on Sundays, and Yamaguchi has the last word. Yamaguchi's POV in ch 21 then reads as his own road, with Nagi as the guest.
   3. Ch 48 or 49, NEW: in a camp game Yamaguchi comes in to serve and wins two points with the float. Nagi, on the bench, says "Next time" back to him (the thread runs both ways now).
 - **Risk:** the float lesson in ch 21 already has Nagi asking to learn the toss (audit P-04). One line keeps it clean: the float is new to Nagi's arm too.
 
@@ -46,7 +46,7 @@ Each person below: what they want (bible soul sheet), what the book gives them n
 - **Want:** to matter on a team that went to sleep last year.
 - **Book now:** they count and nod.
 - **Beats:**
-  1. Ch 37, NEW (Kinoshita): Kinoshita asks Nagi for the same twenty-minute feeds Nagi gives the receivers. "Not for the match. For me." His own choice.
+  1. NEW chapter after old 36 (the light weeks), NEW (Kinoshita): Kinoshita asks Nagi for the same twenty-minute feeds Nagi gives the receivers. "Not for the match. For me." His own choice.
   2. Ch 48, NEW (Narita): Narita comes in as the middle for one rotation in a camp game and stuffs a Shinzen hitter. Nagi is on the bench. The point and the yell are Narita's.
 
 ## Tanaka
@@ -108,6 +108,7 @@ Each person below: what they want (bible soul sheet), what the book gives them n
 Their canon story is theirs. Nagi stays at the edges (GENIUS_GAP.md has every shared-court scene).
 
 - **Ch 33, RESHAPE (H-055, NAG-05, Ganesh's call):** Hinata's own memory of the blocked quick carries the eyes-open ask. At dinner Nagi says only that he saw it too late.
+- **NEW chapter after old 36, NEW (canon date, horizontal beat):** Hinata turns sixteen on June 21, in the middle of his silence with Kageyama. Noya and Tanaka make a fuss. Kageyama leaves a carton of milk on Hinata's bag and walks off without a word; it doesn't end the silence. Nagi sees the carton and says nothing.
 - **Ch 37 or 38, NEW (H-061):** Hinata and Kageyama run to Shiratorizawa and meet Ushijima, off the page. Nagi hears it the next morning: Hinata can't stop talking about it and Kageyama won't talk about it at all. Hinata's line ends the beat.
 - **Ch 37 and 38, RESHAPE (H-060, H-013):** Kageyama's fail is Japanese, as in canon. He glances at Nagi once, Nagi lifts his own Classical book, and Kageyama goes to Tsukishima.
 - **Ch 50, kept:** the new quick lands, then "I GAVE IT TO YOU!"
