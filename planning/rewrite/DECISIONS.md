@@ -350,3 +350,12 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - KNOCK_ON #8: "his eyes were red all around the edges" became "his eyelids looked heavy, half shut, the way they looked when he'd been up all night before a test".
 - Checker ACCEPT. Taken: cut "Mio couldn't follow what came next" (she then follows it). Left: "dived along the floor" (Mio can't tell a flat-out dig).
 - One and-chain in the 8-4 paragraph split.
+
+### Ch 32 (Set 3, REVISE)
+- H-054 (Major): Oikawa's talk to his blockers stays before the serve, but Nagi can't hear it; he sees all three blockers' eyes drop to Hinata's feet only as Daichi's pass goes up, so ch 32 matches ch 33's "one second before. Too late to say." Options weighed: keep the early read and add a reason he stays silent; move Oikawa's talk later. Chosen: the late read, because it keeps Oikawa's plan his and Ukai's "tell me right then" unbroken.
+- H-052: Ukai's two watched rallies are back-row ones (log rallies 26 and 27): Kunimi "moved to one serve at half speed" and let a ball go. H-051: Shimada heard "When the screaming died". H-053 done.
+- KNOCK_ON #8: "the burning in his eyes went down" became heavy eyes easing and the headache going down to a dull ache (fits ch 33's "backed off a little, the way it had under the cold pack").
+- KNOCK_ON #15: "The nurse phoned around and found it."
+- Glossary rule: the narrated deuce definition now rides on Nagi's memory of telling Mio ("she'd said it was a stupid rule").
+- Checker (REJECT on one line, fixed): the 24-24 and-chain split, with the back row put on Asahi ("jumped from behind the three-meter line"). Nice-to-haves taken: Iwaizumi "from the back row" at 20-20 and 22-22; Tanaka digs (back row) at 30-31; "which meant... which meant" chain and colon cut; the monitor image made plain ("one second early was no use to anyone. It was the dark video room all over again.").
+- Continuity: the Dec 4 Seijoh middle path (Kunimi tipping from the front at 13-14) replaced by a pointer to the log.
