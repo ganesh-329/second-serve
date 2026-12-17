@@ -445,3 +445,9 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 - Options chosen (card): dated short scenes over a montage; the birthday belongs to Hinata and Kageyama (Nagi gives nothing); the hook is Takeda-sensei's own paper, because he teaches Japanese.
 - Dad's line: three options (a plain "Good.", a line about Tokyo, the magazine puzzles). Chose the puzzles: "To see if they got them right. Two wrong in the gardening one." It is his, it is funny, and it sits beside Nagi's own wrong calls without saying so.
 - Checker fixes listed in the card. Library hours moved to 7:30 so "after practice" works; the shrine stays near home (H-106).
+
+### Ch 39 (Red pen)
+- Hook moved from Suga's "Bring the emperor" (Tuesday) to Takeda-sensei's lit staff-room window (Wednesday). Options: (a) end on Suga, (b) the window, (c) Takeda-sensei seen with the vice principal. Chose (b): quiet, says nothing, seeds his visit without giving it away.
+- Wednesday scenes added for a reason each: Saeko's voices (Tanaka owns the study trick, and it's how Nagi finally hears who's crying), Kageyama's 24 (seeds the fail), Nagi's 44 (moved from ch 40's card).
+- Checker fixes taken: Suga's promise reaches past Wednesday ("And Thursday, and Friday"); no quick from Suga to Hinata (only Kageyama sets it); clock ("After the passage", not "At seven"); Nagi asks Suga at lunch; the window detail cut to the notebook, the Ukai door chat cut; Mom's 6/7 became a star (all seven right), the calendar became three fingers; the jump line moved from Tsukishima to Kageyama so Tsukishima keeps one line; voices trick explained in Tanaka's words; Suga's old test is his first-year paper; Takeda-sensei's double "31" and "he meant it" cut (too sweet, after the milk note); Dad's second newspaper beat cut; Nagi reports his 38.
+- Left short (2,561 words) rather than padded.
