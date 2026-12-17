@@ -608,7 +608,7 @@ Players only: Nagi and the Karasuno roster. Added Dec 12 at Ganesh's request. Ca
 
 Prose rounds these to whole centimeters (Hinata 163, Tsukishima 188). Daichi's November number is 0.1 below April in canon; keep it as canon has it.
 
-Nagi's growth (Ganesh, Dec 12): he starts 1 cm under Tsukishima and is level with him by nationals. Only Dad and the family track the numbers, on the kitchen door frame; nobody at the club needs to know them. Dad's door-frame measurings are a small, wholesome thread for readers, dropped in now and then. The pencil lines for the page: *187. Apr.* (ch 2), *187. Jun.* (ch 35, on top of April's line), *188. Jul.* (ch 52, the day after the camp); Arc 4 plans: *189. Oct.* (Oct 1); nationals 190.
+Nagi's growth (Ganesh, Dec 12): he starts 1 cm under Tsukishima and is level with him by nationals. Only Dad and the family track the growth, with pencil lines on the kitchen door frame; nobody at the club keeps those marks or follows them. A teammate can still ask "How tall are you?" and get a plain answer, as Hinata does in ch 1 and Noya in ch 13, and ch 4's Tsukishima scene needs that (Dec 17, Ganesh's answer to 02). Dad's door-frame measurings are a small, wholesome thread for readers, dropped in now and then. The pencil lines for the page: *187. Apr.* (ch 2), *187. Jun.* (ch 35, on top of April's line), *188. Jul.* (ch 52, the day after the camp); Arc 4 plans: *189. Oct.* (Oct 1); nationals 190.
 
 | Nagi | April | End of July | January (nationals) |
 | --- | --- | --- | --- |
