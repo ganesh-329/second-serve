@@ -45,6 +45,6 @@ Additional checks for a later approved pass: chapter numbering (arcs 1â€“19, 20â
 
 ## Preserve and verify
 
-Preserve canonical manuscripts, reader-facing chapters, glossary, publishing scripts and mappings, current story bible, active arc planning, long-term direction and canon references. Check references and dependencies before any archival. Do not merge branches merely to synchronise documentation.
+Preserve canonical manuscripts, reader-facing chapters, glossary, publishing scripts and mappings, current story bible, active arc planning, long-term direction and canon references. Check references and dependencies before any archival. Do not merge branches merely to synchronise documentation. (Dec 17: the Dec 12 book and Webnovel rule in CLAUDE.md is newer and wins: after every push that changes chapter text, merge `claude/ecstatic-sagan-930qnw` into `duet/webnovel` and run `webnovel.py check` until it reports 0.)
 
 Before instruction edits, branch comparison returned 145 commits ahead on duet/webnovel, zero behind, 100 changed paths all under webnovel/. Ten shared documents matched by blob SHA. This is a targeted inventory, not an exhaustive file-by-file audit. Historical review findings were not re-reviewed. No deletion, archival, merge, manuscript edit or additional rule edit is authorised by this report.

@@ -49,3 +49,17 @@ Every call made during the Dec 17 run, with the options weighed and why. Any of 
 - **Ch 47 and 48:** the futon scene moved with its Continuity line; ch 48's first Continuity line says the chapter opens on night 7.
 - **Ch 52:** *Ushijima.* added to page 1 of *SHO 2* in the prose, the ch 52 Continuity block and planning/arc4/06_soul.md line 23.
 - **Commits:** 2dc4535 (ch 4), 4b6bace (ch 47 and 48), 811127b (ch 52), bdd5267 (handofff). `chapter.py check 1 52`: round trip OK.
+
+## Step 6: Webnovel
+
+- **Merge:** main into duet/webnovel, no conflicts (4266627). Edits copied by hand into WN 009, 089, 090 and 099 (f6b723b).
+- **The cut after WN 089.** Options: end WN 089 on "Karasuno hadn't won a game all week." and open WN 090 on the futon scene (the book's new ch 47/48 boundary), or keep the futon scene at the end of WN 089. I chose the first: it is what the Step 5 move was for, and WN 089 now ends on its hook. `map` recorded it; the map was copied back to main (af61005). Word counts: WN 009 2,376; 089 1,239; 090 1,658; 099 2,503. `check`: 0 files differ.
+- **Missed knock-on, fixed:** the Ushijima line also belonged on page 1 of SHO 2 in planning/arc4/08_continuity.md and BRIEF.md, and handofff's ch 52 line had "*188. Aug.*" where the book says "*188. Jul.*" (2507f8e).
+
+## Step 7: upstream contradictions
+
+- Full table in `UPSTREAM_CHECK.md`. Fifteen contradictions fixed on main; one left for Ganesh (eye burn in Arcs 1 and 2).
+- **Eye burn sentence.** Options: put it back in NEW_CHAT_PROMPT to match CLAUDE.md and the bible, or take it out of CLAUDE.md and the bible to match NEW_CHAT_PROMPT. I took it out: Ganesh's own Dec 16 commit removed it, which is the latest dated decision, and it agrees with CORE's "stamina and mental pressure". The chapters and the bible's growth table were left alone (story facts).
+- **Old wording kept as history** where it is a dated record of his words (LONG_TERM_DIRECTION Dec 12 note, the audit's sync sentence): a bracketed dated update was added instead of rewriting his text.
+- **08_continuity.md "16 days":** outside the Step 7 file list, but it states a book fact the Dec 14 calendar changed. Fixed the three state lines; left the old Nov fix note at line 207 as history.
+- **Not changed:** retired stage names inside old arc3/ and revision/ banners (they quote the retired names on purpose); CLAUDE.md's finished editorial section.

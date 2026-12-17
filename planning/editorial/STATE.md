@@ -1,5 +1,7 @@
 # Editorial pass state
 
+> **History (Dec 17).** The editorial pass finished on Dec 10 (CLAUDE.md, "Editorial pass on chapters 1 to 52 ... finished"; `planning/automation/RUN.md` and `.claude/loop.md` are marked FINISHED (Dec 10)). This ledger is a record, not live state: don't restart `.claude/loop.md` or the pass from it unless Ganesh starts a new pass. Its flags are settled by later rules: Flag 3 on Dec 4 (ch 15 stays in Sho's POV); Flags 1 and 2 by the golden rule and `planning/editorial/AI_PATTERNS.md` in CLAUDE.md; Flag 7 by the prose, which now says "Golden Week's in three weeks" (ch 6).
+
 Last updated: Dec 4, 2026. This file is the loop's ledger. Keep it true; never let it replace looking at the actual chapters.
 
 ```
