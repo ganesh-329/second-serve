@@ -23,3 +23,12 @@ Every call made during the Dec 17 run, with the options weighed and why. Any of 
 - **08_continuity *188. Aug.*** changed to *188. Jul.*, matching the bible, arc3 and Ganesh's Dec 12 height call. This corrects a planning note; no chapter changed.
 - **BRIEF line 65 "Use digits for numbers"** left for Step 7, because the audit did not flag it for Step 2.
 - **Source-list mentions of "Status card plan"** left, marked retired. They record what the report authors read, and removing them would change history.
+
+## Step 3: training research
+
+- **Scope.** Options: a full survey repeating 02 and 07, or a file that adds only what is new and corrects what is wrong. Chose the second, as the task asked ("build on and correct them, don't repeat them"). Topics 02 already covers well (youth strength safety, the knee moment, the shoulder, the 12-week gains) are pointed to, not rewritten.
+- **The 3rd-year reach.** The 345 target is kept as Ganesh set it. The file only notes that it needs a jump touch of about 86 to 93 cm at about 192 cm, more than Satoshi's, so it should land late in the 3rd year. That is a planning note, not a change to his call.
+- **Net height.** The JVA rulebook read today is the 2026 edition. The file says plainly that the 2012 rule may differ.
+- **Contradictions** in 02 and 07 are listed in section 13 and left unchanged, as the task says.
+- **design.md.** Only "Not started." was changed, to "Done Dec 17: planning/arc4/11_training_research.md.". The file is CRLF and was written with newline=''.
+- Running aipatterns.py touched a tracked .pyc file; that change was discarded with git restore (not committed). The cache is removed in Step 8.
