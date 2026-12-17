@@ -5750,8 +5750,6 @@ Nagi knew the name. He'd seen it in June, in a square of newspaper Dad had folde
 
 The other two names, a boy in Kyushu and a boy in Tokyo, meant nothing to him yet. Lists like that got written again every year. He wanted to play all three of them, one day, and find out.
 
-He looked down at the purple edge of the patch on his right forearm and closed his hand.
-
 Beside him, Asahi had stopped eating his cabbage.
 
 "Asahi-san."
@@ -5784,7 +5782,7 @@ Nagi stopped with his hand on the cooler lid.
 
 "How did you know?"
 
-"You turned your head." Kenma tipped his own head a little toward his left shoulder, the way Nagi must have done it. "The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved. That's how you got to it." He held his cup under the cooler's spout now that Lev had gone. "You still do it. You did it at the grill, when Bokuto's meat fell in the coals."
+"You turned your head." Kenma tipped his own head a little toward his left shoulder, the way Nagi must have done it. "The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved. That's how you got to it." He held his cup under the cooler's spout now that Lev had gone.
 
 Nagi laughed out loud.
 
@@ -5792,11 +5790,13 @@ Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play."
 
 "Everybody says that," said Nagi.
 
-The corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
+Kenma crossed the gravel to Hinata, who was sitting under Bokuto's arm.
 
 ---
 
-It got dark. Somebody turned on the light over the gym door, and the moths found it. The coaches ran out of meat and started on yakisoba, fried noodles with cabbage and sauce, on a hot plate balanced across the last drum, and Ukai let Hinata stir it until Hinata nearly put the whole thing on the ground.
+It got dark. Half past nine came and went while Nagi was still on the step, and he didn't call home.
+
+Somebody turned on the light over the gym door, and the moths found it. The coaches ran out of meat and started on yakisoba, fried noodles with cabbage and sauce, on a hot plate balanced across the last drum, and Ukai let Hinata stir it until Hinata nearly put the whole thing on the ground.
 
 Nagi was back on the step, with a plate of noodles on his knee, when Hinata sat down beside him.
 
@@ -5826,10 +5826,6 @@ Hinata waited for more.
 
 "He was good at nineteen," Nagi said. "He played on the wing. He wanted the bad ball. Whenever it all went wrong and there was no setter and nobody knew what to do, he wanted it. He used to put his hand up and shout for it before anybody else had worked out what was happening."
 
-"Like you did."
-
-Nagi opened his mouth to answer, and shut it again.
-
 "Where does he play now?" said Hinata.
 
 "He doesn't."
@@ -5842,7 +5838,7 @@ Hinata looked down at his plate. He was quiet for long enough that the cicada st
 
 "Where did you see him?" Hinata said at last.
 
-"In a gym in Sendai," said Nagi. "A long time ago."
+"A long time ago," said Nagi.
 
 Hinata nodded, as if that made sense.
 
@@ -5850,9 +5846,7 @@ Hinata nodded, as if that made sense.
 
 "I'll remember him."
 
-Nagi's left hand had gone to his left knee at some point. He found it there, resting on the kneecap, the fingers spread.
-
-He left it there, and picked up his chopsticks with the other hand, and they ate the rest of the yakisoba on the step side by side while Tanaka and Noya gave up on Lev.
+Nagi picked up his chopsticks too, and they ate the rest of the yakisoba on the step side by side while Tanaka and Noya gave up on Lev.
 
 ---
 
@@ -5878,7 +5872,13 @@ Ukai rang them up. He didn't ask anything else. He put them in a bag with a cold
 
 "Yes, Coach."
 
-Nagi paid. He looked at the steamer by the register, where the meat buns sat in their little paper cups behind the glass.
+Nagi paid. Then he put four ten-yen coins on the counter beside the change.
+
+"The forty yen," he said. "From April."
+
+Ukai pushed them back across the counter with one finger. "Tab," he said.
+
+Nagi put them away. He looked at the steamer by the register, where the meat buns sat in their little paper cups behind the glass.
 
 "Coach. Is the meat bun still 120?"
 
@@ -5902,7 +5902,7 @@ She looked at his knees first. Both of them, left and then right, the way she'd 
 
 "Bokuto-san."
 
-She touched the edge of it with one finger, very lightly. Then she let go of his wrist and reached up, and took his face in both hands, and pulled it down to her level, and looked at his eyes. One and then the other. Close. Her hands were sticky. She'd had a popsicle.
+She touched the edge of it with one finger, very lightly. Then she let go of his wrist and reached up, and took his face in both hands, and pulled it down to her level, and looked at his eyes. One and then the other.
 
 "Okay," said Mio, and let go, and he held up the bag, and she looked at it and then at him.
 
@@ -5926,7 +5926,9 @@ Mio put the four puddings in a row on the kitchen table and counted them with he
 
 "I told you all of it. Every night."
 
-"The last day you didn't. You called on the bus and said *we lost, I'll tell you at home.*" She pointed the pudding spoon at him. "You're home."
+"The last day you didn't. You didn't call at all on Saturday night. Then you called on the bus and said *we lost, I'll tell you at home.*" She pointed the pudding spoon at him. "You're home."
+
+"I missed the 9:30 one," said Nagi. "We were at the barbecue. Sorry."
 
 So he told her.
 
@@ -5944,9 +5946,19 @@ Mio listened with the spoon in her mouth. When he got to the bench, she took it 
 
 Scratch. She wrote it down. He could read it upside down: *ARMS. Monday. Room. 1990.*
 
+Mio looked back through the pages, all the way to April, and then at him.
+
+"You did all that since April," she said.
+
+"I'm behind."
+
+"Behind who?"
+
+Nagi opened his mouth, and found he didn't have an answer. Mio waited.
+
 "What about your eyes?" said Mio.
 
-"It came three times. Once by itself, against Shinzen. Twice when I asked. Once I asked and it didn't come at all. It didn't hurt. The last one came slower. I was tired by then."
+"It came three times. Once by itself, against Shinzen. Twice when I asked. Once I asked and it didn't come at all. It didn't hurt. The last one came slower, and my eyes went heavy after. I was tired by then."
 
 "Who on?"
 
@@ -5958,7 +5970,7 @@ Scratch. *Eyes: 3. 1 by itself. 2 asked. 1 asked, didn't come. Didn't hurt.*
 
 He looked up.
 
-She'd never asked that. All summer she'd asked *did it come* and *how long* and *where did it hurt*, and kept the score in a column in her notebook.
+She'd never asked that. All summer she'd asked *did it come* and *how long* and *did they go heavy*, and kept the score in a column in her notebook.
 
 She was looking at him across the table, with the pudding in one hand and the pencil in the other, waiting.
 
@@ -5972,9 +5984,9 @@ Mio ate a spoonful of pudding while she thought about that.
 
 "Like Observation Haki," said Mio. "From One Piece." She'd been reading the manga all summer.
 
-"It's not really that," said Nagi. "If it is, it's a very small one. It only lasts a second, and only on one person."
+"It's not really that," said Nagi. "If it is, it's a very small one. It usually lasts a second, and usually on one person."
 
-"It still counts," said Mio.
+"Against Ubugawa it went on for two rallies," said Mio. "You told me."
 
 She turned to a clean page in her notebook. At the top, in capitals, pressing hard, she wrote *OBSERVATION HAKI*, and drew a box around it.
 
@@ -5988,7 +6000,7 @@ He looked at the two words in their box. He couldn't think of anything to say ag
 
 "When's the next one?" said Mio. "The next big game."
 
-"The Spring High prelims. They start in two weeks, and the last rounds are in October, in Sendai." He hesitated. "If we win those, the nationals are in Tokyo. In January. Daichi-san said it in the timeout. *Next time we're in Tokyo, it's January.*"
+"The Spring High prelims. They start in two weeks, and the last rounds are in October, in Sendai." He hesitated. "If we win those, the nationals are in Tokyo. In January."
 
 Mio put her spoon down.
 
@@ -6000,9 +6012,9 @@ Then she reached down below the bottom edge of the calendar, onto the bare white
 
 It stuck with a small click.
 
-"January," said Mio.
+"January," said Mio. She sat back down and picked up her pudding. "Dad practises his festival song in the garage now. Every night, with the door shut. You can still hear him."
 
-From behind the newspaper at the other end of the table, Dad said, "Mm."
+From behind the newspaper at the other end of the table, Dad said, "Mm," and folded the paper smaller.
 
 ---
 
@@ -6048,9 +6060,7 @@ It was one of her school notebooks, pale blue and brand new, with nothing torn o
 
 "Thank you."
 
-"Don't put sad things on the first page," said Mio, and went out, and closed the door, and opened it again. "Goodnight."
-
-"Goodnight."
+"Don't put sad things on the first page," said Mio, and went out, and closed the door.
 
 The door closed.
 
