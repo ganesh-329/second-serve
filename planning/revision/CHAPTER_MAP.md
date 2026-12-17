@@ -13,7 +13,7 @@ The single source for old to new chapter numbers. Three renumberings: Nov 14 (Op
 | (new, Dec 8) | interlude | 7 | 7 | The sixth spot (Ennoshita) | arc1.md |
 | 7 | 7 | 8 | 8 | Blue castle | arc1.md |
 | 7 (2nd half) | 8 | 9 | 9 | Bottle cap | arc1.md |
-| 8 | 9 | 10 | 10 | Grand King | arc1.md |
+| 8 | 9 | 10 | 10 | Great King | arc1.md |
 | 9 | 10 | 11 | 11 | Guardian deity | arc1.md |
 | 10 | 11 | 12 | 12 | The ace who left | arc1.md |
 | 10 (2nd half) | 12 | 13 | 13 | 40 yen | arc1.md |

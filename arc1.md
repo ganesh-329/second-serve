@@ -4141,9 +4141,9 @@ Oikawa stood up, and stretched his arms over his head, and went to take a ball f
 - No eye events (the dig is a read).
 - Ace line: *I'm having that again.* (the hidden hitting hand), and the decoy run "like it's yours".
 - Review fixes (Nov 22): Seijoh rotation (Kindaichi back row at 12-12; the 8-7 opposite attacks from the back row); landing "all set" (ch 8: 1 foot in set 1); Oikawa can't know the strip; "didn't X, he Y" lines cut; the narrator's Kunimi essay and Kindaichi aphorism cut; set point told point by point; Tanaka's serve run bridges the timeout; bench scene grown (Ennoshita, Suga); mirrored "inside/outside" pair cut; the bib; the empty bench item is a bottle (2 jackets otherwise).
-- Next: Ch 10 "Grand King", set 3: Oikawa's warm-up and scouting; Oikawa's pinch serves on Tsukishima at 24-21; Karasuno win 25-23.
+- Next: Ch 10 "Great King", set 3: Oikawa's warm-up and scouting; Oikawa's pinch serves on Tsukishima at 24-21; Karasuno win 25-23.
 
-## Chapter 10: Grand King
+## Chapter 10: Great King
 
 Oikawa warmed up for the whole of set 3.
 

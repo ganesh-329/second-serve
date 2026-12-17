@@ -30,9 +30,9 @@ Every Arc 1 audit finding is fixed: zero open, of any severity (`planning/rewrit
 - **The eye's cost:** his eyes go heavy and never sting; the mental pressure is a headache; high intensity is a stamina drop. Changed in ch 5 (five lines and the notebook), ch 19 and ch 20, and upstream in CORE, CLAUDE.md and the bible. The depth loss in ch 5 stays, now coming from heavy eyes.
 - **Door frame:** Dad says "Give it till June."
 
-## Left for Ganesh
+## Left for Ganesh (answered Dec 17)
 
-- **Ch 10's title is "Grand King", but every line of dialogue says "Great King".** I left the title alone because it is your title and the Webnovel uses it. Should it become "Great King"?
-- The staged copy `planning/rewrite/new_chapters/ch16_both_feet.md` is no longer needed now that ch 16 is in `arc1.md`. I can delete it with your OK.
+- **Ch 10's title:** now "Great King", like the dialogue (your call). Webnovel file 019 follows in prompt 06.
+- The staged copy of ch 16 is deleted (your OK).
 
 I'm waiting for your reading notes before starting Arc 2.
