@@ -4,6 +4,8 @@ Use this when Ganesh flags something, a checker flags something, or a fix has al
 
 **The bar for the finished page (Ganesh, Dec 17):** creative, reasonable, intelligent, inferred rather than spelled out, natural and simple. A reader should never cringe, feel a jolt that breaks the story, or sense an AI pattern. If a change meets this bar, go ahead with it.
 
+**Nagi isn't everywhere (Ganesh, Dec 17: "Make him human").** The book is third person, like the manga. If a fix needs Nagi to pass an open door, hear through a wall or stand at the end line at the right moment, that is the cause, not the cure. Give the moment its own short scene from its owner's side, or let Nagi only meet the result later.
+
 1. **Find the cause before you fix.** Read his note and the whole scene. Ask what he wants the reader to feel or understand there, and where the page stops doing that. A bad line is often only the symptom. The cause may sit upstream: the wrong beat, the wrong order of events, or the wrong person speaking.
 2. **Compare with what works.** Find a scene in the book or in canon that does the same job well, and name the difference.
 3. **One idea, smallest change.** Say in one sentence what's wrong, then make the smallest edit that fixes it. Cut before you add.

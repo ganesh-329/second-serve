@@ -458,3 +458,8 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 - Mom's exam morning: "They're mine." became "I made them." (clear); the stacked hand images cut after the milk note.
 - Hook: Nagi's ambition line cut so the bow and the two empty places are what linger.
 - Full checker list in cards/ch40.md.
+
+### Third person like the manga (Ganesh, Dec 17)
+
+- His words: "Every scene doesn't have to be Nagi hearing or Nagi seeing these things." "Make him human, bro." He says he asked for this at the start and it was missed. The cause upstream: CORE said "The story is told through his eyes, so he has to be in the room", and prompt 04 chose "limited third person on Nagi". Every private moment then had to reach him by an open door or a wall.
+- New rule (CLAUDE.md CORE, bible, NEW_CHAT_PROMPT, handofff, SIDE_STORIES, STORY_DEBUGGING, a dated note in CORE_SHO_AND_EYE.md): third person; Nagi stays the focus; short scenes from another character's side, after a scene break, one person each, are allowed and wanted where the moment is theirs; he doesn't witness private moments by chance. POV chapters unchanged. Prompts 03 and 04 are history and stay as written.

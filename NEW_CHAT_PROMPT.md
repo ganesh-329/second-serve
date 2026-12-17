@@ -13,12 +13,13 @@ Ganesh's standing decision (Dec 14, 5:30 PM IST; source: `CORE_SHO_AND_EYE.md` i
 - Because he spends it carefully, what the team sees most is his steady presence: even under pressure he coordinates with his teammates calmly. That's the seed for him becoming captain.
 
 **Nagi as the centre.**
-- The story is told through his eyes, so he has to be in the room, and each meeting has a reason (his old analyst eye, his place on the bench). Keep him central. Screen time isn't the problem; the test is who walks out of a scene bigger.
+- **Third person, like the manga (Ganesh, Dec 17; replaces "told through his eyes, so he has to be in the room").** The book is third person. Nagi is the focus and most scenes stay with him, but the plot doesn't need him in every scene. Other characters get scenes of their own on the page, with their own feelings, without Nagi there: a short scene from another person's side inside a Nagi chapter, after a scene break, when the moment belongs to them (Takeda-sensei at the vice principal's desk; Yamaguchi and Tsukishima on the dark path). Nagi doesn't witness every private moment by chance. Often he only feels the result later, or hears it second-hand, or never learns it. "Make him human": he misses things and isn't everywhere. When he is in a scene, each meeting still has a reason (his old analyst eye, his place on the bench). Keep him central; the test is who walks out of a scene bigger.
+- How a scene from another side works: one person's side per scene, a scene break before it, close third on that person in their own words and what they notice, short, and it moves the story on (never a replay of Nagi's scene). Never switch heads in the middle of a scene. These short scenes are different from the POV chapters (whole chapters, surprises, never two in a row), which stay as they are.
 - Three habits make Nagi walk out bigger, and none of them needs him to step back:
   1. Clever people keep noticing him (Kuroo, Kenma, Oikawa, Ikkei, Ukai, Nekomata). One at a time is fine; stacked up they read as the author praising the MC. Ration it, and let one or two stay unimpressed for a whole arc. Tsukishima is perfect for that. Praise reads truer when it's rare.
-  2. He hears every private talk. Being the POV doesn't mean being in the room. Let some talks happen without him, so he only feels the result the next day.
+  2. He witnesses every private talk. Being the focus doesn't mean being in the room. Let those talks happen without him, on the page from their owner's side or off the page, so he only feels the result later (Ganesh, Dec 17: no more passing an open door at the right moment, or hearing it through a wall).
   3. The last line of a scene. When his read sets up Tanaka's kill, give Tanaka the last line, not Nagi's thought about it.
-- Test each chapter: who leaves this scene bigger? If it's Nagi three chapters in a row, give the next one away. The POV chapters planned for later are the other release valve.
+- Test each chapter: who leaves this scene bigger? If it's Nagi three chapters in a row, give the next one away. Scenes from other characters' side and the POV chapters are the other release valves.
 
 ## Editorial pass (Nov 23 to Dec 10): finished
 
