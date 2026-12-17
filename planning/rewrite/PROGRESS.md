@@ -113,3 +113,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Dec 17: Nagi isn't everywhere (Ganesh). Upstream reworded (soft, not a rule or quota), root cause in STORY_DEBUGGING.md and DECISIONS. Ch 40: staff-room witnessing cut (result lands in ch 41), Ukai's reason second-hand via Tanaka, Villager B as a short Yachi scene.
 - Dec 17: ch 41 Flying falls rewritten (Nekoma High host, Takeda-sensei's ask by result, game 4 won, eye cost heavy). Checker fixes applied.
 - Dec 17: Takeda-sensei's ask redone (Ganesh found the ch 41 clues staged): his own short scene ends ch 40; ch 41's three clues cut. Prompt 06 Step 0 and KNOCK_ON #22 now a rigorous POV pass that fixes cases and reports before and after.
+- Dec 17: invented-beat gate run on ch 38 to 41 (cuts only; fresh-eyes checker per chapter). Details in each Continuity block.
