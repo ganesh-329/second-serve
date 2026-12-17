@@ -4403,13 +4403,11 @@ Nagi lay on his back and looked at the dark ceiling, at the faint gray square th
 
 "Shinzen's first," he said.
 
-"We've never beaten Shinzen."
+"We haven't won one all week."
 
 "I know."
 
-Hinata was quiet for so long that Nagi thought he'd gone to sleep. Then he heard him turn over, and settle, and breathe out, long and slow, the way he did when he'd decided something.
-
-Near the door, in the dark, Tanaka said quite clearly in his sleep, "That's my spot," and then, "...rice," and was quiet.
+Hinata was quiet for so long that Nagi thought he'd gone to sleep. Then he heard him turn over, and settle, and breathe out, long and slow.
 
 Nagi lay with his aching fingers folded on his chest and listened to the cicadas start up again outside, and didn't count anything at all.
 
@@ -4417,13 +4415,13 @@ Nagi lay with his aching fingers folded on his chest and listened to the cicadas
 
 On the last morning Yaku served ten at him at 6:05, and Nagi passed ten, and Yaku served the eleventh at Lev's face and went on serving at Lev's face for the rest of the half hour.
 
-At breakfast Hinata ate four bowls of rice and said "Shinzen" between every one, the way he'd said "tempo" two weeks ago.
+At breakfast Hinata ate four bowls of rice and said "Shinzen" between every one.
 
 At 8:15 Ukai read the lineup in the corner of the main gym.
 
 "Kageyama. Hinata. Tsukishima. Daichi. Tanaka. Nishinoya." He paused. "Kiyose, Asahi's spot. Whole set."
 
-Asahi nodded at once. His back had been stiff since the sixth day, from three days of jump serves, and he'd told Ukai about it at dinner, which a year ago, Suga said later, he'd never have done. He put his big hand on Nagi's shoulder on the way to the bench.
+Asahi nodded at once. His back had been stiff since the sixth day, from three days of jump serves, and he'd told Ukai about it at dinner. He put his big hand on Nagi's shoulder on the way to the bench.
 
 "Um," said Asahi. "Borrow it."
 
@@ -4431,15 +4429,11 @@ Asahi nodded at once. His back had been stiff since the sixth day, from three da
 
 Tanaka was standing beside Nagi with his chin up. He'd started every game all week except the one on the sixth day, when he'd sat on the bench with the paddle across his knees and watched somebody else play his spot.
 
-"Same team today," said Tanaka. His eyes stayed on Shinzen, warming up across the net. "We've never beaten them."
+"Same team today," said Tanaka. His eyes stayed on Shinzen, warming up across the net. "We beat them in Tokyo. Not once this week."
 
-"Hinata told me, senpai."
+"Yes, senpai."
 
-"Not once. Not in the whole history of the whole camp. Ennoshita asked their coach."
-
-"He laughed," said Ennoshita, from the bench. "Kindly."
-
-Tanaka's jaw went tight. "Kindly," he said, and walked out onto the court looking ready to fight it.
+Tanaka walked out onto the court looking ready to fight somebody.
 
 ---
 
@@ -4477,13 +4471,11 @@ Nagi looked at the ace again, and put the early hit in his head next to everythi
 
 It went the way games against Shinzen went: slowly, one point at a time, never more than two apart.
 
-Nagi served at 6-7 and sent his float at Shinzen's right-side hitter, the smaller smarter one, in the front row, so he'd have to pass and then hit. The right-side hitter passed it and was late getting out to hit, so Shinzen's setter went to the ace instead. Tsukishima had been waiting all week for the ace to come to him. He waited one beat longer than the ace expected and went up late and soft, and the ball came off his hands and went straight up into Karasuno's court. Nishinoya dug it, and Kageyama put it straight back over on the second touch, and it dropped.
+Nagi served at 6-7 and sent his float at Shinzen's ace, in the front row, so he'd have to pass and then hit. The ace passed it and got out to the left late, and Shinzen's setter set him anyway, because that was what he did in trouble. Tsukishima had been waiting all week for the ace to come to him. He waited one beat longer than the ace expected and went up late and soft, and the ball came off his hands and went straight up into Karasuno's court. Nishinoya dug it, and Kageyama put it straight back over on the second touch, and it dropped.
 
 7-7.
 
 "NICE, TSUKISHIMA!" Noya shouted.
-
-Tsukishima pushed his glasses up, and on the bench Yamaguchi's whole face went bright.
 
 "He's been telling me where he hits all week," Tsukishima said to Kageyama, on his way to the middle. "It seemed rude to keep ignoring him."
 
@@ -4497,7 +4489,7 @@ In the front row he blocked Shinzen's left side, their ace, and waited, the way 
 
 "Good!" Tanaka yelled. "You waited for him that time! Keep waiting!"
 
-He hit, too. It was his third whole set on the wing, and Kageyama set him six times, on the right, and he hit four of them in, high hands and a full swing, and one he tooled off the end blocker on the outside, and one went into the net because he ran under it. Shinzen started putting two blockers on him when he was in the front row. The third time they did it, Kageyama saw it, and set the middle instead, and Hinata was there.
+He hit, too. It was his third whole set on the wing at this camp, and Kageyama set him six times, on the right, and he hit four of them in, high hands and a full swing, and one he tooled off the end blocker on the outside, and one went into the net because he ran under it. Shinzen started putting two blockers on him when he was in the front row. The third time they did it, Kageyama saw it, and set the middle instead, and Hinata was there.
 
 13-13.
 
@@ -4507,17 +4499,19 @@ At 13-13 Shinzen's coach changed something, and Nagi saw it at once.
 
 Shinzen's libero stopped cheating toward the ace.
 
-All game he'd been taking a step toward the ace's side whenever the ace was in the front row, the way he had all week. Now he stood square, in the middle of the back row, the way a libero stands when somebody has told him *they've noticed you leaning.*
-
-Nagi looked at Ukai, on the bench.
-
-Ukai was already looking at him. He lifted two fingers off his folded arm, pointed them at his own eyes and then, very slightly, at Shinzen's libero, and folded his arm again. *I saw it too.*
-
-Nagi nodded back.
+All game he'd been taking a step toward the ace's side whenever the ace was in the front row, the way he had all week. Now he stood square, in the middle of the back row.
 
 ---
 
-They were level at 15, and at 18, and at 21.
+At 16-17 Ukai sent Narita in for Hinata, for one turn at the front, because Shinzen's ace was coming around to Hinata's side of the net and Narita was a head taller. Hinata came off.
+
+On the second rally the ace came in from the left, and Narita went up beside Tsukishima and got both hands over the net. The ball went straight down onto Shinzen's side.
+
+17-17.
+
+Narita landed and yelled, a big plain yell nobody had heard from him all week, and turned to the bench with both fists up. Ennoshita was on his feet. When the rotation came around, Narita jogged off and Hinata ran on, and on the way past Hinata slapped his hand so hard it echoed.
+
+They were level at 18, and at 21.
 
 At 21-21 Tsukishima went up for a quick and Shinzen's middle went up with him, early, guessing, and got his hand on it, and the ball went straight up off his fingers. Daichi dug it. Kageyama set Tanaka, and Tanaka was blocked, and Noya dug the block, flat on his back, and the ball went up high and wild toward the antenna.
 
@@ -4531,7 +4525,7 @@ Tanaka landed, and spun around, and roared, a sound with no words in it, and eve
 
 ---
 
-Shinzen came back, the way they always did. 22-22. 22-23, on a tip that dropped between Nagi and Daichi, the same seam as the third point, and this time they both went and nearly collided and neither got it. Shinzen's bench went up. Their ace bent over at the net, breathing hard.
+Shinzen came back, the way they always did. 22-22. 22-23, on a tip that dropped between Nagi and Daichi, and neither got it. Shinzen's bench went up. Their ace bent over at the net, breathing hard.
 
 23-23, on a Tsukishima quick that Shinzen's middle had stopped guessing at.
 
@@ -4579,7 +4573,7 @@ At the net, Tsukishima had seen the same thing. He was already sliding out to th
 
 And the gym went quiet.
 
-It came on its own, the way you feel somebody sit down beside you on a bench, and it was looking at the same thing he was looking at.
+It came on its own, without his asking.
 
 Everything about Shinzen's setter came at him at once as the setter hung in the air under the ball, and a blink before his hands moved, Nagi knew where the set was going: high, out to the left side of the net, to their ace.
 
@@ -4589,7 +4583,7 @@ Then the eye moved to the ace, and a blink early Nagi knew what he would do. He 
 
 Nagi was already there before the ace's hand touched the ball.
 
-The noise came back. The ball came off Tsukishima's fingertips, exactly where the map had said a ball off Tsukishima's fingertips would come, and dropped into Nagi's arms, and he gave with it, soft, Yaku's give, down onto one knee, and it went up, high and slow, toward the net.
+The noise came back. The ball came off Tsukishima's fingertips, and dropped into Nagi's arms, and he gave with it, soft, Yaku's give, down onto one knee, and it went up, high and slow, toward the net.
 
 Toward Kageyama.
 
@@ -4599,7 +4593,7 @@ Nagi was on one knee from the dig. From there he could see Daichi coming across 
 
 "DAICHI-SAN! HIGH! LEFT!"
 
-Daichi got there, under the ball with his forearms, and swung it up from his legs, high, out to the left, the ugliest set of the whole camp. It hung up there long enough for everybody in the gym to see where it was going. It was a bad ball, the kind Tanaka had said he'd finish.
+Daichi got there, under the ball with his forearms, and swung it up from his legs, high, out to the left, the ugliest set of the whole camp. It hung up there long enough for everybody in the gym to see where it was going.
 
 Tanaka was already coming in.
 
@@ -4615,31 +4609,21 @@ Nobody on the court moved.
 
 Then Hinata screamed, high and enormous, with no words in it, and the scream went up into the roof. Then Hinata was running, and Noya was running, and everyone on the bench was off it: Yamaguchi and Ennoshita and Narita and Kinoshita, Asahi with his stiff back, and Suga. Takeda-sensei was standing up in front of the bench with his hands over his face.
 
-Tanaka had landed on the other side of the three-meter line and was standing with his arms straight out, both fists clenched, his head back, his mouth open. No sound was coming out of it. Then a sound came out of it, a roar so loud that players on the next court turned around.
+Tanaka had landed on the other side of the three-meter line and was standing with his arms straight out, both fists clenched, his head back, his mouth open, and roared, so loud that players on the next court turned around.
 
-Nagi got up off his knee in the middle of the back row and let his arms come down.
-
-His right hand had stayed at his side all game. He noticed that, and said under his breath to the hand, the way Mio had told him to: "It's fine."
+Nagi got up off his knee in the middle of the back row and let his arms come down. His eyes had gone heavy. There were no more rallies to play, so he let them.
 
 Then Tanaka hit him.
 
-It was a hug, technically. It came in at full speed from the side and lifted Nagi off his feet and swung him around, and Tanaka, with no voice left after the roar, said into his ear, "Told you. If it came to me." His hands were shaking on Nagi's back. Then Hinata hit them both from the other side and they all went down in a heap on the floor of Shinzen's main gym, with Noya landing on top, and Nagi lay at the bottom with somebody's knee in his ribs and somebody's elbow in his ear, laughing so hard he couldn't breathe.
+He came in at full speed from the side and lifted Nagi off his feet and swung him around, and Tanaka, with no voice left after the roar, said into his ear, "Told you. If it came to me." Then Hinata hit them both from the other side and they all went down in a heap on the floor of Shinzen's main gym, with Noya landing on top, and Nagi lay at the bottom with somebody's knee in his ribs and somebody's elbow in his ear, laughing so hard he couldn't breathe.
 
 ---
-
-On the bench Ukai was sitting very still with the cigarette behind his ear. Nagi could see him from the bottom of the pile, past Tanaka's shoulder. Ukai's face wasn't doing anything at all. Then it did something, at the very corner of his mouth, and he looked down at his knees and stayed like that.
 
 Across the court, Shinzen's players were lining up at the end line.
 
 Nagi got up out of the heap, slowly, and stood and watched them.
 
-They went to the hill. They went up it, all of them, the whole Shinzen team, running, while the rest of the camp watched from the gym door. Karasuno stood in a row on the grass and watched another team run their hill for the first time all week, and nobody cheered, because you don't, and Hinata held Nagi's sleeve with one hand the whole time as if he might float off if he didn't.
-
-At the top Shinzen's ace stopped and turned around and looked back down the hill at them, at Tanaka, and raised one hand.
-
-Tanaka raised one back.
-
-Beside Nagi, Ennoshita said, "I'll go and tell their coach. Kindly."
+They went to the hill. They went up it, all of them, the whole Shinzen team, running, while the rest of the camp watched from the gym door. Karasuno stood in a row on the grass and watched another team run their hill for the first time all week, and nobody cheered, because you don't.
 
 ---
 
@@ -4664,24 +4648,26 @@ Then he got up, and put the console in his pocket, and went in to warm up.
 **Continuity (ch 50)**
 
 - Nagi POV. Opens on night 7 in the classroom (the futon scene, moved here from the end of ch 49 on Dec 17 so WN 089 ends on "Karasuno hadn't won a game all week."), then day 8 (last day) of the Shinzen camp, game 1. **Karasuno's 1st win of the camp: 25-23 over Shinzen (user approved; flips canon).** The eye fired once, on its own, in agreement with the map (bible: "Eye and map agree on Shinzen's setter"). No status card.
-- **Futons:** "Tomorrow. We're going to win one." "Shinzen's first." "We've never beaten Shinzen." "I know." Tanaka sleep-talking: "That's my spot... rice."
+- **Futons:** "Tomorrow. We're going to win one." "Shinzen's first." "We haven't won one all week." "I know." (H-068: trip 1 beat Shinzen in Tokyo, his 03 call.)
 - **Morning:** Yaku's 10 again at 6:05; Yaku served the 11th at Lev's face (approval). Hinata said "Shinzen" between bowls.
-- **Lineup (8:15):** Kageyama, Hinata, Tsukishima, Daichi, Tanaka, Noya (L); **Kiyose in Asahi's spot, whole set (his 3rd whole set on the wing).** Asahi's back stiff from 3 days of jump serves; he told Ukai at dinner (Suga: a year ago he'd never have). Asahi: "Um. Borrow it." (callback). Tanaka: "We've never beaten them... Not in the whole history of the whole camp. Ennoshita asked their coach." Ennoshita: "He laughed. Kindly." "There's no kind way to laugh at somebody."
+- **Lineup (8:15):** Kageyama, Hinata, Tsukishima, Daichi, Tanaka, Noya (L); **Kiyose in Asahi's spot, whole set (H-082: his 3rd whole set on the wing at this camp).** Asahi's back stiff from 3 days of jump serves; he told Ukai at dinner. Asahi: "Um. Borrow it." (callback). Tanaka: "We beat them in Tokyo. Not once this week." "Yes, senpai." (Dec 17: the "Kindly" gag cut with the false "never".)
 - **Shinzen (plain; invented players by role):** setter (3rd year, tidy hands, calm, sets the ace on the left when in trouble); ace (tall, flat hard hitter; hits earlier than his approach says); right-side hitter (smaller, smarter); libero (quick, cheats a step toward the ace when the ace is front row). Shinzen beat Karasuno twice earlier in the week (incl. day 6).
-- **Rallies:** 0-3 (ace's early cross; Nagi half a step late; "Mine"/"Yours" with Daichi; Noya laughing). 1-3: Nagi's pass, Tanaka kill ("NICE PASS!"). **6-7: Nagi serves the right-side hitter in the front row ("so he'd have to pass and then hit"); setter goes to the ace; Tsukishima's late soft block up; Noya digs; Kageyama puts it straight back over on the second touch (7-7) ("NICE, TSUKISHIMA!"; Yamaguchi's face).** the new quick hit the tape; next rally Hinata's old quick, eyes shut, in, a few rallies later (9-9; Hinata is back row while Nagi serves). Back-row calls ("Short!", "Tip!"); never calls Tsukishima's blocks. Front row: waited; 2 soft blocks up; **1 stuff (his 1st straight-down block at camp); Tanaka slapped his head.** **Hitting: 6 sets, 4 in (high hands, full swing), 1 tooled, 1 into the net (ran under it); Shinzen started double-blocking him; Kageyama went middle to Hinata.**
-- **13-13:** Shinzen's libero stopped cheating toward the ace (stood square). Ukai lifted 2 fingers.
+- **Rallies:** 0-3 (ace's early cross; Nagi half a step late; "Mine"/"Yours" with Daichi; Noya laughing). 1-3: Nagi's pass, Tanaka kill ("NICE PASS!"). **6-7 (H-087): Nagi serves the ace in the front row ("so he'd have to pass and then hit"); the ace gets out to the left late and the setter sets him anyway; Tsukishima's late soft block up; Noya digs; Kageyama puts it straight back over on the second touch (7-7) ("NICE, TSUKISHIMA!").** the new quick hit the tape; next rally Hinata's old quick, eyes shut, in, a few rallies later (9-9; Hinata is back row while Nagi serves). Back-row calls ("Short!", "Tip!"); never calls Tsukishima's blocks. Front row: waited; 2 soft blocks up; **1 stuff (his 1st straight-down block at camp); Tanaka slapped his head.** **Hitting: 6 sets, 4 in (high hands, full swing), 1 tooled, 1 into the net (ran under it); Shinzen started double-blocking him; Kageyama went middle to Hinata.**
+- **13-13:** Shinzen's libero stopped cheating toward the ace (stood square).
+- **16-17 (H-107, SIDE_STORIES, Dec 17):** Ukai sends Narita in for Hinata for one turn at the front (the ace coming to Hinata's side; Narita a head taller). Narita and Tsukishima stuff the ace: 17-17. Narita's "big plain yell nobody had heard from him all week", both fists to the bench; Ennoshita on his feet; Hinata back on, slaps his hand on the way past. Then level at 18 and 21.
 - **21-21:** Shinzen's middle touched Tsukishima's quick; Daichi dug; Tanaka blocked; Noya dug the block; **the bad ball went to the left antenna with Nagi at the net on the far right; Tanaka took it and hit through 2 blockers (22-21). Prose: "It was a bad ball, too tight and drifting, the kind he wanted, and it was going to the left antenna... and Tanaka was already running for it." (The old quote "That was Tanaka's ball... Tanaka had wanted it more" is not in the prose; the prose wins.)** (The out-of-system kill for Nagi is still saved for ch 52-53.)
-- 22-22; 22-23 (tip between Nagi and Daichi, the same seam, near collision); 23-23 (Tsukishima quick, side-out); **rotation brings Nagi to serve; 1st serve at the square libero, good pass, Tanaka cross: 24-23; Nagi serves again.**
+- 22-22; 22-23 (tip between Nagi and Daichi); 23-23 (Tsukishima quick, side-out); **rotation brings Nagi to serve; 1st serve at the square libero, good pass, Tanaka cross: 24-23; Nagi serves again.**
 - **Shinzen timeout:** Nagi alone on the end line, thinking: the libero square now, the right-side hitter beside him; the seam ("And between them, the seam."; on the serve both passers stop "for one beat, the beat of *mine* and *yours*"). **Tanaka walked to the end line: "If it comes to me, I'm finishing it." "Okay."**
-- **The last rally ("4 into 1"):** Nagi's plain float at the seam; both passers hesitated 1 beat; the libero got it up, off the net, high and outside; the setter ran. **Map: quick gone, back set gone (shoulders, 1 foot), dump gone (too far): high outside to the ace.** Tsukishima slid out with Kageyama and blocked late and soft. **Map, then crossing out: "In his head he crossed out the rest of the court."** Tsukishima blocked late and soft, "the way he'd learned last night" (ch 49, night 7). Nagi at the edge of Tsukishima's shadow (Kuroo). **The eye came on its own ("the way you feel somebody sit down beside you on a bench") and agreed ("The map had said the ace. The eye said the ace."; ch 51 echoes it: "The map said Yamamoto. The eye said Yamamoto."): it read the setter going to the ace, then the ace turning it up off the outside edge of Tsukishima's hands.** Nagi there before contact; dug it soft (Yaku's give), down onto one knee, toward Kageyama, who was landing off balance from the block (Kageyama and Tsukishima blocked; Tanaka front left); **from his knee Nagi saw Daichi coming across and Tanaka backing off: "DAICHI-SAN! HIGH! LEFT!" Daichi's forearm set, "the ugliest set of the whole camp", a bad ball, "the kind Tanaka had said he'd finish"; Tanaka killed it straight down between 2 blockers. 25-23.** (Dec 12, Ganesh: Nagi never sets; this replaced Nagi's set to Tanaka.)
-- **After:** Hinata screamed; the bench emptied (Yamaguchi, Ennoshita, Narita, Kinoshita, Asahi, Suga); Takeda's hands over his face; Tanaka's silent then enormous roar. **Nagi got up off his knee and let his arms come down.** (The old notes quote "4 people's lessons. 1 point." That line is not in the prose; the lessons show in the last rally itself: Yaku's feet and give, Ikkei's crossing out, Kuroo's shadow. Prose wins.) His right hand never moved; he told it anyway: "It's fine." (Mio, ch 48.) Tanaka, voice gone after the roar, into Nagi's ear: "Told you. If it came to me." His hands shaking on Nagi's back (Dec 12, Ganesh: the shouted line cut). Pile on the floor; Nagi at the bottom, laughing. Ukai: still, then the corner of his mouth; looked at his knees.
-- **Shinzen ran the hill; Karasuno watched another team run it for the 1st time;** nobody cheered; Hinata held Nagi's sleeve. Shinzen's ace raised a hand to Tanaka from the hilltop; Tanaka raised 1 back.
+- **The last rally ("4 into 1"):** Nagi's plain float at the seam; both passers hesitated 1 beat; the libero got it up, off the net, high and outside; the setter ran. **Map: quick gone, back set gone (shoulders, 1 foot), dump gone (too far): high outside to the ace.** Tsukishima slid out with Kageyama and blocked late and soft. **Map, then crossing out: "In his head he crossed out the rest of the court."** Tsukishima blocked late and soft, "the way he'd learned last night" (ch 49, night 7). Nagi at the edge of Tsukishima's shadow (Kuroo). **The eye came on its own ("without his asking") and agreed ("The map had said the ace. The eye said the ace."; ch 51 echoes it: "The map said Yamamoto. The eye said Yamamoto."): it read the setter going to the ace, then the ace turning it up off the outside edge of Tsukishima's hands.** Nagi there before contact; dug it soft (Yaku's give), down onto one knee, toward Kageyama, who was landing off balance from the block (Kageyama and Tsukishima blocked; Tanaka front left); **from his knee Nagi saw Daichi coming across and Tanaka backing off: "DAICHI-SAN! HIGH! LEFT!" Daichi's forearm set, "the ugliest set of the whole camp", Tanaka killed it straight down between 2 blockers. 25-23.** (Dec 12, Ganesh: Nagi never sets; this replaced Nagi's set to Tanaka.)
+- **After:** Hinata screamed; the bench emptied (Yamaguchi, Ennoshita, Narita, Kinoshita, Asahi, Suga); Takeda's hands over his face; Tanaka's roar. **Nagi got up off his knee and let his arms come down. Eye cost: "His eyes had gone heavy. There were no more rallies to play, so he let them."** (The old notes quote "4 people's lessons. 1 point." That line is not in the prose; the lessons show in the last rally itself: Yaku's feet and give, Ikkei's crossing out, Kuroo's shadow. Prose wins.) Tanaka, voice gone after the roar, into Nagi's ear: "Told you. If it came to me." Pile on the floor; Nagi at the bottom, laughing.
+- **Shinzen ran the hill; Karasuno watched another team run it for the 1st time;** nobody cheered.
 - **Hook:** Nekoma warming up (red). **Kenma on the gym step: "Next is us." "I know." "You won one. Shoyo's going to be unbearable... You still stop."**
 - Ace path: 3rd whole set on the wing (4 of 6 in, 1 tool, Shinzen double-blocking him); a stuff block; but the bad ball went to Tanaka (his).
 - **Review fixes (Oct 30):** title now "4 into 1" (digits). Ennoshita asked Shinzen's coach ("He laughed. Kindly." / Tanaka, jaw tight: "Kindly." (Dec 17 slogan sweep)). 0-3 rally: Daichi's "Mine" only. 3-4: Nagi served the right-side hitter in the front row; Kageyama's 2nd-ball dump made 4-4; Hinata's quick 5-5 (3-4/4-4/5-5 are now 6-7/7-7/9-9, editorial pass Dec 5: Nagi is back row at 1-3, so his next serve can't come before 6-7). Nagi blocks Shinzen's left side (their ace). 23-23 came on a Tsukishima quick (Kageyama was back row). The eye showed the ace's turn; the map supplied where it went. Shinzen ran the hill once. Nagi's right hand stayed at his side all game.
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (6:05, 8:15) and scores (0-3, 1-3, 6-7, 7-7, 9-9, 13-13, 15, 18, 21, 21-21, 22-21, 22-22, 22-23, 23-23, 24-23, 25-23). Line edits: the 0-3 sentence split for plain English ("a flat hard cross. Nagi had crossed out the line and stood in the strip that was left, and he was still half a step late"); "on 2" is "on the second touch"; "the 1 Coach had said" is "the one Coach still allowed"; "so hard he saw stars" is "so hard it stung"; Hinata's breakfast "as if the word might run off..." cut (it doubled the hilltop "as if he might float off"); the Satoshi clip aside at 13-13 cut ("and Nagi saw it at once."); Hinata's scream loses its third "with no words in it"; Tsukishima's late soft block is "the way he'd learned last night" (was "on the 4th night"; ch 49 has his first late block on night 7).
 - The eye is grounded (Dec 4 rule): "Most of the court went dark. What was left was a shape." is now crossing out (ch 44 and 45): "In his head he crossed out the rest of the court." The firing: the gym goes quiet, it comes on its own, everything about the setter at once, a blink early he knows the set; then the ace's turn and roll off Tsukishima's outside hand; the map supplies where it lands; the noise comes back. No image, no "ghost". Nobody notices.
 - Cultural and volleyball first uses: nothing new. Already explained earlier, not glossed again: senpai, libero, float, quick, dump (ch 42), tool, stuff, seam, antenna, three-meter line, back set (glossary), the penalty hill (ch 45), Kuroo's shadow (ch 46), crossing out (ch 44), soft block, the number paddle.
+- **Dec 17 gate cuts (invented beats):** Tanaka's sleep-talk; "tempo" callback; Asahi "a year ago" aside; the "Kindly" gag (both ends); Yamaguchi's bright face; Tsukishima's glasses push; Ukai's two-finger signal; the libero "noticed you leaning" clause; the near collision at 22-23; the map said a third time; "the kind Tanaka had said he'd finish"; "It was a hug, technically." and his shaking hands; the silent-then-roar reveal; "It's fine" to the hand; Ukai's mouth corner seen from the pile; Hinata on the sleeve; the hilltop raised hands.
 - Next: Ch 51 "The lie" (Nagi): game 2 vs Nekoma: the showcase: **he fakes the stillness Kenma learned to read** (the lie) and digs 2; ears + map + the eye he invites; Tanaka: "FACE LIES!"; Nekomata calls a timeout for #13; **Kenma switches to his feet and wins it 26-24 with a dump into the 1 spot the map ruled out. "You patched it." "Mostly."**
 - Medium editorial pass (Dec 10): light narration fixes only: a few filler gestures and repeated phrases cut ("went to his spot", "hands on his knees", "his eyes went to"), choppy fragments joined, two colon/fragment beats written as sentences, the "He hadn't asked" pivot folded into "It came on its own", the "flat and slow and plain" triple trimmed to "his plain float"; Tsukishima's block now reads "the way he'd learned last night" as the Dec 5 bullet above already records; no scene, score or rally changed; every quoted line above and the eye wording untouched.
 
