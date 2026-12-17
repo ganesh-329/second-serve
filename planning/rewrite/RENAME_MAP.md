@@ -66,17 +66,17 @@ Each was read in context. None is a pun, rhyme, nickname or mishearing; the book
 | arc1.md, ch 1 | 453 | "Kiyose Sho," said his mother, "it is a SCHOOL NIGHT." | "Kiyose Nagi," ... | Full-name scolding. Works with any name. |
 | arc1.md, ch 1 | 491 | *Name:* Kiyose Sho. | *Name:* Kiyose Nagi. | The club form. |
 | arc1.md, ch 2 | 544 | "Kiyose Sho. 1-5. Thank you for yesterday, Sugawara-san." | "Kiyose Nagi. 1-5. ..." | Self-introduction with a bow. |
-| arc1.md, ch 5 | 1004 | *Sho 4.* (door-frame mark) | *Nagi 4.* | Parents' pencil label. |
+| arc1.md, ch 2 | 1004 | *Sho 4.* (door-frame mark) | *Nagi 4.* | Parents' pencil label. |
 | arc3.md, ch 52 | 5778 | *Sho 4* beside it in faded pencil | *Nagi 4* | Same mark, paid off. |
 | arc2.md, ch 29 | 3881 | "SHO!" (Mio at the rail, "It cracked in the middle.") | "NAGI!" | A one-syllable shout becomes two. "Cracked in the middle" now falls between the syllables, which reads more naturally. Kept. |
 | arc2.md, ch 30 (Mio POV) | 4139 | "SHO!" ("It cracked in the middle, like when she had a cold.") | "NAGI!" | Same shout from Mio's side. Kept. |
 | arc2.md, ch 36 | 6586 | flyer columns *SHO* and *REAL* | *NAGI* and *REAL* | Mio's sound game score sheet. |
 | arc3.md, ch 41 | 1692, 1726 | *SHO* (Mio's notebook cover, "in big careful letters") | *NAGI* | Capitals by a ten-year-old; still fits. |
-| arc3.md, ch 43 | 3060 | a notebook with *SHO* on the cover | *NAGI* | Callback to the same notebook. |
+| arc3.md, ch 44 | 3060 | a notebook with *SHO* on the cover | *NAGI* | Callback to the same notebook. |
 | arc3.md, ch 52 | 5802, 5818 | *SHO 2* | *NAGI 2* | Mio's gift notebook. |
-| arc3.md, ch 42 | 2333 | "Kiyose Sho-kun." | "Kiyose Nagi-kun." | The nurse calling him at the eye clinic. The only honorific form. |
+| arc3.md, ch 43 | 2333 | "Kiyose Sho-kun." | "Kiyose Nagi-kun." | Called in at the eye clinic. The only honorific form. |
 | arc3.md, ch 44 | 2768 | "Kiyose. Kiyose Sho." | "Kiyose. Kiyose Nagi." | His answer to Bokuto. Reads fine. |
-| arc2.md, ch 21 and others | 887, 6724, 3979, 6045 | "Sho." / "Eat your rice, Sho." / Mio's lines | "Nagi." ... | Family call him by his given name. Two syllables fit every line. |
+| arc2.md, ch 23, 30, 35, 36 | 887, 3979, 6045, 6724 | "Sho." / "Eat your rice, Sho." / Mio's lines | "Nagi." ... | Family call him by his given name. Two syllables fit every line. |
 | story bible.md | 72 | heading `SHO` | `NAGI` | The character section heading. |
 | story bible.md | 1 to 30 | rule names "CORE: Sho and the eye", "Sho as the centre", "Sho's place on the team" | "Nagi ..." | No file in scope links to these headings with a `#` anchor (searched); text references are renamed with them. |
 | `planning/arc4/*`, handofff.md | many | *SHO 2*, "SHO!" | *NAGI 2*, "NAGI!" | Plans follow the book. 08_continuity item 14 ("Two notebooks named SHO") becomes "named NAGI". |
