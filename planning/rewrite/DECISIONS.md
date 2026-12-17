@@ -110,3 +110,9 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - H-003: options were (a) Suga arrives at 5:10 and the lesson happens in front of him, (b) Suga cites only what he saw at 5:40, (c) Suga looked in at the toss and left them be. Chose (c): it gives Suga a want of his own (his serves, guessed from Tanaka's poker face) and a quiet cost ("He never got to his own serves."), and his later line cites the toss he saw.
 - Card errors fixed: "Early." "EARLIER THAN YOU." is ch 4's line; "Who taught you that?" "You did. Just now." was never in the book. The chapter keeps Tanaka's "Huh." "That was kind of it.", which avoids stacking praise beside Suga's. NOTICERS row updated.
 - H-106 (konbini near home), antenna definition cut (glossary), "hands on his knees" and "elbows on his knees" gone, "Nagi thought about what else to say" replaced with "Then Nagi gave the true reason, the simple one."
+
+### Ch 4 (LIGHT), Dec 17
+- Card error fixed: beat 7 is Sugawara's canon moment at the sideline, not Nagi's; the book already has it right.
+- Kept the "rainbow" image for Yamaguchi's sets, because ch 5 and ch 8 call back to it.
+- Kept Tsukishima's "with his arms folded" in the ten minutes after practice, because "Then he unfolded his arms" pays it off (he commits to the plan).
+- Checker fixes: "He did it again at 6-7" now names Tsukishima; the tool line now reads "He couldn't hit past a blocker that big, so he would use him."; cut "It was cold and patient and very good." and the hedge "more or less".

@@ -1777,7 +1777,7 @@ At the door, putting his shoes on, Yamaguchi said, "Don't tell Tsukki we stayed.
 
 ---
 
-His father was reading the volleyball rules off his phone at dinner.
+At dinner on Friday, his father was reading the volleyball rules off his phone.
 
 He'd found them on Tuesday, on a website with a blue background and a lot of diagrams, and he'd been reading them in the evenings since, and tonight he'd decided to share. He held the phone at arm's length because his reading glasses were upstairs.
 
@@ -1797,7 +1797,7 @@ He'd found them on Tuesday, on a website with a blue background and a lot of dia
 
 "Till somebody's two ahead."
 
-"Mm." His father thought about it. "That could go on all night."
+"Mm." His father frowned at the phone. "That could go on all night."
 
 "It can."
 
@@ -1829,7 +1829,7 @@ His father picked up his tea. "The shoes," he said, to the tea. "Tomorrow. After
 
 Saturday was gray and cold.
 
-Hinata and Kageyama raced each other to the gym from the school gate. Nagi, coming in the other way from the shrine, saw them go past the bike sheds at full speed, elbowing each other, and heard Hinata shout "I WON" and Kageyama shout "YOU DIDN'T, I TOUCHED IT FIRST," and the door bang. By eight the whole club was inside.
+Hinata and Kageyama raced each other to the gym from the school gate. Nagi, coming in by the side path, saw them go past the bike sheds at full speed, elbowing each other, and heard Hinata shout "I WON" and Kageyama shout "YOU DIDN'T, I TOUCHED IT FIRST," and the door bang. By eight the whole club was inside.
 
 Daichi clapped once. He was smiling his normal, kind smile.
 
@@ -1875,7 +1875,7 @@ So could Tanaka. He walked straight up to the net with his chin out. "Oi. Glasse
 
 "Tanaka," said Daichi, from the sideline, and Tanaka took one step back from the net, and only one.
 
-Daichi blew the whistle. It was best of three sets, to 25. Tsukishima served first, an easy float, hit with no spin so it wobbled.
+Daichi blew the whistle. It was best of three sets, to 25. Tsukishima served first, an easy float that wobbled on the way over.
 
 Tanaka passed it. Kageyama set him high on the left, and Tanaka came in fast and hard. Tsukishima went up to block, and Tanaka hit it straight down the line, past Tsukishima's outside hand, into the floor.
 
@@ -1959,7 +1959,7 @@ Hinata glared up at him with his mouth shut tight.
 
 Nagi served next. It was his first serve in a game in this body, and it went into the net. 3-7.
 
-He did it again at 6-7, the same way: Hinata up, Tsukishima waiting, Tsukishima late, the ball down. Tsukishima was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit. It was cold and patient and very good.
+Tsukishima did it again at 6-7, the same way: Hinata up, Tsukishima waiting, then going up late, and the ball down. He was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit.
 
 At 7-7, while Yamaguchi chased a stray ball into the corner, Tsukishima turned to Hinata at the net as if they'd been chatting.
 
@@ -1993,7 +1993,7 @@ Left, right, left. Plant.
 
 The ball was right there.
 
-Tanaka was in the air in front of him, both hands up, big, a little late. Nagi had it before his hand did: a big blocker, and a hitter who couldn't get past him. So use him. Hit flat and hard into the outside of Tanaka's right hand, toward the antenna.
+Tanaka was in the air in front of him, both hands up, big, a little late. Nagi saw what to do before his arm came through. He couldn't hit past a blocker that big, so he would use him. Hit flat and hard into the outside of Tanaka's right hand, toward the antenna.
 
 Nagi swung.
 
@@ -2093,7 +2093,7 @@ Hinata hit it. It barely cleared the tape, dribbled off the top of the net onto 
 
 "Toss to me like that again!" Hinata was yelling. "I'll hit anything! I'll jump anywhere!"
 
-"Can you two even do quicks?" Tanaka asked, meaning the low, fast set a hitter meets the moment it leaves the setter's hands.
+"Can you two even do quicks?" Tanaka asked.
 
 "No," said Kageyama.
 
@@ -2127,7 +2127,7 @@ Kageyama stopped in the middle of it, with his mouth still open and his hands up
 
 *Faster. Higher. Why can't you keep up.* Tsukishima had said those words across this net ten minutes ago, and Kageyama had just heard himself start shouting them again.
 
-The match had more or less stopped around them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
+The match had stopped around them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
 
 Nagi could see part of it. Kageyama was putting the ball where a finished hitter would be, a hitter with five years of timing, and Hinata had a week of it and twice anybody's speed. Kageyama was setting for the hitter in his head and yelling at the real one for being somebody else.
 
@@ -2149,7 +2149,7 @@ Kageyama was looking at Sugawara. His mouth had gone tight.
 
 "I'm a little jealous, honestly," said Sugawara. He smiled. "Your hands. Your control. How fast you decide. I've had three years. I don't have that."
 
-Nagi watched Sugawara's face while he said it. Satoshi had seen that smile on a teammate in college, a third-year setter, the morning the coach told him a freshman was starting ahead of him. He'd smiled exactly like that, and then he'd carried the ball cart out to the court by himself.
+Nagi watched Sugawara's face while he said it. Satoshi had seen that smile on a teammate at university, a third-year setter, the morning the coach told him a first year was starting ahead of him. He'd smiled exactly like that, and then he'd carried the ball cart out to the court by himself.
 
 Kageyama stood on the court with his hands at his sides.
 
@@ -2183,6 +2183,7 @@ The analyst in Nagi, the one who'd rewound more rallies than he could count, loo
 
 **Continuity (ch 4)**
 
+- Rewrite Dec 17 (prompt 05, LIGHT): H-106, on Saturday Nagi comes in by the side path (the shrine is near his home). The float serve and the quick are no longer defined inline (glossary). Friday dinner is dated in the text. Satoshi's memory of the third-year setter is "at university", matching his university team at nineteen. Line fixes: "Tsukishima did it again at 6-7"; "Nagi saw what to do before his arm came through. He couldn't hit past a blocker that big, so he would use him." Score path unchanged and rechecked against the 3v3 set 1 log.
 - Revised Nov 13 (revision pass of ch 1 to 31). No status card.
 - Canon: Kageyama spikes at Hinata at dawn and won't toss to him; Hinata digs a deep ball on his way to the floor; Kageyama's 1st toss to Hinata; "Saturday. We win."; Daichi knew about morning practice ("It's good that you all got so much morning practice in this week"; "He knew the *whole time*"); Kiyoko's walk-past and Tanaka's worship ("Don't look directly at her"); Hinata and Kageyama race to the gym; Tsukishima talks loudly about who to shut down 1st and Yamaguchi says "They can hear you"; Tanaka's 1st point down the line and shirt swing; Tsukishima blocks Hinata repeatedly, going up late; Tsukishima tells the King story mid-match (his teammates stopped jumping for his tosses in his last junior high match; he was benched); Kageyama: a toss to nobody is what scares him; Hinata: "That's middle school. I'm here now."; the failed fast sets, Kageyama's bad explanation and his yell stopping halfway; Sugawara tells Kageyama he's cutting off Hinata's speed and jump, and that he envies him; Kageyama tells Hinata he envies him, and to jump without looking at the ball ("I'll put it in your hand"; ch 5 can say "He said don't look"). Strawberry shortcake is Tsukishima's canon favorite.
 - Divergence (ours): Nagi plays in Daichi's spot; Tsukishima and Yamaguchi split receive to hide him; Yamaguchi sets for their side (he's never set). Kageyama's 1st toss to Hinata is Thursday (canon: the day before the match). The accidental 1st quick scores (canon: it goes out). Set scores are the fic's own.
