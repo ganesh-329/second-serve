@@ -5170,7 +5170,7 @@ Last night the ache had reached the backs of his legs. This morning it had reach
 
 The porch light was on again.
 
-Toss and catch. The ball went up, came down, went up. On the third go around he got seven in a row in the same patch of grass, and then nine, and then the tenth came down on the edge of the patch and he had to lean for it, and that was the end of that. Nine. He wrote it on the back of his hand under the ghost of yesterday's *6*.
+Toss and catch. The ball went up, came down, went up. On the third go around he got seven in a row in the same patch of grass, and then nine, and then the tenth came down on the edge of the patch and he had to lean for it, and that was the end of that. Nine. He wrote it on the back of his hand under the faded *6* from yesterday.
 
 ---
 
@@ -5226,13 +5226,21 @@ Tanaka turned around to the first years and lowered his voice. A long time ago, 
 
 "It's a LEGENDARY name."
 
-Sugawara was frowning a little. "We haven't played them in years, sensei. Not since the old coach left. Why now?"
+Sugawara frowned. "We haven't played them in years, sensei. Not since the old coach left. Why now?"
 
-Takeda-sensei smiled and pushed his glasses up his nose.
+Takeda-sensei smiled.
 
 "Let's just say," he said, "I'm hoping it gets someone's attention."
 
 Nagi, with a ball in each hand, looked at Takeda-sensei's face. It was the face of a man who'd set a trap and was very proud of it, and couldn't hide it.
+
+"Does it count for anything?" said Hinata. "Like for nationals?"
+
+"A practice match," said Daichi. "Nothing rides on it. The tournament's in June. The Inter-High prelims."
+
+"The Grand King said only one team from Miyagi goes."
+
+"He's right." Daichi said it to the first years, without raising his voice. "Win Miyagi and we go to the national tournament in the summer. Lose once and the third years are done."
 
 Daichi looked across the gym at the stage steps, where Nishinoya was sitting.
 
@@ -5326,7 +5334,7 @@ He looked at the back of his hand. *9*, in blue, over the gray smudge of yesterd
 
 "By three."
 
-She thought about it with her pencil in her mouth. "Still bad."
+She chewed her pencil. "Still bad."
 
 "Yes."
 
@@ -5352,7 +5360,37 @@ He turned off the light.
 
 ---
 
-Hinata went on Friday, at lunch.
+On Friday he was on class duty.
+
+The duty list hung by the door of 1-5, two names for each day, and Friday's were *Kiyose* and *Yachi*. Nagi came up from morning practice at twenty past eight with his hair still wet. Yachi was already at the board.
+
+Her seat was in the front row, by the door. She was very small, with her hair tied up on one side, and she was up on her toes with the eraser, trying to reach the top of yesterday's math. She'd cleaned the bottom half of the board. The top half still had the teacher's big numbers on it, just out of her reach.
+
+"I'll do the top," said Nagi.
+
+Yachi jumped and dropped the eraser. "Sorry! Good morning, Kiyose-kun."
+
+He picked it up and wiped the top half in four long strokes. She wrote the date in the corner, *Friday, April 13*, and their names under it, his first and then hers, smaller.
+
+Then she sat down at her desk with the class log, the blue folder that went down to the staff room at the end of the day, and started on the morning's entry. The second person on duty had to sign it, so Nagi stood by her desk and waited.
+
+Her handwriting was small and neat, and every line was level. She wrote *Weather: cloudy*. While she was deciding what to put under *Notes*, she drew a crow in the margin beside the date, without seeming to know she was doing it. It was no bigger than a thumbnail, with its head on one side and one foot lifted, like the crows that sat on the gym roof in the mornings.
+
+"That's good," said Nagi.
+
+Yachi looked down at the margin. Then she grabbed her eraser and rubbed so hard that the page wrinkled.
+
+"Sorry! It's the class log. You can't draw in the class log. Sorry."
+
+"It was a good crow."
+
+"Sorry," said Yachi, and went on rubbing at a place that was already clean.
+
+That was four. Nagi signed under her name, next to a rubbed patch where the crow had been, and went to his seat at the back by the window. The teacher came in and said, "Well then."
+
+---
+
+Hinata went at lunch.
 
 Kageyama was waiting at the top of the first-year stairs when Hinata came out of 1-1. Nobody had asked him to. He fell in beside Hinata with his hands in his pockets, and Hinata looked around at him and let him.
 
@@ -5366,7 +5404,7 @@ Nagi met them on the way and went with them as far as the stairs to the third-ye
 
 "It's his floor," said Nagi. "Three of us is a lot of first years."
 
-Hinata thought about that, and seemed to decide it was a reason, and went up. Kageyama went up after him.
+Hinata took that as a reason, and went up. Kageyama went up after him.
 
 Nagi stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school.
 
@@ -5440,13 +5478,15 @@ It was before practice, while the others were stretching. Hinata had gone to him
 
 The gym had gone quiet around them. Behind them, Tanaka had stopped stretching.
 
+Satoshi had watched a match like that once, from the top row of an away gym with a laptop on his knees. He'd logged every attack, the way the club paid him to. One hitter on the other team had been blocked eleven times, and on the report it came out as a number with a red box around it. After the match, on his way out to the car, he'd passed that hitter sitting on the steps behind the gym, still in his uniform, with his bag at his feet. The team bus was waiting with its engine running, and the hitter didn't get up.
+
 "After that," said Sugawara, "I think he started to hate it a bit. Volleyball. Being the one who has to. He and Nishinoya had a fight about it. Nishinoya said he should keep asking for the ball. Asahi said something like, what's the point, if it just comes back down. And then he stopped coming."
 
 "Because of one match?" said Hinata.
 
 "...It was a lot of balls, Hinata," said Sugawara.
 
-Kageyama had been sitting with his arms folded the whole time. He frowned.
+Kageyama had listened to all of it without moving. He frowned.
 
 "If the ace gets blocked every time," he said, "that's the setter's fault too."
 
@@ -5468,7 +5508,7 @@ In the warm-up lines Hinata ended up next to Nagi, jogging in place, with his fa
 
 "Kiyose," he said. "If you got blocked every time. Every single ball. Would you come back?"
 
-Nagi thought about it properly, because Hinata had asked it properly.
+Nagi didn't answer straight away, because Hinata had asked it properly.
 
 "I'd want the next one," he said. "Mostly so I could see what they did."
 
@@ -5494,7 +5534,7 @@ Nishinoya turned his head and looked at him. "Did he eat it?"
 
 "I didn't stay to see."
 
-Nishinoya thought about that. Then he nodded.
+Nishinoya nodded, slowly.
 
 "He'll have eaten it," he said. "He eats when he's sad. He eats everything." He looked down at his own forearms. "After Date Tech I told him half of those blocks were mine. The ones that came back off the wall. I should've had them, and I didn't. He got mad at me for saying it. He said they were all his." He bounced on his toes, once, twice, and dropped into *shu*. "Get down. Chair. You're up next. And if you stand up on me again I'm telling Daichi-san."
 
@@ -5588,15 +5628,18 @@ Nagi put the 40 yen back in his pocket. He'd pay it on Monday.
 
 **Continuity (ch 12)**
 
+- Rewrite Dec 17 (prompt 05, REVISE): NEW Friday-morning class duty with Yachi; Daichi's Inter-High line at the Nekoma news; a Satoshi analyst memory during Suga's story; banned repeats cut ("glasses up", "arms folded", three "thought about"). "It's on your tab." stays in ch 13. Scene plan in the card.
 - Revised Nov 22 (revision pass of ch 1 to 36). Old ch 10, scenes 1 to 4 (Option B split): Thursday 4:15 a.m. to Friday evening. No status card (cards retired Nov 22).
 - Canon: Takeda announces a Golden Week training camp with a practice match against Nekoma on the last day, "I'm hoping it gets someone's attention" (the lure for Ukai); Tanaka's Battle at the Garbage Dump; Hinata and Kageyama visit Asahi on the 3rd-year floor, Suga introduces them, Asahi says he isn't the ace and leaves; Suga tells the Date Tech story (Iron Wall, every spike blocked, the fight with Noya, Asahi stopped coming); Takeda bows to Ukai at Sakanoshita day after day; Ukai is a former Karasuno setter and old Coach Ukai's grandson; Nekomata has come back to coach Nekoma (rival of old Ukai). Asahi about 185 cm. Invented: the exact wording throughout; the Golden Week sheet Ukai keeps; the rumor about Asahi's age.
 - Thursday: legs worse (backs, calves, hips); porch light on again; toss-and-catch best run **9** (on his hand over the *6*). Receive: *shu* shakes on the 3rd ball; **Noya fixes his hips ("Like there's a chair!" "There's an INVISIBLE chair!")**, he holds it for 5; **11 of 30 up**; Daichi: "Better than yesterday." "Still bad."
-- Takeda's sheet: a ruled table, days across the top (the Golden Week sheet). Daichi: "If we're playing Nekoma, we'll want a libero who plays matches." (Noya looks at the wall.) Hinata: "And the ace'll be back by then, right? Asahi-san?" Nobody answers. "Then I'll go ask him."
+- Takeda's sheet: a ruled table, days across the top (the Golden Week sheet). Hinata: "Does it count for anything? Like for nationals?" Daichi: "A practice match. Nothing rides on it. The tournament's in June. The Inter-High prelims." Hinata: "The Grand King said only one team from Miyagi goes." (ch 10) Daichi: "He's right... Win Miyagi and we go to the national tournament in the summer. Lose once and the third years are done." Daichi: "If we're playing Nekoma, we'll want a libero who plays matches." (Noya looks at the wall.) Hinata: "And the ace'll be back by then, right? Asahi-san?" Nobody answers. "Then I'll go ask him."
 - **Sakanoshita, Thursday: Nagi is 40 yen short (bun 120 + milk 120, 200 yen). Ukai sweeps the coins, gives him both. Nagi: "Sir, that's 40..." Ukai: "Next."** (ch 13, "40 yen": Ukai calls it in on Monday; Nagi has the coins.)
 - The walk: Tanaka on Asahi (people scared of him; the rumor he was 20 and held back twice; "He looks like he's done time. And if you yell at him, he cries."; "the softest guy in the club"; stayed late to hit at Tanaka when Tanaka was a 1st year). **Nagi: "What's the set he likes?" Tanaka: "The bad one. When everything's gone wrong... he used to shout for those. Suga-san's name. From the back of the court."** (ch 15 delivers the words; arc 3's "the bad ball is the ace's ball"). Hinata: "Was he cool?" "He was SO cool."
 - Home: Mio: "It went up." "By three." "Still bad." "Yes." "To twenty?" "That's eleven more... That's ages." Knees again. "Your milk's dripping." Notebook: *Nekoma. Golden Week, last day. / Asahi-san. Best ball: the bad one. Used to shout for it.*
+- **Friday 8:20, class duty (NEW, Dec 17):** the duty list pairs *Kiyose* and *Yachi*; Nagi comes from morning practice with wet hair; Yachi (front row by the door, very small, hair tied up on one side) can't reach the top of the board, Nagi wipes it; she writes *Friday, April 13* and their names; the class log (blue folder to the staff room); *Weather: cloudy*; she draws a thumbnail crow in the margin by the date, head on one side, one foot lifted; Nagi: "That's good." She rubs it out: four sorries (Nagi counts them); "It was a good crow." He signs next to the rubbed patch. Teacher: "Well then." Acquaintances only; she is not in his notebook. Payoff: she remembers the crow when she is recruited (new ch 40).
 - Friday lunch: Kageyama (1-3) waits for Hinata (1-1) at the top of the 1st-year stairs. Nagi on the landing ("It's his floor. Three of us is a lot of first years."); 2 meat buns from the 7-Eleven by the station. From the landing Nagi hears only Hinata at a door, a chair and fast footsteps; Hinata tells the rest on the stairs (the Little Giant on TV at Nationals; "I'm not the ace."). **"He said he's not the ace." "I heard a chair go." "He just walked away." "Somebody went down the corridor fast. I heard that too." Kageyama: "He had his hands in his pockets. The whole time... Hitters don't do that." Hinata: "Then I'll be the ace." "Okay." "You're not going to say I'm too short?" "You know you're short."**
 - **The landing: Asahi (big, hair up in a small bun, stubble, unopened juice) sees Nagi, flinches; "Bought one too many." "...Sorry."** Bun 1 of the Asahi bun thread (arc 2 "That's 3"). Nagi walks down ahead and doesn't look back.
+- **Satoshi memory (NEW, Dec 17), trigger Suga's "Every spike he hit that day, they blocked.":** Satoshi logged a match from the top row of an away gym, laptop on his knees; a hitter on the other team blocked eleven times, a number in a red box on the report; afterwards that hitter sat on the steps behind the gym in his uniform with his bag at his feet while the bus waited, and didn't get up. Nobody named.
 - Suga's story (on the stage, 1st years on the floor, Tsukishima by the wall): in direct speech; "they go wherever the ace goes"; "...It was a lot of balls, Hinata." **Kageyama: "If the ace gets blocked every time, that's the setter's fault too." Suga's thumbs stop: "...Yeah. It is."** (Ch 13's confession must go further: the relief when Kageyama came, "one more time"; it must not repeat "my fault".) Suga left with empty hands by the stage.
 - Hinata in the warm-up line: "If you got blocked every time... Would you come back?" Nagi: "I'd want the next one. Mostly so I could see what they did." "Me too... I think."
 - Noya: "Did he eat it?" "I didn't stay to see." "He'll have eaten it. He eats when he's sad." Friday: *shu* held for 6.

@@ -158,3 +158,12 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Card beat 5 not followed: Kageyama keeps "...Maybe." to the exam offer, since the exam week (H-013) sends him to Tsukishima.
 - Checker fixes: "He picked up his chopsticks" (no second rice bowl), the sock payoff instead of "twice", tense in the memory, the "But" hinge cut, "Mio worked it out."
 - Length {int("4361"):,} against the card's 4,600: the breakfast and memory earn about 250 words; nothing else needed more.
+
+### Ch 12 (REVISE), Dec 17
+- Yachi: morning class duty, Friday 8:20. She can't reach the top of the board, so Nagi has a plain reason to speak first. The crow in the class log margin, "That's good.", four sorries that Nagi counts, a rubbed patch. Not in his notebook. The old ch 38 pencil-case memory is replaced by the crow when new ch 40 is rewritten.
+- Daichi's Inter-High line comes at the Nekoma news. Hinata asks whether it counts for nationals and recalls Oikawa's "one team from Miyagi" (ch 10), so Daichi adds only the new part: "Lose once and the third years are done." "Inter-High" added to GLOSSARY.md (volleyball terms); the Webnovel glossary copy waits for prompt 06.
+- The tab: "It's on your tab." stays in ch 13 (Ukai as coach); ch 12 keeps "Next." so the line is spent once. The card's beat 2 is not followed for this reason.
+- Satoshi memory, trigger Suga's "Every spike he hit that day, they blocked.": the hitter blocked eleven times, a red box on Satoshi's report, the same hitter on the steps by the waiting bus.
+- Card beat 4 (a separate lunch with Hinata) folded into the existing Asahi visit.
+- Checker fixes: five sorries cut to four; the rubbed patch seen as he signs, not from his seat; Hinata's question fits Takeda-sensei's "practice match"; a "didn't add anything" line cut; "Her seat was"; tense and "uniform" in the memory.
+- For ch 13: "I've had it since Thursday" becomes "since Friday" (he only brought the coins on Friday).

@@ -142,6 +142,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Freak quick.** Hinata and Kageyama's quick: Hinata runs and swings with his eyes shut, and Kageyama puts the ball into his hand.
 
+**Inter-High.** The national high school sports tournament in the summer. Each prefecture holds its own prelims in June. In Miyagi, only the winner goes on to it.
+
 **Jump serve.** A serve hit hard from a full run-up and jump, usually with topspin.
 
 **Kill.** A hit that scores.
