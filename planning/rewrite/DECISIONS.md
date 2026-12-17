@@ -150,3 +150,11 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - H-009: Takeda-sensei breaks off at "like a...", opens the notebook and runs his finger to the words he wrote during the match. Dropped "the way he checked his notes in front of a class": nothing in Arc 1 shows him teaching Nagi's class.
 - "Nagi thought about lying, and didn't." was a turn and a banned phrase: now "Yes," said Nagi, merged with his question back to Ennoshita.
 - Mom's sekihan promise is kept in ch 11 (H-011), per the card.
+
+### Ch 11 (REVISE), Dec 17
+- Breakfast: Mom serves the sekihan she promised in ch 10, at breakfast ("I said we'd have it. I didn't say what time."), Dad holds his bowl out for a second one without a word, and Mio restates her bet ("Two puddings. Summer.") and is caught out by her own ch 10 door check ("I was looking for a sock."). Options and the choice are in the card's scene plan.
+- H-012: Daichi waits for Tanaka to bring the key back from the club room; Tanaka locks up and runs ahead, which is why he is first at Sakanoshita.
+- Satoshi memory: the trigger is Noya's "he stopped asking for the ball". Grown into a short scene with the knee that already ached (told nobody, SATOSHI.md) and a tall middle who blocked him three times; the setter is unnamed.
+- Card beat 5 not followed: Kageyama keeps "...Maybe." to the exam offer, since the exam week (H-013) sends him to Tsukishima.
+- Checker fixes: "He picked up his chopsticks" (no second rice bowl), the sock payoff instead of "twice", tense in the memory, the "But" hinge cut, "Mio worked it out."
+- Length {int("4361"):,} against the card's 4,600: the breakfast and memory earn about 250 words; nothing else needed more.

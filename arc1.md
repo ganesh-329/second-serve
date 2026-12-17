@@ -4668,13 +4668,35 @@ Mio stared at him.
 
 "That's it?"
 
-"Then wall passes. Then I come in and eat." He picked up his rice bowl. His arms felt fine. It was only his legs. "You can join me."
+"Then wall passes. Then I come in and eat." He picked up his chopsticks. His arms felt fine. It was only his legs. "You can join me."
 
 "I would rather die."
 
-His mother put the plate of tamagoyaki down in front of him. There were two more pieces on it than there used to be. Nobody mentioned the porch light, and Nagi didn't ask.
+His mother put a bowl down in front of him. It was sekihan, in the good bowls with the blue rim that came out of the cupboard for birthdays.
 
-Mio was looking at the *6* on the back of his hand.
+Nagi looked at it. "You said tomorrow."
+
+"It is tomorrow." She put a bowl in front of Mio and one in front of his father, and sat down with her own. "I said we'd have it. I didn't say what time."
+
+"It's breakfast," said Mio.
+
+"Then it's a celebration at breakfast. Eat."
+
+His father ate his without a word, steadily, the way he ate everything. When it was empty, he held the bowl out to the side, still not looking up from the table, and his mother took it and filled it again.
+
+There was tamagoyaki too, with two more pieces on Nagi's plate than there used to be. Nobody mentioned the porch light, and Nagi didn't ask.
+
+Mio ate her sekihan in small, suspicious bites.
+
+"This doesn't count," she said. "For the bet."
+
+"Nobody said it did."
+
+"I'm just saying. Two puddings. Summer." She pointed her chopsticks at him. "I'm not even worried."
+
+"You checked my knees at the door."
+
+"I was looking for a sock," said Mio. Then her eyes went to the *6* on the back of his hand.
 
 "What's that?"
 
@@ -4684,7 +4706,7 @@ Mio was looking at the *6* on the back of his hand.
 
 "Twenty."
 
-She thought about it. "That's bad."
+Mio worked it out. "That's bad."
 
 "It's very bad," Nagi agreed, and ate the tamagoyaki.
 
@@ -4830,7 +4852,7 @@ It was a disaster, and Nagi would have stayed all night.
 
 "Okay," said Nagi, with the notebook open on the bench. "When the ball comes. Do you read the hitter's shoulder first, or his approach?"
 
-Nishinoya thought about it very hard. You could watch him doing it.
+Nishinoya frowned so hard you could watch him thinking.
 
 "You go *shu*," he said, and dropped into a little crouch. "And then *don*." He made his arms into a platform and popped them forward, a short sharp shove.
 
@@ -4900,7 +4922,7 @@ He'd just watched Nishinoya take thirty balls in a row off Daichi's hand. Nishin
 
 He was reading the hitter, faster than Nagi could think it.
 
-And Nagi thought about the three on three. About the eye. It had never once come while he stood there waiting for it. It had come in exactly the place Nishinoya lived all the time.
+Nagi went back over the three on three in his head. The eye had never once come while he stood there waiting for it. It had come in exactly the place Nishinoya lived all the time.
 
 *Okay,* he thought. *That's data. Write it down later.*
 
@@ -4938,7 +4960,7 @@ He bowed, stiffly. "Nishinoya-san. Onegaishimasu."
 
 Nishinoya grinned and got into position. Kageyama served. *Thup.* Kageyama served again, harder. *Thup.* Kageyama served a third time, harder still, with his mouth set, and Nishinoya threw himself sideways and got it and rolled over his shoulder and came up on his feet shouting, and the ball came down where Kageyama would have wanted it.
 
-When Nishinoya went to drink, Nagi got up off the floor and stepped into his spot.
+When Nishinoya went to drink, Nagi got up off the floor and stepped in where he'd been standing.
 
 "Serve at me," he said to Kageyama.
 
@@ -5016,7 +5038,7 @@ They went off toward the stage, arguing about it, and Nagi rolled up the rest of
 
 ---
 
-Nishinoya was the last to go, except for Nagi and Daichi, who was waiting by the door to lock up.
+Nishinoya was the last to go, except for Nagi and Daichi. Daichi was waiting by the door for Tanaka to bring the key back from the club room.
 
 He'd said three times that afternoon that he wasn't playing in matches, and he'd stayed until 7:30. Now he was sitting on the step by the door pulling his shoes on, and Nagi, coiling the net cable beside him, said, "Nishinoya-senpai."
 
@@ -5038,11 +5060,15 @@ The door shut behind him.
 
 Nagi stood by the door with the net cable in his hands.
 
-There had been a match at twenty, at a tournament in Sendai, on a Saturday in a gym that smelled of floor wax, two months before the knee went. At 22-22, before the serve, the setter had looked across at him, the way he did when he was deciding who got the high ball, the way he'd shouted Satoshi's name, *Matsumoto!*, a hundred times that season. And Satoshi had been looking at the floor, with his hand down at his side.
+There had been a match at twenty, at a tournament in Sendai, on a Saturday in a gym that smelled of floor wax. It was two months before the knee went. It already ached on the stairs, and he hadn't told anyone. He'd been blocked three times in a row by the same tall middle.
 
-The setter had given it to somebody else. After that, the setter had stopped looking his way.
+At 22-22, before the serve, the setter looked across at him, the way he did when he was deciding who got the high ball. It was the look that came just before he shouted *Matsumoto!*, the way he had a hundred times that season.
 
-Daichi turned off the lights.
+Satoshi was looking at the floor, with his hand down at his side.
+
+The setter gave the ball to somebody else. Nobody said a word about it, on the court or on the bus. After that day, when a set got close, the setter stopped looking his way first.
+
+Daichi turned off the lights. Tanaka came up the steps with the key on its red string, locked the door, and ran on down the hill ahead of them.
 
 ---
 
@@ -5114,10 +5140,11 @@ He looked at the two lines together. Then he underlined both, and walked home on
 
 **Continuity (ch 11)**
 
+- Rewrite Dec 17 (prompt 05, REVISE): breakfast becomes a real scene with Mom's promised sekihan, Dad's second bowl and Mio's bet (H-011); Daichi waits for Tanaka to bring back the key, and Tanaka locks up (H-012); the Satoshi memory grown into a short scene (the aching knee he told nobody about, the tall middle); "thought about" x3 and "his spot" out. Exam offer keeps "...Maybe." (ch 39's exam week sends Kageyama to Tsukishima, H-013).
 - Revised Nov 22 (revision pass of ch 1 to 36). Old ch 9. One day: the Wednesday after the Seijoh match (ch 12 opens at 4:15 on Thursday). No status card (cards retired Nov 22).
 - Canon: Nishinoya returns from his suspension and receives Kageyama's serve, aimed at a water bottle, into the setter's spot; "Ryu!" "Noya!"; Hinata: "You're shorter than me" and "Nishinoya-senpai", Noya melts and promises popsicles; the suspension (1 week from school, 1 month from the club, a fight about the ace leaving, a vase broken in front of the vice principal); "Where's Asahi-san?" / Suga: "He hasn't come back."; Noya won't play matches without Asahi but practices and teaches receiving; he can't explain receiving (his sound words are the fic's); Kageyama serves at him; the Tanaka and Noya Kiyoko guard (flavor); the Sakanoshita clerk (Ukai, unnamed) throws free popsicles; on the walk Kageyama says he failed Shiratorizawa's entrance exam and came to Karasuno because old Coach Ukai was coming back, and Ukai collapsed before he got there. Canon order bent: Noya stays for the drill instead of storming out [memory, unverified]. "Rolling Thunder" is cut (it may be later in canon).
 - 4:15 a.m.: legs "two planks of wood" (fronts of the thighs worst), a hand on the wall to stand; **the porch light already on (Mom), nobody mentions it** (arc 2 echoes it). Toss-and-catch day 1 (ch 10's plan): best run **6 in a row** out of a goal of 20 by 4:30; *6* written on the back of his hand; wall passes with shaking thighs.
-- Breakfast: Mio: "Something beeps through my wall at four in the morning." "4:15." "Every day." "Most days. Sunday's my rest day." "What do you even DO at 4:15?" ... "You can join me." "I would rather die." Mom's tamagoyaki on his plate, 2 more pieces. Mio: "What's that?" "My best." "Out of what?" "Twenty." "That's bad." "It's very bad."
+- Breakfast: Mio: "Something beeps through my wall at four in the morning." "4:15." "Every day." "Most days. Sunday's my rest day." "What do you even DO at 4:15?" ... "You can join me." "I would rather die." **Mom's promised sekihan (ch 10) at breakfast (H-011), in the good bowls with the blue rim kept for birthdays: "You said tomorrow." "It is tomorrow... I said we'd have it. I didn't say what time." "It's breakfast." "Then it's a celebration at breakfast. Eat." Dad eats his without a word and holds the bowl out for a second one, still not looking up.** Tamagoyaki, 2 more pieces on Nagi's plate. **Mio: "This doesn't count. For the bet." "Nobody said it did." "Two puddings. Summer... I'm not even worried." "You checked my knees at the door." "I was looking for a sock."** (pays off ch 10's door check, "as if she'd only been looking for a sock"). Mio: "What's that?" "My best." "Out of what?" "Twenty." "That's bad." "It's very bad."
 - Afternoon: Tanaka hits cross after cross while Ennoshita counts at the net post ("Fourteen." "Again." ... "Fifteen," to nobody during the reunion; ch 10's bus tip). Noya's entrance, the reunion; Suga: "Nishinoya Yu. Second year. Libero. Our Guardian Deity." Tanaka on the suspension ("He's just. Very. You know?"). Noya: "That idiot. That big idiot." / drops his bag by the stage: "I'll practice. I'll come in every day. But I'm not playing in matches. Not till he's back." / "Not without him, Daichi-san." (ch 13: every day he says he won't play matches and stays till the lights go off). Nagi: "Sorry. Who's Asahi?" Daichi: "Third year. Wing spiker... Receiving drill."
 - **Noya digs Nagi's best cross** (1 set from Suga before the drill; the top of the net level with his eyes again) ("That ball should have died."). The 90-degree bow: "Nishinoya-senpai. Please teach me to receive." "...Is a guy that tall making fun of me?" **"No, senpai. I'm 187 centimeters and you just ate my best spike like a snack. I'm begging."** "Say it again." (cut in the Nov 22 rewrite) Noya, grinning: "Ryu. He called me senpai too." (Iwaizumi keeps "There's two of them now", ch 10.) "Fine! I'll teach you! Both of you! Line up!"
 - The lesson (Nagi, Hinata, Tsukishima take turns; Tsukishima came without being told, 1 in 3 up, ears pink at Noya's "GOOD!"; Hinata: "He said my receive was terrible. The Great King. Yesterday." Tsukishima: "It is terrible." "So's yours!" "I know what he said." "So I'm FIXING it."): "You go *shu*. And then *don*." *shu → don*; Hinata "I get it!" "You do not get it."; Tanaka: "*Shu* means you get down low. Fast... And *don* means *don*." **Body (Nov 22): Nagi can hold *shu* for 3 balls; by the 8th his thighs shake and he's receiving "standing almost straight"; "You're standing UP!"** On the 21st shank: **"You're thinking with your eyes!... You're waiting to be sure!" "I need to be sure where it's going." "Then you're too late! You just go! If you're wrong, you fix it on the way!"** Nagi links it to the eye (it came when a play outran his head and he stopped talking to himself). The 1st *shu, don* pass lands a meter from the setter's spot; 4 of the last 10 up; he sits on the floor; **his left hand checks his left knee, "the way you'd check a pocket for keys"; it's fine; only the thighs**; Noya: "Tomorrow your legs'll hurt... That's how you know it's working."
@@ -5125,8 +5152,8 @@ He looked at the two lines together. Then he underlined both, and walked home on
 - **Kiyoko tapes the finger to the next one, 3 turns, tears it off clean: "You write a lot."** (her eyes on *shu → don* and the *6*).
 - **Suga: "Three. Your knees are shaking from here." "Five, please." "Three."; his hands hold the 3rd a fraction too long** (ch 12 and 13 pay it off). Nagi notices and says only "Thank you, Sugawara-san."
 - The guard, while the net comes down: "What do you think of Kiyoko-san?" **"Like the sun. You don't look directly at it."** (Tanaka on Saturday, when Nagi asked who she was, ch 4) Tanaka: "Noya. He LISTENED to me." Noya: "...He's really tall, though." "What's that got to do with it?" "I don't know! It's suspicious!"
-- **Noya on the step by the door, 7:30 (Daichi waiting to lock up): "He's big. Really big. His spikes are so heavy your arms go numb. And he got blocked. A lot. In one match. Every ball. And after that... After that he stopped asking for the ball." "You'll see. If he comes back."**
-- **Satoshi, 2 months before the knee:** a Saturday match at a tournament in Sendai, 22-22, before the serve the setter who shouted *Matsumoto!* looked across at him to decide who got the high ball; Satoshi was looking at the floor with his hand down at his side; the setter gave it to somebody else and after that stopped looking his way (ch 15: "A setter calling his name and him not raising his hand.") (bible Soul sheet: Satoshi stopped asking for the ball once too; never told Asahi).
+- **Noya on the step by the door, 7:30 (Daichi waiting by the door for Tanaka to bring the key back from the club room, H-012; afterward Tanaka locks up with the key on its red string and runs on down the hill ahead): "He's big. Really big. His spikes are so heavy your arms go numb. And he got blocked. A lot. In one match. Every ball. And after that... After that he stopped asking for the ball." "You'll see. If he comes back."**
+- **Satoshi, 2 months before the knee:** a Saturday match at a tournament in Sendai; the knee already ached on the stairs and he'd told nobody; blocked 3 times in a row by the same tall middle; 22-22, before the serve the setter who shouted *Matsumoto!* looked across at him to decide who got the high ball; Satoshi was looking at the floor with his hand down at his side; the setter gave it to somebody else nobody said a word about it, on the court or on the bus, and after that day the setter stopped looking his way first when a set got close (ch 15: "A setter calling his name and him not raising his hand.") (bible Soul sheet: Satoshi stopped asking for the ball once too; never told Asahi).
 - Sakanoshita (Tanaka, Hinata, Kageyama waiting; Noya forgot the popsicles): "Catch." "These are 60 yen." "They're free." "Why?" "Because if I sell you one, you'll spend ten minutes trying to get it for 50... You won against Seijoh, right? Shut up and eat."
 - The walk: **Kageyama: "I applied. I didn't get in." "The entrance exam was hard. I didn't understand it." "...Any of it?" "Most of it." ... "And then he collapsed. Before I got here. So." Hinata: "...I'm glad you didn't get in." "Ha?" "Then you'd be over there. And I'd have to beat you. And I'd have nobody to set me." "Boke."** Nagi: Kageyama came for a man who wasn't there; Noya comes in every day for a man who isn't there either. Nagi: "Before the exams. If you want somebody to go through the questions with you." "...Maybe." (arc 3 exams).
 - Notebook, under the vending machine by the shrine: ***Asahi.* Ace. Got blocked until he stopped asking for the ball. / *Receiving.* Move 1st. Correct after.** Both underlined. (Toss-and-catch best run on day 1: 6 of 20; the count must climb slowly.)
