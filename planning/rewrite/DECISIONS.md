@@ -194,3 +194,11 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - The stopped drill: Ukai reads the clipboard twice and starts from the top; nobody asks and Nagi can't find what changed (left for Ukai's own POV). Hinata gets the drill's one good pass.
 - Length 3,174 against the card's 4,200: the card's number is a ceiling; the checker agreed the content is fully written. Nothing was added to reach a number.
 - Checker fixes: Ukai's Monday was the tracksuit (ch 13); he comes "straight from the shop"; the hill walk moved to the gray light before morning practice and Hayashi-san's time to a quarter to five; Shimada Mart sits between a dry cleaner and a tea shop (ch 22); cling film as in ch 2 and 3; the wall count is clean passes with a Tuesday gap; Dad sings, then hums three notes on Saturday; the drill stays ten in a row (Hinata's "nine more times"); Nagi's second ten on the page; several pattern lines rewritten.
+
+### Ch 17 (REVISE), Dec 17
+- **Bench reason left in ch 18.** The map row for ch 17 names it, but the bench line sits in old ch 17 (Prime number, new ch 18) and the ch 18 card already plans the reason there. Ch 17 plants the clipboard tally instead (Takeda-sensei marks every pass Ukai calls).
+- **H-022 wording.** In 2012 May 1 and 2 were school days; the line now says Golden Week "had two school days stuck in the middle of it this year. The camp started on the second one". The Golden Week explanation stays (CLAUDE.md exception for ch 16's streamer line, now ch 17).
+- **Satoshi's age at the Saturday gym: eight.** SATOSHI.md said "About nine"; eight fits "twelve years of balls" by twenty (ch 1, ch 10). SATOSHI.md row updated.
+- **Options for the Satoshi scene:** (a) the memory told as summary in two lines, (b) the full Saturday line-up with the volunteer's name, (c) a short scene with one exchange and a ball thrown too hard. Chose (c): real dialogue, nobody named, and the man laughing keeps it light. Asahi saying Nagi's name and passing the bowl back down echoes it without comment.
+- **Mio and the wall.** She went out to the wall (ch 16's curtain) and wrote Tuesday's number on her hand. Nagi's answer "Two hundred would be good." keeps the genius gap: he can't see the progress.
+- **Water scene moved** from before the curry to after the 4:15 scene, so day one, the night, and day two run in order.

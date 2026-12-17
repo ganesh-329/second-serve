@@ -6910,7 +6910,7 @@ He saw the gym in Sendai again, the setter looking across, the ball he hadn't ca
 
 ## Chapter 16: Rice cooker
 
-The camp building smelled like old tatami and somebody else's laundry detergent, and Hinata ran through every room of it in under two minutes.
+The camp lodge down the road from the school smelled like old tatami and somebody else's laundry detergent, and Hinata ran through every room of it in under two minutes.
 
 "There's a KITCHEN! There's a BATH! There's a room with a TV that doesn't work!"
 
@@ -6918,7 +6918,7 @@ The camp building smelled like old tatami and somebody else's laundry detergent,
 
 Hinata came back, took his shoes off, put on a pair of the plastic slippers lined up by the step, and ran through every room again.
 
-It was May 2nd, in the middle of Golden Week, the run of spring holidays when most of Japan gets the days off. Down the road, someone's house had carp streamers up on a pole, black and red and blue, flapping in a cold wind off the hills. Families put them up before Children's Day on the fifth, as a wish that their kids would grow up strong, like carp swimming upstream.
+It was six in the morning on Wednesday, May 2nd. Golden Week, the run of spring holidays, had two school days stuck in the middle of it this year. The camp started on the second one and ran through the four days off after it. Down the road, someone's house had carp streamers up on a pole, black and red and blue, flapping in a cold wind off the hills. Families put them up before Children's Day on the fifth, as a wish that their kids would grow up strong, like carp swimming upstream.
 
 Mio had bet all her pudding cups that he'd quit by Golden Week. He looked at the streamers a little longer.
 
@@ -6926,7 +6926,7 @@ Then he took off his shoes and went in.
 
 ---
 
-The rules went up on the wall of the big room in Takeda-sensei's neat handwriting. Wake up at six. Morning run. Practice. Meals. Bath. Study hour, which got a groan. Lights out at ten.
+Takeda-sensei put the rules up on the wall of the big room in his neat handwriting. Wake up at six. Morning run. Practice. Meals. Bath. Study hour, which got a groan. Lights out at ten.
 
 Kiyoko went home at night. Ukai went home to the shop, after informing them that if anyone broke anything he would personally break them.
 
@@ -6968,7 +6968,7 @@ Ukai's practice had one theme, and he said it on the first morning in the middle
 
 "Receive."
 
-Then he made them do it. Serve receive in rotations: each player stayed on the court until he got five good passes to the target. Five clean ones, to the target, or they didn't count.
+Then he made them do it. Serve receive in rotations: each player stayed on the court until he got five good passes to the target. Five clean ones, to the target, or they didn't count. Ukai called every pass out loud, and Takeda-sensei sat on a folding chair by the wall with the clipboard and made a mark for each one.
 
 Hinata stayed on the court the longest.
 
@@ -7006,33 +7006,39 @@ He crossed out "too many" and wrote "wrong time" twice.
 
 Before the toss, he could look anywhere. Once the server hit it, the ball was coming to him, and it was his until he passed it. The time to look away was when the ball was going to somebody else. When somebody was about to touch it, look back.
 
-He tried it that way in the afternoon. It was worse for an hour. Then he passed three in a row a little better.
+---
+
+At ten to eight they walked up to school in their black tracksuits, with their bags on their shoulders and their hair still wet from the lodge's shower.
+
+The road was full of students in uniform going the same way, and people looked. A girl from 1-5 who had never once spoken to Nagi said, "Kiyose-kun, why are you all in tracksuits?" Her friend pulled her along before he could answer.
+
+Tanaka glared back at everyone who looked at them, which made more people look.
+
+"Tanaka," said Daichi. "Face."
+
+Tanaka fixed his face. It was not much better.
+
+Hinata walked at the front, half running, telling Kageyama that this was the best day of his life because it was school and camp at the same time. Kageyama said school was the bad part. Hinata didn't have an answer to that.
+
+Nagi sat through the school day in his tracksuit by the window in 1-5. His legs were already heavy from practice. In the last period after lunch his head started to drop, and he pinched the back of his hand under the desk until the bell went.
+
+At four they came out of class and went straight to the gym. Hinata had a red mark across his cheek in the shape of his sleeve.
+
+"I fell asleep in homeroom!" he announced, as if he'd won something. "The teacher said my name three times! I woke up and said 'Receive!'"
+
+"You said what?" said Kageyama.
+
+"I don't KNOW. I was asleep!"
+
+Ukai was already there, still in his shop apron, with the ball cart pulled out.
+
+Nagi tried the new rule that afternoon. It was worse for an hour. Then he passed three in a row a little better.
 
 He wrote that down too.
 
 ---
 
-Ukai pulled him out of the receive line one rep early on the second day.
-
-"Water," Ukai said.
-
-"I'm not thirsty, Coach."
-
-"Water."
-
-Ukai was looking at the far wall. Nagi glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had taken it for nerves, back at Seijoh. Nagi knew better now. It was the old habit from the other life, the foot going soft to protect a knee this body had never hurt. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Nagi a minute without saying so in front of everyone.
-
-He went and got water.
-
-Ukai still hadn't said whether he'd stay on as their coach after Golden Week. On the way back, because he couldn't help himself, Nagi said, "Coach, you spotted my foot from across the gym. Ever thought about doing this professionally?"
-
-"Twenty more," said Ukai. "On top of your five."
-
-Nagi did twenty more. He made the rest of his jokes under his breath after that.
-
----
-
-They cooked curry on the first night. Takeda-sensei had a recipe printed out from the internet for twenty people, and he read it aloud like a poem while the first years chopped.
+They cooked curry that first night. Takeda-sensei had a recipe printed out from the internet for twenty people, and he read it aloud like a poem while the first years chopped.
 
 Nagi was put in charge of the rice cooker.
 
@@ -7040,9 +7046,33 @@ Nagi was put in charge of the rice cooker.
 
 Then he lost to the rice cooker. He used the wrong cup. The rice came out with the texture of a wet sponge.
 
-Asahi looked at it, scooped it into a bowl, and started a second pot. He measured the water with his finger, a knuckle above the rice, the way Nagi's mother did. When it was done, he put the good rice in front of everyone else and the sponge rice in front of Nagi, and Nagi ate all of it and said it was delicious, and Asahi's mouth twitched.
+Asahi looked at it, scooped it into a bowl, and started a second pot. He measured the water with his finger, a knuckle above the rice, the way Nagi's mother did.
+
+They set out the long low table in the big room while it cooked. When the cooker clicked, Asahi sat down beside it with the rice paddle, and the bowls went down the table to him one at a time and came back full.
+
+One long table and one rice cooker. Satoshi had eaten at a table like that.
+
+The children's home had a long one in its dining room, with a lot of children down both sides and one rice cooker at the end, as big as a bucket. You held your bowl out and waited your turn. The rice on top was always a little hard. The youngest ones got the soft rice from the bottom, and nobody minded.
+
+The year Satoshi was eight, a man started coming on Saturdays from the city sports center, with a whistle and a bag of balls, and he walked whoever wanted to go down to the primary school gym. Satoshi went because the others went. For three Saturdays he stood last in line, and the balls went to the kids who shouted for them.
+
+On the fourth Saturday the man looked down the line, past the shouting.
+
+"Satoshi," he said. "This one's yours."
+
+He threw it underhand, slow, straight at him. Satoshi caught it against his chest with both arms. It was cold from the bag and it smelled of rubber.
+
+"Good," the man said. "Now throw it back."
+
+Satoshi threw it back too hard, and it went over the man's head. The man laughed and went to get it.
+
+After that, all Satoshi wanted was for it to happen again.
+
+At the camp table, Asahi said his name. Nagi passed his bowl down. It came back full of the sponge rice, and every other bowl on the table had the good rice in it.
 
 "Itadakimasu!"
+
+Nagi ate all of it and said it was delicious, and Asahi's mouth twitched.
 
 They ate like animals. Ukai had said that eating was training, and nobody had needed to be told twice. Tanaka went back for seconds three times. Hinata went back four times and then lay on the tatami holding his stomach, announcing that he was dying and it had been worth it.
 
@@ -7056,7 +7086,7 @@ Nagi lay on the tatami next to him. Every muscle in his body was warm and heavy 
 
 "You're the only one strong enough to carry them, senpai."
 
-Tanaka considered this, and seemed to accept it as a compliment.
+Tanaka considered this and decided it was a compliment.
 
 Later, Asahi came by with an onigiri wrapped in plastic, put it down next to Nagi's head without a word, and walked on.
 
@@ -7110,7 +7140,7 @@ Silence. Then, very firmly: "No."
 
 "Kiyose!"
 
-Nagi thought about it seriously. "The rice cooker," he said. "We have unfinished business."
+Nagi took the question seriously. "The rice cooker," he said. "We have unfinished business."
 
 Somebody threw a pillow. It hit Tsukishima, who put it under his own head and said, "Thanks."
 
@@ -7152,9 +7182,9 @@ His body had been doing it for a month. It didn't need the phone anymore.
 
 He sat up.
 
-Beside him, at exactly the same moment, Kageyama sat up too.
+Beside him, at the same moment, Kageyama sat up too.
 
-They looked at each other in the grey dark.
+They looked at each other in the gray dark.
 
 "Lie down," said Daichi, from across the room, without opening his eyes.
 
@@ -7162,7 +7192,7 @@ They both lay back down at exactly the same speed.
 
 A while later, Kageyama whispered, "In the three on three. When I set Hinata the first time. You moved before he hit it."
 
-Daichi had said those same words to him after the three on three, while he sat with a towel over his head.
+Daichi had said the same words to Nagi in the three on three, at the break between sets.
 
 Nagi kept looking at the ceiling. "I guessed."
 
@@ -7178,13 +7208,33 @@ Nagi's hands went still on the blanket.
 
 "I watch a lot of volleyball," he said.
 
-It was a good answer. He kept the rest to himself: knowing where Hinata's arm would go a blink before it moved, and his legs going before he told them to.
+He kept the rest to himself. He had known where Hinata's arm would go a blink before it moved, and his legs had gone before he told them to.
 
-Kageyama's breathing slowed, and soon he was asleep. Nagi lay awake until six, thinking about the three on three. When Daichi said "Up," Nagi was the first one on his feet.
+Kageyama's breathing slowed, and soon he was asleep. Nagi lay awake until six, going over the three on three in his head. When Daichi said "Up," Nagi was the first one on his feet.
 
 ---
 
-On the third night, Nagi called home from the green payphone in the hall, feeding it 10-yen coins, because Daichi still had his phone.
+Ukai pulled him out of the receive line one rep early that morning.
+
+"Water," Ukai said.
+
+"I'm not thirsty, Coach."
+
+"Water."
+
+Ukai was looking at the far wall. Nagi glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had taken it for nerves, back at Seijoh. Nagi knew better now. It was the old habit from the other life, the foot going soft to protect a knee this body had never hurt. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Nagi a minute without saying so in front of everyone.
+
+He went and got water.
+
+Ukai still hadn't said whether he'd stay on as their coach after Golden Week. On the way back, because he couldn't help himself, Nagi said, "Coach, you spotted my foot from across the gym. Ever thought about doing this professionally?"
+
+"Twenty more," said Ukai. "On top of your five."
+
+Nagi did twenty more. He made the rest of his jokes under his breath after that.
+
+---
+
+On the third night, Friday, Nagi called home from the green payphone in the hall, feeding it 10-yen coins, because Daichi still had his phone.
 
 His mother answered. Was he eating? Was he sleeping? Was the bath clean? He said yes to all three, and only two of them were true.
 
@@ -7200,7 +7250,19 @@ There was a scuffle on the other end of the line, and then Mio's voice, much too
 
 "The rice was a sponge."
 
-"Don't get fat," said Mio, and handed the phone back before he could answer.
+"Hm." A pause, as if she was checking something. "A hundred and seventy-one."
+
+"What?"
+
+"Your wall. Under the gas meter. That's Tuesday's, it's the last one." She said it fast, like a shopping list. "I wrote it on my hand so I'd have it when you called."
+
+Nagi didn't move. He had never told anyone about the numbers.
+
+"Is that good?" said Mio. "Out of two hundred?"
+
+"Two hundred would be good."
+
+"Mm." A pause. "Don't get fat," she said, and handed the phone back before he could answer.
 
 His father came on next. He asked how practice was. Then he asked, carefully, "Did they give you a jersey number yet?"
 
@@ -7216,6 +7278,7 @@ Nagi hung up. He stood in the hallway with his hand still on the receiver until 
 
 **Continuity (ch 16)**
 
+- Rewrite Dec 17 (prompt 05, REVISE; this is new ch 17 after the Arc 1 renumbering, card planning/rewrite/cards/ch17.md): Wed May 2, six a.m., the camp lodge down the road from the school; Golden Week "had two school days stuck in the middle of it this year. The camp started on the second one and ran through the four days off after it." (H-022). Takeda-sensei keeps the clipboard on a folding chair, a mark for every pass Ukai calls (ch 18's tally). NEW: ten to eight, the walk up to school in black tracksuits with bags and wet hair; a 1-5 girl: "Kiyose-kun, why are you all in tracksuits?"; Daichi: "Tanaka. Face."; Hinata: best day of his life, school and camp at once; Kageyama: school is the bad part; Nagi pinches the back of his hand awake in the last period; at four, straight from class to the gym; Hinata's sleeve mark, "I fell asleep in homeroom!... I woke up and said 'Receive!'"; Ukai already there in his shop apron. NEW Satoshi scene at the curry table (trigger: one long low table, one rice cooker, Asahi serving with the paddle): the children's home's long table and bucket of a rice cooker (hard rice on top, the youngest get the soft rice); the year he was eight, a man from the city sports center on Saturdays, whistle and bag of balls, the primary school gym; three Saturdays last in line; the fourth: "Satoshi. This one's yours." underhand, slow; caught against his chest, cold, rubber; "Good. Now throw it back."; thrown too hard, over the man's head, the man laughs; "After that, all Satoshi wanted was for it to happen again." Nobody named. The sponge rice comes back down the table to Nagi. Lights out: "Nagi took the question seriously." 4:15 (Thu May 3): Daichi's ch 5 line was said "at the break between sets". The water pull-out now comes after 4:15, "that morning" (Thursday), so the days run in order. Payphone Fri May 4: after "The rice was a sponge." Mio reads "A hundred and seventy-one." (Tuesday May 1's wall count under the gas meter, the last one; ch 16's curtain), "I wrote it on my hand so I'd have it when you called."; he had never told anyone about the numbers; "Is that good? Out of two hundred?" "Two hundred would be good." (he doesn't see it); "Don't get fat." The bench reason stays in ch 18. Lines quoted in the older bullets below that changed: "Nagi thought about it seriously", "day two" for the water scene, "while he sat with a towel over his head", "In the grey dark".
 - Split Nov 14 (Option B) from old ch 13; since the Dec 11 renumbering this is all of ch 16 and the old 2nd half is ch 17. Ch 17's block still carries this chapter's camp facts (the alarm, the rice cooker, lights out, Asahi's onigiri, "Water.", the payphone and the magnet); move them here when ch 16 gets its full block.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Ch 17's old block still carries this chapter's facts; these are the lines as the prose now gives them: Daichi takes the phone ("Suga says you set it for 4:15."; "You'll wake up when I wake you," "Camp rules."; Tsukishima: "He folded," "In four seconds."); Ukai's theme "Receive." (five good passes to the target); "Kiyose!" ... "Where are you LOOKING?" "Everywhere, Coach." "Look at the ball."; Noya: "You're thinking with your eyes again!" "On purpose this time, senpai." "That's WORSE!"; the notebook ("Too many checks. Wrong time..."; "too many" crossed out, "wrong time" twice) and the rule (look anywhere before the toss, the ball is his once it's served, look away when it goes to somebody else, look back when somebody's about to touch it); day two, "Water." and the left foot turned out; "Ever thought about doing this professionally?" "Twenty more," "On top of your five." (arc 2 ch 20 quotes the first line); the rice cooker ("I've never lost to a rice cooker."), Asahi's second pot and the sponge rice; "My debts go to Tanaka-senpai."; Asahi's salmon onigiri (two meat buns given, one onigiri back, so Asahi still owes him a meat bun; he'll never collect it); the cold tap on his left knee; the bath scare; lights out ("The rice cooker," "We have unfinished business." Tsukishima keeps the pillow: "Thanks."); Hinata: "Why'd you start volleyball? I heard you tell Coach Ukai. Soccer, swimming, kendo. You quit all of those." "A ball hit me in the face," "Your ball, the first week, outside the gym. I sat there with tissues up my nose, holding it, and I didn't want to give it back. I wanted to be the one on the court, hitting it." "I like it, though."; 4:15, "Lie down," Kageyama: "In the three on three. When I set Hinata the first time. You moved before he hit it." (Daichi's ch 5 line) "I guessed." "You don't guess." the cover (Tsukishima drifting left, one lane, too slow), "...You talk like a coach." Nagi's hands go still on the blanket, "I watch a lot of volleyball."; he keeps to himself that he knew Hinata's arm a blink early; the payphone on the third night (10-yen coins): "Mio moved the magnet." "To August." "Is the food bad?" "The rice was a sponge." "Don't get fat."; Dad: "Did they give you a jersey number yet?" "Not yet. They hand out the jerseys the morning of the match." "Tell me then." "I'll mail you."
 - For ch 17's block (its own pass): "folded in 4 seconds", "1 beat" (now "Nagi's hands went still on the blanket"), "Asahi made a 2nd pot", "20 extra reps" follow the number rule in this chapter; "extended to summer in ch 8" is an old number (new ch 10); "Daichi's ch 5 line" is correct; the "Status card" and "Reception rank-up" bullets there are stale (cards retired Nov 22).

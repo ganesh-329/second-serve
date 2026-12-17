@@ -32,7 +32,7 @@ These settle the seven open points in planning/research/satoshi_world/BACKGROUND
 
 | Age | The dream | Where the book shows it |
 |---|---|---|
-| About nine | To be thrown the ball on purpose. A volunteer let the home's children use a primary school gym on Saturdays | Ch 16 (NEW memory) |
+| Eight | To be thrown the ball on purpose. A volunteer let the home's children use a primary school gym on Saturdays | Ch 16 (NEW memory) |
 | Fifteen | Pro, national team, best player in the world. He wrote the three things on the inside cover of his first notebook and showed nobody | Ch 17 (NEW memory) |
 | Nineteen | Within reach. A V.League club came to watch him play. He was the ace, number 5, and the setter looked at him first | Ch 1 (kept), ch 36 (NEW line) |
 | Twenty | Hold on. The knee sore for weeks; telling nobody, because telling might cost him the spot | Ch 15 (kept), ch 39 (kept) |
