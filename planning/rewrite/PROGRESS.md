@@ -5,4 +5,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 ## Prompt 01: Research (started Dec 17, 2026)
 - Step 0: research folder, README and both logs created (8ec3378).
 - Step 1: RULES_2012.md and sources/README.md (5687d59; card rules quoted and third set tagged unsure, 3de404e).
-- Step 2: MATCH_MECHANICS.md (this commit).
+- Step 2: MATCH_MECHANICS.md (7ed6b2e).
+- Step 3: rotation.py, MATCH_LOG_FORMAT.md, TOOL_TEST.md and two logs; ch 4 set 1 has one score error between 6-7 and 10-10 (this commit).
