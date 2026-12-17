@@ -139,3 +139,8 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - The match card's Seijoh set 1 placeholders had the setter front row at 7-17 while the page has the opposite hitting from Seijoh's right. Swapped Yahaba and Hanamaki in the card and log; rotation.py: 6 orders fit, exit 0. Not on the page.
 - "End blocker" added to GLOSSARY.md (ch 8, 9 and 10 use it). The Webnovel glossary copy follows in prompt 06.
 - H-007 as the audit proposed. Banned repeats out: "went back to his spot", Tanaka's "elbows on his knees".
+
+### Ch 9 (LIGHT), Dec 17
+- H-008: "The boy had gone up once, late, and he didn't look tired at all." It matches "The pale boy went up late" two paragraphs before.
+- Tsukishima's new line (SIDE_STORIES) goes after the 13-12 tool, before Tanaka's "That shot was mine". Options were after the 9-7 tool (it would step on Ennoshita's read and Kunimi's "...And?") or after 13-12 (chosen: it's a tool off the late hand, the exact case the line names). Nagi answers "Not yet." and Tsukishima keeps walking; no praise, so he stays off NOTICERS.
+- Banned repeats out: "his spot" five times, hands or arms on his knees twice, the coach's folded arms, "thought about it". Checker fixes: Tsukishima passes "on the rotation" (he was already back row), "stood with his arms loose, waiting", Kindaichi "turned away", Continuity's "both walk off" made to match the page.

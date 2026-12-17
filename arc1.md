@@ -3735,7 +3735,7 @@ Ennoshita had sat down again the way he'd sat all set, with the towel on his kne
 
 Daichi turned back. "Same six," he said.
 
-It was settled in the time it took Tanaka to retie his shoe, and nobody else on the team seemed to have noticed it happen. Nagi went out to the left side with his legs still humming from set 1, and put his hands on his knees, and looked at the floor until the humming went down to something he could play on.
+It was settled in the time it took Tanaka to retie his shoe, and nobody else on the team seemed to have noticed it happen. Nagi went out to the left side with his legs still humming from set 1, and looked at the floor until the humming went down to something he could play on.
 
 *He hasn't used it yet. Give him the set.* That was what the bottle had said. Nagi was fairly sure of it.
 
@@ -3761,7 +3761,7 @@ Hinata's shoulders stayed up. His mouth opened.
 
 On the other side of the net, Kindaichi's face went completely blank. The pale boy beside him opened his eyes all the way and looked at Kageyama, and then at Kindaichi, and then back at Kageyama.
 
-Kindaichi was still holding the look he'd made for Hinata, and nobody was using it, and he didn't seem to know what to do with his face. Then he turned around and walked back to his spot, fast, with his head down.
+Kindaichi was still holding the look he'd made for Hinata, and nobody was using it, and he didn't seem to know what to do with his face. Then he turned away, fast, with his head down.
 
 *He went up for everything,* Kageyama had said. Nagi watched the back of Kindaichi's neck go red.
 
@@ -3805,13 +3805,13 @@ Nagi had noticed something too.
 
 "Their coach keeps looking at the door," he said. "Every few rallies. And there's one more bottle on their bench than there are people."
 
-They all looked over. The Seijoh coach, an older man with a calm, lined face and his arms folded, turned his head toward the gym's main doors, as if he'd been asked to, and turned back. On the end of the Seijoh bench, a little apart from the others, sat a full bottle that nobody was drinking from.
+They all looked over. The Seijoh coach, an older man with a calm, lined face, turned his head toward the gym's main doors, as if he'd been asked to, and turned back. On the end of the Seijoh bench, a little apart from the others, sat a full bottle that nobody was drinking from.
 
 Kageyama went stiff all down his back, the way he did when somebody praised his sets.
 
 "Who is it?" said Tanaka.
 
-"Somebody from my middle school," said Kageyama, and went back to his spot, and stood in it with his eyes on the doors until the whistle went.
+"Somebody from my middle school," said Kageyama. He turned to face the court, but his eyes stayed on the doors until the whistle went.
 
 ---
 
@@ -3845,11 +3845,11 @@ On the bench, Ennoshita lifted his bottle three centimeters off his knee. Sugawa
 
 At the net, the pale boy shook out his hand and looked at Nagi with the same mild, sleepy attention as before.
 
-Nagi was still breathing hard. He'd gone up three times in that rally, and the boy hadn't gone up once, and the boy didn't look tired at all.
+Nagi was still breathing hard. He'd gone up three times in that rally. The boy had gone up once, late, and he didn't look tired at all.
 
 "You're coasting," Nagi said.
 
-The boy thought about it. "...And?"
+The boy took his time. "...And?"
 
 Nagi liked this one.
 
@@ -3879,7 +3879,7 @@ Daichi nodded. "Then pick your jumps. You're jumping with Hinata on their quick.
 
 *Pick your jumps.*
 
-Nagi stood on the left and looked across the net at the pale boy, who was standing in his spot with his arms loose.
+Nagi stood on the left and looked across the net at the pale boy, who stood with his arms loose, waiting.
 
 *I'm copying a first year,* he thought, and almost laughed.
 
@@ -3893,7 +3893,11 @@ The pale boy looked at his hand, and then at Nagi, and his eyes were a fraction 
 
 "...Huh," he said.
 
-Tanaka came past on the way to his spot and hit Nagi on the back, hard, the way he did everything.
+Tsukishima passed behind Nagi on the rotation. "You hit it off his hands because you can't hit over them."
+
+"Not yet," said Nagi.
+
+Tsukishima kept walking. Tanaka came past from the other side and hit Nagi on the back, hard, the way he did everything.
 
 "That shot was mine, you know," Tanaka said. "Off the late hand. I've been doing that all set."
 
@@ -3919,7 +3923,7 @@ Seijoh's number 4 hit from their left, against Karasuno's right side, where Kage
 
 "He hit the gap, King. Which you made."
 
-Kageyama turned and walked back to the net with his jaw set. Tsukishima went to his own spot. Nagi, standing in the middle of the back row between them, decided he had never wanted less to be asked for his opinion.
+Kageyama turned and walked back to the net with his jaw set. Tsukishima stayed where he was. Nagi, standing in the middle of the back row between them, decided he had never wanted less to be asked for his opinion.
 
 The next ball went to number 4 again. Same side. Same set, high and outside.
 
@@ -3989,7 +3993,7 @@ Kageyama looked across the net, at the pale boy, who was standing in front of Na
 
 "Run it," Kageyama said. "All the way. Like it's yours."
 
-He went to his spot.
+Then he walked on.
 
 Seijoh served. It came to Daichi, and Daichi passed it high and perfect into the setter's spot. Nagi was already going. He ran his full approach on the left with everything his legs had left, the long last step, arms back, and he made his eyes go to Kageyama's hands and his whole body say *me, me, it's mine.*
 
@@ -4005,7 +4009,7 @@ Hinata had gone, eyes shut, before Kageyama's hands had touched the ball, and Ki
 
 25-22.
 
-Nagi came down on both feet, and his legs folded, and he sat down on the floor of Aoba Johsai's gym with his arms on his knees and laughed.
+Nagi came down on both feet, and his legs folded, and he sat down on the floor of Aoba Johsai's gym and laughed.
 
 Across the net, the pale boy landed a meter from him, on his own side, and looked at the ball, and at Hinata, and then down at Nagi.
 
@@ -4125,10 +4129,11 @@ Oikawa stood up, and stretched his arms over his head, and went to take a ball f
 
 **Continuity (ch 9)**
 
+- Rewrite Dec 17 (prompt 05, LIGHT): H-008, Kunimi "had gone up once, late" in the 9-7 rally; Tsukishima's new dry line after the 13-12 tool ("You hit it off his hands because you can't hit over them." "Not yet."), a true limit and not praise; banned repeats out (his spot x5, hands or arms on his knees, the coach's folded arms, "thought about it").
 - Revised Nov 22 (revision pass of ch 1 to 36). Old ch 7's 2nd half (set 2 and Oikawa's arrival), rebuilt and slowed. No status card (cards retired Nov 22).
 - Canon: Kageyama apologizes for a high set ("That one was too high. My fault. I'll fix it."), and Kindaichi and Kunimi are stunned; the quick starts working and Hinata as decoy frees the hitters; Kageyama says Seijoh isn't using its real setter; Kageyama and Tsukishima block together; Hinata's timeout talk (no real team in middle school, did everything himself; "trust you guys"); set 2 to Karasuno; Oikawa walks in to the balcony girls' screams, in a green #13 bib over his T-shirt (wiki history: the green #13 bib), bows to Seijoh's coach, who tells him not to overdo it; Kageyama: Oikawa is his Kitagawa Daiichi senpai, their captain and real setter, he learned serving and blocking from watching him, "His personality's worse than Tsukishima's." "Hey." [fic wording]; Hinata: "the Great King". Coach's "How's the foot?" and the injury are [unverified; kept off the knee]; "Don't overdo it. Take a long warm-up." is fic wording.
 - Divergence (ours): Nagi plays all of set 2 on the left wing. Ennoshita, asked with a look (ch 8 ends on it), lifts his bottle 3 cm and Daichi keeps "Same six". Oikawa arrives after set 2 (canon: during set 2, just after Kageyama notices the setter; moved). Score 25-22 and all rallies are the fic's own.
-- Set 2 rotation: Karasuno serves 1st, Tsukishima at P1 (P2 Daichi, P3 Nagi, P4 Hinata, P5 Kageyama, P6 Tanaka). Flow: 0-1; 0-2 high set, Hinata swings at air, the apology ; 1-2 the quick lands (Kindaichi's neck goes red; *He went up for everything*); 2-2 (Daichi serving) Nagi kills with 1 blocker left after Hinata pulls 2 ("That's YOURS, Hinata!"); 2-3; 3-3; Nagi's float, 3-4; 4-4 Tanaka behind the decoy into an empty net ("HARDER THAN HIM!"); 4-5, dead ball: Kageyama: "That's not their real setter... He sets the safe thing. Seijoh's real setter never sets the safe thing."; Nagi: "Their coach keeps looking at the door... And there's one more bottle on their bench than there are people." Kageyama goes stiff: "Somebody from my middle school." (Oikawa drinks from that bottle on arrival); 5-5; 6-5; 6-6; 7-6; 8-6; 8-7; **9-7 the read** (9-touch rally; Seijoh's opposite attacks from behind the 3-meter line, Nagi blocks, jump 1; Kindaichi drifts 1 and a half steps toward Kageyama at the right antenna; Nagi on Kageyama's hands, lower jump; Kunimi late and low; off his fingertips over the Seijoh bench); Nagi lands on both feet on purpose (all set); lifts a hand to the bench, Ennoshita lifts his bottle; Nagi went up 3 times, Kunimi none, and isn't tired: **"You're coasting." "...And?"**; 10-7; 10-8; Seijoh's setter tells Kindaichi to stop drifting, and Kindaichi stuffs Nagi, 10-9; Nagi's 3rd jump of a rally is a full hand short, tipped, 10-10; 10-11 off the tape; **Daichi: "Kiyose. Legs?" "Heavy, Captain. Since about 7-all." "Then pick your jumps. You're jumping with Hinata on their quick. He's got it... Save them for the left."** (Satoshi at 20 told a coach *fine* about his knee all spring); Nagi copies Kunimi: jumps only where he can reach (*I'm copying a first year.*); 11-11; 12-11; 12-12; 13-12 off Kunimi's late outside hand (Kindaichi now back row; Seijoh's other middle and Kunimi block) ("...Huh."); Tanaka: "That shot was mine, you know." "Yes, senpai. I copied it." "Next one's mine."; 14-12; 14-13; 15-13 Tanaka off the end blocker into the balcony, points at Nagi, Nagi bows; 15-14; 15-15 Iwaizumi through the gap between Kageyama (line) and Tsukishima (inside), their argument ("You were late." "...That's where the middle goes." "He hit the gap, King. Which you made."), unresolved, both walk off; **16-15 the dig**: they block line together without a word; Nagi (P6) reads number 4's wide approach and full swing, moves 2 steps before contact, digs the cross; Tanaka kills; Iwaizumi's frown; the hitting hand hidden behind the head: *I'm having that again.*; 17-15, 18-15 on Kageyama's serves; Seijoh's timeout; Hinata's talk ("three first years and two guys we borrowed from other clubs", matching ch 1); Daichi: "That's a real weapon, Hinata."; Kageyama turns his hands over; 18-16; 19-16; Tanaka serves 20-16, 21-16 (deep corner), nets 21-17; 21-18, 21-19 off Seijoh's right over Nagi's late block; 22-19 Daichi off the tape; Tsukishima serves: 23-19 Hinata on the overpass, 24-19 tape ace; set point; 24-20 (fast low set to number 4, Hinata can't close); 24-21 (Nagi passes, Daichi's hit dug, opposite behind Hinata); 24-22 (off the tape between Nagi and Daichi; Nagi on 1 knee; his left knee "wanted to come up last. He made it come up first."); **Kageyama (asking about his legs): "Can you go?" "Once. One good one." "Run it. All the way. Like it's yours."**; Nagi's full approach as the decoy, Kunimi jumps properly with him for the 1st time; Hinata's quick past Kindaichi: **25-22**. Nagi's legs fold; he laughs on the floor; Kunimi: "Tch."
+- Set 2 rotation: Karasuno serves 1st, Tsukishima at P1 (P2 Daichi, P3 Nagi, P4 Hinata, P5 Kageyama, P6 Tanaka). Flow: 0-1; 0-2 high set, Hinata swings at air, the apology ; 1-2 the quick lands (Kindaichi's neck goes red; *He went up for everything*); 2-2 (Daichi serving) Nagi kills with 1 blocker left after Hinata pulls 2 ("That's YOURS, Hinata!"); 2-3; 3-3; Nagi's float, 3-4; 4-4 Tanaka behind the decoy into an empty net ("HARDER THAN HIM!"); 4-5, dead ball: Kageyama: "That's not their real setter... He sets the safe thing. Seijoh's real setter never sets the safe thing."; Nagi: "Their coach keeps looking at the door... And there's one more bottle on their bench than there are people." Kageyama goes stiff: "Somebody from my middle school." (Oikawa drinks from that bottle on arrival); 5-5; 6-5; 6-6; 7-6; 8-6; 8-7; **9-7 the read** (9-touch rally; Seijoh's opposite attacks from behind the 3-meter line, Nagi blocks, jump 1; Kindaichi drifts 1 and a half steps toward Kageyama at the right antenna; Nagi on Kageyama's hands, lower jump; Kunimi late and low; off his fingertips over the Seijoh bench); Nagi lands on both feet on purpose (all set); lifts a hand to the bench, Ennoshita lifts his bottle; Nagi went up 3 times, Kunimi once, late (H-008), and isn't tired: **"You're coasting." "...And?"**; 10-7; 10-8; Seijoh's setter tells Kindaichi to stop drifting, and Kindaichi stuffs Nagi, 10-9; Nagi's 3rd jump of a rally is a full hand short, tipped, 10-10; 10-11 off the tape; **Daichi: "Kiyose. Legs?" "Heavy, Captain. Since about 7-all." "Then pick your jumps. You're jumping with Hinata on their quick. He's got it... Save them for the left."** (Satoshi at 20 told a coach *fine* about his knee all spring); Nagi copies Kunimi: jumps only where he can reach (*I'm copying a first year.*); 11-11; 12-11; 12-12; 13-12 off Kunimi's late outside hand (Kindaichi now back row; Seijoh's other middle and Kunimi block) ("...Huh."); Tsukishima on his way to the back row: "You hit it off his hands because you can't hit over them." "Not yet." (he keeps walking); Tanaka: "That shot was mine, you know." "Yes, senpai. I copied it." "Next one's mine."; 14-12; 14-13; 15-13 Tanaka off the end blocker into the balcony, points at Nagi, Nagi bows; 15-14; 15-15 Iwaizumi through the gap between Kageyama (line) and Tsukishima (inside), their argument ("You were late." "...That's where the middle goes." "He hit the gap, King. Which you made."), unresolved, Kageyama walks back to the net and Tsukishima stays put; **16-15 the dig**: they block line together without a word; Nagi (P6) reads number 4's wide approach and full swing, moves 2 steps before contact, digs the cross; Tanaka kills; Iwaizumi's frown; the hitting hand hidden behind the head: *I'm having that again.*; 17-15, 18-15 on Kageyama's serves; Seijoh's timeout; Hinata's talk ("three first years and two guys we borrowed from other clubs", matching ch 1); Daichi: "That's a real weapon, Hinata."; Kageyama turns his hands over; 18-16; 19-16; Tanaka serves 20-16, 21-16 (deep corner), nets 21-17; 21-18, 21-19 off Seijoh's right over Nagi's late block; 22-19 Daichi off the tape; Tsukishima serves: 23-19 Hinata on the overpass, 24-19 tape ace; set point; 24-20 (fast low set to number 4, Hinata can't close); 24-21 (Nagi passes, Daichi's hit dug, opposite behind Hinata); 24-22 (off the tape between Nagi and Daichi; Nagi on 1 knee; his left knee "wanted to come up last. He made it come up first."); **Kageyama (asking about his legs): "Can you go?" "Once. One good one." "Run it. All the way. Like it's yours."**; Nagi's full approach as the decoy, Kunimi jumps properly with him for the 1st time; Hinata's quick past Kindaichi: **25-22**. Nagi's legs fold; he laughs on the floor; Kunimi: "Tch."
 - Hinata pulls Nagi halfway up: "They jumped with YOU!... So now you know!... Everybody goes with you, and you don't even get the ball, and it's still yours!" "My legs are gone." "Mine too!"
 - **The bottle cap:** Nagi loosens 2 caps and gives 1 to Ennoshita (repaying ch 8). Ennoshita: "You came down on both feet. On the one off his fingers." "Yes, senpai." "You didn't, in set 1." Nagi: "Before the set. Captain looked at you... You could have said yes." Ennoshita: "You'd only just found it. The left side. It'd be a waste. And I'd have had to warm up again." "Thank you, senpai." "Stop thanking me. It's embarrassing." Sugawara: "He's been watching your feet all set, you know. Just your feet." (ch 10: Ennoshita's bus reads include the left foot turning out). Nagi still owes Ennoshita (ch 10 melon bread).
 - Oikawa's look: Kageyama 1st, then the line; it skims Nagi, comes back, goes to his face and legs. *He watches like I do.* (Satoshi's quick, friendly pass over a whole team on a monitor, to see who'd break 1st; ch 17's Kenma line "He knew that look..." is left to ch 17). Last image: Nagi on the bench beside Ennoshita, watching Oikawa's hands. Ch 10: Oikawa's long warm-up, shopping for receivers; at 24-21 he serves at Tsukishima (canon).
