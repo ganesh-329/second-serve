@@ -272,7 +272,14 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **Ch 22 block's Next line** now names the drill and the eve.
 
 ### Ch 24 "First Official Serve" (LIGHT)
-- **Ukai's lineup line (UKAI):** "Oi. Brats. Same six. They're the six that scared Nekoma." in the circle.
+- **Ukai's lineup line (UKAI):** first "Same six. They're the six that scared Nekoma."; Ganesh called it cringe (Dec 17), so the circle is now plain instructions: "Oi. Brats." ... "You're nervous. Fine. So are they. Get your serve in, pass it high, and play the way you played against Nekoma. Nothing new today." The old "Nerves aren't the problem... Get over them first." went too, for the same fault.
 - **A reason for the sub on the page:** Ukai: "Their #6 still looks shaky. Float it at him." Kageyama keeps his own scouting line; the checker caught that Kageyama couldn't have heard Ukai, so "Coach is right" was dropped. "Still looks shaky" fits Tokonami's circle straightening up after the timeout.
 - **H-030:** the setter "met it at the top of his reach" (no catch).
 - **H-029 (sighting only):** from the rail, the big middle runs to one side with a hitter twice, and both times the blocker at the other end watches him go and closes late. Written to match ch 25's "He watches Hinata go and closes late." and "I saw it twice upstairs." Nagi keeps crossing out *read* (his wrong read stays for Ukai to correct in ch 25).
+
+### Slogan screen, ch 21 to 24 (Ganesh, Dec 17)
+- Rule added to CLAUDE.md ("The conversations are the soul"): no poster or slogan lines from coaches or teammates; the checker flags them as must-fix from ch 25 on.
+- Ch 24: Ukai's circle reworked (above).
+- Ch 21: Daichi's "Lose once, and the summer's over." is now "If we lose one, that's it." (his look at Suga and Asahi carries the weight).
+- Ch 22: Shimada's "Last one, then. Make it count." is now "One more, then."
+- Kept, judged in the scene: Ukai's "Don't be good at things I didn't teach you," (a grumble, the joke is that he's annoyed, and he follows it with plain orders); Tanaka's "Foot lies. Hand tells the truth." (his own coined motto, and he says himself it doesn't work yet; Ganesh kept it through every pass, KEEP.md ch 34); Takeda-sensei's two speeches before Tokonami (his canon register, and Nagi deflates the second: "Then it's a short page!"); Tanaka's "That's the smell of the prelims. Breathe it in." (comic, after Hinata's grandpa line); Suga's "If it didn't bother me, I wouldn't be ready, would I?" (an answer in a conversation, not a motto).

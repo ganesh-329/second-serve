@@ -3,7 +3,7 @@
 Canon [wiki: Karasuno High; Tokonami High]: Karasuno 2-0, 25-12, 25-14. Book matches. Canon owners: Kageyama's serves and sets, Hinata's quick, Asahi's back-row power, Daichi's last ball on the right. Nagi's part: one pinch-serve spell at 22-13 in set 2 (Ukai's reason on the page: "Serve the 4." the passer who is shaking), and the late blocker he sees from upstairs first (H-029 is ch 25's; here only the sighting).
 
 ## Lineups
-- Karasuno: Daichi, Asahi, Tanaka, Tsukishima, Hinata, Kageyama, Nishinoya libero. Ukai at the board: "Same six. They're the six that scared Nekoma."
+- Karasuno: Daichi, Asahi, Tanaka, Tsukishima, Hinata, Kageyama, Nishinoya libero. Ukai in the circle: "play the way you played against Nekoma. Nothing new today." (slogan cut, Ganesh Dec 17)
 - Tokonami placeholders [wiki: Tokonami High]: Komaki #1 (captain), Chaya, Ikejiri #4, Tamagawa, Haga (setter), Shibuya.
 
 ## Set 1: 25-12

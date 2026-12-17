@@ -43,7 +43,7 @@ The rule for a fix: one line, in Ukai's voice, said where it happens. Ukai is sh
 | 19 | Asahi back at 20-22 | **No** | "Asahi. Back on. Your serve's next." |
 | 20 | "Receive. After practice, every day until the prelims." | **No** | "In June they serve whoever passes worst. Right now that's you. Fifty a day. I'm counting." (The ladder in GENIUS_GAP.md starts here) |
 | 20 | Tanaka's foot lesson | **H-027 (Major), Ganesh's call:** shrinks to Nagi watching Tanaka's feet; the line shot stays Tanaka's | Ukai's only part: "Tanaka. Your feet. Go look at them on your own time." |
-| 23 | Same lineup as Nekoma, told through Suga | **No** | Ukai at the board himself: "Same six. They're the six that scared Nekoma." |
+| 23 | Same lineup as Nekoma, told through Suga | **No** | Ukai in the circle, plain instructions: "Get your serve in, pass it high, and play the way you played against Nekoma. Nothing new today." (Ganesh, Dec 17: the "six that scared Nekoma" slogan was cut as cringe.) |
 | 23 | Pinch serve at 22-13: "Get it in. Don't get cute." | Implied (only Nagi's line to Tanaka) | "Their libero's off the floor. Serve the 4." |
 | 24 | Refuses Nagi's ask to go in against Date Tech | **No** | "Not against that block. Not with your arms. Watch his feet instead." (It points back to "Watch that guy's feet.") |
 | 25 | In for Tanaka at 13-13 | Yes (the right-side blocker has Tanaka's jump memorized) | None |

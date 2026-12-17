@@ -56,7 +56,7 @@ Ukai looked at Daichi. Daichi came to the board and put a finger on Karasuno's l
 
 "Six," said Hinata. "That's fine. That's only six."
 
-"In a row," said Daichi. "Lose once, and the summer's over."
+"In a row," said Daichi. "If we lose one, that's it."
 
 He said it to Hinata, but he looked at Suga and Asahi when he said it, and then he sat down again.
 
@@ -334,7 +334,7 @@ Ukai turned the clipboard over and tucked it under his arm.
 
 - Rewritten Dec 17 (rewrite series, prompt 05, Arc 2). Replaces the old split note: this chapter now keeps its own facts, and ch 23's block no longer has to carry them.
 - Clock (2012, canon's year): Monday May 7, Ukai stays "Through the prelims and after"; the bracket on the whiteboard that afternoon. Tuesday May 8 at six, Tanaka at the far net in the FIGHTING SPIRIT shirt (one letter backwards); Hinata and Kageyama come in at 6:20. Wednesday, Tanaka there before six: "I LIVE here now." Thursday, Asahi's lunch ("That's three.") and Yamaguchi's floats after practice. Friday morning, Tanaka blocks Nagi four times in a row; Friday after practice, Ennoshita feeds the fifth fifty; Ukai writes the number. Inter-High prelims start Saturday June 2.
-- The road (Daichi counts it on the board): Tokonami, Date Tech, Seijoh probably, two more, then Shiratorizawa. "That's six. Six in a row, and only the winner goes. Miyagi gets one spot." "Lose once, and the summer's over." Ch 33's "We play two more today. Then Shiratorizawa." fits it. The Spring High is not named here; Ukai names it first in ch 34.
+- The road (Daichi counts it on the board): Tokonami, Date Tech, Seijoh probably, two more, then Shiratorizawa. "That's six. Six in a row, and only the winner goes. Miyagi gets one spot." "If we lose one, that's it." Ch 33's "We play two more today. Then Shiratorizawa." fits it. The Spring High is not named here; Ukai names it first in ch 34.
 - Ukai's receive plan: "In June they serve whoever passes worst. Right now that's you." "Fifty a day. After practice, every day until the prelims. I'm counting." Ennoshita feeds, Narita chases the shanks, Kinoshita counts and tells Ukai the number. Ukai keeps the counts on the same clipboard sheet he has carried since April; Nagi can't read it, and Ukai turns it over. Hook: "Fifty more tomorrow." Plants ch 29's "twice what it was in April" (KNOCK_ON #4: later counts stay above 171 and in order).
 - Ennoshita on Friday: "Shoulders," "Your shoulders are early. They turn before your feet get there." Narita: "He's said 'shoulders' thirty times." Kinoshita counts the shanks: "Nine shanks," then "Eleven" at the end of the fifty. "I watched you take my spot." Nagi wiped his hands on his shorts fourteen times; Ennoshita: "Thirteen." "Eat more. You're getting thin." Nagi's belt is a notch in since April; a second onigiri at morning practice.
 - Tanaka's line shot is his own (H-027, Ganesh's Dec 17 call; KNOCK_ON #2): he vowed to the lockers in ch 20; Monday he hits line every time, mostly into Tsukishima's hands. Nagi watches his feet from habit; "Oi. What are you looking at?" "Your feet, senpai." Tanaka remembers the three on three ("You told Tsukishima 'line'"): "From my feet?" Ukai, without looking up: "Tanaka. Your feet. Go look at them on your own time." Nagi teaches nothing. Friday, Tanaka reads Nagi's shoulders on the block ("Figure it out. AGAIN."), and on the walk he says what he found: "It's the left one... My left foot. It points where I'm going to hit... So I'm going to make it lie. Plant it like I'm going cross, and then my hand goes line." "Foot lies. Hand tells the truth." "I know it's good. It doesn't work yet." "Thanks." "What was that?" "NOTHING."
@@ -581,7 +581,7 @@ Takinoue had stopped drinking his coffee. Kiyose was at the side, under his umbr
 
 Shimada looked at him with no expression at all. Then he nodded.
 
-"Okay," he said. "That's a good reason. Last one, then. Make it count."
+"Okay," he said. "That's a good reason. One more, then."
 
 ---
 
@@ -1193,7 +1193,7 @@ Oikawa walked away along the rail. Iwaizumi, behind him, gave Nagi a short flat 
 
 Ukai pulled them into a circle before the match.
 
-"Oi. Brats. Same six," he said. "They're the six that scared Nekoma." He looked around the circle. "You're nervous. Good. Everybody's nervous. Their side's nervous. Nerves aren't the problem. The problem's who gets over them first. Get over them first."
+"Oi. Brats." He looked around the circle. "You're nervous. Fine. So are they. Get your serve in, pass it high, and play the way you played against Nekoma. Nothing new today."
 
 Takeda-sensei took a breath that everyone could see coming.
 
@@ -1553,7 +1553,7 @@ Then he went to Karasuno's box, the one that was empty except for one small dot,
 
 **Continuity (ch 24)**
 
-- Rewrite Dec 17 (prompt 05, LIGHT): Ukai's "Same six. They're the six that scared Nekoma." in the circle (UKAI); Ukai's reason for the pinch serve on the page ("Their #6 still looks shaky. Float it at him."), and Kageyama gives his own reason ("Their #6 can't pass a float. Serve him."); the countdown reads "Coach and Kageyama both said to serve him."; H-030, Tokonami's setter "met it at the top of his reach" (no catch); H-029 sighting only: from the rail, "Twice he ran to one side with a hitter, and both times the blocker at the other end watched him go and was late closing in"; nobody hit into the gap. Ch 25 uses it ("He watches Hinata go and closes late." "I saw it twice upstairs."). Ukai's circle opens "Oi. Brats. Same six." Match logs ch24_tokonami_set1 and set2 pass (planning/rewrite/cards/logs).
+- Rewrite Dec 17 (prompt 05, LIGHT): Ukai's circle is plain instructions ("Get your serve in, pass it high, and play the way you played against Nekoma. Nothing new today."), no slogan (Ganesh, Dec 17); Ukai's reason for the pinch serve on the page ("Their #6 still looks shaky. Float it at him."), and Kageyama gives his own reason ("Their #6 can't pass a float. Serve him."); the countdown reads "Coach and Kageyama both said to serve him."; H-030, Tokonami's setter "met it at the top of his reach" (no catch); H-029 sighting only: from the rail, "Twice he ran to one side with a hitter, and both times the blocker at the other end watched him go and was late closing in"; nobody hit into the gap. Ch 25 uses it ("He watches Hinata go and closes late." "I saw it twice upstairs."). Match logs ch24_tokonami_set1 and set2 pass (planning/rewrite/cards/logs).
 - Canon covered (ch 37 to 41, ep 14 to 16): Kageyama and Hinata's race to the gym (Kageyama claims 31 wins, 30 losses, 1 draw; Hinata says 32); Tanaka's bag for Hinata on the bus; Tokonami reading the board and calling Karasuno the Fallen Champions / Flightless Crows; Tanaka and Noya looming; Ikejiri (#4) spotting Daichi, Daichi walking on; the Salonpas smell; Date Tech in the hallway: Aone points at Asahi, Noya steps in, Asahi holds him back, captain Moniwa apologizes, Futakuchi pushes Aone away and says "be ready for the rematch"; Suga calls Asahi brave; Hinata's "shaving" for "shaking"; Asahi's scariest-experience advice and Hinata remembering Kageyama's face; Seijoh's arrival, Iwaizumi hitting Oikawa with a ball, Oikawa's cheerful greeting; Ukai's "who gets over nerves first"; Takeda's "flightless crows back in the air"; Tanaka scores first, the referee warns Daichi over Tanaka and Noya's yelling; Asahi through a 3-man block; the quick silences the arena; Hinata serves at 23-12, Ikejiri can't pass it (24-12), then Daichi and Tsukishima block Ikejiri for 25-12; set 2 at 17-8 with Kageyama's 5 aces; Tokonami's 2nd timeout at 21-12; 24-13 match point, Tokonami's quick for 24-14, Noya angry, Daichi "we'll get the next one"; Daichi's right-side spike for 25-14; Ikejiri asks Daichi to win for them (seen from a distance); Hinata staring at his hand.
 - Invented or unverified: Tokonami's 3-bounce server who only serves straight; 15-10 and 16-10 in set 1; 21-13 and 22-13 in set 2; Nagi's pinch serves (22-13 to 24-14) and Tanaka's return at 24-14; Futakuchi's "See you in round two"; Date Tech playing their round 1 on a far court between rounds; Aone looking up at Karasuno's banner; Oikawa at the rail above Karasuno's court; Mio and Dad in the stands. Skipped canon: the Asahi rumors and "wild image" exchange, Hinata's "shallot-head", Michimiya's girls' team.
 - Names: Nagi only knows "the Tokonami #4", "the big one" (Aone) and "the captain with the band" (Moniwa). None of them have been named to him.
