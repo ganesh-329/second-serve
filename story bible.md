@@ -103,8 +103,8 @@ HARD RULES
    blink ahead, and training slowly lets him invite it (it doesn't always answer). He sees
    nothing that isn't there: he reads real tells (shoulders, hips,
    wrists, weight, where a player looks), and for a moment time seems
-   to slow. He has no name for it. "Observation Haki" is only a kid's
-   One Piece joke (ch 5, ch 52), and it isn't really that (Dec 12).
+   to slow. He has no name for it. "Observation Haki" is only Mio's
+   One Piece word for it in ch 52, and it isn't really that (Dec 12). Nothing names it before ch 52 (Dec 17: the ch 5 thought is cut).
    Before nationals it's a probability event: sometimes it comes when he asks, sometimes not; every use draws on his stamina (CORE, Dec 14). No named stages or levels (Nov 22). See
    "The eye: how it grows" in the KB.
 4. Nagi is the sub ace until Nationals. Asahi stays the ace in the
@@ -298,7 +298,7 @@ Arc 1 covers canon Ch 1 to 34 in 18 chapters and ends with the Nekoma loss. Nagi
 | 2 | The wig | 2 | A receive knocks off the vice principal's wig; Daichi throws Hinata and Kageyama out. Nagi signs up | First practice: his body shanks passes his brain knows cold. He asks Daichi for extra reps without shame |
 | 3 | Dawn reps | 3 to 4 | Hinata and Kageyama practice at dawn with Suga's and Tanaka's help; Tsukishima and Yamaguchi mock them | Nagi trains in the same gym and talks Suga into tossing for him too. Daichi puts him on Tsukishima's side for the 3v3 |
 | 4 | The King | 5 to 7 | 3v3 starts; Tsukishima needles Kageyama with "King of the Court" | Nagi vs Tanaka at the net, first healthy rivalry beat. The ace instincts are there, the technique isn't |
-| 5 | Eyes closed | 7 to 8 | The freak quick is born | The eye fires for the first time: Nagi reads Hinata's next swing a blink early; misses the 1st quick, digs the cut-across. In his head (never aloud) he wonders if it's Observation Haki |
+| 5 | Eyes closed | 7 to 8 | The freak quick is born | The eye fires for the first time: Nagi reads Hinata's next swing a blink early; misses the 1st quick, digs the cut-across. No name for it (Dec 17: the Observation Haki thought is cut; the name comes only in ch 52, from Mio) |
 | 6 | Jackets | 9 | Hinata's side wins; all 4 first years join; jerseys handed out; Seijoh match announced | The eye won't fire again. Nagi's first loss in this life; team jackets only (jersey numbers come before the Nekoma match). Rattled for a minute, then the notebook and a plan to train twice as hard |
 | 8 | Blue castle | 10 to 13 | Seijoh practice match: Sakanoshita, the bus, set 1 (lost); Hinata's nerves, serve to Kageyama's head | Nagi starts in the 6th spot (Ennoshita's in canon) beside Daichi, Tanaka, Tsukishima, Hinata, Kageyama. Asahi and Noya aren't back yet |
 | 9 | Bottle cap | 10 to 13 | Set 2 | Nagi on the wing; Ennoshita's read on Kindaichi drifting toward Kageyama; Nagi uses it to score off Kunimi |
@@ -370,7 +370,7 @@ Karasuno's canon run: Inter-High prelim loss to Seijoh, Spring High prelim win o
 |  | vs Johzenji; Kageyama nosebleed, Narita in | Won 2-0 |  |
 |  | vs Wakutani South; Daichi injured, Ennoshita leads | Won 25-20, 20-25, 25-23 | Ennoshita's leadership stays his; Nagi takes back-row receive |
 |  | vs Aoba Johsai rematch; Kyoutani debut, Yamaguchi floaters | Won 25-23, 26-28, 26-24 |  |
-| 170 to 188 | Final vs Shiratorizawa; Tsukishima blocks Ushijima, Hinata blocks Ushijima | Won 3-2 (16-25, 31-29, 18-25, 29-27, 21-19) | Nagi vs Tendou's guess block; the eye comes more often |
+| 150 to 189 | Final vs Shiratorizawa; Tsukishima blocks Ushijima, Hinata blocks Ushijima | Won 3-2 (16-25, 31-29, 20-25, 29-27, 21-19; Dec 17: chapters and set 3 corrected to the wiki, were 170 to 188 and 18-25; the fic plays set 3 as 21-25 on purpose) | Nagi vs Tendou's guess block; the eye comes more often |
  
 ### Arc 5: Tokyo Nationals (about Ch 191 to 369)
  
@@ -916,10 +916,10 @@ Ends with the Seijoh loss and the Tokyo invite. Nagi's thread from ch 28 to 29: 
 | --- | --- | --- | --- | --- |
 | 20 to 27 | (written) | Nagi | Tokonami, Date Tech, Seijoh set 1. Ch 26 to 28 were reworked (Dec 10) to canon's signal story (Dec 10): Hinata shouts the calls, Oikawa decodes them and calls the early timeout on purpose, Kageyama panics, Suga comes in | |
 | 28 | One finger | Nagi | Set break: Nagi takes his notebook to Ukai, but with his own read (Seijoh's end blocker moves his outside hand late, after the hitter looks), since decoding the calls is Oikawa's and the fix is Suga's hand signal (Dec 10). Kageyama back, asks his hitters what they want (canon: Tsukishima's "consistent"). Set 2 opens with Hinata silent and the signals working. | Nagi speaks instead of writing it down. |
-| 29 | Set 2 | Nagi | At 17-20, on Oikawa's serve run, Ukai sends Nagi in for Asahi to receive, as bait for Oikawa's serve. At 21-20, three points into the run, Ukai keeps Nagi on instead of bringing Asahi back, and explains it to Takeda-sensei with Asahi listening ("Then win it, Coach."; Dec 12). The eye fires on its own; Nagi holds it inside the notebook map and keeps forcing it. He takes Oikawa's serve, hits the line past Iwaizumi using the chin trick as bait, reads Seijoh's attacks for his blockers, tools Oikawa's block at 24-23, serves at set point and digs the last ball. Daichi kills it. 25-23. Then the nosebleed, depth gone, out for the match. Mio's voice from the rail | Twice as hard, and was it twice as smart? |
+| 29 | Set 2 | Nagi | At 17-20, on Oikawa's serve run, Ukai sends Nagi in for Asahi to receive, for four reasons (Dec 17): Asahi's head needs a rest from Oikawa's seam serves; Oikawa will serve Nagi, so Karasuno know where the ball goes and Noya can cheat; Nagi has the end blocker's hand (the set break read, the "something for later"); and his receive is "still the worst on this bench" and "twice what it was in April". At 21-20, three points into the run, Ukai keeps Nagi on instead of bringing Asahi back, and explains it to Takeda-sensei with Asahi listening ("Then win it, Coach."; Dec 12). The eye fires on its own; Nagi holds it inside the notebook map and keeps forcing it. He takes Oikawa's serve, hits the line past Iwaizumi using the chin trick as bait, reads Seijoh's attacks for his blockers, tools Oikawa's block at 24-23, serves at set point and digs the last ball. Daichi kills it. 25-23. Then the nosebleed, depth gone, out for the match. Mio's voice from the rail | Twice as hard, and was it twice as smart? |
 | 30 | The rail | Mio | From the stands: watching her brother play set 2 without knowing volleyball; the blood; Dad; wanting to go down; set 3 starts | What Mio has been afraid of since spring, and what she does about it |
 | 31 | Set 3 | Nagi | On the bench, eyes half useless, hearing more than seeing. Oikawa adjusts. Yamaguchi's pinch serve. Deuce. The final quick blocked. 31-33 (canon score; Nagi isn't on court for it) | Sitting behind glass again, the exact thing he swore off |
-| 32 | Tall-kun | Nagi | The sink: Nagi speaks first; a trade (Oikawa's look-at-the-gap tell for what Oikawa saw in Nagi); Oikawa's knee brace; Iwaizumi. Eye clinic with Dad and Mio: the fly test, "4 times since April", the MRI warning. Dad: "Tell her 4." "You were good." Arrives at the team dinner | The knee, seen from outside for the 1st time |
+| 32 | Tall-kun | Nagi | The sink: Nagi speaks first; Oikawa checks on him (cold melon soda for his eyes, the left one worse, the squint, couldn't find his bench); no trade, Nagi keeps the gap tell to himself (Dec 17); Oikawa's knee brace; Iwaizumi. Eye clinic with Dad and Mio: the fly test, "4 times since April", the MRI warning. Dad: "Tell her 4." "You were good." Arrives at the team dinner | The knee, seen from outside for the 1st time |
 | 33 | Dinner | Nagi | Ukai's dinner, Takeda's speech, the team crying over the food. Ukai's talk. Home: Mom, "4", and Nagi's real answer to Mio | What Satoshi never had after a loss |
 | 34 | The key | Tanaka (surprise POV) | The days after: 3 days off volleyball, the Wednesday clinic. Tanaka's 8th morning | |
 | 35 | Stay | Nagi | Wednesday clinic with Mom: depth back, no MRI, "stop at the burning". 3rd years stay (Daichi). The notebook's new 1st page. Takeda's late message: Nekoma | What he'll do differently with the eye |
@@ -962,7 +962,7 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 | Later | Nationals and after | Active control (CORE); grows only as far as training on the page earns (planning/future); no levels | Stamina and mental pressure |
 
 - **The doctor thread closes quietly:** at a check-up before the Saitama week, the fly test is clean and the convergence numbers are better than in June. "Your eyes have adapted. Like any muscle you train." No MRI. The hand-up rule from ch 33 stays on the books and is barely used (see ch 45).
-- **The secret stays a secret because nobody needs to ask:** Ukai, Takeda, the team and the Tokyo coaches see reading, anticipation, reflexes. Oikawa's "strange one" becomes, to Kageyama, "he sees it early". Only Ikkei comes close, and he never names it.
+- **The secret stays a secret because nobody needs to ask:** Ukai, Takeda, the team and the Tokyo coaches see reading, anticipation, reflexes. Oikawa only saw a tired boy squinting (Dec 17: he never calls Nagi "strange"), and asks Kageyama in ch 42 whether he still squints. Only Ikkei comes close, and he never names it.
 - **The 25-23 re-grab in ch 29** is the 1st sign the eye can be held; Nagi knows, keeps it out of the notebook, and in Arc 3 it stops being a secret worry and becomes a skill he trains.
 - **Where it helps most:** defense (a spike reaches a digger in about 0.3 s, so a blink early nearly doubles his time), then serve receive, then reading setters for his blockers and teammates. It barely changes his own attack. Early on it makes his blocking jumpy (Oikawa saw "blocks too early"); learning to wait is one of his Arc 3 growth beats.
 
@@ -1021,7 +1021,7 @@ Nobody names the eye. Everybody explains it as something else. "What they still 
 | Yaku | Good eyes, late feet | Receive mentor; his passing steadies | Lev, and Noya as the libero he measures himself against |
 | Nekomata | "Lookers get tired." Then, watching him not get tired: "Hm." | Shows Nagi tape: "You'd make a fine analyst." "I'd rather play." | Karasuno as a team: Ikkei's crows |
 | Ukai Ikkei | Closest: "He sees the hit before the hitter." | "Your feet wait for it. Stop waiting for sometimes." "Look at what can't happen." | Hinata and Kageyama's new quick |
-| Oikawa (via Kageyama) | "The strange one" | Kageyama: "He sees it early." Oikawa's canon advice to Kageyama stays his | Kageyama |
+| Oikawa (via Kageyama) | "He asked if you still squint." (concern; Dec 17: no "strange one", Oikawa knows nothing of the eye) | Kageyama: "I said I'd never noticed." Oikawa's canon advice to Kageyama stays his | Kageyama |
 
 **Team counters:** Nekoma's synchronized attack beats a 1-player read (every hitter really swings). Fukurodani's disguised sets and Bokuto's power beat what a read is worth. Ubugawa serves the weakest passer (him, at first). Shinzen is plain, and it's where he quietly plays a whole game as an all-rounder.
 
@@ -1128,7 +1128,7 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 - **The knee:** Wed Sep 26 (week 6), early patellar tendon pain under the left kneecap (2/10 on stairs, no swelling, no giving way), 3 days after a practice match vs Date Tech (invented) on Sun Sep 23, the day after the Equinox holiday, that pushes his jump count to 152. Told to Ukai at the gym door before practice. Ukai: "Show me." No praise, no clinic. No jumping for a few days, Spanish squat holds, Takeda logs morning pain numbers to 0/0 in about 8 days. It never comes back.
 - **Satoshi's home is Osaka** (his university team). Every gym memory is in Sendai, at an away tournament the spring before the knee went (the 22-22 match, the setter calling *Matsumoto!*, floor wax). No gym in Osaka on the page (Ganesh, Dec 12).
 - **Sub rules (FIVB):** a sub enters once per set, for 1 starter, and only that starter brings him back; starting a set is a lineup choice and costs no sub. Rotation order when Nagi takes Asahi's spot stays Arc 3's.
-- **Canon to check before Arc 4** (Dec 10: the wiki dump in the repo now works; older "wiki blocked" notes are stale): final set 3 is 20-25 per the wiki (the fic plays 21-25 on purpose); when Tsukishima is hurt, Suga's double switch in the final, whether Daichi returns at Wakutani, Kakugawa/Johzenji set 2 scores.
+- **Canon to check before Arc 4** (Dec 10: the wiki dump in the repo now works; older "wiki blocked" notes are stale): final set 3 is 20-25 per the wiki (the fic plays 21-25 on purpose; the timeline row now has the wiki's 20-25 and c 150 to 189, Dec 17); when Tsukishima is hurt, Suga's double switch in the final, whether Daichi returns at Wakutani, Kakugawa/Johzenji set 2 scores.
 
 ### Calendar
 

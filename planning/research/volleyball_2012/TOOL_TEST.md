@@ -103,3 +103,27 @@ Each was run with `python3 -I`; all gave the expected answer.
 - Names are one word each, and a note can't contain `;` or `#`.
 - A long `fill` gap can explode (every order of, say, twenty rallies). The tool gives up after 500,000 branches and says to add more `check` lines.
 - It checks one set per log.
+
+## 4. Rerun after the B19 fix (Dec 17, prompt 02)
+
+Ganesh chose the two-number fix (prompt 02, B19), and it is now in the book: the King story's "At 7-8" is "At 7-7", and the summary's "a third time at 9-9" is "at 9-7". The summary also says Hinata's side "took the next three, the last of them Tanaka's, to tie it at 10-10", so a reader isn't left to work out how 10-7 became 10-10. The log now checks 10-7, 10-8 and 10-9 as Hinata's side's points. Prompt 03 marks this item Already fixed.
+
+Run on the whole of set 1 (ch 4 and ch 5), same command as above. Result: exit 0, **1 order of the unknown rallies fits every check, no errors**, set to Hinata's side at 23-25. The changed stretch:
+
+```
+  9. B Hinata       serves, A wins     3-6  side out  Tsukishima's first block on Hinata
+ 10. A Nagi         serves, B wins     3-7  side out  Nagi's first serve, into the net
+ 11. B Tanaka       serves, A wins     4-7  side out  (filled)
+ 12. A Tsukishima   serves, A wins     5-7  (filled)
+ 13. A Tsukishima   serves, A wins     6-7  (filled)
+ 14. A Tsukishima   serves, A wins     7-7  second block, "again at 6-7"
+ 15. A Tsukishima   serves, A wins     8-7  (filled)
+ 16. A Tsukishima   serves, A wins     9-7  (filled)
+ 17. A Tsukishima   serves, A wins    10-7  third block, "at 9-7" (Dec 17, B19: was 9-9)
+ 18. A Tsukishima   serves, B wins    10-8  side out  Hinata's side takes the next three
+ 19. B Kageyama     serves, B wins    10-9
+ 20. B Kageyama     serves, B wins   10-10  the last of them Tanaka's, ties it
+ 21. B Kageyama     serves, B wins   10-11  Kageyama's ace
+ 22. B Kageyama     serves, A wins   11-11  side out  Tsukishima tips
+ 23. A Yamaguchi    serves, A wins   12-11  Nagi tools Tanaka
+```

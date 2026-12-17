@@ -3513,9 +3513,11 @@ Ukai looked down the bench. His eyes went past Ennoshita and stopped on Nagi.
 
 Nagi was already standing.
 
-"You know why it's you?" said Ukai. "Your receive's the worst on this bench, and he knows it. He watched you pass at the practice match. If I put Ennoshita on, Oikawa looks around for somebody else to pick on, and I don't know who. If I put you on, he serves you. Every ball. Then I know where it's going." He turned to Noya. "Noya. Cheat toward him before the toss. You take everything you can reach."
+Takeda-sensei looked from one of them to the other. "Is this the something for later, Ukai-kun?"
 
-"Kiyose, you just get a piece of it. Anything. Ugly's fine. Noya does the rest."
+"Part of it." Ukai kept his eyes on Nagi. "Oikawa watched you pass at the practice match. If I put Ennoshita on, he looks around for somebody else to pick on, and I don't know who. If I put you on, he serves you. Every ball. Then I know where it's going." He turned to Noya. "Noya. Cheat toward him before the toss. You take everything you can reach."
+
+"Your receive's still the worst on this bench, Kiyose. It's also twice what it was in April. So you just get a piece of it. Anything. Ugly's fine. Noya does the rest." He tapped his own temple with the pencil. "And if you're still out there when you get to the net, you've got their end blocker's hand."
 
 "Yes."
 
@@ -3892,7 +3894,7 @@ Nagi took the towel off. The light came in like a slap, and he couldn't find her
 - At the 8-4 timeout Oikawa's eyes went along Karasuno's bench and stopped on Suga, and he waved 2 fingers (Dec 12). Nagi: *He knows who did that to him in set 1, and it wasn't Kageyama.* Suga didn't wave back. Seijoh's answer: Kindaichi commits on Hinata every time, and every server attacks the pass (seams, short, deep) so the quick can't start. Kunimi tipped over Tanaka's block when it got close (Ennoshita: "He's been doing that since it got close."). Kageyama asked Tanaka "Was that okay?"; Tanaka: "Kageyama's being *nice*. Asahi-san. What do I do."
 - Score path (invented): 8-4 Seijoh timeout; 12-12; 15-15; 17-16; 17-17 (Iwaizumi off Tanaka's block). Oikawa served from 17-17: ace in the Asahi/Daichi seam (17-18), Asahi's shank became an overpass Kindaichi killed (17-19), Noya's receive and Tanaka blocked by 3 (17-20). Karasuno timeout (their 1st of set 2).
 - Rotation at 17-20, Karasuno (bookkeeping): 1 Noya (for Tsukishima), 2 Kageyama, 3 Hinata, 4 Tanaka, 5 Nagi (for Asahi), 6 Daichi. Seijoh: Oikawa serving from 1, Iwaizumi at 2 (blocks and hits on the right in this rotation), Iwaizumi to serve after the next Seijoh side-out. Set 2 starts with Seijoh serving (Karasuno served first in set 1); the start of set 2 and its full rotation path to 17-20 are not recorded anywhere yet: ch 28's block is still the Nov 14 stub, and the file it once pointed to (planning/editorial/revised/ch26_cont.md) does not exist. The scores on ch 28's page are 8-4 (Seijoh timeout), 8-5, 8-6, 10-8, 10-9, 12-11, 12-12, 15-15, 17-16, 17-17, 17-18, 17-19, 17-20; rebuild the rotation from them before any fix touches a set 2 score.
-- Nagi in for Asahi at 17-20 (back row, receive). Ukai: "Sit down for his serve... When you rotate to the front, you're coming back on." Reason (Ganesh, Dec 11): rest Asahi's head, and Nagi is bait: "Your receive's the worst on this bench, and he knows it... If I put you on, he serves you. Every ball. Then I know where it's going." Noya cheats toward Nagi. Ukai didn't expect Nagi to pass it (still sitting, leaning forward, after 18-20). At 18-20 Ukai kept Nagi on instead: "Not yet. Iwaizumi's on his side now. I want to see one more." Asahi sat on the front edge of the bench, towel over one knee, ready to stand (Dec 12). At 21-20 Takeda-sensei asked why Asahi wasn't going back on; Ukai: if he goes on now it's for Kiyose, who's done for the set (the rule), and after three in a row he's scared a change ends the run; Asahi starts set 3. Asahi, who heard it: "Then win it, Coach." Nagi heard it from the left end of the net. Asahi: "Sorry. Thanks." Nagi: "Please let me borrow it for a bit." Asahi came back on for set 3.
+- Nagi in for Asahi at 17-20 (back row, receive). Ukai: "Sit down for his serve... When you rotate to the front, you're coming back on." Reasons (Ganesh, Dec 11; four of them since Dec 17, B17, so bait is one of four): (1) rest Asahi's head after three of Oikawa's serves into his seam ("he's spent three balls getting into your head"); (2) bait, Oikawa will serve Nagi every ball ("Then I know where it's going"), so (3) Noya cheats toward him; (4) "Your receive's still the worst on this bench, Kiyose. It's also twice what it was in April." Takeda-sensei asks "Is this the something for later, Ukai-kun?" "Part of it." (pays the 8-4 line), and Ukai pays "Keep it. If I put you in, you use it.": "And if you're still out there when you get to the net, you've got their end blocker's hand." Asahi's front-rotation plan stands as said; "Not yet" at 18-20 is Ukai choosing that option. Why not Yamaguchi is not said: he's the pinch server and this is a receive spot that may stay on into the front row, and no reader asks at this point. Noya cheats toward Nagi. Ukai didn't expect Nagi to pass it (still sitting, leaning forward, after 18-20). At 18-20 Ukai kept Nagi on instead: "Not yet. Iwaizumi's on his side now. I want to see one more." Asahi sat on the front edge of the bench, towel over one knee, ready to stand (Dec 12). At 21-20 Takeda-sensei asked why Asahi wasn't going back on; Ukai: if he goes on now it's for Kiyose, who's done for the set (the rule), and after three in a row he's scared a change ends the run; Asahi starts set 3. Asahi, who heard it: "Then win it, Coach." Nagi heard it from the left end of the net. Asahi: "Sorry. Thanks." Nagi: "Please let me borrow it for a bit." Asahi came back on for set 3.
 - The run: 18-20 Nagi passes Oikawa's serve (the eye fires on its own; the read puts the serve at Nagi's right hip), Kageyama's fist (plain quick), Kindaichi commits and is coming down when Hinata hits. Kageyama serves from 18-20 to the 21-21 rally. 19-20: Nagi calls "Right side! Back set! The 4!", he and Hinata touch Iwaizumi's spike, Daichi digs, Nagi hits line past Iwaizumi after baiting him with the chin look (Oikawa's sink lesson used against Seijoh). Tanaka: "You LOOKED at him!" 20-20: Nagi calls Kunimi's tip early, Noya digs it, Tanaka kills. 21-20: Nagi and Hinata block Iwaizumi's line shot ("WE BLOCKED HIM!"). 21-21: Nagi misjudges a short free ball at the 3 m line (depth). 22-21: Iwaizumi's jump serve, Nagi passes it off chest and arms with no eye, Hinata fast quick. 22-22: Hinata serves, Hanamaki hits cross past Nagi's late block, Daichi's touch goes out. 23-22: Kageyama sets Tanaka high ('higher', as Tanaka asked) and Tanaka hits line. Tsukishima back on for Noya: "Your eyes are red." "It's the lights." 23-23: Tanaka serves, Matsukawa (#2) quick off Nagi's fingertips. 24-23: Kageyama asks Nagi what toss he wants ("Flat. Out to the antenna. Like Date Tech."); Oikawa, front-left, stays on the left to block Nagi himself instead of switching to right front; Nagi baits him with the chin, Oikawa holds his outside hand still to seal the line, Nagi tools the outer edge of it. Oikawa: "Rude." 25-23: Nagi serves (jump float, Yamaguchi's toss), Nagi forces the eye on Iwaizumi's back-row attack and digs it standing still, Kageyama sets Daichi, Daichi kills past Oikawa's block.
 - Forced fusion (bible: "Forced fusion, once", under "Meta Vision: how the map grows"; the old power ladder is retired). The eye fired on its own once; Nagi held it and put it inside his "map" (all 4 notebook lines plus rotations) and kept forcing it. Thought: Kakashi falling over afterwards (the Byakugan line was cut, Dec 11, reader batch 6). Pressure grew thumb, fist, nail. Depth went in and out from 21-20, doubled lines on the floor and net, faces "flat like a photo". After 25-23: nosebleed on the court floor, misses Ukai's bottle by a hand's width, can't count Ukai's fingers ("...Three. Or four."). Ukai: "You're done for today." "You knew. Out there. You knew it was costing you, and you kept going." Nagi: "Yes." Ukai: "I saw you miss that one. And I left you on. So we're both going to talk about it. Later."
 - Nagi's choice in his head: Satoshi's knee (3 months of pain, told nobody). *Three months is what took the knee. This is one set.* He told nobody. Tsukishima noticed first ("Your eyes are red."); Ukai unfolded his arms at 21-21 and left him on.
@@ -4026,9 +4028,9 @@ Mio sat down. Dad had put his hand flat on the newspaper and was holding it ther
 
 After that Nagi was shouting.
 
-Mio had never heard him shout. At home he talked normally, or he talked to Mom in his polite voice, the one he'd started using in April, after the ball hit him in the face and he came home with a swollen nose and started saying *thank you for the food* properly. He didn't even shout at her when she took his stuff.
+Mio had never seen him shout. At home he talked normally, or he talked to Mom in his polite voice, the one he'd started using in April, after the ball hit him in the face and he came home with a swollen nose and started saying *thank you for the food* properly. He didn't even shout at her when she took his stuff.
 
-On the court he was pointing at the net and shouting things, and his voice came all the way across the gym, and other players moved when he shouted. The orange-haired one ran where Nagi pointed. The short one in the different shirt ran where Nagi shouted. Once Nagi jumped and hit the ball, and it went right past the boy with spiky hair on the other side, and the loud one with no hair grabbed Nagi by both shoulders and shook him like a vending machine that had eaten his money.
+On the court he was pointing at the net with his mouth wide open. Mio couldn't hear a word of it over the drums and the girls. The orange-haired one ran where Nagi pointed. The short one in the different shirt ran where Nagi's arm sent him. Once Nagi jumped and hit the ball, and it went right past the boy with spiky hair on the other side, and the loud one with no hair grabbed Nagi by both shoulders and shook him like a vending machine that had eaten his money.
 
 "What did he do?" said the ribbon girl. "Iwaizumi-san moved his hand, and then..."
 
@@ -4439,6 +4441,7 @@ On the court the ball went up, and came down, and everybody shouted. At the end 
 - First POV chapter (bible: "POV chapters"). Close third on Mio, 10. Covers the set break before set 2 through the first part of set 3. Her names for people: "the boy with the face" (Oikawa, printed on the Seijoh girls' fans), "the man with the hair band" (Ukai), "the angry setter" (Kageyama), "the orange-haired one" (Hinata), "the loud one with no hair" (Tanaka), "the big one with the bun" (Asahi), "the short one in the different shirt" (Nishinoya), "the gray-haired one" (Suga), "the boy with spiky hair" (Iwaizumi), "the tall girl with glasses" (Kiyoko), "the man with the glasses who was always writing" (Takeda).
 - Seats: front row at the rail on the 2nd floor, across from Karasuno's bench. 3 Seijoh girls (ponytail, teal ribbon, one on the end) stood at the rail a few seats along with fans printed with Oikawa's face, holding them up and chanting in 2 halves. Mio sat down when they went up for Oikawa and stood on her seat for Karasuno's points. Invented lines: "No idea. 13." "13's kind of scary." "It's because he's tall... Tall people always look scary. Have you noticed? Kindaichi's the same." "Did Oikawa-san just get *tooled* by 13?"
 - Mom stayed home ("if she came she'd shout at the referee"). Dad picked the far side so Nagi wouldn't see them. Nagi had seen Mio standing on a chair on day 1 (vs Tokonami) and knew all along. Now everyone knows.
+- Mio sees Nagi shout on court for the first time (pointing, mouth wide open, players moving where his arm sends them) and can't hear a word of it over the drums and the girls (Dec 17, Ganesh: she's on the far balcony, so she only sees it). The girls beside her she hears; from the court only crowd noise and the big voice yelling *KIYOSE* from Karasuno's stands.
 - What Mio saw that Nagi didn't: Nagi handing over the notebook (he never shows it to anybody; in May he took it out of her hands); Oikawa's wave; Nagi rubbing his eyes with his wrist from 21-20; Ukai's arms coming down after the free ball; Dad's thumb denting the newspaper. In the 6 points after the free ball: Nagi blinking hard, putting a hand out toward the net, looking at Kageyama's face "the way you look at a word you can't read", landing hand-first.
 - Mio tied the nosebleed to April, the week of the club flyers (ball to the face, nose packed with tissue, "Did a girl hit you?").
 - At the rail (order matches ch 29): Kageyama, sitting next to Nagi, put the milk on Nagi's knee, got up and walked away (ch 29: "The bench creaked as he stood up again."); buzzer; "NAGI!" (voice cracked); Nagi couldn't find her; Kiyoko turned him to face her; he squinted "as if she were the small print on the fridge calendar"; Dad: "Mio. Mio, wait."; she ran for the stairs, guessing they'd take him through the corner door. Dad ran after her (she'd never heard him run).
@@ -4940,65 +4943,11 @@ Nagi held it against his left eye. The cold went through the lid into the ache b
 
 "Yes. A bit."
 
-"You were looking at my ear at the handshake." He opened his own can, a coffee, and drank some. Up close he looked tired. His hair was damp at the front, and there was a red mark on his forearm the shape of a ball. "And at 21 all in set 2 you stopped looking at people. Only the ball, after that. Like an ordinary player. I've watched you look at everybody for two days, Tall-kun, and then at 21 all you stopped. That's when I knew something was wrong with you."
+Oikawa opened his own can, a coffee, and drank some. Up close he looked tired. His hair was damp at the front, and there was a red mark on his forearm the shape of a ball.
 
 Down at the far end of the hallway a figure had come around the corner with two bags over his shoulder and stopped there, leaning on the wall. Spiky hair. Iwaizumi. He didn't come any closer. Oikawa had his back to him and didn't seem to know he was there.
 
-"My fourth serve," said Oikawa. "At 17-20. You moved before I hit it."
-
-"I'd watched you serve a lot. Yesterday, and this morning."
-
-"About forty girls upstairs have watched me serve a lot." Oikawa turned the coffee can in his fingers. "You moved after I tossed and before I hit. Iwa-chan doesn't do that, and he's watched me serve for twelve years. Tobio-chan doesn't." He looked at Nagi over the can. "I thought about it all through set 3. I'm going to think about it in the bath."
-
-Nagi could tell him some of it. The eye he'd keep to himself. The rest, the notebook part, was only work, and Oikawa of all people would know it was only work.
-
-"You look at the gap," said Nagi.
-
-Oikawa stopped turning the can.
-
-"When you're going to serve at a seam between two people, you look at it once. Before you start walking in. Then you look at nothing, and you don't look at it again." Nagi lowered the can. "I wrote it down yesterday, from the rail, in your first match. You did it six times. You did it in set 1 to Tanaka-senpai. You did it at 17-17 today."
-
-He heard himself say *17-17*, and stopped.
-
-At 17-17 Oikawa had looked at the seam between Asahi and Daichi, and Nagi had been sitting on the bench with his pen out, and he hadn't said anything to Ukai. Oikawa had served three times. Karasuno had lost all three. It had taken a timeout and Ukai looking down the bench before Nagi stood up.
-
-And now he'd handed it to Oikawa across a sink, before he'd told his own coach.
-
-Oikawa was quiet.
-
-"Do I," he said.
-
-"Every time I saw."
-
-Oikawa laughed. It came out of him all at once, short, surprised, and he put the back of his wrist against his mouth when it was over.
-
-"Three years," he said. "My coach never said it. Iwa-chan never said it." He looked at Nagi. "Why would you tell me?"
-
-"Because I want something for it."
-
-"Ah." Oikawa's face went bright. "Of course you do."
-
-"You said I stopped looking at people at 21 all. What else did you see? In set 2."
-
-Oikawa leaned his shoulder on the vending machine. The light from the machine's front made the side of his face blue.
-
-"When you're fresh, you look at everybody before every rally. Very fast. You only move your eyes. It's hard to see." He tapped his own temple. "I only caught it because I do it. And in set 2, after you came on, there was something else. You'd look at one person. Just one. Right before they did anything, you'd go still and look at them, and you'd already be moving. Like somebody had told you where to go."
-
-His smile went away while he said it, the way a light goes off on a timer.
-
-"That one's strange," said Oikawa. "I don't know what that one is."
-
-Nagi kept the can on his eye.
-
-"And when it goes, you squint," said Oikawa, and the smile came back, the ordinary one. "At 21 all you started squinting before you jumped. By the end you were blocking with your hands up too early. You hit me at 24-23 with your eyes half shut." He drank some coffee. "That was a good hit. Rude, but good."
-
-"Thank you."
-
-"Now you'll be thinking about squinting. Every time you jump." Oikawa smiled at him over the can. "It's very hard to hit when you're thinking about squinting."
-
-Oikawa's eyes went to the back pocket where the notebook was. Then to Nagi's face.
-
-"Whatever the strange one was, it cost you. You couldn't find your bench. You sat through set 3 holding a cold thing on your face. And you knew, and you kept going. How many rallies? Ten?"
+"You were squinting from 21 all," said Oikawa. "Before every jump. By the end you couldn't find your own bench." He turned the coffee can in his fingers. "You sat through set 3 holding a cold thing on your face. And you knew it in set 2, and you kept going. How many rallies? Ten?"
 
 "Eleven."
 
@@ -5008,7 +4957,7 @@ Nagi knew what was under there. A white brace, with a hole for the kneecap and s
 
 He looked at the knee now, close, with his bad eyes, and his own left knee went cold. Satoshi's knee. The one that had clicked every time he landed, for three months, until it stopped clicking and gave.
 
-"Second year," said Oikawa. "Ask Iwa-chan about it sometime. He tells it better than I do. Meaner, too." He smiled down at the knee, the ordinary smile, like it was a story he'd told a lot of times and didn't much like. "The girls upstairs think it's a fashion choice." He took his hand away.
+"Second year," said Oikawa. "Ask Iwa-chan about it sometime. He tells it better than I do. Meaner, too." He smiled down at the knee, his usual smile, like it was a story he'd told a lot of times and didn't much like. "The girls upstairs think it's a fashion choice." He took his hand away.
 
 The water in the pipe behind the sink ticked.
 
@@ -5038,7 +4987,7 @@ He walked off up the hallway. Oikawa went after him, and stopped, and turned aro
 
 "Ushijima," said Nagi. "I know."
 
-"So I'll fix the looking thing tonight." He lifted the coffee can at Nagi like a toast. "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
+Oikawa lifted the coffee can at Nagi like a toast. "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
 
 He went around the corner after Iwaizumi. Nagi heard Iwaizumi say something short, and Oikawa say "*Iwa-chan,*" and then a door.
 
@@ -5046,7 +4995,7 @@ Nagi stood with the melon can against his left eye.
 
 *Play all three sets.*
 
-He'd just given away Oikawa's tell for nothing but a list of his own faults. Oikawa would fix it tonight. Ushijima would never know about it. And Ukai, who'd told him to say things right away, still didn't know it existed.
+Oikawa always looked at the gap. When he was going to serve at a seam between two people, he looked at it once, before he started walking in, and never again. Nagi had seen it six times from the rail yesterday. He'd seen it at 17-17 today too, from the bench with his pen out. Oikawa served three times, and Karasuno lost all three before Nagi stood up. Ukai, who'd told him to say things right away, still didn't know about the look. Oikawa didn't either.
 
 He took the notebook out of his back pocket and held it close to his face and wrote, crooked, across the bottom of the Seijoh page: *Oikawa looks at the gap. Tell Coach.* Then, under that: *I squint.*
 
@@ -5074,7 +5023,7 @@ Mio had come around Dad's side. She was looking up the hallway at the corner whe
 
 "What did he want?"
 
-"To talk about serves," said Nagi.
+"To see how my eyes were," said Nagi.
 
 Mio looked up the hallway a while longer with her mouth flat. Then she took the can out of his hand, felt that it was still cold, and gave it back.
 
@@ -5265,14 +5214,13 @@ At the head of the table Ukai looked up and saw him in the doorway. He looked at
 **Continuity (ch 32)**
 
 - Nagi POV. POV chapters are now unscheduled surprises (bible "POV chapters"). Ch 32 covers the sink after the match, the eye clinic, the train home and the walk to the team dinner (Dec 4: was "Ch 25", the old number; CHAPTER_MAP.md, grepped). Sunday, about 4:30 to 6:45 p.m. (the clinic opens at 4 on Sundays; they waited in the station from about 1).
-- Sink: Oikawa stood up slowly with 2 cans and gave Nagi a cold melon soda for his eyes. He called Nagi "Tall-kun". He'd noticed Nagi looking at his ear at the handshake, and that at 21 all in set 2 Nagi stopped looking at people ("That's when I knew something was wrong with you."), and that Nagi moved after the toss and before contact on the fourth serve at 17-20 ("Iwa-chan doesn't do that, and he's watched me serve for 12 years.").
-- Nagi gave Oikawa his tell: before a serve at a seam, Oikawa looks at the gap once before he walks in, then never again (Nagi saw it 6 times in Seijoh's day 1 match, in set 1 at Tanaka, at 17-17 in set 2). Nagi realized he'd given it to the opponent before his own coach (at 17-17 he'd sat on it and Karasuno lost 3 serves). "Why would you tell me?" "Because I want something for it." "Ah. Of course you do."
-- What Oikawa told Nagi: fresh, Nagi scans everyone with only his eyes; in set 2 he'd also go still and look at 1 person just before they acted and already be moving ("That one's strange. I don't know what that one is." His smile went away while he said it, "the way a light goes off on a timer."); when it goes, Nagi squints before he jumps and blocks too early; the 24-23 hit was "with your eyes half shut... Rude, but good." The needle: "Now you'll be thinking about squinting... It's very hard to hit when you're thinking about squinting." Oikawa knows something strange exists and has no name for it. The eye stays secret.
+- Sink (rewritten Dec 17, Ganesh: the old trade was cringe; Oikawa is only concerned for him): Oikawa stood up slowly with 2 cans and gave Nagi a cold melon soda for his eyes ("For your eyes. It's the melon one."), moving the can into Nagi's hand when his reach went left. He called Nagi "Tall-kun". "The left one's worse." "Yes. A bit." He saw Nagi squinting from 21 all, before every jump, and that by the end he couldn't find his own bench; he sat through set 3 with a cold thing on his face. "And you knew it in set 2, and you kept going. How many rallies? Ten?" "Eleven." No trade, no talk of the eye or of Oikawa's serve; Oikawa never says "strange". Nagi keeps the gap tell to himself.
 - Oikawa's right knee brace [canon: a white brace on his right knee, from overwork; the year of the injury is unverified]: he tapped his right knee twice through his track pants without explaining (Dec 11, reader batch 6: he no longer pulls up the pant leg; canon Oikawa hides it from rivals); Nagi knew the brace from warm-ups. (Dec 4: "Black" is now "White" to match canon, per the 05 audit.) "Second year. Ask Iwa-chan about it sometime. He tells it better than I do. Meaner, too." "Did you tell anybody?" "Somebody found out." Nagi's own left knee went cold (Satoshi's knee was the left). His thought: *Tape it tighter. Tell nobody. It's only pain.* (Dec 12: the link to ch 29's thought is no longer spelled out.)
 - Iwaizumi watched from the far end of the hallway, saw the knee. "Team meeting. Now. Coach is counting." Then: "Don't take advice from him about that. He's the worst person in Miyagi to ask." On the set 2 line shot: "I fell for it... Next time you look at my hand, I'll leave it there." "Look after your eyes."
-- Oikawa leaving, walking backward (as at the sink this morning): "We play two more today. Then Shiratorizawa. Ushiwaka-chan." Nagi: "Ushijima. I know." (Dec 11: was the narration "He meant Ushijima, their ace.") (Dec 4: was "We play Ushiwaka next" and Iwaizumi's "Bus. Now."; the bible's Nov 13 canon fix: Seijoh plays two more matches that afternoon, and the final against Shiratorizawa is Monday, ch 35.) "So I'll fix the looking thing tonight." "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
+- Oikawa leaving, walking backward (as at the sink this morning): "We play two more today. Then Shiratorizawa. Ushiwaka-chan." Nagi: "Ushijima. I know." (Dec 11: was the narration "He meant Ushijima, their ace.") (Dec 4: was "We play Ushiwaka next" and Iwaizumi's "Bus. Now."; the bible's Nov 13 canon fix: Seijoh plays two more matches that afternoon, and the final against Shiratorizawa is Monday, ch 35.) (Dec 17: "So I'll fix the looking thing tonight." is cut with the trade.) "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see."
+- Nagi's thought after: the gap tell (Oikawa looks once at the seam he'll serve, before he walks in, then never again; 6 times from the rail on day 1, and at 17-17 today from the bench, where Oikawa served 3 times and Karasuno lost all 3 before Nagi stood up). Ukai still doesn't know it exists. "Oikawa didn't either."
 - Notebook, crooked, bottom of the Seijoh page: *Oikawa looks at the gap. Tell Coach.* and *I squint.*
-- Takeda gave Dad Nagi's bag from the bench. Dad carried Kageyama's milk (straw still in it). Mio: "That was the face one. From the fans." Nagi: "To talk about serves."
+- Takeda gave Dad Nagi's bag from the bench. Dad carried Kageyama's milk (straw still in it). Mio: "That was the face one. From the fans." "What did he want?" Nagi: "To see how my eyes were." (Dec 17: was "To talk about serves.") Mio feels the can is still cold and gives it back.
 - Clinic: 3rd floor beside Sendai Station, above a pharmacy. Doctor: woman about Mom's age, short hair, reading glasses on her head. Dad handed over the insurance card. Tests: chart (all lines, slowly), slit lamp, handheld lens at the back of each eye, pen-to-nose (double far out), Titmus fly (Nagi pinched the flat page; Mio, with the glasses, pinched the air: "It's sticking up. Off the page."). Mio opened the melon can on the stool during the fly test; nobody turned around. Diagnosis: healthy eyes, exhausted convergence and focusing muscles (heavy-bag image). Head injury question: Dad: "A ball. In April. In the face."
 - Nagi's count (thought): the eye has come on four days (the three on three in April, twice in one set, both times on Hinata's quick; Nekoma, twice; Date Tech, once; today). Three times it took something back (the three on three, about three minutes of lost depth; the sting at Nekoma; today). Prose: "Before today, only April had been worse than a sting." (Dec 12) Prose: "So the eye had come on four days." He told the doctor: "Something like it has happened four times. Since April. Counting today. Only once before was it like this, and that was a few minutes." Dad and Mio already knew it had happened before (ch 30; Dec 4: was "ch 23", the old number); the number was new. Dad's head came up at it.
 - Orders: no sports where things fly at your face for 3 days; no phone, TV or reading in bed; sleep; back on Wednesday after school for the fly test. If the depth isn't back by Wednesday, or it happens again and lasts as long: MRI at the university hospital ("With the ball in April, I'd want to see behind the eyes."). "I don't like *four times since April.*"
@@ -5282,7 +5230,7 @@ At the head of the table Ukai looked up and saw him in the doorway. He looked at
 - Inside: twelve boys in black jackets, full plates, nobody eating; a gap on the bench between Tanaka and Suga with a plate and an untouched bowl of rice. Ukai: "Sit down. Eat first." (The talk he owes Nagi comes after.)
 - Owed in ch 33 (Dec 4: was "ch 26", the old number): the dinner (Takeda's speech, the team crying over the food, canon); Ukai's talk; telling Mom "4" with his nose like that; Nagi's real answer to Mio; telling Ukai about Oikawa's tell. Then 3 days off; Wednesday clinic.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Spoken lines changed: number words only ("fourth", "forty", "twelve", "two", "first", "six", "Three years", "one", "Ten?", "Eleven.", "Second year", "three sets", "Four", "three days", "four times", "Tell her four."), Nagi's "Really hard, without a break." (was "For a long time."), and the two Seijoh schedule lines above. Numbers follow the Dec 4 rule; kept as digits: scores (21 all, 17-20, 17-17, 18-20, 24-23), "set 1", "set 2", "set 3" (ch 31's convention). Fixes: the clock wait (ch 30 review, decided); "Nobody was getting the eye." is now "The eye he'd keep to himself."; "with the notebook in his pocket" is now "with his pen out" (ch 28: "On the bench Nagi's pen was out."); the tics "quiet for a while", "for a long time" (three times: the lens, Nagi's answer to the doctor, the red light), "wrote for a while", "didn't say anything about that"; the shop simile is now "He looked at Nagi, interested now."; "flatly" cut from Iwaizumi's line; "As if the number made it different." cut (it explained the Satoshi parallel); "say the doctor said it was nothing" (grammar). Kept on purpose: "the way a light goes off on a timer" (ledger), "Rude, but good." (ledger), "like cards being dealt" (the line "Nagi didn't have anything to say to that, because it was." is no longer on the page)
-- The eye (grounded rule, Ganesh Dec 4): the eye does not fire in this chapter. Oikawa sees only behaviour anyone could see from across a net (scanning with the eyes, going still on one player and moving early, the squint, blocking too early); he has no name for it ("That one's strange."). Nagi keeps the eye to himself. Costs stay physical: the ache behind the left eye, lost depth (the reach for the can, the fly flat on the page, the pen going double far out, the curb, the stations in flat slices).
+- The eye (grounded rule, Ganesh Dec 4): the eye does not fire in this chapter. Oikawa sees only what anyone could see from across a net: the squint, and that Nagi couldn't find his bench (Dec 17: his list of Nagi's looking and "That one's strange." are cut). Nagi keeps the eye and the gap tell to himself. Costs stay physical: the ache behind the left eye, lost depth (the reach for the can, the fly flat on the page, the pen going double far out, the curb, the stations in flat slices).
 - Cultural references: yakitori explained at its first use ("chicken grilling on sticks"). -san, -kun, -chan, senpai, sensei, "Oi" is earlier (ch 10, ch 26); "Shittykawa" moved to ch 29 (V032-01). The red curtain, insurance card, slid door, the MRI and the fly test are said in plain words. "Ushiwaka-chan" is Oikawa's canon name for Ushijima; first use in the book, Nagi names Ushijima in his answer. Ch 20 names "Shiratorizawa. Ushijima." only.
 - No status card.
 - Merge (Dec 10): before the clinic opened they waited three hours on a bench in the station (Dad bought Mio a sandwich; Nagi didn't want one; ch 33: nothing since an onigiri at 10), then twenty more minutes inside.
@@ -5437,37 +5385,25 @@ Ukai stared at him.
 
 "Yes. I'm sorry."
 
-"...And who else knows?"
+Ukai swore, once, under his breath, and looked out at the rain coming off the awning. When he looked back, the worst of it had gone out of his face.
 
-There was no point lying about it.
+"Who else knows?"
 
-"Oikawa-san," said Nagi. "I told him. At the sink. After. I wanted to know what he'd seen in me, and he wouldn't have told me for nothing."
+"Nobody. Oikawa-san came to the sink after the match. I didn't tell him."
 
-Ukai's mouth opened, and nothing came out.
+Ukai held up one finger.
 
-"You told *Oikawa*," he said. "His own serve. The night before he plays Ushijima." He swore, once, under his breath, and put his hand over his eyes and held it there. "Unbelievable."
+"Let me get this straight. You found the one bad habit the best server in Miyagi has got." A second finger. "You sat next to me with it for a whole set." A third. "And then you stood in a hallway with the man himself and kept it." He looked at the three fingers and added them up. "What did he want?"
 
-Then he took the hand away and held up one finger.
+"To see how my eyes were." Nagi looked at the wet concrete. "He gave me a melon soda."
 
-"Let me get this straight. You found the one bad habit the best server in Miyagi has got." A second finger. "You sat next to me with it for a whole set." A third. "And then you walked up to him in a hallway and gave it to him."
+"A melon soda," said Ukai.
 
-"He told me what he'd seen in me. It was a trade."
+"It was cold. For my eyes. I didn't give him anything back."
 
-"Oh, good. A trade." Ukai threw both hands up. "And what else did you get for it? His autograph?"
+Ukai laughed, once, through his nose. "Good." He put the hand down. "Spring High qualifiers. If we get far enough, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap. So it stays in your notebook, and you tell nobody else."
 
-Nagi looked at the wet concrete.
-
-"...A melon soda."
-
-Ukai stared at him.
-
-"A melon soda," he said.
-
-"It was cold. For my eyes."
-
-"For your *eyes*." Ukai turned all the way around on the wet concrete, as if he wanted somebody else to hear this. Ukai turned back. "Spring High qualifiers are in August. If we get far enough, we see that serve again, and it won't have a tell anymore, because a first year off my own bench sold it for a can of *melon soda*."
-
-"I'm sorry."
+"Yes. I'm sorry."
 
 "Stop saying sorry." Ukai rubbed his face with both hands. When he took them away he looked tired, more than angry. "Next time, me first. Before your notebook. Before anybody. Got it?"
 
@@ -5640,7 +5576,7 @@ It was the hardest thing he'd done all weekend.
 - Nagi ate; his eyes ran and he let them. Thought: Satoshi ate alone after the knee surgery off a hospital tray while a TV showed a match. "Nobody had bought him dinner. Nobody had told him to eat." Tanaka gave him a slice of pork ("You eat too. You played. Eat... Eat MORE."); Suga added another without a word.
 - Kageyama asked what Seijoh did on the last ball. Nagi only said what he saw: Oikawa talked to each blocker; they stopped watching Kageyama's hands and watched Hinata's feet. Kageyama said nothing more; Hinata looked at his own feet under the table. What they do with it is theirs (canon quick rework later).
 - Ukai's talk (end of the awning, by the drainpipe, unlit cigarette): "I saw you miss that free ball at 21-20" (Dec 4: was "at 21 all"; ch 29 plays the free ball at 21-20). "I left you on for the rest of the set, because we were winning and I wanted it... You're fifteen. That's why I make the call. It was mine, and I got it wrong." (Dec 4: was "That's why it's not your call."; negative-parallelism rule, same meaning.) "I wanted it too." "Yeah. Doesn't matter." **Hand-up rule:** right hand flat to shoulder height the second it starts, mid-rally if needed; he comes off, no argument, no questions in front of anybody; "*Especially* then" (when winning). Nagi: "I'll put my hand up. When it starts."
-- Nagi stopped Ukai unprompted and told him Oikawa's look-at-the-gap tell (seen yesterday and at 17-17), and that he'd told Oikawa at the sink. Ukai swore under his breath: "You told *Oikawa*. His own serve. The night before he plays Ushijima." "Stop saying sorry... Next time, me first. Before your notebook. Before anybody. Got it?" (Dec 4 number rule: the ledger's "me 1st" is spelled out; same words.) "Go home. Sleep."
+- Nagi stopped Ukai unprompted and told him Oikawa's look-at-the-gap tell (seen yesterday and at 17-17). He did NOT tell Oikawa (Dec 17, Ganesh: the old sink trade is cut). Ukai's irritation is short and real ("but not that much"): he swears once under his breath and looks at the rain, then counts on three fingers what they've got ("You found the one bad habit the best server in Miyagi has got." "You sat next to me with it for a whole set." "And then you stood in a hallway with the man himself and kept it."). "What did he want?" "To see how my eyes were. He gave me a melon soda." "A melon soda." "It was cold. For my eyes. I didn't give him anything back." Ukai laughs once through his nose: "Good." The tell stays in Nagi's notebook, told to nobody else: "Spring High qualifiers. If we get far enough, we see that serve again in October. If nobody's told him by then, he'll still be looking at the gap." (Seijoh never reaches the Spring High nationals in canon; the payoff is the Miyagi qualifiers.) "Stop saying sorry... Next time, me first. Before your notebook. Before anybody. Got it?" (Dec 4 number rule: the ledger's "me 1st" is spelled out; same words.) "Go home. Sleep."
 - Dad walked over with the big black umbrella (the house is a twenty-minute walk from school, ch 1; Ganesh, Dec 15; Dad never drives where he can walk) and held it tilted over Nagi; his left sleeve got soaked. Waited for the green man at the empty crossing by the post office. "Did you eat?" "Ginger pork. Tanaka-senpai gave me some of his." "Mm."
 - Mom at the door; Dad: "Mm." Mio had left frozen edamame on a folded dish towel on the table half an hour earlier ("She said you'd need it for your eyes."). Dad had called Mom from the station: "He'll tell you." Nagi told Mom everything, then "It's happened four times. Since April... if it happens again like this, I get an MRI." Mom will take him on Wednesday. Mom: "I know you're happy. Since April. I didn't know you could be happy like this. You weren't, before... You can keep playing. But you tell me... the same day. Promise me." (Dec 4: was "I'm not telling you to stop. But you tell me."; reworded to clear the negative-parallelism rule, same meaning.) "I promise."
 - **Mio's terms:** Nagi can't promise never; Coach's hand-up rule and Mom's promise. Mio: "If you put your hand up, you come off. So you can't do it." "...Unless I put it up after." "After still counts. If you tell me after. All of it. What it was like, and how long, and where it hurt." If he doesn't tell: Mio wins 5 puddings (prose: "Then I win. Five puddings."). Pudding cup on his head like a crown; "That's for holding. Put it back in the fridge." "Go to bed. You smell like a restaurant." Mio was on the stairs when he told Mom.
@@ -6028,7 +5964,7 @@ The article moved on to the girls' final.
 
 Nagi read it twice. Then he folded it back along Dad's creases and put it beside his bowl.
 
-*So I'll fix the looking thing tonight.* Whether Oikawa had stopped looking at the gap before he served, and whether it had made any difference against a left-handed ace with that arm, the paper didn't say.
+Nobody had told Oikawa about the gap. Whether he'd found it for himself by now, and whether it would have made any difference against a left-handed ace with that arm, the paper didn't say.
 
 "Is that the face one's team?" said Mio, across the table.
 
@@ -6309,7 +6245,7 @@ Then he looked at the phone again, at *several sets a day*, and read it over and
 **Continuity (ch 35)**
 
 - Nagi POV, Wednesday to Thursday night.
-- Wednesday breakfast: Dad kept Tuesday's paper, folded to the article: Shiratorizawa beat Aoba Johsai in Monday's Miyagi Inter-High final; grainy photo of Ushijima Wakatoshi (third year), left arm back; one line for Aoba Johsai: *led by captain and setter Oikawa Toru, lost 22-25, 23-25.* (Dec 4: was "pushed the 1st set to deuce"; the bible's Nov 13 canon fix: the final is 22-25, 23-25 with no deuce, "(ch 33)".) Whether Oikawa fixed his tell is unknown. Mio: "Good." (natto) "He gave me a can of melon soda afterward." "I know. I drank it." Nagi: "Thanks, Dad. For keeping it." "Mm."
+- Wednesday breakfast: Dad kept Tuesday's paper, folded to the article: Shiratorizawa beat Aoba Johsai in Monday's Miyagi Inter-High final; grainy photo of Ushijima Wakatoshi (third year), left arm back; one line for Aoba Johsai: *led by captain and setter Oikawa Toru, lost 22-25, 23-25.* (Dec 4: was "pushed the 1st set to deuce"; the bible's Nov 13 canon fix: the final is 22-25, 23-25 with no deuce, "(ch 33)".) Nobody has told Oikawa about his gap tell (Dec 17: the ch 32 trade is cut); whether he's found it for himself is unknown. Mio: "Good." (natto) "He gave me a can of melon soda afterward." "I know. I drank it." Nagi: "Thanks, Dad. For keeping it." "Mm."
 - Mom works an office job (navy cardigan, white blouse, ID lanyard); met Nagi at the ticket gate at 3:58, watched his feet, turned for the gate.
 - Clinic, Wednesday 4:30: chart to the bottom line; near point much closer; **the fly stood up off the page**. Depth back; the muscles that turn the eyes inward "still a bit weak" (Dec 4: was "Convergence is still a bit weak"; plain words, ch 32's own phrase); **no MRI for now** (same-day scan if it happens like Sunday again). **Cleared:** light practice from Monday; nothing hard till the end of next week; screens one hour a day, not before bed. Doctor: "Your husband and the little one were very good."
 - **Warning sign:** burning, then pressure, then depth. Doctor: "Stop at the burning. Every time." Nagi: the burning came on the first serve he took at 17-20 (Oikawa's, which he passed for 18-20; before the line shot, before the block); he held on eleven rallies (17-20 to 25-23, ch 29).
@@ -6324,7 +6260,7 @@ Then he looked at the phone again, at *several sets a day*, and read it over and
 - Hook: Takeda's group-chat message at 10:52 p.m.: *Everyone! I have just got off the phone with Nekoma High School!* ... "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day". Nagi had used half of his hour of screen time (ch 36: "half the hour"). Details (dates, the exam condition) come in ch 36. (Dec 4: was "ch 29", the old number; CHAPTER_MAP.md: old 29 = Nov 14 ch 34 = current ch 36 "Invitation".)
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (one article, first try, third year, one sentence, twice, four o'clock "at four", first, eleven rallies, two, one thumb, two stations, first time, twenty meters, first water break, "Five.", "Three?", three of them, a hundred, first, two passes, third years, two coats on one hook, seven months, two hundred, three more, second setter, first year, thirty-one pages, three on three, first blank page, twenty, four lines, "play all three sets" (ch 32's draft), second, third, fourth). Kept as digits: clock times (4:30, 3:58, 4:50, 5:40, 10:52), scores (18-20, 22-25, 23-25), "120 yen", the notebook lines (*13 is saving it for the end.*, *Tell Coach 1st.*, *Play all 3 sets.*). Fixes: the tics "for a while" (Hinata and Kageyama's quick) and "for a long time" (the last line); "the way he'd go through a rally on tape" is "the way he'd go back over a rally" (the "on tape" tic); "before the block, before the line shot" is "before the line shot, before the block" (ch 29's order: line at 19-20, block at 21-20); the concession pivot "And none of that was why he was standing there with his hands gone tight on the notebook." is "His hands were tight on the notebook."; "which was true, in its way" was cut to "which was true" (05 audit), and on Dec 12 cut entirely (D035-03, no near-truths: Nagi now says "Since you need it."); Asahi's sums line in plain words; "waiting where she'd been put" is "right above the bench" (ch 30: Mio chose the spot so he could find her); "sat behind glass" is "sat on the bench" (ch 29's draft dropped the glass setup); "20 minutes of his hour" is "half of his hour" (ch 36's "half the hour", 05 audit).
 - The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. The costs stay physical: the fly test, depth back, eye muscles still weak, burning, pressure, then depth; screens limited. Thursday's Tanaka read is hearing. The notebook line *Build the map so I don't need the eye.* No image, no "ghost".
-- Cultural references (grepped arc1, arc2, arc3, revised/): natto and taiyaki are first uses in the book, glossed in planning/publishing/GLOSSARY.md and not in the prose (Dec 11 rule); Spring High is named first by Ukai in ch 33 and explained here (Dec 4). Observation Haki no longer appears in this chapter (Dec 12, E035-01: "Best eyes in the gym"). Earlier or plain: konbini (ch 1), Inter-High (ch 10), the three on three (ch 3), Observation Haki and One Piece (ch 5), the MRI (ch 32, "a scan"), the Center Exam book (ch 34), senpai, -san, sensei, the platform (ch 1 and 2), the old quick, the group chat, melon soda.
+- Cultural references (grepped arc1, arc2, arc3, revised/): natto and taiyaki are first uses in the book, glossed in planning/publishing/GLOSSARY.md and not in the prose (Dec 11 rule); Spring High is named first by Ukai in ch 33 and explained here (Dec 4). Observation Haki no longer appears in this chapter (Dec 12, E035-01: "Best eyes in the gym"). Earlier or plain: konbini (ch 1), Inter-High (ch 10), the three on three (ch 3), the MRI (ch 32, "a scan"), the Center Exam book (ch 34), senpai, -san, sensei, the platform (ch 1 and 2), the old quick, the group chat, melon soda.
 - No status card.
 
 ## Chapter 36: Invitation

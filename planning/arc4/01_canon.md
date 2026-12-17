@@ -22,14 +22,14 @@ Quotes are paraphrases. **Write fresh lines for canon characters in the fic's vo
 ## 0. Corrections and flags for the bible (read first)
 
 1. **Johzenji: who replaced Kageyama.** The bible's Arc 4 row says "Kageyama nosebleed, Narita in". The web confirms the nosebleed: Kageyama blocks Futamata's spike with his face, and the block works [web: johz]. A snippet has **Narita talking to Tanaka from the bench** ("he's the same way sometimes") [web: johz]. My memory is that **Sugawara** came in to set while Kageyama's nose was treated, a setter for a setter [memory]. **Flag: change the row to "Suga in (check)"**, or leave it open until someone can open the wiki page.
-2. **Shiratorizawa set 3: 18-25 or 20-25?** The bible has 18-25. One snippet (the Wikipedia season 3 summary of ep 5) says Karasuno lost set 3 **20-25** [web: s3wiki]. No snippet gave 18-25. My memory leans toward 18-25 [memory, unsure]. **Flag both numbers.** If Nagi changes this set anyway, the canon number doesn't matter.
+2. **Shiratorizawa set 3: 18-25 or 20-25?** (Dec 17: resolved, 20-25 per the wiki and c 150 to 189; bible corrected) The bible has 18-25. One snippet (the Wikipedia season 3 summary of ep 5) says Karasuno lost set 3 **20-25** [web: s3wiki]. No snippet gave 18-25. My memory leans toward 18-25 [memory, unsure]. **Flag both numbers.** If Nagi changes this set anyway, the canon number doesn't matter.
 3. **Semi's height is 179.5, not 177** [web: semi]. The bible's Shiratorizawa table says 177.
 4. **Ohira is a 3rd year, wing spiker and vice captain, 182.7 cm** [web: ohira]. The bible has "?" for his year and height.
 5. **Washijo's height (~160) has no source** [memory]. A snippet confirms only that his own playing career was cut short because he was small, and that this is why he wants tall, powerful players [web: washijo]. MAL lists him as 71 years old [web: washijo].
 6. **The Ushijima block in set 2.** The Wikipedia season 3 summary says **set 2 (31-29) ended on Tsukishima blocking Ushijima** [web: s3wiki]. Another snippet describes Tsukishima getting a good block position on Ushijima "toward the end of a disastrous first set" [web: s3block]. ANN describes a *tired setter* (Shirabu) opening the chance Tsukishima had been waiting for [web: ann]. My memory puts Tsukishima's big "fist pump" kill block in **set 3**, a little before the finger injury [memory, unsure]. **So there are at least 2 Ushijima blocks, the set 2 closer [web] and a set 3 roar [memory].** Both are Tsukishima's (protected).
 7. **When Tsukishima got hurt.** One snippet says Shiratorizawa led **8-4 when Tsukishima left the court** [web: s3block]. One fan summary has him going to the infirmary to get his finger put back in place and taped [web: s3block]. Another says he comes back "just as Shiratorizawa gets to match point" in **set 5** [web: s3sub]. I read that as: hurt in set 3, out for the rest of set 3 and all of set 4, back near the end of set 5 [web+memory]. One review says the injury came "near the end of the match" [web: s3block], which is looser. Treat the 8-4 as the score in set 3 [unsure that it was set 3 specifically].
 8. **Kageyama off for Suga against Shiratorizawa.** One snippet says the ep 7 opening has Ukai seeing that Kageyama is exhausted and putting Sugawara in [web: s3sub], with a note that the deciding set only goes to 15. My memory is that this was a **double switch** (Suga plus a wing for Kageyama plus the opposite) [memory]. It was a tactical rest, and Kageyama came back.
-9. **The bible lists the canon chapter range for the final as "170 to 188".** No snippet confirmed it. Snippets about the volume pages were muddled (one volume page lists ch 136 to 143 for volume 16, while its navigation bar suggests 172 to 180) [web: vols]. **Every chapter number in this report after ch 104 is [unsure].**
+9. **The bible lists the canon chapter range for the final as "170 to 188".** (Dec 17: resolved, the wiki says c 150 to 189; bible corrected) No snippet confirmed it. Snippets about the volume pages were muddled (one volume page lists ch 136 to 143 for volume 16, while its navigation bar suggests 172 to 180) [web: vols]. **Every chapter number in this report after ch 104 is [unsure].**
 10. **The round 1 bye is confirmed. The reason is not.** The wiki calls Ohgiminami "the second round and Karasuno's first match" of the Spring High preliminaries [web: ohgi]. So Karasuno had a bye in round 1. The bible gives the reason as "Inter-High top 16". In the Inter-High, Karasuno won 2 and lost the 3rd match (to Seijoh) [web: format], which fits a top 16 finish. No snippet ties the bye to that result [unsure].
 
 ---
@@ -147,7 +147,7 @@ What's solid is thin. The web didn't return any plot content for ch 98 [web: ch9
 
 - **Bible fix:** Yahaba is 181.9 by one database [web: seijohroster]. Numbers for Watari and the 1st years are [memory].
 
-### 4.6 vs Shiratorizawa (final, best of 5): **won 3-2, 16-25, 31-29, 18-25 or 20-25, 29-27, 21-19** [web: shira and others]
+### 4.6 vs Shiratorizawa (final, best of 5): **won 3-2, 16-25, 31-29, 20-25, 29-27, 21-19** (Dec 17: set 3 is 20-25 per the wiki) [web: shira and others]
 
 Win confirmed: "Karasuno push through and win 3:2" and become Miyagi's representative [web: format].
 
@@ -205,7 +205,7 @@ Kawanishi and Yamagata didn't show up in any snippet [unsure on numbers and heig
 | vs Johzenji (Kageyama nosebleed, Narita in) | Nosebleed confirmed [web]; **"Narita in" is suspect, likely Suga** [memory]; 25-21 confirmed, set 2 25-20 or 25-22 [unsure] | No hook yet. Space for one: Johzenji's free play against the analyst |
 | vs Wakutani South (Daichi hurt, Ennoshita leads) | **25-20, 20-25 confirmed**; set 3 25-23 unconfirmed; Daichi and Tanaka collide [web] | "Ennoshita's leadership stays his; Nagi takes back-row receive." Good. Watch for Nagi's receiving stealing Ennoshita's late saves [web], which are his |
 | vs Aoba Johsai (Kyoutani debut, Yamaguchi floats) | 2-1 and 25-23 confirmed; Kyoutani in for Kunimi in set 1 confirmed; Yamaguchi pinch serving at the end of set 2 confirmed; 26-28 and 26-24 unconfirmed [web] | The row has no hook. Oikawa's "play all 3 sets" (ch 25) makes this the natural place for Nagi's 1st full 3 set match that counts |
-| Final, ch 170 to 188 (Tsukishima blocks Ushijima, Hinata blocks Ushijima) | 16-25, 31-29 [web]; set 3 **18-25 or 20-25**; 29-27 [web]; 21-19 [web]. "Hinata blocks Ushijima" [memory]; Hinata's face stop [web]. **Chapter range unconfirmed** | "Nagi vs Tendou's guess block." Good, and it fits the rule that the eye reads setters (Tendou guesses the setter; Nagi can see the setter too). "Flickers come more often" fits Arc 4, where the eye is still a probability event (CORE, Dec 14) |
+| Final, ch 150 to 189 (Tsukishima blocks Ushijima, Hinata blocks Ushijima) | 16-25, 31-29 [web]; set 3 **20-25** (Dec 17, wiki); 29-27 [web]; 21-19 [web]. "Hinata blocks Ushijima" [memory]; Hinata's face stop [web]. Chapter range c 150 to 189 (Dec 17, wiki) | "Nagi vs Tendou's guess block." Good, and it fits the rule that the eye reads setters (Tendou guesses the setter; Nagi can see the setter too). "Flickers come more often" fits Arc 4, where the eye is still a probability event (CORE, Dec 14) |
 
 ---
 
@@ -214,10 +214,10 @@ Kawanishi and Yamagata didn't show up in any snippet [unsure on numbers and heig
 1. Johzenji set 2's final score (25-20 vs 25-22), and **who replaced Kageyama** (Narita in the bible, Suga in my memory).
 2. Wakutani set 3's **25-23**, its last point, and when Daichi came back.
 3. Seijoh set 2's **26-28**, set 3's **26-24**, and who scored their last point (Hinata is likely).
-4. Shiratorizawa set 3: **18-25 vs 20-25**.
+4. Shiratorizawa set 3: **18-25 vs 20-25**. (Dec 17: resolved, 20-25 per the wiki and c 150 to 189; bible corrected)
 5. The exact rally that ended set 5, and the scores when Tsukishima returned and when Suga came on.
 6. Who played middle while Tsukishima was out (Yamaguchi or Narita).
-7. Any chapter number after ch 104, including the bible's "170 to 188" for the final.
+7. Any chapter number after ch 104, including the bible's "170 to 188" for the final (Dec 17: that one is resolved, c 150 to 189).
 8. The calendar dates for both stages. Only "October" for the 2nd stage is backed [web], and not strongly.
 9. The reason for the round 1 bye (Inter-High top 16).
 10. The 16 team structure of the October round (a fan novel only).
@@ -235,7 +235,7 @@ Kawanishi and Yamagata didn't show up in any snippet [unsure on numbers and heig
 3. **Daichi out against Wakutani.** Does Nagi come on too (for Daichi's back row receive), or only Ennoshita? If both, Ennoshita has to keep the leadership beat and his late saves.
 4. **Nagi's 1st full 3 set match "that counts."** Seijoh (Oikawa's line from ch 25) or the final (5 sets)? Both can't be the 1st.
 5. **Tsukishima's injury in set 3.** Canon puts a middle on court for set 4 and Hinata alone against Ushijima. Does Nagi start set 4 in a reshuffle (wing), and how does he stay clear of "Hinata vs Ushijima"?
-6. **Set 3 of the final: 18-25 or 20-25?** Pick 1 and mark it in the bible's timeline.
+6. **Set 3 of the final: 18-25 or 20-25?** Pick 1 and mark it in the bible's timeline. (Dec 17: resolved, 20-25 per the wiki and c 150 to 189; bible corrected)
 7. **The October gap.** Canon shows very little of it. How many chapters does the fic spend there on the ace program (weight room, reach, jump float, the knee)?
 8. **"1 more" timing.** Set 4 of the final (29-27) is canon's high point, and Hinata owns its last ball. Nagi's 1st "1 more" probably wants a different tight set: set 2's deuce (31-29) or late in set 3 against Seijoh.
 9. **Tendou.** How much does Nagi's eye "see" against a guess blocker? (By the author's rule it reads hitters and setters. Tendou is a blocker, so the eye shows Shirabu, and Tendou is the one thing it can't read: a good beat if he guesses Nagi.)
