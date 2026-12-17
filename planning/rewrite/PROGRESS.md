@@ -127,3 +127,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Ch 52 "The last game" (Dec 17): H-096, H-097 (13-13; the 15-17 block is Hinata's); gate run, 13 invented beats cut; check 1 54 OK, CRLF OK.
 - Ch 53 "Last ball" (Dec 17): H-098, H-099, KNOCK_ON #12 (no callback here), eye cost to heavy; gate run, 9 invented beats cut (incl. a near-truth); check 1 54 OK, CRLF OK.
 - Ch 54 "Barbecue" (Dec 17): H-014, H-100, H-101, H-102, KNOCK_ON #7, GENIUS_GAP, FAMILY; gate run, 10 invented beats cut (incl. a near-truth); check 1 54 OK, CRLF OK. Arc 3 chapters done.
+- Arc 3 recheck and summary (Dec 17): ARC_3_RECHECK.md (all Arc 3 findings fixed in the book, zero open; H-102 plan part, H-104, KNOCK_ON #7 and #21 left for prompt 06); ARC_3_FOR_GANESH.md; handofff.md Arc 3 line and Next. Hard stop for Ganesh's reading.
