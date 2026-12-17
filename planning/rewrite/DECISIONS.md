@@ -49,3 +49,19 @@ One or two lines each: date, prompt, file, the options, the choice, why. "Left f
 - Found while logging: handofff's prompt series line read "Kiyose Nagi becomes Kiyose Nagi", a slip from the rename commit 252cc2b. Now "Kiyose Sho becomes Kiyose Nagi".
 - Dec 17, H-024 (roster size), settled at Ganesh's request: not a hole. The Yamagata high school federation's April 2013 notice (sources/H25rule_kaisei-renraku.pdf) treats up to 14 players on the score sheet as normal and doesn't list roster size as a 2013 change, so 14 was most likely the 2012 limit too. The FIVB 2009-12 cap of 12 (4.1.1) and the 2017 Inter-High's 12 were weighed; Japan's high school matches ran domestic rules. No 2012 Miyagi rule found. Jersey 13 stays; no story change.
 - Dec 17, H-024, Ganesh's decision: a thirteen-player Karasuno roster with jersey 13 is legal in every tournament in the book, the Spring High nationals included. Closed; no story change, no line explaining it.
+
+## Prompt 04: rewrite design (Dec 17, 2026)
+
+### Ganesh's answers to prompt 03's "Left for Ganesh" (Dec 17, about 3:09 PM IST; his calls, logged here and placed in design/CHAPTER_MAP_V2.md)
+- Ganesh's decision, H-068 (Shinzen): keep canon's win. Canon results are fixed. Hinata's quick ends it, as in canon, and the notes that say otherwise get fixed (arc3.md continuity notes at about lines 977, 1886, 4423).
+- Ganesh's decision, H-047 (ch 29 set-point read): give it back to Kageyama. Nagi carrying set 2 doesn't need it.
+- Ganesh's decision, H-027 (Tanaka's foot lesson): shrink it to Nagi watching Tanaka's feet. The line shot stays Tanaka's.
+- Ganesh's decision, H-055 (Hinata's eyes-open ask): Hinata's own memory carries it. At dinner Nagi says only that he saw it too late.
+- Ganesh's decision, H-102 to H-104 (Satoshi's world): ch 52 drops "Sendai" and keeps "A long time ago" and "Nobody's heard of him". Cut the Arc 4 hook where Hinata asks about Tokyo; add "nobody looks him up" to the Arc 4 continuity. H-103: one quiet beat in Arc 1: Nagi looks once for Satoshi's club, his team or a name he knew, finds only strangers, and stops looking. No explanation; sad and small, the moment he learns the old life is truly gone. "Osaka image" becomes "Sendai image".
+- Ganesh's decision, H-105 (camp dates): the book is what readers have, so the bible now matches the book: midnight bus Fri Jul 20, camp Sat Jul 21 to Sat Jul 28, eight days counting arrival (d9d254b, with a matching note in planning/arc4/10_structure.md).
+- H-024 is already logged above (Ganesh's decision, closed); not repeated.
+
+### How prompt 04 is run
+- Ganesh's updated prompt 04 (fix every finding, Major, Minor and Cosmetic, creatively; never damage what a fix touches) is the version in the repo (ff90d8e); this thread works from it.
+- The book was read in full for this prompt by six helper readers (one per run of chapters), each writing a chapter-by-chapter digest (scenes, who walks out bigger, genius-gap evidence, Hinata, Ukai's decisions, family, Satoshi, the eye, plants and payoffs, weak spots). The designer read all six digests and the audit, and went back to the chapter text wherever a design call rests on a line.
+- 00_START_HERE rule 3 says rewrite/v2 is created in prompt 04; prompt 04 step 5 says not to create the rewrite branch before Ganesh approves. Prompt 04 is the later, narrower instruction, so no branch is made here; prompt 05 makes it.
