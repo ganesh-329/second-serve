@@ -82,4 +82,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Arc 1 approved by Ganesh with no further notes (Dec 17, 7:38 PM IST); his notes and fixes logged in planning/rewrite/notes/ARC_1_NOTES.md. Arc 2 run started; main has nothing new since the last merge (8d64b2c already in rewrite/v2) (e54aea8).
 - Step 1 done: cards for ch 21 to 37, three match cards (Tokonami, Date Tech, Seijoh), seven rotation logs (all pass, both teams tracked), README calendar, NOTICERS Arc 2 plan (756afd7).
 - Ch 21 "Bracket" rewritten (REVISE): Daichi's count of six, Ukai's fifty a day, Tanaka finds the foot himself (H-027), hook on Ukai's clipboard; checker fixes in DECISIONS.md; KNOCK_ON #10 added (f43ccbc).
-- Ch 22 "Don't wave goodbye" (LIGHT): KNOCK_ON #1 (Yamaguchi set the bus stop himself), H-028, the jump float new to Nagi's arm; checker found no must-fix (this commit).
+- Ch 22 "Don't wave goodbye" (LIGHT): KNOCK_ON #1 (Yamaguchi set the bus stop himself), H-028, the jump float new to Nagi's arm; checker found no must-fix (f68dc42).
+- Ch 23 "Fly" rewritten (REVISE): Tsukishima's blocking drill ("So are your eyes."), Ukai at Sakanoshita, Mom's July exam on the eve; KNOCK_ON #11 for ch 27 (this commit).

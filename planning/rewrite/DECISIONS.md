@@ -262,3 +262,11 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **H-028:** Shimada's "I saw you skip it last time." (last Sunday was the camp).
 - **The jump float is new to Nagi's arm** (SIDE_STORIES risk): "It was his third Sunday trying the jump float." Not "floats": Nagi has served a plain standing float since ch 4.
 - **Checker fixes taken:** two cartons of milk (no dangling "other hand"); "before nine" to square with "early again"; "only" dropped so the count doesn't read as an excuse.
+
+### Ch 23 "Fly"
+- **Tsukishima's find (SIDE_STORIES):** in Ukai's one-on-one blocking drill, "You keep looking at my hands." "They're early." "So are your eyes." Nagi looks at the gap before he hits it; Tsukishima waits three days, then uses it. His opener was changed from "What are you looking at?" so it doesn't copy Tanaka's ch 21 line. It reads as a limit, never praise (NOTICERS).
+- **Ukai at Sakanoshita (UKAI):** three lineups crossed out, "Buy your bun and go."; set on Thursday May 17 so Suga's Saturday "Same lineup as Nekoma" answers it.
+- **Mom's July exam (FAMILY):** shown at the table on the eve; Mio's pudding question; Nagi hadn't known, because she is in bed by the time he gets home.
+- **Length kept short (about 1,630):** a breather before six chapters of matches; the checker found nothing missing.
+- **Checker fixes taken:** the opener above; "Behind Tsukishima"; "lunch long gone"; Suga's question mark; one of two "looked up" beats cut; the funeral thought now one direction ("For this he had nothing."). The ch 27 clash went to KNOCK_ON #11.
+- **Ch 22 block's Next line** now names the drill and the eve.

@@ -677,11 +677,53 @@ Tsukki never asked what anybody was doing. Yamaguchi stood on the step and read 
 - **The pressure serve at "twenty-four all"**: perfect toss; the arm follows through ("the way you'd wave goodbye to somebody at a station"); the ball spins and flies dead straight with no wobble, so Nagi passes it easily, clean and high toward the light pole. "It didn't wobble... That one was easy." Yamaguchi understands the serve failed (spin = easy to pass; first serve's dip is the contrast). Shimada: "You waved goodbye... Smack it and freeze, remember? Your arm didn't freeze." "Your hand got scared and tried to help... That's the part I can't teach you out here. Nerves only really come in a gym. When they come, remember what your arm just did." The tape stays ch 32's alone (ch 32's serve is a true float with no spin that hits the tape: a different failure).
 - Sports drinks out of date tomorrow. Nagi: "See you tomorrow."
 - For ch 59 (Arc 4, not written): Nagi has asked Yamaguchi for help with the toss before, so the ch 59 spec's "surprised to be asked" needs rewording.
-- Next: Ch 23 "Fly" (Nagi), the last Saturday before the prelims.
+- Next: Ch 23 "Fly" (Nagi), the weeks before the prelims: the blocking drill with Tsukishima (May 14 to 16) to the eve, Friday June 1.
 
 ## Chapter 23: Fly
 
-On Saturday, Kageyama stood at the net after practice holding a ball and staring at Nagi until Nagi understood he was being invited.
+Ukai's answer to Date Tech was a drill. One hitter and one blocker, Kageyama setting from the middle, and everybody else standing behind the blocker to see what got through. He paired them by height. So for the third week of May, Nagi spent twenty minutes of every practice across the net from Tsukishima.
+
+Tsukishima blocked without hurrying and without a sound, which was how he did everything. He went up a little before the hitter did, with his hands already reaching over the tape, and waited there for the ball to come to him.
+
+Nagi saw it on Monday. On Tuesday he hit two of Kageyama's sets off the outside of Tsukishima's left hand, because the hand was there early and he could aim at it.
+
+On Wednesday Tsukishima landed after the second one and stayed at the net.
+
+"You keep looking at my hands."
+
+"They're early," said Nagi.
+
+Tsukishima watched him through the net. Behind Tsukishima, Yamaguchi stopped with a ball halfway to the basket.
+
+"So are your eyes," said Tsukishima.
+
+Kageyama set the next one, high on the left. Nagi went up and looked for the gap beside Tsukishima's right hand, and Tsukishima's right hand moved into it. The ball hit his palms and came straight down on Nagi's side of the net, next to Nagi's foot.
+
+Nagi stood and looked at it.
+
+He'd looked at the gap before he hit it. He did it every time. For three days he'd been showing Tsukishima where the ball was going, and Tsukishima had waited until today to use it.
+
+"Next," said Tsukishima, to Kageyama.
+
+---
+
+On Thursday Nagi did his fifty after practice and walked down the hill at eight with his legs heavy and lunch long gone. Sakanoshita's lights were still on.
+
+Through the window he could see Ukai at the counter. Most nights he sat there with a magazine. Tonight there was no magazine. There was the clipboard, a stack of old video tapes with handwritten labels, and three sheets of paper with six names on each, every name crossed out. Ukai had a pencil in his teeth and a fourth sheet in front of him, and he wasn't writing on it.
+
+Nagi went in. The bell over the door rang.
+
+Ukai looked up. Nagi's eyes went to the sheets. From the door he couldn't read a single name, and he didn't try.
+
+"Coach. About the lineup..."
+
+"Buy your bun and go."
+
+Nagi bought a meat bun and went.
+
+---
+
+On the last Saturday before the prelims, Kageyama stood at the net after practice holding a ball and staring at Nagi until Nagi understood he was being invited.
 
 He set him ten in a row on the left. High, perfect, the kind of set Satoshi used to dream about at twenty, when his knee still worked.
 
@@ -757,9 +799,9 @@ Sugawara looked up.
 
 Sugawara folded another square and put it on the pile.
 
-"No, you're right," he said. "If it didn't bother me, I wouldn't be ready, would I."
+"No, you're right," he said. "If it didn't bother me, I wouldn't be ready, would I?"
 
-Sugawara looked up at him. Then he flicked him in the forehead, hard.
+Then he flicked Nagi in the forehead, hard.
 
 "Fold faster," he said, smiling. "You're terrible at this."
 
@@ -779,7 +821,7 @@ The end of the banner kept curling up off the floor. Nagi crouched and pressed t
 
 Kiyoko looked up at him. "Thank you."
 
-*Satoshi had kept a joke ready for his own funeral,* Nagi thought. *He never got to use it. And for this he had nothing, absolutely nothing.*
+*Satoshi had kept a joke ready for his own funeral,* Nagi thought. *For this he had nothing.*
 
 He nodded and kept his hand on the corner.
 
@@ -807,7 +849,7 @@ Tanaka got up so fast he nearly took Nishinoya with him.
 
 ---
 
-At home, Mio was crossing out June on the fridge calendar in red marker. Every day. Including the ones that hadn't happened yet. Her magnet sat on August like a flag.
+At home, his mother was at the kitchen table with a thick book open in front of her and a pencil behind her ear. Mio was crossing out June on the fridge calendar in red marker. Every day. Including the ones that hadn't happened yet. Her magnet sat on August like a flag.
 
 "Summer starts in July," she informed him. "You still have time to quit."
 
@@ -825,9 +867,23 @@ Mio turned around with the marker. "...Teacher says July."
 
 "That's not how it works."
 
-"Mio," said their mother, from the stove.
+"Mio," said their mother, from behind her book.
 
 "I'm helping him," said Mio, and went back to crossing out days.
+
+Nagi glanced at the book. It was all columns of numbers, with a page of her own small handwriting tucked in the middle.
+
+"What's that, Mom?"
+
+"July," said his mother.
+
+"It's a test for her work," said Mio, over her shoulder. "Is there a pudding in it?"
+
+"If I pass, there's a little more money in it."
+
+"That's a pudding," said Mio.
+
+His mother laughed and wrote something in the margin. Nagi hadn't known about the book. He came home at nine most nights now, and by nine she was in bed.
 
 At dinner, his father passed the rice and asked one question.
 
@@ -861,28 +917,19 @@ He tapped the pen in the middle of the box, once, and left a small dot.
 
 *Shut up, Satoshi,* thought Nagi, and set his alarm for 4:15.
 
-**Continuity (ch 23, rewritten dialogue-first)**
+**Continuity (ch 23)**
 
-- Canon covered (between Nekoma and the prelims): Ukai becomes the official coach; the bracket (Tokonami, then Date Tech, then probably Seijoh; Shiratorizawa and Ushijima at the top); Ukai lays out Date Tech's Iron Wall; Hinata and Kageyama's endless racing; Yamaguchi secretly practicing his float serve (with Shimada on Sundays, per ch 15); Kiyoko's old "飛べ" (Fly) banner, mended, unrolled on the gym floor; Kiyoko's "Good luck"; Tanaka and Noya collapse crying.
-- Invented or unverified: banner and "Good luck" timing (last practice); the local channel's 5 p.m. rerun of last year's prelims; Kageyama's extra sets to Nagi; Ukai's sandals and unlit cigarette.
-- Ukai goes official: "Don't." "I haven't said anything, Coach." "I was going to say congratulations." "Congratulations first. Then 'I told you so.' I have manners." Tanaka: "He has NO manners." Suga: "He just uses them as weapons." Daichi: "Twenty laps." "For manners?" "For timing." Hinata and Kageyama hijacked the laps into a race.
-- Nagi's Date Tech read: "I think he guesses early... The other two close in beside him like a door... a gap next to him once a set, maybe twice." Source: "Television." Also taped twenty minutes of a cooking show (meat and potato stew); Takeda wants to know. Ukai: "Don't be good at things I didn't teach you." "Then teach me faster, Coach." Ukai: receive every day. Tsukishima: "Teacher's pet." "Yes. Coach, can I start tonight?" Yamaguchi: "Sorry, Tsukki."
-- Asahi on Date Tech: "Y-yeah. Smash." (Nagi: "That was not the voice of a man about to smash anything.")
-- Ennoshita feeds: "Shoulders." "Your shoulders are early." Narita reports, Kinoshita counts sins ("Somebody has to. I had twelve yesterday."). "That one was personal." "That one was a free ball. You'll get four of those against Date Tech." Eleven shanks. "Narita-san, you're my favorite." "I didn't do anything." "That's why." Ennoshita: "I watched you take my spot. You were stiff the whole first set." "I was. I wiped my hands on my shorts fourteen times." "Thirteen." "I had a lot of time on the bench. Eat more." Narita: "You sound like my mom." "Your mom's right too."
-- Tanaka's foot thing: "Your left foot is the liar... Foot says cross. Hand says line." Tanaka: "Foot lies. Hand tells the truth." ninth try down the line; "Did that count?" "IT COUNTS!" Tanaka at the gym before Nagi every day ("I LIVE here now."). Tanaka blocked Nagi four times ("I watched your shoulders the whole time. They tell me where it's going." "What do I do about it?" "Figure it out. AGAIN."). "Don't think I'm thanking you." "Thanks." "NOTHING." Tanaka's shirt: FIGHTING SPIRIT with a backwards letter.
-- Asahi: cheese meat bun ("20 yen more. I want you to understand what you mean to me."). Asahi started to ask about being blocked; Nagi told an invented story about a 160 cm middle schooler named Kobayashi (there was no Kobayashi). "That's three." Noya has a debt notebook, "mostly drawings of Kiyoko-san."
-- Yamaguchi: "You won't tell Tsukki?" "That you've been seeing an older man every Sunday?" "IT'S SHIMADA-SAN!" "I know. I walk you there every week." "Your toss is the same height every time... I'm going to steal it." "I don't lie about data. Ask anyone."
-- Kageyama set Nagi ten: "Second step. Better." "It was still late on the sixth one." Hinata: "He didn't ask!" "He asked with his face." "Your face is always asking." "I can't SET MYSELF, BAKAGEYAMA!" Fifteen sets.
-- Suga: backup setter = fire extinguisher. "Fire extinguishers get checked every year. By law." "I did a year of soccer when I was nine. I spent most of it on the bench... The bench. Nobody's looking at you, so you can look at everybody." "A whole year on the bench." "I was very bad at soccer." "You're so weird." (Dec 12: "In a past life" is said once in the book, to Daichi in ch 2.) Suga: "It bothers me a little. The bench." "Good." Then "Sorry. That came out wrong... It bothers me too." Suga: "If it didn't bother me, I wouldn't be ready, would I." Suga flicked his forehead: "Fold faster."
-- Kiyoko banner: Nagi held the corner flat, had no joke. Tanaka/Noya: "Write it down! Date and time!" "6:42 p.m." "PUT IT IN BIG LETTERS!" Asahi cried a little too.
-- Home: Mio crosses out June; magnet stays on August. "The solstice is June 21st." "Teacher says July." "Are you going to win?" "Probably not all of it." "Then quit." "I'm helping him." Dad: "10 a.m.?" "10, Dad." "Mm." Dad tapes the sports page to the fridge under the fish magnet after dinner, Karasuno's match circled once in his pen (ch 24: "Dad's prelim schedule", "Dad's circle"). Mom: "It's one bento. It's just ambitious."
-- Notebook: bracket with notes (Oikawa starred, "dangerous" underlined twice); Karasuno's box left empty except one dot. "Shut up, Satoshi."
-- No status card.
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every spoken line kept except one cut sentence (below). This block also holds ch 21's facts (old ch 16's block); its quotes now follow ch 21's revised prose ("Twenty laps.", "twenty minutes", "That was not the voice of a man about to smash anything" (the stomachache count is gone from ch 21), "four of those", "Eleven", "fourteen times." "Thirteen.", the ninth try, "four times", "That's three.", "prelims" for "prelim highlights", "I don't lie about data. Ask anyone.") and this chapter's number words ("Second step.", "sixth one", ten and fifteen sets, "one bento", "one dot"). Kept as digits: "6:42 p.m.", "10 a.m.?" "10, Dad." (clock), "June 21st" (date, as ch 17's "May 2nd"), "4:15", "20 yen", "160 cm". Yamaguchi's Sundays with Shimada were set up in ch 15 (old ch 12).
-- Dad tapes the sports page to the fridge "after dinner" the night before the prelims (was "at 4:15 the next morning"), and Mom sets out the bigger bento box "for the morning" (was "handed him his bento"). Same facts (fish magnet, the schedule in tiny print, Karasuno's first match circled once in pen, "Is this two bentos, Mom?" "It's one bento. It's just ambitious."); it removes the flash-forward before "That night" and the second prelim morning, so ch 24's 4:15 kitchen (the katsu, the bento tied into the blue furoshiki, the tape that "overnight" curled at one corner) is the only one.
-- Nagi's line to Suga is now "Sorry. That came out wrong... It bothers me too.", and Suga makes the point himself: "If it didn't bother me, I wouldn't be ready, would I." (Dec 12; "You'd just be sitting." stays cut, a negative parallelism.) Tanaka's shirt in the bracket notes is "Tanaka's shirt with the backwards letter" (was "backwards T-shirt"; the shirt is worn the right way, ch 21, ch 39).
-- Next: Ch 24, Tokonami. Nagi's first official serve.
-- Plain English fixes (Ganesh, Dec 4 rule): Suga "said, folding the next one"; Tanaka's "legs gave out"; the funeral thought shortened; "Asahi's stomachache about Date Tech"; "Ennoshita counting Nagi's hand wipes from the bench".
+- Rewritten Dec 17 (rewrite series, prompt 05, Arc 2). Ch 21's facts now live in ch 21's own block; this block holds only ch 23.
+- Clock (2012): the third week of May, Monday May 14 to Wednesday May 16, the blocking drill; Thursday May 17 about eight in the evening, Sakanoshita; Saturday May 26 ("the last Saturday before the prelims"), Kageyama's extra sets and Suga in the club room; Friday June 1, the banner at 6:42 p.m., dinner, the notebook. The prelims start Saturday June 2; the first match is at 10 a.m.
+- **The blocking drill (SIDE_STORIES):** Ukai's answer to Date Tech: one hitter, one blocker, Kageyama setting, the rest behind the blocker; paired by height, so Nagi faces Tsukishima twenty minutes a day. Tsukishima goes up a little early with his hands reaching over the tape. Tuesday Nagi hits two off the outside of his left hand. Wednesday: "You keep looking at my hands." "They're early," said Nagi. "So are your eyes." Next ball Nagi looks for the gap beside Tsukishima's right hand, the hand moves into it, stuffed at Nagi's foot. Nagi looks at the gap before he hits it, every time; Tsukishima waited three days to use it. Last line Tsukishima's: "Next," to Kageyama. Yamaguchi sees it from behind Tsukishima. A lasting flaw: ch 27's Oikawa finds the next layer, the chin (KNOCK_ON #11).
+- **Sakanoshita (UKAI, private, seen from outside):** after his fifty, Nagi at the window at eight: Ukai at the counter with the clipboard, a stack of old video tapes with handwritten labels, three sheets of six names each, every name crossed out, a pencil in his teeth, a fourth sheet blank. "Coach. About the lineup..." "Buy your bun and go." Nagi buys a meat bun and goes. Pays off on Saturday: Suga's "Same lineup as Nekoma. Coach told me."
+- Kageyama set Nagi ten on the left: "Second step. Better." "It was still late on the sixth one." Hinata: "He didn't ask!" "He asked with his face." "Your face is always asking." "I can't SET MYSELF, BAKAGEYAMA!" Fifteen sets for Hinata.
+- Suga: backup setter = fire extinguisher. "Fire extinguishers get checked every year. By law." Soccer at nine, a year on the bench: "Nobody's looking at you, so you can look at everybody." "I was very bad at soccer." "You're so weird, Kiyose." "It bothers me a little. The bench." "Good." "Sorry. That came out wrong... It bothers me too." Suga: "If it didn't bother me, I wouldn't be ready, would I?" Flick on the forehead: "Fold faster."
+- Kiyoko's banner (canon: 飛べ, Fly), washed and mended; Nagi holds the corner flat; "Thank you." *Satoshi had kept a joke ready for his own funeral. For this he had nothing.* "Good luck." Tanaka and Noya collapse crying; "Write it down! Date and time!" "6:42 p.m." "PUT IT IN BIG LETTERS!" Asahi cried a little too. Ennoshita: "Get up, Tanaka. If you're still on the floor tomorrow, I'll have your spot." Kiyoko's choice stays her own (H-108 is fixed at camp, Arc 3).
+- **Home (FAMILY):** Mom at the kitchen table with a thick book of number columns and a pencil behind her ear: "July." Mio: "It's a test for her work. Is there a pudding in it?" Mom: "If I pass, there's a little more money in it." Mio: "That's a pudding." Nagi hadn't known: he gets home at nine, and by nine she is in bed (ch 16). Exam is Sunday July 1 (Arc 3). Mio crosses out June in red, magnet on August; "Summer starts in July." "The solstice is June 21st." "Teacher says July." "Are you going to win?" "Probably not all of it." "Then quit." Bet still two puddings (ch 24 raises it to three). Dad: "10 a.m.?" "10, Dad." "Mm." Dad tapes the sports page under the fish magnet after dinner, Karasuno's first match circled once in pen. The bigger bento box set out for the morning: "Is this two bentos, Mom?" "It's one bento. It's just ambitious."
+- Notebook: the bracket with notes (Tokonami's serve, Date Tech's wall, Seijoh with a star by Oikawa and *dangerous* underlined twice, Shiratorizawa a little bigger); Karasuno's box empty but one dot. "Shut up, Satoshi." Alarm at 4:15 (ch 24's kitchen).
+- Noticers: none praise him. Tsukishima's line is a limit.
+- Next: Ch 24 "First Official Serve", Tokonami.
 
 ## Chapter 24: First Official Serve
 
