@@ -5725,13 +5725,13 @@ The crow stayed where it was.
 
 He got to the step and put the key in the lock and turned it, and the lock went *clack*, the same as every morning. Then he turned around.
 
-He'd turned around on this step every morning since April. Unlock, turn, look down the path. Sooner or later a tall first year built like a door came up out of the blue light with a cloth bundle under one arm and his breath fogging, and saw the door already open, and said "Early," in that polite voice of his, and Tanaka said "EARLIER THAN YOU," and that was how the day started.
+He'd turned around on this step every morning since April. Unlock, turn, look down the path. Sooner or later a tall first year built like a door came up out of the blue light, with a cloth bundle under one arm and his breath fogging. He saw the door already open and said "Early," in that polite voice of his. Tanaka said "EARLIER THAN YOU," and that was how the day started.
 
 The path was empty.
 
 Coach had texted everybody last night, one line, at 10:40: *Kiyose's out till Thursday. Eyes. Doctor's orders. Nobody throw anything at his face.* Tanaka had read it in bed four times. So he knew.
 
-He stood on the step with the key on his finger and watched the bottom of the hill where the path came around by the shrine. A delivery bike went past on the road down there. The crow shifted its feet. 4:55. 4:58.
+He stood on the step with the key on his finger and watched the bottom of the hill where the path came around by the bike racks. A delivery bike went past on the road down there. The crow shifted its feet. 4:55. 4:58.
 
 At 5:00 he went in.
 
@@ -5745,9 +5745,9 @@ He got the ball cart out instead, the one with the wheel that stuck, kicked the 
 
 He threw it at the wall hard, and it came back at him, and he got under it with his arms out and passed it up. Not bad. Again. Not bad. He did it twenty times, and fourteen went where he wanted, and the other six came off his arms sideways the way Oikawa's serves had yesterday, into the boards, past the bench, into Yamaguchi's knees.
 
-Set 1, nearly every serve, Oikawa had served him.
+In set 1, Oikawa had served him nearly every time.
 
-Set 2, Kiyose had come on in Asahi-san's spot, and Oikawa had served Kiyose, because everybody knew the new guy couldn't pass. And Kiyose had passed it, and then called ball after ball for the rest of the set, until he couldn't. Tanaka had grabbed him and shaken him and yelled *What was THAT?!* and meant every word of it.
+In set 2, Kiyose had come on in Asahi-san's spot, and Oikawa had served Kiyose, because everybody knew the new guy couldn't pass. And Kiyose had passed it, and then called ball after ball for the rest of the set, until he couldn't. Tanaka had grabbed him and shaken him and yelled *What was THAT?!* and meant every word of it.
 
 Then set 3. Kiyose on the bench with a cold pack on his face. And the first serve Oikawa hit, he hit at Tanaka.
 
@@ -5827,7 +5827,7 @@ Hinata ran in with his eyes wide open and jumped. Kageyama kept the ball. Hinata
 
 "I don't know yet!"
 
-Tanaka turned back to the wall. He threw his ball at it, and passed it, and threw it again, and behind him he heard Kageyama say *again* in his flat voice and set the fast one, the old one, and Hinata go up with his eyes shut and hit it, crack, into the far wall. And again. And in between, from Hinata, nothing.
+Tanaka turned back to the wall. He threw his ball at it and passed it, and threw it again. Behind him he heard Kageyama say *again* in his flat voice and set the fast one, the old one, and Hinata go up with his eyes shut and hit it, crack, into the far wall. And again. And in between, from Hinata, nothing.
 
 ---
 
@@ -5897,35 +5897,45 @@ Kiyose stopped with the onigiri halfway to his mouth.
 
 Kiyose put the onigiri down on the lid again. He sat looking at it. Then he picked it up and took a big bite and chewed it slowly, all of it, and swallowed, and asked Tanaka whether the yakisoba bread had been hard to get.
 
-Tanaka watched him do it. He'd have bet his yakisoba bread that book had a whole page about the quick in it.
+Tanaka watched him do it. He'd have bet his yakisoba bread that notebook of his had a whole page about the quick in it.
 
 "Kiyose."
 
 "Yes."
 
-"In set 2. Iwaizumi. You looked right at his hand, and then you hit the line."
+"Yesterday, in set 1. In the timeout. I said tell me after." Tanaka folded his arms on the chair back. "It's after."
+
+Kiyose put the onigiri down.
+
+"Your arms, senpai," he said. "On Oikawa-san's serves. The ones that went sideways."
+
+"What about my arms?"
+
+"They weren't flat together. One of them was off." He shook his head a little. "I couldn't see which one. I only saw where the ball went."
+
+Tanaka looked down at his forearms on the chair back. Both of them were red from the wall that morning.
+
+"That's it?"
+
+"That's what I saw."
+
+Tanaka turned his arms over and looked at the insides. They didn't tell him anything.
+
+"And in set 2," he said. "Iwaizumi. You looked right at his hand, and then you hit the line."
 
 "Yes."
 
-"You taught me the foot thing. Remember? Six in the morning, the day after Nekoma. Foot says cross, hand says line. And I made the words for it." Tanaka leaned his chin on his arms on the chair back. "So now teach me the face."
+"Why'd you look at his hand?"
 
-Kiyose looked at him with his eyes that were still a little wrong, as if Tanaka's face were further off than it was.
+"So he'd see me look." Kiyose turned his chin a little toward the window, down and to the side. "Good blockers watch your face. Where your chin points. Everybody looks where they're going to hit."
 
-"You want me to teach you?"
+Tanaka leaned his chin on his arms. In May Kiyose had said *Your feet, senpai*, and nothing else, and Tanaka had stared at his own feet for four days until he saw it. This felt the same.
 
-"Yeah. You think I'm too proud?" Tanaka made a face. "I'll take stuff from anybody. Teach me."
+"So you look at the hand," he said slowly. "He sees you look. He moves his hand to take that shot away..."
 
-"Blockers watch your face," said Kiyose. "The good ones. They watch the ball, and they watch you. Where your chin points. Where your eyes go before you jump."
+Kiyose waited.
 
-"Okay."
-
-"Everybody looks where they're going to hit. You can't help it. So they read it." He turned his chin, a little, toward the window, down and to the side. "If you know that, you can look on purpose. Look at the hand. Let them see you look."
-
-"And the hand moves."
-
-"The good ones move it. To take the shot away. And when it moves..."
-
-"The line's open." Tanaka sat up. "So the face lies."
+"...and the line's open." Tanaka sat up. "So the face lies."
 
 "If you make it."
 
@@ -5939,11 +5949,9 @@ Kiyose almost smiled.
 
 "It only works on good blockers," he said. "And only once or twice. Iwaizumi-san told me next time he'll leave his hand where it is."
 
-"Then what?"
+"Then what?" said Tanaka. Then he answered it himself. "Then you hit the edge of it. Like you did to Oikawa at 24-23. He held his hand still, and you hit it off the edge, out. I saw his face. He laughed."
 
-"Then you hit the hand. I did that to Oikawa-san at 24-23. I looked at his hand, and he knew the trick, so he held it still, and I hit the edge of it, out."
-
-Tanaka thought about Oikawa's face at 24-23. The little laugh.
+"Yes."
 
 "And if they don't buy any of it," said Tanaka, "I just hit it harder."
 
@@ -5958,6 +5966,10 @@ The bell for the end of lunch went. Tanaka stood up and turned the chair back ar
 "Yes, senpai."
 
 At the door Tanaka gave the front row his face, the bad one, out of habit. Two of them ducked.
+
+On the stairs down he thought about April. Up on a chair in the empty gym, Tanaka had shown Kiyose the cross shot, with the wrist turned over at the end. Kiyose had hit five bad ones and then landed the sixth. It had taken Tanaka most of a year in middle school to learn that turn. Kiyose still couldn't pass very well. Everything else about the kid from April was getting hard to find.
+
+He took the last stairs two at a time. He'd just have to keep getting to the gym first.
 
 ---
 
@@ -5977,11 +5989,11 @@ His third went straight to Suga at the net, where it was supposed to go.
 
 "Find out. Back of the line."
 
-He went to the back of the line. When it came around, his first ball went sideways again. Coach served the next one. Tanaka stayed at the front and took the next three as well, without being told, and Coach let him, and served him three more, and three more, until Daichi put a hand on his back and moved him out of the way.
+He went to the back of the line. When it came around, his first ball went sideways again. Coach served the next one. Tanaka stayed at the front and took the next three as well, without being told. Coach let him. He served him three more, and three more, until Daichi put a hand on his back and moved him out of the way.
 
 His forearms were purple by five o'clock.
 
-At the water break the third years stood by the stage, the three of them, Daichi-san and Suga-san and Asahi-san, and talked low. Suga-san's bag was open on the stage beside them. Sticking out of the top of it was a thick book with a blue cover and a lot of colored tabs, and on the spine, in white letters, it said *Center Exam: English*. That was the big university entrance test, in January.
+At the water break the third years stood by the stage, the three of them, Daichi-san and Suga-san and Asahi-san, and talked low. Suga-san's bag was open on the stage beside them. Sticking out of the top of it was a thick book with a blue cover and a lot of colored tabs, and on the spine, in white letters, it said *Center Exam: English*. Third years started on books like that around now, for the university exams in January. Some of them quit their clubs to do it.
 
 When Tanaka came near with his bottle, the three of them stopped talking.
 
@@ -6061,20 +6073,23 @@ He went and got the ball.
 - Tanaka's ritual since April: unlock, turn around on the step, look down the path; Nagi arrives later ("Early." "EARLIER THAN YOU."). The key is on a red string. A crow on the gym roof.
 - **Ukai texted the team at 10:40 p.m. Sunday:** *Kiyose's out till Thursday. Eyes. Doctor's orders. Nobody throw anything at his face.* (That's how Tanaka and the others know.)
 - Tanaka alone: receive practice off the wall (14 of 20 good). Remembered: Oikawa served him in set 1, served Nagi in set 2, served Tanaka with his 1st serve in set 3; his 28-28 serve into the net.
-- **Hinata and Kageyama (canon conflict begins, theirs):** Hinata: "I didn't even see them. I was up there and I didn't see anything... I want to see... On the fast one. I want to keep my eyes open." Kageyama: "No... The fast one works because you don't look. You look, you're late." "Not the last ball." "One ball." (Dec 4 number rule; was "1 ball.") "The *LAST* ball!" Hinata ran in with his eyes open; Kageyama kept the ball (prose: "Kageyama didn't set. The ball stayed in Kageyama's hands."; the Dec 4 rewording to "Kageyama kept the ball." never landed). "I'm not setting it." "Then I'll make you." "How?" "I don't know yet!" They went back to the old quick, eyes shut, Hinata silent between balls. At afternoon practice they were in the far corner, not talking, running the old quick. [memory: in canon the eyes-open request comes later, around the Tokyo camp; here it starts early because of Nagi's dinner observation, but the fight and its resolution stay theirs.]
+- **Hinata and Kageyama (canon conflict begins, theirs):** Hinata: "I didn't even see them. I was up there and I didn't see anything... I want to see... On the fast one. I want to keep my eyes open." Kageyama: "No... The fast one works because you don't look. You look, you're late." "Not the last ball." "One ball." (Dec 4 number rule; was "1 ball.") "The *LAST* ball!" Hinata ran in with his eyes open; Kageyama kept the ball (prose: "Kageyama didn't set. The ball stayed in Kageyama's hands."; the Dec 4 rewording to "Kageyama kept the ball." never landed). "I'm not setting it." "Then I'll make you." "How?" "I don't know yet!" They went back to the old quick, eyes shut, Hinata silent between balls. At afternoon practice they were in the far corner, not talking, running the old quick. [memory: in canon the eyes-open request comes later, around the Tokyo camp; here it starts early from Hinata's own memory of the blocked last ball (H-055, Ganesh's 03 call; at dinner, ch 34, Nagi said only that he saw it too late). The fight and its resolution stay theirs.]
 - Lunch: Nagi is in class 1-5 (desk at the back by the window). Tanaka brought a yakisoba bread (6th in line). Nagi's eyes "less flat"; can read close; "The doctor said to rest them." Tanaka: "You scared the crap out of me. With the nose... Don't do that again." Nagi: "I'll put my hand up." Tanaka: "Put it up. I'll be watching for it." Nagi held back on the quick (put the onigiri down, ate it, said nothing about it).
-- **The face lesson** (Tanaka asked: "You taught me the foot... And I made the words for it. So now teach me the face."): blockers watch your face; look at the hand on purpose; the good ones move it; the line opens. Tanaka: "Foot lies. Hand tells the truth. Face lies if you make it." "That's longer." "Shut up, I'll fix it." Works only on good blockers, "once or twice" (Dec 4: was "only 1 or 2 times"); then hit the hand (Nagi did it to Oikawa at 24-23). Tanaka's own: "And if they don't buy any of it, I just hit it harder." "Yes. That works too."
+- **"Tell me after" paid (KNOCK_ON #16, ch 28):** "Yesterday, in set 1. In the timeout. I said tell me after... It's after." Nagi: "Your arms, senpai. On Oikawa-san's serves. The ones that went sideways... They weren't flat together. One of them was off. I couldn't see which one." Tanaka looks at his red forearms; they tell him nothing (he finds the arm himself on Tuesday).
+- **The face lesson is Tanaka's own find (H-027, KNOCK_ON #2 and #10):** Tanaka asks why Nagi looked at Iwaizumi's hand. Nagi: "So he'd see me look. Good blockers watch your face. Where your chin points. Everybody looks where they're going to hit." Tanaka remembers May (ch 21: Nagi said only "Your feet, senpai", and Tanaka stared at his feet for four days) and works out the rest himself: he moves his hand, "and the line's open. So the face lies." "If you make it." Tanaka: "Foot lies. Hand tells the truth. Face lies if you make it." "That's longer." "Shut up, I'll fix it." Works only on good blockers, "once or twice" (Dec 4: was "only 1 or 2 times"); Tanaka answers his own "Then what?": hit the edge of the hand, as Nagi did to Oikawa at 24-23 ("I saw his face. He laughed."). Tanaka's own: "And if they don't buy any of it, I just hit it harder." "Yes. That works too."
 - Monday practice: Ukai on a chair serving floats for an hour; Tanaka's 3rd ball went straight to Suga ("That one. What'd you do different?" "I... don't know." "Find out."); Tanaka stayed at the front of the line till Daichi moved him. Forearms purple by five o'clock.
-- 3rd years talking low by the stage; Suga's bag had a thick blue *Center Exam: English* book with colored tabs ("the big national test in January, the one third years took to get into university": first use in the book, explained in the scene, Dec 4). They stopped talking when Tanaka came near. He didn't ask.
+- 3rd years talking low by the stage; Suga's bag had a thick blue *Center Exam: English* book with colored tabs (Dec 17: the narrated definition became Tanaka's own thought, "Third years started on books like that around now, for the university exams in January. Some of them quit their clubs to do it.", which also points at the third years' choice). They stopped talking when Tanaka came near. He didn't ask.
+- **Genius gap (GENIUS_GAP.md, new paragraph, Tanaka's private POV):** on the stairs after lunch Tanaka remembers ch 3 (on a chair in the empty gym he showed Nagi the cross with the wrist turned over; five bad ones, then the sixth landed); the turn took Tanaka most of a year in middle school; "Kiyose still couldn't pass very well. Everything else about the kid from April was getting hard to find." "He'd just have to keep getting to the gym first." (Checker: "lasted about a week" cut, it clashed with "everybody knew the new guy couldn't pass".)
 - 6:15: Nagi in the doorway in uniform; Ukai: "Home. If the doctor says yes on Wednesday, you can watch Thursday." Nagi's eyes went over everything, including Suga's bag and Hinata and Kageyama not talking.
 - Tuesday 4:52: Nagi walked up the middle of the path carefully, said "Early." Tanaka didn't say "EARLIER THAN YOU." Nagi gave him a still-warm salmon onigiri and sat on the step outside to listen. Tanaka propped the door open with one of his outdoor shoes.
-- **Ending:** Tanaka's 1st pass went off sideways. Nagi, eyes shut: "That one sounded different... Flatter. Like it hit something hard. The good ones don't sound like that... I don't know which arm. I can't see." Tanaka finds it himself: the bruise on his left arm is a hand lower than the one on the right. (New: Nagi reading a pass by sound; Dec 12, Tanaka finds the arm.)
+- **Ending:** Tanaka's 1st pass went off sideways. Nagi, eyes shut: "That one sounded different... Flatter. Like it hit something hard. The good ones don't sound like that... I don't know which arm. I can't see." Tanaka finds it himself: the bruise on his left arm is a hand lower than the one on the right. (New: Nagi reading a pass by sound; Dec 12, Tanaka finds the arm. Dec 17: this answers Nagi's lunch "One of them was off... I couldn't see which one" and Ukai's "Find out.")
 - Note: class 1-5 is Yachi's canon class [memory]; keep in mind for her recruitment in the Tokyo arc.
 - Owed: Wednesday clinic with Mom (fly test); Thursday watching depends on it; the 3rd years' decision; Seijoh vs Shiratorizawa; Hinata and Kageyama's fight (theirs).
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (one finger, first year, one arm, one line, four times, two-person job, twenty, fourteen, six, first serve, one side, three-meter line, one working light, one eye, "One ball.", first-year floor, four minutes, sixth in line, two, first years, two rows up, three of them, "once or twice", two of them, one at a time, three balls, first, second, third, five, third years, three of them, one of his outdoor shoes). Kept as digits: clock times (4:51, 4:55, 4:58, 5:00, 5:12, 10:40, 6:15, 4:52, 4:53), scores (28-28, 24-23), "Set 1", "set 2", "set 3" (ch 32 to 34's convention), "Class 1-5". Narration fixes: "a tall first year built like a door" was to become "a tall first year, all arms and legs", and "Kageyama didn't set. The ball stayed in Kageyama's hands." was to become "Kageyama kept the ball." (negative-parallelism rule); neither fix is on the page (open: apply in the chapter; for the body, Ganesh's Dec 12 call is "decent, not untrained", so "built like a door" may stay); "He stood there with the ball in his hands." cut after "Tanaka had stopped throwing at the wall."; Nagi's eyes named shut once, not twice, at the lunch window; two of six onigiri moves cut (put down before the face lesson, picked up after "almost smiled"; the speaker is now named, "said Kiyose"); "Kiyose looked at him a while." is "Kiyose looked at him."; Ukai's floats "not hard, but every one of them dipping" is "slow ones that dipped at the last second" (negative parallelism); "He didn't come in. He stood at the very edge of the court, bowed, and stayed in the doorway." is "He stood in the doorway, at the very edge of the court, and bowed." (same); "with his breath fogging" cut on Tuesday (a June morning; the April memory keeps it). Checker fixes (Dec 4, attempt 1): "Hinata didn't move. He was standing where he'd landed" is "Hinata stayed where he'd landed"; "opened his mouth to say it, and didn't" / "he said instead" is "opened his mouth for EARLIER THAN YOU, and shut it again" / "he said" (negative-parallelism rule, same beat); "He wasn't eating." cut (the tied-up bento shows it); Tanaka's "After the last point." is "When we won set 2." (Nagi was on the bench at the match's last point); "purple by five" is "purple by five o'clock"; "His face was still tipped up at the sky." and "Neither of them looked at Tanaka." cut. Kept on purpose: "Not the last ball." (Hinata contradicting, not a parallelism), the slogan exchange "That's longer." "Shut up, I'll fix it." (ledger KEEP; a3 "FACE LIES!"), "the color of weak tea" (paid off on Tuesday), "Yes," he said. "That works too." (ledger; the facts tool reads it as one line).
 - The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. Tanaka sees only what anyone sees: Nagi passing Oikawa's serve, calling balls early, his eyes "still a little wrong" (depth), finding Tanaka's face a little to the left, walking the middle of the path carefully. Tuesday's "That one sounded different" is hearing, not the eye; Nagi can't tell which arm, and Tanaka finds the low left arm himself (Dec 12). Tanaka's memory of set 2 is "called ball after ball for the rest of the set, until he couldn't" (the earlier "like he'd known where it was going" is gone). No image, no "ghost".
 - Cultural references (grepped arc1, arc2, arc3, revised/): "Onegaishimasu" (ch 3), senpai, -san, bento, onigiri, tamagoyaki (ch 2), yakisoba bread (ch 18; glossed in planning/publishing/GLOSSARY.md, not in the prose), indoor and outdoor shoes (ch 3 shoe lockers), the shrine, the school store, class 1-5 (ch 1) are earlier or plain. The Center Exam is new and explained here (above).
 - No status card.
+- Rewrite (Dec 17, prompt 05): H-106 the path comes around "by the bike racks" (the shrine belongs to Nagi's hill); H-027/H-055 and KNOCK_ON #2, #10, #16 as above. "You taught me the foot thing... So now teach me the face." is gone.
 
 ## Chapter 36: Stay
 
