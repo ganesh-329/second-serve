@@ -80,6 +80,7 @@ No invented sources, quotes, scores, rules, dates, test results or "verified" cl
 - The golden rule: slow and stretched, never lagging; every scene earns its length; soul in every chapter; the hook grows out of what happened.
 - The conversations are the soul: every line has a purpose, a distinct voice and a reason. Get canon voices right from the wiki. Nobody shouts at random.
 - Plain English rules 1 to 8, the AI-pattern rule (the turn first), no em or en dashes, no negative parallelisms, numbers as words, "around" not "round", "Takeda-sensei" in narration, CORE for the eye, Nagi never sets, no near-truths.
+- The rules research (prompt 01) keeps every rally and decision legal. It never shows up as a rules lecture: a reader learns a rule only when a character's line or Nagi's thought needs it in the moment.
 - Check the in-story clock on every line: nobody knows what hasn't happened yet. Recompute every score, server and rotation with the rotation checker from prompt 01.
 - Every edit to text that's live goes into the matching Webnovel file in the same step, and `python3 -I planning/publishing/tools/webnovel.py check <checkout>/webnovel` must report 0 files differ (CLAUDE.md "Book and Webnovel stay in step"). The script only reports; it never changes Webnovel files, and you must not make it.
 
