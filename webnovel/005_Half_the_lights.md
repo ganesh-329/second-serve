@@ -40,7 +40,7 @@ Tanaka turned to the net with his fists clenched at his sides. "DAICHI-SAN. He w
 
 The last part of practice was running.
 
-By lap ten, Nagi's lungs had a taste in them like an old coin. By lap fifteen, Tanaka was swearing at the floor and Nagi was in the back half with Kinoshita, who was a second year and was being kind about it. By lap twenty, his legs had stopped belonging to him below the knee. By lap twenty-five, even Daichi was breathing through his mouth, and Nagi came in second to last and stood bent over at the line with his hands on his knees and sweat running off the end of his nose onto the boards.
+By lap ten, Nagi's lungs had a taste in them like an old coin. By lap fifteen, Tanaka was swearing at the floor and Nagi was in the back half with Kinoshita, who was a second year and was being kind about it. By lap twenty, his legs had stopped belonging to him below the knee. By lap twenty-five, even Daichi was breathing through his mouth, and Nagi came in second to last and stood bent over at the line, sweat running off the end of his nose onto the boards.
 
 Ennoshita was lying flat on his back on the stage steps with his arm over his eyes. He lifted the arm and looked at Nagi upside down.
 
@@ -58,7 +58,7 @@ He got down off the bench.
 
 "What?" he said, to Narita, who was looking at him.
 
-Nagi's legs were shaking. Satoshi's half of his head was already making the list: no volleyball, a body that had quit swimming at ten, every good thing it had borrowed from being tall. Passing. Legs. Landing. It was a long list. He'd seen worse lists turn into players. It had taken them a year.
+Nagi's legs were shaking. Satoshi's half of his head was already making a list. This body had never played volleyball. It had quit swimming at ten. Everything it could do, it got from being tall. It needed passing, legs and landing. He'd watched players start from worse, and it had taken them a year.
 
 Sugawara came over, still breathing hard, and handed him a bottle of water from the crate.
 
@@ -90,7 +90,7 @@ Daichi turned his head. "You? Early?"
 
 "I'm turning over a new leaf."
 
-Daichi looked at him. Tanaka looked at the ceiling. Then Daichi took the key off the hook by the door, a single brass key on a red string with a plastic tag that said *Gym 2*, and dropped it into Tanaka's hand, and didn't ask why, and Tanaka didn't offer. He went and sat on the stage steps with his bag to wait for them to finish.
+Daichi looked at him. Tanaka looked at the ceiling. Then Daichi took the key off the hook by the door, a single brass key on a red string with a plastic tag that said *Gym 2*, and dropped it into Tanaka's hand. He didn't ask why, and Tanaka didn't explain. He went and sat on the stage steps with his bag to wait for them to finish.
 
 Nagi saw Sugawara see it. Sugawara was at the cart with a ball in each hand, and he watched Tanaka sit down on the steps with the key in his fist, and smiled, and put the balls in the cart.
 
@@ -132,7 +132,7 @@ Nagi mopped the whole floor twice while Tanaka sat on the steps and complained a
 
 ---
 
-Behind the gym, under the one light that worked, he found Hinata and Kageyama.
+Behind the gym, under the one light that worked, Nagi found Hinata and Kageyama.
 
 They hadn't gone home. There was a strip of bare dirt between the back of the gym and the fence, and the light on the wall above the fire door made a circle on it, and they were in the circle. Kageyama was hitting balls at Hinata from six meters away, hard, one after another, and Hinata was chasing every one he didn't get his arms on across the dirt, falling, scraping his knees and getting up again. Their school bags were in a heap against the wall. Hinata's form was sticking out of the top of his.
 
@@ -174,9 +174,9 @@ Nagi moved to the wall, by the bags. Kageyama hit the next one. It came off Hina
 
 Nagi stood by the wall and watched them for twenty minutes.
 
-He was supposed to be taking it apart. That was what his head did. It went to Kageyama's hands, which were perfect even when all they were doing was hitting a ball at somebody, and it kept coming back to the jump, which it couldn't sort at all.
+He was supposed to be taking it apart. That was what his head did. It went to Kageyama's hands, which were perfect even when all they were doing was hitting a ball at somebody, and it kept coming back to the jump, which it couldn't make sense of at all.
 
-If somebody ever put a set exactly where that kid's hand was going to be...
+He didn't know yet what a team would do with a jump like that.
 
 "Oi," said Kageyama, at seven, catching the ball. "Kiyose."
 

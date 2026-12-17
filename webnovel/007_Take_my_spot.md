@@ -28,9 +28,9 @@ Sugawara had a ball in each hand. He stood there with them.
 
 "Yes."
 
-"Kageyama's tosses are better." Sugawara said it the way you'd say the bus was late. "You saw them. I watched you see them, this morning."
+"Kageyama's tosses are better." Sugawara said it the way you'd say the bus was late. "I was at the door for that one toss this morning. I saw your face."
 
-"Kageyama-kun is busy. He's got Hinata." Nagi thought about what else to say, and the twenty-nine-year-old in him had a lot of things ready, and none of them were true enough. "And I like yours. They come down where I can find them."
+"Kageyama-kun is busy. He's got Hinata." Then Nagi gave the true reason, the simple one. "And I like yours. They come down where I can find them."
 
 Sugawara laughed, quick, through his nose, and looked down at the two balls in his hands.
 
@@ -192,7 +192,7 @@ Tsukishima looked down at the hand on his shirt. He didn't seem bothered at all.
 
 Kageyama let go, and Hinata ran.
 
-He went from the edge of the light, three steps on the dirt, so fast it sprayed. Tsukishima had lifted the ball up over his own head, out of reach, holding it there in one hand the way you'd hold a toy away from a dog. Hinata jumped. He went up past Tsukishima's shoulder, past his chin, past the top of his head, and at the top he reached out and took the ball out of Tsukishima's raised hand from above.
+He went from the edge of the light in three running steps, so fast the dirt sprayed up behind him. Tsukishima had lifted the ball up over his own head, out of reach, holding it there in one hand the way you'd hold a toy away from a dog. Hinata jumped. He went up past Tsukishima's shoulder, past his chin, past the top of his head, and at the top he reached out and took the ball out of Tsukishima's raised hand from above.
 
 He landed. He turned around and pointed up at Tsukishima, who stood more than a head above him.
 
@@ -260,7 +260,7 @@ Nagi sat at the table with edamame on his forearm and ate his ginger pork with h
 
 "Right."
 
-He went upstairs with the edamame still on his arm. Under the floor, he heard her switch the TV off.
+He went upstairs with the edamame still on his arm. He heard her switch the TV off downstairs.
 
 In bed he lay on his back with his arm on top of the covers, still cold.
 

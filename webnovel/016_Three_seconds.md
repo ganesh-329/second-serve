@@ -38,7 +38,7 @@ He'd moved around to the front row on the left. The serve came to Daichi, and Da
 
 He'd spent three days learning to wait. Watch the ball climb, watch it stop at the top, count one, then go. It had worked on Yamaguchi's sets, which went up like rainbows. Kageyama's set to the left came out flat and fast and never stopped anywhere, and by the time the count in Nagi's head said *go*, the ball was already dropping past the place he should have met it.
 
-He reached it late and low and hit it straight into Kindaichi's hands. It came back down on his own toes, and he came down after it, on one foot. The left one.
+He reached it late and low and hit it straight into the hands of Seijoh's other middle, a broad boy with thick eyebrows. It came back down on his own toes, and he came down after it, on one foot. The left one.
 
 4-9.
 
@@ -58,7 +58,7 @@ Kageyama shut it again.
 
 "That's what I said."
 
-Nagi went back to his spot and said it to himself twice.
+Nagi said it to himself twice on the way back.
 
 ---
 
@@ -70,7 +70,7 @@ On the next dead ball he walked over again. Hinata, in the back row, had just ru
 
 He stopped.
 
-Kageyama looked across the net. Kindaichi was at the net post on their side, shaking out his hands, with his back to them.
+Kageyama looked across the net. Kindaichi was by Seijoh's bench, shaking out his hands, with his back to them. Their libero had his place in the back row.
 
 "He watches me," Kageyama said. "Every time."
 
@@ -82,7 +82,7 @@ Kageyama looked across the net. Kindaichi was at the net post on their side, sha
 
 Nagi went back to the left side. 4-10. The whistle went.
 
-On the very next ball he went on Kageyama's hands, exactly the way he'd been told. The pass came off Daichi's arms, Kageyama's hands went up, and Nagi was already moving, and the ball came out flat to the left and was simply there, in front of his right hand, at the top. He hit it at Kindaichi's outside hand on purpose, the way Tanaka had, and it went off the fingertips and out past the antenna.
+On the very next ball he went on Kageyama's hands, exactly the way he'd been told. The pass came off Daichi's arms, Kageyama's hands went up, and Nagi was already moving, and the ball came out flat to the left and was simply there, in front of his right hand, at the top. He hit it at the end blocker's outside hand on purpose, the way Tanaka had, and it went off the fingertips and out past the antenna.
 
 5-10.
 
@@ -130,7 +130,7 @@ Nagi looked down at his own right arm. It was long and it was thin, and the ball
 
 ---
 
-At 10-24, Karasuno got the serve back on a Tanaka spike off the block, and the rotation brought Hinata to the end line again.
+A Tanaka spike off the block made it 10-24. Karasuno had the serve back, and the rotation brought Hinata to the end line again.
 
 Nagi was in the middle of the back row, the same place as for Hinata's first serve, with Hinata behind him and Kageyama at the net in front. He looked over his shoulder.
 
@@ -166,7 +166,7 @@ Hinata stared at him. Nagi watched him actually think about it.
 
 They had three minutes. Tanaka used all of them.
 
-He sat down on the bench next to Hinata with his elbows on his knees and talked to the floor between his feet, and he wasn't loud.
+He sat down on the bench next to Hinata, leaned forward and talked to the floor between his feet. He wasn't loud.
 
 "You think you have to be good," Tanaka said. "Right now. Today. Or we'll pull you off and you'll never get back on. That's what's in your head."
 
@@ -176,7 +176,7 @@ Hinata's hands closed on his knees.
 
 Hinata opened his mouth.
 
-"I'm not done. When you mess up, somebody covers you. Me, or Daichi-san, or that glasses bastard, or the new guy. That's what we're there for. That's the whole reason there's six." Tanaka sat up and pointed at the net. "Everybody on this side of the net is on your side. So quit playing like you're out there by yourself."
+"I'm not done. When you mess up, somebody covers you. Me, or Daichi-san, or that glasses bastard, or the new guy. That's what we're there for." Tanaka sat up and pointed at the net. "Everybody on this side of the net is on your side. So quit playing like you're out there by yourself."
 
 He stood up and stretched and went to get his water.
 
@@ -194,13 +194,13 @@ Somebody pushed a water bottle into his hand. He twisted the cap, and it turned 
 
 Ennoshita was beside him, with his eyes on the court. On the Seijoh side, Kindaichi was drinking from a bottle of his own while a teammate said something to him that he wasn't listening to.
 
-"You were late on the first one and early on two of them," Ennoshita said. "The one off his fingers was good."
+"You were late on the first one and early on two of them," Ennoshita said. "The one you hit off their setter's fingers was good."
 
 "Their libero dug the one after."
 
 "Their libero's good. It was still a good swing." Ennoshita turned the towel over on his knee. "Kindaichi. Their tall middle. When a rally goes long, he drifts. A step, sometimes two, toward wherever Kageyama is. Every time."
 
-Nagi sat with the open bottle in his hand. He'd been three meters from that blocker all set, busy with his own feet.
+Nagi sat with the open bottle in his hand. He'd been across the net from that blocker for the whole long rally, busy with his own feet.
 
 "If he drifts toward Kageyama," Nagi said slowly, "he's leaving somebody."
 

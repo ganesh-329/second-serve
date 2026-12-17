@@ -6,7 +6,7 @@ Ennoshita had sat down again the way he'd sat all set, with the towel on his kne
 
 Daichi turned back. "Same six," he said.
 
-It was settled in the time it took Tanaka to retie his shoe, and nobody else on the team seemed to have noticed it happen. Nagi went out to the left side with his legs still humming from set 1, and put his hands on his knees, and looked at the floor until the humming went down to something he could play on.
+It was settled in the time it took Tanaka to retie his shoe, and nobody else on the team seemed to have noticed it happen. Nagi went out to the left side with his legs still humming from set 1, and looked at the floor until the humming went down to something he could play on.
 
 *He hasn't used it yet. Give him the set.* That was what the bottle had said. Nagi was fairly sure of it.
 
@@ -32,7 +32,7 @@ Hinata's shoulders stayed up. His mouth opened.
 
 On the other side of the net, Kindaichi's face went completely blank. The pale boy beside him opened his eyes all the way and looked at Kageyama, and then at Kindaichi, and then back at Kageyama.
 
-Kindaichi was still holding the look he'd made for Hinata, and nobody was using it, and he didn't seem to know what to do with his face. Then he turned around and walked back to his spot, fast, with his head down.
+Kindaichi was still holding the look he'd made for Hinata, and nobody was using it, and he didn't seem to know what to do with his face. Then he turned away, fast, with his head down.
 
 *He went up for everything,* Kageyama had said. Nagi watched the back of Kindaichi's neck go red.
 
@@ -76,13 +76,13 @@ Nagi had noticed something too.
 
 "Their coach keeps looking at the door," he said. "Every few rallies. And there's one more bottle on their bench than there are people."
 
-They all looked over. The Seijoh coach, an older man with a calm, lined face and his arms folded, turned his head toward the gym's main doors, as if he'd been asked to, and turned back. On the end of the Seijoh bench, a little apart from the others, sat a full bottle that nobody was drinking from.
+They all looked over. The Seijoh coach, an older man with a calm, lined face, turned his head toward the gym's main doors, as if he'd been asked to, and turned back. On the end of the Seijoh bench, a little apart from the others, sat a full bottle that nobody was drinking from.
 
 Kageyama went stiff all down his back, the way he did when somebody praised his sets.
 
 "Who is it?" said Tanaka.
 
-"Somebody from my middle school," said Kageyama, and went back to his spot, and stood in it with his eyes on the doors until the whistle went.
+"Somebody from my middle school," said Kageyama. He turned to face the court, but his eyes stayed on the doors until the whistle went.
 
 ---
 
@@ -116,11 +116,11 @@ On the bench, Ennoshita lifted his bottle three centimeters off his knee. Sugawa
 
 At the net, the pale boy shook out his hand and looked at Nagi with the same mild, sleepy attention as before.
 
-Nagi was still breathing hard. He'd gone up three times in that rally, and the boy hadn't gone up once, and the boy didn't look tired at all.
+Nagi was still breathing hard. He'd gone up three times in that rally. The boy had gone up once, late, and he didn't look tired at all.
 
 "You're coasting," Nagi said.
 
-The boy thought about it. "...And?"
+The boy took his time. "...And?"
 
 Nagi liked this one.
 
@@ -150,7 +150,7 @@ Daichi nodded. "Then pick your jumps. You're jumping with Hinata on their quick.
 
 *Pick your jumps.*
 
-Nagi stood on the left and looked across the net at the pale boy, who was standing in his spot with his arms loose.
+Nagi stood on the left and looked across the net at the pale boy, who stood with his arms loose, waiting.
 
 *I'm copying a first year,* he thought, and almost laughed.
 
@@ -164,7 +164,11 @@ The pale boy looked at his hand, and then at Nagi, and his eyes were a fraction 
 
 "...Huh," he said.
 
-Tanaka came past on the way to his spot and hit Nagi on the back, hard, the way he did everything.
+Tsukishima passed behind Nagi on the rotation. "You hit it off his hands because you can't hit over them."
+
+"Not yet," said Nagi.
+
+Tsukishima kept walking. Tanaka came past from the other side and hit Nagi on the back, hard, the way he did everything.
 
 "That shot was mine, you know," Tanaka said. "Off the late hand. I've been doing that all set."
 
@@ -190,7 +194,7 @@ Seijoh's number 4 hit from their left, against Karasuno's right side, where Kage
 
 "He hit the gap, King. Which you made."
 
-Kageyama turned and walked back to the net with his jaw set. Tsukishima went to his own spot. Nagi, standing in the middle of the back row between them, decided he had never wanted less to be asked for his opinion.
+Kageyama turned and walked back to the net with his jaw set. Tsukishima stayed where he was. Nagi, standing in the middle of the back row between them, decided he had never wanted less to be asked for his opinion.
 
 The next ball went to number 4 again. Same side. Same set, high and outside.
 

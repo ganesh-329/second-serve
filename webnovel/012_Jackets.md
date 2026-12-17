@@ -90,7 +90,7 @@ Hinata lunged, grabbed his hand with both of his, and shook it hard. "GOOD GAME!
 
 "Tsukki!" Yamaguchi hovered beside them, looking from one to the other.
 
-Nagi stood there and laughed until his stomach hurt. It was the first time since 20-16 in set 1 that his eyes felt normal.
+Nagi stood there and laughed until his stomach hurt. It was the first time since Hinata's cut in set 1 that his eyes felt like his own.
 
 Daichi walked over from the sideline and looked at Tsukishima, who'd got his hand back and was wiping it on his shorts.
 
@@ -120,7 +120,7 @@ Daichi waited.
 
 "Four," said Nagi. "You're being generous."
 
-"Mm," he said. "Good."
+"Mm," said Daichi. "Good."
 
 He went to talk to Tanaka.
 
@@ -140,9 +140,9 @@ Nagi sat down beside him.
 
 "I'm not good at anything," he said, fast and low, to the towel. "Tsukki's good at blocking. He's always been good. I'm just... there."
 
-Nagi thought about what to say to that. A coach would have had a speech. Satoshi had heard every speech there was, and none of them had ever helped.
+A coach would have had a speech ready for that. Satoshi had heard every speech there was, and none of them had ever helped.
 
-"You were good at mopping," he said.
+"You were good at mopping," Nagi said.
 
 Yamaguchi made a sound that was nearly a laugh.
 
@@ -200,7 +200,7 @@ Hinata already had his on and was running laps of the gym with his arms out like
 
 The gym door banged open.
 
-A small man in glasses and a cardigan over a shirt and tie came in at a near run, waving a sheet of paper. His hair was a mess. He was about Hinata's height and looked barely older than the third years, though he was apparently a teacher.
+A small man in glasses and a cardigan over a shirt and tie came in at a near run, waving a sheet of paper. His hair was a mess. He wasn't much taller than Hinata, and he looked barely older than the third years, though he was apparently a teacher.
 
 "Everyone! I have news!"
 

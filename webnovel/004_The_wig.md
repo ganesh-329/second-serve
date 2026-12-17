@@ -44,7 +44,7 @@ The face held. Then something went out of it.
 
 "Oh." Nagi bowed. "Sorry. You looked like him."
 
-The second year stared at him. His ears went red at the tops. He turned around, walked three steps away and stood facing the wall with his arms folded.
+The second year stared at him. His ears went red at the tops. He walked three steps away and stood facing the wall.
 
 "Technically," he said, to the wall.
 
@@ -90,7 +90,7 @@ At eight they rolled the balls back into the cart, and Hinata and Kageyama ran f
 
 School was strange.
 
-It was the same school as yesterday: the same third-floor classroom, 1-5, the window row, at the back, with the radiator that knocked and a view of the hill behind the gyms. The same teacher, a woman in her fifties who said "Well then" before everything. The same boy in front of him, Okada, who slept through homeroom with his head on his arms. Nagi knew all of it. He'd known it for a week.
+It was the same school as yesterday: the same third-floor classroom, 1-5, the window row, at the back, with the radiator that knocked and a view of the hill behind the gyms. The same teacher, a woman in her fifties who said "Well then" before everything. The same boy in front of him, Okada, who slept through homeroom with his head on his arms. The fifteen-year-old in him knew all of it.
 
 But the twenty-nine-year-old in him hadn't sat in a high school classroom for eleven years, and he kept noticing things. How small the desks were. The smell of chalk. How every one of the thirty people in the room was so young that it was almost hard to look at, their faces round and soft and worried about the math quiz, and how he was one of them, and his own hands on the desk were the same.
 
@@ -104,7 +104,7 @@ He was standing in front of the machine with a 100-yen coin, looking at the milk
 
 Nagi waited behind him. Kageyama pushed a button. A carton of milk dropped. He took it out and turned around and saw Nagi and stopped.
 
-"...Kiyose," he said. He said it carefully, like a word in a test.
+"...Kiyose," he said. He said it carefully, like a word he might get wrong on a test.
 
 "Kageyama-kun," Nagi said.
 
@@ -170,7 +170,7 @@ It went up, turning over once, a small brown shape against the ceiling lights, a
 
 Nobody breathed.
 
-Hinata had gone white. Kageyama stood behind the end line with his serving hand still up. Tanaka had both hands over his mouth and his shoulders were shaking, and his eyes were full of water. Sugawara was looking at a spot on the floor with his whole face. The girl with the clipboard had stopped writing.
+Hinata had gone white. Kageyama stood behind the end line with his serving hand still up. Tanaka had both hands over his mouth and his shoulders were shaking, and his eyes were full of water. Sugawara had his eyes fixed on a spot on the floor and was biting the inside of his cheek. The girl with the clipboard had stopped writing.
 
 Nagi kept his face still.
 

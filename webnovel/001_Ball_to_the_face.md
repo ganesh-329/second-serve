@@ -4,7 +4,7 @@
 
 Kiyose Nagi had one rule for club recruitment week, and it was to keep walking.
 
-It was the first Monday of it, and Karasuno's corridors were full of people who wanted his name. A second year with a trumpet case stood at the top of the stairs saying "Brass band, brass band" to every first year who passed. The calligraphy club had a table by the shoe lockers with a brush and an ink stone on it and a sign that said TRY IT! in very good handwriting. A boy in full kendo armor bowed at him from the doorway of the old judo room.
+It was Monday, the first day of it, and Karasuno's corridors were full of people who wanted his name. A second year with a trumpet case stood at the top of the stairs saying "Brass band, brass band" to every first year who passed. The calligraphy club had a table by the shoe lockers with a brush and an ink stone on it and a sign that said TRY IT! in very good handwriting. A boy in full kendo armor bowed at him from the doorway of the old judo room.
 
 Nagi bowed back. He took the flyer. He put it in the bin by the vending machines, folded once, on top of the brass band.
 
@@ -24,9 +24,9 @@ Mio had looked up from her cereal. She was ten and still had her pajama top on o
 
 "So?"
 
-He hadn't had an answer to that. The entry form had come home in his bag on Friday, and it was in his blazer pocket now, folded in four, blank. Every first year got one. You were supposed to hand it in by the end of the month.
+He hadn't had an answer to that. His homeroom teacher had handed out the entry forms today, and his was in his blazer pocket now, folded in four, blank. Every first year got one. You were supposed to hand it in by the end of the month.
 
-He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini by the station would still have nikuman this late in the season.
+He went out the back of the main building, the long way around to the gate. It went past the gyms and the bike sheds and the incinerator, and nobody stood on that path with flyers, because nobody walked it. The cherry trees along the fence had buds on them, tight and dark pink, about a week from opening. The air was cold in the shade and warm in the sun, and he had his hands in his pockets and was wondering whether the konbini by the shrine near home would still have nikuman this late in the season.
 
 Shouting came out of the second gym.
 
@@ -38,7 +38,7 @@ Shouting came out of the second gym.
 
 "Because you served it weird!"
 
-The big sliding door was half open. Nagi slowed down, because it was the way to the gate and the voices were in the way, and because one of them sounded about to cry.
+The big sliding door was half open. Nagi slowed down. The door was on his way to the gate, and one of the voices sounded about to cry.
 
 He looked in.
 
@@ -96,7 +96,7 @@ Nagi lay on the concrete outside the second gym and didn't move, because he was 
 
 He was Kiyose Nagi. He was fifteen. He lived in a two-story house twenty minutes' walk from the school gate with his mother, who packed too much rice, and his father, who hummed in the bathroom while he shaved, and his sister, who hid his phone charger whenever she was losing an argument. He was in class 1-5, first year, fifth class. He'd quit kendo. He knew all of that the way he knew which stair at home creaked.
 
-He was also Matsumoto Satoshi. He'd been twenty-nine. He'd been a wing spiker, a hitter on the outside of the net, at university until the knee, and then he'd watched tape for a living, and then he'd been sitting at his desk at 3:14 in the morning with his thumb on a button.
+He was also Matsumoto Satoshi. He'd been twenty-nine. He'd been a wing spiker at university until the knee, and then he'd watched tape for a living, and then he'd been sitting at his desk at 3:14 in the morning with his thumb on a button.
 
 And then he hadn't been.
 

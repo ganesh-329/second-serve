@@ -18,7 +18,7 @@ He looked at her hands before she said anything. They were pink from the hot ric
 
 "You set your alarm to the loudest one. The whole street knows." She wrapped a strip of nori around the rice and set it with the others. "Salmon, then. You hate umeboshi."
 
-He did hate umeboshi. He had since he was four. The man in the other half of his head used to eat it out of the jar with a spoon at his desk at two in the morning. He stood in the kitchen in his socks with both of those true at once, and then the kettle clicked off, and he was a kid watching his mother make him breakfast in the dark.
+He did hate umeboshi. He had since he was four. The man in the other half of his head used to eat it out of the jar with a spoon at his desk at two in the morning. He stood in the kitchen in his socks with both of those true at once. Then the kettle clicked off, and he was just a kid watching his mother make him breakfast in the dark.
 
 She put all three onigiri in a cloth bundle and tied the corners and held it out.
 
@@ -30,7 +30,7 @@ It was six degrees. He wore the jacket.
 
 ---
 
-The konbini by the shrine had two nikuman left in the steamer, the last of the season, a bit wrinkled from sitting there all night. Nagi bought both. Then he ran.
+The konbini by the shrine near home had two nikuman left in the steamer, the last of the season, a bit wrinkled from sitting there all night. Nagi bought both. Then he ran.
 
 The streets were blue and empty. The cherry trees by the shrine were still in bud, tight and dark against the sky, and the road was wet from the night. His breath fogged. His legs wanted to go faster, so he let them, and he reached the second gym at 4:58, barely breathing hard.
 
@@ -80,7 +80,7 @@ He ate the first bun in three bites while he wrestled the door open. The second 
 
 Inside, the gym smelled of cold wood and somebody's old knee pads. Hinata bowed at the door and shouted "Onegaishimasu!" at the empty court. Kageyama bowed too, shorter and stiffer. Nagi found himself bowing before he'd decided to. The older half of him had done it every morning for twelve years, and the habit had come back with everything else.
 
-They put the net up in the blue light from the high windows. Hinata stood on the post base to reach the top and nearly fell off. Kageyama fixed the antenna, the striped rod that marks the edge of the net, three times. Tanaka sat on the edge of the stage with his jacket zipped up to his chin and supervised, which mostly meant pointing.
+They put the net up in the blue light from the high windows. Hinata stood on the post base to reach the top and nearly fell off. Kageyama fixed the antenna three times. Tanaka sat on the edge of the stage with his jacket zipped up to his chin and supervised, which mostly meant pointing.
 
 Then it started.
 
@@ -130,7 +130,7 @@ Red came up Kageyama's neck.
 
 "...Don't say weird stuff like that," he said, and went to get the ball.
 
-Behind him, Hinata had started laughing, a helpless, hiccupping laugh, bent over with his hands on his knees. "You're bad too! You're SO bad!"
+Behind him, Hinata had started laughing, a helpless, hiccupping laugh, bent double and holding his stomach. "You're bad too! You're SO bad!"
 
 "I'm bad at different things."
 
@@ -204,7 +204,7 @@ Tanaka stared at the curtain.
 
 Nagi did fifty, off the chair, while Tanaka stood beside him and said "no" and "no" and "closer" and, once, "THAT one," loud enough that Hinata missed a ball on the far court to look around.
 
-At the end Tanaka took the ball off him and looked up at the back wall, where yesterday Nagi's one heavy hit had gone and slammed.
+At the end Tanaka took the ball off him and looked up at the back wall that Nagi's one heavy hit had slammed into yesterday.
 
 "Yesterday," he said. "The one off the wall."
 
@@ -216,9 +216,9 @@ At the end Tanaka took the ball off him and looked up at the back wall, where ye
 
 Sugawara found them at 5:40.
 
-He came through the door in a scarf with his hands in his pockets, looked at the four of them, and sighed through his nose.
+He came through the door a little out of breath, with his scarf still around his neck, looked at the four of them, and sighed through his nose.
 
-"Tanaka," he said. "You asked Daichi for the key yesterday with the worst poker face I've ever seen."
+"Tanaka," he said. "You asked Daichi for the key yesterday with the worst poker face I've ever seen." He unwound the scarf. "So I guessed the gym would be open early, and I came to get my serves in. I looked in at ten past five, and you all looked so happy that I went for a run first."
 
 "Suga-san!" Tanaka nearly fell off the stage. "It's not... We're..."
 
@@ -234,15 +234,13 @@ Hinata's elbows bent. Nagi's feet were late. Hinata dove for balls he didn't nee
 
 Hinata, beside him, threw himself at the next ball before it had left Sugawara's hands, and Sugawara held on to it and waited for him to get up off the floor.
 
-By 6:30, Nagi's forearms had gone from pink to red to a blotchy purple, and he was landing maybe one clean pass in three. Hinata was about the same. Every time one of them got a good one, the other yelled "NICE!" as if it were match point at Nationals. Sugawara kept his eyes on the ball cart, and the corner of his mouth kept going.
+By 6:30, Nagi's forearms had gone from pink to red to a blotchy purple, and he was landing maybe one clean pass in three. Hinata was about the same. Every time one of them got a good one, the other yelled "NICE!" as if it were match point at Nationals. Sugawara kept his eyes on the ball cart, and the corner of his mouth kept going. He never got to his own serves.
 
 ---
 
-At 6:45, Nagi went out to the vending machines by the bike sheds for water. Kageyama came too.
+At 6:45 Kageyama went out to the vending machines by the bike sheds for milk.
 
-They stood at the machine. Nagi fed in his coins and got his water. Around the corner of the gym, voices came on the cold air: Sugawara and Hinata, sitting on the step.
-
-Kageyama had stopped with his coin halfway to the slot, so Nagi stopped too.
+Around the corner of the gym, voices came on the cold air: Sugawara and Hinata, sitting on the step. Kageyama stopped with his coin halfway to the slot.
 
 "...I'll set for you, if you want," Sugawara was saying. "I mean it. I'm a setter too. You wouldn't have to wait for him to decide you're good enough."
 
@@ -254,13 +252,13 @@ A pause. A bird somewhere on the gym roof.
 
 "Sorry, Sugawara-san. Sorry. Your sets are really..." Hinata's voice went up and down. "But if I took yours now, it'd be like losing. To him. I only played one match in junior high. One. And it was against his team, and they beat us so fast, and he was just standing there on the other side, looking at us like we weren't even worth beating. I want to beat that. I want to beat him. If I let somebody else set me so I don't have to deal with him, then I already lost."
 
-The wind came around the corner and took some of what Sugawara said next. Nagi caught the end of it.
+The wind came around the corner and took some of what Sugawara said next. Kageyama caught the end of it.
 
 "...then make him toss to you. Make him need you."
 
 Kageyama stood in front of the vending machine with the 100-yen coin in his fingers and didn't put it in.
 
-Nagi put in 100 yen of his own and pressed the button for milk. The carton thumped into the tray. He took it out and held it out to Kageyama.
+A minute later Nagi came out for water. Kageyama was still standing at the machine, and he didn't turn around. Nagi got his water. Then he put in 100 yen of his own and pressed the button for milk. The carton thumped into the tray. He took it out and held it out to Kageyama.
 
 Kageyama looked at it. "...What."
 
@@ -274,7 +272,7 @@ He kept holding it out. After a bit Kageyama took it.
 
 "...You're a weird guy," he muttered, looking at the carton instead of at Nagi.
 
-Nagi didn't have an answer to that, so he didn't give one. They walked back around the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him with his elbows on his knees. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
+Nagi didn't have an answer to that, so he didn't give one. They walked back around the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him on the step. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
 
 Then, still without looking at anybody: "Get up. We've got ten minutes."
 

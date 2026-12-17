@@ -30,7 +30,7 @@ Nagi picked up both of them and carried them out.
 
 In the corridor, Takeda-sensei had them all stand in a line by the bag pile, and gave a speech.
 
-"I don't know very much about volleyball yet," he said. "I'm learning. But I watched something today that I think I'd have understood even if I'd never seen a match in my life." He was holding his notebook shut against his chest. "Hinata-kun and Kageyama-kun are like a chemical reaction. Two substances that are quite ordinary on their own. And you put them together, and you get something that wasn't there before, something new, and it gives off light and heat, and you can't put it back the way it was. I think that's what a team is. I think I watched one start today."
+"I don't know very much about volleyball yet," he said. "I'm learning. But I watched something today that I think I'd have understood even if I'd never seen a match in my life." He was holding his notebook shut against his chest. "Hinata-kun and Kageyama-kun are like a..." He opened the notebook and ran his finger down the page to the words he'd written during the match. "A chemical reaction. Two substances that are quite ordinary on their own. And you put them together, and you get something that wasn't there before, something new, and it gives off light and heat, and you can't put it back the way it was. I think that's what a team is. I think I watched one start today."
 
 He stopped. He'd gone pink to the ears.
 
@@ -39,8 +39,6 @@ He stopped. He'd gone pink to the ears.
 "No, that was good, sensei," said Hinata, who had understood maybe half of it.
 
 Yamaguchi stood at the end of the line with the bottle crate in his arms. He'd carried it in, and he'd sat on the bench all afternoon with a towel he never used, and now he was carrying it out. When Takeda-sensei said *team*, he looked along the line at the other four first years, still red from the court, and then down at his own shirt, which was dry.
-
-Before Takeda-sensei closed the notebook, Nagi saw a word on the open page, underlined twice. *Coach.*
 
 ---
 
@@ -174,9 +172,7 @@ Nagi sat with the bread in his hand. Satoshi had watched other people's feet thr
 
 "Mm." Ennoshita looked out of the window again. The river went past under the bridge, black, with the lights in it. When the bridge was behind them, he said, in the same voice, "Were you scared? On the left. In set 1."
 
-Nagi thought about lying, and didn't. "Yes."
-
-"Were you?" said Nagi. "Last year. When you played."
+"Yes," said Nagi. "Were you? Last year. When you played."
 
 Ennoshita was quiet for so long that Nagi thought he hadn't heard.
 
@@ -198,7 +194,7 @@ He turned back around. Nagi leaned forward over the seat.
 
 Takeda-sensei turned around so fast his glasses slid. "Could you?"
 
-Nagi drew it in the back of Takeda-sensei's notebook, with the bus going over every bump in Miyagi. Ennoshita watched over his shoulder and pointed at one of the arrows and said, "That one's wrong," and it was. By the time they got back to Karasuno, there were four diagrams, and Takeda-sensei had underlined *block-out* twice, right under *coach*.
+Nagi drew it in the back of Takeda-sensei's notebook, with the bus going over every bump in Miyagi. Ennoshita watched over his shoulder and pointed at one of the arrows and said, "That one's wrong," and it was. By the time they got back to Karasuno, there were four diagrams, and Takeda-sensei had underlined *block-out* twice.
 
 ---
 
@@ -267,6 +263,8 @@ Upstairs, after the bath, he sat on the floor with his back against the bed, bec
 > Watched our receive all through set 3 from behind the bench. Saw me shank 1 into the table. Served Tsukishima. **Picks the one who'll mind most.**
 >
 > Smiled at the quick. Shut down for half a beat when I asked to learn his toss. **He hates being asked.** Kageyama went stiff when I asked. Number 4 looked at Kageyama 1st.
+>
+> **Number 4.** Hits from behind the 3 m line too. Every ball at the end, from 21-18 on: 3 points, then Daichi's stuff, then 1 long. Watch their back row as well as the net.
 >
 > Daichi found the formation fix while I was still on the 1st half of it. No tape. Remember that.
 >

@@ -36,13 +36,35 @@ Mio stared at him.
 
 "That's it?"
 
-"Then wall passes. Then I come in and eat." He picked up his rice bowl. His arms felt fine. It was only his legs. "You can join me."
+"Then wall passes. Then I come in and eat." He picked up his chopsticks. His arms felt fine. It was only his legs. "You can join me."
 
 "I would rather die."
 
-His mother put the plate of tamagoyaki down in front of him. There were two more pieces on it than there used to be. Nobody mentioned the porch light, and Nagi didn't ask.
+His mother put a bowl down in front of him. It was sekihan, in the good bowls with the blue rim that came out of the cupboard for birthdays.
 
-Mio was looking at the *6* on the back of his hand.
+Nagi looked at it. "You said tomorrow."
+
+"It is tomorrow." She put a bowl in front of Mio and one in front of his father, and sat down with her own. "I said we'd have it. I didn't say what time."
+
+"It's breakfast," said Mio.
+
+"Then it's a celebration at breakfast. Eat."
+
+His father ate his without a word, steadily, the way he ate everything. When it was empty, he held the bowl out to the side, still not looking up from the table, and his mother took it and filled it again.
+
+There was tamagoyaki too, with two more pieces on Nagi's plate than there used to be. Nobody mentioned the porch light, and Nagi didn't ask.
+
+Mio ate her sekihan in small, suspicious bites.
+
+"This doesn't count," she said. "For the bet."
+
+"Nobody said it did."
+
+"I'm just saying. Two puddings. Summer." She pointed her chopsticks at him. "I'm not even worried."
+
+"You checked my knees at the door."
+
+"I was looking for a sock," said Mio. Then her eyes went to the *6* on the back of his hand.
 
 "What's that?"
 
@@ -52,7 +74,7 @@ Mio was looking at the *6* on the back of his hand.
 
 "Twenty."
 
-She thought about it. "That's bad."
+Mio worked it out. "That's bad."
 
 "It's very bad," Nagi agreed, and ate the tamagoyaki.
 
@@ -157,37 +179,3 @@ They all looked at him. Sugawara, for once, looked as if he didn't know what to 
 "Third year," Daichi said. "Wing spiker." He pushed the cart toward the middle of the court. "Receiving drill. Everybody."
 
 Nagi put his hand down and got in line.
-
----
-
-Daichi got up on a chair on the other side of the net to hit at the receivers, and Nishinoya went to the back court to show them how. Before he went to the line, Nagi asked Sugawara for one set on the left. He wanted to see something first.
-
-Sugawara set him high. Nagi's legs were still wood from yesterday, and the top of the net came up level with his eyes again, so he hit the one shot he could see, a hard cross, flat and heavy, with his whole hand on it. It was the best ball he'd hit since Seijoh, where their libero had dug one just like it with a single step.
-
-Nishinoya was already there.
-
-*Thup.*
-
-The ball went up soft and floated down into the setter's spot.
-
-Nagi landed on both feet and stood still. That ball should have died. He'd felt it leave his hand. It should have been in the floor.
-
-"Whoa!" Nishinoya shook out his arms, grinning. "That was heavy! My arms are buzzing! Do it again!"
-
-Nagi ducked under the net and walked over and stopped in front of him, and bowed, all the way, ninety degrees.
-
-"Nishinoya-senpai," he said, to the floor. "Please teach me to receive."
-
-There was a pause.
-
-"...Is a guy that tall making fun of me?"
-
-Nagi straightened up and looked down at him, a long way down, and kept his face perfectly serious.
-
-"No, senpai. I'm 187 centimeters and you just ate my best spike like a snack. I'm begging."
-
-Nishinoya looked at him with his mouth a little open. Then he looked down at his own forearms, still pink from the ball, and back up at Nagi, and a huge grin spread over his face.
-
-"Ryu," he said, without taking his eyes off Nagi. "He called me senpai too."
-
-Then he pointed up at Nagi with his whole arm. "Fine! I'll teach you! Both of you! Line up!"

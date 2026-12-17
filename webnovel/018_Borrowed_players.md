@@ -6,7 +6,7 @@ In the huddle, Hinata talked fast. Everybody else was drinking. Hinata had a bot
 
 "In middle school, I didn't have a team," he said. "Not really. I had three first years and two guys we borrowed from other clubs. So I had to do everything myself. Receive, and set, and everything. And I was bad at all of it." He looked around at them, at Tanaka and Daichi and Kageyama, and even at Tsukishima, who was looking at the ceiling. "But here I don't have to. I can just jump. And trust you guys to do the rest."
 
-Daichi smiled at him. "That's a real weapon, Hinata."
+Daichi smiled at him and tapped the bottle in Hinata's hand. "Drink that."
 
 Nagi stood at the back of the huddle with a towel around his neck, watching Kageyama. Kageyama was looking down at his own hands while Hinata talked, turning them over.
 
@@ -44,7 +44,7 @@ Kageyama looked across the net, at the pale boy, who was standing in front of Na
 
 "Run it," Kageyama said. "All the way. Like it's yours."
 
-He went to his spot.
+Then he walked on.
 
 Seijoh served. It came to Daichi, and Daichi passed it high and perfect into the setter's spot. Nagi was already going. He ran his full approach on the left with everything his legs had left, the long last step, arms back, and he made his eyes go to Kageyama's hands and his whole body say *me, me, it's mine.*
 
@@ -60,7 +60,7 @@ Hinata had gone, eyes shut, before Kageyama's hands had touched the ball, and Ki
 
 25-22.
 
-Nagi came down on both feet, and his legs folded, and he sat down on the floor of Aoba Johsai's gym with his arms on his knees and laughed.
+Nagi came down on both feet, and his legs folded, and he sat down on the floor of Aoba Johsai's gym and laughed.
 
 Across the net, the pale boy landed a meter from him, on his own side, and looked at the ball, and at Hinata, and then down at Nagi.
 

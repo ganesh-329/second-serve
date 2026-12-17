@@ -40,7 +40,7 @@ Nagi was still on the floor. He saw it from below: Hinata already in the air, ey
 
 23-21.
 
-He lay on his back and looked up at the gym ceiling. His forearm was buzzing. His eyes were burning and dry, as if he'd been staring into the sun, and there was a pressure behind them, a dull push, like a thumb pressing from the inside of his skull.
+He lay on his back and looked up at the gym ceiling. His forearm was buzzing, and his legs felt empty, as if he'd sprinted the length of the court ten times. His eyes had gone heavy, the way they used to at the end of a long night of tape, and a headache was starting behind them, a dull push, like a thumb pressing from the inside of his skull.
 
 He'd dug it. He'd dug a ball nobody should have been able to dig, by moving before it was hit, and two seconds later they'd done it again, and it had made no difference at all.
 
@@ -80,7 +80,7 @@ He blinked hard. The gym stayed flat. The net was a gray stripe painted on the f
 
 Yamaguchi looked at him for a bit, as if he'd never heard of anybody being allergic to a gym.
 
-Kageyama served again, at him again. Tsukishima got there first this time. He came across from the left in two long steps and put himself in front of Nagi, in the corner he'd put Nagi in on Friday and told him not to leave, and passed it, flat and easy, and went back to his own spot.
+Kageyama served again, at him again. Tsukishima got there first this time. He came across from the left in two long steps and put himself in front of Nagi, in the corner he'd put Nagi in on Friday and told him not to leave, and passed it, flat and easy, and stepped back to the left.
 
 He kept his eyes front. Nagi stood behind him, in the corner of a world gone flat as paper, and watched Tsukishima's back.
 
@@ -94,7 +94,7 @@ Kageyama served. Tsukishima passed. Yamaguchi had the ball over his head, and Na
 
 23-24.
 
-The depth came back somewhere in the next dead ball, slowly, like a camera finding focus. The net stepped back off the far wall to where it belonged. Tanaka grew a front and a back. Nagi stood in the corner and watched the gym fill back in, and his eyes stopped watering, and the thumb behind them let go.
+The depth came back somewhere in the next dead ball, slowly, like a camera finding focus. The net stepped back off the far wall to where it belonged. Tanaka grew a front and a back. Nagi stood in the corner and watched the gym fill back in, and the weight came off his eyes, and the thumb behind them let go.
 
 Three minutes, maybe less. It had felt like a whole set.
 
@@ -120,7 +120,7 @@ Tanaka landed and turned. He kept his shirt on. He looked at Nagi through the ne
 
 "That's the set, rookie."
 
-Nagi bowed. His arm still hurt. His eyes still burned.
+Nagi bowed. His arm still hurt, and his eyes were still heavy.
 
 "Thank you for the lesson, senpai."
 
@@ -146,7 +146,7 @@ Under the towel, Nagi's hands stopped on the bottle.
 
 Daichi waited. When nothing came, his footsteps went back toward the sideline.
 
-Nagi sat in the dark under the towel and listened to his own heart. It had come twice, both times on Hinata, and every time he'd waited for it, it had stayed away. He thought about telling somebody. He thought about how that would go. *Excuse me, Captain. Sometimes I see Hinata's arm before it moves. Also I'm forty-four, sort of.*
+Nagi sat in the dark under the towel and listened to his own heart. It had come twice, both times on Hinata, and every time he'd waited for it, it had stayed away. He pictured telling somebody, and how that would go. *Excuse me, Captain. Sometimes I see Hinata's arm before it moves. Also I'm forty-four, sort of.*
 
 He kept the towel on.
 
@@ -186,4 +186,4 @@ Hinata grinned and let go of the post and ran back to Kageyama, who was standing
 
 Set 2. Twenty-five more points against that, with a pair of eyes that worked when they felt like it.
 
-Nagi pulled the towel off, blinked until the lights stopped stinging, and stood up.
+Nagi pulled the towel off, blinked a few times at the lights, and stood up.

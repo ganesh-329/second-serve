@@ -176,7 +176,7 @@ At the door, putting his shoes on, Yamaguchi said, "Don't tell Tsukki we stayed.
 
 ---
 
-His father was reading the volleyball rules off his phone at dinner.
+At dinner on Friday, his father was reading the volleyball rules off his phone.
 
 He'd found them on Tuesday, on a website with a blue background and a lot of diagrams, and he'd been reading them in the evenings since, and tonight he'd decided to share. He held the phone at arm's length because his reading glasses were upstairs.
 
@@ -196,7 +196,7 @@ He'd found them on Tuesday, on a website with a blue background and a lot of dia
 
 "Till somebody's two ahead."
 
-"Mm." His father thought about it. "That could go on all night."
+"Mm." His father frowned at the phone. "That could go on all night."
 
 "It can."
 
@@ -228,7 +228,7 @@ His father picked up his tea. "The shoes," he said, to the tea. "Tomorrow. After
 
 Saturday was gray and cold.
 
-Hinata and Kageyama raced each other to the gym from the school gate. Nagi, coming in the other way from the shrine, saw them go past the bike sheds at full speed, elbowing each other, and heard Hinata shout "I WON" and Kageyama shout "YOU DIDN'T, I TOUCHED IT FIRST," and the door bang. By eight the whole club was inside.
+Hinata and Kageyama raced each other to the gym from the school gate. Nagi, coming in by the side path, saw them go past the bike sheds at full speed, elbowing each other, and heard Hinata shout "I WON" and Kageyama shout "YOU DIDN'T, I TOUCHED IT FIRST," and the door bang. By eight the whole club was inside.
 
 Daichi clapped once. He was smiling his normal, kind smile.
 
@@ -274,7 +274,7 @@ So could Tanaka. He walked straight up to the net with his chin out. "Oi. Glasse
 
 "Tanaka," said Daichi, from the sideline, and Tanaka took one step back from the net, and only one.
 
-Daichi blew the whistle. It was best of three sets, to 25. Tsukishima served first, an easy float, hit with no spin so it wobbled.
+Daichi blew the whistle. It was best of three sets, to 25. Tsukishima served first, an easy float that wobbled on the way over.
 
 Tanaka passed it. Kageyama set him high on the left, and Tanaka came in fast and hard. Tsukishima went up to block, and Tanaka hit it straight down the line, past Tsukishima's outside hand, into the floor.
 

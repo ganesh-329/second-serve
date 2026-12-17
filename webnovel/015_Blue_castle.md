@@ -90,7 +90,7 @@ Nagi bowed. He didn't know what else to do with it.
 
 "Yes."
 
-"Don't play like you owe somebody. You'll swing tight." Daichi turned up the left-hand road. "Play like you did when you told me your receive cost us four points."
+"Don't play like you owe somebody. You'll swing tight." Daichi turned up the left-hand road.
 
 ---
 
@@ -133,8 +133,6 @@ Tanaka stared at them. "You carry spares?"
 "Two sets. It's an away game."
 
 Tanaka took them. He held them, looking at Nagi, and then he reached back over the seat and hit him on the shoulder, much too hard, and went to change behind the back row while Sugawara rubbed Hinata's back and Daichi opened every window on the bus.
-
-When Nagi went up to the front for a plastic bag for Tanaka's clothes, Takeda-sensei was writing. Nagi saw the top line of the page on his way past. It said *Tanaka-kun: kind*, and it was underlined.
 
 ---
 

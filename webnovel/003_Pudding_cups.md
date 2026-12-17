@@ -66,7 +66,7 @@ He couldn't sleep.
 
 He lay in bed with the light off and both lives going around in his head, the clock at 3:14 and the clock on his own desk, which said 10:31, then 10:36, then 10:40. At 10:40 he gave up and got up and went downstairs in his socks.
 
-The hall cupboard had the vacuum in it and the umbrellas and the box of things that didn't have a place. Under the box, flat and soft and gray with dust, was a ball. A volleyball, an old soft one, from a beach trip when he was seven. He remembered his father throwing it to him in the shallow water and him missing every time and crying, and his father laughing and saying it didn't matter.
+The hall cupboard had the vacuum in it and the umbrellas and the box of things that didn't have a place. Under the box, flat and soft and gray with dust, was a ball. A volleyball, an old one, from a beach trip when he was seven. He remembered his father throwing it to him in the shallow water and him missing every time and crying, and his father laughing and saying it didn't matter.
 
 He found the bike pump by the back door and pumped it until it was hard and took it out to the side of the house, where the wall had no windows, only the drainpipe and the gas meter and the light from the kitchen coming around the corner.
 
@@ -106,7 +106,7 @@ He had no idea how long she'd been there.
 
 "The wall."
 
-She looked at the wall. She looked at him, with his red arms and the ball under one of them, standing in the light from the kitchen at 11:20 on a school night.
+She looked at the wall. She looked at him, with his red arms, standing in the light from the kitchen at 11:20 on a school night.
 
 "So weird," she said, and pulled her head in, and drew the curtain.
 

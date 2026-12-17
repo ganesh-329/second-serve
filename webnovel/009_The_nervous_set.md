@@ -50,7 +50,7 @@ Hinata glared up at him with his mouth shut tight.
 
 Nagi served next. It was his first serve in a game in this body, and it went into the net. 3-7.
 
-He did it again at 6-7, the same way: Hinata up, Tsukishima waiting, Tsukishima late, the ball down. Tsukishima was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit. It was cold and patient and very good.
+Tsukishima did it again at 6-7, the same way: Hinata up, Tsukishima waiting, then going up late, and the ball down. He was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit.
 
 At 7-7, while Yamaguchi chased a stray ball into the corner, Tsukishima turned to Hinata at the net as if they'd been chatting.
 
@@ -84,7 +84,7 @@ Left, right, left. Plant.
 
 The ball was right there.
 
-Tanaka was in the air in front of him, both hands up, big, a little late. Nagi had it before his hand did: a big blocker, and a hitter who couldn't get past him. So use him. Hit flat and hard into the outside of Tanaka's right hand, toward the antenna.
+Tanaka was in the air in front of him, both hands up, big, a little late. Nagi saw what to do before his arm came through. He couldn't hit past a blocker that big, so he would use him. Hit flat and hard into the outside of Tanaka's right hand, toward the antenna.
 
 Nagi swung.
 
@@ -184,7 +184,7 @@ Hinata hit it. It barely cleared the tape, dribbled off the top of the net onto 
 
 "Toss to me like that again!" Hinata was yelling. "I'll hit anything! I'll jump anywhere!"
 
-"Can you two even do quicks?" Tanaka asked, meaning the low, fast set a hitter meets the moment it leaves the setter's hands.
+"Can you two even do quicks?" Tanaka asked.
 
 "No," said Kageyama.
 
@@ -218,7 +218,7 @@ Kageyama stopped in the middle of it, with his mouth still open and his hands up
 
 *Faster. Higher. Why can't you keep up.* Tsukishima had said those words across this net ten minutes ago, and Kageyama had just heard himself start shouting them again.
 
-The match had more or less stopped around them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
+The match had stopped around them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
 
 Nagi could see part of it. Kageyama was putting the ball where a finished hitter would be, a hitter with five years of timing, and Hinata had a week of it and twice anybody's speed. Kageyama was setting for the hitter in his head and yelling at the real one for being somebody else.
 
@@ -240,7 +240,7 @@ Kageyama was looking at Sugawara. His mouth had gone tight.
 
 "I'm a little jealous, honestly," said Sugawara. He smiled. "Your hands. Your control. How fast you decide. I've had three years. I don't have that."
 
-Nagi watched Sugawara's face while he said it. Satoshi had seen that smile on a teammate in college, a third-year setter, the morning the coach told him a freshman was starting ahead of him. He'd smiled exactly like that, and then he'd carried the ball cart out to the court by himself.
+Nagi watched Sugawara's face while he said it. Satoshi had seen that smile on a teammate at university, a third-year setter, the morning the coach told him a first year was starting ahead of him. He'd smiled exactly like that, and then he'd carried the ball cart out to the court by himself.
 
 Kageyama stood on the court with his hands at his sides.
 

@@ -38,8 +38,6 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Karaage.** Japanese fried chicken.
 
-**Kata.** A set routine of moves practiced in martial arts.
-
 **Katsu.** A breaded, deep-fried pork cutlet. The word sounds like *katsu*, "to win", so mothers make it before exams and big matches.
 
 **Kendo.** Japanese sword fighting with bamboo swords and armor.
@@ -130,6 +128,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Dump.** The setter tipping the ball over on the second touch instead of setting it.
 
+**End blocker.** The blocker at either end of a block, nearest the antenna. Hitters aim at his outside hand to tool the block.
+
 **End line.** The back line of the court. Players serve from behind it.
 
 **Feint.** Swinging as if to hit hard, then tipping the ball softly at the last moment.
@@ -139,6 +139,8 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 **Float serve.** A serve hit with no spin, so it wobbles and drops unpredictably. A *jump float* is hit from a small jump.
 
 **Freak quick.** Hinata and Kageyama's quick: Hinata runs and swings with his eyes shut, and Kageyama puts the ball into his hand.
+
+**Inter-High.** The national high school sports tournament in the summer. Each prefecture holds its own prelims in June. In Miyagi, only the winner goes on to it.
 
 **Jump serve.** A serve hit hard from a full run-up and jump, usually with topspin.
 

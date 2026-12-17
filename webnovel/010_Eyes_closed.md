@@ -20,17 +20,17 @@ Hinata was going to hit it hard, at an angle across the court, into the back cor
 
 It was like knowing the end of a sentence before someone finishes saying it. Nobody else had heard the gym go quiet.
 
-Nagi was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. For a long second his legs didn't move. He knew where it was going, and he stood there knowing it. Then they went all at once, sprinting left along the back line toward the empty corner.
+Nagi was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. At first his legs didn't move. He knew where it was going, and he stood there knowing it. Then they went all at once, and he got two steps along the back line toward the empty corner.
 
-They were too slow.
+It was far too late.
 
-The ball hit Hinata's palm with a crack like a door slamming in an empty house. It went past Tsukishima's fingertips and down into the back left corner, and hit the floor two meters short of Nagi's arms.
+The ball hit Hinata's palm with a crack like a door slamming in an empty house. It went past Tsukishima's fingertips and down into the back left corner, and hit the floor a long way past Nagi's reaching arms.
 
 20-17.
 
 The sound came back all at once. Shoes. Breathing. Somebody on the bench saying, "Eh?"
 
-Nagi stood with his arms still out, halfway across the back court, a long way from where he'd started. His calves knew they'd moved before the ball was hit. He could feel it in them.
+Nagi stood with his arms still out, hardly off his starting spot. His calves knew they'd moved before the ball was hit. He could feel it in them.
 
 Then he looked at Hinata.
 
@@ -96,7 +96,7 @@ That made it Nagi's serve. He went back to the line and served his plain float, 
 
 Tsukishima watched him from the net. "How long are you going to keep trying that?" he called across the net. "It worked once. Lucky."
 
-Hinata glared at him. Kageyama walked back to his spot, flexing his fingers, as if Tsukishima were weather.
+Hinata glared at him. Kageyama flexed his fingers as if Tsukishima were weather.
 
 Nagi was waiting for the quiet to come back.
 
@@ -134,7 +134,7 @@ Kageyama looked at him. "No."
 
 Tsukishima's jaw tightened.
 
-Tanaka served it in, and Nagi, from the back, watched Tsukishima's feet at the net while the ball was in the air. They went half a step toward the middle. Then, as the pass came up, a whole step, toward wherever Hinata was going to be.
+Tanaka served it in. Yamaguchi's pass came off his arms too hard and went straight back over the net, an easy free ball. While it was in the air, Nagi watched Tsukishima's feet at the net from the back. They went half a step toward the middle. Then, as Hinata's side passed it up, a whole step, toward wherever Hinata was going to be.
 
 Nagi saw the gap open on the left, where Tanaka was coming. He saw it a beat before Kageyama did. He had it in his mouth: *Tsukishima, left.*
 
