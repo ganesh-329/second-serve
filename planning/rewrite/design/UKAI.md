@@ -10,12 +10,12 @@ The rule for a fix: one line, in Ukai's voice, said where it happens. Ukai is sh
 
 ## Ukai's own thread
 
-- **Want:** to do this properly. He said yes "until Nekoma" because he was scared of saying yes to more.
+- **Want:** to do this properly. He said yes "until the Nekoma match" because he runs a shop, and, as his ch 45 POV can admit once, because he was scared of saying yes to more.
 - **Doubt:** he has never coached. His grandfather coached Karasuno "like it was the national team" (ch 42). Every call he makes, he wonders whether the old man would have made it.
 - **His tool, NEW: the clipboard.** In ch 13 he turns up with a clipboard older than he is, with *KARASUNO* scratched into the back, and starts a tally: name, pass, good, bad, ugly. It carries the genius-gap evidence (GENIUS_GAP.md), so the numbers come from Ukai's want to do the job right, never from Nagi.
 - **Beats:**
   1. Ch 13: "until Nekoma"; the clipboard appears.
-  2. Ch 22, NEW (the thin chapter "Fly"): Nagi stops at Sakanoshita at eight in the evening for a meat bun. Through the window he sees Ukai at the counter with the clipboard, a stack of old tapes and three lineups crossed out. Ukai: "Buy your bun and go." Nagi goes. That's the whole beat. It is a private moment Nagi only sees from outside (CORE habit 2).
+  2. Ch 22, NEW ("Fly"): Nagi stops at Sakanoshita at eight in the evening for a meat bun. Through the window he sees Ukai at the counter with the clipboard, a stack of old tapes and three lineups crossed out. Ukai: "Buy your bun and go." Nagi goes. That's the whole beat. It is a private moment Nagi only sees from outside (CORE habit 2).
   3. Ch 33: he owns the ch 29 call. "You're fifteen. That's why I make the call."
   4. Ch 42: Ikkei looks at the clipboard on the dashboard. "That's mine." "You weren't using it." Then the drive and "I've been working out what it means for fourteen years."
   5. Ch 45 (his POV): he turns the clipboard back to April and reads it, doubts, and makes the wing call: "He's a wing spiker, sensei. I've had him in the wrong box all summer." **H-079:** he has watched Asahi go small "since April", not "for a whole year".
@@ -28,7 +28,7 @@ The rule for a fix: one line, in Ukai's voice, said where it happens. Ukai is sh
 | Old ch | Decision | Reason on page | Fix (one line, where it happens) |
 |---|---|---|---|
 | 12 | Lets the 40 yen go: "It's on your tab." | Implied (he likes the haggling) | Paid off in ch 52 (H-014) |
-| 13 | Coaches "until Nekoma" | Yes ("I'm not having Nekoma come all the way up here and play a team nobody's coached") | None |
+| 13 | Coaches "until the Nekoma match" | Yes ("Don't. I run a shop.") | None; ch 45 can add the real reason once, in his own head |
 | 13 | "Keep cheating. Guess wrong faster." | Yes | None |
 | 13 | Left foot fix; walk the hill; "Ask me again Wednesday" | Yes for the foot; **H-016**, the Wednesday is never followed | Ch 14 opens on the Wednesday. Nagi asks again. Ukai looks at him land twice and writes on the clipboard. "Better. Still no. Ask me next month." It is the clipboard's first use on the page |
 | 14 | Crosses Yamaguchi off for Nagi on the left | **No** | Said where Yamaguchi can hear: "Kiyose, left side, for his reach. Yamaguchi, I've got nothing for you to do in a match yet. Get me something." It stings, and it starts the float (SIDE_STORIES.md) |
