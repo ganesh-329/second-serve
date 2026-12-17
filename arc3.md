@@ -408,13 +408,13 @@ At the water break Ennoshita came over with the basket of loose balls.
 
 Nagi held the ball he'd been about to put in the basket.
 
-"Someone said that once," he said.
+"Do I?" he said.
 
-"Thought so." Ennoshita took the ball out of his hand and put it in the basket. "I watch a lot, from the line."
+"Thought you didn't know." Ennoshita took the ball out of his hand and put it in the basket. "I watch a lot, from the line."
 
 He carried the basket off toward the cart.
 
-Oikawa had said it after Seijoh, in the hallway by the vending machines, while Nagi held a cold can of melon soda against his eye. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, with Oikawa's serve coming at him and his whole head gone quiet.
+Nagi had felt it himself on the days the eye fired. At Seijoh, with Oikawa's serve coming at him and his whole head gone quiet, everything had stopped before he moved, and he'd thought the stop belonged to the eye.
 
 Today the eye hadn't fired. It had been an ordinary drill with ordinary floats, and he'd gone still every time, clearly enough for Ennoshita to see it from the side of the court.
 
@@ -603,7 +603,7 @@ Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. 
 - **Nagi and Yachi:** classmates (she: front row by the door; he: back by the window); May, 3 pens. "Are they scary?" Nagi: "They're loud. Tanaka-senpai makes faces. He means them nicely. Hinata shouts about everything. Noya-san is short and shouts louder than Hinata... Kiyoko-san's the quietest one there. When she says something, everybody stops." She bowed. After the Classical exam she mouthed something he couldn't read.
 - **Hinata and Kageyama (still not speaking):** on the far court with a cart; 2 old quicks landed (eyes shut); on the 3rd Hinata kept his eyes open, was late, swung at air, ball over the antenna, looked at his palm; Kageyama tossed the next 1 the old way without a word. Yachi saw 2 beautiful quicks and didn't know the 3rd was a miss.
 - **Nagi's play (the 1-look snapshot debuts):** before Ukai's toss, 1 look at the whole far side (Ukai's chair, the cart, Suga, Ennoshita, the empty court), let go, then only Ukai: chest square, arm straight: *Straight down the middle. At me.* "Nagi stayed where he was" and let his weight sink; the pass went soft and high to Suga ("Nice").
-- **Ennoshita:** "You go still. Right before. Every time." Nagi: "Someone said that once." "Thought so. I watch a lot, from the line." Nagi's realization: Oikawa saw it on the day the eye fired; today it didn't fire, and he went still anyway: it's a habit of his body now, readable by anyone who watches long enough. Notebook (the Nekoma page in May, near the front, under *What does he see now?*): *I go still before every read. With the eye or without. Every time. Ennoshita saw it from the line. / So Kenma will.*
+- **Ennoshita:** "You go still. Right before. Every time." Nagi: "Do I?" "Thought you didn't know. I watch a lot, from the line." (Dec 17: was "Someone said that once." / "Thought so.", a callback to Oikawa's old ch 32 sink list, which is cut; Ennoshita is now the first to see it.) Nagi's realization: he'd felt the stop at Seijoh when the eye fired and thought it belonged to the eye; today it didn't fire, and he went still anyway: it's a habit of his body now, readable by anyone who watches long enough. Notebook (the Nekoma page in May, near the front, under *What does he see now?*): *I go still before every read. With the eye or without. Every time. Ennoshita saw it from the line. / So Kenma will.*
 - **Daily Classical with Suga:** Thursday 44, Friday 47 (red pen), English for Suga after each (8/10, 9/10).
 - **Exams:** 3 days, Tuesday to Thursday, mornings, home at noon; gym locked. Nagi woke at 4:14 anyway; Mom's onigiri. Math and English Tuesday. Wednesday 1 p.m.: Suga, on his own revision afternoon (his English was Thursday), gave the last practice paper: **51**. Rule: "when the subject goes, look at the verb, and ask who's lower... Listen for who's bowing." (*mōsu*, humble verb of speaking).
 - **The Classical exam (Thursday, 2nd period, 1-5; Ishikawa-sensei, invented):** grammar 11 of 15 sure; passage: a courtier from the capital at a mountain temple in winter, an old priest; the humble verb *mōshikeru* told him the priest was answering the courtier. Changed 2 answers.
