@@ -63,3 +63,9 @@ Every call made during the Dec 17 run, with the options weighed and why. Any of 
 - **Old wording kept as history** where it is a dated record of his words (LONG_TERM_DIRECTION Dec 12 note, the audit's sync sentence): a bracketed dated update was added instead of rewriting his text.
 - **08_continuity.md "16 days":** outside the Step 7 file list, but it states a book fact the Dec 14 calendar changed. Fixed the three state lines; left the old Nov fix note at line 207 as history.
 - **Not changed:** retired stage names inside old arc3/ and revision/ banners (they quote the retired names on purpose); CLAUDE.md's finished editorial section.
+
+## Step 8: cleanup
+
+- **Backups pushed first:** `backup/before-dec17-cleanup` at e978dcf (main) and `backup/before-dec17-cleanup-webnovel` at bbd4fae (duet/webnovel). Both on GitHub before anything was deleted.
+- **Deleted:** `planning/editorial/revised/` (22 Dec 4 drafts and a `.gitkeep`) and the two tracked files in `planning/editorial/tools/__pycache__/` (untracked only). Root `.gitignore` added with `__pycache__/` and `*.pyc`. Nothing else was marked Delete or Extract then delete in Step 1.
+- **Grep after deleting, both branches.** What remains: changelogs and checker reviews from Dec 4 (records of that pass), the finished RUN.md, STATE.md's ledger (history banner), full_review records, the DUET prompts, the Step 1 check and this file, the audit's own table, and arc2.md 3894, which already says the ch 26 draft "does not exist". Two live procedure lines name `revised/chNN.md` as where a new pass saves its drafts (editorial-loop SKILL.md, LOOP.md). They point to an output folder, not to the deleted drafts. I added a short note that a new pass makes the folder again, and kept the lines, because they still describe the procedure.
