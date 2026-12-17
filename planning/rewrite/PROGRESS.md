@@ -76,4 +76,7 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Arc 1 checks (05 step 3): `ARC_1_RECHECK.md` (every Arc 1 finding fixed, zero open); score paths, clock, places, canon, Nagi and threads rechecked; reader pass with three small fixes (ch 12 "Great King" and Suga line, ch 18 and 19 "pleasantly"); bible Arc 1 outline, chapter table and Soul sheet updated; handofff.md Status and Next updated. `check 1 54` OK (78bafd5).
 - Arc 1 summary for Ganesh (05 step 4): `ARC_1_FOR_GANESH.md`; fixed a broken word count in the ch 11 line above. Hard stop: waiting for his reading notes (a9dd443).
 - Ganesh's notes on ch 20: eye cost (heavy eyes, headache, stamina drop) in ch 5, 19, 20 and upstream (CORE, CLAUDE.md, bible); Dad says "Give it till June."; KNOCK_ON #8 for Arcs 2 and 3. `check 1 54` OK (ec6dd8b).
-- Ganesh's answers: ch 10 retitled "Great King" (book, bible, maps, card; Webnovel in 06); staged ch 16 copy deleted. `check 1 54` OK (this commit).
+- Ganesh's answers: ch 10 retitled "Great King" (book, bible, maps, card; Webnovel in 06); staged ch 16 copy deleted. `check 1 54` OK (61541d9).
+
+## Prompt 05, Arc 2 (ch 21 to 37)
+- Arc 1 approved by Ganesh with no further notes (Dec 17, 7:38 PM IST); his notes and fixes logged in planning/rewrite/notes/ARC_1_NOTES.md. Arc 2 run started; main has nothing new since the last merge (8d64b2c already in rewrite/v2) (this commit).
