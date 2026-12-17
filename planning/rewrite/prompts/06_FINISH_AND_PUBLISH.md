@@ -2,6 +2,13 @@
 
 Read `planning/rewrite/prompts/00_START_HERE.md` in full first. Start only after Ganesh has approved all three arcs on `rewrite/v2`.
 
+## Step 0: Light POV pass, ch 1 to 54 (Ganesh, Dec 17; do this first, before Step 1)
+Ganesh: the book stays mostly on Nagi, but he isn't present for everything ("Make him human"). Read CLAUDE.md CORE ("Nagi isn't everywhere") and the four questions in STORY_DEBUGGING.md before starting.
+1. Light pass only, no rewrite. Go through ch 1 to 54 and list every place where Nagi conveniently witnesses or overhears a private moment that isn't his (an open door, a wall, around a corner, the end line at the right second, a coach's word about him that he happens to catch).
+2. For each, run the four questions in order: need it? result? their feeling? his own reason? Keep it where Nagi is there for his own reason or the moment is public. Otherwise make the smallest fix: cut his witnessing and let the result reach him and the reader later; only now and then, where the other person's feeling is the point, a short scene from their side. Not a quota.
+3. Arcs 1 and 2 are approved: show Ganesh the list with a one-line fix for each and wait for his OK before editing them. Known candidates: ch 3 (Nagi with Kageyama at the vending machine overhears Suga offer to set for Hinata; canon has Kageyama overhear, Nagi tagging along is the convenience; the milk he buys Kageyama there hangs on it), ch 25 (Ukai's "That kid's worth it" to Takeda-sensei within Nagi's hearing).
+4. Arc 3 chapters were written under the new rule (Dec 17 on); check them the same way.
+
 ## Step 1: Whole-book check
 1. On `rewrite/v2`: rerun every audit category over ch 1 to the end of Arc 3 as one book (CLOCK, KNOWLEDGE, PLACES, MATCHES, CANON, NAGI, THREADS, PEOPLE). Write `planning/rewrite/audit/FINAL_CHECK.md`. Every H-ID must be fixed or carry Ganesh's own decision to keep it. Fix anything new you find, with the chapter checks from prompt 05 Step 2.4 to 2.9.
 2. Check every `KNOCK_ON.md` item is closed.
