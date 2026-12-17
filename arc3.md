@@ -4,25 +4,25 @@
 
 *Late June, three weeks after Seijoh. End-of-term exams next week, and then Tokyo.*
 
-Tanaka was already on the step when Sho came up the hill on Monday, sitting on it with the key on its red string hanging from one finger and his chin on his fist, watching the bottom of the path.
+Tanaka was already on the step when Nagi came up the hill on Monday, sitting on it with the key on its red string hanging from one finger and his chin on his fist, watching the bottom of the path.
 
-When Sho came past the shrine, Tanaka stood up and put the key in the lock and turned it. *Clack.*
+When Nagi came past the shrine, Tanaka stood up and put the key in the lock and turned it. *Clack.*
 
 It was 4:56. The air was already warm, the first properly warm morning of the summer, and the sky over the school was pale, with one long thin cloud over the hills behind the gym.
 
-"Early," said Sho.
+"Early," said Nagi.
 
 "EARLIER THAN YOU," said Tanaka, and shoved the door open.
 
-They got the net out of the storage room. It was a two-person job, and for a week the net had stayed rolled up on its pole in the corner, because Tanaka had been on his own. Tanaka took the left post and Sho took the right, and they walked it out across the floor between them, the net sagging in the middle. The crank on the left post always stuck halfway, and Tanaka hit it with the heel of his hand until it turned. Sho held the post steady while Tanaka cranked, and the cable came up tight. Tanaka slapped the tape, and it hummed.
+They got the net out of the storage room. It was a two-person job, and for a week the net had stayed rolled up on its pole in the corner, because Tanaka had been on his own. Tanaka took the left post and Nagi took the right, and they walked it out across the floor between them, the net sagging in the middle. The crank on the left post always stuck halfway, and Tanaka hit it with the heel of his hand until it turned. Nagi held the post steady while Tanaka cranked, and the cable came up tight. Tanaka slapped the tape, and it hummed.
 
 "Light," said Tanaka. "Coach said light."
 
 "Light."
 
-They passed back and forth across the net, slowly, the ball going up and down between them in the blue light from the high windows. Tanaka wore his FIGHTING SPIRIT shirt with the backward R and yelled "NICE!" when Sho passed it to him and "MINE!" when it came back, as if there were anybody else in the gym it could belong to.
+They passed back and forth across the net, slowly, the ball going up and down between them in the blue light from the high windows. Tanaka wore his FIGHTING SPIRIT shirt with the backward R and yelled "NICE!" when Nagi passed it to him and "MINE!" when it came back, as if there were anybody else in the gym it could belong to.
 
-After a while Tanaka started hitting it at him instead, slow down-balls, the kind you hit standing flat-footed, one a little to Sho's left, then a little to his right, then one short, dropping in front of him. Sho got his feet to all of them and his arms under all of them, and the ball went up, one after another, and came down in Tanaka's hands on the other side of the net.
+After a while Tanaka started hitting it at him instead, slow down-balls, the kind you hit standing flat-footed, one a little to Nagi's left, then a little to his right, then one short, dropping in front of him. Nagi got his feet to all of them and his arms under all of them, and the ball went up, one after another, and came down in Tanaka's hands on the other side of the net.
 
 At 5:40 Tanaka caught the ball and stood holding it.
 
@@ -34,7 +34,7 @@ At 5:40 Tanaka caught the ball and stood holding it.
 
 "Fine fine."
 
-Tanaka gave him the intimidation face, which on Tanaka also meant he was thinking. Then he threw the ball up and spiked it at the floor by Sho's feet, a little harder than before. Sho was already there, and the ball went straight up off his arms and came down into Tanaka's hands.
+Tanaka gave him the intimidation face, which on Tanaka also meant he was thinking. Then he threw the ball up and spiked it at the floor by Nagi's feet, a little harder than before. Nagi was already there, and the ball went straight up off his arms and came down into Tanaka's hands.
 
 "Okay," said Tanaka. "Good."
 
@@ -64,7 +64,7 @@ Ukai looked at Tanaka.
 
 "Classical," said Tanaka, to the floor. "I got 33 last time."
 
-Somebody down the half circle made a small sound. Tanaka's head came around toward Sho, at the back, with his eyes narrowed. Sho kept a straight face.
+Somebody down the half circle made a small sound. Tanaka's head came around toward Nagi, at the back, with his eyes narrowed. Nagi kept a straight face.
 
 "33's a pass," said Ukai. "Barely. Who are you studying with."
 
@@ -98,7 +98,7 @@ Noya. "Noya-san. Good."
 
 Asahi. "Asahi-san. A bit high."
 
-Tanaka. The ball came off his arms, and Sho heard it go wrong before he saw it, the flat, hard note it made when it hit the bone, and he looked at Tanaka's left arm, which was lower than his right, and then at the ball, which was going short.
+Tanaka. The ball came off his arms, and Nagi heard it go wrong before he saw it, the flat, hard note it made when it hit the bone, and he looked at Tanaka's left arm, which was lower than his right, and then at the ball, which was going short.
 
 "Tanaka-senpai. Left. Short."
 
@@ -108,23 +108,23 @@ Suga had to take a step in for it.
 
 "Keep calling," said Ukai, from the chair.
 
-Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Sho looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way around. "They're always short," he said.
+Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Nagi looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way around. "They're always short," he said.
 
-The line went around again, and again. On the third time around Sho noticed that Noya, after each of his passes, turned his head a little toward the back of the court to wait for the call. When it came, "Noya-san, good," he punched the air, low, by his hip.
+The line went around again, and again. On the third time around Nagi noticed that Noya, after each of his passes, turned his head a little toward the back of the court to wait for the call. When it came, "Noya-san, good," he punched the air, low, by his hip.
 
-Daichi kept his head still. After Sho said "Daichi-san, a bit fast," Daichi's next pass came up off his arms softer, with more air under it, and dropped straight into Suga's hands.
+Daichi kept his head still. After Nagi said "Daichi-san, a bit fast," Daichi's next pass came up off his arms softer, with more air under it, and dropped straight into Suga's hands.
 
-Tanaka, after his third "Left," stood in the line, lifted his left arm and frowned at it. When his turn came around again he bent lower, and the ball came off both arms evenly, and Sho said "Tanaka-senpai, good," and Tanaka yelled "HA!" so loud that Ukai's next serve went into the net.
+Tanaka, after his third "Left," stood in the line, lifted his left arm and frowned at it. When his turn came around again he bent lower, and the ball came off both arms evenly, and Nagi said "Tanaka-senpai, good," and Tanaka yelled "HA!" so loud that Ukai's next serve went into the net.
 
 "Oi."
 
 "Sorry, Coach!"
 
-Every third turn Sho went to the front of the line and took a pass himself.
+Every third turn Nagi went to the front of the line and took a pass himself.
 
-The first was easy, a float straight at him, and he passed it up to Suga, a little toward the antenna. The second was the same. Then, on his third turn, Ukai looked at him over the cart of balls a beat longer than usual before he tossed, and Sho watched him.
+The first was easy, a float straight at him, and he passed it up to Suga, a little toward the antenna. The second was the same. Then, on his third turn, Ukai looked at him over the cart of balls a beat longer than usual before he tossed, and Nagi watched him.
 
-Ukai's toss went up, a little further to his right than the others had, and his shoulder opened as he swung, turning out toward the sideline. His hand came through the ball flat, and Sho's feet were already going, one step back and to the right, before the ball had crossed the net. The ball came over flat and fast toward the seam between him and Noya, dipping in the last three meters, and he was there, and it came into his arms, and he sent it up high and soft to the middle of the court.
+Ukai's toss went up, a little further to his right than the others had, and his shoulder opened as he swung, turning out toward the sideline. His hand came through the ball flat, and Nagi's feet were already going, one step back and to the right, before the ball had crossed the net. The ball came over flat and fast toward the seam between him and Noya, dipping in the last three meters, and he was there, and it came into his arms, and he sent it up high and soft to the middle of the court.
 
 Suga caught it without moving his feet.
 
@@ -140,7 +140,7 @@ Ukai looked at his own shoulder, as if it had told on him.
 
 "Hm," he said. He tossed the next ball. "Again."
 
-At the end of the drill Ukai got off the chair and came around the net with his clipboard. Sho saw that he'd been keeping a column of little ticks between serves.
+At the end of the drill Ukai got off the chair and came around the net with his clipboard. Nagi saw that he'd been keeping a column of little ticks between serves.
 
 "How many'd you call wrong?"
 
@@ -152,7 +152,7 @@ He walked away across the court. Takeda-sensei had come in during the drill with
 
 ---
 
-On Tuesday at lunch Sho was walking along the first-year corridor on his way to buy bread, and he stopped by the noticeboard halfway along it. At the far end, by the window outside class 1-4, Tsukishima was leaning on the sill with his headphones around his neck and a carton of milk tea, and Yamaguchi was beside him eating an onigiri. Hinata had just come up the stairs at the other end of the corridor at a run.
+On Tuesday at lunch Nagi was walking along the first-year corridor on his way to buy bread, and he stopped by the noticeboard halfway along it. At the far end, by the window outside class 1-4, Tsukishima was leaning on the sill with his headphones around his neck and a carton of milk tea, and Yamaguchi was beside him eating an onigiri. Hinata had just come up the stairs at the other end of the corridor at a run.
 
 Hinata saw Tsukishima. He slowed down.
 
@@ -162,7 +162,7 @@ He saw Hinata, and Hinata saw him, and both of them turned and looked at Tsukish
 
 Then they both started walking toward the window, Hinata from the stairs and Kageyama from the alcove, at almost exactly the same speed, each with his eyes fixed on Tsukishima and nowhere else.
 
-Sho read the poster on the noticeboard. It was about the swimming pool.
+Nagi read the poster on the noticeboard. It was about the swimming pool.
 
 Hinata got there one step ahead. He stopped in front of Tsukishima and bowed, deep, the whole way down. Kageyama arrived a step later, a meter away from Hinata, and stood there with the carton of milk in his hand and his mouth slightly open, and didn't bow.
 
@@ -190,7 +190,7 @@ Tsukishima drank some of his milk tea. He looked out of the window at the field,
 
 They came up out of the bow together, and both noticed, and both looked away from each other, and walked off in opposite directions, Hinata toward the stairs and Kageyama back to the vending machines, where he stood staring at the buttons as if he'd forgotten what milk was.
 
-Sho went on down the corridor to buy his bread. As he passed the window, Tsukishima glanced at him over the milk tea and looked away again.
+Nagi went on down the corridor to buy his bread. As he passed the window, Tsukishima glanced at him over the milk tea and looked away again.
 
 ---
 
@@ -198,7 +198,7 @@ On Wednesday after practice the library was full.
 
 It was on the third floor at the end of the corridor, and in exam season it was the most crowded room in the school. Every table was taken. The windows were open because the heat had come in early, and outside in the cherry trees the first cicadas were starting, a dry rattling sound that came and went.
 
-Suga had the last table by the window. He'd put his bag on the chair opposite to keep it, and moved it when Sho came in.
+Suga had the last table by the window. He'd put his bag on the chair opposite to keep it, and moved it when Nagi came in.
 
 At a table on the far side of the room, under the clock, Tsukishima sat with a red pen in his hand and two practice tests in front of him, one from Hinata and one from Kageyama, which Hinata and Kageyama had pushed across to him from opposite ends of the table. Tsukishima was marking them. The red pen went down each page, and each time it moved Hinata flinched, Kageyama sat rigid, and Yamaguchi, sitting next to Tsukishima, watched the pen and winced on their behalf.
 
@@ -208,11 +208,11 @@ At a table on the far side of the room, under the clock, Tsukishima sat with a r
 
 "I got 72 in Classical last year," said Suga. "So. English for Classical."
 
-Sho sat down.
+Nagi sat down.
 
-They did English first, because Suga had a practice test the next morning and said he was about three grammar points away from crying. Sho looked at the paper. Long reading passages, the kind he'd read a thousand of in the other life: scouting reports from Italy and Poland and Brazil run through bad translation software, which he'd then had to rewrite by hand into three lines a coach could read before a match. The grammar in Suga's book was ordinary. The trick, he'd learned in a room with the lights off, had never been the grammar.
+They did English first, because Suga had a practice test the next morning and said he was about three grammar points away from crying. Nagi looked at the paper. Long reading passages, the kind he'd read a thousand of in the other life: scouting reports from Italy and Poland and Brazil run through bad translation software, which he'd then had to rewrite by hand into three lines a coach could read before a match. The grammar in Suga's book was ordinary. The trick, he'd learned in a room with the lights off, had never been the grammar.
 
-"Don't read all of it straight off," said Sho. "Find the sentence that's doing the work."
+"Don't read all of it straight off," said Nagi. "Find the sentence that's doing the work."
 
 "How do you find it?"
 
@@ -226,11 +226,11 @@ Suga read the sentence twice. He looked at the question under it, circled an ans
 
 Suga did the next one. He read the paragraph through once, quickly, with his pencil moving down the margin, and stopped at a sentence near the end and read that one again, slowly, and circled his answer, and it was right. The one after that, he read and stopped and frowned, and read the first sentence again, and the last, and chose, and got it wrong. He swore at the book under his breath, in the polite way he swore at things, and the first year at the next table looked around.
 
-"*Although*," said Sho, pointing. "It does the same job as *however*."
+"*Although*," said Nagi, pointing. "It does the same job as *however*."
 
 Suga wrote it in the margin. *Although = however.* He did six more and got three right, then four of the next six.
 
-"I watch a lot of movies," said Sho, before Suga could ask.
+"I watch a lot of movies," said Nagi, before Suga could ask.
 
 "Hm," said Suga, and slid the paper-covered book across the table.
 
@@ -240,7 +240,7 @@ Suga explained it with his hands. The verb endings changed if the sentence was a
 
 "This ending," said Suga, tapping it with his pencil, "means somebody important. So it's the emperor. It tells you who. You just have to hear it."
 
-Sho looked at the sentence. It began *Ima wa mukashi*. He read it again under his breath, listening to the endings.
+Nagi looked at the sentence. It began *Ima wa mukashi*. He read it again under his breath, listening to the endings.
 
 "...The emperor's crying."
 
@@ -252,9 +252,9 @@ At 6:30, when the librarian started turning off the lights at the far end of the
 
 "Do this one," said Suga. "Fifteen minutes. I'll mark it."
 
-Sho did it. He did it the way he'd been doing the sentences all evening, out loud under his breath, listening to the endings. Some of them he heard. In others, halfway through a sentence, the subject slid away from him, and he couldn't tell whether it was the emperor or the lady or a monk who'd come in two lines ago, and he guessed.
+Nagi did it. He did it the way he'd been doing the sentences all evening, out loud under his breath, listening to the endings. Some of them he heard. In others, halfway through a sentence, the subject slid away from him, and he couldn't tell whether it was the emperor or the lady or a monk who'd come in two lines ago, and he guessed.
 
-At fifteen minutes Suga held out his hand, and Sho gave him the paper.
+At fifteen minutes Suga held out his hand, and Nagi gave him the paper.
 
 Suga took a red pen out of his pencil case. He marked it the way Tsukishima had marked Hinata's, steadily, down the page, the pen moving and stopping and moving. A tick. A tick. A line through a whole answer. Another line. A tick. A small circle around a verb ending, with a red arrow and a word next to it.
 
@@ -262,7 +262,7 @@ At the bottom of the page he wrote a number and put the pen down and turned the 
 
 *38*, in red, circled.
 
-Sho looked at it.
+Nagi looked at it.
 
 "It's three lower than last time," said Suga. "This one's harder than the last test. But." He tapped the number with the back of the pen. "The line's 30. That's eight away."
 
@@ -272,17 +272,17 @@ He thought about the Nekoma page in his notebook. *What does he see now?* He tho
 
 Across the room, Hinata had lifted his forehead off the table and was looking at his own red marks, and then, very slowly, picking up his pencil.
 
-"Same time tomorrow," said Sho.
+"Same time tomorrow," said Nagi.
 
 Suga raised an eyebrow. "We said Wednesdays."
 
-"Tomorrow too," said Sho. "Please. And Friday. I'll do your English every day."
+"Tomorrow too," said Nagi. "Please. And Friday. I'll do your English every day."
 
 Suga looked at him, and at the red 38, and at him again.
 
 "You really want Tokyo," said Suga.
 
-"Yes," said Sho.
+"Yes," said Nagi.
 
 Suga capped the red pen.
 
@@ -290,33 +290,33 @@ Suga capped the red pen.
 
 **Continuity (ch 37)**
 
-- Arc 3 begins. Sho POV, Monday to Wednesday of the week before exam week. The eye did not fire. Per the user's direction his eyes are not discussed; the change shows in his play (the seam pass).
-- **Monday 4:56:** Tanaka sitting on the step waiting; "Early." "EARLIER THAN YOU." The net had stayed rolled up for a week (a 2-person job); they set it up (left post crank sticks; Tanaka hits it with the heel of his hand). Light passing, then Tanaka's down-balls left, right, short; Sho got all of them. "Fine fine? Or fine like you said with the nose?" "Fine fine." Spike at his feet, dug clean.
+- Arc 3 begins. Nagi POV, Monday to Wednesday of the week before exam week. The eye did not fire. Per the user's direction his eyes are not discussed; the change shows in his play (the seam pass).
+- **Monday 4:56:** Tanaka sitting on the step waiting; "Early." "EARLIER THAN YOU." The net had stayed rolled up for a week (a 2-person job); they set it up (left post crank sticks; Tanaka hits it with the heel of his hand). Light passing, then Tanaka's down-balls left, right, short; Nagi got all of them. "Fine fine? Or fine like you said with the nose?" "Fine fine." Spike at his feet, dug clean.
 - **Monday, before warm-up (Ukai's ch 36 deadline):** hands up for exam trouble: Hinata ("All of them"), Kageyama ("English. And the rest."), Noya (English, math, Classical, maybe history), Tanaka (**Classical, 33 last time**, a pass, barely). Tanaka and Noya study at Tanaka's place: "My sister says she'll make us. She says if we don't pass she'll drive us to Tokyo herself, and we'll have to sit in the back with the dog." (Saeko seeded, not named; the dog is invented.) Ennoshita: "We'll come too... Between the three of us we can do Classical and English." "We're not going to Tokyo without you two."; Kinoshita and Narita nod (Dec 12, full review V037-01). Hinata and Kageyama: "Sort it out. By tomorrow."
-- **Monday receive drill:** Sho calls every pass from the end line (sound 1st, then his eyes go where it tells him), takes every 3rd turn himself. Receivers use the calls (Noya punches the air; Daichi softens; Tanaka lifts his left arm and passes clean, "HA!", Ukai's serve into the net). **The seam pass:** Ukai's toss further right, shoulder opening toward the sideline; Sho moved 1 step back and right before the ball crossed the net; passed it high and soft to the middle; Suga didn't move his feet: "Nice." Ukai: "You went before it crossed." "His shoulder opened, Coach. Yours. You turned it out." "Hm. Again." Ukai's count of wrong calls: 4. **Ukai to Takeda, not quietly (Dec 12):** "He's guessing from the sound, and he's right more than he's wrong." "Is that good?" "It's IQ. Volleyball sense. You can't teach it."
-- **Tuesday lunch (canon, theirs; staging invented):** 1st-year corridor; Tsukishima and Yamaguchi at the window outside 1-4; Hinata from the stairs, Kageyama from the vending machine alcove halfway along. Hinata bowed: "Please teach us! For exams!" Tsukishima: "And the King? Is he asking too, or is he just here for the view?" Kageyama: "...Please... Teach us. English. And the rest." (bowed too far). Yamaguchi: "Tsukki, they're asking nicely." Terms: library after practice every day till exams; "if you two start fighting in the library, I'm leaving, and you can fail on your own." Kageyama stood at the vending machine "as if he'd forgotten what milk was." Tsukishima saw Sho as he passed.
-- **Wednesday, library (3rd floor, window table; 1st cicadas):** across the room Tsukishima marking Hinata's and Kageyama's practice tests in red pen (Yamaguchi: "Tsukki, that's a lot of red." Tsukishima: "That's their red. I just found it."). **The trade, English for Classical** (note: the training plan in the bible trades English for occlusion calls; this chapter makes it Classical; occlusion calls can be added later). Sho's English method: find the sentence doing the work (1st, last, or *however*/*although*). Suga 3 of 6, then 4 of the next 6. "I watch a lot of movies." "Hm." Suga's Classical: the polite verb endings tell you who ("You just have to hear it."); *Ima wa mukashi* (not glossed on the page); "The emperor's crying." Suga's grade last year: 72.
-- **The red pen:** Suga's 1-page practice test, 15 minutes; marked in red: **38** (3 lower than 41; harder paper). "This one's harder than the last test. But." "The line's 30. That's eight away." Sho thought of the Nekoma page in his notebook and Kenma, and Fukurodani's ace "hitting at somebody else" (the chapter's ace line). Sho asked for every day, not only Wednesdays ("We said Wednesdays." "Tomorrow too... I'll do your English every day."). Suga: "You really want Tokyo." "Yes." "Tomorrow. Same table. Bring the emperor."
-- Next: Ch 38 "Villager B" (Thursday onward: Kiyoko approaches Yachi, canon, theirs; Sho's classmate beat (the dropped pens, 1 small kind thing); exam week; the Classical exam; Ennoshita on "you go still").
-- Editorial pass (Dec 4, light, RUN.md): numbers as words except clock times and marks (33, 72, 38, 30, out of 100) and the class label 1-4; Ukai's count of wrong calls is said as "Three. Maybe four." / "I had you at four."; the Nekoma page is "in his notebook" (ch 35 and 36 put April and May at the front; was "at the back"); Sho walks along the first-year corridor to buy bread (he is a first year; was "went down to"); the library windows are open because of the early heat (the radiators line cut).
+- **Monday receive drill:** Nagi calls every pass from the end line (sound 1st, then his eyes go where it tells him), takes every 3rd turn himself. Receivers use the calls (Noya punches the air; Daichi softens; Tanaka lifts his left arm and passes clean, "HA!", Ukai's serve into the net). **The seam pass:** Ukai's toss further right, shoulder opening toward the sideline; Nagi moved 1 step back and right before the ball crossed the net; passed it high and soft to the middle; Suga didn't move his feet: "Nice." Ukai: "You went before it crossed." "His shoulder opened, Coach. Yours. You turned it out." "Hm. Again." Ukai's count of wrong calls: 4. **Ukai to Takeda, not quietly (Dec 12):** "He's guessing from the sound, and he's right more than he's wrong." "Is that good?" "It's IQ. Volleyball sense. You can't teach it."
+- **Tuesday lunch (canon, theirs; staging invented):** 1st-year corridor; Tsukishima and Yamaguchi at the window outside 1-4; Hinata from the stairs, Kageyama from the vending machine alcove halfway along. Hinata bowed: "Please teach us! For exams!" Tsukishima: "And the King? Is he asking too, or is he just here for the view?" Kageyama: "...Please... Teach us. English. And the rest." (bowed too far). Yamaguchi: "Tsukki, they're asking nicely." Terms: library after practice every day till exams; "if you two start fighting in the library, I'm leaving, and you can fail on your own." Kageyama stood at the vending machine "as if he'd forgotten what milk was." Tsukishima saw Nagi as he passed.
+- **Wednesday, library (3rd floor, window table; 1st cicadas):** across the room Tsukishima marking Hinata's and Kageyama's practice tests in red pen (Yamaguchi: "Tsukki, that's a lot of red." Tsukishima: "That's their red. I just found it."). **The trade, English for Classical** (note: the training plan in the bible trades English for occlusion calls; this chapter makes it Classical; occlusion calls can be added later). Nagi's English method: find the sentence doing the work (1st, last, or *however*/*although*). Suga 3 of 6, then 4 of the next 6. "I watch a lot of movies." "Hm." Suga's Classical: the polite verb endings tell you who ("You just have to hear it."); *Ima wa mukashi* (not glossed on the page); "The emperor's crying." Suga's grade last year: 72.
+- **The red pen:** Suga's 1-page practice test, 15 minutes; marked in red: **38** (3 lower than 41; harder paper). "This one's harder than the last test. But." "The line's 30. That's eight away." Nagi thought of the Nekoma page in his notebook and Kenma, and Fukurodani's ace "hitting at somebody else" (the chapter's ace line). Nagi asked for every day, not only Wednesdays ("We said Wednesdays." "Tomorrow too... I'll do your English every day."). Suga: "You really want Tokyo." "Yes." "Tomorrow. Same table. Bring the emperor."
+- Next: Ch 38 "Villager B" (Thursday onward: Kiyoko approaches Yachi, canon, theirs; Nagi's classmate beat (the dropped pens, 1 small kind thing); exam week; the Classical exam; Ennoshita on "you go still").
+- Editorial pass (Dec 4, light, RUN.md): numbers as words except clock times and marks (33, 72, 38, 30, out of 100) and the class label 1-4; Ukai's count of wrong calls is said as "Three. Maybe four." / "I had you at four."; the Nekoma page is "in his notebook" (ch 35 and 36 put April and May at the front; was "at the back"); Nagi walks along the first-year corridor to buy bread (he is a first year; was "went down to"); the library windows are open because of the early heat (the radiators line cut).
 - Cultural and volleyball first uses (grepped arc1, arc2, revised/): down-balls ("the kind you hit standing flat-footed") explained here. *Ima wa mukashi* is used without a gloss (the sentence that follows shows it is Classical). Already explained earlier: onigiri, Center Exam (ch 34), Classical Japanese and the make-up test (ch 36), float serves, the antenna, senpai, -san, Tsukki, the King.
 - The eye (grounded rule): it does not fire. The seam pass is an ordinary read of Ukai's open shoulder and toss, seen with his eyes; no image, no "ghost", nobody notices anything beyond Ukai's "You went before it crossed."
 - No status card.
-- Medium editorial pass (Dec 10): cut decorative similes (hammock, cork, "set down on a table"), filler gestures and choppy fragment runs, fixed a few grammar slips and two "not X" phrasings, and applied the Dec 4 note that Sho walks along the first-year corridor; every quoted line above and every score untouched.
+- Medium editorial pass (Dec 10): cut decorative similes (hammock, cork, "set down on a table"), filler gestures and choppy fragment runs, fixed a few grammar slips and two "not X" phrasings, and applied the Dec 4 note that Nagi walks along the first-year corridor; every quoted line above and every score untouched.
 
 ## Chapter 38: Villager B
 
 On Thursday at lunch Kiyoko came down the first-year corridor, looking into the classrooms.
 
-Sho was coming back up from the school store with a melon bread and a carton of milk, and he saw her as he came off the stairs. She came from the far end, from 1-1, slowly, with her bag on her shoulder, and at each classroom door she paused and looked in, and moved on.
+Nagi was coming back up from the school store with a melon bread and a carton of milk, and he saw her as he came off the stairs. She came from the far end, from 1-1, slowly, with her bag on her shoulder, and at each classroom door she paused and looked in, and moved on.
 
 The corridor went quiet around her as she came. Third years didn't come to the first-year floor. Every first year in the school knew Shimizu Kiyoko of the volleyball club by sight, and none of them had ever expected her to look at them.
 
 1-2. 1-3. At 1-4 Tsukishima, at the window with his milk tea, raised his eyebrows a fraction and lowered them again. Yamaguchi stood up straighter. "Tsukki," he whispered, "what's she doing on our floor?" Tsukishima drank his milk tea.
 
-At 1-5 Kiyoko stopped. She looked past the door, down the corridor toward Sho, at three girls coming back from the vending machines with juice boxes. The two on the outside were talking. The one in the middle, a small girl with light hair tied up on one side, was listening, holding her juice box in both hands and laughing a beat after the others.
+At 1-5 Kiyoko stopped. She looked past the door, down the corridor toward Nagi, at three girls coming back from the vending machines with juice boxes. The two on the outside were talking. The one in the middle, a small girl with light hair tied up on one side, was listening, holding her juice box in both hands and laughing a beat after the others.
 
-Yachi Hitoka. She sat in the front row of 1-5, by the door, and wrote everything down in small, neat handwriting, and had the top mark in the class on the last math test, and jumped when people said her name. In May she'd dropped her pencil case in this corridor and Sho had picked up three of the pens for her, and she'd said thank you so many times he'd started to wonder what he'd done.
+Yachi Hitoka. She sat in the front row of 1-5, by the door, and wrote everything down in small, neat handwriting, and had the top mark in the class on the last math test, and jumped when people said her name. In May she'd dropped her pencil case in this corridor and Nagi had picked up three of the pens for her, and she'd said thank you so many times he'd started to wonder what he'd done.
 
 Kiyoko stepped into the girls' path.
 
@@ -348,7 +348,7 @@ She walked back up the corridor the way she'd come. When she'd turned the corner
 
 "I said yes." Yachi's voice had gone thin and high. "Why did I say yes? I don't know anything about volleyball. I don't know what a manager *does*. What if they make me carry things? What if I drop them? What if I drop something important and it breaks and they lose and they make me pay for it and I have to sell my..."
 
-Her friends steered her into the classroom. At the door she saw Sho, standing aside with his bread and his milk, and stopped.
+Her friends steered her into the classroom. At the door she saw Nagi, standing aside with his bread and his milk, and stopped.
 
 "Kiyose-kun. You're in the volleyball club."
 
@@ -356,7 +356,7 @@ Her friends steered her into the classroom. At the door she saw Sho, standing as
 
 "Are they..." She held the juice box to her chest. "Are they scary?"
 
-"They're loud," Sho said. "Tanaka-senpai makes faces. He means them nicely. Hinata shouts about everything. Noya-san is short and shouts louder than Hinata." He thought some more. "Kiyoko-san's the quietest one there. When she says something, everybody stops."
+"They're loud," Nagi said. "Tanaka-senpai makes faces. He means them nicely. Hinata shouts about everything. Noya-san is short and shouts louder than Hinata." He thought some more. "Kiyoko-san's the quietest one there. When she says something, everybody stops."
 
 Yachi looked at him, then bowed quickly, a small bob from the waist, and let her friends pull her to her desk.
 
@@ -364,7 +364,7 @@ Yachi looked at him, then bowed quickly, a small bob from the waist, and let her
 
 She came to the gym after school with Kiyoko, holding the strap of her school bag in both hands, and sat on the edge of the stage where Kiyoko pointed.
 
-Sho saw her come in from the end line. He was where Ukai had put him on Monday, behind the receive line, calling the passes and taking every third one himself.
+Nagi saw her come in from the end line. He was where Ukai had put him on Monday, behind the receive line, calling the passes and taking every third one himself.
 
 "Noya-san. Good. Tanaka-senpai. Good."
 
@@ -376,27 +376,27 @@ They still weren't speaking. Ukai had put them on that net together, and Kageyam
 
 On the third, Hinata kept his eyes open.
 
-Sho saw it from the far end of the gym, because he'd been waiting for it. Hinata's eyes stayed wide all the way up, on the ball, and he was a fraction late; the ball had already gone past by the time his hand got there. His swing caught mostly air, and the ball went off the end of his fingers and over the antenna. He landed and looked at his palm.
+Nagi saw it from the far end of the gym, because he'd been waiting for it. Hinata's eyes stayed wide all the way up, on the ball, and he was a fraction late; the ball had already gone past by the time his hand got there. His swing caught mostly air, and the ball went off the end of his fingers and over the antenna. He landed and looked at his palm.
 
 Kageyama took the next ball out of the cart without a word, and tossed it, the old way, fast. Hinata looked at it go past him. Then he ran for the next one, eyes shut, and it landed.
 
 Yachi flinched at the crack. Then she clapped, the same as she'd clapped for the first two.
 
-Sho's turn came around. He went to the front of the line.
+Nagi's turn came around. He went to the front of the line.
 
 Ukai, on his chair on the far side of the net, picked a ball out of the cart and held it.
 
-Before the toss Sho looked once at the whole of the other side of the net: Ukai's chair, the cart, Suga at the net with the basket by his feet, Ennoshita at the side picking up a stray ball, and the empty court where the blockers would be. He let all of it go, and then he was looking only at Ukai: the ball in his left hand, the right arm drawn back.
+Before the toss Nagi looked once at the whole of the other side of the net: Ukai's chair, the cart, Suga at the net with the basket by his feet, Ennoshita at the side picking up a stray ball, and the empty court where the blockers would be. He let all of it go, and then he was looking only at Ukai: the ball in his left hand, the right arm drawn back.
 
 The toss went up, a little left of the last one. Ukai's chest stayed square. The arm came through straight.
 
 *Straight down the middle. At me.*
 
-Sho stayed where he was. He let his weight sink and kept his arms together and still, and the ball came over the net flat and dipping, and it came to him, exactly where he was standing, and went up off his arms in a soft high curve into Suga's hands.
+Nagi stayed where he was. He let his weight sink and kept his arms together and still, and the ball came over the net flat and dipping, and it came to him, exactly where he was standing, and went up off his arms in a soft high curve into Suga's hands.
 
 "Nice," said Suga.
 
-"Daichi-san," said Sho, going back to the end line, because Daichi was already passing the next one. "Good."
+"Daichi-san," said Nagi, going back to the end line, because Daichi was already passing the next one. "Good."
 
 At the water break Ennoshita came over with the basket of loose balls.
 
@@ -406,7 +406,7 @@ At the water break Ennoshita came over with the basket of loose balls.
 
 "You go still," said Ennoshita. "Right before. Every time."
 
-Sho held the ball he'd been about to put in the basket.
+Nagi held the ball he'd been about to put in the basket.
 
 "Someone said that once," he said.
 
@@ -414,7 +414,7 @@ Sho held the ball he'd been about to put in the basket.
 
 He carried the basket off toward the cart.
 
-Oikawa had said it after Seijoh, in the hallway by the vending machines, while Sho held a cold can of melon soda against his eye. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, with Oikawa's serve coming at him and his whole head gone quiet.
+Oikawa had said it after Seijoh, in the hallway by the vending machines, while Nagi held a cold can of melon soda against his eye. *You'd go still and look at them, and you'd already be moving.* But that had been the day the eye fired, with Oikawa's serve coming at him and his whole head gone quiet.
 
 Today the eye hadn't fired. It had been an ordinary drill with ordinary floats, and he'd gone still every time, clearly enough for Ennoshita to see it from the side of the court.
 
@@ -436,7 +436,7 @@ On Thursday it was 44. On Friday it was 47. Suga marked them in red and pushed t
 
 On Friday, at lunch, Hinata came running down the first-year corridor shouting "YACHI-SAN!" at the top of his voice.
 
-Yachi went out into the corridor, pale, and the two of them stood by the window outside 1-5 for most of lunch: Hinata talking with both hands, Yachi listening with her hands clutched to her chest. Sho was at his desk at the back by the window, with his Classical book open and his bread, and Hinata's voice came through the open door the way it came through most walls. Mostly Sho heard the shape of it, rising and falling, very fast.
+Yachi went out into the corridor, pale, and the two of them stood by the window outside 1-5 for most of lunch: Hinata talking with both hands, Yachi listening with her hands clutched to her chest. Nagi was at his desk at the back by the window, with his Classical book open and his bread, and Hinata's voice came through the open door the way it came through most walls. Mostly Nagi heard the shape of it, rising and falling, very fast.
 
 Once Hinata shouted, and a whole line came through clearly.
 
@@ -446,9 +446,9 @@ Yachi said something too quiet to hear.
 
 "*So you GO anyway!*"
 
-*Villager B,* thought Sho. The extra at the back of the school play, with no name and one line. He'd been one himself for eight years, in a dark room, watching other people's matches.
+*Villager B,* thought Nagi. The extra at the back of the school play, with no name and one line. He'd been one himself for eight years, in a dark room, watching other people's matches.
 
-Sho closed his Classical book, picked up his bread, and went to the library.
+Nagi closed his Classical book, picked up his bread, and went to the library.
 
 ---
 
@@ -456,7 +456,7 @@ On Monday morning there was a poster on the noticeboard in the main corridor.
 
 It was the size of two sheets of drawing paper side by side. A black crow with its wings wide, cut out of shadow against white, and behind it the outline of Karasuno's gym in thin lines, and along the bottom in neat block letters *KARASUNO HIGH SCHOOL VOLLEYBALL CLUB*, and under that, smaller: *Please support our journey.* There was a donation box by the office and a list of the dates of the two trips.
 
-People stopped to look at it all morning, teachers too. Sho stopped on his way to homeroom.
+People stopped to look at it all morning, teachers too. Nagi stopped on his way to homeroom.
 
 Every feather in the crow's wings had its own edge. Somebody had sat up late with a sharp knife.
 
@@ -484,33 +484,33 @@ Tanaka and Noya, side by side in the front row, looked at each other, then at Ya
 
 The exams started on Tuesday: three days of them, the first-semester end-of-term exams, two or three subjects every morning and then home at noon. The desks were pulled apart into rows, the blinds were half down against the July sun, and the gym was locked all week.
 
-On Tuesday Sho woke at 4:14. He lay in the dark and listened to the house, the water heater ticking, a car going past at the bottom of the street, and then got up and did thirty minutes of verb endings at his desk under the lamp. When he went downstairs his mother was already at the counter in her cardigan making onigiri, and there was a cup of tea poured and going cold at his place.
+On Tuesday Nagi woke at 4:14. He lay in the dark and listened to the house, the water heater ticking, a car going past at the bottom of the street, and then got up and did thirty minutes of verb endings at his desk under the lamp. When he went downstairs his mother was already at the counter in her cardigan making onigiri, and there was a cup of tea poured and going cold at his place.
 
 Math and English were on Tuesday. He finished both early and went through them twice and put his pencil down and looked out at the hills behind the gym, dark green now that it was summer.
 
 Classical was Thursday, second period.
 
-On Wednesday the exams finished at noon, and at one o'clock Suga was at the window table in the library with the old paper-covered book. His own exams ran on the same days, with English on Thursday, the same day as Sho's Classical, and he'd come in on his own revision afternoon.
+On Wednesday the exams finished at noon, and at one o'clock Suga was at the window table in the library with the old paper-covered book. His own exams ran on the same days, with English on Thursday, the same day as Nagi's Classical, and he'd come in on his own revision afternoon.
 
 "Last one," said Suga, and slid a practice paper across. "Then you go home and sleep, and I go home and cry over English."
 
-Sho did it in fifteen minutes. Suga marked it in red.
+Nagi did it in fifteen minutes. Suga marked it in red.
 
 *51.*
 
 "Better," said Suga. "You're still guessing when the sentence doesn't say who." He turned the paper around and tapped a sentence. "This one. Who's speaking?"
 
-Sho looked. "The monk."
+Nagi looked. "The monk."
 
 "The lady. Look at the verb."
 
 He looked at it. *Mōsu*. A humble verb, for speaking to someone above you.
 
-"She's speaking to him," said Sho slowly. "She's lower than him. So she uses the humble one."
+"She's speaking to him," said Nagi slowly. "She's lower than him. So she uses the humble one."
 
 "So when the subject goes, look at the verb, and ask who's lower," said Suga. "Most of the time, the one using the humble word is the one doing it. Listen for who's bowing."
 
-Sho looked at the sentence a while longer.
+Nagi looked at the sentence a while longer.
 
 "Who's bowing," he said.
 
@@ -520,7 +520,7 @@ Sho looked at the sentence a while longer.
 
 The Classical exam was in 1-5's own room, with Ishikawa-sensei at the front with the papers face down in a stack and the blinds down on the left side, so that the light came in long gold bars across the floor and the backs of the desks.
 
-Sho sat at the back by the window. In the front row by the door, Yachi had her pencil case open and three pencils lined up in a row, all sharpened to the same length, her bandaged thumb resting on the edge of the desk.
+Nagi sat at the back by the window. In the front row by the door, Yachi had her pencil case open and three pencils lined up in a row, all sharpened to the same length, her bandaged thumb resting on the edge of the desk.
 
 "Begin."
 
@@ -564,11 +564,11 @@ He folded it and put it in the inside pocket of his bag next to the permission f
 
 At the end of the day the door of 1-5 banged open and Tanaka came in, which second years did not do, waving a test paper over his head.
 
-"KIYOSE! 31!" He slapped it down on Sho's desk. *31*, in red, circled. "CLASSICAL! 31! I PASSED!"
+"KIYOSE! 31!" He slapped it down on Nagi's desk. *31*, in red, circled. "CLASSICAL! 31! I PASSED!"
 
 Half of 1-5 had turned around to look at him. In the front row Yachi had gone rigid in her chair.
 
-"Congratulations, senpai," said Sho.
+"Congratulations, senpai," said Nagi.
 
 "Noya got 34 in English! We're BOTH going! Saeko-nee and Ennoshita made us do it till two in the morning!" Saeko was his big sister. Tanaka picked his paper back up and held it at arm's length, beaming at it. "31. Beautiful. What'd you get?"
 
@@ -578,7 +578,7 @@ Tanaka lowered the paper.
 
 "...That's private," he said, and turned around and walked out again.
 
-Sho picked up his bag and followed him out into the corridor. Tanaka was already gone, down the stairs, still yelling. The corridor was full of first years with their bags, the end-of-term noise, and Sho was at the stairs end of it when the sound started, from the doorway of 1-1, right beside him.
+Nagi picked up his bag and followed him out into the corridor. Tanaka was already gone, down the stairs, still yelling. The corridor was full of first years with their bags, the end-of-term noise, and Nagi was at the stairs end of it when the sound started, from the doorway of 1-1, right beside him.
 
 It was Hinata, letting out a long wail that rose and fell like a siren going past. He was standing in the doorway holding a test paper by one corner, the way you'd hold something dead. There was a number in the top corner of it, small and red and circled twice.
 
@@ -590,30 +590,30 @@ Further down the corridor, Kageyama came out of 1-3 with a paper in his hand, fo
 
 They stood there ten meters apart, holding their papers, while everybody else went past them toward the stairs.
 
-Sho stood at the top of the stairs with his bag on his shoulder and did the arithmetic, because he couldn't not.
+Nagi stood at the top of the stairs with his bag on his shoulder and did the arithmetic, because he couldn't not.
 
 Tomorrow at six in the morning the bus left for Tokyo. Tomorrow at nine, in this building, Hinata and Kageyama would be sitting a make-up test.
 
-Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. There'd be no quick, and no Hinata pulling two blockers across the net every time he ran. Their blockers would have nothing to do but wait for the hitters on the wings, and Sho wanted to be one of those hitters. There'd be two empty places in the lineup, and Ukai would have to fill them with somebody.
+Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. There'd be no quick, and no Hinata pulling two blockers across the net every time he ran. Their blockers would have nothing to do but wait for the hitters on the wings, and Nagi wanted to be one of those hitters. There'd be two empty places in the lineup, and Ukai would have to fill them with somebody.
 
 **Continuity (ch 38)**
 
-- Sho POV, Thursday of the week before exams to Friday of exam week. Title "Villager B" (canon translation; "Townsperson B" also used). The eye did not fire.
-- **Canon kept (Kiyoko's ask, Yachi seeing the quick, Hinata's push, the poster, the parent's seal; staging and wording invented):** Kiyoko searched the 1st-year corridor at lunch; stopped Yachi coming back from the vending machines with 2 friends: "Are you a first year?... Are you in a club?... Would you like to be a manager? For the boys' volleyball club." "Yes." / "What does a manager...?" / "Come and see. After school. The Second Gymnasium." Yachi's worst-case spiral ("sell my..."). Thursday after school Yachi on the stage with Kiyoko. Friday lunch Hinata shouted "YACHI-SAN!" and talked to her by the window outside 1-5 for most of lunch; Sho heard one whole line, "*I was a VILLAGER too! At my junior high it was just me for ages!*" (then "*So you GO anyway!*"); Sho's thought: "*Villager B,* ... The extra at the back of the school play, with no name and one line. He'd been one himself for eight years, in a dark room, watching other people's matches." (eight years, Dec 12); then he went to the library. Monday: Yachi's poster (black crow cut from shadow, Karasuno's gym in thin lines, *KARASUNO HIGH SCHOOL VOLLEYBALL CLUB / Please support our journey*, donation box by the office; every feather with its own edge); bandage on her left thumb. **Yachi gave Takeda her club registration form with a parent's red seal** (her mother's; not named). Daichi introduced her. Tanaka and Noya cried ("A second... manager..."). "Don't cry at her."
-- **Sho and Yachi:** classmates (she: front row by the door; he: back by the window); May, 3 pens. "Are they scary?" Sho: "They're loud. Tanaka-senpai makes faces. He means them nicely. Hinata shouts about everything. Noya-san is short and shouts louder than Hinata... Kiyoko-san's the quietest one there. When she says something, everybody stops." She bowed. After the Classical exam she mouthed something he couldn't read.
+- Nagi POV, Thursday of the week before exams to Friday of exam week. Title "Villager B" (canon translation; "Townsperson B" also used). The eye did not fire.
+- **Canon kept (Kiyoko's ask, Yachi seeing the quick, Hinata's push, the poster, the parent's seal; staging and wording invented):** Kiyoko searched the 1st-year corridor at lunch; stopped Yachi coming back from the vending machines with 2 friends: "Are you a first year?... Are you in a club?... Would you like to be a manager? For the boys' volleyball club." "Yes." / "What does a manager...?" / "Come and see. After school. The Second Gymnasium." Yachi's worst-case spiral ("sell my..."). Thursday after school Yachi on the stage with Kiyoko. Friday lunch Hinata shouted "YACHI-SAN!" and talked to her by the window outside 1-5 for most of lunch; Nagi heard one whole line, "*I was a VILLAGER too! At my junior high it was just me for ages!*" (then "*So you GO anyway!*"); Nagi's thought: "*Villager B,* ... The extra at the back of the school play, with no name and one line. He'd been one himself for eight years, in a dark room, watching other people's matches." (eight years, Dec 12); then he went to the library. Monday: Yachi's poster (black crow cut from shadow, Karasuno's gym in thin lines, *KARASUNO HIGH SCHOOL VOLLEYBALL CLUB / Please support our journey*, donation box by the office; every feather with its own edge); bandage on her left thumb. **Yachi gave Takeda her club registration form with a parent's red seal** (her mother's; not named). Daichi introduced her. Tanaka and Noya cried ("A second... manager..."). "Don't cry at her."
+- **Nagi and Yachi:** classmates (she: front row by the door; he: back by the window); May, 3 pens. "Are they scary?" Nagi: "They're loud. Tanaka-senpai makes faces. He means them nicely. Hinata shouts about everything. Noya-san is short and shouts louder than Hinata... Kiyoko-san's the quietest one there. When she says something, everybody stops." She bowed. After the Classical exam she mouthed something he couldn't read.
 - **Hinata and Kageyama (still not speaking):** on the far court with a cart; 2 old quicks landed (eyes shut); on the 3rd Hinata kept his eyes open, was late, swung at air, ball over the antenna, looked at his palm; Kageyama tossed the next 1 the old way without a word. Yachi saw 2 beautiful quicks and didn't know the 3rd was a miss.
-- **Sho's play (the 1-look snapshot debuts):** before Ukai's toss, 1 look at the whole far side (Ukai's chair, the cart, Suga, Ennoshita, the empty court), let go, then only Ukai: chest square, arm straight: *Straight down the middle. At me.* "Sho stayed where he was" and let his weight sink; the pass went soft and high to Suga ("Nice").
-- **Ennoshita:** "You go still. Right before. Every time." Sho: "Someone said that once." "Thought so. I watch a lot, from the line." Sho's realization: Oikawa saw it on the day the eye fired; today it didn't fire, and he went still anyway: it's a habit of his body now, readable by anyone who watches long enough. Notebook (the Nekoma page in May, near the front, under *What does he see now?*): *I go still before every read. With the eye or without. Every time. Ennoshita saw it from the line. / So Kenma will.*
+- **Nagi's play (the 1-look snapshot debuts):** before Ukai's toss, 1 look at the whole far side (Ukai's chair, the cart, Suga, Ennoshita, the empty court), let go, then only Ukai: chest square, arm straight: *Straight down the middle. At me.* "Nagi stayed where he was" and let his weight sink; the pass went soft and high to Suga ("Nice").
+- **Ennoshita:** "You go still. Right before. Every time." Nagi: "Someone said that once." "Thought so. I watch a lot, from the line." Nagi's realization: Oikawa saw it on the day the eye fired; today it didn't fire, and he went still anyway: it's a habit of his body now, readable by anyone who watches long enough. Notebook (the Nekoma page in May, near the front, under *What does he see now?*): *I go still before every read. With the eye or without. Every time. Ennoshita saw it from the line. / So Kenma will.*
 - **Daily Classical with Suga:** Thursday 44, Friday 47 (red pen), English for Suga after each (8/10, 9/10).
-- **Exams:** 3 days, Tuesday to Thursday, mornings, home at noon; gym locked. Sho woke at 4:14 anyway; Mom's onigiri. Math and English Tuesday. Wednesday 1 p.m.: Suga, on his own revision afternoon (his English was Thursday), gave the last practice paper: **51**. Rule: "when the subject goes, look at the verb, and ask who's lower... Listen for who's bowing." (*mōsu*, humble verb of speaking).
+- **Exams:** 3 days, Tuesday to Thursday, mornings, home at noon; gym locked. Nagi woke at 4:14 anyway; Mom's onigiri. Math and English Tuesday. Wednesday 1 p.m.: Suga, on his own revision afternoon (his English was Thursday), gave the last practice paper: **51**. Rule: "when the subject goes, look at the verb, and ask who's lower... Listen for who's bowing." (*mōsu*, humble verb of speaking).
 - **The Classical exam (Thursday, 2nd period, 1-5; Ishikawa-sensei, invented):** grammar 11 of 15 sure; passage: a courtier from the capital at a mountain temple in winter, an old priest; the humble verb *mōshikeru* told him the priest was answering the courtier. Changed 2 answers.
-- **Results (Friday, last day of term):** Math 94, English 98, **Classical 58** (*Subjects in the passage much improved.*). Put in the zipped inside pocket with the permission form (zipped by Dad nearly 2 weeks ago). **Tanaka: Classical 31, passed** ("Saeko-nee and Ennoshita made us do it till two in the morning!" (Dec 12, V038-04) Saeko named for the 1st time). **Noya: English 34, passed.** Tanaka, on Sho's 58: "...That's private."
+- **Results (Friday, last day of term):** Math 94, English 98, **Classical 58** (*Subjects in the passage much improved.*). Put in the zipped inside pocket with the permission form (zipped by Dad nearly 2 weeks ago). **Tanaka: Classical 31, passed** ("Saeko-nee and Ennoshita made us do it till two in the morning!" (Dec 12, V038-04) Saeko named for the 1st time). **Noya: English 34, passed.** Tanaka, on Nagi's 58: "...That's private."
 - **Canon kept:** Hinata and Kageyama failed (here: English; red, circled twice). In the corridor: "...English." "English." Bus to Tokyo at 6 a.m. Saturday; make-up test at 9 a.m.
-- Hook (Sho's read): tomorrow Suga sets, no quick, "Their blockers would have nothing to do but wait for the hitters on the wings, and Sho wanted to be one of those hitters." (the chapter's ace line); "two empty places in the lineup" that Ukai has to fill (Dec 4: was "on the court in the front row"; a setter and a middle are not both in the front row in every rotation).
-- Next: Ch 39 "Flying falls" (trip 1, Fukurodani Academy, Tokyo; the morning without Hinata and Kageyama; Sho plays real minutes and gets read by Akaashi; the eye fires on Bokuto, a little soreness gone by the next game; penalty dives; Saeko drives Hinata and Kageyama, theirs).
+- Hook (Nagi's read): tomorrow Suga sets, no quick, "Their blockers would have nothing to do but wait for the hitters on the wings, and Nagi wanted to be one of those hitters." (the chapter's ace line); "two empty places in the lineup" that Ukai has to fill (Dec 4: was "on the court in the front row"; a setter and a middle are not both in the front row in every rotation).
+- Next: Ch 39 "Flying falls" (trip 1, Fukurodani Academy, Tokyo; the morning without Hinata and Kageyama; Nagi plays real minutes and gets read by Akaashi; the eye fires on Bokuto, a little soreness gone by the next game; penalty dives; Saeko drives Hinata and Kageyama, theirs).
 - **Saeko** named for the 1st time in Tanaka's shout, "Saeko-nee"; the narration adds "Saeko was his big sister." (-nee is in the glossary, Dec 11).
 - Editorial pass (Dec 4, light, RUN.md): numbers as words except clock times (4:14), marks (44, 47, 51, 94, 98, 58, 31, 34) and class labels (1-1 to 1-5); Suga's English practice scores are "eight out of ten, then nine". The notebook page is May, near the front (ch 35 and 36; was "turned to the back"). Kiyoko "nodded, very slightly" (was "inclined her head"). Hinata's voice, not Hinata, "came through the open door the way it came through most walls". Suga: "You're still guessing when the sentence doesn't say who." (was "when the subject slides"). Yachi "looked at him" (tic "for a while" cut). Checker fixes: ", the day of the strange one" cut from the Oikawa sentence (ch 32 callback too far back); the hook opens "Tomorrow, against Fukurodani" (was "Tomorrow morning"; the bus leaves at six for five hours and ch 39's first game is at 12).
-- Cultural and volleyball first uses (grepped arc1, arc2, arc3, revised/): Villager B carried by Hinata's shout ("I was a VILLAGER too!") and Sho's thought (Dec 11, reader batch 7); *-nee* is in the glossary. Already explained earlier: melon bread (ch 10), school store, senpai, -kun, -san, -sensei, onigiri, the family seal (ch 36), the make-up test (ch 36), Classical Japanese, the quick, the antenna, float serves. *Mōsu* / *mōshikeru* glossed in the scene ("A humble verb, for speaking to someone above you").
+- Cultural and volleyball first uses (grepped arc1, arc2, arc3, revised/): Villager B carried by Hinata's shout ("I was a VILLAGER too!") and Nagi's thought (Dec 11, reader batch 7); *-nee* is in the glossary. Already explained earlier: melon bread (ch 10), school store, senpai, -kun, -san, -sensei, onigiri, the family seal (ch 36), the make-up test (ch 36), Classical Japanese, the quick, the antenna, float serves. *Mōsu* / *mōshikeru* glossed in the scene ("A humble verb, for speaking to someone above you").
 - Ukai's setter line (ch 26 draft: "At the hitters. When all of them look good, that's him.") is not quoted in this chapter; the old "Not at him. At them." still stands in planning/revision/10_ledger.md l.267 (old ch 20 = ch 26, where the line is now "At the hitters.") and planning/arc3/08_training.md l.242, whose "ch 36" is OLD numbering (old 36 = ch 43, Saitama); neither line is in this chapter's text.
 - The eye (grounded rule): it does not fire. The one look at the far side and the pass off Ukai's square chest are ordinary reads with his eyes; going still is a habit of his body that Ennoshita can see, nothing more. No image, no "ghost".
 - No status card.
@@ -625,7 +625,7 @@ Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. 
 
 The bus was at the school gate at 5:40, white, with *Karasuno High School* on a card in the windscreen in Takeda-sensei's handwriting. The engine was running. The driver was a man of about sixty in a cap, reading a sports newspaper with his feet up on the dashboard.
 
-It was barely light. The street lamps along the school wall were still on, and a crow sat on top of the gate post watching them load the bags into the hold underneath. Sho had his bag on one shoulder and the bundle Mom had tied for him in the other hand: onigiri, four of them, and a frozen bottle of barley tea wrapped in a towel to keep them cold. In the inside pocket of his bag, zipped shut, were the permission form in its clear plastic folder and, folded next to it, a Classical test with *58* on it in red.
+It was barely light. The street lamps along the school wall were still on, and a crow sat on top of the gate post watching them load the bags into the hold underneath. Nagi had his bag on one shoulder and the bundle Mom had tied for him in the other hand: onigiri, four of them, and a frozen bottle of barley tea wrapped in a towel to keep them cold. In the inside pocket of his bag, zipped shut, were the permission form in its clear plastic folder and, folded next to it, a Classical test with *58* on it in red.
 
 Everybody was there except two.
 
@@ -639,7 +639,7 @@ Tanaka stood by the bus door and looked up the empty street toward the station, 
 
 Daichi counted heads twice. Takeda-sensei counted them a third time. Ukai came out of the convenience store across the road with a coffee and a bag of bread rolls and got on without counting anybody. Kiyoko sat at the front with the first-aid box on her knees. Yachi sat beside her with a clipboard she'd been given on Monday and hadn't put down since, reading the schedule for the third time with her lips moving.
 
-Sho got the window seat halfway down on the left. Yamaguchi sat next to him, and then got up again because Tsukishima was across the aisle and he wanted to tell him something, and then sat down again. The bus pulled away from the gate at 6:02. Through the back window Sho watched the school go, the gym roof, the cherry trees, the crow on the gate post, and then the road turned and it was gone.
+Nagi got the window seat halfway down on the left. Yamaguchi sat next to him, and then got up again because Tsukishima was across the aisle and he wanted to tell him something, and then sat down again. The bus pulled away from the gate at 6:02. Through the back window Nagi watched the school go, the gym roof, the cherry trees, the crow on the gate post, and then the road turned and it was gone.
 
 Two seats near the front stayed empty. Nobody sat in them or put a bag on them.
 
@@ -647,11 +647,11 @@ Two seats near the front stayed empty. Nobody sat in them or put a bag on them.
 
 It was nearly five hours to Tokyo.
 
-Most of the bus slept for the first two. Tanaka slept with his mouth open and his head on Noya's shoulder, and Noya slept with his head on the window. Asahi slept sitting perfectly upright, like a monk, with his hair let down out of its bun and pushed back under a sports band, because on Monday Kiyoko had looked at it and told him, in one short sentence, that if he kept tying it that tight he would go bald. Tsukishima had his headphones on and his eyes shut, and Sho couldn't tell if he was asleep. Yamaguchi slept against Sho's arm, which Sho let him do.
+Most of the bus slept for the first two. Tanaka slept with his mouth open and his head on Noya's shoulder, and Noya slept with his head on the window. Asahi slept sitting perfectly upright, like a monk, with his hair let down out of its bun and pushed back under a sports band, because on Monday Kiyoko had looked at it and told him, in one short sentence, that if he kept tying it that tight he would go bald. Tsukishima had his headphones on and his eyes shut, and Nagi couldn't tell if he was asleep. Yamaguchi slept against Nagi's arm, which Nagi let him do.
 
-Sho looked out of the window. Somewhere south of Fukushima he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went. He'd sat by the window then, too. He'd watched the same hills go by, and thought about the match, and about his left knee, which had been sore for weeks by then, a little, nothing, nothing he was going to tell anybody about.
+Nagi looked out of the window. Somewhere south of Fukushima he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went. He'd sat by the window then, too. He'd watched the same hills go by, and thought about the match, and about his left knee, which had been sore for weeks by then, a little, nothing, nothing he was going to tell anybody about.
 
-He looked down at his left knee now, Sho's knee, under his track pants. It was fine. It had always been fine.
+He looked down at his left knee now, Nagi's knee, under his track pants. It was fine. It had always been fine.
 
 He took out the notebook and opened it on his knee, and turned to the two pages on Nekoma, and then to a blank one, and wrote at the top: *Fukurodani Academy Group. Day 1.* Then he sat with the pen and didn't write anything else, because he didn't know anything else yet.
 
@@ -669,9 +669,9 @@ They crossed a river that was wider than any river in Miyagi, brown and slow, wi
 
 Fukurodani Academy had a gymnasium bigger than Karasuno's First and Second Gymnasiums put together.
 
-It was new, or newer, with a curved roof of white steel and glass and high windows all along one side, so that the light came down in bright bars across two full courts side by side. On one court a team in white and black was warming up. On the other, a team in red that Sho knew from May. The noise came off both courts at once and went up into the roof and came back down doubled: shoes squealing, balls slapping, someone laughing, a whistle, a voice shouting "Hey hey hey!" at a volume that made two of the Karasuno first years stop in the doorway.
+It was new, or newer, with a curved roof of white steel and glass and high windows all along one side, so that the light came down in bright bars across two full courts side by side. On one court a team in white and black was warming up. On the other, a team in red that Nagi knew from May. The noise came off both courts at once and went up into the roof and came back down doubled: shoes squealing, balls slapping, someone laughing, a whistle, a voice shouting "Hey hey hey!" at a volume that made two of the Karasuno first years stop in the doorway.
 
-Sho stopped in the doorway too.
+Nagi stopped in the doorway too.
 
 He stood there and let it all come at him, listening first, the way he'd been training. He heard a pass on the near court, a solid one off both arms. Then a set and a spike, the crack of it doubled by the roof, and somebody's shoes. Then a pass on the far court, and another, and the roof took the sound of them and threw it back and mixed them together, near court and far court, the echo of one pass landing on top of the next one, until he couldn't tell which was which. He shut his eyes, the way he did on the gym step in the mornings, and listened.
 
@@ -685,9 +685,9 @@ Ukai raised a hand.
 
 "Nekomata-sensei says hello," said the man, and nodded at the red team. "He says you've met."
 
-They had. Sho found Kenma without trying, at the back of Nekoma's line, hair half yellow and half dark, and looked away before Kenma could look back.
+They had. Nagi found Kenma without trying, at the back of Nekoma's line, hair half yellow and half dark, and looked away before Kenma could look back.
 
-They changed, came back out and warmed up on the side of court 2 while Nekoma finished on it. Sho stretched by the wall and watched the near court, where the team in white and black was running a hitting line.
+They changed, came back out and warmed up on the side of court 2 while Nekoma finished on it. Nagi stretched by the wall and watched the near court, where the team in white and black was running a hitting line.
 
 Their setter was a second year, or looked like it, with dark hair and a calm, almost sleepy face. He set every ball the same way, with quiet hands and a small pause at the top, and his face didn't change whether it was a good set or a bad one.
 
@@ -709,15 +709,15 @@ On the near court the setter with 5 on his back set a ball high and outside to a
 
 ---
 
-Sho started on the bench, with the spare towels folded on his knees.
+Nagi started on the bench, with the spare towels folded on his knees.
 
 Suga set. Narita took Hinata's place in the middle, and bumped Suga's fist on the way on. "Like last year, Suga-san." Tsukishima was the other middle. Daichi, Asahi, Tanaka on the wings, Noya behind them. It was a normal lineup with a normal setter and no quick, and it played like one: solid, careful, a little slow. Suga's sets went high and outside and gave the hitters time, and Shinzen's blockers had time too, all the time they needed, because there was no little orange-haired boy running at them from the middle and pulling two of them across the net every time. They lined up in front of Asahi and Tanaka and waited.
 
-Sho watched it from the bench, the way he'd watched for eight years, seeing everything and touching none of it. By 12-17 he'd folded the top towel into a square the size of his palm.
+Nagi watched it from the bench, the way he'd watched for eight years, seeing everything and touching none of it. By 12-17 he'd folded the top towel into a square the size of his palm.
 
-Sho went in at 14-18 for Asahi, in the back row.
+Nagi went in at 14-18 for Asahi, in the back row.
 
-"Um. Borrow it longer this time," said Asahi in the substitution zone, and squeezed Sho's shoulder on his way to the bench.
+"Um. Borrow it longer this time," said Asahi in the substitution zone, and squeezed Nagi's shoulder on his way to the bench.
 
 Suga caught his eye from the net. "If the pass is good, I'll put one up behind the line for you," he said. "High. Take your time with it."
 
@@ -739,7 +739,7 @@ Karasuno lined up on the end line.
 
 He went first. He threw himself forward onto the polished floor of Fukurodani Academy's gymnasium with his arms out, and his hands caught him, and he slid on his chest the length of his own body, and got up, and went again. Suga went next. Then Asahi, enormous and graceful, sliding like a seal. Then Tanaka, who yelled "FLYING FALL!" every single time he left the ground. Then Noya, who skimmed, as if he'd been born on a polished floor.
 
-Then Sho went. He ran three steps and threw himself forward, and the floor came up at him, polished and cool, and his hands caught it and his chest hit it and he slid, and the gym went past at the level of the floor, people's shoes, the bottom of the net, the lines. He got up and went again.
+Then Nagi went. He ran three steps and threw himself forward, and the floor came up at him, polished and cool, and his hands caught it and his chest hit it and he slid, and the gym went past at the level of the floor, people's shoes, the bottom of the net, the lines. He got up and went again.
 
 On the third one, halfway down the court, flat on his chest, he started laughing.
 
@@ -747,11 +747,11 @@ It came up out of him on its own. He was fifteen, and he was lying on his face o
 
 He got up, still laughing, and threw himself forward again.
 
-At the far end Tsukishima was standing up from his last one, brushing off his chest with both hands, and looking at Sho with his eyebrows raised over his glasses.
+At the far end Tsukishima was standing up from his last one, brushing off his chest with both hands, and looking at Nagi with his eyebrows raised over his glasses.
 
 "You're enjoying this," said Tsukishima.
 
-"Yes," said Sho.
+"Yes," said Nagi.
 
 Tsukishima looked at him a while longer. "It's a practice game," he said. "In a club. You'll still be in a club tomorrow, whether you enjoy it or not." Then he went to get water.
 
@@ -759,13 +759,13 @@ Tsukishima looked at him a while longer. "It's a practice game," he said. "In a 
 
 The second game was Fukurodani, at 12:50, on the near court.
 
-Ukai started Sho.
+Ukai started Nagi.
 
 He said it in the huddle without making anything of it, reading the lineup off his clipboard, and only paused when he got to the end. "Asahi, you're out this one. Sit by me and watch their 4, every swing. He's the best ace you'll see this summer, and I want you looking at him before you have to hit against him. Kiyose, you're in. Same spot."
 
-"Yes, Coach," said Asahi. Then, to Sho: "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line." He stopped, and added, "When he's happy."
+"Yes, Coach," said Asahi. Then, to Nagi: "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line." He stopped, and added, "When he's happy."
 
-"When he's happy," said Sho.
+"When he's happy," said Nagi.
 
 "You'll see," said Asahi.
 
@@ -773,13 +773,13 @@ Fukurodani came out onto the court in their white and black, Bokuto at the front
 
 "They're not here yet, Bokuto-san," said Akaashi behind him, in the same voice he'd used to say *I set it.*
 
-Sho started at the back right. Before the first serve he looked once across the net and took in all of it: Akaashi at the right of the front row, hands loose at his sides; Bokuto on the left, up on his toes, grinning at nothing; their middle, tall and quiet; their libero, small and quick, bouncing on his heels. One look, and he let it go, and watched the server.
+Nagi started at the back right. Before the first serve he looked once across the net and took in all of it: Akaashi at the right of the front row, hands loose at his sides; Bokuto on the left, up on his toes, grinning at nothing; their middle, tall and quiet; their libero, small and quick, bouncing on his heels. One look, and he let it go, and watched the server.
 
-Fukurodani served. Daichi passed. Suga set Tanaka on the left, and Tanaka hit it hard down the line, and their libero dug it, and Akaashi got under it. Sho watched Akaashi's hands. They came up to the ball the same way they'd come up to every ball in warm-up, with no tell in the wrists and no lean in the hips, and the ball went high and outside to the left, to Bokuto.
+Fukurodani served. Daichi passed. Suga set Tanaka on the left, and Tanaka hit it hard down the line, and their libero dug it, and Akaashi got under it. Nagi watched Akaashi's hands. They came up to the ball the same way they'd come up to every ball in warm-up, with no tell in the wrists and no lean in the hips, and the ball went high and outside to the left, to Bokuto.
 
-Bokuto came in big and loud, every step of his approach slapping the floor, and went up high with his arm all the way back, and for Sho the gym went silent.
+Bokuto came in big and loud, every step of his approach slapping the floor, and went up high with his arm all the way back, and for Nagi the gym went silent.
 
-Sho knew the silence. It came the way it always came, without asking. The noise of both courts and the roof and the benches went far away, as if someone had shut a door, and everything about Bokuto came at him at once as he hung in the air above the net, shoulder and elbow and wrist and hips, and his right hand most of all. A blink early, Sho knew what Bokuto was going to do. He would turn his wrist out and hit the ball straight along the sideline, and from that height, with that much arm, it would go deep, into the back right corner. That was where Asahi had said he wouldn't hit when he was happy. It was where Sho was standing.
+Nagi knew the silence. It came the way it always came, without asking. The noise of both courts and the roof and the benches went far away, as if someone had shut a door, and everything about Bokuto came at him at once as he hung in the air above the net, shoulder and elbow and wrist and hips, and his right hand most of all. A blink early, Nagi knew what Bokuto was going to do. He would turn his wrist out and hit the ball straight along the sideline, and from that height, with that much arm, it would go deep, into the back right corner. That was where Asahi had said he wouldn't hit when he was happy. It was where Nagi was standing.
 
 He was already moving, two steps back and to the right, and down. He put his arms together where he knew the ball would come, and kept them there, and the sound came back all at once, the crack of Bokuto's hand on the ball and the roar off the Fukurodani bench, and the ball was already on him.
 
@@ -789,25 +789,25 @@ It was the hardest ball anybody had hit at him in this life, harder than any of 
 
 Fukurodani put it away on the next touch. 1-0 to them.
 
-On the far side of the net Bokuto had landed and was standing quite still, pointing at Sho.
+On the far side of the net Bokuto had landed and was standing quite still, pointing at Nagi.
 
 "HEY!" said Bokuto. "13! You got it! You GOT it! That was my best one! Akaashi, did you see? He got my best one!"
 
 "I saw, Bokuto-san," said Akaashi.
 
-Sho's eyes stung a little, a dull warmth at the back of them. *Stinging,* he thought. *The rule says burning. One read. At Seijoh I held it for eleven rallies.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.
+Nagi's eyes stung a little, a dull warmth at the back of them. *Stinging,* he thought. *The rule says burning. One read. At Seijoh I held it for eleven rallies.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.
 
-The server had the ball in his hands, and Akaashi was looking past him, across the net, at Sho. It was a short, plain look. Then Akaashi turned back to the net and put his hand behind his back for the serve.
+The server had the ball in his hands, and Akaashi was looking past him, across the net, at Nagi. It was a short, plain look. Then Akaashi turned back to the net and put his hand behind his back for the serve.
 
 ---
 
-Sho saw the first change on the fourth rally.
+Nagi saw the first change on the fourth rally.
 
-Bokuto went up on the left, the same big approach. Sho was in the back right, ready for the line, and the ball went cross instead, hard, at Noya, who dug it and yelled about it.
+Bokuto went up on the left, the same big approach. Nagi was in the back right, ready for the line, and the ball went cross instead, hard, at Noya, who dug it and yelled about it.
 
 He saw the second change on the sixth. Fukurodani got a free ball, an easy one, and every Karasuno blocker leaned toward Bokuto, and Akaashi set the middle instead, quick, into the floor in front of Daichi.
 
-On the ninth Sho cheated. Bokuto was on the left again, and Sho took half a step toward the middle, for the cross, and Bokuto went line after all, with a slow roll shot over the block, down the line, into the deep corner Sho had just stepped out of. Sho got one hand to it, flat on the floor, and it went out of the court off his knuckles.
+On the ninth Nagi cheated. Bokuto was on the left again, and Nagi took half a step toward the middle, for the cross, and Bokuto went line after all, with a slow roll shot over the block, down the line, into the deep corner Nagi had just stepped out of. Nagi got one hand to it, flat on the floor, and it went out of the court off his knuckles.
 
 He lay there and watched Akaashi walk back to his spot.
 
@@ -815,31 +815,31 @@ Then he got up, and on the next rally he watched the set.
 
 It was an eight-year habit, from the room with the monitors. The setter tells you before the hitter does. And he saw it at once, now that he was looking at the right thing. When Akaashi wanted Bokuto to go cross, the set came a ball's width tighter to the net and a little further inside the antenna, and from there Bokuto's arm went cross by itself, because that was the only big swing the ball left him. When Akaashi wanted line, the set drifted out toward the antenna, and Bokuto's arm went down the line. Bokuto didn't have to know. Akaashi put the ball where he wanted, and Bokuto hit it there, happy, every time.
 
-That was how Akaashi did it. Sho still didn't know when Akaashi had decided where he would be.
+That was how Akaashi did it. Nagi still didn't know when Akaashi had decided where he would be.
 
 At 6-11 Ukai called a timeout.
 
-"How did you know line?" he said to Sho, in the huddle, before anything else. "On the first one."
+"How did you know line?" he said to Nagi, in the huddle, before anything else. "On the first one."
 
 "His wrist turned out. And he had a lot of arm left."
 
 "Hm." Ukai wrote something on his clipboard. "What else."
 
-Sho told him in three lines, the way he used to write them for coaches to read before a match. "Akaashi-san sets him tighter when he wants cross. Out to the antenna when he wants line. Watch the set and you'll know before Bokuto-san does."
+Nagi told him in three lines, the way he used to write them for coaches to read before a match. "Akaashi-san sets him tighter when he wants cross. Out to the antenna when he wants line. Watch the set and you'll know before Bokuto-san does."
 
 Ukai turned to his front row. "You heard. Tsukishima, you're on the set."
 
 "I was already on the set," said Tsukishima.
 
-A few rotations later Sho came up to the front row and switched to the right side, across the net from Bokuto's spot. The first time Bokuto came at him, he read the set early, tight, cross, and he went up with Bokuto's approach, and hung there, and came down. Bokuto was still going up. Bokuto waited at the top of his jump until Sho's hands were on the way down, and hit the ball off the tips of Sho's fingers and out into the next court.
+A few rotations later Nagi came up to the front row and switched to the right side, across the net from Bokuto's spot. The first time Bokuto came at him, he read the set early, tight, cross, and he went up with Bokuto's approach, and hung there, and came down. Bokuto was still going up. Bokuto waited at the top of his jump until Nagi's hands were on the way down, and hit the ball off the tips of Nagi's fingers and out into the next court.
 
 "HEY HEY HEY!" said Bokuto.
 
-Sho stood at the net with his fingers stinging. He'd been right about the set, the cross and the angle. He'd been right too early.
+Nagi stood at the net with his fingers stinging. He'd been right about the set, the cross and the angle. He'd been right too early.
 
 On the next one he waited, and Bokuto hit over him, because Bokuto was two years older and had about twenty centimeters of jump on him. But on the one after that he waited, and Tsukishima waited next to him, and the ball hit Tsukishima's hands and dropped onto Fukurodani's floor. Bokuto stood looking at it with his mouth open, and for the next three rallies he hit everything into the net, and Akaashi set the middle and the right side and said "Bokuto-san" twice, quietly, until he came back.
 
-When he rotated to the back row, Sho called the short ones. "Short!" when Akaashi tipped, and Daichi was there. "Line!" once, and Suga was there. He didn't call Tsukishima's blocks. Tsukishima would have looked at him.
+When he rotated to the back row, Nagi called the short ones. "Short!" when Akaashi tipped, and Daichi was there. "Line!" once, and Suga was there. He didn't call Tsukishima's blocks. Tsukishima would have looked at him.
 
 The sting at the back of his eyes stayed with him the whole game, faint and warm, and didn't get any worse.
 
@@ -847,7 +847,7 @@ They lost 25-17.
 
 ---
 
-After the penalty, on the bench, with his chest still warm from the floor, Sho got his notebook out of his bag and wrote:
+After the penalty, on the bench, with his chest still warm from the floor, Nagi got his notebook out of his bag and wrote:
 
 *Akaashi. #5. Read me in 1 dig. Stopped sending Bokuto's line to my corner. Never said a word to Bokuto. He steers with the set (tight = cross, out = line). When did he decide?*
 
@@ -859,13 +859,13 @@ He looked at that. Then he wrote the line he'd been carrying since the timeout:
 
 *Did he see me go still?*
 
-He put the notebook back in his bag. On the court Ubugawa were warming up, and Ukai was already reading the next lineup off his clipboard, and Sho's name wasn't in it.
+He put the notebook back in his bag. On the court Ubugawa were warming up, and Ukai was already reading the next lineup off his clipboard, and Nagi's name wasn't in it.
 
 ---
 
 Saeko's car arrived at 3:10.
 
-Sho was on the bench for the third game, against Ubugawa, and heard it before anyone else did. Somewhere outside the gym a car engine was revving far too hard, and then tires squealed on the tarmac for longer than tires should. Then one car door slammed, and another.
+Nagi was on the bench for the third game, against Ubugawa, and heard it before anyone else did. Somewhere outside the gym a car engine was revving far too hard, and then tires squealed on the tarmac for longer than tires should. Then one car door slammed, and another.
 
 Then the side door of the gymnasium banged open, and Hinata came through it at a full sprint, in his school uniform, with his bag still on his back, and didn't stop running until he was at the edge of court 2, where he bent over with his hands on his knees.
 
@@ -879,21 +879,21 @@ Behind Kageyama, in the doorway, there was a young woman with short blond hair a
 
 On the court, waiting to receive, Tanaka put his face in his hands.
 
-Ubugawa won 25-21. Karasuno threw themselves down the floor again. Sho's eyes, by then, felt like anybody else's.
+Ubugawa won 25-21. Karasuno threw themselves down the floor again. Nagi's eyes, by then, felt like anybody else's.
 
-Ukai let Hinata and Kageyama warm up, and put them in for the last game of the day, against Shinzen again. Sho watched from the bench as the quick came back onto the court for the first time that day: Hinata in the air before the ball left Kageyama's hands, the crack of it on the floor, Shinzen's blockers turning their heads one beat too late. Between rallies they stood at opposite ends of the net and looked anywhere but at each other. They ran the old quick, the one where Hinata shut his eyes, and it went in, and went in.
+Ukai let Hinata and Kageyama warm up, and put them in for the last game of the day, against Shinzen again. Nagi watched from the bench as the quick came back onto the court for the first time that day: Hinata in the air before the ball left Kageyama's hands, the crack of it on the floor, Shinzen's blockers turning their heads one beat too late. Between rallies they stood at opposite ends of the net and looked anywhere but at each other. They ran the old quick, the one where Hinata shut his eyes, and it went in, and went in.
 
 Shinzen won 25-23 on everything else.
 
 Nekoma were waiting for the next court, sitting along the wall behind the Karasuno bench. Kenma was at the end of their row with a handheld game console in his lap and his eyes on the court. He watched Hinata, the way everybody did.
 
-Sho looked back at him once. Kenma's eyes went up with every one of Hinata's jumps and came down with him. They didn't come anywhere near the Karasuno bench.
+Nagi looked back at him once. Kenma's eyes went up with every one of Hinata's jumps and came down with him. They didn't come anywhere near the Karasuno bench.
 
 ---
 
 That night they slept on futons in a classroom on the second floor of Fukurodani Academy, thirteen futons in a row with the desks pushed to the walls, and the windows open on a Tokyo night that never got properly dark.
 
-At 9:30 Sho went down to the courtyard with his phone, and sat on a bench under a light, and called home.
+At 9:30 Nagi went down to the courtyard with his phone, and sat on a bench under a light, and called home.
 
 Mio answered on the first ring.
 
@@ -915,7 +915,7 @@ He told her. Shinzen, 19 to 25. Fukurodani, 17 to 25. Ubugawa, 21 to 25. Shinzen
 
 "Okay," she said, when she'd picked it up. "Eyes."
 
-"Once," said Sho. "On their ace. Bokuto-san. He's really strong. I dug his best hit."
+"Once," said Nagi. "On their ace. Bokuto-san. He's really strong. I dug his best hit."
 
 "And?"
 
@@ -947,7 +947,7 @@ There was a pause on the line while Mio worked that out.
 
 "Is that bad?"
 
-"It's interesting," said Sho.
+"It's interesting," said Nagi.
 
 "That means bad."
 
@@ -961,25 +961,25 @@ There was a pause on the line while Mio worked that out.
 
 **Continuity (ch 39)**
 
-- Sho POV, Saturday, trip 1, day 1 at Fukurodani Academy, Tokyo. The eye fired once (on Bokuto). Cost: a faint warm sting behind the eyes for the rest of that game, gone by the next (bible "Adapting"; user direction: no drama).
+- Nagi POV, Saturday, trip 1, day 1 at Fukurodani Academy, Tokyo. The eye fired once (on Bokuto). Cost: a faint warm sting behind the eyes for the rest of that game, gone by the next (bible "Adapting"; user direction: no drama).
 - Bus at the school gate 5:40, left 6:02, nearly 5 hours (driver about 60 in a cap). Kiyoko (first-aid box) and Yachi (clipboard, schedule) aboard. 2 empty seats near the front. Mom's bundle: 4 onigiri, frozen barley tea. Permission form and the Classical 58 in the zipped pocket. Tanaka/Noya: "Saeko-nee drives like a demon."
-- **Satoshi memory:** at 20, the spring before the knee went, on a university team bus north to a tournament in Sendai (Sho places it "south of Fukushima"); knee sore for weeks, "nothing he was going to tell anybody about" (fits bible: 3 months of pain at 20). Notebook: *Fukurodani Academy Group. Day 1.* Tanaka: "Is that Tokyo?" Ennoshita: "That's Saitama."
-- **Fukurodani's gym:** bigger than both Karasuno gyms; curved white steel and glass roof; 2 courts; echo. **Sound reads fail there** (passes blur); Sho switches to 1 look before every serve. A Fukurodani coach (polo, whistle): "Nekomata-sensei says hello... He says you've met." Nekoma already there; Sho sees Kenma and looks away first.
-- **Akaashi #5** (Satoshi's university number, 2 years, navy on white). Sho's hand went to his left knee. Tsukishima: "You're staring at their setter." "He's good." "Should I get you his autograph?" Bokuto: "DID YOU SEE THAT, AKAASHI?" "I set it, Bokuto-san."
-- **Game 1, Shinzen, lost 19-25 (12:00):** Suga (S), Narita and Tsukishima (MB), Daichi, Asahi, Tanaka, Noya (L). Narita's one line, bumping Suga's fist: "Like last year, Suga-san." (Dec 12, Ganesh call 8). Sho on the bench folding a towel ("the way he'd watched for eight years"). In at 14-18 for Asahi, back row. Asahi: "Um. Borrow it longer this time." (callback to ch 28 "Please let me borrow it for a bit"). 3 clean passes, 1 dig off the block, 1 back-row attack from the right blocked.
-- **Flying falls** (Takeda named them in ch 36 and Daichi explained them there): Yamaguchi "How many?" Daichi: "One length. Every time we lose." Order Daichi, Suga, Asahi (like a seal), Tanaka ("FLYING FALL!"), Noya (skimmed), Sho. **Sho laughed on the floor** on his 3rd dive. Tsukishima: "You're enjoying this." "Yes."
-- **Game 2, Fukurodani, lost 17-25 (12:50):** Ukai started Sho in Asahi's spot and sat Asahi beside him to watch Bokuto ("He's the best ace you'll see this summer..."; Dec 11, reader batch 7, so the ace sits for his own reason). Asahi (same year as Bokuto, no -san): "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line. When he's happy." Bokuto: "Kuroo says you've got a little one! A jumpy one!" Akaashi: "They're not here yet, Bokuto-san." **Eye fired on rally 1:** the read: wrist turning out, arm long: line, deep, back right (against Asahi's scouting); Sho put his arms "where he knew the ball would come" and dug it wild; Noya scooped it over ("NICE, KIYOSE! LEAVE THE REST TO ME!"); Fukurodani scored. Bokuto: "13! You GOT it! That was my best one!" "I saw, Bokuto-san." Akaashi looked at Sho across the net.
-- **Akaashi read Sho:** rally 4 cross at Noya; rally 6 free ball, middle quick; rally 9 Sho cheated toward cross, Bokuto rolled the line into the corner he'd left (1 hand, out). **Sho saw the mechanism** (analyst habit, watch the set): tight to the net and inside = cross; out to the antenna = line. Open question: *when* Akaashi decided.
-- **Timeout at 6-11 (Den Den Mushi):** Ukai: "How did you know line?" "His wrist turned out. And he had a lot of arm left." "Hm." Sho's 3 lines: tight = cross, out = line, watch the set. Ukai: "Tsukishima, you're on the set." "I was already on the set."
-- **Front row (right side vs Bokuto):** Sho read it right and jumped too early; Bokuto waited and hit off his fingertips ("He'd been right too early": seeds block timing). Next he waited and was hit over (Bokuto 2 years older, about 20 cm more jump); then Tsukishima stuffed Bokuto; Bokuto sulked 3 rallies, Akaashi said "Bokuto-san" twice. **Hawk-Eye calls** from the back row ("Short!", "Line!"); never calls Tsukishima's blocks.
+- **Satoshi memory:** at 20, the spring before the knee went, on a university team bus north to a tournament in Sendai (Nagi places it "south of Fukushima"); knee sore for weeks, "nothing he was going to tell anybody about" (fits bible: 3 months of pain at 20). Notebook: *Fukurodani Academy Group. Day 1.* Tanaka: "Is that Tokyo?" Ennoshita: "That's Saitama."
+- **Fukurodani's gym:** bigger than both Karasuno gyms; curved white steel and glass roof; 2 courts; echo. **Sound reads fail there** (passes blur); Nagi switches to 1 look before every serve. A Fukurodani coach (polo, whistle): "Nekomata-sensei says hello... He says you've met." Nekoma already there; Nagi sees Kenma and looks away first.
+- **Akaashi #5** (Satoshi's university number, 2 years, navy on white). Nagi's hand went to his left knee. Tsukishima: "You're staring at their setter." "He's good." "Should I get you his autograph?" Bokuto: "DID YOU SEE THAT, AKAASHI?" "I set it, Bokuto-san."
+- **Game 1, Shinzen, lost 19-25 (12:00):** Suga (S), Narita and Tsukishima (MB), Daichi, Asahi, Tanaka, Noya (L). Narita's one line, bumping Suga's fist: "Like last year, Suga-san." (Dec 12, Ganesh call 8). Nagi on the bench folding a towel ("the way he'd watched for eight years"). In at 14-18 for Asahi, back row. Asahi: "Um. Borrow it longer this time." (callback to ch 28 "Please let me borrow it for a bit"). 3 clean passes, 1 dig off the block, 1 back-row attack from the right blocked.
+- **Flying falls** (Takeda named them in ch 36 and Daichi explained them there): Yamaguchi "How many?" Daichi: "One length. Every time we lose." Order Daichi, Suga, Asahi (like a seal), Tanaka ("FLYING FALL!"), Noya (skimmed), Nagi. **Nagi laughed on the floor** on his 3rd dive. Tsukishima: "You're enjoying this." "Yes."
+- **Game 2, Fukurodani, lost 17-25 (12:50):** Ukai started Nagi in Asahi's spot and sat Asahi beside him to watch Bokuto ("He's the best ace you'll see this summer..."; Dec 11, reader batch 7, so the ace sits for his own reason). Asahi (same year as Bokuto, no -san): "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line. When he's happy." Bokuto: "Kuroo says you've got a little one! A jumpy one!" Akaashi: "They're not here yet, Bokuto-san." **Eye fired on rally 1:** the read: wrist turning out, arm long: line, deep, back right (against Asahi's scouting); Nagi put his arms "where he knew the ball would come" and dug it wild; Noya scooped it over ("NICE, KIYOSE! LEAVE THE REST TO ME!"); Fukurodani scored. Bokuto: "13! You GOT it! That was my best one!" "I saw, Bokuto-san." Akaashi looked at Nagi across the net.
+- **Akaashi read Nagi:** rally 4 cross at Noya; rally 6 free ball, middle quick; rally 9 Nagi cheated toward cross, Bokuto rolled the line into the corner he'd left (1 hand, out). **Nagi saw the mechanism** (analyst habit, watch the set): tight to the net and inside = cross; out to the antenna = line. Open question: *when* Akaashi decided.
+- **Timeout at 6-11 (Den Den Mushi):** Ukai: "How did you know line?" "His wrist turned out. And he had a lot of arm left." "Hm." Nagi's 3 lines: tight = cross, out = line, watch the set. Ukai: "Tsukishima, you're on the set." "I was already on the set."
+- **Front row (right side vs Bokuto):** Nagi read it right and jumped too early; Bokuto waited and hit off his fingertips ("He'd been right too early": seeds block timing). Next he waited and was hit over (Bokuto 2 years older, about 20 cm more jump); then Tsukishima stuffed Bokuto; Bokuto sulked 3 rallies, Akaashi said "Bokuto-san" twice. **Hawk-Eye calls** from the back row ("Short!", "Line!"); never calls Tsukishima's blocks.
 - Notebook after the penalty: *Akaashi. #5. Read me in 1 dig. Stopped sending Bokuto's line to my corner. Never said a word to Bokuto. He steers with the set (tight = cross, out = line). When did he decide? / Everybody else watched the ball. He was watching me. / Did he see me go still?*
-- **Game 3, Ubugawa, lost 21-25** (Sho benched). **3:10 Saeko's car (canon: Saeko drives them; staging invented):** squealing tires; Hinata sprinted in in uniform: "WE... MADE IT!"; Kageyama green, leaning on the wall; Saeko (short blond hair, sunglasses on her head, keys): "RYU! I BROUGHT YOUR BABIES!" Tanaka, waiting to receive, put his face in his hands.
+- **Game 3, Ubugawa, lost 21-25** (Nagi benched). **3:10 Saeko's car (canon: Saeko drives them; staging invented):** squealing tires; Hinata sprinted in in uniform: "WE... MADE IT!"; Kageyama green, leaning on the wall; Saeko (short blond hair, sunglasses on her head, keys): "RYU! I BROUGHT YOUR BABIES!" Tanaka, waiting to receive, put his face in his hands.
 - **Game 4, Shinzen again, lost 23-25** with Hinata and Kageyama in; still not speaking to each other; the old eyes-shut quick went in (nobody stops it yet; Lev's block is day 2). Canon: Karasuno lose every game on trip 1.
-- **Kenma** along the wall waiting for the next court, console in his lap, eyes on the court (not playing it); watched Hinata, his eyes going up and down with every jump, and never came near the Karasuno bench (Dec 12: the look at Sho's feet is cut).
+- **Kenma** along the wall waiting for the next court, console in his lap, eyes on the court (not playing it); watched Hinata, his eyes going up and down with every jump, and never came near the Karasuno bench (Dec 12: the look at Nagi's feet is cut).
 - Night: 13 futons in a 2nd-floor classroom. **Mio call (9:30, courtyard bench, moths; she has the flyer):** "You lost all of them." "All four." "So you lay on the floor four times." The laugh ("It was fun."). Saeko; Mio dropped the phone laughing. Eyes: "Once... stung a bit." "Where?" "Behind them. Like after you've been looking at a screen." "How long?" "Till the next game." "Less than Seijoh." "Much less." "I'm keeping score." Akaashi #5 ("It's a good number."). "He read me in one rally." "Is that bad?" "It's interesting." "That means bad." Kenma read him in May in 4 rallies. "So tomorrow it'll be zero." "Maybe." "Then don't let him."
-- Next: Ch 40 "Read" (Kenma POV, surprise POV 1): day 2 vs Nekoma; Kenma reads Sho's stillness; Lev's block on Hinata (Lev's); loss.
-- Editorial pass (Dec 4/5, light): numbers as words under the Dec 4 rule (scores, clock times, court 2, jersey numbers and the notebook kept as written); "where the read had said" is "where he knew the ball would come" (grounded eye, plain English); "and for Sho the gym went silent" (the silence is his, nobody else's); "like a kicked door" cut from the dig; Akaashi's look is "a short, plain look" (the word-on-a-page simile cut); "the plain block numeral" cut from Akaashi's 5 (block reads as the volleyball block); Tanaka "still watching the street" (was "to the street"); "He looked at that." (tic "for a while" cut); Kenma "with a handheld game console in his lap and his eyes on the court" (was "he wasn't playing it. He was watching the court.", a negative parallelism). Checker fixes: "Sho felt it the way he'd felt Akaashi's look in the second game." (was "at one o'clock"); "Fukurodani got a free ball, an easy one," (was "had the ball on a free ball, an easy pass,"); "all at once" cut from the firing's first clause ("went far away, as if someone had shut a door"; "the sound came back all at once" stays).
-- The eye (grounded rule, Dec 4): one firing, on Bokuto's first spike: the noise of both courts goes far away for Sho, everything about Bokuto (shoulder, elbow, wrist, hips, right hand) comes at him at once, and a blink early he knows the line shot deep to the back right. No image, no "ghost"; nobody else notices anything (Akaashi sees only where Sho was standing). Cost: the faint warm sting, gone by the next game.
+- Next: Ch 40 "Read" (Kenma POV, surprise POV 1): day 2 vs Nekoma; Kenma reads Nagi's stillness; Lev's block on Hinata (Lev's); loss.
+- Editorial pass (Dec 4/5, light): numbers as words under the Dec 4 rule (scores, clock times, court 2, jersey numbers and the notebook kept as written); "where the read had said" is "where he knew the ball would come" (grounded eye, plain English); "and for Nagi the gym went silent" (the silence is his, nobody else's); "like a kicked door" cut from the dig; Akaashi's look is "a short, plain look" (the word-on-a-page simile cut); "the plain block numeral" cut from Akaashi's 5 (block reads as the volleyball block); Tanaka "still watching the street" (was "to the street"); "He looked at that." (tic "for a while" cut); Kenma "with a handheld game console in his lap and his eyes on the court" (was "he wasn't playing it. He was watching the court.", a negative parallelism). Checker fixes: "Nagi felt it the way he'd felt Akaashi's look in the second game." (was "at one o'clock"); "Fukurodani got a free ball, an easy one," (was "had the ball on a free ball, an easy pass,"); "all at once" cut from the firing's first clause ("went far away, as if someone had shut a door"; "the sound came back all at once" stays).
+- The eye (grounded rule, Dec 4): one firing, on Bokuto's first spike: the noise of both courts goes far away for Nagi, everything about Bokuto (shoulder, elbow, wrist, hips, right hand) comes at him at once, and a blink early he knows the line shot deep to the back right. No image, no "ghost"; nobody else notices anything (Akaashi sees only where Nagi was standing). Cost: the faint warm sting, gone by the next game.
 - Cultural and volleyball first uses (grepped arc1, arc2, arc3, revised/): nothing new needs a gloss. Already used or explained earlier: onigiri, barley tea, convenience store, senpai, -san, -sensei, -nee (ch 38), Saitama and the flying fall (ch 36), Classical Japanese, futons, libero, free ball, roll shot (ch 14), the three-meter line, the quick, the antenna, the end line. Fukushima is the only town named on the road, clear from the sentence.
 - No status card.
 - Medium editorial pass (Dec 10): filler gestures cut (arms folded, hands in pockets, Asahi's nod and neck rub, Bokuto bouncing on his toes), decorative similes cut (milk sky, "the way your eyes sting", Kageyama "off a boat"), fragment runs joined (doorway echo, Shinzen game, the car arriving), small grammar fixes ("baseball fields", "harder than anything of Iwaizumi's"); every quoted line above and the notebook entries untouched.
@@ -1406,23 +1406,23 @@ He pressed the button, and the small man went on into the dark.
 
 **Continuity (ch 40)**
 
-- **Kenma POV (surprise POV 1 of Arc 3; close third, past tense).** Kenma's images: the save screen, the guide ("being *in* a guide... meant somebody had solved you"), the cooldown, the small man who stands and breathes when you let go of the controller. Sho is "13" in Kenma's head; Kuroo calls him "notebook"; Kenma calls Kuroo "Kuro", Yamamoto "Tora", Hinata "Shoyo". No eye from inside; from outside: the stillness, 1 impossible-early dig, 1 thumb pressed to the right eye, no cooldown found. What Kenma sees is only Sho's body (feet, knees, hands going still).
+- **Kenma POV (surprise POV 1 of Arc 3; close third, past tense).** Kenma's images: the save screen, the guide ("being *in* a guide... meant somebody had solved you"), the cooldown, the small man who stands and breathes when you let go of the controller. Nagi is "13" in Kenma's head; Kuroo calls him "notebook"; Kenma calls Kuroo "Kuro", Yamamoto "Tora", Hinata "Shoyo". No eye from inside; from outside: the stillness, 1 impossible-early dig, 1 thumb pressed to the right eye, no cooldown found. What Kenma sees is only Nagi's body (feet, knees, hands going still).
 - Sunday, trip 1, day 2 at Fukurodani. Kenma's corner behind court 2; game paused since he sat down. Kenma puzzled all night by #13 laughing in yesterday's penalty ("Penalties were effort you did for nothing"). His memory of the order (captain, "the gray-haired setter, the one who was setting because the real setter was somewhere else failing English", Asahi, Tanaka, the libero, 13) and the laugh "on the third one" match ch 39.
 - **Kuroo** (2 apple juices; finding Kenma's spots since they were 7): Kenma's file: May = head "like a fan", the waiting trick worked "Twice. Three, if you count the time he froze in the middle of a rally" (Dec 11 reader batch 8: the freeze said in full; Kuroo says "Chibi-chan", not "Shoyo"); yesterday = 1 look; "That's a lot to fix in two months." "Akaashi took one rally to find something I didn't see in a whole match in May." "Coach wants us at 8:30." Shoyo didn't come to say hi.
 - **Warm-up:** Hinata and Kageyama avoid each other; Lev: "Are they fighting?" Yaku kicks him. Day 1's last game: Hinata's old eyes-shut quick; day 2 warm-up: eyes open (canon direction). #13 watched Akaashi's hands; looked at Kenma's corner; Kenma looked at the floor.
 - **Nekomata huddle (invented wording):** "Don't help them. Don't hurt them either. Just play." To Lev: "Hands up early... Your arms are longer than you think, too." Lev: "I'm very long! I'm going to block him today!" Coach Naoi read the lineup: Kenma, Kuroo, Lev, Yamamoto, Fukunaga, Kai; Yaku for the back-row middle.
-- **Yachi on Karasuno's bench with a big silver camcorder, "an old-fashioned one" (invented; ch 41's *KARASUNO H.S. AV ROOM* label is the source for whose it is), next to Sho** from the 1st whistle.
+- **Yachi on Karasuno's bench with a big silver camcorder, "an old-fashioned one" (invented; ch 41's *KARASUNO H.S. AV ROOM* label is the source for whose it is), next to Nagi** from the 1st whistle.
 - **Game 1 vs Karasuno, 9:22, Nekoma won 25-17 (scores Nekoma-first).** Hinata's eyes-open quick clipped into the bench ("Hey!"). Again at 5-3. **At 8-5 Lev's block touch on Hinata (Lev's, canon; his own boast and reach):** "I TOUCHED THE TINY ONE'S SPIKE!" "Play the ball, you idiot!" Tora 9-5. Hinata's face: "a door they'd thought was open."
-- **Sho in at 12-8 to serve (back-row sub for Asahi; defends middle-back).** The May trick fails (head doesn't move): "Fixed, then. Properly." 12-9 on a Nekoma block touch; 2nd serve to Kai, Tora scores 13-9. **13-9: the stillness ("as if somebody had let go of his controller"; it shows in the feet first) and the early dig** on Tora's cross to the empty deep corner (libero up for the tip); Hinata into the net, 14-9. Kenma tests the "cooldown" with the next ball: ordinary clean dig, 14-10. "No cooldown, then. Or one so short Kenma couldn't find it."
+- **Nagi in at 12-8 to serve (back-row sub for Asahi; defends middle-back).** The May trick fails (head doesn't move): "Fixed, then. Properly." 12-9 on a Nekoma block touch; 2nd serve to Kai, Tora scores 13-9. **13-9: the stillness ("as if somebody had let go of his controller"; it shows in the feet first) and the early dig** on Tora's cross to the empty deep corner (libero up for the tip); Hinata into the net, 14-9. Kenma tests the "cooldown" with the next ball: ordinary clean dig, 14-10. "No cooldown, then. Or one so short Kenma couldn't find it."
 - **Ukai timeout 15-10.** Nekomata: "Lookers get tired... He'll get tired. Later. Not today, maybe." Kenma's theory: **13 goes still when he knows, then stays decided; guessers keep moving.** Feet callback (May handshake line). Orders: "Tora... run in like you're getting it. Louder. Swing all the way. Like it's yours." "So it's not mine." "Maybe not." "Kuro. Kai. Run everything. Every time."
-- **The decoys (Kenma front row right, Tora left, Kuroo middle; Kai, Fukunaga, Yaku back; Nekoma serving):** 16-10 Kuroo's quick into the space Sho left; 17-10 Kai's pipe; 18-10 Kenma's dump in front of Kageyama and Hinata (Sho didn't call it). Sho looked across at Kenma "the way he'd looked at Akaashi's hands in warm-up, with his head tilted a little." **Sho tried to move like a guesser** and was late on a plain cross, 19-10. "But you couldn't see what 13 saw and move like a guesser at the same time." (Dec 5 wording) He stayed 1 more rotation, rocking; Asahi back on at 21-12. Sho wrote on the bench beside Yachi.
-- **Penalty:** Hinata and Kageyama dive with shut faces, apart. Sho laughed again, shorter.
+- **The decoys (Kenma front row right, Tora left, Kuroo middle; Kai, Fukunaga, Yaku back; Nekoma serving):** 16-10 Kuroo's quick into the space Nagi left; 17-10 Kai's pipe; 18-10 Kenma's dump in front of Kageyama and Hinata (Nagi didn't call it). Nagi looked across at Kenma "the way he'd looked at Akaashi's hands in warm-up, with his head tilted a little." **Nagi tried to move like a guesser** and was late on a plain cross, 19-10. "But you couldn't see what 13 saw and move like a guesser at the same time." (Dec 5 wording) He stayed 1 more rotation, rocking; Asahi back on at 21-12. Nagi wrote on the bench beside Yachi.
+- **Penalty:** Hinata and Kageyama dive with shut faces, apart. Nagi laughed again, shorter.
 - **Water fountains (the end one):** "When did you see it?" "Yesterday. Against Fukurodani." "Did Akaashi-san see it first?" "Probably." **"I know I stop... Somebody on my team told me. I don't know what it looks like from over there."** Kenma: "She's been filming you. All morning." (Yachi hid behind the door.) "Thank you." "That's so you'll stop looking at me." "You laughed... Twice." "It was fun." "It was a penalty." "I know." Lev: "KENMA-SAN!..."
-- **Game 2 vs Karasuno, 2:10, Nekoma won 25-20** (canon: Karasuno take 0 sets off Nekoma on trip 1). Lev touched 2 more quicks. Sho played careful, never still, never rocking, never early ("the most boring 13 had ever been").
-- **Train home at six; Kuroo sat down at Ochanomizu station:** "He stops. Before he's right." "And you made him right about the wrong guy." "He'll find it on the tape." Kenma would rather he fixed it before the Saitama camp: "That was more interesting." Kenma hasn't told Kuroo he pointed Sho at the camcorder.
-- Next: Ch 41 "Tape" (Sho): Yachi's camcorder footage; Sho watches himself go still; Hinata and Kageyama's fight, Tanaka breaks it up (theirs); Mio starts her own notebook. Day 2's other games and Mio's call can be told there.
-- Editorial pass (Dec 5, light): numbers to words per the Dec 4 rule (jersey "13", court labels, scores and clock times keep digits); four banned tics fixed ("for a long time" twice, "without looking", "for a while"); two speech targets fixed (Lev "from the water bottles", Kenma "his eyes still on the towel"); Plain English: "In one rally" for "In 1 ball" (the "for two balls" pattern), "Kenma could understand wanting that", "Kageyama put the ball there", "didn't use it", "Akaashi saw everything." (cut "in setters' time"), "just before the set" (for "at the edge of it"), "let 13 look", the wire simile cut, the stillness line reworded; "Ochanomizu station". Attempt 2 (checker): Sho "stood very easily, the way Nekomata stood." (cut "as if he'd been standing..."); "He moved like any good receiver" (cut "No stop. No early."); "he played like anybody"; the penalty "a little before one, on court 2"; the camcorder "an old-fashioned one"; "The libero had come forward to cover a tip."; "early on ten minutes ago"; Yachi holds the camcorder "tight against her chest". The ch 39 clock flag applied (Suga "the one who was setting", not "who'd set all morning").
-- **The eye is grounded (Dec 4 rule):** Kenma POV, so the eye is never shown from inside. Kenma sees only Sho's body going still, one early dig, two hard blinks and a thumb to the right eye. No image, no "ghost"; nobody notices anything about the eye itself.
+- **Game 2 vs Karasuno, 2:10, Nekoma won 25-20** (canon: Karasuno take 0 sets off Nekoma on trip 1). Lev touched 2 more quicks. Nagi played careful, never still, never rocking, never early ("the most boring 13 had ever been").
+- **Train home at six; Kuroo sat down at Ochanomizu station:** "He stops. Before he's right." "And you made him right about the wrong guy." "He'll find it on the tape." Kenma would rather he fixed it before the Saitama camp: "That was more interesting." Kenma hasn't told Kuroo he pointed Nagi at the camcorder.
+- Next: Ch 41 "Tape" (Nagi): Yachi's camcorder footage; Nagi watches himself go still; Hinata and Kageyama's fight, Tanaka breaks it up (theirs); Mio starts her own notebook. Day 2's other games and Mio's call can be told there.
+- Editorial pass (Dec 5, light): numbers to words per the Dec 4 rule (jersey "13", court labels, scores and clock times keep digits); four banned tics fixed ("for a long time" twice, "without looking", "for a while"); two speech targets fixed (Lev "from the water bottles", Kenma "his eyes still on the towel"); Plain English: "In one rally" for "In 1 ball" (the "for two balls" pattern), "Kenma could understand wanting that", "Kageyama put the ball there", "didn't use it", "Akaashi saw everything." (cut "in setters' time"), "just before the set" (for "at the edge of it"), "let 13 look", the wire simile cut, the stillness line reworded; "Ochanomizu station". Attempt 2 (checker): Nagi "stood very easily, the way Nekomata stood." (cut "as if he'd been standing..."); "He moved like any good receiver" (cut "No stop. No early."); "he played like anybody"; the penalty "a little before one, on court 2"; the camcorder "an old-fashioned one"; "The libero had come forward to cover a tip."; "early on ten minutes ago"; Yachi holds the camcorder "tight against her chest". The ch 39 clock flag applied (Suga "the one who was setting", not "who'd set all morning").
+- **The eye is grounded (Dec 4 rule):** Kenma POV, so the eye is never shown from inside. Kenma sees only Nagi's body going still, one early dig, two hard blinks and a thumb to the right eye. No image, no "ghost"; nobody notices anything about the eye itself.
 - Cultural and volleyball first uses: nothing new here. Dump, pipe, quick, float, libero, penalty (flying fall), -san, Saitama were explained earlier; "cooldown" is Kenma's game word and the scene says what it means; Ochanomizu is named as a station.
 - No status card.
 - Medium editorial pass (Dec 10): about fifty small line fixes: two decorative similes cut (Nekomata's bus, Kuroo "like a man who'd just remembered something"), filler gestures between lines trimmed, choppy fragment runs joined, a few turns and an anaphora run rewritten, a staged reveal ("Then he did something Kenma hadn't expected") cut, "sat up" fixed to "stood up a little straighter" (Kenma is on court); "just before the set" and 13 "stood very easily, the way Nekomata stood." now match the Dec 5 note above. Every quoted line above, every score, and the stillness, feet and controller images untouched.
@@ -1437,7 +1437,7 @@ Hinata was in the third row on the right, by the window, with his forehead again
 
 Kageyama was in the back row on the left, as far from the third row on the right as the bus allowed.
 
-Sho had the window seat halfway down. Yamaguchi had fallen asleep against his arm at the first set of traffic lights, the only one on the bus who could. Sho let him be.
+Nagi had the window seat halfway down. Yamaguchi had fallen asleep against his arm at the first set of traffic lights, the only one on the bus who could. Nagi let him be.
 
 He had his notebook on his knee, open to the page with *Fukurodani Academy Group. Day 1.* at the top, the lines about Akaashi under it, and under those, from this morning, in the pencil he'd had behind his ear on the bench against Nekoma, three more:
 
@@ -1455,7 +1455,7 @@ He closed the notebook.
 
 The bus pulled into Nasukogen service area at 9:20, for the toilets and the vending machines. Ukai went straight to the smoking corner. Takeda-sensei went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't. "You played all weekend," Takeda-sensei told him, feeding coins into the machine. "All I did was sit and write things down. Let me do the part I can do."
 
-Sho walked to the end of the car park, where the light from the shop didn't reach and the trucks stood in a long dark row with their engines ticking, and called home.
+Nagi walked to the end of the car park, where the light from the shop didn't reach and the trucks stood in a long dark row with their engines ticking, and called home.
 
 Mio answered before it rang.
 
@@ -1503,11 +1503,11 @@ Scratch. "Okay. Busy with what?"
 
 "The one who read you in four." She remembered everything. "I said tomorrow it'd be zero."
 
-"Zero," said Sho. "He'd already seen it yesterday. You were right."
+"Zero," said Nagi. "He'd already seen it yesterday. You were right."
 
 "I said." She sounded pleased, and then, half a breath later, suspicious. "Seen what?"
 
-Sho looked down at his trainers on the dark tarmac.
+Nagi looked down at his trainers on the dark tarmac.
 
 "I stop," he said. "Just before I know where the ball's going. I go still. My feet go still first. He watches my feet, and when they stop, he knows I've decided, and he sends it somewhere else."
 
@@ -1527,7 +1527,7 @@ He hadn't known anybody watched him in the yard.
 
 "The flyer's full. I'm getting a proper one. Like yours. I've got one from school with only two pages used, for science, and the science was bad. I'll tear them out." A pause. "What else."
 
-"Our manager filmed me," said Sho. "Yachi-san. All day. I'm going to watch it on the bus."
+"Our manager filmed me," said Nagi. "Yachi-san. All day. I'm going to watch it on the bus."
 
 "The doctor said an hour of screens."
 
@@ -1547,7 +1547,7 @@ She hung up. He put the phone away and went back toward the light of the shop, w
 
 Yachi came down the aisle about twenty minutes after the bus pulled out again.
 
-She came carefully, the way she did everything on the team so far. She had the camcorder in both hands, held against her chest, the big silver one with *KARASUNO H.S. AV ROOM* on a strip of label tape along the side. She stopped beside Sho's seat and looked at Yamaguchi asleep on his arm.
+She came carefully, the way she did everything on the team so far. She had the camcorder in both hands, held against her chest, the big silver one with *KARASUNO H.S. AV ROOM* on a strip of label tape along the side. She stopped beside Nagi's seat and looked at Yamaguchi asleep on his arm.
 
 "Kiyose-kun," she whispered. "Um. I'm sorry."
 
@@ -1561,13 +1561,13 @@ Yachi's face went red, then white, then red again.
 
 "You were the easiest," she said, very small. "To keep in the picture. Everybody else runs everywhere. Hinata was out of the picture before I even pointed at him. But you stand still a lot. Just before things happen. So I could always find you again."
 
-Sho laughed. It came out of him low, so as not to wake Yamaguchi, and kept going until his shoulders shook with it, and Yachi stared at him with her mouth open.
+Nagi laughed. It came out of him low, so as not to wake Yamaguchi, and kept going until his shoulders shook with it, and Yachi stared at him with her mouth open.
 
 "Sorry," he said. "That's a very good reason. It's the best reason anybody's given me today." He held out his hands. "May I?"
 
 She handed over the camcorder with both hands, very carefully. Then she showed him, with her finger hovering above the buttons, how to flip out the little screen, and play, and pause, and which was rewind, and that if you paused it and then pressed the fast-forward button it went one picture at a time.
 
-"Frame advance," said Sho.
+"Frame advance," said Nagi.
 
 "Is that what it's called?"
 
@@ -1579,7 +1579,7 @@ He looked at the little rubber buttons, the play and the rewind worn shiny by ot
 
 "I used to have one," he said.
 
-She went back to her seat at the front, beside Kiyoko, who was asleep with her glasses folded in her lap. Sho moved Yamaguchi's head off his arm and onto the headrest, and Yamaguchi said something about pizza and didn't wake up.
+She went back to her seat at the front, beside Kiyoko, who was asleep with her glasses folded in her lap. Nagi moved Yamaguchi's head off his arm and onto the headrest, and Yamaguchi said something about pizza and didn't wake up.
 
 He flipped out the screen. It was about the size of a business card.
 
@@ -1599,7 +1599,7 @@ He fast-forwarded to 12-8, where the paddle went up and Asahi walked off and he 
 
 At 13-9 Yamamoto went up on the left, and on the screen, in the middle of the back row, the figure in black with *13* on its back stopped.
 
-Sho paused it, and went forward one picture at a time.
+Nagi paused it, and went forward one picture at a time.
 
 He found the moment as Yamamoto's arm went back. The figure that was him had been doing what receivers do, little shifts, knees, weight to one foot and back. Then, between one picture and the next, his heels came down. Both of them, flat, together. Then his knees stopped, then his hands. His head had been still the whole time. His head was always still. Three pictures of nothing at all, and then he went.
 
@@ -1617,7 +1617,7 @@ Three times he'd gone where it didn't go: Kuroo's quick, Kai's pipe and Kenma's 
 
 He slowed the first of the three right down.
 
-Yamamoto coming in, enormous, arm back. Kenma under the ball with his shoulders square to Yamamoto. Across the net, Sho watching Kenma's hands, then a flick of his eyes to Yamamoto's arm, then his heels coming down. And Kenma, at the top, with the ball almost in his fingers, holding there one frame longer than he needed. Kenma's chin was low, tilted down under the net, toward Karasuno's back row. He was waiting for Sho's feet.
+Yamamoto coming in, enormous, arm back. Kenma under the ball with his shoulders square to Yamamoto. Across the net, Nagi watching Kenma's hands, then a flick of his eyes to Yamamoto's arm, then his heels coming down. And Kenma, at the top, with the ball almost in his fingers, holding there one frame longer than he needed. Kenma's chin was low, tilted down under the net, toward Karasuno's back row. He was waiting for Nagi's feet.
 
 He watched it four times. Then he wrote:
 
@@ -1671,7 +1671,7 @@ The bus came up the hill to Karasuno's gate at 11:52.
 
 Parents' cars were parked along the school wall with their engines running and their headlights on. Dad was standing under the third lamp post in his jacket. He'd walked, the way he always did.
 
-"Mm," said Dad, when Sho came across the road.
+"Mm," said Dad, when Nagi came across the road.
 
 "Hi, Dad."
 
@@ -1681,15 +1681,15 @@ Dad took the bag off his shoulder without asking and put it on his own. They wal
 
 "Till 11:20."
 
-The house was dark except for the living room. Mom was at the kitchen table in her cardigan with a cup of tea gone cold. She got up when they came in and put her hand on Sho's cheek, and looked at his face, and at his eyes, and then went to the stove to heat the miso soup she'd kept back.
+The house was dark except for the living room. Mom was at the kitchen table in her cardigan with a cup of tea gone cold. She got up when they came in and put her hand on Nagi's cheek, and looked at his face, and at his eyes, and then went to the stove to heat the miso soup she'd kept back.
 
 Mio was on the sofa, asleep on her side under the brown blanket, one arm hanging off the edge and her mouth a little open. On the floor below her hand, where it had slid when she fell asleep, was a notebook.
 
-Sho picked it up.
+Nagi picked it up.
 
 It was the cheap kind with a pale blue cover, the kind Mio used for school. The first two pages had been torn out roughly, and the stubs still stuck out of the spine. On the front, in marker pen, in big careful letters, Mio had written:
 
-*SHO*
+*NAGI*
 
 He opened it.
 
@@ -1717,13 +1717,13 @@ At the bottom of the page, after a gap, in smaller writing, there was one more l
 
 *5. Says "nothing" when it's something.*
 
-Sho stood in the living room in his socks with the notebook in his hands.
+Nagi stood in the living room in his socks with the notebook in his hands.
 
 Number three. He'd caught himself at it on Saturday, at Fukurodani, looking at a 5 on somebody else's back, and taken his hand away, and thought that was the end of it.
 
 For three months, at twenty, Satoshi had trained on a knee that hurt every single day. He'd put his hand on it on the bench, and on the bus, and in the changing room, over and over, and nobody on that team had ever written it down. He'd made sure nobody would look.
 
-Behind him Mom set a bowl on the table. He closed the notebook and put it back on the floor exactly where it had fallen, by Mio's hand, cover up, *SHO* on top.
+Behind him Mom set a bowl on the table. He closed the notebook and put it back on the floor exactly where it had fallen, by Mio's hand, cover up, *NAGI* on top.
 
 Then he got one arm under Mio's knees and one under her back and picked her up, blanket and all. She was heavier than the last time, and she didn't wake. She made a small cross noise into his shoulder, the noise she made when Mom turned her light on in the mornings, and her hand closed on a fistful of his T-shirt and stayed there.
 
@@ -1743,7 +1743,7 @@ Practice was flat. Everybody was still tired from the weekend, in their heads as
 
 He'd put Hinata and Kageyama on opposite teams.
 
-Sho was on Hinata's. Suga was setting for them, and on the fourth rally Suga gave Hinata a quick, fast and flat, the way Kageyama's went, as close as Suga could make it. Hinata went up with his eyes wide open. Sho was in the back row and saw all of it: Hinata at the top, eyes open, arm back, waiting for the ball to arrive so he could see it arrive, and the ball arriving a fraction early, and Hinata's hand meeting it late. It went into the net.
+Nagi was on Hinata's. Suga was setting for them, and on the fourth rally Suga gave Hinata a quick, fast and flat, the way Kageyama's went, as close as Suga could make it. Hinata went up with his eyes wide open. Nagi was in the back row and saw all of it: Hinata at the top, eyes open, arm back, waiting for the ball to arrive so he could see it arrive, and the ball arriving a fraction early, and Hinata's hand meeting it late. It went into the net.
 
 Across the net, Kageyama's face stayed exactly as it was.
 
@@ -1757,7 +1757,7 @@ Suga set it again. Hinata went up with his eyes open again. The ball went into t
 
 Ukai let him do it four more times. Then he blew the whistle and moved everybody around, and didn't say why.
 
-Sho had given Yachi the camcorder back before practice, at the club room door, with a proper bow. She'd dropped her clipboard. He'd picked it up, and thanked her, and told her she'd filmed exactly the right thing.
+Nagi had given Yachi the camcorder back before practice, at the club room door, with a proper bow. She'd dropped her clipboard. He'd picked it up, and thanked her, and told her she'd filmed exactly the right thing.
 
 "I filmed you standing still," she'd said, as if he might not have noticed.
 
@@ -1773,9 +1773,9 @@ Yachi had gone pink to the ears and run into the gym, and filmed the whole six-o
 
 ---
 
-At 7:30, after practice, Sho sat on the concrete step by the side door with the camcorder and the notebook and an alarm set for 8:15. The light over the side door had been broken since June. Yachi held the torch from Takeda-sensei's car over the page for him, a little too high, the way she held everything, while he counted stops in the margin.
+At 7:30, after practice, Nagi sat on the concrete step by the side door with the camcorder and the notebook and an alarm set for 8:15. The light over the side door had been broken since June. Yachi held the torch from Takeda-sensei's car over the page for him, a little too high, the way she held everything, while he counted stops in the margin.
 
-Inside, the gym lights went off bank by bank. Somebody was still in there; Sho could hear a ball thudding against a wall. Then the side door opened, and Kageyama came out with his bag on his shoulder, and Hinata came out after him, fast.
+Inside, the gym lights went off bank by bank. Somebody was still in there; Nagi could hear a ball thudding against a wall. Then the side door opened, and Kageyama came out with his bag on his shoulder, and Hinata came out after him, fast.
 
 "Kageyama."
 
@@ -1797,15 +1797,15 @@ Kageyama kept walking.
 
 "It doesn't need you to see!"
 
-Beside Sho, Yachi was holding her breath, and the torch had gone still, pointing at the step.
+Beside Nagi, Yachi was holding her breath, and the torch had gone still, pointing at the step.
 
-Sho shut the camcorder. His hand had closed on the strap so hard his knuckles had gone white. He made it open.
+Nagi shut the camcorder. His hand had closed on the strap so hard his knuckles had gone white. He made it open.
 
 Hinata grabbed the front of Kageyama's shirt.
 
-Kageyama grabbed Hinata's arm. They stood there holding on, glaring, and Sho thought it might stop there. Then Kageyama shoved, and Hinata shoved back, and they went sideways together into the bike rack with a crash that shook every bike in it, and Hinata swung, and Kageyama caught it on the shoulder, and they were on the ground.
+Kageyama grabbed Hinata's arm. They stood there holding on, glaring, and Nagi thought it might stop there. Then Kageyama shoved, and Hinata shoved back, and they went sideways together into the bike rack with a crash that shook every bike in it, and Hinata swung, and Kageyama caught it on the shoulder, and they were on the ground.
 
-Sho was on his feet. He'd put the camcorder into Yachi's hands without deciding to and gone two steps off the concrete.
+Nagi was on his feet. He'd put the camcorder into Yachi's hands without deciding to and gone two steps off the concrete.
 
 "OI!"
 
@@ -1831,13 +1831,13 @@ Hinata sat.
 
 Tanaka stayed there next to him in the dark with his tie in his hand, looking at the gate.
 
-Sho went back to the step and sat down next to Yachi, who was holding the camcorder against her chest so hard he thought the case might crack.
+Nagi went back to the step and sat down next to Yachi, who was holding the camcorder against her chest so hard he thought the case might crack.
 
 "Are they going to be okay?" Yachi whispered.
 
-Sho looked at the two shapes on the kerb. Hinata had put his head down on his knees. Tanaka had put one hand on the back of Hinata's neck and left it there.
+Nagi looked at the two shapes on the kerb. Hinata had put his head down on his knees. Tanaka had put one hand on the back of Hinata's neck and left it there.
 
-"They'll both be at practice tomorrow," said Sho. "Still angry."
+"They'll both be at practice tomorrow," said Nagi. "Still angry."
 
 "Is that good?"
 
@@ -1855,7 +1855,7 @@ He pressed play, and counted.
 
 Ukai came out of the club room at 8:10 with the keys, saw the two of them on the kerb, and stopped.
 
-He went over to Tanaka and Hinata first and stood above them and said something too low for Sho to hear. Then he said, "Tanaka. Walk him home," at a normal volume, and Tanaka got up and picked up both bags, his own and Hinata's, and Hinata got up too, and they went out of the gate together, Hinata with his head down, Tanaka talking loudly about ramen.
+He went over to Tanaka and Hinata first and stood above them and said something too low for Nagi to hear. Then he said, "Tanaka. Walk him home," at a normal volume, and Tanaka got up and picked up both bags, his own and Hinata's, and Hinata got up too, and they went out of the gate together, Hinata with his head down, Tanaka talking loudly about ramen.
 
 Then Ukai came to the step.
 
@@ -1865,7 +1865,7 @@ Then Ukai came to the step.
 
 "Stops."
 
-"Before I know where it's going, I go still. Their setter in Tokyo saw it and waited for it." Sho turned the notebook so Ukai could read it in the torchlight. "Four out of seven right on Sunday. The three wrong were all him. Today, thirteen out of fourteen. But nobody today was looking for it."
+"Before I know where it's going, I go still. Their setter in Tokyo saw it and waited for it." Nagi turned the notebook so Ukai could read it in the torchlight. "Four out of seven right on Sunday. The three wrong were all him. Today, thirteen out of fourteen. But nobody today was looking for it."
 
 Ukai read the margin all the way down, Sunday and Monday both. He stopped at the bottom of Sunday's page, where it said *So keep it. Then what?*, and stayed on it.
 
@@ -1877,27 +1877,27 @@ Then he took the cigarette from behind his ear and turned it over in his fingers
 
 "My grandfather's." He put the cigarette back behind his ear and tapped the bottom line of the page once with one finger, *Then what?*, and went to lock the gym.
 
-Yachi switched the torch off. In the dark, the page was just a pale shape on Sho's knee, and the last line on it was too small to read, and he didn't need to read it.
+Yachi switched the torch off. In the dark, the page was just a pale shape on Nagi's knee, and the last line on it was too small to read, and he didn't need to read it.
 
 **Continuity (ch 41)**
 
-- Sho POV, Sunday evening (trip 1 ends) to Monday night. No eye. No status card.
-- **Bus home:** left Fukurodani 6:05. Hinata 3rd row right by the window; Kageyama back row left. Yamaguchi asleep on Sho's arm from the 1st traffic lights. Notebook lines from Sunday: *Kenma saw it. Yesterday. Akaashi probably 1st. / 3 in a row off the same run. I went still on Yamamoto every time. Kuroo, Kai, then the dump. / Tried to keep moving. Worse.*
+- Nagi POV, Sunday evening (trip 1 ends) to Monday night. No eye. No status card.
+- **Bus home:** left Fukurodani 6:05. Hinata 3rd row right by the window; Kageyama back row left. Yamaguchi asleep on Nagi's arm from the 1st traffic lights. Notebook lines from Sunday: *Kenma saw it. Yesterday. Akaashi probably 1st. / 3 in a row off the same run. I went still on Yamamoto every time. Kuroo, Kai, then the dump. / Tried to keep moving. Worse.*
 - **Day 2 results (invented scores; canon: Karasuno lose the weekend):** Nekoma 17-25, Ubugawa 22-25, Nekoma 20-25, Fukurodani 16-25. Weekend: 8 games, 8 losses, 8 flying-fall lengths.
-- **Nasukogen service area, 9:20, Mio call** (the flyer): "8 times on the floor." Laughed once. **Eyes: once, 1st game, gone before the end of the next rally ("Less than yesterday").** **Kenma: "0... You were right." "I said."** (pays her ch 39 line.) "I stop... My feet go still 1st." **Mio: "You do that in the yard. After dinner... I watch you from the kitchen. Mom said leave him alone."** (ch 30: the yard stance.) Dad folds the paper smaller when worried; Sho does his mouth when lying ("I told the nurse lady."; the nurse in ch 30's first-aid room at the Seijoh match; her notebook: *Told the nurse lady.*). Getting "a proper one. Like yours" (school notebook, 2 science pages torn out). **Doctor's rule (ch 35: an hour a day, not before bed): Mio: "Then stop at eleven. Eleven's the bus. Bed's after."** Takeda bought cold barley tea for everybody.
-- **Yachi and the camcorder (invented):** big silver *KARASUNO H.S. AV ROOM* camcorder, from Takeda, to film games for Ukai; she filmed Sho "This morning, and after lunch too" "because you stand still a lot. Just before things happen. So I could always find you again." Sho laughed. "Frame advance." "I used to have one."
-- **The tape (alarm set for 11:00):** last tape of himself Satoshi watched: a university semifinal the spring he was 20, turned off halfway. Eight years of other people (the 10,000 hours line was cut, Dec 11 reader batch 8). **The stop: heels down both at once, then knees, then hands; head never moves; 3 frames (~0.1 s at 30 fps), then he goes** ("like a dog that has heard its name"). **Sunday morning: 7 stops before he started hiding them: 4 right (the Yamamoto dig + 3 unnoticed), 3 wrong (Kuroo quick, Kai pipe, dump; all after the timeout, all off Yamamoto's run).** Kenma's chin low toward the back row, holding 1 frame at the top for Sho's heels. The rocking: the figure "bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, and never once stood still." The careful afternoon game: "never early, and never wrong, and never anything."
+- **Nasukogen service area, 9:20, Mio call** (the flyer): "8 times on the floor." Laughed once. **Eyes: once, 1st game, gone before the end of the next rally ("Less than yesterday").** **Kenma: "0... You were right." "I said."** (pays her ch 39 line.) "I stop... My feet go still 1st." **Mio: "You do that in the yard. After dinner... I watch you from the kitchen. Mom said leave him alone."** (ch 30: the yard stance.) Dad folds the paper smaller when worried; Nagi does his mouth when lying ("I told the nurse lady."; the nurse in ch 30's first-aid room at the Seijoh match; her notebook: *Told the nurse lady.*). Getting "a proper one. Like yours" (school notebook, 2 science pages torn out). **Doctor's rule (ch 35: an hour a day, not before bed): Mio: "Then stop at eleven. Eleven's the bus. Bed's after."** Takeda bought cold barley tea for everybody.
+- **Yachi and the camcorder (invented):** big silver *KARASUNO H.S. AV ROOM* camcorder, from Takeda, to film games for Ukai; she filmed Nagi "This morning, and after lunch too" "because you stand still a lot. Just before things happen. So I could always find you again." Nagi laughed. "Frame advance." "I used to have one."
+- **The tape (alarm set for 11:00):** last tape of himself Satoshi watched: a university semifinal the spring he was 20, turned off halfway. Eight years of other people (the 10,000 hours line was cut, Dec 11 reader batch 8). **The stop: heels down both at once, then knees, then hands; head never moves; 3 frames (~0.1 s at 30 fps), then he goes** ("like a dog that has heard its name"). **Sunday morning: 7 stops before he started hiding them: 4 right (the Yamamoto dig + 3 unnoticed), 3 wrong (Kuroo quick, Kai pipe, dump; all after the timeout, all off Yamamoto's run).** Kenma's chin low toward the back row, holding 1 frame at the top for Nagi's heels. The rocking: the figure "bounced heel to toe, heel to toe, knees going, hands going, all the way through the rally, and never once stood still." The careful afternoon game: "never early, and never wrong, and never anything."
 - **11:04:** hunched, thumb on rewind; **the 11:00 alarm said *Alarm dismissed*; he'd turned it off himself without remembering** (Satoshi's 3:14 a.m. desk). Took his thumb off, sat back, near-far with the far lights ("He did the same thing at home for his eyes, with a long string and Dad holding the far end."; bible: Brock string, Dad holds the far end). Notebook: *Heels down, both at once. Then knees, then hands. Head never moves. 3 frames, then I go. / Kenma waits at the top for my heels. / 7 stops. 4 right. 3 wrong. The 3 wrong were all Kenma, all after he'd seen it. / The stop is where the early comes from. Rocking kills it. Being careful kills it too. / So keep it. Then what? / 11:04. Mio said 11.*
 - **Home:** bus at the gate 11:52; **Dad on foot** (never drives where he can walk), carried the bag; "Mio waited up." "Till 11:20." Mom (cardigan, cold tea) hand on his cheek, looked at his eyes, heated miso soup; after: "Bath."
-- **Mio's notebook** (pale blue, 2 pages torn out, *SHO* in marker): *THINGS HE DOES. 1. Mouth (when lying). Since flu in February. Told the nurse lady. 2. Rubs his eyes when they hurt. Right one more. Says it's nothing. 3. Puts his hand on his knee when he is thinking about something sad. (Which knee? LEFT.) 4. Feet stop before he knows where the ball is going. (The Tokyo setter saw. I knew already. The yard.)* *SCORE. Floor: 8. Eyes: Sat 1, Sun 1. Sat till next game. Sun 1 rally. LESS. Laughed: Sat 1, Sun 1. Film: stop at 11.* *5. Says "nothing" when it's something.* Sho had caught his hand on his knee at Fukurodani (ch 39); Satoshi's 3 months of knee pain at 20 ("He'd made sure nobody would look"). Put it back where it fell; carried her to bed (her fist in his T-shirt): "Number five's right."
-- **Monday practice:** flat. Ukai put Hinata and Kageyama on opposite teams. Suga set Hinata a flat fast quick; **Hinata's eyes-open swings: into the net, into the block, 6 tries; Kageyama's face didn't move**; Ukai moved everybody around. Sho returned the camcorder with a bow; Yachi: "Should I... film it again? This week?" "Yes. Please." She filmed the 6-on-6 standing on the bench.
-- **The fight (canon ch 82, Hinata's and Kageyama's; wording invented), 7:30 to 8:00 outside, side-door light broken since June:** Yachi holding Takeda's torch; Sho had an alarm for 8:15. Hinata: "Just once more. With my eyes open." Kageyama: "The quick works because you don't look... It's impossible... I'm not changing it." Hinata: "Then I'll never be able to fight by myself!... I want to see." "It doesn't need you to see!" Physical (shirt, shove, bike rack, ground). Sho's hand white on the strap; 2 steps off the step. **Tanaka: "OI!" at a run, then both collars: "Enough... Not with your hands... Kageyama. Go home."** Kageyama left (red mark on his cheekbone). Tanaka sat on the kerb with Hinata, hand on his neck. Sho went back to the step. Yachi: "Are they going to be okay?" "They'll both be at practice tomorrow. Still angry." "Is that good?" "It's better than one of them not coming."
+- **Mio's notebook** (pale blue, 2 pages torn out, *NAGI* in marker): *THINGS HE DOES. 1. Mouth (when lying). Since flu in February. Told the nurse lady. 2. Rubs his eyes when they hurt. Right one more. Says it's nothing. 3. Puts his hand on his knee when he is thinking about something sad. (Which knee? LEFT.) 4. Feet stop before he knows where the ball is going. (The Tokyo setter saw. I knew already. The yard.)* *SCORE. Floor: 8. Eyes: Sat 1, Sun 1. Sat till next game. Sun 1 rally. LESS. Laughed: Sat 1, Sun 1. Film: stop at 11.* *5. Says "nothing" when it's something.* Nagi had caught his hand on his knee at Fukurodani (ch 39); Satoshi's 3 months of knee pain at 20 ("He'd made sure nobody would look"). Put it back where it fell; carried her to bed (her fist in his T-shirt): "Number five's right."
+- **Monday practice:** flat. Ukai put Hinata and Kageyama on opposite teams. Suga set Hinata a flat fast quick; **Hinata's eyes-open swings: into the net, into the block, 6 tries; Kageyama's face didn't move**; Ukai moved everybody around. Nagi returned the camcorder with a bow; Yachi: "Should I... film it again? This week?" "Yes. Please." She filmed the 6-on-6 standing on the bench.
+- **The fight (canon ch 82, Hinata's and Kageyama's; wording invented), 7:30 to 8:00 outside, side-door light broken since June:** Yachi holding Takeda's torch; Nagi had an alarm for 8:15. Hinata: "Just once more. With my eyes open." Kageyama: "The quick works because you don't look... It's impossible... I'm not changing it." Hinata: "Then I'll never be able to fight by myself!... I want to see." "It doesn't need you to see!" Physical (shirt, shove, bike rack, ground). Nagi's hand white on the strap; 2 steps off the step. **Tanaka: "OI!" at a run, then both collars: "Enough... Not with your hands... Kageyama. Go home."** Kageyama left (red mark on his cheekbone). Tanaka sat on the kerb with Hinata, hand on his neck. Nagi went back to the step. Yachi: "Are they going to be okay?" "They'll both be at practice tomorrow. Still angry." "Is that good?" "It's better than one of them not coming."
 - **Monday tape: 13 of 14 stops right** (nobody looking for it).
-- **Ukai 8:10:** went to the kerb 1st ("Tanaka. Walk him home."; Tanaka carried both bags, talked loudly about ramen). Read Sho's margin; stopped on *So keep it. Then what?* **"Thursday. After practice. Bring that page." "Where are we going?" "My grandfather's."** Tapped *Then what?*
-- Next: Ch 42 "Ikkei" (Sho): Thursday at Ukai Ikkei's (Hinata's own tempo lessons with Ikkei are canon and separate; Keishin takes Hinata). Ikkei on looking at what can't happen; the stop. Kageyama back from Oikawa: "He asked if you still squint." Hinata and Kageyama not speaking (canon: about 3 weeks).
-- Editorial pass (Dec 5, light): numbers to words per the Dec 4 rule (jersey "13", scores, clock times, "10,000", "8 a.m.", and the notebook entries keep digits; notebook lines word for word). Fixes: "nobody talked at all" (for "nobody said anything at all"); "the pencil he'd had behind his ear on the bench against Nekoma" (for "onto the Nekoma bench", which read as Nekoma's bench); "He hadn't seen it for himself."; the trucks "stood in a long dark row" (for "were parked in a long sleeping row"); Mio "I told the nurse lady." (setup is far back; her notebook's word); Mio "Eleven's the bus. Bed's after." (for "That's not bed. 11's the bus.", a negative parallelism); Yachi hands over the camcorder "with both hands, very carefully" (for "as if it might be sick on him"); "as if somebody had cut the strings" cut (strained figure); the rocking rally now matches ch 40 ("got there late, and the ball went off its arms into the bench", for "reached, and missed"); "He was holding the camcorder up close to his face." (active); "He did the same thing at home for his eyes, with a long string and Dad holding the far end." (the old "The way Dad held the string at the other end." had no setup on the page); "Sho shut the camcorder." (two "closed" in a row); "Number five's right," he said. (cut "to the dark room"). Attempt 2 (checker): "for nine years" kept; Hinata "shaking all over." (simile cut); "still tired from the weekend, in their heads as much as their legs"; "the kind no coach ever asked about on a Tuesday morning"; "got to it late"; "six-on-six" (three).
-- Count check against ch 40: Sunday's seven stops (four right, three wrong) fit ch 40's rallies. The four right: the 12-8 rally (Sho serving), Kai's pass and Tora's kill at 12-9, the 13-9 dig, and the 14-10 rally; ch 40's cooldown test at 14-9 has no stop. Kenma's "seen it twice now" at the 15-10 timeout counts the 13-9 dig and Bokuto's ball on Saturday; he wasn't watching Sho's feet in the other three. The three wrong are 16-10, 17-10, 18-10; the rocking is 19-10.
-- **The eye is grounded (Dec 4 rule):** the eye never fires on the page. Sho tells Mio it fired once in the first game (ch 40's 13-9 dig; the cost was a warm sting, two hard blinks and a thumb to the right eye), gone before the end of the next rally. The tape shows only his body: heels, knees, hands, three frames. No image, no "ghost"; nobody notices anything. "a pale shape" in the last paragraph is the notebook page in the dark.
+- **Ukai 8:10:** went to the kerb 1st ("Tanaka. Walk him home."; Tanaka carried both bags, talked loudly about ramen). Read Nagi's margin; stopped on *So keep it. Then what?* **"Thursday. After practice. Bring that page." "Where are we going?" "My grandfather's."** Tapped *Then what?*
+- Next: Ch 42 "Ikkei" (Nagi): Thursday at Ukai Ikkei's (Hinata's own tempo lessons with Ikkei are canon and separate; Keishin takes Hinata). Ikkei on looking at what can't happen; the stop. Kageyama back from Oikawa: "He asked if you still squint." Hinata and Kageyama not speaking (canon: about 3 weeks).
+- Editorial pass (Dec 5, light): numbers to words per the Dec 4 rule (jersey "13", scores, clock times, "10,000", "8 a.m.", and the notebook entries keep digits; notebook lines word for word). Fixes: "nobody talked at all" (for "nobody said anything at all"); "the pencil he'd had behind his ear on the bench against Nekoma" (for "onto the Nekoma bench", which read as Nekoma's bench); "He hadn't seen it for himself."; the trucks "stood in a long dark row" (for "were parked in a long sleeping row"); Mio "I told the nurse lady." (setup is far back; her notebook's word); Mio "Eleven's the bus. Bed's after." (for "That's not bed. 11's the bus.", a negative parallelism); Yachi hands over the camcorder "with both hands, very carefully" (for "as if it might be sick on him"); "as if somebody had cut the strings" cut (strained figure); the rocking rally now matches ch 40 ("got there late, and the ball went off its arms into the bench", for "reached, and missed"); "He was holding the camcorder up close to his face." (active); "He did the same thing at home for his eyes, with a long string and Dad holding the far end." (the old "The way Dad held the string at the other end." had no setup on the page); "Nagi shut the camcorder." (two "closed" in a row); "Number five's right," he said. (cut "to the dark room"). Attempt 2 (checker): "for nine years" kept; Hinata "shaking all over." (simile cut); "still tired from the weekend, in their heads as much as their legs"; "the kind no coach ever asked about on a Tuesday morning"; "got to it late"; "six-on-six" (three).
+- Count check against ch 40: Sunday's seven stops (four right, three wrong) fit ch 40's rallies. The four right: the 12-8 rally (Nagi serving), Kai's pass and Tora's kill at 12-9, the 13-9 dig, and the 14-10 rally; ch 40's cooldown test at 14-9 has no stop. Kenma's "seen it twice now" at the 15-10 timeout counts the 13-9 dig and Bokuto's ball on Saturday; he wasn't watching Nagi's feet in the other three. The three wrong are 16-10, 17-10, 18-10; the rocking is 19-10.
+- **The eye is grounded (Dec 4 rule):** the eye never fires on the page. Nagi tells Mio it fired once in the first game (ch 40's 13-9 dig; the cost was a warm sting, two hard blinks and a thumb to the right eye), gone before the end of the next rally. The tape shows only his body: heels, knees, hands, three frames. No image, no "ghost"; nobody notices anything. "a pale shape" in the last paragraph is the notebook page in the dark.
 - Cultural and volleyball first uses: nothing new needs a gloss. Service area (the scene says what it's for), barley tea, miso soup, mosquito coil, -kun, -san, -sensei, club room, quick, pipe, dump, flying falls were plain or explained earlier; "frame advance" is said in the scene ("it went one picture at a time").
 - Medium editorial pass (Dec 10): plainer narration (a few decorative figures cut, filler gestures and repeated stage business trimmed, fragment runs joined, one passive and one hard-to-read line fixed, Asahi named at the 12-8 substitution); every quoted line above and the notebook entries untouched.
 
@@ -1925,17 +1925,17 @@ Noya gave this serious thought. "So tempo's a bit."
 
 He didn't tell anybody else. He said the word all through Wednesday, to the ball, to the wall, to his own hands in the receive line. He jumped differently, too, in the spike drills, a little later than before, as if he was listening for something before he went. Sometimes it worked and mostly it didn't, and every time it didn't he went straight back to the end of the line without a word to anybody.
 
-He and Kageyama still weren't speaking. They were at practice, both of them, every morning and every evening, just as Sho had told Yachi they'd be, except on Tuesday evening, when Kageyama had left early too, separately, ten minutes after the van. They worked hard at not speaking. If Kageyama was setting at the near court, Hinata hit at the far one. If they passed each other at the water bottles, they both looked at the bottles.
+He and Kageyama still weren't speaking. They were at practice, both of them, every morning and every evening, just as Nagi had told Yachi they'd be, except on Tuesday evening, when Kageyama had left early too, separately, ten minutes after the van. They worked hard at not speaking. If Kageyama was setting at the near court, Hinata hit at the far one. If they passed each other at the water bottles, they both looked at the bottles.
 
-Sho kept out of it.
+Nagi kept out of it.
 
 ---
 
 On Thursday, at the evening water break, Kageyama came and stood next to him.
 
-Sho was sitting against the wall under the window with his bottle. Kageyama stayed standing, with his own bottle in his hand, not drinking from it, looking out at the court where Tanaka and Noya were arguing about a line call.
+Nagi was sitting against the wall under the window with his bottle. Kageyama stayed standing, with his own bottle in his hand, not drinking from it, looking out at the court where Tanaka and Noya were arguing about a line call.
 
-Sho waited. Kageyama was one of those people you had to wait for.
+Nagi waited. Kageyama was one of those people you had to wait for.
 
 "I saw Oikawa-san," said Kageyama at last.
 
@@ -1943,7 +1943,7 @@ Sho waited. Kageyama was one of those people you had to wait for.
 
 "On Tuesday. At the old Coach Ukai's class. The kids' one." Kageyama frowned at the court. "His nephew goes there. He was picking him up."
 
-Tuesday, the evening Hinata had gone off in the van. Sho kept his face straight. He could tell there was more to it from how stiffly Kageyama was holding the bottle.
+Tuesday, the evening Hinata had gone off in the van. Nagi kept his face straight. He could tell there was more to it from how stiffly Kageyama was holding the bottle.
 
 "I asked him how to do it. He laughed. So I bowed." Kageyama's hand tightened on the bottle. "I kept bowing until he stopped laughing. He took a picture. He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.' Then he asked about you."
 
@@ -1951,7 +1951,7 @@ Tuesday, the evening Hinata had gone off in the van. Sho kept his face straight.
 
 "He asked if you still squint." Kageyama finally drank, a short angry swallow. "I said I'd never noticed. He said, 'Typical.'"
 
-Sho laughed before he could help it. Kageyama's ears went red.
+Nagi laughed before he could help it. Kageyama's ears went red.
 
 "Do you?" said Kageyama.
 
@@ -1959,7 +1959,7 @@ Sho laughed before he could help it. Kageyama's ears went red.
 
 "Still."
 
-Sho checked. In June, after Seijoh, he'd squinted at everything till the Wednesday clinic: menus, the board, Mio's handwriting. Now the board at the front of 1-5 was sharp from the back row. Akaashi's hands had been sharp across two courts.
+Nagi checked. In June, after Seijoh, he'd squinted at everything till the Wednesday clinic: menus, the board, Mio's handwriting. Now the board at the front of 1-5 was sharp from the back row. Akaashi's hands had been sharp across two courts.
 
 "No," he said. "Not anymore."
 
@@ -1967,19 +1967,19 @@ Kageyama nodded slowly. Out on the court, Hinata was alone at the far end, tossi
 
 "When he jumps like that," said Kageyama. He stopped, and started again, lower. "With his eyes open. You're in the back row. You see it. What do you see?"
 
-Sho looked at Hinata and saw a great deal: the arm waiting, the head lifting a fraction late, and, as he'd seen on Monday from the back row, a boy trying to watch the ball arrive and a set that had been built to arrive before anyone could watch it. He could have put it in three lines on a page. He'd been doing that for other people's setters for years.
+Nagi looked at Hinata and saw a great deal: the arm waiting, the head lifting a fraction late, and, as he'd seen on Monday from the back row, a boy trying to watch the ball arrive and a set that had been built to arrive before anyone could watch it. He could have put it in three lines on a page. He'd been doing that for other people's setters for years.
 
-"Too much," said Sho.
+"Too much," said Nagi.
 
 Kageyama looked at him at last. "Too much what?"
 
-Sho drank from his bottle.
+Nagi drank from his bottle.
 
 Kageyama kept looking at him, his eyebrows pulling together the way they did when a set had gone somewhere he hadn't meant it to. Then he looked back at Hinata.
 
 "Tch," said Kageyama, to nobody, and went back to the court.
 
-Ukai blew the whistle, and Sho got up. On the way past the bench he saw Yachi on it, cross-legged, with the camcorder on her knee, and she gave him a small, very serious thumbs up.
+Ukai blew the whistle, and Nagi got up. On the way past the bench he saw Yachi on it, cross-legged, with the camcorder on her knee, and she gave him a small, very serious thumbs up.
 
 At 6:10, in the middle of a serve drill, Ukai said, "Kiyose. Get changed," the way he'd said it to Hinata on Tuesday, and went out to the van.
 
@@ -1987,7 +1987,7 @@ At 6:10, in the middle of a serve drill, Ukai said, "Kiyose. Get changed," the w
 
 The van smelled of cigarettes and cardboard and the sweet chemical smell of the shop's air freshener, which was meant to be lemon and wasn't. There were boxes of instant noodles stacked in the back, and a crate of bottled tea, and a folded-up banner for the shop's summer sale that had slid off the pile onto the floor.
 
-Ukai drove with one hand on the wheel and his window down and the cigarette, for once, actually lit, held out of the window between two fingers so the smoke went backward into Miyagi, away from Sho.
+Ukai drove with one hand on the wheel and his window down and the cigarette, for once, actually lit, held out of the window between two fingers so the smoke went backward into Miyagi, away from Nagi.
 
 "I said after practice," he said, at the first set of lights. "He finishes at seven. So I lied. He's going to be rude, too."
 
@@ -1999,7 +1999,7 @@ Ukai drove with one hand on the wheel and his window down and the cigarette, for
 
 "Or do. I don't care." The light went green. "Just don't argue with him. He likes it when you argue, and then you're there till ten."
 
-Sho had the notebook on his knee, closed, with his thumb in the page.
+Nagi had the notebook on his knee, closed, with his thumb in the page.
 
 "What happened to him?" he said. "Last year."
 
@@ -2009,7 +2009,7 @@ Sho had the notebook on his knee, closed, with his thumb in the page.
 
 "He grows tomatoes," said Ukai. "And twice a week he coaches eight-year-olds in a community gym. That's his idea of rest." He flicked the cigarette end into an ashtray clipped to the dashboard. "He says the kids are easier on his heart than you lot were. The old you lot, I mean. My lot. I was one of the ones who wasn't easy on it."
 
-Sho looked out of the window at the rice. A heron was standing in it, on one leg, absolutely still, watching the water.
+Nagi looked out of the window at the rice. A heron was standing in it, on one leg, absolutely still, watching the water.
 
 "Why are you taking me?" he said.
 
@@ -2019,9 +2019,9 @@ Ukai took longer to answer that one. The road went over a small concrete bridge,
 
 ---
 
-The community gym was on the edge of a town Sho had never been to, a low building with a green roof next to a primary school and a playground and a vending machine glowing in the dusk. Its doors were open. The noise coming out of it was the noise of a lot of small children who'd been running for an hour and were nowhere near tired.
+The community gym was on the edge of a town Nagi had never been to, a low building with a green roof next to a primary school and a playground and a vending machine glowing in the dusk. Its doors were open. The noise coming out of it was the noise of a lot of small children who'd been running for an hour and were nowhere near tired.
 
-Inside, the gym was half the size of Karasuno's Second Gymnasium, with a lower ceiling, and a net set at the height for children, barely over Sho's head. About fifteen kids between seven and ten were doing what was probably meant to be a receiving drill. Two of them were receiving. The rest were chasing a ball that had got away into the corner, shrieking.
+Inside, the gym was half the size of Karasuno's Second Gymnasium, with a lower ceiling, and a net set at the height for children, barely over Nagi's head. About fifteen kids between seven and ten were doing what was probably meant to be a receiving drill. Two of them were receiving. The rest were chasing a ball that had got away into the corner, shrieking.
 
 At the side of the court, on a folding chair, sat an old man with a whistle.
 
@@ -2033,9 +2033,9 @@ A small boy in a T-shirt three sizes too big ran back to his spot, grinning.
 
 "Gramps," said Ukai, from the door.
 
-The old man looked around, at Keishin first and then past him at Sho, and his eyes stayed on Sho.
+The old man looked around, at Keishin first and then past him at Nagi, and his eyes stayed on Nagi.
 
-They were sharp eyes, set deep. They went over Sho once, quickly, head to feet: his height, his shoulders, his hands, his knees. Then they came back up and rested on his face. Sho had been looked at like that before, a few times, in the other life, by the two or three oldest coaches in the V.League, the ones who'd been scouting players since before Satoshi was born. It was the look of somebody pricing you.
+They were sharp eyes, set deep. They went over Nagi once, quickly, head to feet: his height, his shoulders, his hands, his knees. Then they came back up and rested on his face. Nagi had been looked at like that before, a few times, in the other life, by the two or three oldest coaches in the V.League, the ones who'd been scouting players since before Satoshi was born. It was the look of somebody pricing you.
 
 "That's him?" said Ukai Ikkei.
 
@@ -2043,13 +2043,13 @@ They were sharp eyes, set deep. They went over Sho once, quickly, head to feet: 
 
 "Hm." The old man turned back to the children. "Sit down. Both of you. Class finishes at seven. I'm not stopping for you."
 
-They sat on the low bench by the wall, Sho with his knees almost up to his chin. He watched the old man coach.
+They sat on the low bench by the wall, Nagi with his knees almost up to his chin. He watched the old man coach.
 
 He'd watched a hundred coaches in the other life. He'd never watched one teach eight-year-olds. Under the shouting, the old man was the real thing. He saw everything those children did. He saw the girl in the yellow shirt who flinched every time the ball came near her face, and put her at the back, in the corner, where it would only come at her arms. He saw the boy called Kota, who was fast and wild and wanted every ball, and gave him every ball, until Kota's arms were red and he was laughing and didn't care. Now and then he coughed, a dry cough into the towel around his neck.
 
 Satoshi had been twenty, with a ruined knee and everything else still working, and he'd gone and found a room with the blinds shut and stayed in it for eight years.
 
-Sho's hands were folded on the notebook. He looked up from them at the old man, who was shouting at a seven-year-old about her feet.
+Nagi's hands were folded on the notebook. He looked up from them at the old man, who was shouting at a seven-year-old about her feet.
 
 At seven, the parents came. The children ran off to them shrieking about who'd won, and nobody had won, because it hadn't been a game. A mother bowed to the old man and he waved her off like a fly. The girl in the yellow shirt came back from the door to give him a sweet from her pocket, and he took it and told her to go home, and put it in his own pocket, carefully.
 
@@ -2063,23 +2063,23 @@ Ikkei turned his chair around to face them.
 
 "I'm going to look at him. Then I'll know if he's worth talking to." Ikkei pointed at the court with his chin. "You. Boy. Go and stand there. Middle of the back. Like a receiver. Do what you do."
 
-Sho went and stood there. The net came barely over his head; he could have blocked over it flat-footed. On the other side Ukai picked up a children's ball, soft and light, and stood up on a folding chair so he'd be hitting down from roughly a spiker's height, and looked at his grandfather as if to say *happy now?*
+Nagi went and stood there. The net came barely over his head; he could have blocked over it flat-footed. On the other side Ukai picked up a children's ball, soft and light, and stood up on a folding chair so he'd be hitting down from roughly a spiker's height, and looked at his grandfather as if to say *happy now?*
 
 "Hit," said Ikkei.
 
 Ukai threw it up and hit it.
 
-It was an ordinary hit, a coach's hit, cross, at Sho's left. Sho watched Ukai's shoulder and hips and the way his arm came around, and his heels came down, and he went, and the ball came to his arms, and he passed it high back into the middle.
+It was an ordinary hit, a coach's hit, cross, at Nagi's left. Nagi watched Ukai's shoulder and hips and the way his arm came around, and his heels came down, and he went, and the ball came to his arms, and he passed it high back into the middle.
 
 "Again," said Ikkei.
 
-Line. Sho's heels came down, he went, and he got it.
+Line. Nagi's heels came down, he went, and he got it.
 
 "Again."
 
 Short, a tip off the fingers. His heels came down again, and he got there with a step to spare.
 
-"Again. Again." Sho, glancing at him between hits, saw where the old man's eyes were: low, on Sho's feet, the whole time.
+"Again. Again." Nagi, glancing at him between hits, saw where the old man's eyes were: low, on Nagi's feet, the whole time.
 
 After ten, Ikkei held up his hand.
 
@@ -2087,19 +2087,19 @@ After ten, Ikkei held up his hand.
 
 Ukai got down off the chair.
 
-Ikkei folded his hands on the blanket. Then he said, to Sho, "What are you looking at?"
+Ikkei folded his hands on the blanket. Then he said, to Nagi, "What are you looking at?"
 
 "His shoulder, sir. And his hips. Where his arm comes around."
 
 "No. Before that. You moved before he hit it," said Ikkei. "Three times out of ten, you were going before his hand touched the ball. Keishin's a terrible hitter, and you were still early on him." He coughed into the towel. "So what were you looking at?"
 
-Sho stood on the children's court and felt his mouth begin to do the thing that Mio had written down as number one.
+Nagi stood on the children's court and felt his mouth begin to do the thing that Mio had written down as number one.
 
 He stopped it.
 
 "I don't know how to say it," he said. "It's true. I don't know."
 
-Ikkei looked at him with those deep sharp eyes, and Sho let himself be looked at.
+Ikkei looked at him with those deep sharp eyes, and Nagi let himself be looked at.
 
 "Hm," said Ikkei. Then he put his hand out, palm up, toward the notebook on the bench.
 
@@ -2109,13 +2109,13 @@ Ikkei looked at him with those deep sharp eyes, and Sho let himself be looked at
 
 Ikkei read the whole notebook.
 
-He started at the first page and turned them over one by one with a dry thumb, the April pages and the May pages, Nekoma in May with the box drawn around *Kenma*, the pages from Seijoh in June in two different handwritings, Suga's round and careful where Sho had been holding a cold pack on his face. He didn't comment. Sometimes he grunted. Once he went back a page to check something. Ukai sat on the bench with the cigarette back behind his ear and looked at the ceiling.
+He started at the first page and turned them over one by one with a dry thumb, the April pages and the May pages, Nekoma in May with the box drawn around *Kenma*, the pages from Seijoh in June in two different handwritings, Suga's round and careful where Nagi had been holding a cold pack on his face. He didn't comment. Sometimes he grunted. Once he went back a page to check something. Ukai sat on the bench with the cigarette back behind his ear and looked at the ceiling.
 
-It took a long time. The cicadas went on outside. Sho sat on the bench and kept still.
+It took a long time. The cicadas went on outside. Nagi sat on the bench and kept still.
 
 In the middle of June, Ikkei stopped.
 
-It was the page Sho had written at his desk the night the third years said they were staying, the first page of the new part, with the date at the top and five lines under it in his own careful hand:
+It was the page Nagi had written at his desk the night the third years said they were staying, the first page of the new part, with the date at the top and five lines under it in his own careful hand:
 
 *Hand up at the burning.*
 
@@ -2129,9 +2129,9 @@ It was the page Sho had written at his desk the night the third years said they 
 
 Ikkei read it and stayed on that page.
 
-Sho found that his left hand had gone to his left knee. It was resting there, on the kneecap, the way Mio had written it down in her notebook, *LEFT* in capitals. He felt it there and left it, because taking it away now would be worse.
+Nagi found that his left hand had gone to his left knee. It was resting there, on the kneecap, the way Mio had written it down in her notebook, *LEFT* in capitals. He felt it there and left it, because taking it away now would be worse.
 
-Ikkei's eyes went once from the page to Sho's hand on his knee, and back to the page. Then he turned it over and went on.
+Ikkei's eyes went once from the page to Nagi's hand on his knee, and back to the page. Then he turned it over and went on.
 
 At last he got to Sunday's page, and the bottom of it: *So keep it. Then what?*, and under that, smaller, *11:04. Mio said 11.*
 
@@ -2149,7 +2149,7 @@ It was a short, rough laugh, and it turned into a cough halfway through, and he 
 
 "Did you?"
 
-"No," said Sho. "Four minutes late."
+"No," said Nagi. "Four minutes late."
 
 Ikkei grunted. "Listen to your sister," he said, and tapped *Then what?* with one finger. "Who read you? Nekomata's setter? The pudding-head Keishin told me about?"
 
@@ -2159,7 +2159,7 @@ Ikkei grunted. "Listen to your sister," he said, and tapped *Then what?* with on
 
 He held up the closed notebook. "So. You stop when you know where the ball's going. You found that out. Good. And you tried hiding it, and it got worse. And you tried being careful, and you got boring. And you think the problem's the stopping."
 
-Sho waited.
+Nagi waited.
 
 "The stopping's fine," said Ikkei. "Everybody good stops. You can't move right from a wobble. The problem is what you've decided when you stop."
 
@@ -2167,19 +2167,19 @@ Sho waited.
 
 "Where the ball's going." Ikkei nodded. "One place. You pick one place and you go there, and you're right most of the time, because you're a clever boy who looks hard, and when you're wrong, you're two steps the wrong way with your arms out like a scarecrow, and Nekomata's setter has his ball in the floor." Ikkei put the notebook down on his blanket. "Listen. You're looking at where the ball's going to go. Stop that. Look at what can't happen."
 
-Sho looked at him.
+Nagi looked at him.
 
 "Keishin. Up on the chair." Ikkei didn't look around. "Same as before. Don't hit it. Just get ready to."
 
 Ukai sighed, and climbed back up on the folding chair, and held the children's ball up in his left hand at the top, where a toss would be, and drew his right arm back, and held that too, looking extremely tired of his grandfather.
 
-"Look at him," said Ikkei to Sho. "Tell me where he can't hit it."
+"Look at him," said Ikkei to Nagi. "Tell me where he can't hit it."
 
-Sho looked.
+Nagi looked.
 
 It was a strange thing to be asked. He'd crossed things out for eight years, on paper: *never sets the pipe from rotation 4*, *never serves short to the libero*. He'd never once crossed anything out with his feet, standing on a court, with a ball about to come. He looked at Ukai's shoulder, turned toward the left; at his hips, square to the net; at his elbow, low; at the ball, a little behind his head.
 
-"He can't hit line," said Sho slowly. "Not hard. His shoulder's turned too far. And he can't hit deep cross, he's too close under it, it'd go out."
+"He can't hit line," said Nagi slowly. "Not hard. His shoulder's turned too far. And he can't hit deep cross, he's too close under it, it'd go out."
 
 "What else."
 
@@ -2187,27 +2187,27 @@ It was a strange thing to be asked. He'd crossed things out for eight years, on 
 
 "So?"
 
-Sho looked at the children's court, with its low net and the line taped on the floor. In his head, without his choosing it, he began crossing parts of it out. The line was out. The deep cross was out. The strip just over the net was out. What was left was a lopsided strip across the middle of the court, short cross to the middle of the back.
+Nagi looked at the children's court, with its low net and the line taped on the floor. In his head, without his choosing it, he began crossing parts of it out. The line was out. The deep cross was out. The strip just over the net was out. What was left was a lopsided strip across the middle of the court, short cross to the middle of the back.
 
-"It's somewhere in there," said Sho.
+"It's somewhere in there," said Nagi.
 
 "So stand in there," said Ikkei. "Keishin. Hit it."
 
-Ukai hit it, short cross. Sho was already in the strip, and he took a half step, and the ball came to him, and he passed it, and his heels had come down, he felt them, but they'd come down somewhere that was right for three different balls instead of one.
+Ukai hit it, short cross. Nagi was already in the strip, and he took a half step, and the ball came to him, and he passed it, and his heels had come down, he felt them, but they'd come down somewhere that was right for three different balls instead of one.
 
 "Again," said Ikkei. "And this time do it in your head before he's at the top."
 
-They did it ten more times. It was terribly slow. Sho could feel his head working like an old computer, crossing out one thing and then another while the ball was already on its way, and twice he hadn't finished crossing out before Ukai hit it, and he went for a ball he'd already ruled out and missed it. Once he crossed out the wrong thing entirely, and the ball went straight into the place he'd decided it couldn't, and he stood there looking at it.
+They did it ten more times. It was terribly slow. Nagi could feel his head working like an old computer, crossing out one thing and then another while the ball was already on its way, and twice he hadn't finished crossing out before Ukai hit it, and he went for a ball he'd already ruled out and missed it. Once he crossed out the wrong thing entirely, and the ball went straight into the place he'd decided it couldn't, and he stood there looking at it.
 
 "Ha," said Ikkei, and clapped his hands once.
 
-"He couldn't hit that from there," said Sho.
+"He couldn't hit that from there," said Nagi.
 
 "He's a terrible hitter. Terrible hitters do things that can't happen. So do good ones, sometimes." Ikkei pulled the blanket up on his knees. "It'll be slow for a month. Maybe two. Then it won't be. Then you'll do it without words, the way you do the other thing, whatever that is."
 
 "And stop looking at everything like you're counting change in a shop," said Ikkei. "I watched you watch my class. Your eyes went everywhere. Flick, flick, flick. Look at the middle. The setter, the middle of the net, something. Let the edges come to you. They'll come. You don't have to go and fetch them."
 
-Sho tried it there and then. He kept his eyes on the middle of the low net, on the tape, and let the edges of the gym lie around it, Ukai on his chair, the bench, the open door, all there at once without his going to look at any of them. It made him dizzy, and the edges went blurry and wide.
+Nagi tried it there and then. He kept his eyes on the middle of the low net, on the tape, and let the edges of the gym lie around it, Ukai on his chair, the bench, the open door, all there at once without his going to look at any of them. It made him dizzy, and the edges went blurry and wide.
 
 "Slow," said Ikkei. "Also for a month. Go home. You're tiring me out."
 
@@ -2221,11 +2221,11 @@ Ukai turned around.
 
 "That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook." Ikkei was sitting in his folding chair with the blanket over his knees, unwrapping the sweet the little girl had given him, with his eyes on the wrapper. "Bring him back after the camp. I want to see which half he's in."
 
-Ukai looked at his grandfather, and then at Sho.
+Ukai looked at his grandfather, and then at Nagi.
 
 "Yeah," he said. "Okay."
 
-Sho bowed from the door, low, the full bow he used for Mom's parents at New Year.
+Nagi bowed from the door, low, the full bow he used for Mom's parents at New Year.
 
 "Thank you very much, sir."
 
@@ -2241,9 +2241,9 @@ Ukai drove back with both hands on the wheel, which he never did, and the cigare
 
 "Do you know now?"
 
-"Some of it." Ukai turned off toward Karasuno. He glanced at Sho in the dark, and back at the road. "*Sees the hit before the hitter.* What's that about?"
+"Some of it." Ukai turned off toward Karasuno. He glanced at Nagi in the dark, and back at the road. "*Sees the hit before the hitter.* What's that about?"
 
-Sho looked out of the windscreen.
+Nagi looked out of the windscreen.
 
 "I see things early," he said. "It's IQ."
 
@@ -2255,7 +2255,7 @@ Ukai's head turned. "You heard that?"
 
 The car in front of them was a small blue one, in the left lane, with its indicator off.
 
-Sho looked at it. Before he'd decided to, his head did the new thing, slowly. It can't turn right: wrong lane, no signal. It can't stop: there's nobody in front of it, the light's green. It's going straight, or left into the petrol station.
+Nagi looked at it. Before he'd decided to, his head did the new thing, slowly. It can't turn right: wrong lane, no signal. It can't stop: there's nobody in front of it, the light's green. It's going straight, or left into the petrol station.
 
 It went left, into the petrol station.
 
@@ -2265,15 +2265,15 @@ He did it all the way back to Karasuno, car after car, at every junction, while 
 
 At the last set of lights before the school a taxi in front of them did a complete U-turn across two lanes, without signaling, in a place where no car could possibly turn.
 
-Sho laughed out loud.
+Nagi laughed out loud.
 
 "What?" said Ukai.
 
-"Taxi," said Sho.
+"Taxi," said Nagi.
 
-Ukai looked at the taxi, and at Sho, and shook his head, and the light went green.
+Ukai looked at the taxi, and at Nagi, and shook his head, and the light went green.
 
-He pulled up at the school gate at 8:20, by the dead lamp post, and Sho turned on the little light in the van's roof and opened the notebook on his knee to Sunday's page. Under *So keep it. Then what?* he wrote:
+He pulled up at the school gate at 8:20, by the dead lamp post, and Nagi turned on the little light in the van's roof and opened the notebook on his knee to Sunday's page. Under *So keep it. Then what?* he wrote:
 
 *Look at what can't happen. Stand in what's left.*
 
@@ -2287,38 +2287,38 @@ Ukai leaned over and read it upside down, and grunted, and turned the roof light
 
 **Continuity (ch 42)**
 
-- Sho POV, Tuesday to Thursday of the week after trip 1. No eye. No status card. Seeds: **ruling options out** ("Look at what can't happen") and **wide gaze** (taught, not working yet). Both "slow for a month."
+- Nagi POV, Tuesday to Thursday of the week after trip 1. No eye. No status card. Seeds: **ruling options out** ("Look at what can't happen") and **wide gaze** (taught, not working yet). Both "slow for a month."
 - **Hinata (canon, his):** left practice early on Tuesday with Keishin in the shop's white van (to Ikkei's kids' class); came back Wednesday saying "Tempo" ("I don't know yet"); jumps a little later in spike drills; mostly misses. Kageyama also left early Tuesday, separately, 10 minutes after the van. Hinata and Kageyama still not speaking; both at every other practice.
-- **Kageyama, Thursday water break:** met Oikawa on Tuesday at Ikkei's kids' class (canon: Oikawa picking up his nephew; their talk is offstage, and Kageyama brings back Oikawa's canon lesson in his own words, Dec 12: "He said the setter doesn't decide. The hitter does. The setter just gets it there." "...He said, 'Work it out, Tobio-chan.'"). **"He asked if you still squint." "I said I'd never noticed. He said, 'Typical.'"** "Do you?" "No," he said. "Not anymore." (squinted after Seijoh till the Wednesday clinic.) Kageyama: "When he jumps like that... With his eyes open... What do you see?" **Sho: "Too much."** (guardrail line) "Too much what?" Sho drank. "Tch." Yachi's submarine thumbs up.
-- **6:10 Ukai pulled Sho out of a serve drill ("Kiyose. Get changed.")**, like Hinata on Tuesday. ("I said after practice... He finishes at seven. So I lied.")
+- **Kageyama, Thursday water break:** met Oikawa on Tuesday at Ikkei's kids' class (canon: Oikawa picking up his nephew; their talk is offstage, and Kageyama brings back Oikawa's canon lesson in his own words, Dec 12: "He said the setter doesn't decide. The hitter does. The setter just gets it there." "...He said, 'Work it out, Tobio-chan.'"). **"He asked if you still squint." "I said I'd never noticed. He said, 'Typical.'"** "Do you?" "No," he said. "Not anymore." (squinted after Seijoh till the Wednesday clinic.) Kageyama: "When he jumps like that... With his eyes open... What do you see?" **Nagi: "Too much."** (guardrail line) "Too much what?" Nagi drank. "Tch." Yachi's submarine thumbs up.
+- **6:10 Ukai pulled Nagi out of a serve drill ("Kiyose. Get changed.")**, like Hinata on Tuesday. ("I said after practice... He finishes at seven. So I lied.")
 - **The van:** cigarettes, cardboard, fake-lemon air freshener, instant noodles, bottled tea, the summer-sale banner. "He was rude to the doctor who saved his life." "Just don't argue with him... then you're there till ten." **Ikkei (invented details): collapsed in the gym mid-practice at 71; told to rest; grows tomatoes; coaches 8-year-olds twice a week ("his idea of rest").** Keishin was "one of the ones who wasn't easy on it." Heron in the rice. "Because you wrote *Then what?*... and I don't know the answer. And he might."
-- **Community gym (canon: Ikkei teaches a kids' class; details invented):** green roof by a primary school; children's net barely over Sho's head; about 15 kids aged 7 to 10. Ikkei: thin, blanket over his knees in July, towel around his neck, dry cough, voice bigger than his body ("5 of you after 1 ball! Is it a hamster?... Receivers stay home! STAY HOME!"); Kota (wild, gets every ball); the girl in the yellow shirt (flinches; put in the back corner; gave him a sweet). Keishin calls him "Gramps." Sho: never watched a coach teach 8-year-olds; Satoshi at 20 chose "a room with the blinds shut" for 8 years.
-- **The test:** Keishin on a folding chair hitting a children's ball from his left; Ikkei watched Sho's feet. 10 balls (cross, line, tip...). "What are you looking at?" "His shoulder, sir. And his hips." "No. Before that." "You moved before he hit it... Three times out of ten... Keishin's a terrible hitter, and you were still early on him." Sho's mouth started to lie (Mio's number 1); he stopped it: "I don't know how to say it. It's true. I don't know." Ikkei: "Hm."
-- **Ikkei read the whole notebook** page by page; **stopped on the June page** (written at his desk the night the third years said they were staying, ch 35) (*Hand up at the burning. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.*); **Sho's left hand went to his left knee (Mio's number 3) and he left it there; Ikkei's eyes went once to the hand.** Then *So keep it. Then what? / 11:04. Mio said 11.*: Ikkei laughed and coughed. "Who's Mio?" "My sister, sir. She's ten." "Did you?" "No," said Sho. "Four minutes late." "Nekomata's setter? The pudding-head Keishin told me about?" **Ikkei's tell (invented): scratched his right ear before calling a timeout; Nekomata knew by their second match and called his own timeout one second earlier for thirty years** (thirty matches Takeda's "rivals for thirty years", ch 12).
-- **The lesson:** "The stopping's fine. Everybody good stops. You can't move right from a wobble. The problem is what you've decided when you stop." "Look at what can't happen." Keishin frozen on the chair (ball held up in his left hand, right arm back): "Tell me where he can't hit it." Sho (crossed things out on paper for 8 years, never with his feet): no hard line (shoulder turned), no deep cross (too far under), no tip (arm all the way back, hand open); **he crosses those parts out in his head; what's left is a lopsided strip ("It's somewhere in there")**; "So stand in there." Heels come down somewhere right for 3 balls. 10 more: slow; 2 misses from not finishing in time; 1 ball into a spot he'd ruled out ("Terrible hitters do things that can't happen. So do good ones, sometimes."). "It'll be slow for a month. Maybe 2... Then you'll do it without words, the way you do the other thing, whatever that is."
+- **Community gym (canon: Ikkei teaches a kids' class; details invented):** green roof by a primary school; children's net barely over Nagi's head; about 15 kids aged 7 to 10. Ikkei: thin, blanket over his knees in July, towel around his neck, dry cough, voice bigger than his body ("5 of you after 1 ball! Is it a hamster?... Receivers stay home! STAY HOME!"); Kota (wild, gets every ball); the girl in the yellow shirt (flinches; put in the back corner; gave him a sweet). Keishin calls him "Gramps." Nagi: never watched a coach teach 8-year-olds; Satoshi at 20 chose "a room with the blinds shut" for 8 years.
+- **The test:** Keishin on a folding chair hitting a children's ball from his left; Ikkei watched Nagi's feet. 10 balls (cross, line, tip...). "What are you looking at?" "His shoulder, sir. And his hips." "No. Before that." "You moved before he hit it... Three times out of ten... Keishin's a terrible hitter, and you were still early on him." Nagi's mouth started to lie (Mio's number 1); he stopped it: "I don't know how to say it. It's true. I don't know." Ikkei: "Hm."
+- **Ikkei read the whole notebook** page by page; **stopped on the June page** (written at his desk the night the third years said they were staying, ch 35) (*Hand up at the burning. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.*); **Nagi's left hand went to his left knee (Mio's number 3) and he left it there; Ikkei's eyes went once to the hand.** Then *So keep it. Then what? / 11:04. Mio said 11.*: Ikkei laughed and coughed. "Who's Mio?" "My sister, sir. She's ten." "Did you?" "No," said Nagi. "Four minutes late." "Nekomata's setter? The pudding-head Keishin told me about?" **Ikkei's tell (invented): scratched his right ear before calling a timeout; Nekomata knew by their second match and called his own timeout one second earlier for thirty years** (thirty matches Takeda's "rivals for thirty years", ch 12).
+- **The lesson:** "The stopping's fine. Everybody good stops. You can't move right from a wobble. The problem is what you've decided when you stop." "Look at what can't happen." Keishin frozen on the chair (ball held up in his left hand, right arm back): "Tell me where he can't hit it." Nagi (crossed things out on paper for 8 years, never with his feet): no hard line (shoulder turned), no deep cross (too far under), no tip (arm all the way back, hand open); **he crosses those parts out in his head; what's left is a lopsided strip ("It's somewhere in there")**; "So stand in there." Heels come down somewhere right for 3 balls. 10 more: slow; 2 misses from not finishing in time; 1 ball into a spot he'd ruled out ("Terrible hitters do things that can't happen. So do good ones, sometimes."). "It'll be slow for a month. Maybe 2... Then you'll do it without words, the way you do the other thing, whatever that is."
 - **Wide gaze:** "I watched you watch my class. Your eyes went everywhere. Flick, flick, flick. Look at the middle... Let the edges come to you." Dizzy, edges blurry. "Slow. Also for a month."
-- **At the door: "Keishin. That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook... Bring him back after the camp. I want to see which half he's in."** Sho's full New Year bow.
-- **Drive back:** Ukai drove with both hands. "He said that to me when I was 12. About blocking. I've been working out what it means for 14 years." (Keishin 26.) "*Sees the hit before the hitter.* What's that about?" "I see things early. It's IQ." "You heard that?" "You said it to Takeda-sensei. In the gym. Before exams." (ch 37) "Annoying old man." Sho practiced ruling out on traffic (blue car, delivery van); slow; a little ache like after Classical homework; "the most fun he'd had all week." A taxi U-turned where nothing could turn: "Taxi."
+- **At the door: "Keishin. That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook... Bring him back after the camp. I want to see which half he's in."** Nagi's full New Year bow.
+- **Drive back:** Ukai drove with both hands. "He said that to me when I was 12. About blocking. I've been working out what it means for 14 years." (Keishin 26.) "*Sees the hit before the hitter.* What's that about?" "I see things early. It's IQ." "You heard that?" "You said it to Takeda-sensei. In the gym. Before exams." (ch 37) "Annoying old man." Nagi practiced ruling out on traffic (blue car, delivery van); slow; a little ache like after Classical homework; "the most fun he'd had all week." A taxi U-turned where nothing could turn: "Taxi."
 - **8:20 at the gate, roof light:** under *So keep it. Then what?*: *Look at what can't happen. Stand in what's left. / Slow for a month. (He said maybe 2.) / Saitama: 9 days.* (Takeda pinned the camp letter to the club room door.) Ukai read it upside down, grunted, turned the light off.
-- Editorial pass (Dec 5, light, RUN.md ch 37 to 52): numbers as words in prose (notebook lines keep their digits); the June page is now "written at his desk the night the third years said they were staying" (was "on the train home from the clinic"; ch 35 has it at his desk; STATE flag); Ikkei's rivalry with Nekomata is "thirty years" (was 40; ch 12 says thirty); "Satoshi had been twenty" (was "Sho had been 20"); Mio "had written it down" (her number 3 is words, not a drawing); speech targets cut ("to the gym door", "to the road"); "didn't look at Sho" and "for a beat" cut; the face simile and "the shape of a story" made plain; the blue car "can't stop: there's nobody in front of it". "You moved before he hit it." kept word for word (Daichi's line, ch 5).
-- The eye is grounded (Dec 4 rule): it never fires on the page. Sho reads Ukai's body (shoulder, hips, arm) and his heels come down early; Ikkei sees only his feet. Sho crosses parts of the court out in his head ("The line was out."; Dec 5: was "bits of it went dark", changed for the grounded-eye rule after the ch 41 checker); the wide gaze costs dizziness and blur. Nobody notices anything but the early feet.
+- Editorial pass (Dec 5, light, RUN.md ch 37 to 52): numbers as words in prose (notebook lines keep their digits); the June page is now "written at his desk the night the third years said they were staying" (was "on the train home from the clinic"; ch 35 has it at his desk; STATE flag); Ikkei's rivalry with Nekomata is "thirty years" (was 40; ch 12 says thirty); "Satoshi had been twenty" (was "Nagi had been 20"); Mio "had written it down" (her number 3 is words, not a drawing); speech targets cut ("to the gym door", "to the road"); "didn't look at Nagi" and "for a beat" cut; the face simile and "the shape of a story" made plain; the blue car "can't stop: there's nobody in front of it". "You moved before he hit it." kept word for word (Daichi's line, ch 5).
+- The eye is grounded (Dec 4 rule): it never fires on the page. Nagi reads Ukai's body (shoulder, hips, arm) and his heels come down early; Ikkei sees only his feet. Nagi crosses parts of the court out in his head ("The line was out."; Dec 5: was "bits of it went dark", changed for the grounded-eye rule after the ch 41 checker); the wide gaze costs dizziness and blur. Nobody notices anything but the early feet.
 - Cultural and volleyball first uses: nothing new needs a gloss. Already explained earlier: V.League (ch 10, STATE culture note), Classical Japanese (ch 36), Saitama (ch 36), -san, -sensei, club room, pipe, libero, line and cross; Kenma's "pudding-head" rests on his half yellow, half dark hair (ch 39) and Mio's caramel pudding cups (ch 1). "Tempo" stays unexplained on purpose (Hinata: "I don't know yet").
-- Next: Ch 43 "Saitama" (Sho): the doctor's check-up before leaving ("adapted, like any muscle"); midnight bus to Shinzen; the week-long camp; begs Yaku for reps; Yaku's receive reps; serve targeting on Ubugawa; the eye holds 2 rallies without soreness for the 1st time.
+- Next: Ch 43 "Saitama" (Nagi): the doctor's check-up before leaving ("adapted, like any muscle"); midnight bus to Shinzen; the week-long camp; begs Yaku for reps; Yaku's receive reps; serve targeting on Ubugawa; the eye holds 2 rallies without soreness for the 1st time.
 - Medium editorial pass (Dec 10): filler gestures and repeated stage business trimmed ("stayed where he was", "turned his head and looked", "looked down at his own hands"), the "He saw" run and the coughing turn rewritten, two decorative as-if lines cut, the semicolon drill fragments smoothed; every quoted line above and the notebook entries untouched.
 
 ## Chapter 43: Saitama
 
-For nine days Sho crossed things out.
+For nine days Nagi crossed things out.
 
-He did it in the receive line, where it was easiest, because a server only has so many choices. Tanaka's toss went up a little behind his head, so it couldn't be short. Ennoshita stood square, so it wasn't going to the seam on the left. Asahi, who'd started jump serving that week on his own, twenty a day at the end of practice, with his jaw set and most of them going into the net or the ceiling, threw the ball up so high and so far in front of himself that Sho could cross out the whole front half of the court before Asahi had even left the ground. Wherever an Asahi jump serve went, it wasn't going to be soft.
+He did it in the receive line, where it was easiest, because a server only has so many choices. Tanaka's toss went up a little behind his head, so it couldn't be short. Ennoshita stood square, so it wasn't going to the seam on the left. Asahi, who'd started jump serving that week on his own, twenty a day at the end of practice, with his jaw set and most of them going into the net or the ceiling, threw the ball up so high and so far in front of himself that Nagi could cross out the whole front half of the court before Asahi had even left the ground. Wherever an Asahi jump serve went, it wasn't going to be soft.
 
-Yamaguchi's float was the hardest of all, because Sho could hardly cross anything out. It went where Yamaguchi pointed it, and then, in the last few meters, it wobbled somewhere else. When Sho told him so at the water bottles, Yamaguchi went red to the ears. "Really?" he said. Then, quickly: "Don't tell Tsukki. Not till it's good."
+Yamaguchi's float was the hardest of all, because Nagi could hardly cross anything out. It went where Yamaguchi pointed it, and then, in the last few meters, it wobbled somewhere else. When Nagi told him so at the water bottles, Yamaguchi went red to the ears. "Really?" he said. Then, quickly: "Don't tell Tsukki. Not till it's good."
 
-Sho stood in what was left. It was slow work. It stayed slow through the first week, and then one evening in the second week it was a little less slow, and he couldn't have said which rep it changed on.
+Nagi stood in what was left. It was slow work. It stayed slow through the first week, and then one evening in the second week it was a little less slow, and he couldn't have said which rep it changed on.
 
 Yachi filmed it. She stood on the bench in the corner every evening, and afterward they sat on the concrete step by the side door with the torch and counted. His heels still came down every time; Ikkei had said they would. But they came down in a wider place now, a place that was right for two different balls, sometimes three, and on Yachi's little screen it looked like somebody stepping into a doorway.
 
-At practice Hinata and Kageyama warmed up on opposite courts. Hinata went somewhere with the shop van twice more. Kageyama stayed late every night and set balls to an empty court, high and then low and then high again, with his face screwed up, as if he was trying to stop the ball in the air with his hands and couldn't work out how. Nobody asked him what he was doing. On the third night Yachi went over before she got the camcorder out and asked very fast whether he needed somebody to throw. After that she threw for him every evening for twenty minutes, both hands, apologizing for every bad one, and then went back to filming Sho. Sho kept out of it, and kept crossing things out.
+At practice Hinata and Kageyama warmed up on opposite courts. Hinata went somewhere with the shop van twice more. Kageyama stayed late every night and set balls to an empty court, high and then low and then high again, with his face screwed up, as if he was trying to stop the ball in the air with his hands and couldn't work out how. Nobody asked him what he was doing. On the third night Yachi went over before she got the camcorder out and asked very fast whether he needed somebody to throw. After that she threw for him every evening for twenty minutes, both hands, apologizing for every bad one, and then went back to filming Nagi. Nagi kept out of it, and kept crossing things out.
 
 Mio's notebook grew. He saw it on the kitchen table some mornings, open, with new lines in it in her forward-leaning pencil. *6. Says "it's fine" in his normal voice when it IS fine. (Check.)* *7. Talks to the cat next door.* He didn't know which was more embarrassing. He didn't ask her to stop.
 
@@ -2326,11 +2326,11 @@ Mio's notebook grew. He saw it on the kitchen table some mornings, open, with ne
 
 The clinic was the same one as in June, up the stairs above the pharmacy, with the same television in the corner of the waiting room showing high school baseball with the sound turned down.
 
-Mom took the afternoon off. She sat beside Sho on the vinyl bench in her office clothes with her ID still on its lanyard and a magazine she didn't open. Mio had wanted to come and had been told she couldn't, and had made Sho promise, at breakfast, to ask the doctor two questions she'd written on a sticky note and stuck to the back of his hand.
+Mom took the afternoon off. She sat beside Nagi on the vinyl bench in her office clothes with her ID still on its lanyard and a magazine she didn't open. Mio had wanted to come and had been told she couldn't, and had made Nagi promise, at breakfast, to ask the doctor two questions she'd written on a sticky note and stuck to the back of his hand.
 
 He read the sticky note while they waited. *1. Is it better. 2. How much better (number).*
 
-"Kiyose Sho-kun."
+"Kiyose Nagi-kun."
 
 The doctor was the same woman as in June, small and quick, with her reading glasses pushed up into her hair. She did the chart, which he read to the bottom line without trying. She did the pen, bringing it in toward his nose, and his eyes followed it in together, both of them, all the way, until it nearly touched him. She did the card with the fly on it, and the fly stood up off the page the way it had in June, and she didn't need to ask him whether it had.
 
@@ -2338,7 +2338,7 @@ Then she did a test he hadn't had before, with a small machine and lights that c
 
 "Full fields," said the doctor, reading the printout. "Nothing missing. That's the one I wanted, after June. No scan, then." She put it down and picked up the other sheet, the one with the June numbers on it, and laid them side by side on the desk. "And this."
 
-She turned them around so Mom could see. Sho could see too. The June column was the one with the circles around it.
+She turned them around so Mom could see. Nagi could see too. The June column was the one with the circles around it.
 
 "The muscles that turn his eyes in," said the doctor. "In June they'd been worked too hard, too fast, and they gave out. Since then he's used them every day, a little at a time, the way I told him. And they've done what muscles do." She tapped the new column. "They've adapted. Like any muscle you train. And like any muscle, they can still be pushed too far."
 
@@ -2346,15 +2346,15 @@ Mom read the two columns. Her thumb moved once along the edge of the magazine.
 
 "So he can play," she said. "At the camp. All week."
 
-"He can play. Same rule: if they hurt, he stops." The doctor looked at Sho over the top of her glasses. "You can have two hours of screen time a day now. Still not before bed."
+"He can play. Same rule: if they hurt, he stops." The doctor looked at Nagi over the top of her glasses. "You can have two hours of screen time a day now. Still not before bed."
 
-"Thank you very much," said Sho. Then, because he'd promised, he held up the back of his hand with the sticky note on it. "My sister asked me to ask. Is it better? And how much better, as a number?"
+"Thank you very much," said Nagi. Then, because he'd promised, he held up the back of his hand with the sticky note on it. "My sister asked me to ask. Is it better? And how much better, as a number?"
 
 The doctor read the sticky note, and her mouth twitched.
 
 "Tell her yes," she said. "And since she wants a number: if June was 100, today's about 120. Tell her I made that one up for her."
 
-Sho wrote *120* on the sticky note with the doctor's pen, under Mio's questions, and stuck it back on his hand.
+Nagi wrote *120* on the sticky note with the doctor's pen, under Mio's questions, and stuck it back on his hand.
 
 In the stairwell going down, Mom walked beside him with her eyes on the steps. On the last flight, she reached over and took hold of his sleeve, the cuff of it, between her finger and thumb, the way she'd held it when he was four and they crossed roads, and held it to the bottom. Then she let go and walked out ahead of him to the vending machine by the pharmacy door, and bought a can of cold green tea, and drank half of it standing on the pavement, and gave him the rest.
 
@@ -2366,7 +2366,7 @@ Dad walked him there, carrying the bag. Mio came too, in her pajamas with a card
 
 The street was hot and black and full of cicadas even at that hour. The bus was waiting under the lamp post that worked, engine running, lights on inside, and half the team was already standing around it in tracksuits, yawning. Hinata was there, bouncing. Kageyama was there, ten meters from Hinata, standing still.
 
-Mio let go of Dad's hand when they got to the bus. She stood in front of Sho in the light from the bus door and looked at him, knees first, then arms. She did it right there under the lamp post, with half the volleyball club watching.
+Mio let go of Dad's hand when they got to the bus. She stood in front of Nagi in the light from the bus door and looked at him, knees first, then arms. She did it right there under the lamp post, with half the volleyball club watching.
 
 Then she patted her cardigan pocket, where the sticky note was.
 
@@ -2374,7 +2374,7 @@ Then she patted her cardigan pocket, where the sticky note was.
 
 "9:30."
 
-She nodded, once, the way Daichi nodded at the end of a team talk. Then she turned around and took Dad's hand again and they walked off up the street, a tall man in shirtsleeves and a small girl in pajamas and a cardigan, and she didn't turn around, and Sho stood by the bus door and watched them go until they turned the corner by the shrine.
+She nodded, once, the way Daichi nodded at the end of a team talk. Then she turned around and took Dad's hand again and they walked off up the street, a tall man in shirtsleeves and a small girl in pajamas and a cardigan, and she didn't turn around, and Nagi stood by the bus door and watched them go until they turned the corner by the shrine.
 
 "Your sister's scary," said Tanaka, beside him, with deep respect.
 
@@ -2386,7 +2386,7 @@ Kuroo and Kenma were at the school gate when the bus pulled in.
 
 Kuroo was leaning on the gatepost, grinning, with his hair worse than ever in the damp. Kenma was beside him with his console. They'd come out to meet the bus, which was a thing Kuroo would do and Kenma would only do if Kuroo made him.
 
-"Karasuno!" said Kuroo. "Welcome to Saitama. It's very hot and there's a hill." He shook Daichi's hand with a big polite smile, and Daichi gave him a big polite smile straight back, and neither of them let go first. "We brought all of them this time," said Daichi. Then Kuroo went down the line as they came off the bus with their bags, a word for each of them, Suga, Asahi, Hinata, until he got to Sho. "Notebook."
+"Karasuno!" said Kuroo. "Welcome to Saitama. It's very hot and there's a hill." He shook Daichi's hand with a big polite smile, and Daichi gave him a big polite smile straight back, and neither of them let go first. "We brought all of them this time," said Daichi. Then Kuroo went down the line as they came off the bus with their bags, a word for each of them, Suga, Asahi, Hinata, until he got to Nagi. "Notebook."
 
 "Good morning, Kuroo-san."
 
@@ -2396,9 +2396,9 @@ Kuroo was leaning on the gatepost, grinning, with his hair worse than ever in th
 
 "Good. I'd hate to be left out." He jerked his head at the road up the hill. "That's for losing, by the way. Every game you lose, up and back. Welcome."
 
-Kenma looked up from his console, at Sho's face and then down at Sho's feet, the way he always did.
+Kenma looked up from his console, at Nagi's face and then down at Nagi's feet, the way he always did.
 
-Sho was standing on the tarmac by the bus, his weight easy, his heels where they always were.
+Nagi was standing on the tarmac by the bus, his weight easy, his heels where they always were.
 
 Kenma looked at them, and then went back to his console.
 
@@ -2416,7 +2416,7 @@ They looked. Fukurodani's ace was hitting balls so hard they bounced into the st
 
 "YES!"
 
-After that, while the others went to warm up, he caught Sho at the side of the court.
+After that, while the others went to warm up, he caught Nagi at the side of the court.
 
 "Same rule," he said. "Hand up if it burns, and you come off."
 
@@ -2424,7 +2424,7 @@ After that, while the others went to warm up, he caught Sho at the side of the c
 
 "Then it won't cost you anything to keep the rule," said Ukai. "Doctor?"
 
-"120," said Sho. "If June was 100."
+"120," said Nagi. "If June was 100."
 
 Ukai's eyebrows went up. "Who's measuring?"
 
@@ -2440,23 +2440,23 @@ Half the team was trying something new, and nothing new was working yet. Hinata 
 
 The hill was 300 meters long and as steep as a staircase. You ran up it and walked down. By the fourth time Tanaka had stopped yelling on the way up, which nobody had ever seen.
 
-Sho only played in pieces. One of them was a rotation in the back row for Asahi, against Fukurodani, in the middle of the afternoon.
+Nagi only played in pieces. One of them was a rotation in the back row for Asahi, against Fukurodani, in the middle of the afternoon.
 
-At 14-19 Bokuto came in from the left, big and loud, and Sho did what Ikkei had told him. He looked at the shoulder, which was turned toward the cross, and at the hips, which were open. He crossed out the line, because Bokuto's shoulder was wrong for it; he'd have to turn his whole body at the top, and nobody could do that. He crossed out the tip, because the arm was all the way back. He stood in what was left, the cross, short and deep, and his heels came down.
+At 14-19 Bokuto came in from the left, big and loud, and Nagi did what Ikkei had told him. He looked at the shoulder, which was turned toward the cross, and at the hips, which were open. He crossed out the line, because Bokuto's shoulder was wrong for it; he'd have to turn his whole body at the top, and nobody could do that. He crossed out the tip, because the arm was all the way back. He stood in what was left, the cross, short and deep, and his heels came down.
 
 At the top of his jump, with the ball already in front of him, Bokuto turned.
 
-He turned his whole body in the air, the way nobody could, from the hips, and his arm came through on a different path, and he hit it hard, straight down the line, into the back right corner of Karasuno's court, the place Sho had crossed out a second before.
+He turned his whole body in the air, the way nobody could, from the hips, and his arm came through on a different path, and he hit it hard, straight down the line, into the back right corner of Karasuno's court, the place Nagi had crossed out a second before.
 
-It hit the floor three meters from Sho. He hadn't moved.
+It hit the floor three meters from Nagi. He hadn't moved.
 
 "HEY HEY HEY!" said Bokuto, landing.
 
-Sho stood in his strip, in what was left, and looked at the ball rolling away into the wall. *Terrible hitters do things that can't happen,* Ikkei had said. *So do good ones, sometimes.*
+Nagi stood in his strip, in what was left, and looked at the ball rolling away into the wall. *Terrible hitters do things that can't happen,* Ikkei had said. *So do good ones, sometimes.*
 
-Bokuto did it twice more before the rotation came around. Sho crossed out the line correctly both times, by every rule there was, and both times Bokuto decided in the air to be somebody else.
+Bokuto did it twice more before the rotation came around. Nagi crossed out the line correctly both times, by every rule there was, and both times Bokuto decided in the air to be somebody else.
 
-They lost 25-17. Sho went up the hill six times that day, and by the last time nobody had the breath to talk.
+They lost 25-17. Nagi went up the hill six times that day, and by the last time nobody had the breath to talk.
 
 ---
 
@@ -2464,7 +2464,7 @@ At dinner on the first night Lev stood up at Nekoma's table with a bowl of rice 
 
 "Sit down, Lev," said Yaku, without raising his voice, and Lev sat down.
 
-Sho set his alarm for 5:30.
+Nagi set his alarm for 5:30.
 
 The gym was empty at six except for two people. Yaku was standing at the service line with a basket of balls, in a T-shirt and shorts, very small and very awake. Lev was in the middle of the far court, 194 centimeters of him, holding his arms out, his face full of suffering.
 
@@ -2478,17 +2478,17 @@ Lev got it on his face, sort of, and his arms, partly, and it went off into the 
 
 "The ball doesn't know what time it is!"
 
-Sho stood in the doorway and watched four more serves. Yaku served with no wasted motion at all, and every serve went exactly where he wanted it, at Lev's chest, at Lev's left hip, short in front of Lev's feet, and every time, before Lev moved, Yaku was already shouting the correction.
+Nagi stood in the doorway and watched four more serves. Yaku served with no wasted motion at all, and every serve went exactly where he wanted it, at Lev's chest, at Lev's left hip, short in front of Lev's feet, and every time, before Lev moved, Yaku was already shouting the correction.
 
-Sho walked across the gym and stopped beside the basket and bowed.
+Nagi walked across the gym and stopped beside the basket and bowed.
 
 "Good morning, Yaku-san. Please bully me too. The same as Lev." He straightened up. "I'll be quieter than him."
 
-Yaku looked up at him, a long way up, and his eyes narrowed. Sho had watched Yaku play in May and in Tokyo, and he knew it was the face of a man deciding whether somebody was making fun of his height.
+Yaku looked up at him, a long way up, and his eyes narrowed. Nagi had watched Yaku play in May and in Tokyo, and he knew it was the face of a man deciding whether somebody was making fun of his height.
 
 "Why?" said Yaku.
 
-"Because you're the best receiver at this camp," said Sho. "And I'm not very good."
+"Because you're the best receiver at this camp," said Nagi. "And I'm not very good."
 
 Yaku went on looking at him, checking. Then his shoulders came down a little.
 
@@ -2500,7 +2500,7 @@ Yaku went on looking at him, checking. Then his shoulders came down a little.
 
 "I do not FLAIL!"
 
-Sho went and stood on the far court, three meters to Lev's left. Lev looked down at him with interest.
+Nagi went and stood on the far court, three meters to Lev's left. Lev looked down at him with interest.
 
 "You came here at six in the morning," said Lev. "On purpose."
 
@@ -2512,7 +2512,7 @@ Sho went and stood on the far court, three meters to Lev's left. Lev looked down
 
 "Are you sure you're a first year?" said Lev. "You play like an old man."
 
-"Thank you," said Sho, and Yaku served at him.
+"Thank you," said Nagi, and Yaku served at him.
 
 ---
 
@@ -2522,9 +2522,9 @@ Yaku had a test. He told them what it was after the first twenty serves, when he
 
 "It's three!"
 
-"The third one hit the tape and bounced off your knee. It's two." Yaku looked at Sho. "Go."
+"The third one hit the tape and bounced off your knee. It's two." Yaku looked at Nagi. "Go."
 
-Sho went. Yaku served the first at his right hip, topspin, and Sho saw it, the toss, the shoulder, the line of the arm, and crossed out short and crossed out left and his heels came down and he went, and passed it, and it landed on the tape.
+Nagi went. Yaku served the first at his right hip, topspin, and Nagi saw it, the toss, the shoulder, the line of the arm, and crossed out short and crossed out left and his heels came down and he went, and passed it, and it landed on the tape.
 
 "One," said Yaku.
 
@@ -2536,19 +2536,19 @@ The third he saw, and crossed out, and stopped, and went, and the ball was alrea
 
 Six more times that morning he had to start again from one. His best was three in a row.
 
-At 6:50 Yaku put the last ball in the basket, walked across the court and looked up at Sho.
+At 6:50 Yaku put the last ball in the basket, walked across the court and looked up at Nagi.
 
 "You see it fine," said Yaku. "You see it before I've hit it, half the time. I've been watching your eyes. You know where it's going." He pointed down. "Your feet are late."
 
-Sho looked down at his feet.
+Nagi looked down at his feet.
 
-"You look," said Yaku, "and then you stop where you're standing, and then you go. Everybody stops. Liberos stop. But we stop *there*." He pointed at a spot on the floor a step and a half from Sho's right foot. "Where it's going to land. You go while you're still looking. Feet first. You stop when you get there. And then, when you're there, you look at it again. Once. A long look. All the way onto your arms."
+"You look," said Yaku, "and then you stop where you're standing, and then you go. Everybody stops. Liberos stop. But we stop *there*." He pointed at a spot on the floor a step and a half from Nagi's right foot. "Where it's going to land. You go while you're still looking. Feet first. You stop when you get there. And then, when you're there, you look at it again. Once. A long look. All the way onto your arms."
 
-"Stop where it lands," said Sho slowly. "Then look at it again."
+"Stop where it lands," said Nagi slowly. "Then look at it again."
 
 "That's what I said." Yaku turned back to the basket. "Same time tomorrow."
 
-Sho stayed on the empty court after they'd gone, with his feet flat on the floor where Yaku had pointed at them.
+Nagi stayed on the empty court after they'd gone, with his feet flat on the floor where Yaku had pointed at them.
 
 *You see it fine. Your feet are late.*
 
@@ -2562,19 +2562,19 @@ That afternoon Karasuno played Ubugawa.
 
 Ubugawa were the jump serve school. You could tell from the sound of their warm-up, the long run-ups, the crack of the ball off the hand, the way all their players, even the small ones, jumped to serve. When Tanaka asked their captain about it at lunch, the captain told him loudly, like a threat: "A hundred serves each after practice. Every day."
 
-Sho watched their warm-up from the bench with his eyes half shut.
+Nagi watched their warm-up from the bench with his eyes half shut.
 
 Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, and in Tokyo he'd found out his ears were no good for a whole court in a gym like this. One sound, from one player, was different. He could still pick that out if he sat still, shut his eyes and listened for nothing else. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
 
 Their #9 was a second year, by his face, a little stocky. When the ball came off his arms it made a thicker sound, a *thud*, with something soft in it, as if it had hit him a fraction too far down on the wrists, a fraction late. It happened about one time in three, and the other five passers never made that sound at all.
 
-Sho opened his eyes and watched #9. His arms and his feet looked fine. Just watching, you'd never have picked him out.
+Nagi opened his eyes and watched #9. His arms and his feet looked fine. Just watching, you'd never have picked him out.
 
 He wrote, on the bench, in pencil: *U #9. Sound wrong. 1 in 3.*
 
 Ukai sent him in at 14-17, for Tanaka, who'd come back from the morning's hill with his legs shaking. The rotation had just brought Tanaka's spot around to serve.
 
-Sho walked to the end line with the ball in his hands. His own float serve was flat and a little slow, with no spin, nothing like Yamaguchi's, which wobbled in the air and was getting better every week. Sho's went where he pointed it when it went in, and too often it went into the net or a meter long.
+Nagi walked to the end line with the ball in his hands. His own float serve was flat and a little slow, with no spin, nothing like Yamaguchi's, which wobbled in the air and was getting better every week. Nagi's went where he pointed it when it went in, and too often it went into the net or a meter long.
 
 He bounced the ball twice and looked at #9, standing easy in the middle of Ubugawa's back row.
 
@@ -2584,13 +2584,13 @@ It went over the net slowly, an easy ball for any decent passer, and #9 put his 
 
 Ace. 15-17.
 
-The Karasuno bench went up. Hinata yelled. Tanaka yelled, from the bench, louder than Hinata. Sho walked back to the end line to serve again and caught Ukai's eye on the way. Ukai was looking at him with his head on one side.
+The Karasuno bench went up. Hinata yelled. Tanaka yelled, from the bench, louder than Hinata. Nagi walked back to the end line to serve again and caught Ukai's eye on the way. Ukai was looking at him with his head on one side.
 
-Sho served at #9 again. It went a meter long. 15-18.
+Nagi served at #9 again. It went a meter long. 15-18.
 
-Ubugawa served, and Sho found out what it was like to be #9.
+Ubugawa served, and Nagi found out what it was like to be #9.
 
-They'd been watching too. Ubugawa's server, a third year with a huge jump, looked straight at Sho before he tossed. Sho was the new boy, the sub who'd just come on. The serve came straight at Sho, hard. He saw it, and crossed out, and his heels came down where he was standing, and he went, a step late, just as Yaku had said, and the ball came off his arms and went straight into the net.
+They'd been watching too. Ubugawa's server, a third year with a huge jump, looked straight at Nagi before he tossed. Nagi was the new boy, the sub who'd just come on. The serve came straight at Nagi, hard. He saw it, and crossed out, and his heels came down where he was standing, and he went, a step late, just as Yaku had said, and the ball came off his arms and went straight into the net.
 
 15-19.
 
@@ -2602,35 +2602,35 @@ The next serve came at him too. He went earlier, feet first, before he'd finishe
 
 The third serve came at him as well. He moved while he was still looking. He stopped where it was going to land. He looked at it again, all the way onto his arms. It went up, well off the tape, a pass Yaku wouldn't have counted, and it reached Kageyama, who set the middle, and Hinata, eyes open, hit it off the block and out.
 
-16-20. Karasuno's ball. Sho breathed out.
+16-20. Karasuno's ball. Nagi breathed out.
 
 ---
 
-It happened a few rallies later, with Sho in the middle of the back row.
+It happened a few rallies later, with Nagi in the middle of the back row.
 
-Ubugawa's ace was their #1, a third year with a long, clean, loose arm, who'd been hitting cross into the deep corner all game. Sho had watched him from the bench, and on the court, and in warm-up, and crossed him out in his head so many times that he expected the deep corner now as soon as #1 started his approach.
+Ubugawa's ace was their #1, a third year with a long, clean, loose arm, who'd been hitting cross into the deep corner all game. Nagi had watched him from the bench, and on the court, and in warm-up, and crossed him out in his head so many times that he expected the deep corner now as soon as #1 started his approach.
 
-At 19-22, #1 came in from the left. Sho crossed out the line, because the shoulder was wrong for it, and the tip, because the arm was all the way back. He stood in the strip that was left. His heels came down.
+At 19-22, #1 came in from the left. Nagi crossed out the line, because the shoulder was wrong for it, and the tip, because the arm was all the way back. He stood in the strip that was left. His heels came down.
 
 And the gym went quiet.
 
-It came the way it always came, without asking. The noise of both courts went far away, and everything about #1 came at him at once as he hung over the net, shoulder and elbow and wrist and hip, and his hand most of all. A blink early, Sho knew what #1 was going to do. He would hit at an angle across the court, the way he had all game, and from that long loose arm and that height the ball would come down short of the deep corner, just inside the strip Sho was standing in.
+It came the way it always came, without asking. The noise of both courts went far away, and everything about #1 came at him at once as he hung over the net, shoulder and elbow and wrist and hip, and his hand most of all. A blink early, Nagi knew what #1 was going to do. He would hit at an angle across the court, the way he had all game, and from that long loose arm and that height the ball would come down short of the deep corner, just inside the strip Nagi was standing in.
 
 He moved one step. The ball came onto his arms and went up, high and soft, to the middle, and Kageyama set Asahi on the right, and Asahi hit it into the floor. 20-22.
 
-The noise came back. Sho stood in his spot and waited for what always came after, the warm sting behind his eyes, the dull hot ache that followed it. It didn't come.
+The noise came back. Nagi stood in his spot and waited for what always came after, the warm sting behind his eyes, the dull hot ache that followed it. It didn't come.
 
 Karasuno served. Ubugawa passed it, and set #1 again, from the left.
 
-The eye was still on #1. It had stayed on him all through the serve and the pass and the set, faint, the gym still a little quieter than it should be, without Sho doing anything to keep it. When #1 went up, Sho knew again, a blink early: this time #1 would hit it straight, along the sideline, the shot Sho hadn't crossed out because #1 had turned his shoulder for it, and Sho was already moving, two steps to the right, and down.
+The eye was still on #1. It had stayed on him all through the serve and the pass and the set, faint, the gym still a little quieter than it should be, without Nagi doing anything to keep it. When #1 went up, Nagi knew again, a blink early: this time #1 would hit it straight, along the sideline, the shot Nagi hadn't crossed out because #1 had turned his shoulder for it, and Nagi was already moving, two steps to the right, and down.
 
 He dug it. It went up wild, toward the bench, and Noya ran it down and scooped it back over, and Ubugawa put it away. 20-23.
 
-Sho got up off the floor, stood in his spot and waited again.
+Nagi got up off the floor, stood in his spot and waited again.
 
 His eyes felt fine, warm and used. His legs didn't. The eye had let go of #1 now, the way it always did in the end, but it had held for two whole rallies, on its own, and his thighs had gone heavy under him, as if those two rallies had been a whole set.
 
-Ubugawa won it 25-21. The rotation came around and Tanaka came back on for the last two points; Sho went to the bench, and Ukai, with his eyes still on the game, said, "Who told you to serve at number 9?"
+Ubugawa won it 25-21. The rotation came around and Tanaka came back on for the last two points; Nagi went to the bench, and Ukai, with his eyes still on the game, said, "Who told you to serve at number 9?"
 
 "His platform sounds wrong in warm-up, Coach."
 
@@ -2644,7 +2644,7 @@ Ukai looked across the court at #9, who was shaking his arms out at his sides as
 
 "Hm," said Ukai. "Keep doing it. And get your feet sorted. They found you in two serves."
 
-Karasuno went up the hill. Halfway up, out of breath, with his legs gone heavy, Sho was muttering his receive footwork for the next serve under his breath, step by step, and Tanaka, beside him, gasping, looked at him as if he'd gone mad.
+Karasuno went up the hill. Halfway up, out of breath, with his legs gone heavy, Nagi was muttering his receive footwork for the next serve under his breath, step by step, and Tanaka, beside him, gasping, looked at him as if he'd gone mad.
 
 ---
 
@@ -2660,7 +2660,7 @@ Five games, he told her, five lost, and five times up the hill. He told her abou
 
 "Where did it hurt?"
 
-"Nowhere," said Sho.
+"Nowhere," said Nagi.
 
 The line went quiet.
 
@@ -2676,9 +2676,9 @@ He heard her pencil. It went on longer than *nowhere* needed.
 
 ---
 
-On the third morning, at 6:05, in the empty gym, with Lev groaning three meters to his right and the mist still white in the high windows, Yaku served his first ball of the day at Sho's right hip.
+On the third morning, at 6:05, in the empty gym, with Lev groaning three meters to his right and the mist still white in the high windows, Yaku served his first ball of the day at Nagi's right hip.
 
-Sho went before he'd finished looking. He'd been doing it in his head since yesterday morning, at every water break, in the bath, on the hill: feet first. Go while you're still looking. Stop where it's going to land. Then look at it again, once, all the way onto your arms.
+Nagi went before he'd finished looking. He'd been doing it in his head since yesterday morning, at every water break, in the bath, on the hill: feet first. Go while you're still looking. Stop where it's going to land. Then look at it again, once, all the way onto your arms.
 
 His heels came down when he was already there.
 
@@ -2688,7 +2688,7 @@ The second was short, in front of his feet. He was moving before Yaku's hand fin
 
 The third came hard at his left hip. "Three."
 
-By the sixth ball he'd stopped hearing Yaku count. By the eighth Lev had stopped groaning and started watching. On the ninth Yaku served the hardest one he'd served all week, a fast, flat serve straight at Sho's chest, the kind that made you flinch, and Sho's feet took him half a step back and to the side before the ball was over the net, and he looked at it all the way in, the long still look, and it came off his arms soft and dead and dropped onto the tape.
+By the sixth ball he'd stopped hearing Yaku count. By the eighth Lev had stopped groaning and started watching. On the ninth Yaku served the hardest one he'd served all week, a fast, flat serve straight at Nagi's chest, the kind that made you flinch, and Nagi's feet took him half a step back and to the side before the ball was over the net, and he looked at it all the way in, the long still look, and it came off his arms soft and dead and dropped onto the tape.
 
 "Nine," said Yaku.
 
@@ -2700,7 +2700,7 @@ Yaku stood at the service line with his hand on the basket.
 
 Lev said, "WHAT? In a ROW?"
 
-Yaku picked up another ball and looked at it, and then at Sho, and nodded once.
+Yaku picked up another ball and looked at it, and then at Nagi, and nodded once.
 
 "Again tomorrow," said Yaku. "Or it was luck." He turned the basket toward the far court. "Lev. Your turn. Your record's two." Lev's record was three by breakfast, all three clean, and he told the whole dining hall about it, standing up, with his rice. For once Yaku let him.
 
@@ -2712,60 +2712,60 @@ Kuroo had mentioned it at the gate on the first morning, the way he mentioned ev
 
 On the path Tsukishima passed him going the other way, with his headphones in his hand. He tipped his head at the lit gym. "They're at it again," he said. "Walk fast."
 
-Sho was coming back from the bathhouse with his towel around his neck when the side door of the third gym banged open and a figure filled it, backlit, hair sticking up in two gray and black points like horns.
+Nagi was coming back from the bathhouse with his towel around his neck when the side door of the third gym banged open and a figure filled it, backlit, hair sticking up in two gray and black points like horns.
 
 "HEY!" shouted Bokuto, across thirty meters of dark grass. "HEY! YOU! 13! Karasuno's 13! The one who got my best one in Tokyo!"
 
-Sho stopped.
+Nagi stopped.
 
 "Come here! Come here! Akaashi, it's him! The digger!" Bokuto was waving both arms over his head as if he was flagging down a plane. "We need a digger! Kuroo's useless at it and your tall blond one with the glasses won't stay! Come and dig! You stood in the wrong place three times on the first day, I saw! I'll give you my best one again! I'll give you fifty of them!"
 
-Akaashi appeared at his shoulder in the lit doorway and looked across the grass at Sho with the same plain look as in Tokyo.
+Akaashi appeared at his shoulder in the lit doorway and looked across the grass at Nagi with the same plain look as in Tokyo.
 
 "Bokuto-san," said Akaashi. "He's just had a bath."
 
 "He can have another one!"
 
-Sho stood on the path in the dark. He looked at the lit doorway and at Bokuto's arm, already swinging, the arm that had turned in the air three times, done the thing that couldn't happen, and left him standing in what was left.
+Nagi stood on the path in the dark. He looked at the lit doorway and at Bokuto's arm, already swinging, the arm that had turned in the air three times, done the thing that couldn't happen, and left him standing in what was left.
 
 He went.
 
 **Continuity (ch 43)**
 
-- Sho POV. The 9 days before camp, the check-up, the midnight bus, Shinzen days 1 to 3. Status card removed Nov 22 (user: grounded tone). Growth on the page: Yaku's 10 (receive).
+- Nagi POV. The 9 days before camp, the check-up, the midnight bus, Shinzen days 1 to 3. Status card removed Nov 22 (user: grounded tone). Growth on the page: Yaku's 10 (receive).
 - **9 days:** ruling out in the receive line (Tanaka's toss, Ennoshita square, Asahi's jump serve: Asahi started it on his own that week, twenty a day, mostly net or ceiling; his). Slow, then a little less slow in the 2nd week. Yachi films every evening; heels still come down, "in a wider place now, a place that was right for two different balls, sometimes three" (ch 42: "right for three different balls instead of one"); on tape "like somebody stepping into a doorway." Hinata went with the shop van twice more; **Kageyama stays late setting to an empty court, trying to stop the ball at the top (canon stopping toss; his)**. Mio's notebook: *6. Says "it's fine" in his normal voice when it IS fine. (Check.)* *7. Talks to the cat next door.*
 - **Clinic (same as June: up the stairs above the pharmacy, TV with high school baseball; same doctor, glasses in her hair):** Mom took the afternoon off. Mio's sticky note on his hand: *1. Is it better. 2. How much better (number).* Chart to the bottom; pen all the way in; the fly stood up; visual field test ("Full fields. Nothing missing. That's the one I wanted, after June."). June numbers vs today side by side. **"They've adapted. Like any muscle you train."** Same rule (hurts = stop); **screens now two hours, still not before bed.** "If June was 100, today's about 120." In the stairwell Mom held his cuff (as when he was four); cold green tea, half each.
 - **Midnight bus:** Dad walked (bag; shirtsleeves); Mio in pajamas and cardigan, school shoes, no socks. **Mio did the door check (knees, then arms) in front of him and the team.** Patted the sticky note in her pocket. "9:30." "9:30." Didn't turn around. Tanaka: "Your sister's scary."
-- **Shinzen (hills west of the city; penalty hill: 300 m, steep as a staircase, up once and walk down per lost game):** arrived 5:40, warm mist. Tanaka/Ennoshita: "What's that for?" "Don't ask... Because they'll tell you." **Kuroo and Kenma met the bus (canon).** Kuroo: "Notebook... Still writing?" "Every day." "Good. I'd hate to be left out... That's for losing." Kenma looked at Sho's feet: "Hello."
+- **Shinzen (hills west of the city; penalty hill: 300 m, steep as a staircase, up once and walk down per lost game):** arrived 5:40, warm mist. Tanaka/Ennoshita: "What's that for?" "Don't ask... Because they'll tell you." **Kuroo and Kenma met the bus (canon).** Kuroo: "Notebook... Still writing?" "Every day." "Good. I'd hate to be left out... That's for losing." Kenma looked at Nagi's feet: "Hello."
 - **Ukai's omnivores talk (canon theme; wording invented):** "Look around... Every team in this gym does something better than we do... Eat it. All of it... You're omnivores this week." Rule: "Hand up if it burns, and you come off." "It hasn't burned since Tokyo." "Then it won't cost you anything to keep the rule." "120... If June was 100." "Who's measuring?" "My sister."
-- **Day 1: lost every game** (Hinata eyes open, Kageyama's set won't stop, Asahi 1 jump serve per rotation, 2 of 3 out); up the hill 6 times; Tanaka stopped yelling by the 4th; by the last nobody had the breath to talk (Dec 12: Sho's laugh here cut, Ganesh call 18; ch 49's laugh stays). **Vs Fukurodani at 14-19: Sho ruled out Bokuto's line correctly; Bokuto turned his whole body in the air and hit line into the crossed-out corner (3 m from Sho, no move). 3 times in the rotation.** ("*Terrible hitters do things that can't happen,* Ikkei had said. *So do good ones, sometimes.*", ch 42's words) Lost 17-25.
+- **Day 1: lost every game** (Hinata eyes open, Kageyama's set won't stop, Asahi 1 jump serve per rotation, 2 of 3 out); up the hill 6 times; Tanaka stopped yelling by the 4th; by the last nobody had the breath to talk (Dec 12: Nagi's laugh here cut, Ganesh call 18; ch 49's laugh stays). **Vs Fukurodani at 14-19: Nagi ruled out Bokuto's line correctly; Bokuto turned his whole body in the air and hit line into the crossed-out corner (3 m from Nagi, no move). 3 times in the rotation.** ("*Terrible hitters do things that can't happen,* Ikkei had said. *So do good ones, sometimes.*", ch 42's words) Lost 17-25.
 - **Day 1 dinner:** Lev: "Yaku-san says I have to be in the GYM at six o'clock TOMORROW." Yaku: "Sit down, Lev."
 - **Day 2, 6 a.m.:** "Please bully me too. The same as Lev. I'll be quieter than him." "Why?" "Because you're the best receiver at this camp. And I'm not very good." **Yaku: "You're Karasuno's 13. The one who goes still... Kenma told Kuroo on the train, and Kuroo told everybody."** **Lev: "Are you sure you're a first year? You play like an old man." "Thank you."** (Lev's line, used once.)
 - **Yaku's 10** (tape a little right of center; a miss = back to 1; Lev's record two, "It's three!"). Day 2 best 3. **Yaku: "You see it fine... Your feet are late... Everybody stops. Liberos stop. But we stop *there*. Where it's going to land. You go while you're still looking. Feet first. You stop when you get there... look at it again. Once. A long look."** (Squares with Ikkei: the stop is fine; where you stop matters.) Satoshi's reports: *Good reader. Feet late.* about 100 receivers; drew the arrow and left it there.
-- **Ubugawa, day 2 afternoon (canon: jump-serve school; captain: "a hundred serves each after practice. Every day."):** Sho heard #9 (2nd year, stocky) "thud" about 1 in 3. **In at 14-17 for Tanaka (legs gone from the hill), serving on entry (Sogeking debut): ace off #9 (15-17); 2nd serve a meter long (15-18).** **Counter: Ubugawa served the new sub: shank into the net (15-19), high off the net (15-20; Noya: "Feet!"), then a pass to Kageyama (16-20).** **The eye: 19-22, #1 (3rd year ace) cross; Sho ruled out line and tip; the eye read cross and Sho read the depth from the arm; dug; Asahi scored 20-22; no sting. Karasuno served; Ubugawa set #1 again; the eye was still on #1 ("faint, the gym still a little quieter than it should be"); line; Sho dug it wild; Noya kept it; Ubugawa scored 20-23. No sting: "used, and warm, and ready for more."** Ubugawa won 25-21; Tanaka back for the last points. Ukai: "Who told you to serve at number 9?" "His platform sounds wrong in warm-up." "Sounds." "Hm. Keep doing it. And get your feet sorted. They found you in two serves." Sho muttering his footwork up the hill (Dec 12, V043-06).
+- **Ubugawa, day 2 afternoon (canon: jump-serve school; captain: "a hundred serves each after practice. Every day."):** Nagi heard #9 (2nd year, stocky) "thud" about 1 in 3. **In at 14-17 for Tanaka (legs gone from the hill), serving on entry (Sogeking debut): ace off #9 (15-17); 2nd serve a meter long (15-18).** **Counter: Ubugawa served the new sub: shank into the net (15-19), high off the net (15-20; Noya: "Feet!"), then a pass to Kageyama (16-20).** **The eye: 19-22, #1 (3rd year ace) cross; Nagi ruled out line and tip; the eye read cross and Nagi read the depth from the arm; dug; Asahi scored 20-22; no sting. Karasuno served; Ubugawa set #1 again; the eye was still on #1 ("faint, the gym still a little quieter than it should be"); line; Nagi dug it wild; Noya kept it; Ubugawa scored 20-23. No sting: "used, and warm, and ready for more."** Ubugawa won 25-21; Tanaka back for the last points. Ukai: "Who told you to serve at number 9?" "His platform sounds wrong in warm-up." "Sounds." "Hm. Keep doing it. And get your feet sorted. They found you in two serves." Nagi muttering his footwork up the hill (Dec 12, V043-06).
 - **Day 2 call (9:30, bench outside the dining hall, moths):** 5 games, 5 lost, 5 hills. Mio wanted Lev's height in centimeters, to write down (Dec 12, V043-07). **"It stayed for 2 rallies. On its own. It's never done 2 on its own."** (ch 29's forced 11 rallies were forced.) "Where did it hurt?" **"Nowhere."** "I was tired after, though. Like after a whole set." Mio: *Eyes: 2 rallies. Hurt: 0. Tired: yes.* (a big circle around the 0).
 - **Day 3, 6:05: Yaku's 10 complete** (feet first; heels down when already there; the 9th the hardest serve of the week at his chest; the 10th rolled half a step off the tape). Lev: "WHAT? In a ROW?" **Yaku: "Again tomorrow. Or it was luck."**
-- **Night 3, the 3rd gym (canon venue; Kuroo mentioned it at the gate as bait):** Bokuto: "HEY! YOU! 13!... The one who got my best one in Tokyo!... We need a digger! Kuroo's useless at it and your tall blond one with the glasses won't stay!... You stood in the wrong place three times on the first day, I saw!... I'll give you fifty of them!" Akaashi: "Bokuto-san. He's just had a bath." "He can have another one!" **Sho went.**
+- **Night 3, the 3rd gym (canon venue; Kuroo mentioned it at the gate as bait):** Bokuto: "HEY! YOU! 13!... The one who got my best one in Tokyo!... We need a digger! Kuroo's useless at it and your tall blond one with the glasses won't stay!... You stood in the wrong place three times on the first day, I saw!... I'll give you fifty of them!" Akaashi: "Bokuto-san. He's just had a bath." "He can have another one!" **Nagi went.**
 - Bible note: Kagemane (Kuroo's "stand in my shadow") now debuts in ch 44.
-- Editorial pass (Dec 5, light, RUN.md ch 37 to 52): numbers as words in prose under the Dec 4 rule (clock times, scores, jersey numbers, 194 centimeters, 300 meters, the doctor's 100 and 120, Mio's sticky note and both notebook lines keep their digits; Yaku's spoken count is now words, "One" to "Ten"). Ukai's talk loses a negative parallelism ("Every team in this gym does things better than we do. Lots of things.", was "...something better... Not 1 thing. Lots of things."). "Kageyama was there, ten meters from Hinata, standing still." (was "not bouncing"). Plain English: "right for two different balls" (ch 42's wording); "Who told you to serve at number 9?"; the Ubugawa serve "came straight at Sho, hard" (was "like something fired out of a pipe"); the third pass "went up, well off the tape, a pass Yaku wouldn't have counted, and it reached Kageyama" (was "not to the tape... but up"); "Sho breathed out."; "because" added to the two crossings-out at 19-22; "About a hundred receivers. He'd paused the video on each of them" (the "on tape" tic cut). Score path: "It happened a few rallies later" (was "4 rallies later"; from 16-20 to the 19-22 rally is six rallies). Old line "Not at him. At them." is not in this chapter (ch 26 changed it to "At the hitters.").
-- The eye is grounded (Dec 4 rule): one firing, held over two rallies (19-22 cross, short of the deep corner, one step; 20-22 line, two steps right, dug wild). Each time the gym goes quiet, he takes in #1's shoulder, elbow, wrist, hip and hand at once and knows a blink early where the ball goes. No image. The usual cost is now "the warm sting behind his eyes, the dull hot ache that followed it" (was "the dull hot weight of having looked at something too bright"), and it doesn't come. Asahi's serve: "Sho could cross out the whole front half of the court before Asahi had even left the ground" (was "half of the court went dark"): what he knows, nothing he sees. Nobody notices the eye; Yaku sees only that Sho "knows where it's going" and that his feet are late.
+- Editorial pass (Dec 5, light, RUN.md ch 37 to 52): numbers as words in prose under the Dec 4 rule (clock times, scores, jersey numbers, 194 centimeters, 300 meters, the doctor's 100 and 120, Mio's sticky note and both notebook lines keep their digits; Yaku's spoken count is now words, "One" to "Ten"). Ukai's talk loses a negative parallelism ("Every team in this gym does things better than we do. Lots of things.", was "...something better... Not 1 thing. Lots of things."). "Kageyama was there, ten meters from Hinata, standing still." (was "not bouncing"). Plain English: "right for two different balls" (ch 42's wording); "Who told you to serve at number 9?"; the Ubugawa serve "came straight at Nagi, hard" (was "like something fired out of a pipe"); the third pass "went up, well off the tape, a pass Yaku wouldn't have counted, and it reached Kageyama" (was "not to the tape... but up"); "Nagi breathed out."; "because" added to the two crossings-out at 19-22; "About a hundred receivers. He'd paused the video on each of them" (the "on tape" tic cut). Score path: "It happened a few rallies later" (was "4 rallies later"; from 16-20 to the 19-22 rally is six rallies). Old line "Not at him. At them." is not in this chapter (ch 26 changed it to "At the hitters.").
+- The eye is grounded (Dec 4 rule): one firing, held over two rallies (19-22 cross, short of the deep corner, one step; 20-22 line, two steps right, dug wild). Each time the gym goes quiet, he takes in #1's shoulder, elbow, wrist, hip and hand at once and knows a blink early where the ball goes. No image. The usual cost is now "the warm sting behind his eyes, the dull hot ache that followed it" (was "the dull hot weight of having looked at something too bright"), and it doesn't come. Asahi's serve: "Nagi could cross out the whole front half of the court before Asahi had even left the ground" (was "half of the court went dark"): what he knows, nothing he sees. Nobody notices the eye; Yaku sees only that Nagi "knows where it's going" and that his feet are late.
 - Cultural and volleyball first uses: nothing new needs a gloss. Already explained earlier: Saitama and the flying fall (ch 36), -kun, shrine, setter's spot, platform, seam, topspin, float, jump serve, libero, dig, line, cross, tip, the stage in a gym. "Omnivores", the penalty hill, the third gym and the bath are plain English in the scene.
-- Next: Ch 44 "Kuroo's hands" (Sho): nights 3 to 5 in the 3rd gym; Akaashi sets, Bokuto hits, Kuroo blocks; **Sho invites the eye for the 1st time** (on Bokuto) and it comes; digs Bokuto 1, then 3, then 6 a night; Kuroo: "Stand in my shadow." The moonrise night (Tsukishima/Yamaguchi, Tsukishima's question, Bokuto's "the moment") stays theirs; Sho leaves before it.
+- Next: Ch 44 "Kuroo's hands" (Nagi): nights 3 to 5 in the 3rd gym; Akaashi sets, Bokuto hits, Kuroo blocks; **Nagi invites the eye for the 1st time** (on Bokuto) and it comes; digs Bokuto 1, then 3, then 6 a night; Kuroo: "Stand in my shadow." The moonrise night (Tsukishima/Yamaguchi, Tsukishima's question, Bokuto's "the moment") stays theirs; Nagi leaves before it.
 - Medium editorial pass (Dec 10): filler gestures, colon reveals, choppy fragment runs and a few turn and negative-parallelism shapes cut or rewritten in plain fuller sentences; three lines brought back in line with this block's Dec 5 wording ("standing still", "serve at number 9", "a pass Yaku wouldn't have counted"); the captain's hundred serves is now his spoken line. Every scene, score, quoted line above and the notebook entries untouched.
 
 ## Chapter 44: Kuroo's hands
 
 The third gymnasium was the oldest building at Shinzen. It had a wooden floor gone gray at the edges and gold in the middle where a hundred thousand shoes had polished it, and windows that didn't close properly, and a stage at one end with a dusty red curtain nobody had drawn in years. The lights hung on long wires from the roof, and moths went around every one of them. Through the open windows came the noise of the cicadas and the smell of cut grass.
 
-There were four people in it when Sho came in with his towel still around his neck.
+There were four people in it when Nagi came in with his towel still around his neck.
 
 Bokuto was already at the net, bouncing. Akaashi was at the ball basket, sorting the soft balls to one side. Kuroo stood at the net on the other side, rolling his shoulders, with Lev beside him looking enormous and doubtful. The whole back court behind Kuroo and Lev was empty, nine meters by nine of gray-gold wood, with the lights swinging slightly overhead.
 
 "Notebook!" said Kuroo. "You came. He's been begging for a digger for three days."
 
-"HEY HEY HEY!" Bokuto came around the end of the net at a jog and stopped right in front of Sho, beaming. Up close he was a little shorter than Sho, and about three times as loud, and he filled more of the gym. "13! You came! What's your name?"
+"HEY HEY HEY!" Bokuto came around the end of the net at a jog and stopped right in front of Nagi, beaming. Up close he was a little shorter than Nagi, and about three times as loud, and he filled more of the gym. "13! You came! What's your name?"
 
-"Kiyose. Kiyose Sho."
+"Kiyose. Kiyose Nagi."
 
 "Kiyose! You got my best one, in Tokyo. My best cross." He held up one finger. "Nobody gets that one."
 
@@ -2775,15 +2775,15 @@ Bokuto thought about this. "My best line," he said. "Nobody gets that one either
 
 ---
 
-Akaashi made the rule plain before the first ball, in the same voice he used for everything. A dig counted if it went up to the setter's spot on Sho's own side of the net, high enough that somebody could have set it. Anything else was a touch. Kuroo, coming down from the block, would catch the good ones and roll them back under the net.
+Akaashi made the rule plain before the first ball, in the same voice he used for everything. A dig counted if it went up to the setter's spot on Nagi's own side of the net, high enough that somebody could have set it. Anything else was a touch. Kuroo, coming down from the block, would catch the good ones and roll them back under the net.
 
 Bokuto didn't count digs. Bokuto counted, out loud, with tremendous satisfaction, every ball that hit the floor.
 
-The first hit the floor before Sho had moved.
+The first hit the floor before Nagi had moved.
 
 The second hit him on the shoulder and went into the stage.
 
-On the third, he crossed out the line, and Bokuto turned in the air, the way he had on the first day, and hit the line. It went past Sho's right hand so close he felt the air of it.
+On the third, he crossed out the line, and Bokuto turned in the air, the way he had on the first day, and hit the line. It went past Nagi's right hand so close he felt the air of it.
 
 "Three!" said Bokuto. "Hey! Four!"
 
@@ -2791,23 +2791,23 @@ On the third, he crossed out the line, and Bokuto turned in the air, the way he 
 
 "I'm counting the *good* thing!"
 
-By the twentieth ball Sho had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's at Seijoh, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it. He wanted to hit a ball like that one day, with his own arms.
+By the twentieth ball Nagi had touched four and dug none. His forearms were already red. Bokuto's ball was heavier than anybody's he'd stood in front of in this life, heavier than Iwaizumi's at Seijoh, heavier than anything Satoshi had dug at nineteen. It arrived all at once, with the weight of a whole body behind it. He wanted to hit a ball like that one day, with his own arms.
 
 He tried Ikkei's way, crossing out, and it was too slow. He tried Yaku's way, feet first, and it was better, and still too slow. Bokuto decided in the air. That was the trouble with him. A spiker who decides in the air gives you nothing to cross out until he's chosen, and by then the ball is on the floor.
 
-On the thirty-eighth ball, Sho crossed out nothing at all. He just went where Bokuto's shoulder pointed at the last instant, and threw his arms at it. It came off them high and wild, near enough to the three-meter line that Kuroo, landing, took two steps and caught it.
+On the thirty-eighth ball, Nagi crossed out nothing at all. He just went where Bokuto's shoulder pointed at the last instant, and threw his arms at it. It came off them high and wild, near enough to the three-meter line that Kuroo, landing, took two steps and caught it.
 
 "One!" said Bokuto. He spun around to the whole empty gym. "AKAASHI! HE DUG ONE!"
 
 "I saw, Bokuto-san."
 
-Sho was flat on his back on the gray-gold floor with his arms out, looking up at the lights on their long wires and the moths going around them, and laughing. It had come out of him the moment the ball went up.
+Nagi was flat on his back on the gray-gold floor with his arms out, looking up at the lights on their long wires and the moths going around them, and laughing. It had come out of him the moment the ball went up.
 
 "Why is he laughing?" said Lev.
 
 "He's from Karasuno," said Kuroo. He rolled the ball under the net to Akaashi.
 
-At 9:20, after the fiftieth ball, Sho got up and bowed to all of them and said thank you, and that he had to go.
+At 9:20, after the fiftieth ball, Nagi got up and bowed to all of them and said thank you, and that he had to go.
 
 "Go?" said Bokuto. "We've only done fifty!"
 
@@ -2821,17 +2821,17 @@ Bokuto looked at him, and then at the clock over the stage, and then back at him
 
 On the fourth morning, at 6:05, he passed Yaku's ten again. It took him two tries. Yaku counted it out loud to the end, and said, "Hm," and turned around and served at Lev.
 
-The games that day went badly, though less badly than the first day. Hinata and Kageyama weren't speaking. Hinata jumped with his eyes open and got up off the floor every time with his jaw clenched, and went again, and Kageyama couldn't make the ball stop at the top. Sho played his pieces, a rotation here and a rotation there, and passed Ubugawa's servers, and some of his passes went to the setter now. When Ubugawa's #9 came on to serve, he looked at Sho first, and then away.
+The games that day went badly, though less badly than the first day. Hinata and Kageyama weren't speaking. Hinata jumped with his eyes open and got up off the floor every time with his jaw clenched, and went again, and Kageyama couldn't make the ball stop at the top. Nagi played his pieces, a rotation here and a rotation there, and passed Ubugawa's servers, and some of his passes went to the setter now. When Ubugawa's #9 came on to serve, he looked at Nagi first, and then away.
 
-At 7:40 Sho went back to the third gym.
+At 7:40 Nagi went back to the third gym.
 
 ---
 
 It was Kuroo who saw it.
 
-They'd been going about twenty minutes, and Sho had touched six and dug none. He was reading Bokuto with everything he had: approach, shoulder, hips, hand. He crossed out what he could and stood in what was left, and Bokuto kept changing his mind at the top.
+They'd been going about twenty minutes, and Nagi had touched six and dug none. He was reading Bokuto with everything he had: approach, shoulder, hips, hand. He crossed out what he could and stood in what was left, and Bokuto kept changing his mind at the top.
 
-After the twenty-third ball Kuroo came down off his jump and walked back across the court to Sho with his hands in his pockets.
+After the twenty-third ball Kuroo came down off his jump and walked back across the court to Nagi with his hands in his pockets.
 
 "Notebook," he said. "Can I tell you something?"
 
@@ -2843,29 +2843,29 @@ After the twenty-third ball Kuroo came down off his jump and walked back across 
 
 "Don't." Kuroo jerked his head back at the net. "Read me. I'm the block. When Bokuto comes in from the left, I take his line away. I put my hands there." He held up his right hand, flat, angled. "Lev's supposed to take the middle, and he doesn't, because he's Lev, but he's getting there. So between the two of us there's a big piece of your court Bokuto can't hit. He can try. He'll hit my hands. Behind my hands, that's dead. Nothing lands there. The edge of it, just off my outside hand, that's where the ball comes when he tries to go around me. Stand on the edge of my shadow. Let it come to you."
 
-"So you're crossing things out," said Sho slowly. "For me."
+"So you're crossing things out," said Nagi slowly. "For me."
 
 Kuroo's eyebrows went up.
 
 "Is that what it's called? Sounds clever." He grinned. "It's just blocking."
 
-He went back to his spot at the net without waiting to see whether Sho understood.
+He went back to his spot at the net without waiting to see whether Nagi understood.
 
-Sho stood in the back court and looked at Kuroo's hands.
+Nagi stood in the back court and looked at Kuroo's hands.
 
 They were the best hands on the court. He'd written it in May, on the bench, in the notebook: *Kuroo's hands at the net, open early, steering instead of stopping.* He'd never once, in May, thought of standing behind them.
 
-Akaashi set. Bokuto came in. Kuroo went up, and his hands went out over the net, angled to take the line, and Sho knew the piece of court behind them was out of Bokuto's reach. Kuroo had crossed it out for him.
+Akaashi set. Bokuto came in. Kuroo went up, and his hands went out over the net, angled to take the line, and Nagi knew the piece of court behind them was out of Bokuto's reach. Kuroo had crossed it out for him.
 
-Sho stood on the edge of it.
+Nagi stood on the edge of it.
 
-Bokuto hit at Kuroo's outside hand, trying to go around, and the ball came off the edge of the block, and Sho was standing in front of it, and it came onto his arms and went up in a soft arc to the setter's spot.
+Bokuto hit at Kuroo's outside hand, trying to go around, and the ball came off the edge of the block, and Nagi was standing in front of it, and it came onto his arms and went up in a soft arc to the setter's spot.
 
 Kuroo landed, caught it, and rolled it under the net.
 
 "One!" said Bokuto.
 
-Kuroo looked over his shoulder at Sho and grinned.
+Kuroo looked over his shoulder at Nagi and grinned.
 
 The second came ten balls later, the same way: Kuroo's hands, the edge of the shadow, up.
 
@@ -2885,7 +2885,7 @@ And then Bokuto rushed.
 
 He came in on the next set before Akaashi's hands had finished it, too early, and hit it into the net. Then he hit one a meter long. Then one into Lev's flailing hands, which surprised Lev more than anybody. And Bokuto came down from that one and stood at the net with his arms hanging, and his hair, which had been sticking up in two proud points all evening, sagged.
 
-Sho had seen this before, from the other side of a net in Tokyo: three rallies of sulking after a block.
+Nagi had seen this before, from the other side of a net in Tokyo: three rallies of sulking after a block.
 
 "Don't set me," said Bokuto, to the floor. "I'm no good today."
 
@@ -2895,7 +2895,7 @@ Akaashi picked up a ball from the basket, walked to his spot under the net, and 
 
 Then Akaashi tossed the ball up to himself, and set it.
 
-Sho saw it from nine meters away, because he knew how to read Akaashi's sets now. In Tokyo he'd worked it out: tight to the net meant Akaashi wanted cross; out toward the antenna meant line. This set was neither. It was a fraction higher than any all evening, and a fraction slower, and a fraction off the net, and it hung at the top in the place where Bokuto's hand would be if Bokuto went now. It let Bokuto choose where to hit. It only told him to come.
+Nagi saw it from nine meters away, because he knew how to read Akaashi's sets now. In Tokyo he'd worked it out: tight to the net meant Akaashi wanted cross; out toward the antenna meant line. This set was neither. It was a fraction higher than any all evening, and a fraction slower, and a fraction off the net, and it hung at the top in the place where Bokuto's hand would be if Bokuto went now. It let Bokuto choose where to hit. It only told him to come.
 
 Bokuto's head came up. His feet moved before he'd decided anything, one step, two, and then he was running, and he went up into that ball and hit it with everything, straight down into Kuroo's side of the court, so hard it bounced up and hit a light, and the light swung on its wire, and the moths scattered.
 
@@ -2903,7 +2903,7 @@ Bokuto's head came up. His feet moved before he'd decided anything, one step, tw
 
 "I set it, Bokuto-san," said Akaashi, and picked up another ball.
 
-Sho had sulked like that, once. At nineteen, in a white shirt with a navy 5 on it, after a ball he should have killed. Somebody had set him the next one a fraction higher than usual. He'd never asked who decided that, or why.
+Nagi had sulked like that, once. At nineteen, in a white shirt with a navy 5 on it, after a ball he should have killed. Somebody had set him the next one a fraction higher than usual. He'd never asked who decided that, or why.
 
 Kuroo got up off the floor, dusting his shorts, and went back to the net.
 
@@ -2911,7 +2911,7 @@ Twenty balls later Bokuto hit one through Lev's hands, hard, and afterward lay d
 
 "I tip when it's boring," said Bokuto, to the lights. "The big one, you hit. That's the whole point of the big one."
 
-At 9:20 Sho bowed and went to call his sister, and Bokuto shouted after him across the dark grass, "Four! Tomorrow you dig four!"
+At 9:20 Nagi bowed and went to call his sister, and Bokuto shouted after him across the dark grass, "Four! Tomorrow you dig four!"
 
 ---
 
@@ -2921,27 +2921,27 @@ At dinner Tsukishima wasn't at Karasuno's table. Yamaguchi was, in his usual pla
 
 "He said he'd eat later," said Yamaguchi, when Tanaka asked. "He never eats later."
 
-Sho saw it, ate his rice, and at 7:40 went to the third gym.
+Nagi saw it, ate his rice, and at 7:40 went to the third gym.
 
-He went the back way, past the side of the dorm. Around the corner, out of the light from the windows, Yamaguchi's voice came out of the dark, louder than Sho had ever heard it. "...so where's your pride, Tsukki?"
+He went the back way, past the side of the dorm. Around the corner, out of the light from the windows, Yamaguchi's voice came out of the dark, louder than Nagi had ever heard it. "...so where's your pride, Tsukki?"
 
 Tsukishima answered without raising his voice at all. "It's just a club."
 
-Sho kept his eyes on the path and walked on past the corner, and went up the steps to the third gym.
+Nagi kept his eyes on the path and walked on past the corner, and went up the steps to the third gym.
 
 ---
 
 He dug two in the first fifteen minutes, both off the edge of Kuroo's shadow. Bokuto counted them at the top of his voice. Lev, who was beginning to understand what Kuroo was doing with his hands, put his own hands somewhere useful for once, and Kuroo said "There!" and Lev nearly fell over with pride, and the dead piece of the floor behind them grew a little wider.
 
-Then, on the sixteenth ball, Bokuto went up, and Kuroo's hands went out, and Sho stood on the edge of the shadow, and Bokuto turned in the air.
+Then, on the sixteenth ball, Bokuto went up, and Kuroo's hands went out, and Nagi stood on the edge of the shadow, and Bokuto turned in the air.
 
-Bokuto had learned too. He turned his whole body and hit the ball high off the very tips of Kuroo's fingers, so it went up and back, deep, over Sho's head, into the corner by the stage. Nobody's shadow covered that.
+Bokuto had learned too. He turned his whole body and hit the ball high off the very tips of Kuroo's fingers, so it went up and back, deep, over Nagi's head, into the corner by the stage. Nobody's shadow covered that.
 
-Sho ran it down and got a hand to it, flat out on the floor, and it went into the curtain.
+Nagi ran it down and got a hand to it, flat out on the floor, and it went into the curtain.
 
 He lay with his cheek on the floor, looking at the dusty red curtain with a volleyball-shaped dent in it, and breathing. Then he got up and went back.
 
-After that there wasn't much for him to do. Lev's hands kept being useful. Kuroo's hands were always useful. Between them they'd crossed out most of the court behind the net, and what was left was small enough that Sho could stand at its edge and wait, with his weight easy and his breathing slow, and let the edges of the gym come to him the way Ikkei had said: the net, the tape, the space over Kuroo's hands, the moths and the swinging lights. He felt quieter inside than he had all week.
+After that there wasn't much for him to do. Lev's hands kept being useful. Kuroo's hands were always useful. Between them they'd crossed out most of the court behind the net, and what was left was small enough that Nagi could stand at its edge and wait, with his weight easy and his breathing slow, and let the edges of the gym come to him the way Ikkei had said: the net, the tape, the space over Kuroo's hands, the moths and the swinging lights. He felt quieter inside than he had all week.
 
 He'd asked before. In April, in May, on courts in Miyagi, he'd stood with his jaw clenched and begged it to come, and it never had. It came when it wanted.
 
@@ -2955,17 +2955,17 @@ The gym went quiet.
 
 He felt it arrive the way you feel somebody sit down next to you on a bench.
 
-Everything about Bokuto came at him at once as Bokuto hung over the net. A blink early, Sho knew what Bokuto would do. He would twist his whole body at the top and hit high, at the very tips of Kuroo's outside fingers, so the ball would fly off them. The eye gave him that much. Where it would land, Sho already knew. He'd lain on the floor ten minutes ago looking at the dent the same shot had made in the curtain.
+Everything about Bokuto came at him at once as Bokuto hung over the net. A blink early, Nagi knew what Bokuto would do. He would twist his whole body at the top and hit high, at the very tips of Kuroo's outside fingers, so the ball would fly off them. The eye gave him that much. Where it would land, Nagi already knew. He'd lain on the floor ten minutes ago looking at the dent the same shot had made in the curtain.
 
 He was already going, three steps back and to the right, toward the stage. He got there with time to turn around and wait, and look up, and watch the ball come off Kuroo's fingertips exactly where it had come off before, and look at it all the way down onto his arms, the long still look, Yaku's look. It fell into his arms and he gave with it, soft, and it went up, high and slow, to the setter's spot.
 
 Kuroo, coming down, didn't have to move. He caught it at chest height, and stood holding it.
 
-On the other side of the net, Akaashi had gone very still. Before Kuroo had rolled the ball back under the net, before Bokuto had started shouting, Akaashi was looking across the court at Sho, and he went on looking while Kuroo rolled the ball to his feet and while he picked it up.
+On the other side of the net, Akaashi had gone very still. Before Kuroo had rolled the ball back under the net, before Bokuto had started shouting, Akaashi was looking across the court at Nagi, and he went on looking while Kuroo rolled the ball to his feet and while he picked it up.
 
 "Three!" Bokuto roared. "THAT WAS MY BEST FINGERTIP ONE! AKAASHI, HE GOT MY BEST FINGERTIP ONE!"
 
-The noise came back. Sho stood by the stage with the ball's warmth still on his forearms. His eyes felt clear and wide, with no ache behind them. Then the tiredness came, all at once, down the backs of his legs, as if he'd played a set and not one dig.
+The noise came back. Nagi stood by the stage with the ball's warmth still on his forearms. His eyes felt clear and wide, with no ache behind them. Then the tiredness came, all at once, down the backs of his legs, as if he'd played a set and not one dig.
 
 He didn't ask again. He dug three more that night off the edge of Kuroo's shadow, the ordinary way. Six in all.
 
@@ -2977,7 +2977,7 @@ He didn't ask again. He dug three more that night off the edge of Kuroo's shadow
 
 ---
 
-At 9:20 Sho bowed.
+At 9:20 Nagi bowed.
 
 "No!" said Bokuto. "You can't go now! You're good now! Ten more!"
 
@@ -2993,11 +2993,11 @@ At 9:20 Sho bowed.
 
 Kuroo laughed. "And you're scared of her."
 
-"Yes," said Sho.
+"Yes," said Nagi.
 
 Kuroo stopped laughing, and looked at him, and nodded slowly. "Fair," he said. "Go on."
 
-Akaashi, at the ball basket, straightened up and gave Sho a small bow, and said, "Thank you for the digs, Kiyose-kun," and Sho bowed back and went out of the side door into the dark.
+Akaashi, at the ball basket, straightened up and gave Nagi a small bow, and said, "Thank you for the digs, Kiyose-kun," and Nagi bowed back and went out of the side door into the dark.
 
 ---
 
@@ -3009,9 +3009,9 @@ He'd gone about thirty meters along the path when he saw somebody coming the oth
 
 He was tall and thin, with his hands in his pockets, and he was walking slowly, as if he hadn't quite decided to come this way.
 
-Tsukishima stopped when he saw Sho. They stood on the path, three meters apart, in the light of the moon.
+Tsukishima stopped when he saw Nagi. They stood on the path, three meters apart, in the light of the moon.
 
-Tsukishima's face was doing nothing. It always did nothing. His shoulders were a little high and his chin a little low, and Sho, who had watched people's shoulders for a living, made himself stop reading them.
+Tsukishima's face was doing nothing. It always did nothing. His shoulders were a little high and his chin a little low, and Nagi, who had watched people's shoulders for a living, made himself stop reading them.
 
 "Are they still in there?" said Tsukishima. "Bokuto-san. And Kuroo-san."
 
@@ -3019,13 +3019,13 @@ Tsukishima's face was doing nothing. It always did nothing. His shoulders were a
 
 Tsukishima looked past him at the lit doorway, at the light coming out of it onto the grass, and didn't move.
 
-Sho stepped off the path onto the grass, to give him room, and went on.
+Nagi stepped off the path onto the grass, to give him room, and went on.
 
 When he'd gone another twenty meters he looked back, once.
 
 Tsukishima was standing in the lit doorway of the third gym, a long dark shape against the light, with his hands in his pockets. Then he went in.
 
-Sho walked on toward the dining hall with the moon on his right.
+Nagi walked on toward the dining hall with the moon on his right.
 
 ---
 
@@ -3057,7 +3057,7 @@ He looked at the moon.
 
 "Different how?"
 
-He thought about how to say it to a ten-year-old sitting on the stairs at home in her pajamas, with a pencil and a notebook with *SHO* on the cover, so that it would be true.
+He thought about how to say it to a ten-year-old sitting on the stairs at home in her pajamas, with a pencil and a notebook with *NAGI* on the cover, so that it would be true.
 
 "It always just comes when it wants," he said. "I can't make it. I've tried. Tonight I asked. The way you'd ask somebody to come over. And it came."
 
@@ -3077,7 +3077,7 @@ He heard her pencil. Then it stopped.
 
 She hung up. He sat on the bench with the phone in his hand and the moon going gold over the hill.
 
-A lighter clicked in the dark, near the vending machines. Ukai came along the path from the staff building with the cigarette lit for once and held low. Takeda-sensei walked beside him, carrying a clipboard against his chest and talking quietly about tomorrow's games. They were nearly past the bench when Ukai saw Sho's forearms, purple to the elbow under the light.
+A lighter clicked in the dark, near the vending machines. Ukai came along the path from the staff building with the cigarette lit for once and held low. Takeda-sensei walked beside him, carrying a clipboard against his chest and talking quietly about tomorrow's games. They were nearly past the bench when Ukai saw Nagi's forearms, purple to the elbow under the light.
 
 He stopped.
 
@@ -3093,24 +3093,24 @@ Takeda-sensei wrote it on the clipboard.
 
 **Continuity (ch 44)**
 
-- Sho POV, nights 3 to 5 of the Shinzen camp (day 4 in brief). The eye: **invited on night 5, on Bokuto, and it came; no cost.** (Bible "Conditioned": "he can invite it in calm moments" begins here, early and once.) No status card.
+- Nagi POV, nights 3 to 5 of the Shinzen camp (day 4 in brief). The eye: **invited on night 5, on Bokuto, and it came; no cost.** (Bible "Conditioned": "he can invite it in calm moments" begins here, early and once.) No status card.
 - **The 3rd gym (canon venue; details invented):** oldest building; gray-gold wooden floor; windows that don't close; stage with a dusty red curtain; lights on long wires; moths; cicadas. **Present nights 3 to 5: Bokuto, Akaashi, Kuroo, Lev** (Kuroo coaching Lev's blocking, canon). Tsukishima arrives only at the end of night 5. Hinata not there yet.
-- **Rules (Akaashi):** a dig counts if it goes up to the setter's spot on Sho's own side, settable; anything else is a touch. **Kuroo, landing, catches good digs and rolls them under the net.** Bokuto counts the floor ones ("You're counting the wrong thing, Bokuto-san." "I'm counting the *good* thing!").
-- **Night 3:** "Kiyose. Kiyose Sho." Bokuto: "My best cross." Akaashi: "It was line, Bokuto-san." Bokuto a little shorter than Sho (185 vs 188) and 3 times as loud, and fills more of the gym (Dec 12). Line passed Sho's right hand. 4 touches in 20. Bokuto decides in the air. **1st dig on ball 38** (went where the shoulder pointed at the last instant); "One!... AKAASHI! HE DUG ONE!" Laughing on his back. Lev: "Why is he laughing?" Kuroo: "He's from Karasuno." **9:20 he leaves every night to call Mio at 9:30.** "Tomorrow... And you dig two."
-- **Day 4:** Yaku's 10 again in 2 tries ("Hm"). Games lost, less badly. Hinata eyes open; Kageyama's set won't stop (theirs). Ubugawa's #9 looks at Sho and away.
+- **Rules (Akaashi):** a dig counts if it goes up to the setter's spot on Nagi's own side, settable; anything else is a touch. **Kuroo, landing, catches good digs and rolls them under the net.** Bokuto counts the floor ones ("You're counting the wrong thing, Bokuto-san." "I'm counting the *good* thing!").
+- **Night 3:** "Kiyose. Kiyose Nagi." Bokuto: "My best cross." Akaashi: "It was line, Bokuto-san." Bokuto a little shorter than Nagi (185 vs 188) and 3 times as loud, and fills more of the gym (Dec 12). Line passed Nagi's right hand. 4 touches in 20. Bokuto decides in the air. **1st dig on ball 38** (went where the shoulder pointed at the last instant); "One!... AKAASHI! HE DUG ONE!" Laughing on his back. Lev: "Why is he laughing?" Kuroo: "He's from Karasuno." **9:20 he leaves every night to call Mio at 9:30.** "Tomorrow... And you dig two."
+- **Day 4:** Yaku's 10 again in 2 tries ("Hm"). Games lost, less badly. Hinata eyes open; Kageyama's set won't stop (theirs). Ubugawa's #9 looks at Nagi and away.
 - **Night 4, Kuroo's shadow (Kagemane debut):** "You're reading Bokuto... Don't. Read me... I take his line away... Behind my hands, that's dead... The edge of it, just off my outside hand, that's where the ball comes when he tries to go around me. Stand on the edge of my shadow." "So you're crossing things out. For me." "Is that what it's called? Sounds clever. It's just blocking." (May notebook: *Kuroo's hands at the net, open early, steering instead of stopping.*) **Digs 1, 2, 3** off Kuroo's outside hand. "He wants 50!" "EVERYBODY wants 50!"
 - **Bokuto's sulk (canon trait; this instance invented, short):** rushed 3 balls (net, long, into Lev's hands); "Don't set me. I'm no good today." Kuroo sat down to wait. **Akaashi waited with the ball until Bokuto looked, then set a ball that was neither tight (cross) nor out (line): higher, slower, off the net, hanging; "It let Bokuto choose where to hit. It only told him to come."** Bokuto killed it into a light. "I set it, Bokuto-san." Satoshi at 19 (white shirt, navy 5) had been set "the next one a fraction higher" after a ball he should have killed; never asked who decided.
-- **Night 5 (moonrise night):** at dinner Tsukishima absent; Yamaguchi's rice untouched, looking at the empty place and the door (theirs). **On the walk to the third gym, behind the dorm: Yamaguchi's raised voice ("...so where's your pride, Tsukki?"), Tsukishima's flat "It's just a club."; Sho walks on** (Dec 12, Ganesh call 9; the full scene and Akiteru wait for the later Tsukishima POV). In the gym: 2 digs; Lev's hands useful ("There!"). Ball 16: Bokuto turned and hit high off Kuroo's fingertips, deep to the stage corner (dent in the curtain). Calm: little left to do; wide gaze. **He'd asked before (April, May) with his jaw clenched, never answered. Tonight: "*If you'd like to come, now would be a good time.*" It came "the way you feel somebody sit down next to you on a bench."** The eye gave only Bokuto's turn and the high wrist at Kuroo's outside fingertips; **Sho's memory of ball 16 supplied the corner.** 3 steps, waited, Yaku's long look, soft give, **high and slow to the setter's spot; Kuroo caught it at chest height without moving.** Akaashi went still and kept looking at Sho. "THAT WAS MY BEST FINGERTIP ONE!" Eyes "clear and wide, with no ache behind them." He didn't ask again. **6 digs in all.** "Bokuto-san, the camp ends in three days."
+- **Night 5 (moonrise night):** at dinner Tsukishima absent; Yamaguchi's rice untouched, looking at the empty place and the door (theirs). **On the walk to the third gym, behind the dorm: Yamaguchi's raised voice ("...so where's your pride, Tsukki?"), Tsukishima's flat "It's just a club."; Nagi walks on** (Dec 12, Ganesh call 9; the full scene and Akiteru wait for the later Tsukishima POV). In the gym: 2 digs; Lev's hands useful ("There!"). Ball 16: Bokuto turned and hit high off Kuroo's fingertips, deep to the stage corner (dent in the curtain). Calm: little left to do; wide gaze. **He'd asked before (April, May) with his jaw clenched, never answered. Tonight: "*If you'd like to come, now would be a good time.*" It came "the way you feel somebody sit down next to you on a bench."** The eye gave only Bokuto's turn and the high wrist at Kuroo's outside fingertips; **Nagi's memory of ball 16 supplied the corner.** 3 steps, waited, Yaku's long look, soft give, **high and slow to the setter's spot; Kuroo caught it at chest height without moving.** Akaashi went still and kept looking at Nagi. "THAT WAS MY BEST FINGERTIP ONE!" Eyes "clear and wide, with no ache behind them." He didn't ask again. **6 digs in all.** "Bokuto-san, the camp ends in three days."
 - **9:20:** "9:30, Bokuto-san." Kuroo: "Girlfriend?" "My sister." "How old?" "Ten." "And you're scared of her." "Yes." "Fair. Go on." Akaashi: "Thank you for the digs, Kiyose-kun."
-- **Moonrise:** huge orange moon over the penalty hill. **Tsukishima on the path: "Are they still in there? Bokuto-san. And Kuroo-san." "Yes."** Sho stepped onto the grass; looked back once; Tsukishima went in. **The night inside is Tsukishima's (canon: his question, Bokuto's "the moment", Kuroo's blocking advice).**
+- **Moonrise:** huge orange moon over the penalty hill. **Tsukishima on the path: "Are they still in there? Bokuto-san. And Kuroo-san." "Yes."** Nagi stepped onto the grass; looked back once; Tsukishima went in. **The night inside is Tsukishima's (canon: his question, Bokuto's "the moment", Kuroo's blocking advice).**
 - **Night 5 call:** "Bokuto-san. And Kuroo-san's hands." "If you stand at the edge of where his hands are, the ball comes to you." "That doesn't make sense." "It does when you do it." "Six. Out of about sixty." "Still bad. Better." **"Tonight I asked... And it came." "Did it hurt?" "No." "Then ask it again tomorrow." "It might not come." "Then ask it nicely."**
-- **Ukai and Takeda pass (lighter, clipboard):** Ukai sees Sho's forearms purple to the elbow. "Third gym?" "Yes, Coach." **"Tomorrow. First game. Tanaka gets a rest. This one starts in his spot. Whole set."** (Dec 12; ch 45's 3:40 thought gives the full reason: every set for four days, off the hill shaking.) Takeda wrote it down. "Hm."
-- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added, no line added. Numbers as words in prose (Dec 4 rule; Bokuto's and Mio's counts in speech are words: "One!", "Three!", "Six.", "fifty"); digits kept for clock times (6:05, 7:40, 9:20, 9:30), jersey numbers (13, #9, navy 5). Line edits: "Bokuto kept changing his mind at the top" (was "turning into somebody else"); "The second came ten balls later, the same way: Kuroo's hands, the edge of the shadow, up."; Kuroo "sat down on the floor where he was, to wait" (simile cut); "Sho had sulked like that, once." (was "been that"); "and thought, *If you'd like..." (was "thought, at nothing,"); "He'd lain on the floor ten minutes ago looking at the dent the same shot had made in the curtain."; "the long still look, Yaku's look" kept in the prose (the planned "the one long look Yaku had told him to take" was not applied; settled Dec 14); Akaashi "went on looking while Kuroo rolled the ball to his feet and while he picked it up"; "The eye gave him that much." (was "That was all the eye gave him."); "when Ukai saw Sho's forearms"; "Then, still looking at Sho, he said to Takeda". Akaashi's set: "It let Bokuto choose where to hit. It only told him to come." (negative parallelism removed; ch 51's "the 1 that only told him to come" still holds).
-- The eye is grounded (Dec 4 rule): Kuroo's block is now something Sho knows, never sees: "Kuroo went up, and his hands went out over the net, angled to take the line, and Sho knew the piece of court behind them was out of Bokuto's reach. Kuroo had crossed it out for him." (was "behind them, on the floor, a piece of the court went dark"); night 5 "Between them they'd crossed out most of the court behind the net" (was "the court behind the net was mostly dark now"). Ikkei's tool is always "crossing out" (ch 42 and 43). The invited firing: the gym goes quiet, everything about Bokuto at once, a blink early he knows the turn and the high hit off Kuroo's outside fingertips; the corner comes from ball sixteen. No image, no cost ("no ache behind them"). Nobody notices; Akaashi sees only the dig.
+- **Ukai and Takeda pass (lighter, clipboard):** Ukai sees Nagi's forearms purple to the elbow. "Third gym?" "Yes, Coach." **"Tomorrow. First game. Tanaka gets a rest. This one starts in his spot. Whole set."** (Dec 12; ch 45's 3:40 thought gives the full reason: every set for four days, off the hill shaking.) Takeda wrote it down. "Hm."
+- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added, no line added. Numbers as words in prose (Dec 4 rule; Bokuto's and Mio's counts in speech are words: "One!", "Three!", "Six.", "fifty"); digits kept for clock times (6:05, 7:40, 9:20, 9:30), jersey numbers (13, #9, navy 5). Line edits: "Bokuto kept changing his mind at the top" (was "turning into somebody else"); "The second came ten balls later, the same way: Kuroo's hands, the edge of the shadow, up."; Kuroo "sat down on the floor where he was, to wait" (simile cut); "Nagi had sulked like that, once." (was "been that"); "and thought, *If you'd like..." (was "thought, at nothing,"); "He'd lain on the floor ten minutes ago looking at the dent the same shot had made in the curtain."; "the long still look, Yaku's look" kept in the prose (the planned "the one long look Yaku had told him to take" was not applied; settled Dec 14); Akaashi "went on looking while Kuroo rolled the ball to his feet and while he picked it up"; "The eye gave him that much." (was "That was all the eye gave him."); "when Ukai saw Nagi's forearms"; "Then, still looking at Nagi, he said to Takeda". Akaashi's set: "It let Bokuto choose where to hit. It only told him to come." (negative parallelism removed; ch 51's "the 1 that only told him to come" still holds).
+- The eye is grounded (Dec 4 rule): Kuroo's block is now something Nagi knows, never sees: "Kuroo went up, and his hands went out over the net, angled to take the line, and Nagi knew the piece of court behind them was out of Bokuto's reach. Kuroo had crossed it out for him." (was "behind them, on the floor, a piece of the court went dark"); night 5 "Between them they'd crossed out most of the court behind the net" (was "the court behind the net was mostly dark now"). Ikkei's tool is always "crossing out" (ch 42 and 43). The invited firing: the gym goes quiet, everything about Bokuto at once, a blink early he knows the turn and the high hit off Kuroo's outside fingertips; the corner comes from ball sixteen. No image, no cost ("no ache behind them"). Nobody notices; Akaashi sees only the dig.
 - Cultural and volleyball first uses: none new. Stage, antenna, setter's spot, three-meter line, tape, dig, -san, -kun all explained earlier (arc1). Kuroo explains his own "shadow" in the scene. "First tempo" is not in this chapter, and since Dec 12 it is not in ch 45 either (Ukai's timeout there talks about "the new quick").
-- Editorial pass, attempt 2 (checker): Kuroo blocks on Sho's side, so he "walked back across the court to Sho" and "went back to his spot at the net" (was ducking under the net), and watches Sho "with his head on one side" (no "over the tape"); "as Bokuto hung over the net" (pronoun); "He dug three more that night off the edge of Kuroo's shadow, the ordinary way. Six in all."
-- Next: Ch 45 "Hand up" (**surprise Ukai POV 2**): day 6 from the bench; Ukai watches Sho play a whole set and sees a 1st year become an all-rounder (the dig, the block that waits, the serve at the right man, standing at the edge of the block's shadow; no set: Sho never sets, Ganesh Dec 12); once, out of habit, Sho's hand twitches toward the rule: "Burning?" "...No." "Then stay on." Ukai's word: IQ. Hinata and Kageyama "back in action" around here (canon ch 90; theirs).
-- Medium editorial pass (Dec 10): fragment runs joined ("Tall. Thin.", "High. Slow.", the opening roll call), two filler gestures and a simile cut, two turns rewritten, Kuroo now goes "back to his spot at the net" as attempt 2 intended, and "when Ukai saw Sho's forearms" and "still looking at Sho" now match this block; every quoted line above and the notebook entry untouched.
+- Editorial pass, attempt 2 (checker): Kuroo blocks on Nagi's side, so he "walked back across the court to Nagi" and "went back to his spot at the net" (was ducking under the net), and watches Nagi "with his head on one side" (no "over the tape"); "as Bokuto hung over the net" (pronoun); "He dug three more that night off the edge of Kuroo's shadow, the ordinary way. Six in all."
+- Next: Ch 45 "Hand up" (**surprise Ukai POV 2**): day 6 from the bench; Ukai watches Nagi play a whole set and sees a 1st year become an all-rounder (the dig, the block that waits, the serve at the right man, standing at the edge of the block's shadow; no set: Nagi never sets, Ganesh Dec 12); once, out of habit, Nagi's hand twitches toward the rule: "Burning?" "...No." "Then stay on." Ukai's word: IQ. Hinata and Kageyama "back in action" around here (canon ch 90; theirs).
+- Medium editorial pass (Dec 10): fragment runs joined ("Tall. Thin.", "High. Slow.", the opening roll call), two filler gestures and a simile cut, two turns rewritten, Kuroo now goes "back to his spot at the net" as attempt 2 intended, and "when Ukai saw Nagi's forearms" and "still looking at Nagi" now match this block; every quoted line above and the notebook entry untouched.
 
 ## Chapter 45: Hand up (Ukai)
 
@@ -3500,34 +3500,34 @@ He'd tell the kid himself, when they got home, at Karasuno, in a room under the 
 
 - **Ukai Keishin POV (surprise POV 2 of Arc 3; close third, past tense).** Day 6 of the Shinzen camp, 6 a.m. to night. No status card.
 - **Camp calendar (fixed): 8 days counting the arrival morning; last day = day 8** (ch 44's line corrected to "ends in 3 days"). Day 7: ch 46 and ch 47 (3v3 at night). Day 8: ch 48 (Shinzen, the flip), ch 49 (Nekoma), ch 50 to 51 (Ubugawa brief, Fukurodani final).
-- **Ukai's soul beats:** can't sleep on futons (bed above the shop, trucks at 4); unlit cigarette between 2 fingers; **26, coaching since spring, "a man... who ran a convenience store, standing in other people's gyms in a tracksuit, pretending"**; "*Old Ukai's grandson*"; the kid pointed from the bench at Nekoma's back row shifting in May, before he'd seen it (ch 18 has Sho write it in the notebook on the bench; nobody hears him say it); pride annoyed for a week or so, then he read the notebook. **Keishin was Karasuno's setter under his grandfather (canon setter; "3 years" invented).** **The hand-up rule is his own:** made in June under the awning by the drainpipe after Seijoh, out of his guilt at 21-20 in the second set (ch 29, ch 33; "I left you on... because we were winning and I wanted it"). (The broken-ankle teammate story was cut, Dec 12, Ganesh.)
-- **6 a.m.:** watched Sho pass Yaku's 10 through the window. Nekomata told Takeda on day 2: "*Your tall one turned up at six and begged Yaku to bully him.*"
+- **Ukai's soul beats:** can't sleep on futons (bed above the shop, trucks at 4); unlit cigarette between 2 fingers; **26, coaching since spring, "a man... who ran a convenience store, standing in other people's gyms in a tracksuit, pretending"**; "*Old Ukai's grandson*"; the kid pointed from the bench at Nekoma's back row shifting in May, before he'd seen it (ch 18 has Nagi write it in the notebook on the bench; nobody hears him say it); pride annoyed for a week or so, then he read the notebook. **Keishin was Karasuno's setter under his grandfather (canon setter; "3 years" invented).** **The hand-up rule is his own:** made in June under the awning by the drainpipe after Seijoh, out of his guilt at 21-20 in the second set (ch 29, ch 33; "I left you on... because we were winning and I wanted it"). (The broken-ankle teammate story was cut, Dec 12, Ganesh.)
+- **6 a.m.:** watched Nagi pass Yaku's 10 through the window. Nekomata told Takeda on day 2: "*Your tall one turned up at six and begged Yaku to bully him.*"
 - **Breakfast: Hinata and Kageyama shouting again, the 1st time in 2 weeks (canon ch 90, back in action; wording invented).**
 - **Hitting lines (the ace seed, from Ukai's eyes):** approach a hair slow on the last 2 steps; clean plant, left knee straight over the toe; both arms up, the bow, hips-trunk-shoulder-arm, contact at the top in front of the right shoulder; cross kill "like a door slamming in an empty house"; 1 into the net (ran under it). **About 70% all week; Ukai had been "too busy looking at what the kid could see to look at what he could do."** Never asked his middle-school position. "Asahi was graduating in March." **"Is there a weight room at Karasuno?" "There's a room with some weights in it. Under the old gym. The baseball club used it, I think, before they moved." "Find out. When we get home."**
 - **Game 1, day 6 vs Ubugawa: lost 23-25.** Kiyose on the wing in Tanaka's spot, whole set. Tanaka: 2 seconds of quiet, the grin, the slap: "Don't be bad." "I'll try not to, senpai." "If you're bad I'm going in." Rule: "Hand up, you come off."
-- **What Ukai saw:** Ubugawa hid #9 near the net. **Sho served their ace #1 (deep on the left of the passing line) to make him pass; late out to the antenna; setter went middle; Tsukishima blocked.** Ukai explains: "If the ace passes, he's late to hit, or he's tired when he hits... your first serve at a team you don't know, you go at the guy who's going to hit next." "I didn't teach him that." **Back row: off the outside edge of Tsukishima's block; 2 balls off Tsukishima's hands came to him. Front row vs Ubugawa's right side: early once (hit over), then waited a beat and a half; soft block up to Noya ("Nice touch!").** (11-13 setting beat cut, Dec 12, Ganesh: Sho doesn't set in this game.) **15-18: Noya's blind save to the left antenna; full swing into a triple block, stuffed (15-19); looked at the blockers; 3 rallies later, a good high ball: tooled off the end blocker's little finger.** Tanaka: "OFF THE HAND! THAT'S HOW YOU DO IT, KIYOSE!" ... "I'm still taking it back." Ukai remembers earlier tools (Date Tech after Aone's stuffs; Oikawa at 24-23). (The out-of-system KILL stays for ch 50-51.)
-- **21-22:** the stop (heels down), 2 steps before #1 hit, perfect dig; long rally lost, 21-23. **Sho's right hand came up halfway and hung.** Tanaka already at the sub zone with the paddle ("I'll be watching for it", June). **"But the hand had stopped halfway." (Dec 12: the quoted rule line cut; "A hand all the way up meant off, no questions.")"** Ukai at the line, low so only Sho heard: **"Oi. Kiyose... Burning?"** Ukai watched him check and let him take his time (till comparison cut Dec 12). **"...No." (surprised at his own hand) "Then stay on."** Tanaka sat back down. Ukai's hand not steady with the cigarette.
-- End: 21-23, 21-24, then 23-24 (Asahi swing off Sho's pass on the 21-24 serve receive, 22-24; Tsukishima block on Karasuno's serve, 23-24), Karasuno serving at 23-24; Ubugawa's #1 hit the last ball at Sho, hard; good dig to Kageyama; Hinata (eyes open) into the block: 23-25. Up the hill.
+- **What Ukai saw:** Ubugawa hid #9 near the net. **Nagi served their ace #1 (deep on the left of the passing line) to make him pass; late out to the antenna; setter went middle; Tsukishima blocked.** Ukai explains: "If the ace passes, he's late to hit, or he's tired when he hits... your first serve at a team you don't know, you go at the guy who's going to hit next." "I didn't teach him that." **Back row: off the outside edge of Tsukishima's block; 2 balls off Tsukishima's hands came to him. Front row vs Ubugawa's right side: early once (hit over), then waited a beat and a half; soft block up to Noya ("Nice touch!").** (11-13 setting beat cut, Dec 12, Ganesh: Nagi doesn't set in this game.) **15-18: Noya's blind save to the left antenna; full swing into a triple block, stuffed (15-19); looked at the blockers; 3 rallies later, a good high ball: tooled off the end blocker's little finger.** Tanaka: "OFF THE HAND! THAT'S HOW YOU DO IT, KIYOSE!" ... "I'm still taking it back." Ukai remembers earlier tools (Date Tech after Aone's stuffs; Oikawa at 24-23). (The out-of-system KILL stays for ch 50-51.)
+- **21-22:** the stop (heels down), 2 steps before #1 hit, perfect dig; long rally lost, 21-23. **Nagi's right hand came up halfway and hung.** Tanaka already at the sub zone with the paddle ("I'll be watching for it", June). **"But the hand had stopped halfway." (Dec 12: the quoted rule line cut; "A hand all the way up meant off, no questions.")"** Ukai at the line, low so only Nagi heard: **"Oi. Kiyose... Burning?"** Ukai watched him check and let him take his time (till comparison cut Dec 12). **"...No." (surprised at his own hand) "Then stay on."** Tanaka sat back down. Ukai's hand not steady with the cigarette.
+- End: 21-23, 21-24, then 23-24 (Asahi swing off Nagi's pass on the 21-24 serve receive, 22-24; Tsukishima block on Karasuno's serve, 23-24), Karasuno serving at 23-24; Ubugawa's #1 hit the last ball at Nagi, hard; good dig to Kageyama; Hinata (eyes open) into the block: 23-25. Up the hill.
 - **Between the games (Dec 12, the team's third of the chapter):** Tanaka came up the hill last, legs gone, and asked Ukai: "Coach. What do I need to do?" Ukai: "Your cross is the best on this team... Give me a line they have to respect, and they can't sit on your cross any more." "One a game, to start. A real one, hit hard. A tip doesn't count." Tanaka: "I'm getting it back, Coach. One step at a time." Ukai wrote *Tanaka: line* on the clipboard. **Asahi's jump serve:** about 1 in 3 went where he meant; Ubugawa's coach told Ukai to make him toss with his hitting hand only, a bit lower, with spin; the 11th went in hard and flat; Ukai: "You're my ace, Asahi. Whatever else happens this year. An ace serves like that." **Noya's jump sets** (Dec 12, V045-04): Tanaka hitting for him, half the sets short; "When it's bad, you tell me it's bad! Don't just hit it!" **Suga** took over from Tanaka: "Higher, Noya... I'm a setter. I know what I'm owed."; to Kageyama: "Don't get comfortable. I haven't given up that spot." Kageyama bowed; no game for Suga on the clipboard this week (Dec 12, Ganesh call 3). **Tsukishima** waited and went late in game 2; Takeda: he was with Kuroo in the old gym until late; Ukai wrote *Tsukishima* under *Tanaka*.
 - **Game 2 vs Shinzen: at 8-12, Ukai's timeout tells them to keep using the new quick in games (canon: they kept trying it at camp; Dec 12, Ganesh, replaces the old ban):** "It's not ready... So keep using it... It'll go in the net. We'll lose... You lose a game here, you run a hill. You lose a game at the Spring High, you go home. I'd rather you ran the hill." "Yes, Coach" together, glaring. **Lost 20-25** (Karasuno still winless at camp; the 1st win is ch 48).
-- **Night, vending machines, Takeda:** "It's IQ." ... **"And an arm... He's a wing spiker, sensei. I've had him in the wrong box all summer... (Dec 12, reader batch 9: "He's an ace" cut so the word stays Sho's own in ch 47)... He needs five kilos... Legs, shoulders. A year of somebody putting bad balls up for him. And the weight room."** "I'll find the key." "That's on me." Ikkei's line ("*That one sees the hit before the hitter does*"), worked on for 3 weeks: "He'd have seen the arm too, from the door."
-- **Nekomata (cardigan):** "I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape." Ukai: "His doctor gives him two hours of screen time a day. Don't use them all." "Half an hour. I promise." Nekomata stood in the 3rd gym doorway watching, like Ikkei. Ukai stayed put. **He'll tell Sho at home, in the room under the old gym, with the key: "*You're a wing spiker. Act like it.*"** "The key. Don't forget." "I won't."
+- **Night, vending machines, Takeda:** "It's IQ." ... **"And an arm... He's a wing spiker, sensei. I've had him in the wrong box all summer... (Dec 12, reader batch 9: "He's an ace" cut so the word stays Nagi's own in ch 47)... He needs five kilos... Legs, shoulders. A year of somebody putting bad balls up for him. And the weight room."** "I'll find the key." "That's on me." Ikkei's line ("*That one sees the hit before the hitter does*"), worked on for 3 weeks: "He'd have seen the arm too, from the door."
+- **Nekomata (cardigan):** "I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape." Ukai: "His doctor gives him two hours of screen time a day. Don't use them all." "Half an hour. I promise." Nekomata stood in the 3rd gym doorway watching, like Ikkei. Ukai stayed put. **He'll tell Nagi at home, in the room under the old gym, with the key: "*You're a wing spiker. Act like it.*"** "The key. Don't forget." "I won't."
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (3:40, 5:30, 9:20), scores and jersey numbers (#1, #9, 13). Line edits: "the kid had pointed from the bench at Nekoma's back row" (was "muttered on the bench about"; ch 17 has no spoken line); "because of 21-20 in the second set" (was "21 all in the 2nd set"; ch 29 and ch 33); "First tempo. Hinata, you jump when the ball's in Kageyama's hands" (first use of the term; Ukai's own sentence explains it; was "you go when"); the 23-24 rally: Karasuno had won the point before, so it served, and Ubugawa's #1 "hit the last ball at Kiyose, hard. He dug it, a good dig, to Kageyama" (was "Ubugawa served the last ball at Kiyose, a big jump serve. He passed it"); "But the rule was shoulder height, and the hand had stopped halfway." (negative parallelism); "looked at the three blockers, the way he'd looked" (tic "for a second" cut); "went completely still, heels down, the way the notebook said he did. Nekoma's setter had spotted it in Tokyo." (was "for a piece of a second" and "the way Nekoma's setter had read in Tokyo"); "Nekomata stayed in the doorway, the way old coaches did." (was "He didn't go in. He just stood there"); the recalled rule ends "No argument, and I don't ask you anything in front of anybody." (ch 33's words).
-- The eye is grounded (Dec 4 rule): Ukai POV, so the eye stays invisible. Ukai sees only the outside of it: the stop (heels down), two steps before #1 hit, the dig. No image, no "ghost". Sho's own account of the eye firing in this game is ch 46's (to Mio).
+- The eye is grounded (Dec 4 rule): Ukai POV, so the eye stays invisible. Ukai sees only the outside of it: the stop (heels down), two steps before #1 hit, the dig. No image, no "ghost". Nagi's own account of the eye firing in this game is ch 46's (to Mio).
 - Cultural and volleyball first uses: "first tempo" is not used (the Dec 12 timeout says "the new quick"; Ukai's old explaining line went with it). Everything else was explained earlier (futon ch 16, miso ch 2, sensei ch 6, float ch 4, quick ch 4, free ball ch 4, substitution zone and paddle ch 23, set point ch 5, hitting line ch 13, wing spiker ch 1, "the old cat" ch 13, the hill ch 43, Spring High ch 35); "triple block" follows "three Ubugawa blockers" in the line before; the tool is described in the same sentence.
 - Editorial pass, attempt 2 (checker): first tempo explained once, by Ukai ("First tempo. Hinata, you jump when..."); "Nekomata stayed in the doorway, the way old coaches did."; "Last week he'd lined up straight in front of the hitter, like most diggers."; "Nekoma's setter had spotted it in Tokyo."; cut "His face looked as if somebody had taken something off him, which somebody had."; "a Kiyose pass that let Asahi swing and a Tsukishima block" (order fixed: the pass is serve receive at 21-24); Ikkei at the net "exactly like this, watching." (was "saying nothing and seeing everything").
-- Next: Ch 46 "All of it" (Sho): day 7: Nekomata's tape after lunch ("You'd make a fine analyst." "I'd rather play."); Akaashi sets for him and teaches him to decide late at the top (hitting, not setting; Sho never sets, Dec 12); the 9:30 call where he tells Mio all of it (including the hand that went halfway up on its own, "No", staying on; playing the wing). The weight-room news is Ukai's to deliver at home (not in ch 46).
+- Next: Ch 46 "All of it" (Nagi): day 7: Nekomata's tape after lunch ("You'd make a fine analyst." "I'd rather play."); Akaashi sets for him and teaches him to decide late at the top (hitting, not setting; Nagi never sets, Dec 12); the 9:30 call where he tells Mio all of it (including the hand that went halfway up on its own, "No", staying on; playing the wing). The weight-room news is Ukai's to deliver at home (not in ch 46).
 - Medium editorial pass (Dec 10): light line edits in narration only (filler gestures, fragment runs and anaphora joined into sentences, a few turn shapes and decorative phrases cut, small grammar fixes); no scene, score, rally, rule or fact changed; every quoted line above, Ikkei's line and the italic thoughts untouched.
 
 ## Chapter 46: All of it
 
-At lunch on the seventh day Ukai stopped beside Sho's chair with his tray.
+At lunch on the seventh day Ukai stopped beside Nagi's chair with his tray.
 
 "Nekomata-sensei wants you," he said. "Half an hour, after you've eaten. The staff room. He's got tape. Half an hour. Then you come back to me."
 
 "Yes, Coach."
 
-Ukai went on to his seat. Tanaka, opposite, leaned over his rice and said in a low thrilled voice, "Nekoma's coach? What did you DO?" and Sho said he didn't know, which was true.
+Ukai went on to his seat. Tanaka, opposite, leaned over his rice and said in a low thrilled voice, "Nekoma's coach? What did you DO?" and Nagi said he didn't know, which was true.
 
 ---
 
@@ -3537,29 +3537,29 @@ It was a small room on the ground floor of Shinzen's main building, with a long 
 
 Kenma sat on the floor in the corner, against the wall, with his console on his knees.
 
-Kenma looked up when Sho came in behind Nekomata. He looked at Sho's face, then down at Sho's feet, and went back to the console.
+Kenma looked up when Nagi came in behind Nekomata. He looked at Nagi's face, then down at Nagi's feet, and went back to the console.
 
 "Kozume likes it in here," said Nekomata, pulling out two chairs in front of the television. "It's cool and nobody shouts. Sit."
 
-Sho sat. Nekomata sat beside him with the remote, a small old man in a cardigan who smelled of mint sweets and the gym, and pressed play.
+Nagi sat. Nekomata sat beside him with the remote, a small old man in a cardigan who smelled of mint sweets and the gym, and pressed play.
 
 ---
 
-It was Karasuno against Ubugawa, yesterday's first game, filmed high and from the side. One of Nekoma's first years had been up in the gallery with the camera; Sho remembered seeing him there, a small boy with his elbows on the rail.
+It was Karasuno against Ubugawa, yesterday's first game, filmed high and from the side. One of Nekoma's first years had been up in the gallery with the camera; Nagi remembered seeing him there, a small boy with his elbows on the rail.
 
 "Their #1," said Nekomata. "Watch him."
 
-On the screen Sho watched himself, a small figure in black at the end line, serve a plain float at #1's chest. #1 passed it, and then had to turn and run out to the antenna, late, and Ubugawa's setter looked at him and set the middle instead.
+On the screen Nagi watched himself, a small figure in black at the end line, serve a plain float at #1's chest. #1 passed it, and then had to turn and run out to the antenna, late, and Ubugawa's setter looked at him and set the middle instead.
 
 Nekomata paused it.
 
 "Why him?"
 
-"So he has to pass," said Sho. "Then he's late to hit."
+"So he has to pass," said Nagi. "Then he's late to hit."
 
 "Hm." Play. "And this."
 
-Then the soft block, from the side. Sho watched himself wait at the net, a beat and a half, his hands up and his knees bent, and then go up late with his hands angled back, and the ball go up off them into his own court, to Nishinoya.
+Then the soft block, from the side. Nagi watched himself wait at the net, a beat and a half, his hands up and his knees bent, and then go up late with his hands angled back, and the ball go up off them into his own court, to Nishinoya.
 
 "Who taught you to wait?"
 
@@ -3575,13 +3575,13 @@ He took the tape out and put another in.
 
 ---
 
-This one Sho hadn't played in. Fukurodani against Shinzen, from the third day, the same high angle.
+This one Nagi hadn't played in. Fukurodani against Shinzen, from the third day, the same high angle.
 
 Nekomata played a few seconds, a serve going up, a pass coming off somebody's arms, and paused it with the ball in the air.
 
 "Well?"
 
-"Middle," said Sho. "Akaashi-san's hips are square and their middle's already in the air."
+"Middle," said Nagi. "Akaashi-san's hips are square and their middle's already in the air."
 
 Play. Middle.
 
@@ -3603,39 +3603,39 @@ Tip.
 
 Line.
 
-It went on. Nekomata paused, and Sho called it, and Nekomata played, and it was right, and right, and once wrong, and right. Somewhere around the eighth call Sho noticed that he was sitting forward on the chair with his elbows on his knees and his chin out toward the little screen, and that the room had gone quiet apart from the air conditioner, and that he was enjoying himself. Enjoying it the way he'd enjoyed it for eight years, alone, at night, with a cold coffee going colder beside the keyboard.
+It went on. Nekomata paused, and Nagi called it, and Nekomata played, and it was right, and right, and once wrong, and right. Somewhere around the eighth call Nagi noticed that he was sitting forward on the chair with his elbows on his knees and his chin out toward the little screen, and that the room had gone quiet apart from the air conditioner, and that he was enjoying himself. Enjoying it the way he'd enjoyed it for eight years, alone, at night, with a cold coffee going colder beside the keyboard.
 
 His thumb was moving against his knee, a small movement back and forth. He looked down at it. It was the movement his thumb made on a rewind button.
 
 He sat back in the chair and put both hands flat on his thighs.
 
-Nekomata had paused the tape again with the ball in the air, and this time he was looking sideways at Sho.
+Nekomata had paused the tape again with the ball in the air, and this time he was looking sideways at Nagi.
 
 "You'd make a fine analyst," said Nekomata.
 
 In the corner, Kenma's console made a small chiming sound and stopped, as if he'd paused it too.
 
-"Thank you, sir," said Sho. "I'd rather play."
+"Thank you, sir," said Nagi. "I'd rather play."
 
 Nekomata looked at him a little longer. Then he smiled, all his wrinkles at once, and pressed the button, and the screen went blue.
 
-"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I told my boys that lookers get tired. Watching takes it out of you." He glanced at Sho's face, at his eyes, the way a doctor does. "You don't look tired."
+"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I told my boys that lookers get tired. Watching takes it out of you." He glanced at Nagi's face, at his eyes, the way a doctor does. "You don't look tired."
 
 "I'm not, sir."
 
 "Hm," said Nekomata, and put the camcorder in its case. "Half an hour. I promised your coach. Off you go."
 
-Sho stood up and bowed. At the door he heard Kenma's voice from the corner, flat, with his eyes still on the console.
+Nagi stood up and bowed. At the door he heard Kenma's voice from the corner, flat, with his eyes still on the console.
 
 "Your stop's different."
 
-Sho turned around.
+Nagi turned around.
 
 "It used to be a dot," said Kenma. "Now it's a circle. I know you'll stop somewhere in it. I don't know where." He pressed a button. "It's annoying."
 
-"Thank you," said Sho.
+"Thank you," said Nagi.
 
-"You say that a lot," said Kenma, still playing, and Sho went out into the heat.
+"You say that a lot," said Kenma, still playing, and Nagi went out into the heat.
 
 ---
 
@@ -3643,15 +3643,15 @@ Karasuno played four games that afternoon and lost all four, two of them by only
 
 Hinata and Kageyama ran the new quick in games, the way Coach had said, and it went into the net, a lot. In the evening, before dinner, the two of them went off to a corner of the main gym to run it again, eyes open, and counted out loud, and shouted at each other, and ran it again.
 
-Sho played the wing for a whole set against Nekoma.
+Nagi played the wing for a whole set against Nekoma.
 
-It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
+It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Nagi's corner on purpose, and never sent it anywhere Nagi had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama set him high and outside, and Sho went up already knowing where the ball was going. He'd picked the line on his second step, because Akaashi, at the end of Fukurodani's block, was leaning in toward Hinata, and the line was open.
+In the third game, against Fukurodani, Kageyama set him high and outside, and Nagi went up already knowing where the ball was going. He'd picked the line on his second step, because Akaashi, at the end of Fukurodani's block, was leaning in toward Hinata, and the line was open.
 
 At the top, Akaashi slid one step back along the net and put both hands into the line.
 
-Sho hit the ball straight into them. It came back down at his feet before he'd landed.
+Nagi hit the ball straight into them. It came back down at his feet before he'd landed.
 
 He stood and looked at the spot on the floor where it had hit. He'd made up his mind before he jumped, and it had shown all the way up, in his hips and his shoulders and the way his arm came through. Akaashi had read it in one step.
 
@@ -3659,9 +3659,9 @@ On the other side of the net, Akaashi was looking at him.
 
 ---
 
-Sho had told Ukai at lunch, before the staff room, because that was the rule now. Ukai had listened to all three of Bokuto's tells, grunted, and said, "We don't see them till Tokyo. Spend it." So Sho asked at 6:15, after the last hill, when everybody else was going to the baths.
+Nagi had told Ukai at lunch, before the staff room, because that was the rule now. Ukai had listened to all three of Bokuto's tells, grunted, and said, "We don't see them till Tokyo. Spend it." So Nagi asked at 6:15, after the last hill, when everybody else was going to the baths.
 
-Akaashi was in the corner of the main gym, alone, picking up stray balls and putting them in the basket, as he did every evening. Sho came across the empty court and picked up the ball nearest his feet and put it in the basket too.
+Akaashi was in the corner of the main gym, alone, picking up stray balls and putting them in the basket, as he did every evening. Nagi came across the empty court and picked up the ball nearest his feet and put it in the basket too.
 
 "Akaashi-san. Could you set for me? Twenty minutes, before the third gym. Only me, on the left." He bowed. "I'll pay."
 
@@ -3681,7 +3681,7 @@ Akaashi's face went still, the way it went still at the top of a set.
 
 Akaashi nodded, once.
 
-"And he stops saying your name," said Sho. "When he's happy, he calls *Akaashi!* for the set, every time. The rally before he goes quiet, he still calls for it, but he says *Here!* Or *Hey!* I counted. Against Ubugawa yesterday. On the second night in the third gym. On the first day, against us. Every time."
+"And he stops saying your name," said Nagi. "When he's happy, he calls *Akaashi!* for the set, every time. The rally before he goes quiet, he still calls for it, but he says *Here!* Or *Hey!* I counted. Against Ubugawa yesterday. On the second night in the third gym. On the first day, against us. Every time."
 
 The gym was very quiet. Outside, Tanaka was yelling about the bath.
 
@@ -3701,7 +3701,7 @@ Akaashi picked up a ball from the basket and turned it over in his hands, as he 
 
 ---
 
-Sho went and stood on the left, at the three-meter line.
+Nagi went and stood on the left, at the three-meter line.
 
 "You know how to hit," said Akaashi. "I watched yesterday. Today, against us, you'd picked the line before you jumped. I saw it in your hips." He held the ball up above his forehead. "So I'll set you, and when you're at the top I'll say one word, *line* or *cross*. Hit where I say. If you've already decided, you won't be able to."
 
@@ -3711,15 +3711,15 @@ Sho went and stood on the left, at the three-meter line.
 
 He'd hung a towel over the top of the net near the far antenna, where an outside blocker's hands would be. A ball that hit the towel was blocked.
 
-The first set was perfect, high and soft, coming down a forearm's length off the net exactly where Sho wanted it. He ran in and went up, and at the top, with his arm already back, Akaashi said, "Cross."
+The first set was perfect, high and soft, coming down a forearm's length off the net exactly where Nagi wanted it. He ran in and went up, and at the top, with his arm already back, Akaashi said, "Cross."
 
-Sho hit it down the line, into the towel. His arm was already on its way there when the word arrived.
+Nagi hit it down the line, into the towel. His arm was already on its way there when the word arrived.
 
 "You'd decided," said Akaashi. "Again."
 
 They did twenty, then twenty more, then a third twenty. Akaashi set and said one word at the top and very little else. "You decided." "Your shoulder told me." "Wait." "Better." Once, setting, he said quietly, "Bokuto-san decides at the top. Sometimes after it. That's why nobody can read him, and it's why he hits so many into the net."
 
-On the first twenty, six went where Akaashi said. On the second twenty, eleven. On the third, Sho counted for himself, and it was fourteen. Akaashi made him do one more, because the twentieth set had been a bad one, and on the twenty-first Akaashi said nothing, and Sho saw the towel at the top and hit around it. Fifteen.
+On the first twenty, six went where Akaashi said. On the second twenty, eleven. On the third, Nagi counted for himself, and it was fourteen. Akaashi made him do one more, because the twentieth set had been a bad one, and on the twenty-first Akaashi said nothing, and Nagi saw the towel at the top and hit around it. Fifteen.
 
 Akaashi caught the last ball as it came back off the wall and held it.
 
@@ -3729,9 +3729,9 @@ Akaashi caught the last ball as it came back off the wall and held it.
 
 Akaashi took the towel down off the net and folded it in half and then in half again.
 
-"*Here,*" he said quietly, half to himself. "Instead of *Akaashi.*" Then, to Sho: "How long have you been listening to hitters?"
+"*Here,*" he said quietly, half to himself. "Instead of *Akaashi.*" Then, to Nagi: "How long have you been listening to hitters?"
 
-"A long time," said Sho.
+"A long time," said Nagi.
 
 Akaashi nodded, the way he nodded at any useful answer, and went to find Bokuto.
 
@@ -3775,7 +3775,7 @@ Scratch. "Okay. Eyes."
 
 He sat with the phone against his ear. He'd decided on the hill, on the third time up, with his legs full of sand, that he would tell her.
 
-"No," said Sho. "Yesterday something happened that I didn't tell you."
+"No," said Nagi. "Yesterday something happened that I didn't tell you."
 
 The line went quiet.
 
@@ -3785,7 +3785,7 @@ The line went quiet.
 
 "Is that good?"
 
-"It's where I want to be," said Sho. "It's where I'm supposed to be. I've been passing all summer because I'm good at passing and the team needs it."
+"It's where I want to be," said Nagi. "It's where I'm supposed to be. I've been passing all summer because I'm good at passing and the team needs it."
 
 "That's not a reason," said Mio at once.
 
@@ -3817,7 +3817,7 @@ He heard her breathing.
 
 "You said all of it." Her voice had gone very small and very fierce. "You promised. After counts, if you tell me after. All of it. Or I win, and you owe me five puddings."
 
-"I know," said Sho. "You win. Five puddings."
+"I know," said Nagi. "You win. Five puddings."
 
 There was a long silence on the line. He could hear the television in the living room at home, low, and Mom saying something to Dad.
 
@@ -3867,13 +3867,13 @@ Scratch.
 
 He sat there and checked, properly, the way he'd checked for Coach.
 
-"That's all of it," said Sho.
+"That's all of it," said Nagi.
 
 ---
 
 He was still on the bench when Hinata came past at a run in his practice clothes, his hair wet from the bath and sticking up in every direction, heading across the dark grass toward the third gym.
 
-Hinata saw Sho and skidded to a stop.
+Hinata saw Nagi and skidded to a stop.
 
 "Kiyose! I asked Bokuto-san! At dinner! I asked him to teach me how to fight in the air, and he said YES! You go every night, right? Come on! Come and watch at least!"
 
@@ -3887,36 +3887,36 @@ The door of the third gym banged open, and Bokuto's voice came booming out into 
 
 Hinata turned and ran.
 
-Sho stayed on the bench, looking at the lit door. His shoulder ached.
+Nagi stayed on the bench, looking at the lit door. His shoulder ached.
 
 Then he got up and went to watch.
 
 **Continuity (ch 46)**
 
-- Sho POV, day 7 of the 8-day Shinzen camp. Status card removed Nov 22 (grounded tone). Growth on the page: Akaashi sets for Sho and calls *line* or *cross* at the top, 6/20, 11/20, 14/20 plus a redo = 15; "Your cross is ordinary now". (Dec 12, Ganesh: Sho never sets; the old setting lesson is gone.) No eye that day.
+- Nagi POV, day 7 of the 8-day Shinzen camp. Status card removed Nov 22 (grounded tone). Growth on the page: Akaashi sets for Nagi and calls *line* or *cross* at the top, 6/20, 11/20, 14/20 plus a redo = 15; "Your cross is ordinary now". (Dec 12, Ganesh: Nagi never sets; the old setting lesson is gone.) No eye that day.
 - **Lunch:** Ukai: "Nekomata-sensei wants you. Half an hour... He's got tape... Then you come back to me." Tanaka: "Nekoma's coach? What did you DO?"
-- **Staff room (air conditioning; TV on a trolley; camcorder; Kenma in the corner):** Tape 1: Karasuno vs Ubugawa, day 6, filmed from the gallery by a Nekoma 1st year (Nekoma has no manager). "Why him?" "So he has to pass. Then he's late to hit." The soft block ("Who taught you to wait?" "Nobody yet, sir. I'd jumped too early the time before."). The bad ball at the antenna; the triple block; the tool. **Nekomata: "I watched you swing at that triple block... that boy is either stupid or an ace... Then I watched this one."** (undecided aloud). Tape 2: **Fukurodani vs Shinzen, day 3 (a game Sho didn't play):** "Well?" calls with the ball paused: middle (Akaashi's hips), Shinzen #4 sulking gets an easy one, Bokuto tip (low elbow), line ("their libero's leaning that way"); right, right, once wrong, right. **Sho's thumb made the rewind motion; he sat back, hands flat.** **"You'd make a fine analyst." "Thank you, sir. I'd rather play."** "Good. So would I, at your age." **"In Tokyo I told my boys that lookers get tired... You don't look tired." "I'm not, sir." "Hm."** **Kenma: "Your stop's different... It used to be a dot. Now it's a circle. It's annoying." "Thank you." "You say that a lot."**
-- **Day 7 games:** 4 lost, 2 by 2 points; Tanaka yelled up the hill. Hinata and Kageyama ran the new quick in games (into the net, a lot) and again in a corner before dinner, counting out loud (theirs). **Sho on the wing a whole set vs Nekoma (his 2nd on the wing): 9 swings, 3 kills, 2 dug by Yaku, 2 blocked, 2 out (swung harder than the set deserved); served Kuroo to make him pass ("Notebook").** Kenma never sent a ball into his corner on purpose, or anywhere Sho had crossed out (Ikkei's tool). **Vs Fukurodani: Sho picked the line on his 2nd step (Akaashi leaning in toward Hinata); Akaashi slid back 1 step and stuffed it.** "Akaashi had read it in one step." Akaashi watched.
-- **Akaashi, 6:15 (picks up balls every evening):** "Could you set for me?... Only me, on the left... I'll pay." "Pay in what?" "Bokuto-san." Tells: shorter approach ("I know that one"); (Dec 12, reader batch 9: Akaashi already knew the *Here!* tell but thought it was only sometimes; Sho's count, "every time", is the payment) left hand to the hair (a nod); **"*Here!*" instead of "*Akaashi!*" the rally before he goes quiet (vs Ubugawa day 6; 2nd night in the 3rd gym; day 1 vs Karasuno). "I knew he did that. I thought it was only some of the time." "Every time I counted." ... "Every time." "Then I've paid."**
-- **Akaashi's lesson (hitting, not setting):** "Go and stand on the left." "You know how to hit. I watched yesterday. Today, against us, you'd picked the line before you jumped. I saw it in your hips." He sets; at the top he says *line* or *cross*; silence = "hit where the block isn't". Towel over the net near the far antenna = the outside blocker's hands. 1st ball: "Cross", Sho hits line into the towel ("You'd decided."). "You decided." "Your shoulder told me." "Wait." "Better." Bokuto "decides at the top. Sometimes after it... why nobody can read him, and why he hits so many into the net." 21st ball: no word, Sho sees the towel and hits around it. "Your shoulder will hurt tomorrow... Your cross is ordinary now. Your line will be bad for a year, because you like it too much and you pick it too early. For somebody who was passing all summer, ordinary is enough." **"*Here.* Instead of *Akaashi.* How long have you been listening to hitters?" "A long time."**
-- **9:30 call, "All of it":** scores; Nekomata ("You already do that." "Is it bad?" "It's a good job. You can do it till you're eighty... I said I'd rather play." "Good."); Akaashi ("ordinary"). Eyes: "Not today." **"Yesterday something happened that I didn't tell you":** the wing ("It's where I want to be. It's where I'm supposed to be... passing all summer because I'm good at passing" / Mio: "That's not a reason... You're good at maths. You don't do maths club."); stuffed then tooled; today 9 swings, 3 in. **The hand halfway up: "You told me the eye. Yesterday. You didn't tell me the hand... You promised... Or I win." "I know. You win. Five puddings."** (ch 33 terms.) "*Then stay on.*" **Mio: "So your hand's scared... Then tell it it's fine... And if it's not fine, put it all the way up." "Promise." "I promise."** Sendai image (gym, floor wax, a setter calling his name). **Notebook: *8. Hand goes up when he's scared. (GOOD)*** Sho laughed (moth in the face). **"Four puddings... Because you told me today. Today counts a bit."** "That's all of it."
-- **Hook:** Hinata (asked Bokuto himself at dinner; canon ch 91: Hinata goes to Bokuto; Bokuto's lessons to Hinata are Hinata's): "I asked him to teach me how to fight in the air, and he said YES!... three on three!" Bokuto: "HEY HEY HEY! KARASUNO'S 10! YOU CAME!" Sho's shoulder ached; he went to watch.
-- Ace path: Nekomata's "stupid or an ace"; Akaashi's "You know how to hit"; 2nd whole set on the wing (3/9); Sho to Mio: "It's where I'm supposed to be." Ukai hasn't told him yet; Sho first hears of the weight room under the old gym in ch 51, at camp.
-- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (6:15, 9:30), jersey numbers (#1, #4, 10) and Mio's eye number ("The doctor said 120.", ch 43). Mio says the notebook number aloud ("Eight," said Mio); the entry stays *8. Hand goes up when he's scared. (GOOD)*. Line edits: on the tape Sho watches himself "serve it" (was "hit it"); the triple block "the ball coming straight back down off their hands" (simile "like a stone" cut); "their libero's leaning that way" (was "cheating cross", jargon in Sho's mouth); "the way he'd enjoyed it for nine years, alone, at night, with a cold coffee going colder beside the keyboard" kept (number as word); "He looked at Sho." (tic "for a beat" cut); "and this time he was looking at Sho, sideways" (was "He didn't say 'Well?' this time. He was looking"); Kenma "You say that a lot," said Kenma, still playing (was "to the console"); Akaashi turns the ball over "as he had in the third gym, the night Bokuto sulked" (was "before he'd set Bokuto back to himself"); "*Here,*" he said quietly, half to himself (was "to the towel").
-- The eye is grounded (Dec 4 rule): the eye doesn't fire in ch 46 (Mio: "Eyes." "Not today."). Sho tells Mio day 6's firing in plain words ("near the end. The eye came... It didn't hurt."). No image, no "ghost". Kenma's "dot" and "circle" describe Sho's stop on the court (ch 43: the heels come down in a wider place), not anything seen.
+- **Staff room (air conditioning; TV on a trolley; camcorder; Kenma in the corner):** Tape 1: Karasuno vs Ubugawa, day 6, filmed from the gallery by a Nekoma 1st year (Nekoma has no manager). "Why him?" "So he has to pass. Then he's late to hit." The soft block ("Who taught you to wait?" "Nobody yet, sir. I'd jumped too early the time before."). The bad ball at the antenna; the triple block; the tool. **Nekomata: "I watched you swing at that triple block... that boy is either stupid or an ace... Then I watched this one."** (undecided aloud). Tape 2: **Fukurodani vs Shinzen, day 3 (a game Nagi didn't play):** "Well?" calls with the ball paused: middle (Akaashi's hips), Shinzen #4 sulking gets an easy one, Bokuto tip (low elbow), line ("their libero's leaning that way"); right, right, once wrong, right. **Nagi's thumb made the rewind motion; he sat back, hands flat.** **"You'd make a fine analyst." "Thank you, sir. I'd rather play."** "Good. So would I, at your age." **"In Tokyo I told my boys that lookers get tired... You don't look tired." "I'm not, sir." "Hm."** **Kenma: "Your stop's different... It used to be a dot. Now it's a circle. It's annoying." "Thank you." "You say that a lot."**
+- **Day 7 games:** 4 lost, 2 by 2 points; Tanaka yelled up the hill. Hinata and Kageyama ran the new quick in games (into the net, a lot) and again in a corner before dinner, counting out loud (theirs). **Nagi on the wing a whole set vs Nekoma (his 2nd on the wing): 9 swings, 3 kills, 2 dug by Yaku, 2 blocked, 2 out (swung harder than the set deserved); served Kuroo to make him pass ("Notebook").** Kenma never sent a ball into his corner on purpose, or anywhere Nagi had crossed out (Ikkei's tool). **Vs Fukurodani: Nagi picked the line on his 2nd step (Akaashi leaning in toward Hinata); Akaashi slid back 1 step and stuffed it.** "Akaashi had read it in one step." Akaashi watched.
+- **Akaashi, 6:15 (picks up balls every evening):** "Could you set for me?... Only me, on the left... I'll pay." "Pay in what?" "Bokuto-san." Tells: shorter approach ("I know that one"); (Dec 12, reader batch 9: Akaashi already knew the *Here!* tell but thought it was only sometimes; Nagi's count, "every time", is the payment) left hand to the hair (a nod); **"*Here!*" instead of "*Akaashi!*" the rally before he goes quiet (vs Ubugawa day 6; 2nd night in the 3rd gym; day 1 vs Karasuno). "I knew he did that. I thought it was only some of the time." "Every time I counted." ... "Every time." "Then I've paid."**
+- **Akaashi's lesson (hitting, not setting):** "Go and stand on the left." "You know how to hit. I watched yesterday. Today, against us, you'd picked the line before you jumped. I saw it in your hips." He sets; at the top he says *line* or *cross*; silence = "hit where the block isn't". Towel over the net near the far antenna = the outside blocker's hands. 1st ball: "Cross", Nagi hits line into the towel ("You'd decided."). "You decided." "Your shoulder told me." "Wait." "Better." Bokuto "decides at the top. Sometimes after it... why nobody can read him, and why he hits so many into the net." 21st ball: no word, Nagi sees the towel and hits around it. "Your shoulder will hurt tomorrow... Your cross is ordinary now. Your line will be bad for a year, because you like it too much and you pick it too early. For somebody who was passing all summer, ordinary is enough." **"*Here.* Instead of *Akaashi.* How long have you been listening to hitters?" "A long time."**
+- **9:30 call, "All of it":** scores; Nekomata ("You already do that." "Is it bad?" "It's a good job. You can do it till you're eighty... I said I'd rather play." "Good."); Akaashi ("ordinary"). Eyes: "Not today." **"Yesterday something happened that I didn't tell you":** the wing ("It's where I want to be. It's where I'm supposed to be... passing all summer because I'm good at passing" / Mio: "That's not a reason... You're good at maths. You don't do maths club."); stuffed then tooled; today 9 swings, 3 in. **The hand halfway up: "You told me the eye. Yesterday. You didn't tell me the hand... You promised... Or I win." "I know. You win. Five puddings."** (ch 33 terms.) "*Then stay on.*" **Mio: "So your hand's scared... Then tell it it's fine... And if it's not fine, put it all the way up." "Promise." "I promise."** Sendai image (gym, floor wax, a setter calling his name). **Notebook: *8. Hand goes up when he's scared. (GOOD)*** Nagi laughed (moth in the face). **"Four puddings... Because you told me today. Today counts a bit."** "That's all of it."
+- **Hook:** Hinata (asked Bokuto himself at dinner; canon ch 91: Hinata goes to Bokuto; Bokuto's lessons to Hinata are Hinata's): "I asked him to teach me how to fight in the air, and he said YES!... three on three!" Bokuto: "HEY HEY HEY! KARASUNO'S 10! YOU CAME!" Nagi's shoulder ached; he went to watch.
+- Ace path: Nekomata's "stupid or an ace"; Akaashi's "You know how to hit"; 2nd whole set on the wing (3/9); Nagi to Mio: "It's where I'm supposed to be." Ukai hasn't told him yet; Nagi first hears of the weight room under the old gym in ch 51, at camp.
+- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (6:15, 9:30), jersey numbers (#1, #4, 10) and Mio's eye number ("The doctor said 120.", ch 43). Mio says the notebook number aloud ("Eight," said Mio); the entry stays *8. Hand goes up when he's scared. (GOOD)*. Line edits: on the tape Nagi watches himself "serve it" (was "hit it"); the triple block "the ball coming straight back down off their hands" (simile "like a stone" cut); "their libero's leaning that way" (was "cheating cross", jargon in Nagi's mouth); "the way he'd enjoyed it for nine years, alone, at night, with a cold coffee going colder beside the keyboard" kept (number as word); "He looked at Nagi." (tic "for a beat" cut); "and this time he was looking at Nagi, sideways" (was "He didn't say 'Well?' this time. He was looking"); Kenma "You say that a lot," said Kenma, still playing (was "to the console"); Akaashi turns the ball over "as he had in the third gym, the night Bokuto sulked" (was "before he'd set Bokuto back to himself"); "*Here,*" he said quietly, half to himself (was "to the towel").
+- The eye is grounded (Dec 4 rule): the eye doesn't fire in ch 46 (Mio: "Eyes." "Not today."). Nagi tells Mio day 6's firing in plain words ("near the end. The eye came... It didn't hurt."). No image, no "ghost". Kenma's "dot" and "circle" describe Nagi's stop on the court (ch 43: the heels come down in a wider place), not anything seen.
 - Cultural and volleyball first uses: Staff room, -sensei, -senpai, first years, the hill, the third gym, float, antenna, triple block, tool, wing, libero and quick were explained earlier. "Back set" is in the glossary (the old Akaashi line that explained it went with the setting lesson, Dec 12).
-- Next: Ch 47 "Owls and cats" (Sho): night 7, the 3rd gym; the canon 3v3 (canon lineups; Bokuto's feint and "use the block" lessons to Hinata are Hinata's); Sho watches; then (invented) a 2nd 3v3 where he plays on the map only ("3 people. I can hold 3.") and it's fun; late on things and laughs. Hinata: "What's yours?"
-- Medium editorial pass (Dec 10): filler gestures and a few decorative comparisons cut ("like a foghorn", "eyes went inward", "worse than the first and better"), choppy fragments joined, the set counts merged into one paragraph, and two unclear lines spelled out (who asks Akaashi at 6:15; what Sho had decided on the hill); every quoted line above, the set counts, the scores and the notebook entry untouched.
+- Next: Ch 47 "Owls and cats" (Nagi): night 7, the 3rd gym; the canon 3v3 (canon lineups; Bokuto's feint and "use the block" lessons to Hinata are Hinata's); Nagi watches; then (invented) a 2nd 3v3 where he plays on the map only ("3 people. I can hold 3.") and it's fun; late on things and laughs. Hinata: "What's yours?"
+- Medium editorial pass (Dec 10): filler gestures and a few decorative comparisons cut ("like a foghorn", "eyes went inward", "worse than the first and better"), choppy fragments joined, the set counts merged into one paragraph, and two unclear lines spelled out (who asks Akaashi at 6:15; what Nagi had decided on the hill); every quoted line above, the set counts, the scores and the notebook entry untouched.
 
 ## Chapter 47: Owls and cats
 
-There were six of them on the court when Sho came in at 9:40, and the court had been cut in half.
+There were six of them on the court when Nagi came in at 9:40, and the court had been cut in half.
 
 Somebody had dragged the net posts in, so the net ran across only half the old gym's floor, and the other half was empty boards with the moths' shadows going around on them. On one side of the half-net stood Bokuto, Akaashi and Hinata. On the other, Kuroo, Lev and Tsukishima.
 
 Tsukishima stood at the net beside Kuroo with his hands loose at his sides, as if he'd been coming here every night of his life.
 
-"13!" Bokuto saw Sho in the doorway and threw both arms in the air. "You came back! You're the audience! Every great match needs an audience! Sit there!" He pointed at the stage. Then he slapped his own chest, and Akaashi's shoulder, and the top of Hinata's head. "OWLS," he announced, "versus CATS!"
+"13!" Bokuto saw Nagi in the doorway and threw both arms in the air. "You came back! You're the audience! Every great match needs an audience! Sit there!" He pointed at the stage. Then he slapped his own chest, and Akaashi's shoulder, and the top of Hinata's head. "OWLS," he announced, "versus CATS!"
 
 "Why are we cats?" said Lev.
 
@@ -3928,17 +3928,17 @@ Tsukishima stood at the net beside Kuroo with his hands loose at his sides, as i
 
 "Don't call me that," said Tsukishima.
 
-Sho went and sat on the edge of the stage with his legs hanging over, beside the dusty red curtain with the dent in it. He'd left the notebook in the classroom, in his bag, under his towel. His shoulder ached from Akaashi's sets.
+Nagi went and sat on the edge of the stage with his legs hanging over, beside the dusty red curtain with the dent in it. He'd left the notebook in the classroom, in his bag, under his towel. His shoulder ached from Akaashi's sets.
 
 ---
 
 He'd played a game like this once, three against three, on a Saturday in April in the Second Gymnasium at Karasuno. Hinata and Kageyama and Tanaka on one side. On the other, Tsukishima, Yamaguchi, and him. It was the day the eye had opened for the first time, a blink early on Hinata's first real quick, and he'd dug a ball nobody should have dug and stood there afterward on the floor without the faintest idea what had happened.
 
-Tonight Tsukishima was on the other side of the net from Hinata again, and Sho was on the stage.
+Tonight Tsukishima was on the other side of the net from Hinata again, and Nagi was on the stage.
 
 Akaashi set Hinata.
 
-It was a high set, the kind that hangs at the top and waits for you, and Hinata ran in under it from the left and went up, and up, with his eyes wide open. Sho could see them from the stage. Hinata was looking at the net and at the three pairs of hands coming up across it: Kuroo's long careful ones, Lev's enormous wild ones, and Tsukishima's, quieter than both. It was the thing Hinata had shouted at Kageyama in the dark outside the gym three weeks ago, *I want to see what's in front of me*, and here it was in front of him, three people wide, and he could see all of it.
+It was a high set, the kind that hangs at the top and waits for you, and Hinata ran in under it from the left and went up, and up, with his eyes wide open. Nagi could see them from the stage. Hinata was looking at the net and at the three pairs of hands coming up across it: Kuroo's long careful ones, Lev's enormous wild ones, and Tsukishima's, quieter than both. It was the thing Hinata had shouted at Kageyama in the dark outside the gym three weeks ago, *I want to see what's in front of me*, and here it was in front of him, three people wide, and he could see all of it.
 
 He hit it as hard as he could, into the middle of them.
 
@@ -3952,15 +3952,15 @@ Akaashi's face didn't change. He walked over, picked up the ball and looked down
 
 Akaashi set him again. The wall went up. Hinata hit into it. The ball came down at his feet. Lev shouted with delight and Kuroo said "Nice, Lev," and Tsukishima came down off the block with his face shut, and Hinata picked himself up and went back to the left side, breathing hard, with his jaw set.
 
-The third time, before Akaashi could toss, Bokuto came over and crouched beside Hinata and said something, low, with his hands moving. Sho was too far away to hear most of it. He heard the end, because Bokuto's voice never stayed low for long: "...like you're going to smash it right through their faces! And then you don't!" One of Bokuto's hands made a fist, and then opened, and pushed forward, slowly, soft.
+The third time, before Akaashi could toss, Bokuto came over and crouched beside Hinata and said something, low, with his hands moving. Nagi was too far away to hear most of it. He heard the end, because Bokuto's voice never stayed low for long: "...like you're going to smash it right through their faces! And then you don't!" One of Bokuto's hands made a fist, and then opened, and pushed forward, slowly, soft.
 
-Sho looked away, at the moths going around the nearest light, and kept his eyes there until he heard Akaashi's hands on the ball.
+Nagi looked away, at the moths going around the nearest light, and kept his eyes there until he heard Akaashi's hands on the ball.
 
 ---
 
 Between rallies, on the other side of the net, Kuroo was talking to Tsukishima.
 
-Sho could see that much: Kuroo leaning in with his head down, and Tsukishima beside him with his arms folded, looking straight ahead at the tape, apparently not listening at all. Kuroo held up a flat hand and moved it, and said something, and Tsukishima's expression stayed exactly the same.
+Nagi could see that much: Kuroo leaning in with his head down, and Tsukishima beside him with his arms folded, looking straight ahead at the tape, apparently not listening at all. Kuroo held up a flat hand and moved it, and said something, and Tsukishima's expression stayed exactly the same.
 
 On the next rally, when Bokuto came in from the left, Tsukishima waited.
 
@@ -3970,7 +3970,7 @@ He waited longer than he had all night. Then he went up, late and soft, with his
 
 Tsukishima came down off the block as calm as ever.
 
-Sho breathed out.
+Nagi breathed out.
 
 He watched from the stage, rally after rally. Hinata got stuffed again, and got up again. Bokuto shouted at Lev to jump higher, which made Lev jump later. Kuroo lay laughing on his back on the floor after a dig. The smell of old wood and cut grass came in through the windows that didn't shut.
 
@@ -3978,15 +3978,15 @@ In the room with the monitors a good play had been a clip, something to cut and 
 
 ---
 
-At about 9:55 Hinata came and threw himself down on the stage beside Sho, flat on his back, soaked, his chest heaving.
+At about 9:55 Hinata came and threw himself down on the stage beside Nagi, flat on his back, soaked, his chest heaving.
 
 "Water," said Hinata.
 
-Sho passed him his bottle. Hinata sat up and drank half of it in one go and wiped his mouth on his arm.
+Nagi passed him his bottle. Hinata sat up and drank half of it in one go and wiped his mouth on his arm.
 
 "Three blockers," he said. "Did you see? Three! And I was looking at them the whole time. With my eyes open." He was grinning so wide it looked like it hurt. "They blocked me every time. But I *saw* them do it."
 
-He looked over at Sho, still breathing hard, with his hair stuck to his forehead in points.
+He looked over at Nagi, still breathing hard, with his hair stuck to his forehead in points.
 
 "Bokuto-san says everybody needs a weapon. A thing that's yours. His is everything, basically. He's like that." He held his own hand up in front of his face and looked at it, then closed it slowly and opened it again, the way Bokuto's hand had. "I'm getting mine tonight."
 
@@ -4002,7 +4002,7 @@ He couldn't say the eye. He had said it out loud to nobody but Mio, and even Mio
 
 "I'm good at receive," he started, and stopped. Hinata was looking at him the way he looked at a ball he was about to hit.
 
-Sho turned the bottle over in his hands. A moth landed on the back of his wrist and sat there, opening and closing its wings, and flew off again.
+Nagi turned the bottle over in his hands. A moth landed on the back of his wrist and sat there, opening and closing its wings, and flew off again.
 
 "The bad ball," he said.
 
@@ -4018,11 +4018,11 @@ Hinata stared at him for so long that the moths went around the light twice. The
 
 "I want that ball too!" Hinata sat bolt upright on the stage. "I'm going to be the ace! I'm going to be... we can't *both* have it!"
 
-Sho didn't answer that.
+Nagi didn't answer that.
 
 "HINATA!" Bokuto roared from the court. "OWLS! BACK! NOW!"
 
-Hinata bounced off the stage and ran. Halfway across the court he turned and ran backward, pointing at Sho. He opened his mouth to say something, then shut it and just kept pointing, fiercely, until he turned back.
+Hinata bounced off the stage and ran. Halfway across the court he turned and ran backward, pointing at Nagi. He opened his mouth to say something, then shut it and just kept pointing, fiercely, until he turned back.
 
 ---
 
@@ -4042,7 +4042,7 @@ Hinata landed and stared at it.
 
 "YOU DID IT!" Bokuto picked Hinata up around the middle and swung him in a circle. "THAT'S IT! THAT'S THE ONE!"
 
-On the stage, Sho found he was grinning so hard his face ached.
+On the stage, Nagi found he was grinning so hard his face ached.
 
 Tsukishima stood at the net and looked at the ball by the post, and then at Hinata, being swung around, and pushed his glasses up, and one corner of his mouth started to go up before he stopped it.
 
@@ -4052,15 +4052,15 @@ A few minutes later Tsukishima came down from a block and said, to nobody in par
 
 "NO!" said Bokuto. "We're not done! It's two games to two! We need a decider!" He looked around the gym wildly, at the empty half of the floor, at the door, at the stage.
 
-His eyes landed on Sho.
+His eyes landed on Nagi.
 
 "13! You're a cat now!"
 
-Sho looked at Tsukishima, who was putting on his tracksuit top beside the stage.
+Nagi looked at Tsukishima, who was putting on his tracksuit top beside the stage.
 
 "Go on," said Tsukishima, zipping it up. "He won't shut up otherwise."
 
-Sho got down off the stage and walked onto the court and stood at the net in Tsukishima's place, on Tsukishima's side, across from Hinata.
+Nagi got down off the stage and walked onto the court and stood at the net in Tsukishima's place, on Tsukishima's side, across from Hinata.
 
 ---
 
@@ -4076,31 +4076,31 @@ Akaashi served. Kuroo passed, Lev set it, high and drifting and much too far off
 
 Akaashi's next serve went off Lev's arms into the net. 0-2.
 
-Akaashi served at Sho, a float that dipped at the end, and Sho saw the toss and the shoulder and moved his feet first, while he was still watching. He stopped where the ball was going to land and watched it all the way onto his arms. It went up, soft, to Lev. Lev set it to Sho at the left.
+Akaashi served at Nagi, a float that dipped at the end, and Nagi saw the toss and the shoulder and moved his feet first, while he was still watching. He stopped where the ball was going to land and watched it all the way onto his arms. It went up, soft, to Lev. Lev set it to Nagi at the left.
 
-It was too tight to the net. Bokuto was there. Sho went up into it with his whole arm, and at the last instant took some of the arm off it, and rolled it over Bokuto's hands toward the back corner, deep, where nobody was.
+It was too tight to the net. Bokuto was there. Nagi went up into it with his whole arm, and at the last instant took some of the arm off it, and rolled it over Bokuto's hands toward the back corner, deep, where nobody was.
 
-Akaashi was there. Of course Akaashi was there; he'd seen Sho take the arm off, from all the way back. He dug it up, and Hinata ran under it and pushed it back over, and Kuroo dug that, and the rally went on, and on, the ball going over the net six times, until Bokuto finally hit one so hard it went through Lev's hands and into the curtain.
+Akaashi was there. Of course Akaashi was there; he'd seen Nagi take the arm off, from all the way back. He dug it up, and Hinata ran under it and pushed it back over, and Kuroo dug that, and the rally went on, and on, the ball going over the net six times, until Bokuto finally hit one so hard it went through Lev's hands and into the curtain.
 
-0-3. Sho stood at the net, breathing hard, and looked at the curtain, which had two dents in it now.
+0-3. Nagi stood at the net, breathing hard, and looked at the curtain, which had two dents in it now.
 
 He was late on Hinata.
 
-He'd known he would be. Hinata was faster than anything he'd stood in front of, Bokuto included, and too fast for his crossing-out. On a full court, behind a block, with Yaku's feet and Ikkei's way of reading, he could get there. Here, with only three on each side, Hinata was off the ground before Sho had finished crossing anything out, and the ball was down before Sho's heels were.
+He'd known he would be. Hinata was faster than anything he'd stood in front of, Bokuto included, and too fast for his crossing-out. On a full court, behind a block, with Yaku's feet and Ikkei's way of reading, he could get there. Here, with only three on each side, Hinata was off the ground before Nagi had finished crossing anything out, and the ball was down before Nagi's heels were.
 
 "HA!" said Hinata, landing.
 
-Sho got up off the floor.
+Nagi got up off the floor.
 
-A few rallies later they'd rotated; Sho was at the back now, behind Kuroo and Lev. He tried crossing Hinata out faster and was late again. The time after that, he gave up crossing Hinata out at all and just stood where Hinata had hit the last two, and Hinata hit it somewhere else, and Sho sat down on the floor where the ball had landed and stayed there, looking at the spot, until Lev asked if he was all right.
+A few rallies later they'd rotated; Nagi was at the back now, behind Kuroo and Lev. He tried crossing Hinata out faster and was late again. The time after that, he gave up crossing Hinata out at all and just stood where Hinata had hit the last two, and Hinata hit it somewhere else, and Nagi sat down on the floor where the ball had landed and stayed there, looking at the spot, until Lev asked if he was all right.
 
 He dug two of Bokuto's, standing at the edge of Kuroo's shadow. He blocked nothing all game, and of the four balls he hit, one went in. The Owls won it 15-9, and Bokuto ran a lap of the half court with his arms out like an aeroplane.
 
-Kuroo came over and stood beside Sho at the net post, getting his breath back, and watched Bokuto go around.
+Kuroo came over and stood beside Nagi at the net post, getting his breath back, and watched Bokuto go around.
 
 "You're different tonight, notebook," said Kuroo.
 
-"Am I?" said Sho.
+"Am I?" said Nagi.
 
 Kuroo tilted his head and looked at him sideways, trying to work out how. Then he gave up.
 
@@ -4110,13 +4110,13 @@ Kuroo tilted his head and looked at him sideways, trying to work out how. Then h
 
 Daichi came to the door at 10:15.
 
-He stood in the doorway with the corridor light behind him, the way he stood at the gym door at Karasuno at the end of evening practice, and looked at them all: at Hinata, who'd just been put down by Bokuto and was still vibrating; at Sho, sitting on the floor against the net post; at Tsukishima, who had apparently been leaving for fifteen minutes.
+He stood in the doorway with the corridor light behind him, the way he stood at the gym door at Karasuno at the end of evening practice, and looked at them all: at Hinata, who'd just been put down by Bokuto and was still vibrating; at Nagi, sitting on the floor against the net post; at Tsukishima, who had apparently been leaving for fifteen minutes.
 
 "Lights out," said Daichi, "was at ten."
 
 "Daichi-san!" Hinata ran at him. "Daichi-san! I did a feint! A real one! Over Tsukishima!"
 
-"Tell me tomorrow," said Daichi. "Bed." His eyes went past Hinata to Sho on the floor. "You too, Kiyose."
+"Tell me tomorrow," said Daichi. "Bed." His eyes went past Hinata to Nagi on the floor. "You too, Kiyose."
 
 "Yes, Captain."
 
@@ -4128,21 +4128,21 @@ Tomorrow was the last day. Four games: Shinzen, then Nekoma, then Ubugawa, and F
 
 **Continuity (ch 47)**
 
-- Sho POV, night 7 of the 8-day Shinzen camp, 9:40 to after 10:15. **No eye (left alone).** No status card.
-- **The canon 3v3 on a half court in the 3rd gym** (net posts dragged in): **Owls: Bokuto, Akaashi, Hinata. Cats: Kuroo, Lev, Tsukishima.** Bokuto: "OWLS versus CATS!" Lev: "Why are we cats?" Kuroo: "Because you're Nekoma. Keep up... Tonight he's a cat. Aren't you, Tsukki?" "Don't call me that." Sho on the stage edge beside the dented curtain; notebook left in his bag.
-- **April echo:** the Saturday 3v3 at Karasuno (Hinata, Kageyama, Tanaka vs Tsukishima, Yamaguchi, Sho), where the eye 1st opened on Hinata's 1st quick.
-- **Hinata's (canon, his):** eyes open, sees the 3 blockers ("*I want to see what's in front of me*", the fight two weeks ago, ch 41); stuffed ("a sound like a dropped book"); Akaashi: "Again?" "AGAIN!" Bokuto crouched and told him something (fist opening, pushing forward soft); Sho looked away at the moths.
-- **Tsukishima's (canon, his):** Kuroo talking to him between rallies (flat hand); next rally Tsukishima waited and soft-blocked Bokuto up to Kuroo. Bokuto: "HEY! He WAITED!" Sho breathed out. The monitors image: a good play was a clip; tonight "he didn't reach for a pen he didn't have."
-- **"What's yours?" (about 9:55):** Hinata on the stage with Sho's bottle: "They blocked me every time. But I *saw* them do it... Bokuto-san says everybody needs a weapon... His is everything, basically... I'm getting mine tonight." Sho can't say the eye; false start "I'm good at receive"; a moth on his wrist. **"The bad ball." "Huh?" "When it's all gone wrong. No setter. Somebody has to hit it." "That's the ace's ball." "Yes." "I want that ball too!... I'm going to be the ace!... we can't *both* have it!"** Sho didn't answer. Bokuto: "OWLS! BACK! NOW!" Hinata pointed at Sho, running backward.
-- **Hinata's feint (in the canon 3v3, Hinata's moment): Tsukishima waited "a beat longer, the way he had for Bokuto"; the feint went over his late block into the empty place between Tsukishima and Kuroo; Kuroo dived too late.** "I DID IT! BOKUTO-SAN!" "THAT'S THE ONE!" Tsukishima's mouth corner. Sho grinning on the stage.
-- **The decider (invented):** Tsukishima: "I'm done for tonight." Bokuto (2 games to 2): "13! You're a cat now!" Tsukishima: "Go on. He won't shut up otherwise." **Sho takes Tsukishima's place, across from Hinata.** "Three people, and he knew all three by heart." (Seijoh 12, Tokyo 6.) **He left the eye alone.** Rallies: Kuroo into Bokuto's block 0-1; Akaashi kept serving: his next serve off Lev's arms into the net, 0-2; **Sho passes Akaashi's float (feet first), Lev's tight set, Sho takes the arm off and rolls it deep; Akaashi digs it (saw the arm come off); long rally; Bokuto through Lev's hands into the curtain (2nd dent), 0-3. (No out-of-system kill: saved for ch 50-51.)** Late on Hinata every time ("HA!"); a few rallies later rotated to the back; sat on the floor looking at the spot ("Lev asked if he was all right"). **2 Bokuto digs at the edge of Kuroo's shadow; 0 blocks; 1 of 4 swings in. Owls won 15-9;** Bokuto's aeroplane lap. **Kuroo: "You're different tonight, notebook." "Am I?" "Dunno."**
+- Nagi POV, night 7 of the 8-day Shinzen camp, 9:40 to after 10:15. **No eye (left alone).** No status card.
+- **The canon 3v3 on a half court in the 3rd gym** (net posts dragged in): **Owls: Bokuto, Akaashi, Hinata. Cats: Kuroo, Lev, Tsukishima.** Bokuto: "OWLS versus CATS!" Lev: "Why are we cats?" Kuroo: "Because you're Nekoma. Keep up... Tonight he's a cat. Aren't you, Tsukki?" "Don't call me that." Nagi on the stage edge beside the dented curtain; notebook left in his bag.
+- **April echo:** the Saturday 3v3 at Karasuno (Hinata, Kageyama, Tanaka vs Tsukishima, Yamaguchi, Nagi), where the eye 1st opened on Hinata's 1st quick.
+- **Hinata's (canon, his):** eyes open, sees the 3 blockers ("*I want to see what's in front of me*", the fight two weeks ago, ch 41); stuffed ("a sound like a dropped book"); Akaashi: "Again?" "AGAIN!" Bokuto crouched and told him something (fist opening, pushing forward soft); Nagi looked away at the moths.
+- **Tsukishima's (canon, his):** Kuroo talking to him between rallies (flat hand); next rally Tsukishima waited and soft-blocked Bokuto up to Kuroo. Bokuto: "HEY! He WAITED!" Nagi breathed out. The monitors image: a good play was a clip; tonight "he didn't reach for a pen he didn't have."
+- **"What's yours?" (about 9:55):** Hinata on the stage with Nagi's bottle: "They blocked me every time. But I *saw* them do it... Bokuto-san says everybody needs a weapon... His is everything, basically... I'm getting mine tonight." Nagi can't say the eye; false start "I'm good at receive"; a moth on his wrist. **"The bad ball." "Huh?" "When it's all gone wrong. No setter. Somebody has to hit it." "That's the ace's ball." "Yes." "I want that ball too!... I'm going to be the ace!... we can't *both* have it!"** Nagi didn't answer. Bokuto: "OWLS! BACK! NOW!" Hinata pointed at Nagi, running backward.
+- **Hinata's feint (in the canon 3v3, Hinata's moment): Tsukishima waited "a beat longer, the way he had for Bokuto"; the feint went over his late block into the empty place between Tsukishima and Kuroo; Kuroo dived too late.** "I DID IT! BOKUTO-SAN!" "THAT'S THE ONE!" Tsukishima's mouth corner. Nagi grinning on the stage.
+- **The decider (invented):** Tsukishima: "I'm done for tonight." Bokuto (2 games to 2): "13! You're a cat now!" Tsukishima: "Go on. He won't shut up otherwise." **Nagi takes Tsukishima's place, across from Hinata.** "Three people, and he knew all three by heart." (Seijoh 12, Tokyo 6.) **He left the eye alone.** Rallies: Kuroo into Bokuto's block 0-1; Akaashi kept serving: his next serve off Lev's arms into the net, 0-2; **Nagi passes Akaashi's float (feet first), Lev's tight set, Nagi takes the arm off and rolls it deep; Akaashi digs it (saw the arm come off); long rally; Bokuto through Lev's hands into the curtain (2nd dent), 0-3. (No out-of-system kill: saved for ch 50-51.)** Late on Hinata every time ("HA!"); a few rallies later rotated to the back; sat on the floor looking at the spot ("Lev asked if he was all right"). **2 Bokuto digs at the edge of Kuroo's shadow; 0 blocks; 1 of 4 swings in. Owls won 15-9;** Bokuto's aeroplane lap. **Kuroo: "You're different tonight, notebook." "Am I?" "Dunno."**
 - **Daichi at 10:15: "Lights out was at ten."** Hinata: "I did a feint! A real one! Over Tsukishima!" "Tell me tomorrow. Bed... You too, Kiyose." Walk back: Hinata's invisible feint; Tsukishima: "We saw." Tomorrow (day 8): **Shinzen, Nekoma, Ubugawa, Fukurodani last. Karasuno winless all week.**
-- Ace path: "The bad ball... Somebody has to hit it." / "That's the ace's ball." Hinata wants it too (healthy rivalry). Sho's roll shot vs Bokuto.
-- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (9:40, 9:55, 10:15), Bokuto's jersey-number shout ("13!") and scores (0-1, 0-2, 0-3, 15-9). Line edits: "Somebody had dragged the net posts in" (was "net standards"); "\"Don't call me that,\" said Tsukishima." (was "to the net"); "\"Water,\" said Hinata." (the second "to the ceiling" cut; the first, "\"AGAIN!\" said Hinata, to the ceiling", stays); "his chest heaving" (was "chest going like a bellows"); "Hinata bounced off the stage and ran." (was "as if it had thrown him"); on the feint "Tsukishima waited a beat longer, the way he had for Bokuto" (was "the way Kuroo had told him": Sho never heard what Kuroo said); "A few minutes later Tsukishima came down" (was "10 minutes later", which made his fifteen minutes of leaving impossible before 10:15); the decider's second rally "Akaashi's next serve went off Lev's arms into the net. 0-2." (was "Lev served into the net": the Owls won the first rally, so they kept the serve); "A few rallies later they'd rotated" (was "They'd rotated by the next rally": the Cats only rotate after winning a rally on the Owls' serve). Score, Sho's numbers and the result unchanged.
+- Ace path: "The bad ball... Somebody has to hit it." / "That's the ace's ball." Hinata wants it too (healthy rivalry). Nagi's roll shot vs Bokuto.
+- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (9:40, 9:55, 10:15), Bokuto's jersey-number shout ("13!") and scores (0-1, 0-2, 0-3, 15-9). Line edits: "Somebody had dragged the net posts in" (was "net standards"); "\"Don't call me that,\" said Tsukishima." (was "to the net"); "\"Water,\" said Hinata." (the second "to the ceiling" cut; the first, "\"AGAIN!\" said Hinata, to the ceiling", stays); "his chest heaving" (was "chest going like a bellows"); "Hinata bounced off the stage and ran." (was "as if it had thrown him"); on the feint "Tsukishima waited a beat longer, the way he had for Bokuto" (was "the way Kuroo had told him": Nagi never heard what Kuroo said); "A few minutes later Tsukishima came down" (was "10 minutes later", which made his fifteen minutes of leaving impossible before 10:15); the decider's second rally "Akaashi's next serve went off Lev's arms into the net. 0-2." (was "Lev served into the net": the Owls won the first rally, so they kept the serve); "A few rallies later they'd rotated" (was "They'd rotated by the next rally": the Cats only rotate after winning a rally on the Owls' serve). Score, Nagi's numbers and the result unchanged.
 - The eye is grounded (Dec 4 rule): the eye doesn't fire in ch 47 ("He left the eye alone."). The April memory says only that the eye "opened" a blink early on Hinata's first real quick (ch 5); "three people, and he knew all three by heart" and "the whole of the far court sat in his head" are the map, not the eye. "His eyes had stopped working together" at Seijoh is the physical cost (ch 29). No image, no "ghost". Crossing out (Ikkei's tool) is named as such.
-- Cultural and volleyball first uses: "feint" is new to the book here (Hinata's "I did a feint!"); the walk back explains it in the scene ("the big swing and then the soft open hand at the top, pushing an invisible ball over an invisible block"). Already explained earlier, not glossed again: futons, -san, -senpai, float, roll (ch 14's roll shot), dig, soft block (shown on the ch 46 tape; ch 47 shows it again without the name), Kuroo's shadow (ch 44), crossing out (ch 42), the bad ball (said here in Sho's own words).
-- Next: Ch 48 "4 into 1" (Sho): day 8, game 1 vs Shinzen: **Karasuno's 1st win of the camp, 25-23 (user approved flip)**; Sho as the all-rounder (the dig, the call, the serve at the right man); eye and map agree on Shinzen's setter; **Tanaka finishes it.** 1 line of the ace.
-- Medium editorial pass (Dec 10): filler gestures trimmed (glasses on arrival, ball turned in hands, hands on knees, Daichi's folded arms, "walked back to his spot"), fragment runs joined into full sentences, the "faster than" triple and the "crossed out faster / still late" turn rewritten, one hedge cut, a few unclear lines made plainer (Tsukishima's mouth corner, Sho's feet-first pass); every quoted line above, every score and Sho's numbers untouched.
+- Cultural and volleyball first uses: "feint" is new to the book here (Hinata's "I did a feint!"); the walk back explains it in the scene ("the big swing and then the soft open hand at the top, pushing an invisible ball over an invisible block"). Already explained earlier, not glossed again: futons, -san, -senpai, float, roll (ch 14's roll shot), dig, soft block (shown on the ch 46 tape; ch 47 shows it again without the name), Kuroo's shadow (ch 44), crossing out (ch 42), the bad ball (said here in Nagi's own words).
+- Next: Ch 48 "4 into 1" (Nagi): day 8, game 1 vs Shinzen: **Karasuno's 1st win of the camp, 25-23 (user approved flip)**; Nagi as the all-rounder (the dig, the call, the serve at the right man); eye and map agree on Shinzen's setter; **Tanaka finishes it.** 1 line of the ace.
+- Medium editorial pass (Dec 10): filler gestures trimmed (glasses on arrival, ball turned in hands, hands on knees, Daichi's folded arms, "walked back to his spot"), fragment runs joined into full sentences, the "faster than" triple and the "crossed out faster / still late" turn rewritten, one hedge cut, a few unclear lines made plainer (Tsukishima's mouth corner, Nagi's feet-first pass); every quoted line above, every score and Nagi's numbers untouched.
 
 ## Chapter 48: 4 into 1
 
@@ -4154,7 +4154,7 @@ In the classroom, on the futons, in the dark, Hinata whispered across the gap.
 
 "Tomorrow. We're going to win one."
 
-Sho lay on his back and looked at the dark ceiling, at the faint gray square the window made on it.
+Nagi lay on his back and looked at the dark ceiling, at the faint gray square the window made on it.
 
 "Shinzen's first," he said.
 
@@ -4162,15 +4162,15 @@ Sho lay on his back and looked at the dark ceiling, at the faint gray square the
 
 "I know."
 
-Hinata was quiet for so long that Sho thought he'd gone to sleep. Then he heard him turn over, and settle, and breathe out, long and slow, the way he did when he'd decided something.
+Hinata was quiet for so long that Nagi thought he'd gone to sleep. Then he heard him turn over, and settle, and breathe out, long and slow, the way he did when he'd decided something.
 
 Near the door, in the dark, Tanaka said quite clearly in his sleep, "That's my spot," and then, "...rice," and was quiet.
 
-Sho lay with his aching fingers folded on his chest and listened to the cicadas start up again outside, and didn't count anything at all.
+Nagi lay with his aching fingers folded on his chest and listened to the cicadas start up again outside, and didn't count anything at all.
 
 ---
 
-On the last morning Yaku served ten at him at 6:05, and Sho passed ten, and Yaku served the eleventh at Lev's face and went on serving at Lev's face for the rest of the half hour.
+On the last morning Yaku served ten at him at 6:05, and Nagi passed ten, and Yaku served the eleventh at Lev's face and went on serving at Lev's face for the rest of the half hour.
 
 At breakfast Hinata ate four bowls of rice and said "Shinzen" between every one, the way he'd said "tempo" two weeks ago.
 
@@ -4178,13 +4178,13 @@ At 8:15 Ukai read the lineup in the corner of the main gym.
 
 "Kageyama. Hinata. Tsukishima. Daichi. Tanaka. Nishinoya." He paused. "Kiyose, Asahi's spot. Whole set."
 
-Asahi nodded at once. His back had been stiff since the sixth day, from three days of jump serves, and he'd told Ukai about it at dinner, which a year ago, Suga said later, he'd never have done. He put his big hand on Sho's shoulder on the way to the bench.
+Asahi nodded at once. His back had been stiff since the sixth day, from three days of jump serves, and he'd told Ukai about it at dinner, which a year ago, Suga said later, he'd never have done. He put his big hand on Nagi's shoulder on the way to the bench.
 
 "Um," said Asahi. "Borrow it."
 
 "Thank you, senpai."
 
-Tanaka was standing beside Sho with his chin up. He'd started every game all week except the one on the sixth day, when he'd sat on the bench with the paddle across his knees and watched somebody else play his spot.
+Tanaka was standing beside Nagi with his chin up. He'd started every game all week except the one on the sixth day, when he'd sat on the bench with the paddle across his knees and watched somebody else play his spot.
 
 "Same team today," said Tanaka. His eyes stayed on Shinzen, warming up across the net. "We've never beaten them."
 
@@ -4200,11 +4200,11 @@ Tanaka's jaw went tight. "There's no kind way to laugh at somebody," he said, an
 
 Shinzen was plain.
 
-That was the word Sho had for them, after a week. Nekoma read you. Fukurodani overpowered you. Ubugawa served you off the court. Shinzen did the ordinary things, receive and set and hit and block and cover, very well, every time, in the same order, without fuss, and waited for you to make a mistake. Against a team that was trying a lot of new things at once, which Karasuno was, that was usually enough.
+That was the word Nagi had for them, after a week. Nekoma read you. Fukurodani overpowered you. Ubugawa served you off the court. Shinzen did the ordinary things, receive and set and hit and block and cover, very well, every time, in the same order, without fuss, and waited for you to make a mistake. Against a team that was trying a lot of new things at once, which Karasuno was, that was usually enough.
 
 They'd beaten Karasuno twice already that week, mostly while Hinata and Kageyama hit the new quick into the net.
 
-Sho had watched their setter on Nekomata's tape and from the bench all week. He was a third year with tidy hands and a calm face, who set the ball the same way every time and liked to set his ace on the left when he was in trouble. The ace was tall and hit flat and hard. The right-side hitter was smaller and smarter. The libero was quick and cheated toward the ace, a step, every time the ace was in the front row.
+Nagi had watched their setter on Nekomata's tape and from the bench all week. He was a third year with tidy hands and a calm face, who set the ball the same way every time and liked to set his ace on the left when he was in trouble. The ace was tall and hit flat and hard. The right-side hitter was smaller and smarter. The libero was quick and cheated toward the ace, a step, every time the ace was in the front row.
 
 He had all six of Shinzen's players in his head before the first whistle and every one of them was plain.
 
@@ -4212,9 +4212,9 @@ He had all six of Shinzen's players in his head before the first whistle and eve
 
 The first point was Shinzen's. The second was Shinzen's.
 
-Their ace hit the third ball into the floor between Daichi and Sho, a flat hard cross. Sho had crossed out the line and stood in the strip that was left, and he was still half a step late, because the ace hit earlier than his approach said he would.
+Their ace hit the third ball into the floor between Daichi and Nagi, a flat hard cross. Nagi had crossed out the line and stood in the strip that was left, and he was still half a step late, because the ace hit earlier than his approach said he would.
 
-"Sorry," said Sho.
+"Sorry," said Nagi.
 
 "Mine," said Daichi, at the same time, and they both stood there and watched the ball roll.
 
@@ -4222,17 +4222,17 @@ Nishinoya, on his knees behind them, looked from one to the other and burst out 
 
 0-3.
 
-Sho looked at the ace again, and put the early hit in his head next to everything else. The next time the ace came in from the left, Sho moved half a beat sooner, feet first, Yaku's feet, while he was still looking, and the ball came at his chest, and he was there. It went up to Kageyama, soft. Kageyama set Tanaka, and Tanaka hit it into Shinzen's floor so hard the sound came back off the roof.
+Nagi looked at the ace again, and put the early hit in his head next to everything else. The next time the ace came in from the left, Nagi moved half a beat sooner, feet first, Yaku's feet, while he was still looking, and the ball came at his chest, and he was there. It went up to Kageyama, soft. Kageyama set Tanaka, and Tanaka hit it into Shinzen's floor so hard the sound came back off the roof.
 
 1-3.
 
-"YEAH!" said Tanaka. He turned around and found Sho and pointed at him, both arms. "NICE PASS!"
+"YEAH!" said Tanaka. He turned around and found Nagi and pointed at him, both arms. "NICE PASS!"
 
 ---
 
 It went the way games against Shinzen went: slowly, one point at a time, never more than two apart.
 
-Sho served at 6-7 and sent his float at Shinzen's right-side hitter, the smaller smarter one, in the front row, so he'd have to pass and then hit. The right-side hitter passed it and was late getting out to hit, so Shinzen's setter went to the ace instead. Tsukishima had been waiting all week for the ace to come to him. He waited one beat longer than the ace expected and went up late and soft, and the ball came off his hands and went straight up into Karasuno's court. Nishinoya dug it, and Kageyama put it straight back over on the second touch, and it dropped.
+Nagi served at 6-7 and sent his float at Shinzen's right-side hitter, the smaller smarter one, in the front row, so he'd have to pass and then hit. The right-side hitter passed it and was late getting out to hit, so Shinzen's setter went to the ace instead. Tsukishima had been waiting all week for the ace to come to him. He waited one beat longer than the ace expected and went up late and soft, and the ball came off his hands and went straight up into Karasuno's court. Nishinoya dug it, and Kageyama put it straight back over on the second touch, and it dropped.
 
 7-7.
 
@@ -4246,7 +4246,7 @@ A few rallies later Kageyama tried the new quick, and it hit the tape and fell b
 
 9-9.
 
-In the back row Sho called the short ones. "Short!" when Shinzen's setter dumped, and Daichi was there. "Tip!" once, over Hinata, and Noya was there.
+In the back row Nagi called the short ones. "Short!" when Shinzen's setter dumped, and Daichi was there. "Tip!" once, over Hinata, and Noya was there.
 
 In the front row he blocked Shinzen's left side, their ace, and waited, the way he'd learned to. Twice the ball came off his hands up into his own court. Once it went straight down, a stuff, the first block he'd ever put straight down at a camp, and Tanaka slapped the back of his head so hard it stung.
 
@@ -4258,17 +4258,17 @@ He hit, too. It was his third whole set on the wing, and Kageyama set him six ti
 
 ---
 
-At 13-13 Shinzen's coach changed something, and Sho saw it at once.
+At 13-13 Shinzen's coach changed something, and Nagi saw it at once.
 
 Shinzen's libero stopped cheating toward the ace.
 
 All game he'd been taking a step toward the ace's side whenever the ace was in the front row, the way he had all week. Now he stood square, in the middle of the back row, the way a libero stands when somebody has told him *they've noticed you leaning.*
 
-Sho looked at Ukai, on the bench.
+Nagi looked at Ukai, on the bench.
 
 Ukai was already looking at him. He lifted two fingers off his folded arm, pointed them at his own eyes and then, very slightly, at Shinzen's libero, and folded his arm again. *I saw it too.*
 
-Sho nodded back.
+Nagi nodded back.
 
 ---
 
@@ -4276,33 +4276,33 @@ They were level at 15, and at 18, and at 21.
 
 At 21-21 Tsukishima went up for a quick and Shinzen's middle went up with him, early, guessing, and got his hand on it, and the ball went straight up off his fingers. Daichi dug it. Kageyama set Tanaka, and Tanaka was blocked, and Noya dug the block, flat on his back, and the ball went up high and wild toward the antenna.
 
-Sho was at the net on the right and watched it go up. It was a bad ball, too tight and drifting, the kind he wanted, and it was going to the left antenna, the whole width of the court away from him, and Tanaka was already running for it.
+Nagi was at the net on the right and watched it go up. It was a bad ball, too tight and drifting, the kind he wanted, and it was going to the left antenna, the whole width of the court away from him, and Tanaka was already running for it.
 
 Tanaka took it at the antenna with two blockers in front of him and hit it straight through both of them, so hard that it went off the second blocker's wrist and into the floor behind him.
 
 22-21.
 
-Tanaka landed, and spun around, and roared, a sound with no words in it, and everyone on the Karasuno bench jumped up. At the net Sho found he was shouting too, without any words either.
+Tanaka landed, and spun around, and roared, a sound with no words in it, and everyone on the Karasuno bench jumped up. At the net Nagi found he was shouting too, without any words either.
 
 ---
 
-Shinzen came back, the way they always did. 22-22. 22-23, on a tip that dropped between Sho and Daichi, the same seam as the third point, and this time they both went and nearly collided and neither got it. Shinzen's bench went up. Their ace bent over at the net, breathing hard.
+Shinzen came back, the way they always did. 22-22. 22-23, on a tip that dropped between Nagi and Daichi, the same seam as the third point, and this time they both went and nearly collided and neither got it. Shinzen's bench went up. Their ace bent over at the net, breathing hard.
 
 23-23, on a Tsukishima quick that Shinzen's middle had stopped guessing at.
 
-The rotation brought Sho to the end line.
+The rotation brought Nagi to the end line.
 
 He served at the libero, square in the middle of the back row, and the libero passed it, a good pass, because he was a good libero. Shinzen's setter set the ace. Tsukishima got a hand on it; Daichi dug it; Kageyama set Tanaka on the left, and Tanaka hit it cross, hard, past the block and in.
 
-24-23. Sho's serve again.
+24-23. Nagi's serve again.
 
 ---
 
 Shinzen's coach called a timeout.
 
-Sho stood on the end line with the ball in his hands while the others went to the bench. He thought about the libero standing square now, in the middle of the back row. He thought about the right-side hitter, the smaller smarter one, who'd rotated to the right back and was standing beside the libero in the passing line, a step closer to him than usual. Two good passers, close together. And between them, the seam.
+Nagi stood on the end line with the ball in his hands while the others went to the bench. He thought about the libero standing square now, in the middle of the back row. He thought about the right-side hitter, the smaller smarter one, who'd rotated to the right back and was standing beside the libero in the passing line, a step closer to him than usual. Two good passers, close together. And between them, the seam.
 
-Tanaka came out of Karasuno's huddle before the whistle and walked down the side of the court to the end line, where he wasn't supposed to be, and stood next to Sho.
+Tanaka came out of Karasuno's huddle before the whistle and walked down the side of the court to the end line, where he wasn't supposed to be, and stood next to Nagi.
 
 "Kiyose."
 
@@ -4318,39 +4318,39 @@ The whistle went.
 
 ---
 
-Sho bounced the ball twice. He looked at the seam.
+Nagi bounced the ball twice. He looked at the seam.
 
 He tossed it and hit his plain float, the one that was worse than Yamaguchi's. It went over the net straight at the gap between the libero and the right-side hitter. Both of them moved, and both of them stopped for one beat, the beat of *mine* and *yours*. Then the libero went, a fraction late, and got it up off the net, high and outside, a long way from the setter.
 
 The setter ran.
 
-Sho came in off the end line into the middle of the back row and stopped.
+Nagi came in off the end line into the middle of the back row and stopped.
 
 He knew enough about Shinzen's setter to see where he could go from there. A ball that far off the net, high, outside, with the setter running: the quick was gone. You can't set a middle quick off a pass like that. The back set to the right was gone; the setter's shoulders were facing the wrong way and he'd be setting off one foot. The dump was gone; he was too far from the net. What was left was the ball a setter throws when he's in trouble. High, outside, to his ace, on the left. The one everybody can see coming.
 
 In his head he crossed out the rest of the court.
 
-At the net, Tsukishima had seen the same thing. He was already sliding out to the right, toward where Shinzen's ace was coming in, with Kageyama beside him. He went up late and soft with his hands angled, the way he'd learned last night. Sho moved to the edge of Tsukishima's shadow, the bit just off the outside hand, where Kuroo had told him the ball comes when a hitter tries to go around.
+At the net, Tsukishima had seen the same thing. He was already sliding out to the right, toward where Shinzen's ace was coming in, with Kageyama beside him. He went up late and soft with his hands angled, the way he'd learned last night. Nagi moved to the edge of Tsukishima's shadow, the bit just off the outside hand, where Kuroo had told him the ball comes when a hitter tries to go around.
 
 And the gym went quiet.
 
 It came on its own, the way you feel somebody sit down beside you on a bench, and it was looking at the same thing he was looking at.
 
-Everything about Shinzen's setter came at him at once as the setter hung in the air under the ball, and a blink before his hands moved, Sho knew where the set was going: high, out to the left side of the net, to their ace.
+Everything about Shinzen's setter came at him at once as the setter hung in the air under the ball, and a blink before his hands moved, Nagi knew where the set was going: high, out to the left side of the net, to their ace.
 
 The map had said the ace. The eye said the ace.
 
-Then the eye moved to the ace, and a blink early Sho knew what he would do. He would turn at the top and roll his wrist outward, soft, the way a clever hitter goes around a block that's waiting for him, so the ball would come off the outside edge of Tsukishima's hands. The map knew where that went.
+Then the eye moved to the ace, and a blink early Nagi knew what he would do. He would turn at the top and roll his wrist outward, soft, the way a clever hitter goes around a block that's waiting for him, so the ball would come off the outside edge of Tsukishima's hands. The map knew where that went.
 
-Sho was already there before the ace's hand touched the ball.
+Nagi was already there before the ace's hand touched the ball.
 
-The noise came back. The ball came off Tsukishima's fingertips, exactly where the map had said a ball off Tsukishima's fingertips would come, and dropped into Sho's arms, and he gave with it, soft, Yaku's give, down onto one knee, and it went up, high and slow, toward the net.
+The noise came back. The ball came off Tsukishima's fingertips, exactly where the map had said a ball off Tsukishima's fingertips would come, and dropped into Nagi's arms, and he gave with it, soft, Yaku's give, down onto one knee, and it went up, high and slow, toward the net.
 
 Toward Kageyama.
 
-Kageyama was landing from the block, off balance, on the wrong foot. He wasn't going to make it. Sho saw that from the back row, the way he'd seen everything in the last two seconds: Kageyama was a step and a half from the ball and falling, and the ball was coming down two meters off the net with nobody under it.
+Kageyama was landing from the block, off balance, on the wrong foot. He wasn't going to make it. Nagi saw that from the back row, the way he'd seen everything in the last two seconds: Kageyama was a step and a half from the ball and falling, and the ball was coming down two meters off the net with nobody under it.
 
-Sho was on one knee from the dig. From there he could see Daichi coming across from the left side of the back row, and Tanaka already backing off the net toward the left antenna.
+Nagi was on one knee from the dig. From there he could see Daichi coming across from the left side of the back row, and Tanaka already backing off the net toward the left antenna.
 
 "DAICHI-SAN! HIGH! LEFT!"
 
@@ -4372,45 +4372,45 @@ Then Hinata screamed, high and enormous, with no words in it, and the scream wen
 
 Tanaka had landed on the other side of the three-meter line and was standing with his arms straight out, both fists clenched, his head back, his mouth open. No sound was coming out of it. Then a sound came out of it, a roar so loud that players on the next court turned around.
 
-Sho got up off his knee in the middle of the back row and let his arms come down.
+Nagi got up off his knee in the middle of the back row and let his arms come down.
 
 His right hand had stayed at his side all game. He noticed that, and said under his breath to the hand, the way Mio had told him to: "It's fine."
 
 Then Tanaka hit him.
 
-It was a hug, technically. It came in at full speed from the side and lifted Sho off his feet and swung him around, and Tanaka, with no voice left after the roar, said into his ear, "Told you. If it came to me." His hands were shaking on Sho's back. Then Hinata hit them both from the other side and they all went down in a heap on the floor of Shinzen's main gym, with Noya landing on top, and Sho lay at the bottom with somebody's knee in his ribs and somebody's elbow in his ear, laughing so hard he couldn't breathe.
+It was a hug, technically. It came in at full speed from the side and lifted Nagi off his feet and swung him around, and Tanaka, with no voice left after the roar, said into his ear, "Told you. If it came to me." His hands were shaking on Nagi's back. Then Hinata hit them both from the other side and they all went down in a heap on the floor of Shinzen's main gym, with Noya landing on top, and Nagi lay at the bottom with somebody's knee in his ribs and somebody's elbow in his ear, laughing so hard he couldn't breathe.
 
 ---
 
-On the bench Ukai was sitting very still with the cigarette behind his ear. Sho could see him from the bottom of the pile, past Tanaka's shoulder. Ukai's face wasn't doing anything at all. Then it did something, at the very corner of his mouth, and he looked down at his knees and stayed like that.
+On the bench Ukai was sitting very still with the cigarette behind his ear. Nagi could see him from the bottom of the pile, past Tanaka's shoulder. Ukai's face wasn't doing anything at all. Then it did something, at the very corner of his mouth, and he looked down at his knees and stayed like that.
 
 Across the court, Shinzen's players were lining up at the end line.
 
-Sho got up out of the heap, slowly, and stood and watched them.
+Nagi got up out of the heap, slowly, and stood and watched them.
 
-They went to the hill. They went up it, all of them, the whole Shinzen team, running, while the rest of the camp watched from the gym door. Karasuno stood in a row on the grass and watched another team run their hill for the first time all week, and nobody cheered, because you don't, and Hinata held Sho's sleeve with one hand the whole time as if he might float off if he didn't.
+They went to the hill. They went up it, all of them, the whole Shinzen team, running, while the rest of the camp watched from the gym door. Karasuno stood in a row on the grass and watched another team run their hill for the first time all week, and nobody cheered, because you don't, and Hinata held Nagi's sleeve with one hand the whole time as if he might float off if he didn't.
 
 At the top Shinzen's ace stopped and turned around and looked back down the hill at them, at Tanaka, and raised one hand.
 
 Tanaka raised one back.
 
-Beside Sho, Ennoshita said, "I'll go and tell their coach. Kindly."
+Beside Nagi, Ennoshita said, "I'll go and tell their coach. Kindly."
 
 ---
 
 Nekoma were next. They were already warming up on the near court, red shirts in the morning light.
 
-Sho walked back toward the gym with the others, and at the door, where the shade started, somebody was sitting on the step with a game console in his lap.
+Nagi walked back toward the gym with the others, and at the door, where the shade started, somebody was sitting on the step with a game console in his lap.
 
 Kenma looked up.
 
-He looked at Sho's face first and then, as always, down at his feet.
+He looked at Nagi's face first and then, as always, down at his feet.
 
 "Next is us," said Kenma.
 
 "I know."
 
-Kenma kept looking at Sho's feet. Sho was standing in the doorway, easy, with his heels where they always were.
+Kenma kept looking at Nagi's feet. Nagi was standing in the doorway, easy, with his heels where they always were.
 
 "You won one," said Kenma. "Shoyo's going to be unbearable. And you still stop."
 
@@ -4418,31 +4418,31 @@ Then he got up, and put the console in his pocket, and went in to warm up.
 
 **Continuity (ch 48)**
 
-- Sho POV. Opens on night 7 in the classroom (the futon scene, moved here from the end of ch 47 on Dec 17 so WN 089 ends on "Karasuno hadn't won a game all week."), then day 8 (last day) of the Shinzen camp, game 1. **Karasuno's 1st win of the camp: 25-23 over Shinzen (user approved; flips canon).** The eye fired once, on its own, in agreement with the map (bible: "Eye and map agree on Shinzen's setter"). No status card.
+- Nagi POV. Opens on night 7 in the classroom (the futon scene, moved here from the end of ch 47 on Dec 17 so WN 089 ends on "Karasuno hadn't won a game all week."), then day 8 (last day) of the Shinzen camp, game 1. **Karasuno's 1st win of the camp: 25-23 over Shinzen (user approved; flips canon).** The eye fired once, on its own, in agreement with the map (bible: "Eye and map agree on Shinzen's setter"). No status card.
 - **Futons:** "Tomorrow. We're going to win one." "Shinzen's first." "We've never beaten Shinzen." "I know." Tanaka sleep-talking: "That's my spot... rice."
 - **Morning:** Yaku's 10 again at 6:05; Yaku served the 11th at Lev's face (approval). Hinata said "Shinzen" between bowls.
 - **Lineup (8:15):** Kageyama, Hinata, Tsukishima, Daichi, Tanaka, Noya (L); **Kiyose in Asahi's spot, whole set (his 3rd whole set on the wing).** Asahi's back stiff from 3 days of jump serves; he told Ukai at dinner (Suga: a year ago he'd never have). Asahi: "Um. Borrow it." (callback). Tanaka: "We've never beaten them... Not in the whole history of the whole camp. Ennoshita asked their coach." Ennoshita: "He laughed. Kindly." "There's no kind way to laugh at somebody."
 - **Shinzen (plain; invented players by role):** setter (3rd year, tidy hands, calm, sets the ace on the left when in trouble); ace (tall, flat hard hitter; hits earlier than his approach says); right-side hitter (smaller, smarter); libero (quick, cheats a step toward the ace when the ace is front row). Shinzen beat Karasuno twice earlier in the week (incl. day 6).
-- **Rallies:** 0-3 (ace's early cross; Sho half a step late; "Mine"/"Yours" with Daichi; Noya laughing). 1-3: Sho's pass, Tanaka kill ("NICE PASS!"). **6-7: Sho serves the right-side hitter in the front row ("so he'd have to pass and then hit"); setter goes to the ace; Tsukishima's late soft block up; Noya digs; Kageyama puts it straight back over on the second touch (7-7) ("NICE, TSUKISHIMA!"; Yamaguchi's face).** the new quick hit the tape; next rally Hinata's old quick, eyes shut, in, a few rallies later (9-9; Hinata is back row while Sho serves). Back-row calls ("Short!", "Tip!"); never calls Tsukishima's blocks. Front row: waited; 2 soft blocks up; **1 stuff (his 1st straight-down block at camp); Tanaka slapped his head.** **Hitting: 6 sets, 4 in (high hands, full swing), 1 tooled, 1 into the net (ran under it); Shinzen started double-blocking him; Kageyama went middle to Hinata.**
+- **Rallies:** 0-3 (ace's early cross; Nagi half a step late; "Mine"/"Yours" with Daichi; Noya laughing). 1-3: Nagi's pass, Tanaka kill ("NICE PASS!"). **6-7: Nagi serves the right-side hitter in the front row ("so he'd have to pass and then hit"); setter goes to the ace; Tsukishima's late soft block up; Noya digs; Kageyama puts it straight back over on the second touch (7-7) ("NICE, TSUKISHIMA!"; Yamaguchi's face).** the new quick hit the tape; next rally Hinata's old quick, eyes shut, in, a few rallies later (9-9; Hinata is back row while Nagi serves). Back-row calls ("Short!", "Tip!"); never calls Tsukishima's blocks. Front row: waited; 2 soft blocks up; **1 stuff (his 1st straight-down block at camp); Tanaka slapped his head.** **Hitting: 6 sets, 4 in (high hands, full swing), 1 tooled, 1 into the net (ran under it); Shinzen started double-blocking him; Kageyama went middle to Hinata.**
 - **13-13:** Shinzen's libero stopped cheating toward the ace (stood square). Ukai lifted 2 fingers.
-- **21-21:** Shinzen's middle touched Tsukishima's quick; Daichi dug; Tanaka blocked; Noya dug the block; **the bad ball went to the left antenna with Sho at the net on the far right; Tanaka took it and hit through 2 blockers (22-21). Prose: "It was a bad ball, too tight and drifting, the kind he wanted, and it was going to the left antenna... and Tanaka was already running for it." (The old quote "That was Tanaka's ball... Tanaka had wanted it more" is not in the prose; the prose wins.)** (The out-of-system kill for Sho is still saved for ch 50-51.)
-- 22-22; 22-23 (tip between Sho and Daichi, the same seam, near collision); 23-23 (Tsukishima quick, side-out); **rotation brings Sho to serve; 1st serve at the square libero, good pass, Tanaka cross: 24-23; Sho serves again.**
-- **Shinzen timeout:** Sho alone on the end line, thinking: the libero square now, the right-side hitter beside him; the seam ("And between them, the seam."; on the serve both passers stop "for one beat, the beat of *mine* and *yours*"). **Tanaka walked to the end line: "If it comes to me, I'm finishing it." "Okay."**
-- **The last rally ("4 into 1"):** Sho's plain float at the seam; both passers hesitated 1 beat; the libero got it up, off the net, high and outside; the setter ran. **Map: quick gone, back set gone (shoulders, 1 foot), dump gone (too far): high outside to the ace.** Tsukishima slid out with Kageyama and blocked late and soft. **Map, then crossing out: "In his head he crossed out the rest of the court."** Tsukishima blocked late and soft, "the way he'd learned last night" (ch 47, night 7). Sho at the edge of Tsukishima's shadow (Kuroo). **The eye came on its own ("the way you feel somebody sit down beside you on a bench") and agreed ("The map had said the ace. The eye said the ace."; ch 49 echoes it: "The map said Yamamoto. The eye said Yamamoto."): it read the setter going to the ace, then the ace turning it up off the outside edge of Tsukishima's hands.** Sho there before contact; dug it soft (Yaku's give), down onto one knee, toward Kageyama, who was landing off balance from the block (Kageyama and Tsukishima blocked; Tanaka front left); **from his knee Sho saw Daichi coming across and Tanaka backing off: "DAICHI-SAN! HIGH! LEFT!" Daichi's forearm set, "the ugliest set of the whole camp", a bad ball, "the kind Tanaka had said he'd finish"; Tanaka killed it straight down between 2 blockers. 25-23.** (Dec 12, Ganesh: Sho never sets; this replaced Sho's set to Tanaka.)
-- **After:** Hinata screamed; the bench emptied (Yamaguchi, Ennoshita, Narita, Kinoshita, Asahi, Suga); Takeda's hands over his face; Tanaka's silent then enormous roar. **Sho got up off his knee and let his arms come down.** (The old notes quote "4 people's lessons. 1 point." That line is not in the prose; the lessons show in the last rally itself: Yaku's feet and give, Ikkei's crossing out, Kuroo's shadow. Prose wins.) His right hand never moved; he told it anyway: "It's fine." (Mio, ch 46.) Tanaka, voice gone after the roar, into Sho's ear: "Told you. If it came to me." His hands shaking on Sho's back (Dec 12, Ganesh: the shouted line cut). Pile on the floor; Sho at the bottom, laughing. Ukai: still, then the corner of his mouth; looked at his knees.
-- **Shinzen ran the hill; Karasuno watched another team run it for the 1st time;** nobody cheered; Hinata held Sho's sleeve. Shinzen's ace raised a hand to Tanaka from the hilltop; Tanaka raised 1 back.
+- **21-21:** Shinzen's middle touched Tsukishima's quick; Daichi dug; Tanaka blocked; Noya dug the block; **the bad ball went to the left antenna with Nagi at the net on the far right; Tanaka took it and hit through 2 blockers (22-21). Prose: "It was a bad ball, too tight and drifting, the kind he wanted, and it was going to the left antenna... and Tanaka was already running for it." (The old quote "That was Tanaka's ball... Tanaka had wanted it more" is not in the prose; the prose wins.)** (The out-of-system kill for Nagi is still saved for ch 50-51.)
+- 22-22; 22-23 (tip between Nagi and Daichi, the same seam, near collision); 23-23 (Tsukishima quick, side-out); **rotation brings Nagi to serve; 1st serve at the square libero, good pass, Tanaka cross: 24-23; Nagi serves again.**
+- **Shinzen timeout:** Nagi alone on the end line, thinking: the libero square now, the right-side hitter beside him; the seam ("And between them, the seam."; on the serve both passers stop "for one beat, the beat of *mine* and *yours*"). **Tanaka walked to the end line: "If it comes to me, I'm finishing it." "Okay."**
+- **The last rally ("4 into 1"):** Nagi's plain float at the seam; both passers hesitated 1 beat; the libero got it up, off the net, high and outside; the setter ran. **Map: quick gone, back set gone (shoulders, 1 foot), dump gone (too far): high outside to the ace.** Tsukishima slid out with Kageyama and blocked late and soft. **Map, then crossing out: "In his head he crossed out the rest of the court."** Tsukishima blocked late and soft, "the way he'd learned last night" (ch 47, night 7). Nagi at the edge of Tsukishima's shadow (Kuroo). **The eye came on its own ("the way you feel somebody sit down beside you on a bench") and agreed ("The map had said the ace. The eye said the ace."; ch 49 echoes it: "The map said Yamamoto. The eye said Yamamoto."): it read the setter going to the ace, then the ace turning it up off the outside edge of Tsukishima's hands.** Nagi there before contact; dug it soft (Yaku's give), down onto one knee, toward Kageyama, who was landing off balance from the block (Kageyama and Tsukishima blocked; Tanaka front left); **from his knee Nagi saw Daichi coming across and Tanaka backing off: "DAICHI-SAN! HIGH! LEFT!" Daichi's forearm set, "the ugliest set of the whole camp", a bad ball, "the kind Tanaka had said he'd finish"; Tanaka killed it straight down between 2 blockers. 25-23.** (Dec 12, Ganesh: Nagi never sets; this replaced Nagi's set to Tanaka.)
+- **After:** Hinata screamed; the bench emptied (Yamaguchi, Ennoshita, Narita, Kinoshita, Asahi, Suga); Takeda's hands over his face; Tanaka's silent then enormous roar. **Nagi got up off his knee and let his arms come down.** (The old notes quote "4 people's lessons. 1 point." That line is not in the prose; the lessons show in the last rally itself: Yaku's feet and give, Ikkei's crossing out, Kuroo's shadow. Prose wins.) His right hand never moved; he told it anyway: "It's fine." (Mio, ch 46.) Tanaka, voice gone after the roar, into Nagi's ear: "Told you. If it came to me." His hands shaking on Nagi's back (Dec 12, Ganesh: the shouted line cut). Pile on the floor; Nagi at the bottom, laughing. Ukai: still, then the corner of his mouth; looked at his knees.
+- **Shinzen ran the hill; Karasuno watched another team run it for the 1st time;** nobody cheered; Hinata held Nagi's sleeve. Shinzen's ace raised a hand to Tanaka from the hilltop; Tanaka raised 1 back.
 - **Hook:** Nekoma warming up (red). **Kenma on the gym step: "Next is us." "I know." "You won one. Shoyo's going to be unbearable... You still stop."**
 - Ace path: 3rd whole set on the wing (4 of 6 in, 1 tool, Shinzen double-blocking him); a stuff block; but the bad ball went to Tanaka (his).
-- **Review fixes (Oct 30):** title now "4 into 1" (digits). Ennoshita asked Shinzen's coach ("He laughed. Kindly." / Tanaka: "There's no kind way to laugh at somebody"). 0-3 rally: Daichi's "Mine" only. 3-4: Sho served the right-side hitter in the front row; Kageyama's 2nd-ball dump made 4-4; Hinata's quick 5-5 (3-4/4-4/5-5 are now 6-7/7-7/9-9, editorial pass Dec 5: Sho is back row at 1-3, so his next serve can't come before 6-7). Sho blocks Shinzen's left side (their ace). 23-23 came on a Tsukishima quick (Kageyama was back row). The eye showed the ace's turn; the map supplied where it went. Shinzen ran the hill once. Sho's right hand stayed at his side all game.
-- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (6:05, 8:15) and scores (0-3, 1-3, 6-7, 7-7, 9-9, 13-13, 15, 18, 21, 21-21, 22-21, 22-22, 22-23, 23-23, 24-23, 25-23). Line edits: the 0-3 sentence split for plain English ("a flat hard cross. Sho had crossed out the line and stood in the strip that was left, and he was still half a step late"); "on 2" is "on the second touch"; "the 1 Coach had said" is "the one Coach still allowed"; "so hard he saw stars" is "so hard it stung"; Hinata's breakfast "as if the word might run off..." cut (it doubled the hilltop "as if he might float off"); the Satoshi clip aside at 13-13 cut ("and Sho saw it at once."); Hinata's scream loses its third "with no words in it"; Tsukishima's late soft block is "the way he'd learned last night" (was "on the 4th night"; ch 47 has his first late block on night 7).
+- **Review fixes (Oct 30):** title now "4 into 1" (digits). Ennoshita asked Shinzen's coach ("He laughed. Kindly." / Tanaka: "There's no kind way to laugh at somebody"). 0-3 rally: Daichi's "Mine" only. 3-4: Nagi served the right-side hitter in the front row; Kageyama's 2nd-ball dump made 4-4; Hinata's quick 5-5 (3-4/4-4/5-5 are now 6-7/7-7/9-9, editorial pass Dec 5: Nagi is back row at 1-3, so his next serve can't come before 6-7). Nagi blocks Shinzen's left side (their ace). 23-23 came on a Tsukishima quick (Kageyama was back row). The eye showed the ace's turn; the map supplied where it went. Shinzen ran the hill once. Nagi's right hand stayed at his side all game.
+- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (6:05, 8:15) and scores (0-3, 1-3, 6-7, 7-7, 9-9, 13-13, 15, 18, 21, 21-21, 22-21, 22-22, 22-23, 23-23, 24-23, 25-23). Line edits: the 0-3 sentence split for plain English ("a flat hard cross. Nagi had crossed out the line and stood in the strip that was left, and he was still half a step late"); "on 2" is "on the second touch"; "the 1 Coach had said" is "the one Coach still allowed"; "so hard he saw stars" is "so hard it stung"; Hinata's breakfast "as if the word might run off..." cut (it doubled the hilltop "as if he might float off"); the Satoshi clip aside at 13-13 cut ("and Nagi saw it at once."); Hinata's scream loses its third "with no words in it"; Tsukishima's late soft block is "the way he'd learned last night" (was "on the 4th night"; ch 47 has his first late block on night 7).
 - The eye is grounded (Dec 4 rule): "Most of the court went dark. What was left was a shape." is now crossing out (ch 42 and 43): "In his head he crossed out the rest of the court." The firing: the gym goes quiet, it comes on its own, everything about the setter at once, a blink early he knows the set; then the ace's turn and roll off Tsukishima's outside hand; the map supplies where it lands; the noise comes back. No image, no "ghost". Nobody notices.
 - Cultural and volleyball first uses: nothing new. Already explained earlier, not glossed again: senpai, libero, float, quick, dump (ch 40), tool, stuff, seam, antenna, three-meter line, back set (glossary), the penalty hill (ch 43), Kuroo's shadow (ch 44), crossing out (ch 42), soft block, the number paddle.
-- Next: Ch 49 "The lie" (Sho): game 2 vs Nekoma: the showcase: **he fakes the stillness Kenma learned to read** (the lie) and digs 2; ears + map + the eye he invites; Tanaka: "FACE LIES!"; Nekomata calls a timeout for #13; **Kenma switches to his feet and wins it 26-24 with a dump into the 1 spot the map ruled out. "You patched it." "Mostly."**
+- Next: Ch 49 "The lie" (Nagi): game 2 vs Nekoma: the showcase: **he fakes the stillness Kenma learned to read** (the lie) and digs 2; ears + map + the eye he invites; Tanaka: "FACE LIES!"; Nekomata calls a timeout for #13; **Kenma switches to his feet and wins it 26-24 with a dump into the 1 spot the map ruled out. "You patched it." "Mostly."**
 - Medium editorial pass (Dec 10): light narration fixes only: a few filler gestures and repeated phrases cut ("went to his spot", "hands on his knees", "his eyes went to"), choppy fragments joined, two colon/fragment beats written as sentences, the "He hadn't asked" pivot folded into "It came on its own", the "flat and slow and plain" triple trimmed to "his plain float"; Tsukishima's block now reads "the way he'd learned last night" as the Dec 5 bullet above already records; no scene, score or rally changed; every quoted line above and the eye wording untouched.
 
 ## Chapter 49: The lie
 
-Sho told Ukai first.
+Nagi told Ukai first.
 
 He found him at the side of the court while Nekoma warmed up, standing with his eyes on Kenma, who was tossing balls to Kuroo in the far corner with no expression at all.
 
@@ -4450,13 +4450,13 @@ He found him at the side of the court while Nekoma warmed up, standing with his 
 
 Ukai was still watching Kenma. "Go."
 
-"Their setter reads my stop. When I go still, he knows I've decided, and he sends it somewhere else." Sho kept his voice low. "I'm going to show him a wrong one. A stop where I'm not."
+"Their setter reads my stop. When I go still, he knows I've decided, and he sends it somewhere else." Nagi kept his voice low. "I'm going to show him a wrong one. A stop where I'm not."
 
 Now Ukai looked around.
 
 "And when he works that out?"
 
-"Then he has to look at something else. My feet, probably." Sho was honest about it. "Then I'll probably lose that. He'll have had to change, though."
+"Then he has to look at something else. My feet, probably." Nagi was honest about it. "Then I'll probably lose that. He'll have had to change, though."
 
 Ukai looked from him to Kenma across the court. Kenma had stopped tossing and was holding the ball, looking back at them both.
 
@@ -4476,7 +4476,7 @@ Ukai was quiet. Then he took the cigarette from behind his ear, looked at it, an
 
 "Kiyose."
 
-Sho stopped.
+Nagi stopped.
 
 "You told me before you did it," said Ukai. "Good."
 
@@ -4486,9 +4486,9 @@ Karasuno hadn't beaten Nekoma in years. Ukai had told them in May, the morning o
 
 Everybody on the court knew it. Tanaka stood with his chin up and his chest out, too still. Daichi kept rolling his shoulders. Hinata kept looking across the net at Kenma, and the third time, Kenma looked back, a short look, all the way up to Hinata's face, the way he only ever looked at Hinata. Then his eyes went down to the floor again.
 
-Kenma was in the back row for the first rotation, setting from behind. Before the first serve he looked at Sho once, at his face and then down.
+Kenma was in the back row for the first rotation, setting from behind. Before the first serve he looked at Nagi once, at his face and then down.
 
-Sho stood in the middle of Karasuno's back row with his weight easy and let him look.
+Nagi stood in the middle of Karasuno's back row with his weight easy and let him look.
 
 ---
 
@@ -4496,17 +4496,17 @@ He played honest for the first half of the set.
 
 Before he tried to lie to Kenma, he needed to know that Kenma was still reading the stop, and how he was reading it today. So he stood in his circle, the wide stop Ikkei had given him, heels down in a spot that was right for more than one ball, and played the way he'd played all week.
 
-It took Kenma three rallies to read it. On the fourth, Yamamoto came in loud from the left, the stampede, every step a shout, and Sho crossed out the line and the tip and stood in the room that was left, and his heels came down, and Kenma, at the top of his set, waited a fraction longer than he needed to. Then he set Kai, Nekoma's other wing spiker, from the back row, up the middle, into the one part of the room that Sho's heels had said was least likely.
+It took Kenma three rallies to read it. On the fourth, Yamamoto came in loud from the left, the stampede, every step a shout, and Nagi crossed out the line and the tip and stood in the room that was left, and his heels came down, and Kenma, at the top of his set, waited a fraction longer than he needed to. Then he set Kai, Nekoma's other wing spiker, from the back row, up the middle, into the one part of the room that Nagi's heels had said was least likely.
 
-It hit the floor a step from Sho's right foot.
+It hit the floor a step from Nagi's right foot.
 
 "Kiyose!" said Noya.
 
-"I saw it," said Sho. "Too late."
+"I saw it," said Nagi. "Too late."
 
 It happened again at 5-7. The hole was smaller than the ones in Tokyo, and Kenma found it.
 
-Kenma was reading more than the stop now, Sho thought after the second one. He was reading the shape of the room, where the heels came down and which way the circle leaned, and then putting the ball in the corner of it that Sho was least ready for.
+Kenma was reading more than the stop now, Nagi thought after the second one. He was reading the shape of the room, where the heels came down and which way the circle leaned, and then putting the ball in the corner of it that Nagi was least ready for.
 
 He looked across the net at Kenma. Kenma was looking at the floor.
 
@@ -4514,11 +4514,11 @@ He looked across the net at Kenma. Kenma was looking at the floor.
 
 ---
 
-At 9-12 Sho lied.
+At 9-12 Nagi lied.
 
-Yamamoto came in loud from the left, the stampede. Sho had seen it thirty times in three weeks: on the court in Tokyo, on Yachi's camcorder on the bus in the dark, from the bench, from the back row. Yamamoto ran in like that whether the ball was coming to him or not. On Nekoma, every hitter swung for real. And when Yamamoto ran in like that, and Sho went still, Kenma sent it somewhere else.
+Yamamoto came in loud from the left, the stampede. Nagi had seen it thirty times in three weeks: on the court in Tokyo, on Yachi's camcorder on the bus in the dark, from the bench, from the back row. Yamamoto ran in like that whether the ball was coming to him or not. On Nekoma, every hitter swung for real. And when Yamamoto ran in like that, and Nagi went still, Kenma sent it somewhere else.
 
-So Sho went still for Yamamoto.
+So Nagi went still for Yamamoto.
 
 He did it the old way, the dot. He put his heels down hard, both at once, in the deep corner where Yamamoto's cross would go, and let his knees stop, and his hands, the way they had in Tokyo when he hadn't known he was doing it. Three frames of nothing, the stillness of a boy who had decided.
 
@@ -4526,7 +4526,7 @@ His weight sat on the inside of his left foot, the ball of it, where nobody look
 
 Kenma, at the top, waited for the heels. They came down. He pushed the ball short and quick to Kuroo in the middle, into the space a boy standing in the deep corner had just left.
 
-Sho was already going.
+Nagi was already going.
 
 He went off the inside of his left foot before Kenma's fingers had finished with the ball, two steps forward and to the right, and down, and Kuroo's quick came through the middle and straight into his arms.
 
@@ -4534,41 +4534,41 @@ It went up high and a bit wild, and Daichi got under it and put it high to the l
 
 10-12.
 
-Tanaka landed, and turned around, and found Sho in the back row, and pointed at him with his whole arm.
+Tanaka landed, and turned around, and found Nagi in the back row, and pointed at him with his whole arm.
 
 "THAT WAS A LIE!" Tanaka roared, across the whole court. "YOUR FACE LIED! FACE LIES!"
 
-"It was my feet, senpai," said Sho.
+"It was my feet, senpai," said Nagi.
 
 "FEET, FACE, SAME THING!" Tanaka was beaming. "Those are MY words! I KNEW YOU HAD IT IN YOU!"
 
-On the other side of the net, Kenma stood very still, looking at the place on the floor where Kuroo's quick should have landed. Then he looked at Sho's feet.
+On the other side of the net, Kenma stood very still, looking at the place on the floor where Kuroo's quick should have landed. Then he looked at Nagi's feet.
 
-Then he looked at Sho's face.
+Then he looked at Nagi's face.
 
-It was the first time Sho could remember Kenma looking at his face for longer than a glance.
+It was the first time Nagi could remember Kenma looking at his face for longer than a glance.
 
 ---
 
 The second lie came at 14-15.
 
-Kenma was in the front row now, which meant the dump was back. Sho had been waiting for that. In Tokyo Kenma had dumped into the space in front of Kageyama and Hinata while Sho stood two steps deep in Yamamoto's corner, and Sho had stood there and watched it drop.
+Kenma was in the front row now, which meant the dump was back. Nagi had been waiting for that. In Tokyo Kenma had dumped into the space in front of Kageyama and Hinata while Nagi stood two steps deep in Yamamoto's corner, and Nagi had stood there and watched it drop.
 
 Yamamoto came in loud from the left again. Kuroo ran a quick in the middle. Kai came around from the back.
 
-Sho went still, deep in the back corner, the old dot, with his heels down where a boy who'd been burned on Yamamoto's cross would stand and his weight forward on the balls of both feet, where nobody would see it.
+Nagi went still, deep in the back corner, the old dot, with his heels down where a boy who'd been burned on Yamamoto's cross would stand and his weight forward on the balls of both feet, where nobody would see it.
 
 And he listened.
 
-The main gym was loud, two courts going, the roof throwing everything back. But Kenma was six meters from him, on the other side of the net, and Sho had been listening to Kenma's hands for a week. Kenma's sets made a sound, a soft double sound, both hands at once, *tk*. His dumps made a different one: one hand, two fingers, a push.
+The main gym was loud, two courts going, the roof throwing everything back. But Kenma was six meters from him, on the other side of the net, and Nagi had been listening to Kenma's hands for a week. Kenma's sets made a sound, a soft double sound, both hands at once, *tk*. His dumps made a different one: one hand, two fingers, a push.
 
-Kenma rose. He waited at the top for Sho's heels. They came down, deep.
+Kenma rose. He waited at the top for Nagi's heels. They came down, deep.
 
 *Tap.*
 
-Sho was already coming forward. He'd heard it before he'd seen the ball move, and his weight was already on the front of his feet, and he went three steps in and threw himself flat and got one arm under the ball a hand's width off the floor in front of Tsukishima's feet.
+Nagi was already coming forward. He'd heard it before he'd seen the ball move, and his weight was already on the front of his feet, and he went three steps in and threw himself flat and got one arm under the ball a hand's width off the floor in front of Tsukishima's feet.
 
-It went up. Tsukishima, who had turned around to watch it drop, looked at the ball, then at Sho, with no expression at all, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
+It went up. Tsukishima, who had turned around to watch it drop, looked at the ball, then at Nagi, with no expression at all, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
 
 15-15.
 
@@ -4578,39 +4578,39 @@ It went up. Tsukishima, who had turned around to watch it drop, looked at the ba
 
 Nekomata called a timeout at 16-15.
 
-Sho saw him do it. He was standing at Nekoma's bench with his hands behind his back, small and old in his tracksuit, and he made the T with both hands, and while he made it he was looking straight across the court at Karasuno's back row. At Sho.
+Nagi saw him do it. He was standing at Nekoma's bench with his hands behind his back, small and old in his tracksuit, and he made the T with both hands, and while he made it he was looking straight across the court at Karasuno's back row. At Nagi.
 
 "Huh," said Daichi, beside him, quietly. "He's looking at our back row. Whatever he's planning, it's coming at the three of us."
 
-In Karasuno's huddle Ukai left it alone. He talked about Kuroo's quick and Yaku's serve and told Hinata to keep his eyes shut on the normal one, and at the end, as they broke, he said to Sho, "He's going to change," and Sho said, "I know," and Ukai said, "Good. Watch what he changes to."
+In Karasuno's huddle Ukai left it alone. He talked about Kuroo's quick and Yaku's serve and told Hinata to keep his eyes shut on the normal one, and at the end, as they broke, he said to Nagi, "He's going to change," and Nagi said, "I know," and Ukai said, "Good. Watch what he changes to."
 
-Sho watched.
+Nagi watched.
 
-At Nekoma's bench Nekomata was talking, low, with his hands. Kuroo was grinning. Yaku was nodding hard. Kenma was sitting at the end of the bench with a towel over his head, the way he'd sat in May, and from under the towel his eyes went across the court and down to Sho's feet, to the front of them, to the toes.
+At Nekoma's bench Nekomata was talking, low, with his hands. Kuroo was grinning. Yaku was nodding hard. Kenma was sitting at the end of the bench with a towel over his head, the way he'd sat in May, and from under the towel his eyes went across the court and down to Nagi's feet, to the front of them, to the toes.
 
 ---
 
 He tried it a third time at 17-16.
 
-Yamamoto came in loud from the left. Sho showed the dot deep in the corner, heels down hard, with his weight on the inside of his left foot, ready to go to the middle.
+Yamamoto came in loud from the left. Nagi showed the dot deep in the corner, heels down hard, with his weight on the inside of his left foot, ready to go to the middle.
 
-Kenma, at the top, kept his eyes on the front of Sho's left foot, and set the ball high and outside to Yamamoto, into the corner Sho's heels had pointed at.
+Kenma, at the top, kept his eyes on the front of Nagi's left foot, and set the ball high and outside to Yamamoto, into the corner Nagi's heels had pointed at.
 
-Yamamoto hit the cross into the corner Sho had just pretended to stand in and had started to leave, and Sho twisted back for it and got a finger on it, and it went into the bench.
+Yamamoto hit the cross into the corner Nagi had just pretended to stand in and had started to leave, and Nagi twisted back for it and got a finger on it, and it went into the bench.
 
 17-17.
 
-"Ah," said Sho, on the floor.
+"Ah," said Nagi, on the floor.
 
 So that was what Kenma had changed to. He'd stopped trusting the heels and was reading the weight under them.
 
-Sho got up and shook his head at himself.
+Nagi got up and shook his head at himself.
 
 On the bench, Ukai caught his eye and lifted one shoulder, very slightly. *You said.*
 
-Sho stopped lying.
+Nagi stopped lying.
 
-He stood in his circle again, the honest one, Ikkei's room, heels down where they came down, weight where it went, and played the rest of the set the way he played. Kenma read some of it. Sho read some of Kenma. It went point for point.
+He stood in his circle again, the honest one, Ikkei's room, heels down where they came down, weight where it went, and played the rest of the set the way he played. Kenma read some of it. Nagi read some of Kenma. It went point for point.
 
 ---
 
@@ -4620,13 +4620,13 @@ Against Nekoma, Kuroo's hands were always where he didn't want them. When he got
 
 Yaku was sitting in it.
 
-He'd come across from nowhere, the way Yaku came across from nowhere, and he dug it up off the floor without even getting his knees dirty, and stood up, and looked at Sho through the net.
+He'd come across from nowhere, the way Yaku came across from nowhere, and he dug it up off the floor without even getting his knees dirty, and stood up, and looked at Nagi through the net.
 
 "Nekoma doesn't leave holes," said Yaku.
 
-Sho laughed out loud on the way down. Kuroo, landing beside the net, laughed too.
+Nagi laughed out loud on the way down. Kuroo, landing beside the net, laughed too.
 
-He got three of the seven in. One off Kuroo's outside hand into the stands. One straight down past Lev, who was still learning. One roll into a chair Yaku really hadn't reached. The other four Nekoma dug, or blocked, or Sho put out. Against Nekoma, three of seven was not bad at all.
+He got three of the seven in. One off Kuroo's outside hand into the stands. One straight down past Lev, who was still learning. One roll into a chair Yaku really hadn't reached. The other four Nekoma dug, or blocked, or Nagi put out. Against Nekoma, three of seven was not bad at all.
 
 ---
 
@@ -4640,7 +4640,7 @@ The whole of Karasuno's bench was on its feet. Yamaguchi had both hands over his
 
 *One point from beating Nekoma.*
 
-Sho stood in the middle of the back row and felt all of it: three weeks of losing to them, and May before that, and the whole of the Battle at the Garbage Dump before any of them were born, all riding on one point.
+Nagi stood in the middle of the back row and felt all of it: three weeks of losing to them, and May before that, and the whole of the Battle at the Garbage Dump before any of them were born, all riding on one point.
 
 Karasuno served. Nekoma's pass was perfect, and Kenma set Kuroo's quick, and Kuroo hit it past Tsukishima's fingers into the floor.
 
@@ -4654,7 +4654,7 @@ Nekoma served again. Yaku dug Tanaka's best hit off the floor with no trouble at
 
 Kenma was in the front row. Karasuno had attacked, and Kai had dug it, high and slow, and it was going to Kenma, and Kenma was going to set it, and this was the point.
 
-Sho stood in the middle of the back row.
+Nagi stood in the middle of the back row.
 
 He'd never asked for it with this much riding on it. In the third gym, three nights ago, there'd been nothing at stake. Against Shinzen this morning it had come by itself. Now Karasuno was one point from losing to Nekoma again, and Mio's voice was in his head, small and fierce and certain: *Then ask it nicely.*
 
@@ -4668,9 +4668,9 @@ The gym went quiet, and it came, the way somebody sits down beside you, and it w
 
 Yamamoto.
 
-Everything about Yamamoto came at him at once, hanging over the net with his arm all the way back, every inch of him shouting *mine*, and a blink early Sho knew the swing: full and hard, at an angle across the court, into Karasuno's back left corner. The real swing. Yamamoto always swung for real.
+Everything about Yamamoto came at him at once, hanging over the net with his arm all the way back, every inch of him shouting *mine*, and a blink early Nagi knew the swing: full and hard, at an angle across the court, into Karasuno's back left corner. The real swing. Yamamoto always swung for real.
 
-The map said Yamamoto. The eye said Yamamoto. Sho's feet were already going toward that corner, two steps back and to the left.
+The map said Yamamoto. The eye said Yamamoto. Nagi's feet were already going toward that corner, two steps back and to the left.
 
 The sound came back.
 
@@ -4678,7 +4678,7 @@ The sound came back.
 
 One hand. Two fingers. A push.
 
-Kenma, a step and a half off the net, from a place Sho had crossed out because nobody dumped from there, had reached up with his left hand as Yamamoto swung at nothing and pushed the ball over the net, soft and short, into the one piece of Karasuno's court nobody was covering.
+Kenma, a step and a half off the net, from a place Nagi had crossed out because nobody dumped from there, had reached up with his left hand as Yamamoto swung at nothing and pushed the ball over the net, soft and short, into the one piece of Karasuno's court nobody was covering.
 
 It landed a meter in front of Tsukishima's feet.
 
@@ -4690,7 +4690,7 @@ It bounced once. It rolled.
 
 Nekoma's side went up. Kuroo had both arms in the air, and Lev was shouting, and Yamamoto, who had swung at nothing, was punching the air as if he'd hit it. Yaku was looking at Kenma with his eyebrows raised.
 
-Sho stood two steps deep in the back left corner, where Yamamoto's cross would have gone, with his arms out for a ball that had never come, and looked at the ball rolling to a stop by the net post.
+Nagi stood two steps deep in the back left corner, where Yamamoto's cross would have gone, with his arms out for a ball that had never come, and looked at the ball rolling to a stop by the net post.
 
 The eye hadn't lied. Yamamoto had swung. The map hadn't been stupid. Nobody dumped from a step and a half off the net with their hips square to the left.
 
@@ -4698,7 +4698,7 @@ Nobody except a setter who'd been watching you cross things out all morning.
 
 *Terrible hitters do things that can't happen,* Ikkei had said, in the children's gym. *So do good ones, sometimes.*
 
-Sho bent over, breathing hard. He was smiling, and he couldn't have stopped it if he'd tried.
+Nagi bent over, breathing hard. He was smiling, and he couldn't have stopped it if he'd tried.
 
 ---
 
@@ -4710,11 +4710,11 @@ Kuroo gripped his hand too hard and grinned and said, "Notebook," and nothing el
 
 Kenma reached him and stopped in front of him a beat too long, the way he had in May.
 
-He looked down at Sho's feet, and then up at Sho's face, and kept looking.
+He looked down at Nagi's feet, and then up at Nagi's face, and kept looking.
 
 "You patched it," said Kenma.
 
-"Mostly," said Sho.
+"Mostly," said Nagi.
 
 The very corner of Kenma's mouth moved, only a little, and he went on down the line to Tsukishima.
 
@@ -4722,9 +4722,9 @@ The very corner of Kenma's mouth moved, only a little, and he went on down the l
 
 Karasuno went up the hill.
 
-Sho went up it in the middle of them, with Tanaka on one side yelling "FACE LIES!" every ten meters for no reason at all, and Hinata on the other side not yelling anything, for once, with his jaw set and his eyes on the top of the hill. Halfway up, Hinata said, "We'll beat them. At the Spring High. On the real court."
+Nagi went up it in the middle of them, with Tanaka on one side yelling "FACE LIES!" every ten meters for no reason at all, and Hinata on the other side not yelling anything, for once, with his jaw set and his eyes on the top of the hill. Halfway up, Hinata said, "We'll beat them. At the Spring High. On the real court."
 
-"Yes," said Sho.
+"Yes," said Nagi.
 
 "You'll lie to him again."
 
@@ -4732,7 +4732,7 @@ Sho went up it in the middle of them, with Tanaka on one side yelling "FACE LIES
 
 "Then lie better," said Hinata. "And while he's watching your feet, I'll hit it past his face." He ran ahead.
 
-At the top Sho stopped and turned around and looked down at the school: the main gym, the third gym at the edge of the trees, Shinzen's players carrying the water, Nekoma in red on the grass by the door. Kenma was sitting on the step again with his console shut on his knees, looking up the hill.
+At the top Nagi stopped and turned around and looked down at the school: the main gym, the third gym at the edge of the trees, Shinzen's players carrying the water, Nekoma in red on the grass by the door. Kenma was sitting on the step again with his console shut on his knees, looking up the hill.
 
 Down by the gym door Ukai was counting heads as they came over the top, the way he counted them onto a bus, and he stayed there until the last one turned and started down.
 
@@ -4740,37 +4740,37 @@ Two games left. Ubugawa. And then, last of all, Fukurodani.
 
 **Continuity (ch 49)**
 
-- Sho POV, day 8 (last day) of the Shinzen camp, game 2 vs Nekoma. **Nekoma won 26-24** (Karasuno-first: 24-26). **The lie (showcase), ears, the map (ruling out), the invited eye; the final dump into the 1 spot the map ruled out.** No status card.
+- Nagi POV, day 8 (last day) of the Shinzen camp, game 2 vs Nekoma. **Nekoma won 26-24** (Karasuno-first: 24-26). **The lie (showcase), ears, the map (ruling out), the invited eye; the final dump into the 1 spot the map ruled out.** No status card.
 - **"Tell Coach 1st" (Den Den Mushi, 3 lines):** "Their setter reads my stop... I'm going to show him a wrong 1. A stop where I'm not." "And when he works that out?" "Then he has to look at something else. My feet, probably... Then I'll probably lose that. He'll have had to change, though." Ukai: "Your old stop. The dot... You can still do that?" "I'll know after the first one." **"Do it. Asahi's spot. Whole set... I'd rather lose to Nekoma trying something than lose to Nekoma the way we always lose to Nekoma." "You told me before you did it. Good."**
 - **Stakes:** Karasuno hadn't beaten Nekoma in years (Dec 12, reader B: was "the Little Giant's team never beat Nekoma", not canon) (Ukai told them in May, the morning of the first Nekoma match, and then said *So beat them*, matching ch 17; was "Daichi... in the club room", editorial pass Dec 5); Karasuno lost every set in May and Tokyo; the Battle at the Garbage Dump. Kenma back row in the 1st rotation.
 - **Honest for the 1st 8 points:** Kenma reads the wide stop too: "the shape of the room... which way the circle leaned"; Kai's back-row middle into the least likely corner (4th rally); again at 5-7. 5-8.
-- **Lie 1 at 9-12:** Yamamoto's loud approach (every Nekoma hitter swings for real); **Sho shows the old dot deep (heels down, knees, hands still, "Three frames of nothing", ch 41's three frames) with his weight on the inside of the left foot; Kenma sets Kuroo's quick into the space; Sho goes off the left foot and digs it**; Daichi sets Tanaka; off Yamamoto's wrist: 10-12. **Tanaka: "THAT WAS A LIE! YOUR FACE LIED! FACE LIES!" "It was my feet, senpai." "FEET, FACE, SAME THING!... I KNEW YOU HAD IT IN YOU!"** Kenma looked at Sho's face for the 1st time for longer than a glance (the gamer simile cut in the editorial pass).
-- **Lie 2 at 14-15 (Kenma front row: the dump is back):** dot deep, weight forward; **ears: Kenma's set = soft double "*tk*", dump = 1 hand, 2 fingers; *Tap*; Sho 3 steps in, flat, 1 arm under it in front of Tsukishima's feet;** Tsukishima's 1 look, then a straight-down block on Yamamoto: 15-15. Tanaka: "HE WENT BEFORE IT MOVED! DID YOU SEE THAT? BEFORE!" (Dec 12, V049-03; "FACE LIES!" stays at lie 1 and on the hill)
-- **Nekomata's timeout at 16-15, looking at Sho.** Daichi: "He's looking at our back row. Whatever he's planning, it's coming at the three of us." Ukai: "He's going to change... Watch what he changes to." Kenma under a towel (as in May); **his eyes went to Sho's toes.**
-- **Lie 3 at 17-16 fails: Kenma reads the weight, sets Yamamoto into the corner Sho pretended to stand in and was leaving; finger, into the bench, 17-17.** "Ah." Ukai's 1-shoulder shrug (*You said.*). **Sho stopped lying;** honest circle; point for point.
+- **Lie 1 at 9-12:** Yamamoto's loud approach (every Nekoma hitter swings for real); **Nagi shows the old dot deep (heels down, knees, hands still, "Three frames of nothing", ch 41's three frames) with his weight on the inside of the left foot; Kenma sets Kuroo's quick into the space; Nagi goes off the left foot and digs it**; Daichi sets Tanaka; off Yamamoto's wrist: 10-12. **Tanaka: "THAT WAS A LIE! YOUR FACE LIED! FACE LIES!" "It was my feet, senpai." "FEET, FACE, SAME THING!... I KNEW YOU HAD IT IN YOU!"** Kenma looked at Nagi's face for the 1st time for longer than a glance (the gamer simile cut in the editorial pass).
+- **Lie 2 at 14-15 (Kenma front row: the dump is back):** dot deep, weight forward; **ears: Kenma's set = soft double "*tk*", dump = 1 hand, 2 fingers; *Tap*; Nagi 3 steps in, flat, 1 arm under it in front of Tsukishima's feet;** Tsukishima's 1 look, then a straight-down block on Yamamoto: 15-15. Tanaka: "HE WENT BEFORE IT MOVED! DID YOU SEE THAT? BEFORE!" (Dec 12, V049-03; "FACE LIES!" stays at lie 1 and on the hill)
+- **Nekomata's timeout at 16-15, looking at Nagi.** Daichi: "He's looking at our back row. Whatever he's planning, it's coming at the three of us." Ukai: "He's going to change... Watch what he changes to." Kenma under a towel (as in May); **his eyes went to Nagi's toes.**
+- **Lie 3 at 17-16 fails: Kenma reads the weight, sets Yamamoto into the corner Nagi pretended to stand in and was leaving; finger, into the bench, 17-17.** "Ah." Ukai's 1-shoulder shrug (*You said.*). **Nagi stopped lying;** honest circle; point for point.
 - **Ace: 4th whole set on the wing, 7 swings, 3 in** (1 off Kuroo's outside hand, 1 past Lev, 1 roll into a real empty chair). **21-21: Blind Spot roll into Fukunaga's empty chair; Yaku dug it: "Nekoma doesn't leave holes."** Kuroo laughed too. "Against Nekoma, three of seven was not bad at all." (the Satoshi report aside before it is cut) (was 19-19; moved in the editorial pass, Dec 5, because Nekoma's rotations can't put Kuroo in the front row at 19-19)
 - **23-23:** Kuroo touched Tsukishima's quick; Daichi dug; Tanaka past Yamamoto: **24-23, Karasuno's 1st ever set point vs Nekoma.** Karasuno served; Kenma set Kuroo's quick past Tsukishima: 24-24. Yaku dug Tanaka; Yamamoto through Tsukishima, Noya fingertips: 24-25.
-- **The last rally:** Kai's dig high to Kenma (front row). Sho invited the eye ("*Then ask it nicely.*"; "*If you'd like to come...*"); ruled out: dump (Kenma a step and a half off the net, hips square left; never dumped from there), Kuroo decoy early, Fukunaga out of position from covering; left: Yamamoto and Kai. **The eye came ("the way somebody sits down beside you, and it went straight to the loudest player on the court"): Yamamoto (Kenma's bait); the read: full real cross swing. "The map said Yamamoto. The eye said Yamamoto." (echoes ch 48).** Sho went 2 steps back-left. ***Tap.* Kenma's left-hand dump from a step and a half off the net "into the one piece of Karasuno's court nobody was covering" (was "every line in Sho's head had gone dark over"), a meter in front of Tsukishima. 24-26.** "The eye hadn't lied. Yamamoto had swung. The map hadn't been stupid... Nobody except a setter who'd been watching you cross things out all morning." Ikkei's line. Sho smiling (not laughing).
+- **The last rally:** Kai's dig high to Kenma (front row). Nagi invited the eye ("*Then ask it nicely.*"; "*If you'd like to come...*"); ruled out: dump (Kenma a step and a half off the net, hips square left; never dumped from there), Kuroo decoy early, Fukunaga out of position from covering; left: Yamamoto and Kai. **The eye came ("the way somebody sits down beside you, and it went straight to the loudest player on the court"): Yamamoto (Kenma's bait); the read: full real cross swing. "The map said Yamamoto. The eye said Yamamoto." (echoes ch 48).** Nagi went 2 steps back-left. ***Tap.* Kenma's left-hand dump from a step and a half off the net "into the one piece of Karasuno's court nobody was covering" (was "every line in Nagi's head had gone dark over"), a meter in front of Tsukishima. 24-26.** "The eye hadn't lied. Yamamoto had swung. The map hadn't been stupid... Nobody except a setter who'd been watching you cross things out all morning." Ikkei's line. Nagi smiling (not laughing).
 - **Handshakes:** Kuroo: "Notebook." Yaku: "Your feet were good." Lev: "You lied with your FEET!" **Kenma (1 step too long, as in May): feet, then face. "You patched it." "Mostly."** The corner of Kenma's mouth.
 - **Hill:** Tanaka "FACE LIES!" every 10 meters; Hinata: "We'll beat them. At the Spring High. On the real court." "Yes." "You'll lie to him again." "He'll be ready for it." "Then lie better." Kenma on the step looking up the hill; Ukai at the gym door counting heads as they came over the top, no wave (Dec 12).
 - **2 games left: Ubugawa, then Fukurodani last.**
 - **Review fixes (Oct 30):** Nekoma's front row in the endgame is Kenma, Kuroo, Yamamoto (Lev out; Yaku in for the back-row middle); lie 1's kill went off Yamamoto's wrist. At 24-23 Karasuno served and Kuroo's quick tied it. Yaku: "Nekoma doesn't leave holes." Nekomata made the T with both hands.
-- Next: Ch 50 "The last game" (Sho): Ubugawa (brief), then the canon final vs Fukurodani (goal: win at least one set; the other camp games are single sets, but the final is best of three); **the new quick lands (Hinata and Kageyama's, theirs)**; Sho on court every set; **the out-of-system kill (the bad ball) finally his**; 1 rally where map and eye run together. Ch 51: last ball (Fukurodani wins, canon), "You were there. All 3." (Kageyama), laughing on the floor in the penalty.
-- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for scores (5-7, 5-8, 9-12, 10-12, 14-15, 15-15, 16-15, 17-16, 17-17, 21-21, 23-23, 24-23, 24-24, 24-25, 24-26). Line edits: Ukai's May line (STATE flag, checker's wording, above); Tokyo is "nearly four weeks ago" (trip 1's Sunday to day 8 is about 27 days), so "thirty times in three weeks" and "Four weeks of losing to them"; Sho's three-weeks line to Ukai stays (Ikkei's Thursday is about 23 days back); the old dot is "the way they had in Tokyo" (was "on Sunday at Fukurodani", which read as last Sunday); "heels down in a spot that was right for more than one ball" (was "anywhere in a room"; ch 42's wording); "Against Nekoma it was like hitting into fog." cut into "Against Nekoma, Kuroo's hands were always..."; the Satoshi report aside at "three of seven" cut; Kenma's look: the "boss" sentence cut (attempt 2); Ikkei's callback now quotes ch 42 ("*Terrible hitters do things that can't happen... So do good ones, sometimes.*"); the roll moved from 19-19 to 21-21 (rotation, below); the last-rally setup split for plain English ("Karasuno had attacked, and Kai had dug it, high and slow..."; "He crossed out what he could. Kenma's hips were square to the left..."); "In the third gym, three nights ago, there'd been nothing at stake."; Hinata no longer speaks "to the top of the hill"; Lev's line is its own paragraph; Ukai's second "arms folded" at the gym door cut.
-- The eye is grounded (Dec 4 rule): invited, it comes; the gym goes quiet; everything about Yamamoto at once; a blink early Sho knows the full cross swing; "The sound came back." No image, no "ghost", nobody notices. "it sat down on the loudest thing on the court" is now "it went straight to the loudest player on the court"; "every line in Sho's head had gone dark over" (old image) is now "nobody was covering". Ikkei's tool stays crossing out. No cost written for this firing.
+- Next: Ch 50 "The last game" (Nagi): Ubugawa (brief), then the canon final vs Fukurodani (goal: win at least one set; the other camp games are single sets, but the final is best of three); **the new quick lands (Hinata and Kageyama's, theirs)**; Nagi on court every set; **the out-of-system kill (the bad ball) finally his**; 1 rally where map and eye run together. Ch 51: last ball (Fukurodani wins, canon), "You were there. All 3." (Kageyama), laughing on the floor in the penalty.
+- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for scores (5-7, 5-8, 9-12, 10-12, 14-15, 15-15, 16-15, 17-16, 17-17, 21-21, 23-23, 24-23, 24-24, 24-25, 24-26). Line edits: Ukai's May line (STATE flag, checker's wording, above); Tokyo is "nearly four weeks ago" (trip 1's Sunday to day 8 is about 27 days), so "thirty times in three weeks" and "Four weeks of losing to them"; Nagi's three-weeks line to Ukai stays (Ikkei's Thursday is about 23 days back); the old dot is "the way they had in Tokyo" (was "on Sunday at Fukurodani", which read as last Sunday); "heels down in a spot that was right for more than one ball" (was "anywhere in a room"; ch 42's wording); "Against Nekoma it was like hitting into fog." cut into "Against Nekoma, Kuroo's hands were always..."; the Satoshi report aside at "three of seven" cut; Kenma's look: the "boss" sentence cut (attempt 2); Ikkei's callback now quotes ch 42 ("*Terrible hitters do things that can't happen... So do good ones, sometimes.*"); the roll moved from 19-19 to 21-21 (rotation, below); the last-rally setup split for plain English ("Karasuno had attacked, and Kai had dug it, high and slow..."; "He crossed out what he could. Kenma's hips were square to the left..."); "In the third gym, three nights ago, there'd been nothing at stake."; Hinata no longer speaks "to the top of the hill"; Lev's line is its own paragraph; Ukai's second "arms folded" at the gym door cut.
+- The eye is grounded (Dec 4 rule): invited, it comes; the gym goes quiet; everything about Yamamoto at once; a blink early Nagi knows the full cross swing; "The sound came back." No image, no "ghost", nobody notices. "it sat down on the loudest thing on the court" is now "it went straight to the loudest player on the court"; "every line in Nagi's head had gone dark over" (old image) is now "nobody was covering". Ikkei's tool stays crossing out. No cost written for this firing.
 - Cultural and volleyball first uses: nothing new needs a clause. Already explained earlier, not glossed again: senpai, libero, quick, dump, back-row attack, the Battle at the Garbage Dump (ch 18), Spring High (ch 35), the three frames (ch 41), crossing out and "Let the edges come to you" (ch 42), "Then ask it nicely" (ch 44), the hill. "Made the T" follows "called a timeout"; "the stampede" is glossed in place ("every step a shout").
-- Rotation note (editorial pass, checker's recompute): one legal path, Karasuno serving order Sho, Tanaka, Tsukishima, Kageyama, Hinata, Daichi; Nekoma's Kai, Lev, Kuroo, Yamamoto, Kenma, Fukunaga. Nekoma serve first (Kenma back row). 3-0, the fourth rally to Nekoma (3-1), 5-1, Nekoma run to 5-8 (5-7 the second hole), 9-12 on Nekoma's serve (Sho right back, Tanaka front); the lie-1 sideout 10-12 and Tanaka serves to 14-12; Nekoma side out 14-13 (Kenma, Kuroo, Yamamoto front) and serve to 14-15; lie 2 sides out 15-15, Tsukishima serves 16-15 (timeout); 17-16 Nekoma sideout; 17-17 on lie 3; point for point to 21-21 (Kuroo front, Fukunaga serving, back); 23-23 on Nekoma's serve (Kuroo, Yamamoto front; Tsukishima, Tanaka, Kageyama front for Karasuno); 24-23 sideout, Tanaka serves (Sho middle back); 24-24 Nekoma sideout (Kenma, Kuroo, Yamamoto front); 24-25, 24-26.
-- Medium editorial pass (Dec 10): fragment runs joined into full sentences, an anaphora burst and a colon reveal rewritten, filler gestures cut ("Sho thought about it", "bouncing on his toes", "hands on his knees", Ukai's "arms folded" at the gym door, "Kenma held the look"), one decorative simile cut; no scene, score or rotation touched; every quoted line above and every dialogue line untouched.
+- Rotation note (editorial pass, checker's recompute): one legal path, Karasuno serving order Nagi, Tanaka, Tsukishima, Kageyama, Hinata, Daichi; Nekoma's Kai, Lev, Kuroo, Yamamoto, Kenma, Fukunaga. Nekoma serve first (Kenma back row). 3-0, the fourth rally to Nekoma (3-1), 5-1, Nekoma run to 5-8 (5-7 the second hole), 9-12 on Nekoma's serve (Nagi right back, Tanaka front); the lie-1 sideout 10-12 and Tanaka serves to 14-12; Nekoma side out 14-13 (Kenma, Kuroo, Yamamoto front) and serve to 14-15; lie 2 sides out 15-15, Tsukishima serves 16-15 (timeout); 17-16 Nekoma sideout; 17-17 on lie 3; point for point to 21-21 (Kuroo front, Fukunaga serving, back); 23-23 on Nekoma's serve (Kuroo, Yamamoto front; Tsukishima, Tanaka, Kageyama front for Karasuno); 24-23 sideout, Tanaka serves (Nagi middle back); 24-24 Nekoma sideout (Kenma, Kuroo, Yamamoto front); 24-25, 24-26.
+- Medium editorial pass (Dec 10): fragment runs joined into full sentences, an anaphora burst and a colon reveal rewritten, filler gestures cut ("Nagi thought about it", "bouncing on his toes", "hands on his knees", Ukai's "arms folded" at the gym door, "Kenma held the look"), one decorative simile cut; no scene, score or rotation touched; every quoted line above and every dialogue line untouched.
 
 ## Chapter 50: The last game
 
 They lost to Ubugawa 21-25, before lunch.
 
-It was a plain loss, and it went quickly. Ubugawa served the way they always served, every player up in the air, every ball fired. They'd hidden their #9 up at the net again, and when Sho came around to serve, he looked along their passing line for a seam and found none. Three good passers, close together, a libero in the middle who didn't lean. He served at the libero's left hip and the libero passed it as if he'd been expecting it all week.
+It was a plain loss, and it went quickly. Ubugawa served the way they always served, every player up in the air, every ball fired. They'd hidden their #9 up at the net again, and when Nagi came around to serve, he looked along their passing line for a seam and found none. Three good passers, close together, a libero in the middle who didn't lean. He served at the libero's left hip and the libero passed it as if he'd been expecting it all week.
 
-Sho passed their jump serves, though. Six of them came at him, the new boy, the sub, the one they'd found in two serves on the second day, and he went feet first, while he was still looking, and stopped where the ball was going to land, and looked at it again, all the way onto his arms. Five of the six went up to the setter's spot. Ubugawa's server, the third year with the huge jump, stopped serving at him after the sixth and went back to Daichi.
+Nagi passed their jump serves, though. Six of them came at him, the new boy, the sub, the one they'd found in two serves on the second day, and he went feet first, while he was still looking, and stopped where the ball was going to land, and looked at it again, all the way onto his arms. Five of the six went up to the setter's spot. Ubugawa's server, the third year with the huge jump, stopped serving at him after the sixth and went back to Daichi.
 
-They went up the hill. Sho went up it third, behind Tanaka and Noya, and at the top, getting his breath, he looked back down at the school and thought about the second day, when Ubugawa had served him off the court and Ukai had said *They found you in two serves*, and found that he was grinning.
+They went up the hill. Nagi went up it third, behind Tanaka and Noya, and at the top, getting his breath, he looked back down at the school and thought about the second day, when Ubugawa had served him off the court and Ukai had said *They found you in two serves*, and found that he was grinning.
 
 ---
 
@@ -4798,13 +4798,13 @@ Hinata grabbed Kageyama's sleeve under the table.
 
 Asahi started on the wing. Ukai said, "How's the back?" and Asahi said, "Stiff. I can play," and Ukai looked at him a beat longer and said, "You tell me," and Asahi said, "I'll tell you," and Ukai nodded.
 
-Sho went in for Asahi after Asahi's serve, the way he'd done in May, in June, in Tokyo. He'd play receive and defense for two rotations, and then go off, and Asahi would come back on for the front row.
+Nagi went in for Asahi after Asahi's serve, the way he'd done in May, in June, in Tokyo. He'd play receive and defense for two rotations, and then go off, and Asahi would come back on for the front row.
 
 He'd stood across a net from Fukurodani on the first day in Tokyo and lost 17-25. He'd dug Bokuto for five nights in the third gym. He knew Akaashi's sets, the tight one for cross and the one that drifted out for line, and the high slow one for when Bokuto needed bringing back. He knew Bokuto turned in the air, and that he couldn't always stop it.
 
 Bokuto's first serve came at him.
 
-It was a jump serve, the full thing, Bokuto's whole body behind it. Sho had passed a few of Asahi's in practice, on a good day, and he'd never stood in front of anything like this.
+It was a jump serve, the full thing, Bokuto's whole body behind it. Nagi had passed a few of Asahi's in practice, on a good day, and he'd never stood in front of anything like this.
 
 He saw the toss, high and in front. He saw the shoulder. He went while he was still looking, feet first, a step back and to his right, and stopped where it was going to land, and looked at it all the way in.
 
@@ -4826,19 +4826,19 @@ Hinata and Kageyama tried the new quick six times in the first set.
 
 The first time it went into the net. The second time Hinata got there and the ball got there and they missed each other by a hair, and the ball went off Hinata's fingertips out of court. Kageyama's face went dark, and Hinata shook out his hand.
 
-The third time, at 18-22, Sho was in the back row. He saw it from behind.
+The third time, at 18-22, Nagi was in the back row. He saw it from behind.
 
 Kageyama's hands came up and the ball left them, and it went up toward the net, fast and flat, and at the top of its climb, where Hinata's hand was going to be, it slowed, almost to nothing, and hung there, in the air above the tape, as if somebody had put it on a shelf.
 
-Hinata was already in the air. From behind, Sho saw his head turn and his chin lift, and knew that his eyes were open. He was looking at the block coming up, at the hands of Washio, Fukurodani's middle blocker, and Bokuto's, and at the ball hanging there, and choosing.
+Hinata was already in the air. From behind, Nagi saw his head turn and his chin lift, and knew that his eyes were open. He was looking at the block coming up, at the hands of Washio, Fukurodani's middle blocker, and Bokuto's, and at the ball hanging there, and choosing.
 
 Hinata hit it past Washio's fingertips, down, into the floor.
 
 Nobody on Karasuno's side moved.
 
-Then Hinata landed and screamed. Kageyama stood at the net with his hands still up in the shape of the set and didn't move. His face did something Sho had never seen it do. Then it stopped, and he turned around and walked back to his spot as if nothing had happened, with his ears bright red.
+Then Hinata landed and screamed. Kageyama stood at the net with his hands still up in the shape of the set and didn't move. His face did something Nagi had never seen it do. Then it stopped, and he turned around and walked back to his spot as if nothing had happened, with his ears bright red.
 
-Sho caught his breath in the back row and got ready for Karasuno's serve.
+Nagi caught his breath in the back row and got ready for Karasuno's serve.
 
 On the bench, Takeda-sensei had stopped writing, with his pen still in the air. Ukai sat very straight, with his arms folded, and he'd stopped blinking.
 
@@ -4870,15 +4870,15 @@ Asahi let out a long breath and sat down. Kiyoko had the ice pack on his back be
 
 "Coach."
 
-"Asahi's spot. The whole spot, front row and back. Both sets." He looked up at Sho. "You hit."
+"Asahi's spot. The whole spot, front row and back. Both sets." He looked up at Nagi. "You hit."
 
 ---
 
-Early in the second set, waiting at the net for Bokuto's run-up, Sho caught himself grinning. It kept happening now, in the middle of sets. In the other life he'd only ever found out he'd enjoyed a match afterward, in the dark, watching it back.
+Early in the second set, waiting at the net for Bokuto's run-up, Nagi caught himself grinning. It kept happening now, in the middle of sets. In the other life he'd only ever found out he'd enjoyed a match afterward, in the dark, watching it back.
 
-He was on the right side in the front row for the first three rotations, across from Bokuto's left. Akaashi set Bokuto, and Sho went up to block him, and waited, the beat and a half he'd learned, and Bokuto hit it off his hands, and it went up, and Noya dug it, and Kageyama set Tanaka, and Tanaka scored.
+He was on the right side in the front row for the first three rotations, across from Bokuto's left. Akaashi set Bokuto, and Nagi went up to block him, and waited, the beat and a half he'd learned, and Bokuto hit it off his hands, and it went up, and Noya dug it, and Kageyama set Tanaka, and Tanaka scored.
 
-He hit. Kageyama set him on the right, high, a little off the net, the ball an outside hitter likes, and Sho went up into it with his whole arm, and Komi was already there, and dug it. The next time he hit it at the seam between Komi and the setter's spot, and it went in.
+He hit. Kageyama set him on the right, high, a little off the net, the ball an outside hitter likes, and Nagi went up into it with his whole arm, and Komi was already there, and dug it. The next time he hit it at the seam between Komi and the setter's spot, and it went in.
 
 He served. He served at Konoha, Fukurodani's other wing, in the front row, to make him pass. Konoha passed it, and was late getting out to hit, and Akaashi set Bokuto instead, and Noya was waiting.
 
@@ -4886,17 +4886,17 @@ In the back row he stood at the edge of Tsukishima's shadow. Twice the ball came
 
 And the new quick landed again. At 9-9, at 14-13, at 19-19. Each time the ball stopped at the top, on its shelf, and Hinata, with his eyes open, chose, and hit it past whoever was in front of him, and Kageyama turned away as if nothing had happened, with his ears red.
 
-It went point for point. Fukurodani led, and Karasuno caught them, and Karasuno led, and Fukurodani caught them. Bokuto sulked once, at 15-17, after Tsukishima blocked him again, and Sho, in the front row, heard him say "*Here!*" for the set instead of "*Akaashi!*" on the rally before, and saw Akaashi hear it too. Konoha only sighed, said "Here we go," to nobody, and moved half a step over to cover Bokuto's side of the court.
+It went point for point. Fukurodani led, and Karasuno caught them, and Karasuno led, and Fukurodani caught them. Bokuto sulked once, at 15-17, after Tsukishima blocked him again, and Nagi, in the front row, heard him say "*Here!*" for the set instead of "*Akaashi!*" on the rally before, and saw Akaashi hear it too. Konoha only sighed, said "Here we go," to nobody, and moved half a step over to cover Bokuto's side of the court.
 
 Akaashi set Bokuto the high slow ball, the one that only told him to come. Bokuto came back. 15-18.
 
 ---
 
-At 23-23 Tanaka hit off Konoha's fingers into the wall, and it was 24-23, Karasuno's set point, with Sho in the front row on the right, in his last front-row rotation of the set.
+At 23-23 Tanaka hit off Konoha's fingers into the wall, and it was 24-23, Karasuno's set point, with Nagi in the front row on the right, in his last front-row rotation of the set.
 
 Karasuno served. Komi passed it, and Akaashi set Bokuto, high, out to the left.
 
-Sho went up with Hinata to block. He waited. Bokuto turned in the air and hit it high off the very tips of Sho's fingers, the way he'd hit Kuroo's in the third gym, up and back and deep, toward the corner.
+Nagi went up with Hinata to block. He waited. Bokuto turned in the air and hit it high off the very tips of Nagi's fingers, the way he'd hit Kuroo's in the third gym, up and back and deep, toward the corner.
 
 Noya was there. Noya was always there. He threw himself at it full length and got one arm under it, and it went up, high, off the court, toward the bench.
 
@@ -4906,7 +4906,7 @@ He ran it down past the bench, past Takeda-sensei's chair, nearly into the wall,
 
 It was the bad ball, coming down at the right antenna, too close to the net, drifting, and on the other side of the net Fukurodani's block was already forming in front of it. Bokuto and Washio were waiting there, because everybody in the gym could see where that ball was going to come down.
 
-Sho was already running.
+Nagi was already running.
 
 He'd turned and gone back out wide to the right the moment Noya's dig went off the court, before Daichi had reached it. He was out at the antenna, three meters off the net, waiting and ready to jump, when the ball came back over Daichi's head.
 
@@ -4914,19 +4914,19 @@ And Hinata was running too.
 
 Hinata had seen it from the middle. It was the bad ball, the ace's ball, and he'd landed from the block and was coming across from the middle at full speed, the way only Hinata could come across, his eyes on the ball, his arm already going back.
 
-"MINE!" said Sho.
+"MINE!" said Nagi.
 
-Hinata heard him. Sho saw him hear. Hinata's jaw clenched, and then his eyes went to the block, and he kept coming.
+Hinata heard him. Nagi saw him hear. Hinata's jaw clenched, and then his eyes went to the block, and he kept coming.
 
-He left the ball to Sho.
+He left the ball to Nagi.
 
-He ran straight at the net two meters inside the antenna and went up, high, enormous, as high as Sho had ever seen him go, with his arm drawn back and his eyes wide open and his mouth open, screaming, a boy in the air demanding the ball. On the other side of the net Bokuto's head turned, and so did Washio's. Every eye on Fukurodani's side went to the small orange-haired boy in the air in front of them, the most dangerous thing they'd seen all day, and their hands went with their eyes.
+He ran straight at the net two meters inside the antenna and went up, high, enormous, as high as Nagi had ever seen him go, with his arm drawn back and his eyes wide open and his mouth open, screaming, a boy in the air demanding the ball. On the other side of the net Bokuto's head turned, and so did Washio's. Every eye on Fukurodani's side went to the small orange-haired boy in the air in front of them, the most dangerous thing they'd seen all day, and their hands went with their eyes.
 
 Hinata had nothing.
 
 The ball came down at the antenna into the gap Hinata had made.
 
-Sho went up into it.
+Nagi went up into it.
 
 From the top he could see Bokuto's hands, coming back across from Hinata, late, reaching for the line to shut it.
 
@@ -4946,9 +4946,9 @@ He landed on both feet, softly, the left knee straight over the toe, the way his
 
 Then Hinata got to him.
 
-Hinata came down out of his decoy jump screaming and didn't stop moving and went straight into Sho from the side, both arms, and they went down together on the floor, and Hinata was shouting in his ear, "I GAVE IT TO YOU! I GAVE IT TO YOU! THAT'S ONE! THE NEXT ONE'S MINE! THE NEXT BAD ONE IS *MINE*!"
+Hinata came down out of his decoy jump screaming and didn't stop moving and went straight into Nagi from the side, both arms, and they went down together on the floor, and Hinata was shouting in his ear, "I GAVE IT TO YOU! I GAVE IT TO YOU! THAT'S ONE! THE NEXT ONE'S MINE! THE NEXT BAD ONE IS *MINE*!"
 
-"Yes," said Sho, flat on his back, with Hinata on his chest. "Yes. It's yours."
+"Yes," said Nagi, flat on his back, with Hinata on his chest. "Yes. It's yours."
 
 "You have to say it!"
 
@@ -4956,7 +4956,7 @@ Hinata came down out of his decoy jump screaming and didn't stop moving and went
 
 Then Tanaka landed on both of them, and Noya on Tanaka, and Daichi, who'd run the ball down into the wall, came and stood over the pile with his hands on his knees, breathing hard, and laughing out loud.
 
-From underneath all of them Sho could see, upside down, a slice of the bench. Asahi on his feet with the ice on his back, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
+From underneath all of them Nagi could see, upside down, a slice of the bench. Asahi on his feet with the ice on his back, both fists in the air. Suga with his towel pressed over his face. Takeda-sensei openly crying. Yachi with the camcorder held up, filming the pile, her elbows tucked in and her mouth wide open.
 
 And Ukai was standing. He'd stood up off the bench at some point and stayed up. His arms hung at his sides. He was looking at the pile on the floor, at all of them in it.
 
@@ -4968,7 +4968,7 @@ On the other side of the net, Bokuto was standing with his hands on his hips, st
 
 "Between your hand and Washio-san's, Bokuto-san," said Akaashi.
 
-He was looking across the net, past Bokuto, at the pile on Karasuno's floor, and then at Hinata climbing off the top of it, still shouting about the next bad one. Akaashi's face did almost nothing. Then he looked at Sho, getting up off the floor at the bottom of the pile, and gave him a small nod.
+He was looking across the net, past Bokuto, at the pile on Karasuno's floor, and then at Hinata climbing off the top of it, still shouting about the next bad one. Akaashi's face did almost nothing. Then he looked at Nagi, getting up off the floor at the bottom of the pile, and gave him a small nod.
 
 ---
 
@@ -4976,7 +4976,7 @@ One set all.
 
 Karasuno had taken a set off Fukurodani for the first time all week.
 
-At the set break nobody sat down. They stood around the bench in a knot, breathing hard and grinning. Kiyoko handed out bottles, and Yachi came around behind her with the camcorder held to her chest, telling Hinata, very fast, "I got them. All four. Every one that went in." Sho took his bottle and drank half of it and found that his hands were shaking very slightly.
+At the set break nobody sat down. They stood around the bench in a knot, breathing hard and grinning. Kiyoko handed out bottles, and Yachi came around behind her with the camcorder held to her chest, telling Hinata, very fast, "I got them. All four. Every one that went in." Nagi took his bottle and drank half of it and found that his hands were shaking very slightly.
 
 Kageyama came and stood next to him and drank from his own bottle. He looked across the court at Fukurodani's bench, where Bokuto was doing squats for no reason and Akaashi was talking to their coach.
 
@@ -4984,31 +4984,31 @@ His right hand was opening and closing at his side, slowly, the fingers spreadin
 
 "It stopped," he said, to nobody. "At the top."
 
-Sho had seen it from the back row, the ball hanging over the tape as if somebody had put it on a shelf.
+Nagi had seen it from the back row, the ball hanging over the tape as if somebody had put it on a shelf.
 
-"I saw," said Sho.
+"I saw," said Nagi.
 
 "Again," said Kageyama, under his breath.
 
 **Continuity (ch 50)**
 
-- Sho POV, day 8 (last day), games 3 and 4. **Game 3: Ubugawa won 25-21** (Karasuno-first 21-25; brief). **Game 4: the camp final vs Fukurodani, 3 sets (the camp's final match; canon: final opponent Fukurodani, goal "at least 1 set"; canon set scores not found).** **Set 1: Fukurodani 25-21. Set 2: Karasuno 25-23 (fic: hard rule 8, a set won inside a loss).** Set 3 in ch 51. No status card.
-- **Ubugawa:** #9 still hidden; no seam; Sho served the libero (passed it); **Sho passed 5 of 6 jump serves to the setter's spot (feet first; Yaku's long look from ch 43: "looked at it again, all the way onto his arms"); their big server stopped serving him.** Up the hill third; grinning about day 2's *They found you in two serves*.
+- Nagi POV, day 8 (last day), games 3 and 4. **Game 3: Ubugawa won 25-21** (Karasuno-first 21-25; brief). **Game 4: the camp final vs Fukurodani, 3 sets (the camp's final match; canon: final opponent Fukurodani, goal "at least 1 set"; canon set scores not found).** **Set 1: Fukurodani 25-21. Set 2: Karasuno 25-23 (fic: hard rule 8, a set won inside a loss).** Set 3 in ch 51. No status card.
+- **Ubugawa:** #9 still hidden; no seam; Nagi served the libero (passed it); **Nagi passed 5 of 6 jump serves to the setter's spot (feet first; Yaku's long look from ch 43: "looked at it again, all the way onto his arms"); their big server stopped serving him.** Up the hill third; grinning about day 2's *They found you in two serves*.
 - **Lunch:** Ukai: "Last game. Fukurodani. Best of 3 sets... We haven't taken a single set off them all week... So that's the goal. One set." Hinata: "We'll take two!" "Take one to start with." **"Last night. The new quick. How many?" Kageyama: "Seven. Out of ten." "Up from two on the first night. Then today, when it misses, nobody looks at the bench."** (Ukai's count, ch 45.) Hinata grabbed Kageyama's sleeve under the table.
-- **Set 1:** Asahi starts ("How's the back?" "Stiff. I can play." "You tell me." "I'll tell you."). Sho back-row sub for Asahi. **Sho passed Bokuto's first jump serve, no eye (feet first; "It hit his arms like a door"); Bokuto: "HEY! 13! YOU GOT MY SERVE!"** Asahi 2 jump serves in (Tanaka screamed; a Shinzen player dropped a ball). **Tsukishima stuffed Bokuto (his; Kuroo laughed from the side).** **The new quick (Hinata and Kageyama's, canon): first into the net, second missed by a hair, third at 18-22 LANDED: the ball "on a shelf" at the top, Hinata eyes open choosing, past Washio's fingertips.** Kageyama's face, then ears red. Sho saw it from behind (head turning, chin lifting: Hinata looking); the prose never has him write it down. Takeda stopped writing, pen in the air ("Three weeks of the net... every single day."); Ukai stopped blinking. Missed twice more; Washio blocked it once. 21-25.
+- **Set 1:** Asahi starts ("How's the back?" "Stiff. I can play." "You tell me." "I'll tell you."). Nagi back-row sub for Asahi. **Nagi passed Bokuto's first jump serve, no eye (feet first; "It hit his arms like a door"); Bokuto: "HEY! 13! YOU GOT MY SERVE!"** Asahi 2 jump serves in (Tanaka screamed; a Shinzen player dropped a ball). **Tsukishima stuffed Bokuto (his; Kuroo laughed from the side).** **The new quick (Hinata and Kageyama's, canon): first into the net, second missed by a hair, third at 18-22 LANDED: the ball "on a shelf" at the top, Hinata eyes open choosing, past Washio's fingertips.** Kageyama's face, then ears red. Nagi saw it from behind (head turning, chin lifting: Hinata looking); the prose never has him write it down. Takeda stopped writing, pen in the air ("Three weeks of the net... every single day."); Ukai stopped blinking. Missed twice more; Washio blocked it once. 21-25.
 - **Set break: Asahi to Ukai, low: "Coach. My back... It went on the last jump serve. Small. I can feel it when I land... I'm telling you now. Before."** Bench quiet (Suga's towel; Noya quiet). Ukai: "Good. Sit down. Ice it. You're done for today." Kiyoko's ice pack. **"Kiyose. Asahi's spot. The whole spot, front row and back. Both sets. You hit."**
-- **Set 2 (early in the set, waiting at the net for Bokuto, Sho "caught himself grinning", "It kept happening now, in the middle of sets"; Dec 12, "either life" cut):** front row right vs Bokuto: waited; soft block up; Noya, Tanaka scored. Hits: one at Komi (dug), one into the seam between Komi and the setter's spot (in). Serve at Konoha (Fukurodani's other wing, "in the front row") to make him pass; Konoha was late out to hit; Akaashi went to Bokuto; Noya waited. 2 digs off Tsukishima's fingertips ("the edge of Tsukishima's shadow"). Short calls; never Tsukishima's blocks (not on the page; standing rule). **New quick landed at 9-9, 14-13, 19-19 (theirs).** Bokuto sulk at 15-17: **"*Here!*" instead of "*Akaashi!*"; Sho "saw Akaashi hear it too"; Akaashi set the high slow ball, "the one that only told him to come"; Bokuto came back, 15-18.** Konoha sighed, "Here we go," and moved half a step to cover Bokuto's side (Dec 12, Ganesh call 15). (Akaashi does not look at Sho here.)
-- **24-23 → 25-23, the bad ball (the ace path payoff):** Tanaka off Konoha's fingers for 24-23; Karasuno served; Komi passed; Akaashi set Bokuto; Sho and Hinata blocked; Bokuto off Sho's fingertips deep; **Noya full-length, one arm, off the court; Daichi ran it down nearly into the wall and threw it back blind and high to the right antenna (Sho front right in Asahi's spot, facing Bokuto's left-side block); Kageyama on the floor from covering.** Sho already out wide ("three meters off the net"). **Hinata running for it too; Sho: "MINE!"; Hinata's jaw clenched (his flash of fury), then "He left the ball to Sho" and up as a decoy "two meters inside the antenna"; "their hands went with their eyes"; "Hinata had nothing."** (The old note's "the best decoy in the country... made himself into one for somebody else" is not in the prose.) **The map had the line shut (Bokuto's outside hand; Komi "had moved over toward the line") and the seam a ball's width between Bokuto's inside hand and Washio's** Full swing through the seam. **25-23.** (Previously Sho had only tooled; this is a power kill through a gap.) Landing: "the left knee straight over the toe, the way his body did it now on its own."
+- **Set 2 (early in the set, waiting at the net for Bokuto, Nagi "caught himself grinning", "It kept happening now, in the middle of sets"; Dec 12, "either life" cut):** front row right vs Bokuto: waited; soft block up; Noya, Tanaka scored. Hits: one at Komi (dug), one into the seam between Komi and the setter's spot (in). Serve at Konoha (Fukurodani's other wing, "in the front row") to make him pass; Konoha was late out to hit; Akaashi went to Bokuto; Noya waited. 2 digs off Tsukishima's fingertips ("the edge of Tsukishima's shadow"). Short calls; never Tsukishima's blocks (not on the page; standing rule). **New quick landed at 9-9, 14-13, 19-19 (theirs).** Bokuto sulk at 15-17: **"*Here!*" instead of "*Akaashi!*"; Nagi "saw Akaashi hear it too"; Akaashi set the high slow ball, "the one that only told him to come"; Bokuto came back, 15-18.** Konoha sighed, "Here we go," and moved half a step to cover Bokuto's side (Dec 12, Ganesh call 15). (Akaashi does not look at Nagi here.)
+- **24-23 → 25-23, the bad ball (the ace path payoff):** Tanaka off Konoha's fingers for 24-23; Karasuno served; Komi passed; Akaashi set Bokuto; Nagi and Hinata blocked; Bokuto off Nagi's fingertips deep; **Noya full-length, one arm, off the court; Daichi ran it down nearly into the wall and threw it back blind and high to the right antenna (Nagi front right in Asahi's spot, facing Bokuto's left-side block); Kageyama on the floor from covering.** Nagi already out wide ("three meters off the net"). **Hinata running for it too; Nagi: "MINE!"; Hinata's jaw clenched (his flash of fury), then "He left the ball to Nagi" and up as a decoy "two meters inside the antenna"; "their hands went with their eyes"; "Hinata had nothing."** (The old note's "the best decoy in the country... made himself into one for somebody else" is not in the prose.) **The map had the line shut (Bokuto's outside hand; Komi "had moved over toward the line") and the seam a ball's width between Bokuto's inside hand and Washio's** Full swing through the seam. **25-23.** (Previously Nagi had only tooled; this is a power kill through a gap.) Landing: "the left knee straight over the toe, the way his body did it now on its own."
 - **After:** Hinata: "I GAVE IT TO YOU!... THAT'S ONE! THE NEXT ONE'S MINE! THE NEXT BAD ONE IS *MINE*!" "You have to say it!" "The next bad one is yours." Pile (Tanaka, Noya); Daichi laughing out loud. Bench: Asahi on his feet with the ice, fists up; Suga's towel; Takeda crying; Yachi filming the pile. **Ukai standing, arms at his sides, looking at the pile on the floor, "at all of them in it" (Dec 12).** Bokuto: "AKAASHI! 13 GOT THE BAD ONE! THROUGH ME! THROUGH MY HANDS!" "Between your hand and Washio-san's, Bokuto-san." Akaashi's small nod.
-- **One set all; the goal done.** Sho's hands shaking very slightly. **Kageyama, still watching Fukurodani's bench, his right hand opening and closing: "It stopped. At the top." (the new quick) Sho: "I saw." (Dec 12: replaces the shared bottle, out of character per reader B). "Again," said Kageyama, under his breath.**
+- **One set all; the goal done.** Nagi's hands shaking very slightly. **Kageyama, still watching Fukurodani's bench, his right hand opening and closing: "It stopped. At the top." (the new quick) Nagi: "I saw." (Dec 12: replaces the shared bottle, out of character per reader B). "Again," said Kageyama, under his breath.**
 - Ace path: passed Bokuto's jump serve; hit Asahi's spot for a whole set; the bad ball, finally his (Hinata gave it). Asahi told Coach first (the ace's hand going up; unstated mirror).
-- **Review fixes (Oct 30):** set 1: Sho came in for Asahi after Asahi's serve (2 rotations); Tanaka hit off Sho's pass of Bokuto's serve; the new quick tried 6 times (1 in). Set 2: new quick at 9-9, 14-13, 19-19; Bokuto's sulk at 15-17, back at 15-18; Sho blocked with Hinata on the last rally (Tsukishima back row); **the eye did not fire on the bad ball: map only** (the eye shows hitters and setters). Kageyama alone says "Again."
-- Next: Ch 51 "Last ball" (Sho): set 3; Fukurodani wins (canon result: Fukurodani wins the final); **"Map right on Bokuto's last ball; arms not enough"**; Kageyama: "You were there. All 3."; Bokuto, Akaashi; penalty, laughing on the floor/hill.
-- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added; no line added. Numbers as words in prose (Dec 4 rule); digits kept for scores (21-25, 17-25, 18-22, 9-9, 14-13, 19-19, 15-17, 15-18, 23-23, 24-23, 25-23), the jersey numbers (#9, 13) and Ukai's "7 out of 10" in this block's older notes. Line edits: Bokuto's serve loses "like something thrown out of a window"; Hinata "shook out his hand" (was "stared at his own fingertips"); "From behind, Sho saw his head turn and his chin lift. His eyes were open. He was looking." (Sho can't see Hinata's eyes from behind); Ukai's second "looked up at Asahi, at his pale face" cut ("Good," said Ukai.); "In the other life he'd only known afterward, in the dark, watching it back." (the "on tape" tic); "Hinata had seen it from the middle." (stacked "too"); "He left the ball to Sho." ("He went past it" read as the block, and he never gets past the ball); Komi "had moved over toward the line" (was "shading"); "The whole bow, hips and trunk and shoulder and arm last" ("every bit of his arm" doubled "arm"); "the left knee straight over the toe" (was "tracking"; ch 45's wording); Kageyama's third "eyes on Fukurodani's bench" cut; "Again," said Kageyama, under his breath. ("To the court." cut: no speech target).
+- **Review fixes (Oct 30):** set 1: Nagi came in for Asahi after Asahi's serve (2 rotations); Tanaka hit off Nagi's pass of Bokuto's serve; the new quick tried 6 times (1 in). Set 2: new quick at 9-9, 14-13, 19-19; Bokuto's sulk at 15-17, back at 15-18; Nagi blocked with Hinata on the last rally (Tsukishima back row); **the eye did not fire on the bad ball: map only** (the eye shows hitters and setters). Kageyama alone says "Again."
+- Next: Ch 51 "Last ball" (Nagi): set 3; Fukurodani wins (canon result: Fukurodani wins the final); **"Map right on Bokuto's last ball; arms not enough"**; Kageyama: "You were there. All 3."; Bokuto, Akaashi; penalty, laughing on the floor/hill.
+- Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added; no line added. Numbers as words in prose (Dec 4 rule); digits kept for scores (21-25, 17-25, 18-22, 9-9, 14-13, 19-19, 15-17, 15-18, 23-23, 24-23, 25-23), the jersey numbers (#9, 13) and Ukai's "7 out of 10" in this block's older notes. Line edits: Bokuto's serve loses "like something thrown out of a window"; Hinata "shook out his hand" (was "stared at his own fingertips"); "From behind, Nagi saw his head turn and his chin lift. His eyes were open. He was looking." (Nagi can't see Hinata's eyes from behind); Ukai's second "looked up at Asahi, at his pale face" cut ("Good," said Ukai.); "In the other life he'd only known afterward, in the dark, watching it back." (the "on tape" tic); "Hinata had seen it from the middle." (stacked "too"); "He left the ball to Nagi." ("He went past it" read as the block, and he never gets past the ball); Komi "had moved over toward the line" (was "shading"); "The whole bow, hips and trunk and shoulder and arm last" ("every bit of his arm" doubled "arm"); "the left knee straight over the toe" (was "tracking"; ch 45's wording); Kageyama's third "eyes on Fukurodani's bench" cut; "Again," said Kageyama, under his breath. ("To the court." cut: no speech target).
 - The eye is grounded (Dec 4 rule): the eye does not fire in this chapter. Bokuto's serve is plain watching ("He saw the toss... He saw the shoulder."); the bad ball is the map only. No image, no "ghost".
 - Cultural and volleyball first uses: nothing new needs a clause. Already explained earlier, not glossed again: libero, quick, the new quick (shown on the page here), jump serve, stuff, seam, antenna, decoy (ch 8), set point, the bad ball (ch 47), the soft block and "a beat and a half" (ch 45), the bow (ch 45), crossing out, the map, Tsukishima's shadow (ch 48), the hill, -san, third year.
-- Rotation note (editorial pass): at 24-23 Sho is right front (his last front-row rotation) with Hinata blocking beside him and Tsukishima back row. Tanaka's 23-23 kill off Konoha's fingers is a sideout, so Karasuno rotate before serving; one legal fit is Tanaka at right front at 23-23 (switched to the left, hitting into Konoha on Fukurodani's right), so the sideout sends him to serve at 24-23, with Sho, Hinata and Kageyama front (Kageyama dropped off to cover) and Daichi (P5) and Noya (P6, for Tsukishima) back; set 2 order Tanaka, Sho, Hinata, Kageyama, Daichi, Tsukishima, so Tsukishima is front with Sho at 15-17 and back (Noya) when Sho serves. Fukurodani don't rotate on that point, so Konoha and Bokuto are both still front for the last rally. Ukai may set a new order for set 2 (ch 48's Shinzen order put Hinata back when Sho was right front).
-- Medium editorial pass (Dec 10): fragment runs joined into full sentences (Sho's sub role, Hinata choosing, the bad ball, Bokuto and Washio), one anaphora and one repeated "walked back to his spot" cut, the filler line "Sho stood with his water bottle in his hand and watched." cut, the bottle beat merged; no scene, score, rotation or fact changed; every quoted line above untouched except the Dec 5 eyes line, which now reads "From behind, Sho saw his head turn and his chin lift, and knew that his eyes were open." (he is behind Hinata and can't see his eyes).
+- Rotation note (editorial pass): at 24-23 Nagi is right front (his last front-row rotation) with Hinata blocking beside him and Tsukishima back row. Tanaka's 23-23 kill off Konoha's fingers is a sideout, so Karasuno rotate before serving; one legal fit is Tanaka at right front at 23-23 (switched to the left, hitting into Konoha on Fukurodani's right), so the sideout sends him to serve at 24-23, with Nagi, Hinata and Kageyama front (Kageyama dropped off to cover) and Daichi (P5) and Noya (P6, for Tsukishima) back; set 2 order Tanaka, Nagi, Hinata, Kageyama, Daichi, Tsukishima, so Tsukishima is front with Nagi at 15-17 and back (Noya) when Nagi serves. Fukurodani don't rotate on that point, so Konoha and Bokuto are both still front for the last rally. Ukai may set a new order for set 2 (ch 48's Shinzen order put Hinata back when Nagi was right front).
+- Medium editorial pass (Dec 10): fragment runs joined into full sentences (Nagi's sub role, Hinata choosing, the bad ball, Bokuto and Washio), one anaphora and one repeated "walked back to his spot" cut, the filler line "Nagi stood with his water bottle in his hand and watched." cut, the bottle beat merged; no scene, score, rotation or fact changed; every quoted line above untouched except the Dec 5 eyes line, which now reads "From behind, Nagi saw his head turn and his chin lift, and knew that his eyes were open." (he is behind Hinata and can't see his eyes).
 
 ## Chapter 51: Last ball
 
@@ -5018,27 +5018,27 @@ The whistle went for the third set, and Bokuto came to the net and pointed at hi
 
 Half the gym turned to look. Konoha, beside him, put his face in his hand.
 
-"Please go easy on me, Bokuto-san," said Sho.
+"Please go easy on me, Bokuto-san," said Nagi.
 
 "No!"
 
 Akaashi, behind them, looked at the ceiling.
 
-Fukurodani served first. Daichi passed it to the setter's spot, and Kageyama set Sho on the right, high and a little off the net, the ball an outside hitter likes. Sho went up into it, and Bokuto went up with him.
+Fukurodani served first. Daichi passed it to the setter's spot, and Kageyama set Nagi on the right, high and a little off the net, the ball an outside hitter likes. Nagi went up into it, and Bokuto went up with him.
 
-He'd blocked Bokuto and dug him all week, and at the top of this jump he found out what it was to hit at him with Bokuto really trying. Bokuto's hands came over the net late and big, both of them, and stopped there, flat, in the air above the tape, and they were higher than Sho's hand, a hand's width higher, maybe a bit more. Sho hit the ball as hard as he could into the middle of them, and it came straight back down at his own feet.
+He'd blocked Bokuto and dug him all week, and at the top of this jump he found out what it was to hit at him with Bokuto really trying. Bokuto's hands came over the net late and big, both of them, and stopped there, flat, in the air above the tape, and they were higher than Nagi's hand, a hand's width higher, maybe a bit more. Nagi hit the ball as hard as he could into the middle of them, and it came straight back down at his own feet.
 
 0-1.
 
 "One!" Bokuto landed with both arms up. "That's one each, 13! You got me, I got you!"
 
-Sho stood under the net and looked at the place where Bokuto's hands had been.
+Nagi stood under the net and looked at the place where Bokuto's hands had been.
 
 He knew what it was. He'd known before he landed. The swing was fine, and so was the approach, the plant, the bow, the order of it, hips and trunk and shoulder and arm last. The ball had gone where he'd sent it. It had gone into hands that were above the top of his reach, and a ball hit into hands like that comes back. His arms had only been swinging seriously for four months.
 
 He grinned. Bokuto, still turned around on his side of the net to tell Akaashi about it, saw it and grinned back.
 
-The second time Kageyama set him, at 5-6, Sho went up and saw the hands come, big and late, and turned his wrist out at the top, and wiped the ball off the outside edge of Bokuto's left hand, off the little finger, out toward the stands. Komi went for it and ended up in the second row of folded chairs.
+The second time Kageyama set him, at 5-6, Nagi went up and saw the hands come, big and late, and turned his wrist out at the top, and wiped the ball off the outside edge of Bokuto's left hand, off the little finger, out toward the stands. Komi went for it and ended up in the second row of folded chairs.
 
 6-6.
 
@@ -5046,19 +5046,19 @@ The second time Kageyama set him, at 5-6, Sho went up and saw the hands come, bi
 
 ---
 
-Bokuto rotated to the back row at 7-8. Sho had been waiting for that.
+Bokuto rotated to the back row at 7-8. Nagi had been waiting for that.
 
 He asked before the serve. *If you'd like to come.* Nothing came. The noise of two courts stayed exactly as loud, and Akaashi was only a setter at the net with his hands low.
 
-With Bokuto at the back, Akaashi stopped being a setter with one answer and became a setter with four. Three hitters at the net, and Bokuto himself from behind the three-meter line, a pipe up the middle, if he wanted it. Sho had a week of Bokuto in his head. Of the other three he had two sets.
+With Bokuto at the back, Akaashi stopped being a setter with one answer and became a setter with four. Three hitters at the net, and Bokuto himself from behind the three-meter line, a pipe up the middle, if he wanted it. Nagi had a week of Bokuto in his head. Of the other three he had two sets.
 
-Akaashi seemed to know that. At 7-9 he set Konoha a ball that looked, all the way up, like it was going tight for cross. Sho went to the cross. The ball drifted out toward the antenna at the very top, and Konoha hit it down the line past Sho's right hand.
+Akaashi seemed to know that. At 7-9 he set Konoha a ball that looked, all the way up, like it was going tight for cross. Nagi went to the cross. The ball drifted out toward the antenna at the very top, and Konoha hit it down the line past Nagi's right hand.
 
-At 7-10 he did it again, the other way. Sarukui on the right. Sho stayed deep for Sarukui's cross. Sarukui cut it short and sharp instead, inside the three-meter line, and it went off the side of Sho's foot as he came forward, into the bench.
+At 7-10 he did it again, the other way. Sarukui on the right. Nagi stayed deep for Sarukui's cross. Sarukui cut it short and sharp instead, inside the three-meter line, and it went off the side of Nagi's foot as he came forward, into the bench.
 
 "Kiyose," said Noya, from the middle of the back row, and left it there.
 
-Sho stood there and breathed. He was in the back row. Fukurodani's server was walking back to the line and bouncing the ball. Kageyama was at the net with his hand behind his back, the fingers moving. There was time.
+Nagi stood there and breathed. He was in the back row. Fukurodani's server was walking back to the line and bouncing the ball. Kageyama was at the net with his hand behind his back, the fingers moving. There was time.
 
 He looked at Akaashi. Only at Akaashi: the hands, low and ready, the shoulders, the place where the ball would come down onto his fingers. He let the rest of the court go soft at the edges.
 
@@ -5066,19 +5066,19 @@ He looked at Akaashi. Only at Akaashi: the hands, low and ready, the shoulders, 
 
 It came the way it had come twice already that day, slower now, like somebody he knew sitting down beside him on a bench, and the noise of two courts went thin, and everything about Akaashi, on the far side of the net, came at him at once.
 
-Fukurodani served. Daichi passed, and Tsukishima hit, and Fukurodani dug it high to the net, and Akaashi went under the ball, and his hands came up, and a blink before they touched it, Sho knew what the wrists would do. They would stay tight to the net, all the way up, and then, at the last instant, give a small soft push out toward the antenna.
+Fukurodani served. Daichi passed, and Tsukishima hit, and Fukurodani dug it high to the net, and Akaashi went under the ball, and his hands came up, and a blink before they touched it, Nagi knew what the wrists would do. They would stay tight to the net, all the way up, and then, at the last instant, give a small soft push out toward the antenna.
 
 A push out meant a set out wide to Konoha, and Konoha hitting it straight along the sideline.
 
-He was moving before Akaashi's hands touched it. Two steps to his right, toward the sideline, and down, and Konoha hit the line exactly where Akaashi had sent him, and the ball came into Sho's arms low and hard and went up, high, toward the three-meter line. Kageyama ran under it and set Daichi, and Daichi hit it so hard into Fukurodani's floor that it bounced up into the net from the wrong side.
+He was moving before Akaashi's hands touched it. Two steps to his right, toward the sideline, and down, and Konoha hit the line exactly where Akaashi had sent him, and the ball came into Nagi's arms low and hard and went up, high, toward the three-meter line. Kageyama ran under it and set Daichi, and Daichi hit it so hard into Fukurodani's floor that it bounced up into the net from the wrong side.
 
 8-10.
 
 "Kiyose!" Tanaka swung around with his fist up. "Where did you come from? Nice!"
 
-The quiet went, and the eye let go of Akaashi. Sho blinked twice. His eyes felt used, the way his legs did after the hill, and warm at the corners.
+The quiet went, and the eye let go of Akaashi. Nagi blinked twice. His eyes felt used, the way his legs did after the hill, and warm at the corners.
 
-Across the net, Akaashi had turned his head. He was looking at Sho, the flat look that didn't tell you anything, and then he looked down at his own hands. He turned them over once, palms up, and back, as if they'd done something without asking him.
+Across the net, Akaashi had turned his head. He was looking at Nagi, the flat look that didn't tell you anything, and then he looked down at his own hands. He turned them over once, palms up, and back, as if they'd done something without asking him.
 
 The next time Fukurodani had the ball, he set Bokuto the pipe.
 
@@ -5086,7 +5086,7 @@ The next time Fukurodani had the ball, he set Bokuto the pipe.
 
 The new quick landed at 11-11.
 
-Sho was at the net, three meters from Hinata, and saw it from the side this time: Kageyama coming in from the back row, his hands, the ball going up fast and flat and stopping dead at the top, and Hinata already up there, eyes open, choosing. He hit it past Onaga's fingers and into the floor. Hinata landed yelling, Kageyama was already turning for the next rally as if he'd been setting it for years, and Fukurodani's coach wrote something down.
+Nagi was at the net, three meters from Hinata, and saw it from the side this time: Kageyama coming in from the back row, his hands, the ball going up fast and flat and stopping dead at the top, and Hinata already up there, eyes open, choosing. He hit it past Onaga's fingers and into the floor. Hinata landed yelling, Kageyama was already turning for the next rally as if he'd been setting it for years, and Fukurodani's coach wrote something down.
 
 12-11.
 
@@ -5096,7 +5096,7 @@ Washio had got one in the first set and been too early on every one since. This 
 
 13-15.
 
-Hinata landed and looked at the ball on the floor. Kageyama looked at his own hands. Then they both turned at the same moment and looked at each other, and Sho, at the net beside them, saw both of their faces, and waited for the serve.
+Hinata landed and looked at the ball on the floor. Kageyama looked at his own hands. Then they both turned at the same moment and looked at each other, and Nagi, at the net beside them, saw both of their faces, and waited for the serve.
 
 "AGAIN!" Hinata yelled at Kageyama, from two meters away.
 
@@ -5106,7 +5106,7 @@ Hinata landed and looked at the ball on the floor. Kageyama looked at his own ha
 
 Ukai took a timeout at 19-21.
 
-Fukurodani had stayed ahead while Bokuto was at the back. Washio twice in the middle, Konoha once off the block, and a pipe from Bokuto, from behind the three-meter line, that went so high off Sho's hands it hit the ceiling lights. Now Bokuto had come around to the front again, on the left, and every time he landed he faced Karasuno's bench and shouted "HEY HEY HEY!" at the whole gym.
+Fukurodani had stayed ahead while Bokuto was at the back. Washio twice in the middle, Konoha once off the block, and a pipe from Bokuto, from behind the three-meter line, that went so high off Nagi's hands it hit the ceiling lights. Now Bokuto had come around to the front again, on the left, and every time he landed he faced Karasuno's bench and shouted "HEY HEY HEY!" at the whole gym.
 
 The huddle was hot. Kiyoko handed around the bottles. Ukai crouched in the middle of them with the clipboard on his knee and tapped it once with his pen.
 
@@ -5120,7 +5120,7 @@ The huddle was hot. Kiyoko handed around the bottles. Ukai crouched in the middl
 
 "Good. Kageyama, the new one. Keep going with it." Ukai stood up. "That's it. Drink."
 
-They drank. Sho stood at the edge of the knot, between Tanaka and Daichi, with his bottle, and felt Daichi's hand land flat on his back, between the shoulder blades, and stay there.
+They drank. Nagi stood at the edge of the knot, between Tanaka and Daichi, with his bottle, and felt Daichi's hand land flat on his back, between the shoulder blades, and stay there.
 
 Daichi was looking across the court at Fukurodani's side, where Bokuto was doing lunges and Akaashi was retying a shoe.
 
@@ -5128,7 +5128,7 @@ Daichi was looking across the court at Fukurodani's side, where Bokuto was doing
 
 The whistle went.
 
-Sho walked back on with the cold of the bottle still in his fingers. At home, on the fridge, Mio's magnet, the round red one from the bank, was still sitting on August, as far as she'd bet he would last. He'd seen it there the night they left.
+Nagi walked back on with the cold of the bottle still in his fingers. At home, on the fridge, Mio's magnet, the round red one from the bank, was still sitting on August, as far as she'd bet he would last. He'd seen it there the night they left.
 
 ---
 
@@ -5136,7 +5136,7 @@ Tanaka got them the serve back. Fukurodani served at Daichi, and Daichi passed, 
 
 20-21.
 
-Karasuno rotated, and Hinata went back to serve, and Noya came off for Tsukishima. Sho was in the front row, on the right, with Tsukishima beside him in the middle and Tanaka on the left.
+Karasuno rotated, and Hinata went back to serve, and Noya came off for Tsukishima. Nagi was in the front row, on the right, with Tsukishima beside him in the middle and Tanaka on the left.
 
 Hinata's serve was a plain float that went in, which for Hinata was a very good serve. Fukurodani passed it and Akaashi set Washio, and Daichi dug Washio, and Kageyama set Tanaka again, and Tanaka hit it off Washio's hands into the wall.
 
@@ -5158,7 +5158,7 @@ Akaashi served again.
 
 Daichi passed it. Kageyama set Tsukishima's quick, and Fukurodani's block got a hand on it, and Konoha dug the hand, and Akaashi came running in from the back and set Bokuto, high, out to the left.
 
-Sho went up with Tsukishima to block.
+Nagi went up with Tsukishima to block.
 
 He took the line. He put his hands there, both of them, flat and high, outside Tsukishima's, and left the rest to Tsukishima, the way he'd left it all week. He knew where Tsukishima's hands would be. Tsukishima stood at the net and let Akaashi's hands go by, and Bokuto's run, and waited, the long hard wait Kuroo had been teaching him at night in the third gym, and went up when Bokuto went up, and put his hands on the cross.
 
@@ -5170,19 +5170,19 @@ Bokuto stood at the net with his hands on his hips and stared at Tsukishima. Tsu
 
 On the bench Yamaguchi said "*Tsukki*" under his breath, with both hands in fists on his knees.
 
-Karasuno rotated. Sho walked back to the end line with the ball in his hands.
+Karasuno rotated. Nagi walked back to the end line with the ball in his hands.
 
 ---
 
 He bounced it once.
 
-Across the net Fukurodani spread out to receive: Konoha in the middle of the back row, Komi on the left, low, Akaashi tucked in behind the front row, ready to run in. And in the front row, in the middle, Bokuto, who would hit the next ball they got. Sho had no doubt about that at all.
+Across the net Fukurodani spread out to receive: Konoha in the middle of the back row, Komi on the left, low, Akaashi tucked in behind the front row, ready to run in. And in the front row, in the middle, Bokuto, who would hit the next ball they got. Nagi had no doubt about that at all.
 
 So he served at Bokuto.
 
 It was a plain float that went exactly where he sent it: short, just over the tape, dropping in front of Bokuto's knees. A front-row player who has to pass a short serve has to stop, and come forward, and get low, and then go all the way back out to the line again to hit. Make the ace pass. Make him use his arms for something else, just once.
 
-Bokuto passed it fine. He came forward and dropped and got it up a little short of the net, and Akaashi stepped in under it. His hands came up tight and quick, and Sho, behind the end line, knew before the ball moved. Bokuto was still going back out to the left. Washio was already in the air. The quick, in the middle, before anybody on Karasuno could get there.
+Bokuto passed it fine. He came forward and dropped and got it up a little short of the net, and Akaashi stepped in under it. His hands came up tight and quick, and Nagi, behind the end line, knew before the ball moved. Bokuto was still going back out to the left. Washio was already in the air. The quick, in the middle, before anybody on Karasuno could get there.
 
 Tsukishima got a finger on it. It went off the finger and down toward Hinata's spot, which was Noya's spot now, and Noya dived, full length, and the ball hit the floor just past his fingers.
 
@@ -5192,15 +5192,15 @@ Fukurodani rotated. Washio walked back to serve. Bokuto moved along the front ro
 
 ---
 
-Sho went to his spot at the right back and crouched, and the gym got smaller around him the way it did at the end of a close set.
+Nagi went to his spot at the right back and crouched, and the gym got smaller around him the way it did at the end of a close set.
 
 He knew where everybody was. Kageyama at the left front, ready to cut across to the right the instant the serve went, with Tanaka going the other way. Tsukishima in the middle, very still. Behind them Daichi on the left, Noya in the middle, deep, and himself on the right, in the corner, where the line comes.
 
 Washio served. It came at Daichi, a float, wobbling, and Daichi took it square and put it up to the setter's spot a step off the net, the pass Ukai called a gift.
 
-Kageyama got under it. Sho was already moving, three steps from the corner to the back of the three-meter line, one, two, and the plant, both feet, behind the line.
+Kageyama got under it. Nagi was already moving, three steps from the corner to the back of the three-meter line, one, two, and the plant, both feet, behind the line.
 
-Sho jumped as if the ball were his, with his hitting arm drawn back. It was the ball they'd run in practice and kept for a match, and Fukurodani had to believe it was coming. Onaga came across from the middle to meet him, and Bokuto took a step to the right. Kageyama turned his shoulders as the ball dropped into his hands and put it out to the left instead, high and quick, to Tanaka, who had one blocker in front of him and was rising to meet it.
+Nagi jumped as if the ball were his, with his hitting arm drawn back. It was the ball they'd run in practice and kept for a match, and Fukurodani had to believe it was coming. Onaga came across from the middle to meet him, and Bokuto took a step to the right. Kageyama turned his shoulders as the ball dropped into his hands and put it out to the left instead, high and quick, to Tanaka, who had one blocker in front of him and was rising to meet it.
 
 Tanaka hit it cross with everything he had, past the blocker's fingers, deep.
 
@@ -5208,7 +5208,7 @@ Konoha was there.
 
 Konoha had watched Tanaka hit that cross all week. He was already in the corner when Tanaka hit it, and he went down on one knee and got both arms under it, and it went up high and spinning toward the middle of Fukurodani's court, four meters off the net, and Akaashi turned and ran to it.
 
-Sho landed a step inside the three-meter line, and turned, and went back.
+Nagi landed a step inside the three-meter line, and turned, and went back.
 
 *Bokuto.*
 
@@ -5220,7 +5220,7 @@ On Karasuno's side the block was going to be Kageyama and Tsukishima. Tsukishima
 
 So, the line. Over Kageyama's outside hand, or past it.
 
-And Sho had dug that line for five nights. Bokuto's best line, the one nobody gets. When the cross was shut, Bokuto turned in the air and went down the line, and he went hard, as hard as he hit anything, because the line was the one he was proudest of. And Bokuto at match point didn't tip. He'd said so himself, on his second night in the third gym, lying flat on the floor with his arms out: *The big one, you hit. That's the whole point of the big one.*
+And Nagi had dug that line for five nights. Bokuto's best line, the one nobody gets. When the cross was shut, Bokuto turned in the air and went down the line, and he went hard, as hard as he hit anything, because the line was the one he was proudest of. And Bokuto at match point didn't tip. He'd said so himself, on his second night in the third gym, lying flat on the floor with his arms out: *The big one, you hit. That's the whole point of the big one.*
 
 He left the eye alone. The map had it.
 
@@ -5234,7 +5234,7 @@ Bokuto turned in the air.
 
 He turned his whole body, as he had on the first day in Tokyo and again and again in the third gym, and hit the line over Kageyama's outside hand.
 
-The ball came straight at Sho.
+The ball came straight at Nagi.
 
 He was already there. His feet and his hips were right, and his arms were together, low in front of him, and the ball came down the line at the exact place where his arms were, and hit them.
 
@@ -5252,7 +5252,7 @@ He stood there with his arms still out.
 
 Bokuto was screaming. On the far side of the net Fukurodani were all over each other, Konoha and Komi on Bokuto's back and Washio with his fist up and Sarukui shouting, and in the middle of it all Akaashi standing at his spot with his hands down, looking at the floor, breathing.
 
-Sho looked at his arms.
+Nagi looked at his arms.
 
 Both forearms were red, the right one more, a patch the size of a hand above the wrist where the ball had hit. He could see the panels of the ball in it, faint, a few lines, already fading.
 
@@ -5264,7 +5264,7 @@ This time the line had happened to his own arms, and he found he was smiling.
 
 They lined up at the net.
 
-Bokuto got to him and grabbed his hand in both of his and pulled Sho half over the net by it.
+Bokuto got to him and grabbed his hand in both of his and pulled Nagi half over the net by it.
 
 "13! YOU WERE THERE!" He was shouting from thirty centimeters away. "You were right there! I turned, and I looked, and you were already standing there! How did you know?"
 
@@ -5274,7 +5274,7 @@ Bokuto got to him and grabbed his hand in both of his and pulled Sho half over t
 
 "Yes."
 
-"And it still went through you!" Bokuto said it like the best news he'd had all summer. He let go of Sho's hand and grabbed both his forearms instead and turned them over and looked at the red patches. "Ha! Look! That's me! That's my ball!" He let go and pointed at Sho with his whole arm. "Kiyose!" He'd used the name once, the night he asked for it, and the number ever since. "Get bigger arms! Then come to Nationals and dig that! And then I'll hit a better one!"
+"And it still went through you!" Bokuto said it like the best news he'd had all summer. He let go of Nagi's hand and grabbed both his forearms instead and turned them over and looked at the red patches. "Ha! Look! That's me! That's my ball!" He let go and pointed at Nagi with his whole arm. "Kiyose!" He'd used the name once, the night he asked for it, and the number ever since. "Get bigger arms! Then come to Nationals and dig that! And then I'll hit a better one!"
 
 "Bokuto-san," said Akaashi, from further down the line. "Shake hands with the rest of them."
 
@@ -5282,13 +5282,13 @@ Bokuto got to him and grabbed his hand in both of his and pulled Sho half over t
 
 "They're waiting."
 
-Bokuto shook the rest of them, and looked back at Sho twice while he did it.
+Bokuto shook the rest of them, and looked back at Nagi twice while he did it.
 
 Akaashi got to him and shook his hand properly, one short shake, and stopped.
 
 "At 8-10," said Akaashi. "The line."
 
-Sho waited.
+Nagi waited.
 
 Akaashi thought about how to say it. Then he said, "Thank you for the match, Kiyose-kun," and gave a small bow and went on down the line.
 
@@ -5304,13 +5304,13 @@ Takeda-sensei bowed to them, a little too deep. Behind him, Ukai looked at the f
 
 ---
 
-Ukai was at the bench. He waited until Sho had picked up his bottle and his towel, and then he said, "Kiyose. Over here."
+Ukai was at the bench. He waited until Nagi had picked up his bottle and his towel, and then he said, "Kiyose. Over here."
 
-Sho went over.
+Nagi went over.
 
 "Show me your arms."
 
-Sho held them out. Ukai looked at the red patches.
+Nagi held them out. Ukai looked at the red patches.
 
 "You know what happened."
 
@@ -5324,7 +5324,7 @@ Sho held them out. Ukai looked at the red patches.
 
 "Yes, Coach."
 
-"Takeda-sensei found one. At school. Under the old gym. There's a squat rack in it from about 1990 and some plates with rust on them." He looked sideways at Sho. "You're going to hate it."
+"Takeda-sensei found one. At school. Under the old gym. There's a squat rack in it from about 1990 and some plates with rust on them." He looked sideways at Nagi. "You're going to hate it."
 
 "I won't."
 
@@ -5340,9 +5340,9 @@ Ukai looked at him, and nearly smiled, and stopped himself.
 
 Kageyama was at the bottom of the hill, by the gym door, tying his shoe.
 
-The rest of them had gone on ahead. Tanaka and Noya were already halfway up, shoulder to shoulder, shoving. Hinata was ahead of all of them, a small orange dot going up the road into the late sun. The sun was low over Shinzen's fields, and somewhere behind the main gym somebody had lit charcoal; Sho could smell it.
+The rest of them had gone on ahead. Tanaka and Noya were already halfway up, shoulder to shoulder, shoving. Hinata was ahead of all of them, a small orange dot going up the road into the late sun. The sun was low over Shinzen's fields, and somewhere behind the main gym somebody had lit charcoal; Nagi could smell it.
 
-Kageyama finished the knot and stood up. He looked at Sho's arms, and then at Sho.
+Kageyama finished the knot and stood up. He looked at Nagi's arms, and then at Nagi.
 
 "Oi."
 
@@ -5350,15 +5350,15 @@ Kageyama finished the knot and stood up. He looked at Sho's arms, and then at Sh
 
 "You were there."
 
-Sho held up his right forearm, the red going pink now. "It went out."
+Nagi held up his right forearm, the red going pink now. "It went out."
 
-Kageyama frowned at the arm as if it had said something stupid. Then he looked back at Sho's face.
+Kageyama frowned at the arm as if it had said something stupid. Then he looked back at Nagi's face.
 
 "You were there," he said. "All three sets."
 
 He turned and ran up the hill.
 
-Sho stood at the bottom of it with his arm still up. Then he put it down, and ran after him.
+Nagi stood at the bottom of it with his arm still up. Then he put it down, and ran after him.
 
 ---
 
@@ -5368,13 +5368,13 @@ The road went up steep between the long grass, and his legs were fine, his legs 
 
 "WHY'S HE LAUGHING?" Tanaka yelled, from higher up, turning around and running backward. "WE LOST!"
 
-"I know, senpai," said Sho, and went on laughing.
+"I know, senpai," said Nagi, and went on laughing.
 
 "He's broken!"
 
-"He's FINE," said Noya, and then he started laughing too, for no reason except that Sho was, and then Tanaka was too, red in the face, all the way up.
+"He's FINE," said Noya, and then he started laughing too, for no reason except that Nagi was, and then Tanaka was too, red in the face, all the way up.
 
-At the top Sho lay down flat on his back in the grass by the road.
+At the top Nagi lay down flat on his back in the grass by the road.
 
 The sky was very big up there. It was going orange at the bottom and was still blue at the top, and there was a single plane in it, high, very slow, drawing a white line. The grass was warm under him and smelled cut. Down the hill the smoke from the barbecue was going straight up into the still air. He could hear Bokuto down there already, faintly, shouting about meat.
 
@@ -5386,7 +5386,7 @@ Somebody lay down in the grass next to him with a thump.
 
 "No."
 
-"I watched for it the whole set. There wasn't one." Hinata was breathing hard. He'd run up the hill faster than anybody, and then, Sho thought, probably run down a bit and up again. "So the next one's still mine."
+"I watched for it the whole set. There wasn't one." Hinata was breathing hard. He'd run up the hill faster than anybody, and then, Nagi thought, probably run down a bit and up again. "So the next one's still mine."
 
 "It's still yours."
 
@@ -5398,7 +5398,7 @@ They lay there. A cicada started up somewhere in the grass, and stopped, and sta
 
 "On the bad one. In the second. The way you were already out there." Hinata was looking at the sky. "Before Daichi-san even got to it. You were just out there. Waiting. Like you'd seen it before."
 
-Sho opened his eyes.
+Nagi opened his eyes.
 
 "Who's yours?" said Hinata.
 
@@ -5406,43 +5406,43 @@ Sho opened his eyes.
 
 "Your Little Giant." Hinata turned his head on the grass and looked at him. "Everybody's got one. Somebody you saw and went, *that*. That's what I want to be. Mine's the Little Giant." He waited. "Who's yours?"
 
-Sho looked up at the plane.
+Nagi looked up at the plane.
 
 There was an answer. A white shirt with a navy 5 on the back, in a gym in Sendai, the spring before the knee went, going up for a ball nobody else wanted.
 
 "KARASUNO!" Ukai's voice came up the hill, enormous. "IF YOU WANT MEAT, GET DOWN HERE BEFORE NEKOMA EATS IT!"
 
-Hinata was on his feet before the end of the word *meat*. Then he stopped, and stood over Sho with the sun behind him, lighting up his hair, and pointed down at him.
+Hinata was on his feet before the end of the word *meat*. Then he stopped, and stood over Nagi with the sun behind him, lighting up his hair, and pointed down at him.
 
 "Tonight," said Hinata. "You're telling me tonight."
 
 He ran.
 
-Sho lay in the grass a little longer, with his red arms on his chest, and listened to Hinata going down the hill. Then he moved his lips around the name once, with no sound, to see what it felt like.
+Nagi lay in the grass a little longer, with his red arms on his chest, and listened to Hinata going down the hill. Then he moved his lips around the name once, with no sound, to see what it felt like.
 
 **Continuity (ch 51)**
 
-- Sho POV, day 8 (last day) of the Shinzen camp, the camp final vs Fukurodani, set 3. **Fukurodani won set 3, 25-23 (Karasuno-first 23-25), and the match 2 sets to 1 (canon result: Fukurodani wins the final; canon set scores not found, all scores here are fic).** Sho played all 3 sets: set 1 back-row sub for Asahi, sets 2 and 3 Asahi's whole spot (right side) after Asahi's back. No status card.
-- **Opening (fic):** Bokuto: "13! I'M BLOCKING YOU!" (his left side faces Sho's right side; Konoha's face in his hand). "Please go easy on me, Bokuto-san." "No!" Fukurodani served 1st. **Set 3 start: Karasuno with Sho at position 3, Fukurodani with Bokuto at position 4. Bokuto stuffed Sho's first swing: 0-1. "One!... That's one each, 13!"** (Sho's set-2 kill through his hands is Sho's one). Bokuto's hands a hand's width above the top of Sho's reach; Sho's arms "swinging seriously for four months." Sho grinned; Bokuto grinned back. **5-6: Sho tooled Bokuto's outside (left) little finger into the chairs (Komi in the second row): 6-6.** "HEY, THAT WAS GOOD!"
-- **Bokuto to the back row at 7-8 (Fukurodani front: Konoha, Onaga, Sarukui). Sho back row from 6-6 (his own rotation) to 9-11, defending right back.** Akaashi disguised sets: Konoha's line past Sho's right hand (7-9); Sarukui cut a short sharp cross off Sho's foot (7-10; was 8-10 before the editorial pass, see the rotation note). Noya: "Kiyose." **Sho asked at 7-8 and nothing came ("*If you'd like to come.*"); after 7-10 he asked again between serves ("*If you'd like to come,* he thought again."); it came, slower; the read: wrists pushing out late (out = line, Sho's ch 39 read); Tsukishima hit (was Hinata before the editorial pass; Hinata is back row in this rotation), Akaashi set Konoha; Sho dug Konoha's line; Daichi scored: 8-10 (was 9-10). From 9-11 to 23-23 Sho is front row and Kageyama back row.** Eyes "used, the way his legs did after the hill, and warm at the corners." **Akaashi turned his hands over once, palms up;** then set Bokuto the pipe.
-- **The new quick (Hinata and Kageyama's):** landed at 11-11 past Onaga, Sho watching from the net (12-11); **at 13-14 Washio jumped a whole beat late on purpose and stuffed it: 13-15.** Sho gave no notes. "AGAIN!" "Obviously."
-- **Ukai's timeout at 19-21** (Fukurodani pulled ahead while Bokuto was back row: Washio twice, Konoha off the block, a Bokuto pipe off Sho's hands into the ceiling lights; Bokuto just back to the front): "Bokuto's just come up front. He's there till the end of the set, near enough. Tsukishima... You've stopped him twice today. Keep doing the thing you're doing." "I wasn't planning to change it." New quick: "use it when you want." **Daichi's hand on Sho's back: "Last set of the summer... Next time we're in Tokyo, it's January... So let's get some practice in."** Sho thought of Mio's round red magnet on August.
-- **Endgame rotations:** Tanaka's straight past Akaashi's outside hand (his line shot since June) sided out: 20-21. **Karasuno front row: Sho (R), Tsukishima (M), Tanaka (L); Hinata served ("Noya came off for Tsukishima": Noya had been in for Tsukishima, who now rotates to the front).** Daichi dug Washio; Tanaka off Washio's hands 21-21; Bokuto a meter long 22-21 (Karasuno's only lead late; Akaashi: "Bokuto-san"); Washio's quick 22-22. Akaashi served; Bokuto past Tsukishima at Noya's feet 22-23. **Akaashi served again: Tsukishima's quick touched, Konoha dug, Akaashi set Bokuto; Sho took the line, Tsukishima the cross (his block; Sho didn't call it); Bokuto hit cross into Tsukishima's hands, straight down: 23-23.** Yamaguchi: "*Tsukki*."
-- **23-23, Sho served (position 1): a short float in front of Bokuto's knees (front row middle): "Make the ace pass."** Bokuto passed fine; Akaashi set Washio's quick; off Tsukishima's finger; Noya (in Hinata's spot) a hand short: **23-24, Fukurodani match point.** Fukurodani rotated: Washio to serve; Bokuto to front right, switching to the left.
-- **Last rally:** Karasuno front Tanaka (L), Tsukishima (M), Kageyama (R); back Daichi (L), Noya (M, for Hinata), Sho (R). Fukurodani front Bokuto (L), Onaga (M), Sarukui (R); back Washio (server), Akaashi, Konoha. Washio's float at Daichi; good pass. **At match point Sho ran the back-row ball from the right as the decoy (run in practice, kept for a match); Onaga came across to him and Bokuto stepped right; Kageyama (left front on receive, cutting right) set Tanaka on the left instead; Tanaka hit cross past the blocker's fingers; Konoha ("had watched Tanaka hit that cross all week") dug it on one knee (Dec 12, Ganesh: set Tanaka).** Akaashi 4 m off the net: only Bokuto. **The map (no eye; he left it alone): Tsukishima on the cross (three stops on Bokuto today); Bokuto's best line; Bokuto at match point doesn't tip ("The big one, you hit. That's the whole point of the big one.", invented, his second night in the third gym). Sho in the line, a step inside the sideline, two inside the end line, set for "a whole second". Bokuto turned in the air and hit the line over Kageyama's outside hand. The ball hit Sho's platform "like a car door shutting"; the right arm gave a few degrees; off the right forearm into the bench between Takeda and Yachi, under Takeda's chair. 23-25.** Bokuto keeps the last point.
-- Sho's forearms red, the right more, panel lines visible. Analyst line: *Correct read, correct position, platform collapsed on contact (strength).* He was smiling.
+- Nagi POV, day 8 (last day) of the Shinzen camp, the camp final vs Fukurodani, set 3. **Fukurodani won set 3, 25-23 (Karasuno-first 23-25), and the match 2 sets to 1 (canon result: Fukurodani wins the final; canon set scores not found, all scores here are fic).** Nagi played all 3 sets: set 1 back-row sub for Asahi, sets 2 and 3 Asahi's whole spot (right side) after Asahi's back. No status card.
+- **Opening (fic):** Bokuto: "13! I'M BLOCKING YOU!" (his left side faces Nagi's right side; Konoha's face in his hand). "Please go easy on me, Bokuto-san." "No!" Fukurodani served 1st. **Set 3 start: Karasuno with Nagi at position 3, Fukurodani with Bokuto at position 4. Bokuto stuffed Nagi's first swing: 0-1. "One!... That's one each, 13!"** (Nagi's set-2 kill through his hands is Nagi's one). Bokuto's hands a hand's width above the top of Nagi's reach; Nagi's arms "swinging seriously for four months." Nagi grinned; Bokuto grinned back. **5-6: Nagi tooled Bokuto's outside (left) little finger into the chairs (Komi in the second row): 6-6.** "HEY, THAT WAS GOOD!"
+- **Bokuto to the back row at 7-8 (Fukurodani front: Konoha, Onaga, Sarukui). Nagi back row from 6-6 (his own rotation) to 9-11, defending right back.** Akaashi disguised sets: Konoha's line past Nagi's right hand (7-9); Sarukui cut a short sharp cross off Nagi's foot (7-10; was 8-10 before the editorial pass, see the rotation note). Noya: "Kiyose." **Nagi asked at 7-8 and nothing came ("*If you'd like to come.*"); after 7-10 he asked again between serves ("*If you'd like to come,* he thought again."); it came, slower; the read: wrists pushing out late (out = line, Nagi's ch 39 read); Tsukishima hit (was Hinata before the editorial pass; Hinata is back row in this rotation), Akaashi set Konoha; Nagi dug Konoha's line; Daichi scored: 8-10 (was 9-10). From 9-11 to 23-23 Nagi is front row and Kageyama back row.** Eyes "used, the way his legs did after the hill, and warm at the corners." **Akaashi turned his hands over once, palms up;** then set Bokuto the pipe.
+- **The new quick (Hinata and Kageyama's):** landed at 11-11 past Onaga, Nagi watching from the net (12-11); **at 13-14 Washio jumped a whole beat late on purpose and stuffed it: 13-15.** Nagi gave no notes. "AGAIN!" "Obviously."
+- **Ukai's timeout at 19-21** (Fukurodani pulled ahead while Bokuto was back row: Washio twice, Konoha off the block, a Bokuto pipe off Nagi's hands into the ceiling lights; Bokuto just back to the front): "Bokuto's just come up front. He's there till the end of the set, near enough. Tsukishima... You've stopped him twice today. Keep doing the thing you're doing." "I wasn't planning to change it." New quick: "use it when you want." **Daichi's hand on Nagi's back: "Last set of the summer... Next time we're in Tokyo, it's January... So let's get some practice in."** Nagi thought of Mio's round red magnet on August.
+- **Endgame rotations:** Tanaka's straight past Akaashi's outside hand (his line shot since June) sided out: 20-21. **Karasuno front row: Nagi (R), Tsukishima (M), Tanaka (L); Hinata served ("Noya came off for Tsukishima": Noya had been in for Tsukishima, who now rotates to the front).** Daichi dug Washio; Tanaka off Washio's hands 21-21; Bokuto a meter long 22-21 (Karasuno's only lead late; Akaashi: "Bokuto-san"); Washio's quick 22-22. Akaashi served; Bokuto past Tsukishima at Noya's feet 22-23. **Akaashi served again: Tsukishima's quick touched, Konoha dug, Akaashi set Bokuto; Nagi took the line, Tsukishima the cross (his block; Nagi didn't call it); Bokuto hit cross into Tsukishima's hands, straight down: 23-23.** Yamaguchi: "*Tsukki*."
+- **23-23, Nagi served (position 1): a short float in front of Bokuto's knees (front row middle): "Make the ace pass."** Bokuto passed fine; Akaashi set Washio's quick; off Tsukishima's finger; Noya (in Hinata's spot) a hand short: **23-24, Fukurodani match point.** Fukurodani rotated: Washio to serve; Bokuto to front right, switching to the left.
+- **Last rally:** Karasuno front Tanaka (L), Tsukishima (M), Kageyama (R); back Daichi (L), Noya (M, for Hinata), Nagi (R). Fukurodani front Bokuto (L), Onaga (M), Sarukui (R); back Washio (server), Akaashi, Konoha. Washio's float at Daichi; good pass. **At match point Nagi ran the back-row ball from the right as the decoy (run in practice, kept for a match); Onaga came across to him and Bokuto stepped right; Kageyama (left front on receive, cutting right) set Tanaka on the left instead; Tanaka hit cross past the blocker's fingers; Konoha ("had watched Tanaka hit that cross all week") dug it on one knee (Dec 12, Ganesh: set Tanaka).** Akaashi 4 m off the net: only Bokuto. **The map (no eye; he left it alone): Tsukishima on the cross (three stops on Bokuto today); Bokuto's best line; Bokuto at match point doesn't tip ("The big one, you hit. That's the whole point of the big one.", invented, his second night in the third gym). Nagi in the line, a step inside the sideline, two inside the end line, set for "a whole second". Bokuto turned in the air and hit the line over Kageyama's outside hand. The ball hit Nagi's platform "like a car door shutting"; the right arm gave a few degrees; off the right forearm into the bench between Takeda and Yachi, under Takeda's chair. 23-25.** Bokuto keeps the last point.
+- Nagi's forearms red, the right more, panel lines visible. Analyst line: *Correct read, correct position, platform collapsed on contact (strength).* He was smiling.
 - **Bokuto at the net, both hands: "13! YOU WERE THERE!... How did you know?" "I dug you for five nights, Bokuto-san." "You knew it was line!" "Yes." "And it still went through you!... That's my ball!... Kiyose! Get bigger arms! (the name, not "13", for the first time; Dec 12, Ganesh call 14) Then come to Nationals and dig that! And then I'll hit a better one!"** Akaashi: "Shake hands with the rest of them." "I'M BUSY!" "They're waiting." **Akaashi: "At 8-10. The line." Then only "Thank you for the match, Kiyose-kun."** (He saw the dig and doesn't ask.)
 - **Takeda-sensei's huddle after the lines (canon: the new weapons work, not national level yet, don't stop):** "Everything you brought here works... It isn't national level yet. Fukurodani just showed you that... So please don't stop where you are." "Yes, sensei!" He bowed too deep; Ukai added nothing (Dec 12, Ganesh call 27).
 - **Ukai (ace path seed): "Show me your arms... Tell me." "The read was right. My feet were right. My arms gave on the right side. A few degrees." "Your platform was where it had to be. The ball was heavier than your arms are... You can't read your way out of that. Nobody can... That's a weight room." Takeda found one under the old gym ("Takeda-sensei found one. At school. Under the old gym.") (a squat rack from about 1990, rusty plates). "You're going to hate it." "I won't." "You'll hate it a bit." "Can I start on Monday?" "Go run the hill."**
-- **Kageyama at the bottom of the hill, tying his shoe: "Oi." "Yes." "You were there." "It went out." "You were there. All three sets."** (Pays Oikawa's "Next time, Tall-kun, play all three sets." (ch 32) and Sho's notebook line *Play all 3 sets.* (ch 35): Kageyama saw him go off after set 2 at Seijoh.) He ran up the hill.
-- **The penalty: the hill (canon: Karasuno does the hill after the final).** Sho laughed from a third of the way up; Tanaka: "WHY'S HE LAUGHING? WE LOST!" "I know, senpai." "He's broken!" Noya: "He's FINE," then laughed; Tanaka too, red in the face. At the top: on his back in the grass; a plane drawing a white line; charcoal smoke from the barbecue below; Bokuto shouting about meat; eyes tired like legs after a hill.
-- **Hinata in the grass: "There wasn't a bad one... In the third... So the next one's still mine." "It's still yours." "On the bad one. In the second... Like you'd seen it before." "Who's yours?... Your Little Giant. Everybody's got one. Somebody you saw and went, *that*."** Sho's answer in his head: a white shirt with a navy 5 at a tournament in Sendai the spring before the knee went (Satoshi's away tournament, ch 39; never named in prose). Ukai: "IF YOU WANT MEAT, GET DOWN HERE BEFORE NEKOMA EATS IT!" **Hinata: "Tonight. You're telling me tonight."** Sho moved his lips around the name once, with no sound.
+- **Kageyama at the bottom of the hill, tying his shoe: "Oi." "Yes." "You were there." "It went out." "You were there. All three sets."** (Pays Oikawa's "Next time, Tall-kun, play all three sets." (ch 32) and Nagi's notebook line *Play all 3 sets.* (ch 35): Kageyama saw him go off after set 2 at Seijoh.) He ran up the hill.
+- **The penalty: the hill (canon: Karasuno does the hill after the final).** Nagi laughed from a third of the way up; Tanaka: "WHY'S HE LAUGHING? WE LOST!" "I know, senpai." "He's broken!" Noya: "He's FINE," then laughed; Tanaka too, red in the face. At the top: on his back in the grass; a plane drawing a white line; charcoal smoke from the barbecue below; Bokuto shouting about meat; eyes tired like legs after a hill.
+- **Hinata in the grass: "There wasn't a bad one... In the third... So the next one's still mine." "It's still yours." "On the bad one. In the second... Like you'd seen it before." "Who's yours?... Your Little Giant. Everybody's got one. Somebody you saw and went, *that*."** Nagi's answer in his head: a white shirt with a navy 5 at a tournament in Sendai the spring before the knee went (Satoshi's away tournament, ch 39; never named in prose). Ukai: "IF YOU WANT MEAT, GET DOWN HERE BEFORE NEKOMA EATS IT!" **Hinata: "Tonight. You're telling me tonight."** Nagi moved his lips around the name once, with no sound.
 - Ace path: hit at Bokuto's real block (stuffed, then tooled); back-row decoy run at match point (Kageyama sets Tanaka, Dec 12); Ukai names the weight room (Arc 4 program). Mio's magnet still on August.
-- Set 3 rotations (editorial pass, Dec 5; recomputed): Karasuno's order is Daichi, Hinata, Sho, Tanaka, Tsukishima, Kageyama (P1 to P6 at the start, Daichi's rotation, Sho at position 3); Fukurodani's is Konoha, Akaashi, Washio, Bokuto, Sarukui, Onaga (Konoha serving first, Bokuto at position 4). One legal path: 0-1; 1-1 to 5-1; 5-2 to 5-6; 6-6 (the tool, Karasuno side-out, Sho serves); 6-7; 7-7 (Tanaka serves); 7-8 (Bokuto to the back row, Bokuto serving); 7-9 Konoha, 7-10 Sarukui (Fukurodani hold serve); 8-10 the eye rally (Sho back row middle, Tsukishima, Kageyama and Daichi front; Konoha front left); 8-11; 9-11 (Kageyama serves; Sho front from here); 10-11, 11-11, 12-11 new quick past Onaga, 13-11; 13-12 (Onaga serves; Bokuto back); 13-13, 13-14, 13-15 Washio's stuff, on to 13-19 (Washio twice, Konoha, Bokuto's pipe); 14-19 (Daichi serves); 15-19 to 19-19; 19-20 (Bokuto front again, on the left); 19-21, timeout; then the endgame as written. The middle runs are long because only two Karasuno rotations fit between 8-10 and 19-21. The prose names none of these in-between scores, and none of the named ones changes except 7-10 and 8-10. Bokuto is the server for 7-9, 7-10 and the eye rally ("Fukurodani's server" in the prose).
+- Set 3 rotations (editorial pass, Dec 5; recomputed): Karasuno's order is Daichi, Hinata, Nagi, Tanaka, Tsukishima, Kageyama (P1 to P6 at the start, Daichi's rotation, Nagi at position 3); Fukurodani's is Konoha, Akaashi, Washio, Bokuto, Sarukui, Onaga (Konoha serving first, Bokuto at position 4). One legal path: 0-1; 1-1 to 5-1; 5-2 to 5-6; 6-6 (the tool, Karasuno side-out, Nagi serves); 6-7; 7-7 (Tanaka serves); 7-8 (Bokuto to the back row, Bokuto serving); 7-9 Konoha, 7-10 Sarukui (Fukurodani hold serve); 8-10 the eye rally (Nagi back row middle, Tsukishima, Kageyama and Daichi front; Konoha front left); 8-11; 9-11 (Kageyama serves; Nagi front from here); 10-11, 11-11, 12-11 new quick past Onaga, 13-11; 13-12 (Onaga serves; Bokuto back); 13-13, 13-14, 13-15 Washio's stuff, on to 13-19 (Washio twice, Konoha, Bokuto's pipe); 14-19 (Daichi serves); 15-19 to 19-19; 19-20 (Bokuto front again, on the left); 19-21, timeout; then the endgame as written. The middle runs are long because only two Karasuno rotations fit between 8-10 and 19-21. The prose names none of these in-between scores, and none of the named ones changes except 7-10 and 8-10. Bokuto is the server for 7-9, 7-10 and the eye rally ("Fukurodani's server" in the prose).
 - Editorial pass (Dec 5, light): numbers as words (Dec 4 rule; scores, Bokuto's "13", the navy 5 and 1990 keep digits); "the real hands" (left over from the old eye images) is "Akaashi's hands"; the new quick "stopping dead at the top" (was "as if it had run into a wall made of air"); "for something else, just once" (was "for 1 ball", a time span); Daichi's "He said it to the court." cut (object as speech target); the eye's arrival "like somebody he knew sitting down beside him on a bench".
-- The eye is grounded (Ganesh, Dec 4): it fires once in ch 51, invited, on Akaashi in the rally that made 8-10 (Akaashi's "At 8-10. The line."): the court noise goes thin, everything about Akaashi comes at once, and a blink early Sho knows the wrists will push out late, so the set goes wide to Konoha and Konoha hits the line; he moves two steps right and digs it. Cost: eyes used and "warm at the corners" (the third ask of the day came slower), tired on the hill. On the last ball he leaves the eye alone (map only). No image, no "ghost".
-- Cultural and volleyball first uses: nothing new needs a clause (pipe, platform, float, tool, three-meter line, antenna, quick, -kun, -sensei, senpai, Nationals, Spring High all explained earlier). The back-row decoy run at match point is explained in the scene (Sho plants "behind the line" and "jumped as if the ball were his").
-- Next: Ch 52 "Barbecue" (Sho), end of Arc 3: the aces talk (Bokuto on the top 3: Ushijima, Kiryu, Sakusa; speaker per 03_canon flag 3); Hinata gets his answer, once: "Matsumoto. Number 5." "Nobody's heard of him." "I'll remember him."; home: Mio names the eye "Observation Haki" (from One Piece) and moves her magnet to January; Sho pays the 4 puddings; new notebook, ace lines on page 1.
+- The eye is grounded (Ganesh, Dec 4): it fires once in ch 51, invited, on Akaashi in the rally that made 8-10 (Akaashi's "At 8-10. The line."): the court noise goes thin, everything about Akaashi comes at once, and a blink early Nagi knows the wrists will push out late, so the set goes wide to Konoha and Konoha hits the line; he moves two steps right and digs it. Cost: eyes used and "warm at the corners" (the third ask of the day came slower), tired on the hill. On the last ball he leaves the eye alone (map only). No image, no "ghost".
+- Cultural and volleyball first uses: nothing new needs a clause (pipe, platform, float, tool, three-meter line, antenna, quick, -kun, -sensei, senpai, Nationals, Spring High all explained earlier). The back-row decoy run at match point is explained in the scene (Nagi plants "behind the line" and "jumped as if the ball were his").
+- Next: Ch 52 "Barbecue" (Nagi), end of Arc 3: the aces talk (Bokuto on the top 3: Ushijima, Kiryu, Sakusa; speaker per 03_canon flag 3); Hinata gets his answer, once: "Matsumoto. Number 5." "Nobody's heard of him." "I'll remember him."; home: Mio names the eye "Observation Haki" (from One Piece) and moves her magnet to January; Nagi pays the 4 puddings; new notebook, ace lines on page 1.
 - Medium editorial pass (Dec 10): fragment runs and anaphora joined into full sentences (the stuff at 0-1, Akaashi's four options, the last dig), a few decorative similes and filler gestures cut, the doubled "sitting on August" and Daichi's repeated hand beat merged; no score, rotation or result changed; every quoted line above, Bokuto's match-point line and the analyst line untouched.
 
 ## Chapter 52: Barbecue
@@ -5455,11 +5455,11 @@ Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about
 
 Nekomata waved his tongs at him and answered, and Takeda-sensei came back to the second drum and told Ukai what he'd said: that Nekomata-sensei hoped both teams would play their next match without being scared of anything, and put everything they had into it.
 
-Sho got a plate and went to the third drum, where the line was shortest, and found out why. Bokuto was cooking.
+Nagi got a plate and went to the third drum, where the line was shortest, and found out why. Bokuto was cooking.
 
 "13!" Bokuto pointed the tongs at him. A piece of beef fell off them into the coals and went up in a flame, and he didn't notice. "Plate! Give me your plate!"
 
-Sho held it out. Bokuto put three pieces of meat on it, then a fourth, then looked at Sho's forearms, the right one with the patch going from red to purple at the edges, and put on a fifth.
+Nagi held it out. Bokuto put three pieces of meat on it, then a fourth, then looked at Nagi's forearms, the right one with the patch going from red to purple at the edges, and put on a fifth.
 
 "For your arms," said Bokuto.
 
@@ -5471,7 +5471,7 @@ Sho held it out. Bokuto put three pieces of meat on it, then a fourth, then look
 
 ---
 
-They ate standing up, or sitting on the concrete step along the side of the gym, or on the gravel. Sho sat on the step between Asahi, who had an ice pack strapped to his lower back under his T-shirt and a plate of nothing but cabbage, and Tanaka, who had a plate of nothing but meat.
+They ate standing up, or sitting on the concrete step along the side of the gym, or on the gravel. Nagi sat on the step between Asahi, who had an ice pack strapped to his lower back under his T-shirt and a plate of nothing but cabbage, and Tanaka, who had a plate of nothing but meat.
 
 Across the gravel, Daichi was standing over Tsukishima with a full plate, holding it out and waiting, and Tsukishima was looking at it as if it were a homework assignment. Nekoma's first years were staring at Kiyoko and Yachi and Fukurodani's two managers, who were standing together by the drinks cooler, and Yamamoto was explaining to anybody who would listen, with real tears in his eyes, that Nekoma had never once had a manager, and then he went and stood with Noya between the cooler and Nekoma's first years, and Tanaka put his plate down on the step and went to join them, and the three of them folded their arms and glared at anybody who came near Kiyoko. Lev was on his third plate. Hinata was everywhere.
 
@@ -5507,7 +5507,7 @@ Hinata had stopped eating. He was sitting very still in the gravel with his chop
 
 The way he said it, flat, with all the bounce gone out of him, made Bokuto stop shouting and look at him properly.
 
-Sho knew the name. He'd seen it in June, in a square of newspaper Dad had folded small and left beside his bowl: a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn all the way back. Shiratorizawa had beaten Seijoh in the final. Oikawa's team. Oikawa, who'd beaten Karasuno in three sets and smiled about it at the sink. And somebody had beaten Oikawa.
+Nagi knew the name. He'd seen it in June, in a square of newspaper Dad had folded small and left beside his bowl: a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn all the way back. Shiratorizawa had beaten Seijoh in the final. Oikawa's team. Oikawa, who'd beaten Karasuno in three sets and smiled about it at the sink. And somebody had beaten Oikawa.
 
 The other two names, a boy in Kyushu and a boy in Tokyo, meant nothing to him yet. Lists like that got written again every year. He wanted to play all three of them, one day, and find out.
 
@@ -5523,15 +5523,15 @@ Asahi was looking at the gravel between his feet, holding his paper plate by the
 
 "You want to be on that," he said. Very low, so it went no further than the step.
 
-Sho thought about pretending he hadn't heard. Then he thought about Asahi at the set break that afternoon, standing pale in front of Ukai, saying *I'm telling you now. Before.*
+Nagi thought about pretending he hadn't heard. Then he thought about Asahi at the set break that afternoon, standing pale in front of Ukai, saying *I'm telling you now. Before.*
 
-"Yes," said Sho.
+"Yes," said Nagi.
 
 Asahi nodded slowly.
 
 "Me too," said Asahi.
 
-He said it to the gravel, and his ears went pink, and he put a piece of cabbage in his mouth. Sho sat beside him and ate Bokuto's fifth piece of meat. In front of them, Bokuto had put his arm around Hinata's neck and was telling him about the first time he'd ever stuffed a third year, and Hinata's bounce was coming back.
+He said it to the gravel, and his ears went pink, and he put a piece of cabbage in his mouth. Nagi sat beside him and ate Bokuto's fifth piece of meat. In front of them, Bokuto had put his arm around Hinata's neck and was telling him about the first time he'd ever stuffed a third year, and Hinata's bounce was coming back.
 
 ---
 
@@ -5541,17 +5541,17 @@ Kenma's eyes went to his feet. Then, this time, to his face.
 
 "Next time," said Kenma, "I'll watch your ears."
 
-Sho stopped with his hand on the cooler lid.
+Nagi stopped with his hand on the cooler lid.
 
 "How did you know?"
 
-"You turned your head." Kenma tipped his own head a little toward his left shoulder, the way Sho must have done it. "The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved. That's how you got to it." He held his cup under the cooler's spout now that Lev had gone. "You still do it. You did it at the grill, when Bokuto's meat fell in the coals."
+"You turned your head." Kenma tipped his own head a little toward his left shoulder, the way Nagi must have done it. "The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved. That's how you got to it." He held his cup under the cooler's spout now that Lev had gone. "You still do it. You did it at the grill, when Bokuto's meat fell in the coals."
 
-Sho laughed out loud.
+Nagi laughed out loud.
 
 Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play."
 
-"Everybody says that," said Sho.
+"Everybody says that," said Nagi.
 
 The corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
 
@@ -5559,7 +5559,7 @@ The corner of Kenma's mouth moved the same small amount it had moved at the net 
 
 It got dark. Somebody turned on the light over the gym door, and the moths found it. The coaches ran out of meat and started on yakisoba, fried noodles with cabbage and sauce, on a hot plate balanced across the last drum, and Ukai let Hinata stir it until Hinata nearly put the whole thing on the ground.
 
-Sho was back on the step, with a plate of noodles on his knee, when Hinata sat down beside him.
+Nagi was back on the step, with a plate of noodles on his knee, when Hinata sat down beside him.
 
 He sat down hard, the way he did everything, and pulled his knees up, and put his plate on top of them, and ate four mouthfuls very fast. Then he stopped.
 
@@ -5571,11 +5571,11 @@ Hinata turned on the step and looked at him. His face was orange on one side fro
 
 The yakisoba hissed on the hot plate. Over by the drums Tanaka and Noya were trying to teach Lev a dance. Somewhere behind the gym a cicada had started up.
 
-Sho put his chopsticks down across his plate.
+Nagi put his chopsticks down across his plate.
 
 In four months, in this life, with this mouth, he'd never once said the name out loud. He'd thought it at the desk in his room at 4:15 in the morning, and on the hill, and in the dark on the bus home from Tokyo with Yachi's tiny screen glowing on his knees.
 
-"Matsumoto," said Sho. "Number 5."
+"Matsumoto," said Nagi. "Number 5."
 
 Hinata waited for more.
 
@@ -5585,11 +5585,11 @@ Hinata waited for more.
 
 "Was he good?"
 
-"He was good at nineteen," Sho said. "He played on the wing. He wanted the bad ball. Whenever it all went wrong and there was no setter and nobody knew what to do, he wanted it. He used to put his hand up and shout for it before anybody else had worked out what was happening."
+"He was good at nineteen," Nagi said. "He played on the wing. He wanted the bad ball. Whenever it all went wrong and there was no setter and nobody knew what to do, he wanted it. He used to put his hand up and shout for it before anybody else had worked out what was happening."
 
 "Like you did."
 
-Sho opened his mouth to answer, and shut it again.
+Nagi opened his mouth to answer, and shut it again.
 
 "Where does he play now?" said Hinata.
 
@@ -5603,7 +5603,7 @@ Hinata looked down at his plate. He was quiet for long enough that the cicada st
 
 "Where did you see him?" Hinata said at last.
 
-"In a gym in Sendai," said Sho. "A long time ago."
+"In a gym in Sendai," said Nagi. "A long time ago."
 
 Hinata nodded, as if that made sense.
 
@@ -5611,7 +5611,7 @@ Hinata nodded, as if that made sense.
 
 "I'll remember him."
 
-Sho's left hand had gone to his left knee at some point. He found it there, resting on the kneecap, the fingers spread.
+Nagi's left hand had gone to his left knee at some point. He found it there, resting on the kneecap, the fingers spread.
 
 He left it there, and picked up his chopsticks with the other hand, and they ate the rest of the yakisoba on the step side by side while Tanaka and Noya gave up on Lev.
 
@@ -5619,11 +5619,11 @@ He left it there, and picked up his chopsticks with the other hand, and they ate
 
 The bus left Shinzen at nine the next morning and got to Karasuno a little after three.
 
-Sho walked out of the school gate with his bag over his shoulder and the heat coming up off the road, and went the long way, past Sakanoshita.
+Nagi walked out of the school gate with his bag over his shoulder and the heat coming up off the road, and went the long way, past Sakanoshita.
 
-The shop door was propped open with a crate of empty bottles. Ukai had gone straight from the bus to the shop and was already behind the counter in his apron, with his headband pushing his hair back, opening a box of cigarettes for the rack. He looked up when Sho came in and didn't seem surprised.
+The shop door was propped open with a crate of empty bottles. Ukai had gone straight from the bus to the shop and was already behind the counter in his apron, with his headband pushing his hair back, opening a box of cigarettes for the rack. He looked up when Nagi came in and didn't seem surprised.
 
-Sho went to the fridge cabinet at the back and took out four puddings, the custard kind with the caramel at the bottom and the little plastic spoon taped to the lid. He brought them to the counter and lined them up.
+Nagi went to the fridge cabinet at the back and took out four puddings, the custard kind with the caramel at the bottom and the little plastic spoon taped to the lid. He brought them to the counter and lined them up.
 
 Ukai looked at them.
 
@@ -5633,13 +5633,13 @@ Ukai looked at them.
 
 "What for?"
 
-"I told her everything," said Sho. "Except once."
+"I told her everything," said Nagi. "Except once."
 
 Ukai rang them up. He didn't ask anything else. He put them in a bag with a cold pack from under the counter, and pushed it across, and said, "Monday. Seven in the morning. The room under the old gym. Bring shoes you don't care about."
 
 "Yes, Coach."
 
-Sho paid. He looked at the steamer by the register, where the meat buns sat in their little paper cups behind the glass.
+Nagi paid. He looked at the steamer by the register, where the meat buns sat in their little paper cups behind the glass.
 
 "Coach. Is the meat bun still 120?"
 
@@ -5667,7 +5667,7 @@ She touched the edge of it with one finger, very lightly. Then she let go of his
 
 "Okay," said Mio, and let go, and he held up the bag, and she looked at it and then at him.
 
-"Four," said Sho. "You said telling you today counted a bit."
+"Four," said Nagi. "You said telling you today counted a bit."
 
 From the kitchen, Mom said, "Dinner before the bath," without coming out, and then she did come out, wiping her hands on a cloth, and looked him over from head to foot, the way she always did. Her eyes stopped on his arm, and then on his face.
 
@@ -5723,7 +5723,7 @@ She'd never asked that. All summer she'd asked *did it come* and *how long* and 
 
 She was looking at him across the table, with the pudding in one hand and the pencil in the other, waiting.
 
-"It goes quiet," said Sho slowly. "The gym. All the noise goes thin. And the person I'm looking at... I get all of them at once. Shoulders, hips, hands, where they're looking. And I just know what their hands are going to do, or their arm, just before they do it. Then they do it. And then the noise comes back."
+"It goes quiet," said Nagi slowly. "The gym. All the noise goes thin. And the person I'm looking at... I get all of them at once. Shoulders, hips, hands, where they're looking. And I just know what their hands are going to do, or their arm, just before they do it. Then they do it. And then the noise comes back."
 
 Mio ate a spoonful of pudding while she thought about that.
 
@@ -5733,7 +5733,7 @@ Mio ate a spoonful of pudding while she thought about that.
 
 "Like Observation Haki," said Mio. "From One Piece." She'd been reading the manga all summer.
 
-"It's not really that," said Sho. "If it is, it's a very small one. It only lasts a second, and only on one person."
+"It's not really that," said Nagi. "If it is, it's a very small one. It only lasts a second, and only on one person."
 
 "It still counts," said Mio.
 
@@ -5769,13 +5769,13 @@ From behind the newspaper at the other end of the table, Dad said, "Mm."
 
 After the bath, Dad was waiting in the hall with a pencil.
 
-Dad didn't say what it was for. He never did. He stood by the kitchen door frame, where the paint was scratched with years of lines, Sho's and Mio's both, little marks with dates beside them in his small square handwriting, and he held up the pencil, and waited.
+Dad didn't say what it was for. He never did. He stood by the kitchen door frame, where the paint was scratched with years of lines, Nagi's and Mio's both, little marks with dates beside them in his small square handwriting, and he held up the pencil, and waited.
 
-Sho stood with his back to the frame and his heels against the wood. Dad put the flat of a book on his head, pressed it down, and drew a line under it. Then he took the book away, and took the tape measure from his pocket, and measured, and wrote beside the line.
+Nagi stood with his back to the frame and his heels against the wood. Dad put the flat of a book on his head, pressed it down, and drew a line under it. Then he took the book away, and took the tape measure from his pocket, and measured, and wrote beside the line.
 
 *188. Jul.*
 
-The line below it, April's and June's drawn one on top of the other, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Sho's hip with *Sho 4* beside it in faded pencil.
+The line below it, April's and June's drawn one on top of the other, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Nagi's hip with *Nagi 4* beside it in faded pencil.
 
 "Mm," said Dad.
 
@@ -5799,7 +5799,7 @@ There was a knock on his door, a single knock with one knuckle, and Mio came in 
 
 "Here," she said, and put it on the desk.
 
-It was one of her school notebooks, pale blue and brand new, with nothing torn out of it yet. On the front, in marker, in her big careful capitals, she'd written *SHO 2*.
+It was one of her school notebooks, pale blue and brand new, with nothing torn out of it yet. On the front, in marker, in her big careful capitals, she'd written *NAGI 2*.
 
 "Yours is full," said Mio. "I looked."
 
@@ -5815,7 +5815,7 @@ It was one of her school notebooks, pale blue and brand new, with nothing torn o
 
 The door closed.
 
-He opened *SHO 2* to the first page and smoothed it flat with the side of his hand. The paper was very white under the lamp. He uncapped the pen and sat with it over the page.
+He opened *NAGI 2* to the first page and smoothed it flat with the side of his hand. The paper was very white under the lamp. He uncapped the pen and sat with it over the page.
 
 He wrote:
 
@@ -5847,17 +5847,17 @@ Downstairs the television was on, low, and Mom was saying something to Dad. Outs
 
 **Continuity (ch 52)**
 
-- Sho POV. **End of Arc 3.** The last night of the Shinzen camp (barbecue), then home the next day. Status card removed Nov 22 (grounded tone). Growth is on the page across the arc (serve, block, the eye settling, the map); height 187 to 188 (Dad's pencil; was 182 to 183, Ganesh, Dec 12).
-- **Barbecue (canon: the coaches host a barbecue at the end of the camp; managers; Nekoma has no manager; Daichi makes Tsukishima eat [memory]).** Fic: 5 schools; 4 oil-drum grills; Nekomata and Fukurodani's coach arguing over turning; Ukai turning things whenever; Takeda holding out a plate for each piece and bowing to Nekomata again and again ("Thank you. Truly. They're not the same team that got off the bus."); Nekomata's canon wish told in summary through Takeda to Ukai: both teams play their next match without being scared of anything and put everything they have into it (Dec 12, Ganesh call 4; checked against the wiki's Up Above episode page); Yamamoto in tears about managers, then guarding Kiyoko with Tanaka and Noya, arms folded (canon; Dec 12, Ganesh call 7); Lev on his 3rd plate. **Bokuto at the 3rd drum: 5 pieces on Sho's plate, "For your arms." "You need about a thousand more of those."** Akaashi rescuing burnt meat.
-- **The aces talk (canon: Bokuto on rivals around the country; top 3 Ushijima, Kiryu, Sakusa, Bokuto "top 5" [memory; speaker unconfirmed, fic: Kuroo pokes, Bokuto answers]):** "TOP 3 IS JUST 3 GUYS! 5 is MORE guys!" **Hinata: "He's who we have to beat to get to Tokyo."** Sho: the June newspaper photo of Ushijima (left arm drawn back; arc 2); "somebody had beaten Oikawa"; Sho's want (an ace's): "play all three of them, one day, and find out"; lists like that "got written again every year." **Asahi (ice pack, cabbage): "You want to be on that." "Yes." "Me too."** (ace to ace; ears pink).
-- **Kenma at the cooler: "Next time I'll watch your ears." "How did you know?" "You turned your head... The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved... You still do it."** (fic: Sho tilts his head toward a sound.) "Shoyo's more fun to play." "Everybody says that."
-- **The Little Giant (user approved, used once):** on the step, yakisoba. "Tonight. You said." "I know." **"Matsumoto. Number 5." "Matsumoto who?" "Nobody's heard of him." "Was he good?" "He was good at nineteen... He wanted the bad ball... put his hand up and shout for it." "Like you did." "Where does he play now?" "He doesn't." "Why?" "His knee." "Where did you see him?" "In a gym in Sendai. A long time ago." "I'll remember him."** Sho had never said the name aloud in this life. **His left hand on his left knee (Mio's #3); he left it there.** Never explained.
+- Nagi POV. **End of Arc 3.** The last night of the Shinzen camp (barbecue), then home the next day. Status card removed Nov 22 (grounded tone). Growth is on the page across the arc (serve, block, the eye settling, the map); height 187 to 188 (Dad's pencil; was 182 to 183, Ganesh, Dec 12).
+- **Barbecue (canon: the coaches host a barbecue at the end of the camp; managers; Nekoma has no manager; Daichi makes Tsukishima eat [memory]).** Fic: 5 schools; 4 oil-drum grills; Nekomata and Fukurodani's coach arguing over turning; Ukai turning things whenever; Takeda holding out a plate for each piece and bowing to Nekomata again and again ("Thank you. Truly. They're not the same team that got off the bus."); Nekomata's canon wish told in summary through Takeda to Ukai: both teams play their next match without being scared of anything and put everything they have into it (Dec 12, Ganesh call 4; checked against the wiki's Up Above episode page); Yamamoto in tears about managers, then guarding Kiyoko with Tanaka and Noya, arms folded (canon; Dec 12, Ganesh call 7); Lev on his 3rd plate. **Bokuto at the 3rd drum: 5 pieces on Nagi's plate, "For your arms." "You need about a thousand more of those."** Akaashi rescuing burnt meat.
+- **The aces talk (canon: Bokuto on rivals around the country; top 3 Ushijima, Kiryu, Sakusa, Bokuto "top 5" [memory; speaker unconfirmed, fic: Kuroo pokes, Bokuto answers]):** "TOP 3 IS JUST 3 GUYS! 5 is MORE guys!" **Hinata: "He's who we have to beat to get to Tokyo."** Nagi: the June newspaper photo of Ushijima (left arm drawn back; arc 2); "somebody had beaten Oikawa"; Nagi's want (an ace's): "play all three of them, one day, and find out"; lists like that "got written again every year." **Asahi (ice pack, cabbage): "You want to be on that." "Yes." "Me too."** (ace to ace; ears pink).
+- **Kenma at the cooler: "Next time I'll watch your ears." "How did you know?" "You turned your head... The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved... You still do it."** (fic: Nagi tilts his head toward a sound.) "Shoyo's more fun to play." "Everybody says that."
+- **The Little Giant (user approved, used once):** on the step, yakisoba. "Tonight. You said." "I know." **"Matsumoto. Number 5." "Matsumoto who?" "Nobody's heard of him." "Was he good?" "He was good at nineteen... He wanted the bad ball... put his hand up and shout for it." "Like you did." "Where does he play now?" "He doesn't." "Why?" "His knee." "Where did you see him?" "In a gym in Sendai. A long time ago." "I'll remember him."** Nagi had never said the name aloud in this life. **His left hand on his left knee (Mio's #3); he left it there.** Never explained.
 - **Home (next day):** bus 9 a.m., Karasuno a little after 3. **Sakanoshita: 4 custard puddings; "I owe them to my sister... I told her everything. Except once." Ukai: "Monday. 7 in the morning. The room under the old gym. Bring shoes you don't care about."** Meat bun still 120 ("I've lost a lot of weight. For the team." "It's 120, Kiyose."); bought 1.
 - **Mio at the genkan:** checked knees, forearms (bruise purple, dark edges: "Who did that?" "Bokuto-san."), then his eyes, his face in both hands (sticky, popsicle). "Okay." Mom: "Dinner before the bath." "You're thinner."
-- **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And then it went in the bench." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 asked. 1 asked, didn't come. Didn't hurt.* **1st time she asks what it looks like; Sho: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like Observation Haki. From One Piece."** (Mio: "From One Piece." She's been reading the manga all summer. It's her comparison, not what the eye is: Sho: "A very small one. It only lasts a second, and only on one person." Mio: "It still counts." Sho never calls it Haki himself.) **Mio's page: *OBSERVATION HAKI* in a box; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
+- **Pudding bet paid: 4** (3 in the fridge behind the miso, *MIO* on each lid). "All of it" (the whole last day; "The last day you didn't."): Shinzen, Nekoma, Ubugawa, set 2's bad ball, then set 3 and the last ball in order; "So you were right." "And then it went in the bench." "Coach says my arms are too weak." Notebook: *ARMS. Monday. Room. 1990.* *Eyes: 3. 1 by itself. 2 asked. 1 asked, didn't come. Didn't hurt.* **1st time she asks what it looks like; Nagi: quiet, "I get all of them at once... I just know"; Mio: "So you see it before... Like Observation Haki. From One Piece."** (Mio: "From One Piece." She's been reading the manga all summer. It's her comparison, not what the eye is: Nagi: "A very small one. It only lasts a second, and only on one person." Mio: "It still counts." Nagi never calls it Haki himself.) **Mio's page: *OBSERVATION HAKI* in a box; "That's its name now." "It doesn't need a name." "It does for my notebook... *Eyes* is a column already. This gets its own page."**
 - **The magnet:** Spring High prelims in the autumn in Sendai; nationals in Tokyo in January (Daichi). **The fridge calendar is 1 year on 1 sheet (June and nearly all of July crossed out in red; the camp ended Sat Jul 28, 2012); Mio's round red bank magnet moved from August to the bare fridge door below December: "January."** Dad: "Mm."
-- **Dad's pencil:** kitchen door frame, *188. Jul.* (April and June marks 1 cm lower, one on top of the other; heights moved up 5 cm, Ganesh, Dec 12; *Sho 4* at hip height). "Your sister wants to know how high you can reach. She wants to mark it on the garage wall." "I'll find some chalk." (Reach page seed.)
-- **The old notebook is full** (last line on the bus: *Bokuto: line at match point. Correct. Platform: no.*; Hinata asleep on his shoulder). The June page reread. **Mio's gift: a new pale blue notebook, *SHO 2* on the cover ("I had 3. That's the good 1." "Don't put sad things on the 1st page.").**
-- **Page 1 of SHO 2 (ace lines):** *Reach: ___. (Measure Monday. Garage wall. Mio.)* / *Weight room. Mon, Wed, Fri. 40 min. Technique 1st. Write the numbers.* / *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* / *Arms. Enough to hold Bokuto's line. Then enough to hit it.* / *The bad ball. Ask for it.* / *1 more.* / *Ushijima.* (the name from Dad's June newspaper square; added Dec 17) / *Play all 3 sets. In a match that counts.* Final image: the red magnet on the fridge door "on its own, past the end of the year."
+- **Dad's pencil:** kitchen door frame, *188. Jul.* (April and June marks 1 cm lower, one on top of the other; heights moved up 5 cm, Ganesh, Dec 12; *Nagi 4* at hip height). "Your sister wants to know how high you can reach. She wants to mark it on the garage wall." "I'll find some chalk." (Reach page seed.)
+- **The old notebook is full** (last line on the bus: *Bokuto: line at match point. Correct. Platform: no.*; Hinata asleep on his shoulder). The June page reread. **Mio's gift: a new pale blue notebook, *NAGI 2* on the cover ("I had 3. That's the good 1." "Don't put sad things on the 1st page.").**
+- **Page 1 of NAGI 2 (ace lines):** *Reach: ___. (Measure Monday. Garage wall. Mio.)* / *Weight room. Mon, Wed, Fri. 40 min. Technique 1st. Write the numbers.* / *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* / *Arms. Enough to hold Bokuto's line. Then enough to hit it.* / *The bad ball. Ask for it.* / *1 more.* / *Ushijima.* (the name from Dad's June newspaper square; added Dec 17) / *Play all 3 sets. In a match that counts.* Final image: the red magnet on the fridge door "on its own, past the end of the year."
 - Next: Arc 4 (Spring High prelims). Opens with the weight room under the old gym (Monday 7 a.m.; Ukai, Takeda's key; technique 1st, light loads) and the reach mark on the garage wall (Mio's *REACH* page, Dad's chalk). See the bible's "The ace path" (Arc 4 timeline) and the canon timeline for Arc 4.
-- Full editorial pass (Dec 10, Ganesh asked for an Arc 1 style pass): number words; yakisoba explained at first use; similes and filler gestures cut (smoke, cicada, Asahi's plate, Mom's look, Mio's magnet "like a flag"); Mio's "all of it" paragraph smoothed; Sho "opened his mouth to answer, and shut it again" (never explained); Ukai went straight from the bus to the shop; every quoted line above and the notebook entries untouched.
+- Full editorial pass (Dec 10, Ganesh asked for an Arc 1 style pass): number words; yakisoba explained at first use; similes and filler gestures cut (smoke, cicada, Asahi's plate, Mom's look, Mio's magnet "like a flag"); Mio's "all of it" paragraph smoothed; Nagi "opened his mouth to answer, and shut it again" (never explained); Ukai went straight from the bus to the shop; every quoted line above and the notebook entries untouched.
