@@ -333,3 +333,12 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Checker (REJECT, four musts, all fixed): Suga's untagged "You don't yell for me."; two turns around Oikawa's serve; "stopped seeing the score as numbers... saw it as rotations"; three and-chains. Nice-to-haves taken: "seen before anybody that Seijoh were reading the calls"; a line for 4-1 to 8-4 and the reason for Seijoh's time-out; Tanaka down to one capital-letter shout; the decoy explanation cut; Ukai's temple tap cut (lighter praise); "almost said it was later" gets its reason.
 - Kept: the "Somebody else" lines in the Satoshi paragraph (his voice, the reason he speaks up); "Let him spend a few on somebody else's" (a reason, not a motto); the 120 yen notebook (one concrete detail).
 - "Please let me borrow it" became "your place" for a first-pass read; KNOCK_ON #13.
+
+### Ch 30 (Set 2, REVISE)
+- H-047 (Ganesh's 03 call: the set-point read goes back to Kageyama): Nagi's eye sees Iwaizumi's back-row swing; Kageyama, who knows Oikawa since middle school, lets Hanamaki go and calls Tsukishima; they block it together. Options weighed: Nagi digs and Daichi kills (old); Nagi calls it and Kageyama follows; Kageyama reads it himself. Chosen: Kageyama reads it himself and Nagi only sees it, so the canon owner and Tsukishima (Suga's "Tsukishima first" in ch 29) walk out bigger.
+- H-048: the 25-23 pull is the one request that works before nationals, written against his own notebook ("*Don't ask it,* the notebook said"); the push is what costs the nosebleed. Ch 44 owes one line (KNOCK_ON #14).
+- KNOCK_ON #8: burning and stinging replaced by Ganesh's Dec 17 cost: heavy eyes, a headache that grows thumb, fist, nail, legs heavy then empty; depth loss stays (Arc 2 allows it). "Your eyes are red." became "You're squinting." / "It's the lights."
+- H-043, H-044 ("four in a row"), H-045 ("TIP!" alone; Noya owns the dig), H-046 (two hands, shut left eye) applied.
+- Cut: the narrated rotation-rule and libero-rule explanations (glossary rule); Oikawa's mirror clause; "somehow"; Ukai's "When all of them look good" and Noya's "Nice, Kiyose!" after the set point (praise stacking).
+- Kept: Tanaka's "You LOOKED at him!"; his "tell me after" payoff stays for ch 33 or 35 (the ch 33 card has him find the rest himself). Kept "Time seemed to slow" (CORE wording).
+- Checker (REJECT): all must-fixes applied (set-point ownership, Mio "near the Seijoh girls", chain split, Hanamaki label, Golden Week ask). Knock-ons for ch 31 logged as #14.
