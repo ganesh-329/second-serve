@@ -1,18 +1,18 @@
 # Duet task list, Dec 17: Second Serve maintenance and prep for Arc 4
 
-You're working on "Second Serve", a Haikyuu!! reincarnation webnovel, in the GitHub repo ganesh-329/second-serve. Work through the steps below in order. Each step says exactly what to read, what to do, what you may change and when to stop for my OK. Don't skip a step, don't merge steps, and don't do anything a step doesn't ask for. If a step can't be done as written, stop and tell me why.
+You're working on "Second Serve", a Haikyuu!! reincarnation webnovel, in the GitHub repo ganesh-329/second-serve. Work through the steps below in order, start to finish, without waiting for me. Each step says exactly what to read, what to do and what you may change. Wherever there's a choice, you make it: pick the option that best fits the rules here and the story, apply it, and record it (see ground rule 6). Don't skip a step, don't merge steps, and don't do anything a step doesn't ask for. Stop and tell me only if git refuses something (ground rule 2), a merge conflicts, or a step truly can't be done as written.
 
 ## Ground rules (apply to every step)
 
 1. **Branches.** There are two working branches.
    - `claude/ecstatic-sagan-930qnw` ("main" below): the book (arc1.md, arc2.md, arc3.md), the bible and every rule and planning file. All edits start here.
    - `duet/webnovel`: the same files plus `webnovel/`, the 99 published Webnovel chapters, and `reviews/chatgpt/` (my own review records; leave them alone).
-   - Never push to any other branch. Never create a branch. Never open a pull request.
+   - Never push to any other branch. Never create a branch, except the two backup branches in Step 8. Never open a pull request.
 2. **Never** force-push, rebase, reset, revert, cherry-pick, squash, amend a pushed commit or delete a branch. The only merge you may run is the one in Step 6 (main into duet/webnovel). If git asks for anything else to get a push through, stop and tell me.
 3. **Pull before every commit** (`git pull` on the branch you're on). Other sessions push to these branches.
 4. **One task per commit.** Plain commit messages that say what changed, for example "Arc 4 power system: rewritten to match the Dec 14 CORE". No AI co-author or attribution lines.
 5. **Line endings.** arc1.md, arc2.md, arc3.md and most rule files use CRLF. Keep each file's existing line endings: read and write with Python using `newline=''`, and never let an editor convert them. The Webnovel files use LF.
-6. **Ask, don't guess.** Whenever a step says "stop for my OK", post what you've prepared and wait for my reply in this chat before going on. If two rules conflict and the newer one isn't clearly dated, ask.
+6. **Decide and record.** You make every call yourself. Write each one, with the options you weighed and why you chose, in `planning/maintenance/2026-12-17/DECISIONS.md` as you go, so I can read and reverse any of them later. Two limits: never change a story fact (an event, a score, who knows what, a canon outcome) beyond what a step asks for, and never delete anything that holds the only copy of a decision or fact. Log those as "Left for Ganesh" in DECISIONS.md and move on.
 7. **Never fabricate.** Don't invent sources, numbers, quotes or test results. When you didn't check something, say so.
 8. **Report as you go.** After each step, post a short note in this chat: what you did, the commit hash, and anything that needs me. Keep it under ten lines.
 
@@ -59,7 +59,7 @@ Rules for the recommendations:
 - Deleting is safe in the sense that git keeps every old version. Broken references are the real cost, so count them.
 - Everything the audit doesn't mention but you find stale or duplicated goes in a short "Also found" list.
 
-Save it as `planning/maintenance/2026-12-17/CLEANUP_CHECK.md`, commit and push. **Don't delete, move or edit anything in this step.** Post a short summary (how many rows were correct, partly correct, wrong; what you recommend deleting) and go on to Step 2. The deletions wait for my OK in Step 8.
+Save it as `planning/maintenance/2026-12-17/CLEANUP_CHECK.md`, commit and push. **Don't delete, move or edit anything in this step;** the deletions happen in Step 8, after the other work. Post a short summary and go on to Step 2.
 
 ## Step 2: Rewrite planning/arc4/05_power_system.md to match the Dec 14 CORE
 
@@ -88,19 +88,19 @@ The to-do (Ganesh, Dec 12) is in `planning/reviews/eye_and_sho/design.md`, near 
 
 ## Step 4: Draft the chapter changes (proposals only)
 
-Three changes to story text. In this step you only draft them. Nothing touches a chapter or a Webnovel file until I say OK.
+Three changes to story text. In this step you draft them and choose; Steps 5 and 6 apply them.
 
 **How the book and the Webnovel files fit together.** The Webnovel chapters on duet/webnovel are the book's chapters cut into shorter pieces, with the prose copied word for word. `planning/publishing/tools/webnovel_map.tsv` lists every Webnovel file, its book chapter, and the opening words of its first and last paragraphs. Every cut ends on a hook, so the first and last paragraphs of a Webnovel chapter matter.
 
 **4a. Trim WN 009 (book chapter 4).**
 - The target: WN 009 from about 2,574 words down to about 2,340, by trimming the matching stretch of book chapter 4. Count words with `len(text.split())` on the Webnovel file, heading included (the same way `webnovel.py` counts).
-- An earlier session saved a trim as a patch outside the repo. You can't reach it. If I paste it into this chat, use it as your starting point and check it against the rules below. If I don't, draft your own.
+- An earlier session saved a trim as a patch outside the repo. You can't reach it, so draft your own.
 - How to trim: cut padding, repeated beats and lines that re-explain what a scene already shows. Keep every plot beat, every score, every line a later chapter relies on (check ch 4's Continuity block and search later chapters for any line you cut), every joke and every character's voice. Never cut dialogue to save words; rewrite a line fuller only if it needs fixing. Don't touch the first or last paragraph of WN 009 unless the trim really needs it; if it does, say so, because that moves a cut.
 - Follow the style rules (below). A cut that leaves a paragraph unclear or choppy is worse than no cut.
 
-**4b. WN 089's ending.** It ends on a quiet bedtime paragraph ("Sho lay with his aching fingers folded on his chest ... and didn't count anything at all."). A Webnovel chapter must end on something the reader wants answered, never on a quiet wrap-up. Draft two or three options for a stronger last beat, using what's already in the chapter (prefer moving the cut or trimming the tail over writing new prose). For each option say which lines change and where the cut sits.
+**4b. WN 089's ending.** It ends on a quiet bedtime paragraph ("Sho lay with his aching fingers folded on his chest ... and didn't count anything at all."). A Webnovel chapter must end on something the reader wants answered, never on a quiet wrap-up. Draft two or three options for a stronger last beat, using what's already in the chapter (prefer moving the cut or trimming the tail over writing new prose). For each option say which lines change and where the cut sits. Then choose the best one.
 
-**4c. A short Ushijima beat at the end of WN 099** (the last chapter of Arc 3, book chapter 52). Draft two or three options: a few lines, no new scene, that point toward Arc 4 and Shiratorizawa without explaining anything. Read `planning/arc4/BRIEF.md`, the bible's Arc 4 outline and `planning/future/LONG_TERM_DIRECTION.md` first, so nothing contradicts the plan (Ushijima and Shiratorizawa are the Spring High prelim final; Sho never sets; the eye follows CORE; nobody suspects his other life). Check ch 52's Continuity block and the in-story clock: nobody can know what hasn't happened yet.
+**4c. A short Ushijima beat at the end of WN 099** (the last chapter of Arc 3, book chapter 52). Draft two or three options: a few lines, no new scene, that point toward Arc 4 and Shiratorizawa without explaining anything. Then choose the best one. Read `planning/arc4/BRIEF.md`, the bible's Arc 4 outline and `planning/future/LONG_TERM_DIRECTION.md` first, so nothing contradicts the plan (Ushijima and Shiratorizawa are the Spring High prelim final; Sho never sets; the eye follows CORE; nobody suspects his other life). Check ch 52's Continuity block and the in-story clock: nobody can know what hasn't happened yet.
 
 **Style rules for every drafted line.** Read and follow: "Plain English", "Japanese words", "Style rules", "Lessons from my corrections" and "Working with Ganesh" in NEW_CHAT_PROMPT.md; "Fix with a story beat, not a patch" in CLAUDE.md; all of planning/editorial/AI_PATTERNS.md. In short: plain everyday English that reads well aloud; no em dashes or en dashes; no "not X but Y" shapes in any form, including the turn (a negative half answered by a positive half); numbers as words except scores, times, money and jersey numbers; contractions; "around", never "round", for direction; nothing that leaves the reader guessing; a long sentence is fine if it's easy to follow, split only the ones that tangle.
 
@@ -113,14 +113,14 @@ Three changes to story text. In this step you only draft them. Nothing touches a
 
 Run `python3 -I planning/editorial/tools/aipatterns.py file <a draft file holding your New text>` and fix any real hits. Commit and push the proposals file ("Dec 17: chapter proposals for WN 009, 089 and 099").
 
-**Then stop for my OK.** Post a short summary of each proposal in the chat and wait. I'll say which to apply, with any changes.
+Record your choices in DECISIONS.md (with the options you turned down), post a short summary in the chat, and go straight on to Step 5.
 
-## Step 5: Apply the approved chapter changes to the book
+## Step 5: Apply the chosen chapter changes to the book
 
-Only after my OK, and only the changes I approved, as I approved them.
+Apply the options you chose in Step 4, exactly as written in CHAPTER_PROPOSALS.md.
 
-1. On main, pull. For each approved change, open the arc file with Python (`newline=''`), confirm the Old text appears exactly once, replace it with the New text, and write it back. If Old appears zero times or more than once, stop and tell me.
-2. If a change alters a fact listed in that chapter's Continuity block, update the block to match. If it alters something a later chapter relies on, stop and ask.
+1. On main, pull. For each chosen change, open the arc file with Python (`newline=''`), confirm the Old text appears exactly once, replace it with the New text, and write it back. If Old appears zero times or more than once, stop and tell me.
+2. If a change alters a fact listed in that chapter's Continuity block, update the block to match. If it alters something a later chapter relies on, drop that part of the change and log it as "Left for Ganesh".
 3. Add a line to `handofff.md` under a "Dec 17" entry: which chapters changed and why, one line each.
 4. Commit and push one commit per chapter ("Ch 4: trim (WN 009 to about 2,340 words)" and so on).
 
@@ -130,7 +130,7 @@ Only after my OK, and only the changes I approved, as I approved them.
 2. Merge main into it: `git fetch origin claude/ecstatic-sagan-930qnw && git merge --no-edit FETCH_HEAD`. This is the only merge you may run. If it reports conflicts, stop and tell me; don't resolve them yourself.
 3. From the repo root of the duet/webnovel checkout, run `python3 -I planning/publishing/tools/webnovel.py check webnovel`. It never changes a file. It prints, for each Webnovel file that differs from the book, the paragraph as it is now ("Webnovel now") and as the book has it ("Book says").
 4. Copy each change it lists into the right Webnovel file by hand, exactly as the book has it. Keep the file's LF line endings and its title line.
-5. If the report has a CUT line (a change touched the first or last paragraph of a Webnovel chapter), apply it the way the approved proposal says, then run `python3 -I planning/publishing/tools/webnovel.py map webnovel` to record the new cut, and check that `planning/publishing/tools/webnovel_map.tsv` changed only in the rows you expected.
+5. If the report has a CUT line (a change touched the first or last paragraph of a Webnovel chapter), apply it the way the chosen proposal says, then run `python3 -I planning/publishing/tools/webnovel.py map webnovel` to record the new cut, and check that `planning/publishing/tools/webnovel_map.tsv` changed only in the rows you expected.
 6. Run `check` again. Repeat until it says "0 Webnovel files differ from the book".
 7. Commit and push duet/webnovel ("Webnovel: WN 009 trim, WN 089 ending, WN 099 Ushijima beat").
 8. If `map` changed `webnovel_map.tsv`, switch back to main, pull, copy the same file there, commit and push ("Webnovel map: new cut after WN ..."), so both branches carry the same map.
@@ -154,17 +154,17 @@ Only after my OK, and only the changes I approved, as I approved them.
    - approval rules (what needs my OK before pushing).
 2. Write every contradiction to `planning/maintenance/2026-12-17/UPSTREAM_CHECK.md`: the topic, both quotes with file and line, their dates, which one is current and why.
 3. Fix the clear ones on main: where one side is newer and dated (CORE, Dec 14, beats everything older about the eye; otherwise the later dated decision wins), change the older text to agree. Change only the contradicting words, keep each file's line endings, and keep a dated override banner where a file is history.
-4. Don't fix any contradiction where the dates are missing, the two are equally new, or the fix would change a story fact. List those under "Questions for Ganesh" in UPSTREAM_CHECK.md.
+4. Where the dates are missing or the two are equally new, choose the version that agrees with CORE, the chapters as they stand and the most recent handofff.md entry, fix the other to match, and record it in DECISIONS.md. Where the fix would change a story fact, don't fix it; log it as "Left for Ganesh".
 5. If any of these files differ between the branches after your fixes, bring duet/webnovel up to date with the Step 6 merge procedure (merge main into duet/webnovel, then `check` must still say 0).
-6. Commit and push ("Upstream files: remove contradictions (Dec 17)"). Post your note, including the questions.
+6. Commit and push ("Upstream files: remove contradictions (Dec 17)"). Post your note.
 
-## Step 8: Cleanup (only after my OK)
+## Step 8: Cleanup
 
-1. Post the list of deletions you recommended in Step 1, with the reference count for each, and wait for my OK. I may approve only some.
-2. For each approved path: first update every live reference to it (point it at the file that now holds that information, or remove the pointer if nothing is needed), then delete with `git rm -r`. If a decision or fact lives only in a file you're deleting, move it into the right live file first and say where.
+1. Before deleting anything, push a backup of each branch as it stands: `git push origin claude/ecstatic-sagan-930qnw:backup/before-dec17-cleanup` and `git push origin duet/webnovel:backup/before-dec17-cleanup-webnovel`. These create new branches and are the only branch creation allowed in this run. If either push fails, skip the deletions and tell me.
+2. Delete only what Step 1 marked **Delete** or **Extract then delete**. Never delete the book, the Webnovel files, the bible, the glossary, anything under planning/arc4/ or planning/future/, the publishing tools and map, CHAPTER_MAP.md, or anything a live file still needs. For each path: first update every live reference to it (point it at the file that now holds that information, or remove the pointer if nothing is needed), then delete with `git rm -r`. If a decision or fact lives only in a file you're deleting, move it into the right live file first and say where.
 3. For `__pycache__`: `git rm -r --cached planning/editorial/tools/__pycache__`, then add a `.gitignore` at the repo root with `__pycache__/` and `*.pyc` (or add those lines if one exists).
 4. Run `git grep -n` for every deleted path name on both branches. The result must be empty apart from historical commit messages and dated history notes. Fix any live reference that's left.
-5. Commit on main ("Cleanup: remove ... (Ganesh's OK, Dec 17)"), push, then bring duet/webnovel up to date with the Step 6 merge procedure. Leave `reviews/chatgpt/` on duet/webnovel untouched.
+5. Commit on main ("Cleanup: remove ... Dec 17"), push, then bring duet/webnovel up to date with the Step 6 merge procedure. Leave `reviews/chatgpt/` on duet/webnovel untouched.
 
 ## Step 9: Finish
 
@@ -172,7 +172,7 @@ Only after my OK, and only the changes I approved, as I approved them.
 2. Run the two final checks and paste their output in your last message:
    - from the duet/webnovel checkout, `python3 -I planning/publishing/tools/webnovel.py check webnovel` (must say 0);
    - `git diff --stat origin/claude/ecstatic-sagan-930qnw origin/duet/webnovel -- . ':!webnovel' ':!reviews'` (must be empty).
-3. Commit and push. Send me one short final message: what's done, the commits, and every question still waiting for me.
+3. Commit and push. Send me one short final message in plain, simple words: what's done, the commits, and the "Left for Ganesh" items.
 
 ## Not in this run
 
