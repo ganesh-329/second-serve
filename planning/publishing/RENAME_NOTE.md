@@ -106,3 +106,7 @@ Prompt 02's line notes (Part B) change a few more chapters after this; `planning
 - `097_Last_ball.md`
 - `098_Barbecue.md`
 - `099_Four_puddings.md`
+
+Part B (Dec 17 notes) added one file the rename didn't touch; re-upload it too:
+
+- `085_Hand_up_Ukai.md`

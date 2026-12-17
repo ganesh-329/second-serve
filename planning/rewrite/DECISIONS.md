@@ -11,3 +11,30 @@ One or two lines each: date, prompt, file, the options, the choice, why. "Left f
 - Dec 17, 01 step 4, `RULES_2012.md` section 10. Technical time-outs: canon shows them only in the five-set Miyagi final. Chose to write them there and nowhere else in the first year, because that is what canon shows and it matches the FIVB rule's five-set limit.
 - Dec 17, 01 step 4, `canon_spine/VOICES.md`. Where the bible's Voice and Soul sheets already cover a character, the entry points to them and adds only what's missing. Kunimi has no quote on the wiki, so none was made up for him.
 - Dec 17, 01 step 5, `satoshi_world/BACKGROUND.md`. The bible fixes Satoshi's ages but no years. Wrote the two limits the book's own facts give (his anime; the league became the SV.League in 2024-25) and left the years to prompt 04, which proposes them. Listed the other open points for 04 (home or foster family, degree, the Sendai tournament, how he became an analyst, made-up university and club names) without deciding any.
+
+## Prompt 02: Rename and Dec 17 notes
+- Dec 17, 02 Part A. What the rename touched and what it left (history logs, reviews/chatgpt/, the grep check in 05, the project file CORE_SHO_AND_EYE.md) is in RENAME_MAP.md, "Left exactly as they are" and "Out of scope".
+- Dec 17, 02 B3. The prompt puts Kageyama's request in ch 4; in the repo it's in ch 2 (Kageyama) and ch 3 (Nagi's retelling). Changed both, and the Canon bullets, to "the upperclassmen". The prompt's other chapter labels are off the same way, so passages were found by their words.
+- Dec 17, 02 B4. Dropped the 188 and 187 from the scene as the bible says (only family knows the numbers); "their eyes were level" carries it.
+- Dec 17, 02 B5. The cake box leaves the evening scene, since Tsukishima has it from seven. Optional, not done: a line saying when he ate it (the checker suggested Yamaguchi: "He ate it at lunch."). Left for Ganesh.
+- Dec 17, 02 B6. Tanaka faces the wall so he "doesn't see" Saturday's plans, then locks up himself: the key is his (ch 2), so the scene ends on him.
+- Dec 17, 02 B11. Kept "I DID NOT TEACH YOU THAT." The note asks for one beat in his face; the roar is the payoff of ch 2 and ch 3's lesson, so it stays.
+- Dec 17, 02 B13. Kept "maybe 50,000 times" in ch 2 (hedged, and about a drill anyone would repeat) and the generic "you did it 1,000 times". Arc 3 still has "fast-forwarded past it 10,000 times" (ch 47 area, arc3.md line 1634). Outside B13's chapters; left for Ganesh.
+- Dec 17, 02 B15. Kept the big voice yelling *KIYOSE* from Karasuno's stands: Mio hears her own surname over the crowd, which is a different thing from hearing Nagi on court.
+- Dec 17, 02 B16, ch 33. Ukai's line about October: Seijoh never reaches the Spring High nationals in canon, so the payoff is the Miyagi qualifiers, as the note says.
+- Dec 17, 02 B16, ch 38. Not on the prompt's list but it depended on the trade: Nagi's "Someone said that once" pointed at Oikawa's cut sink speech. Now "Do I?" / "Thought you didn't know.", and Nagi remembers feeling the stop at Seijoh himself. Ennoshita is the first to see it, which also gives the beat to its owner.
+- Dec 17, 02 B16, Arc 4 plan 04 (the gap tell). Options: (a) Oikawa still hasn't found it by October, so Karasuno use it in set 1; (b) he found it himself over the summer on his own Inter-High tape and uses it as bait. Chose (b): it keeps 10_structure's set 1 ace where it is, and Oikawa beats Ukai's plan with his own work, which suits him. Ganesh can flip it to (a).
+- Dec 17, 02 B16, bible and plan. "He sees it early" is not on any page (ch 42 has only "He asked if you still squint"), so the bible and 05 now say what ch 42 says.
+- Dec 17, 02 B17. Kept Ukai's line to Asahi "When you rotate to the front, you're coming back on"; the end blocker's hand is said as an option ("if you're still out there when you get to the net"), so "Not yet" at 18-20 and "I meant it when I said it" at 21-20 still hold. No line on why not Yamaguchi: nobody asks it at that moment.
+- Dec 17, 02 B18. The chapter already says what Ukai missed ("too busy looking at what the kid could see"), so the new paragraph gives only why May was right, "It was June and July he'd like back", and the doubt line.
+- Dec 17, 02 B20. 01_canon.md's open questions keep their wording with "(Dec 17: resolved ...)" added, so the research trail stays readable.
+- Dec 17, 02 Webnovel. WN 058 "Tall-kun" is now 906 words (was 1,515), because the sink scene is shorter. Moving the 058/059 cut to "He reached out and pinched the wings flat against the paper." would make both about 1,470 words, but WN 059's title "Thirty centimeters" comes from its first line and would need a new title. Left for Ganesh.
+- Dec 17, 02 Webnovel. webnovel.py map rewrote every anchor to its exact 60 characters (some rows had a 61st); no cut moved except WN 060/061.
+
+### Left for Ganesh (from prompt 02)
+1. WN 058 at 906 words: move the cut and retitle WN 059, or keep it short.
+2. Ch 4 cake: add a line saying when Tsukishima ate it, or leave it.
+3. Arc 3 "fast-forwarded past it 10,000 times" (ch 47 area): cut the count like B13, or keep.
+4. Ch 1 Hinata and ch 13 Noya hear his height in centimeters, against the bible's rule that only family knows the numbers.
+5. Nagi still says "teach me" to Noya (receive), Oikawa (serve) and Shimada; B2 and B12 only covered Tanaka.
+6. The project file CORE_SHO_AND_EYE.md and planning/editorial/loop-constraints.md still say Sho (history, left by RENAME_MAP).
