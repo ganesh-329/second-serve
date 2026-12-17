@@ -32,3 +32,12 @@ Every call made during the Dec 17 run, with the options weighed and why. Any of 
 - **Contradictions** in 02 and 07 are listed in section 13 and left unchanged, as the task says.
 - **design.md.** Only "Not started." was changed, to "Done Dec 17: planning/arc4/11_training_research.md.". The file is CRLF and was written with newline=''.
 - Running aipatterns.py touched a tracked .pyc file; that change was discarded with git restore (not committed). The cache is removed in Step 8.
+
+## Step 4: chapter proposals
+
+- **WN 009 target.** Reached 2,358, 18 over "about 2,340". Every further cut took dialogue, a score or a joke, so I stopped. Narration only was cut; the Dec 15 held trim was not reused because it cut a "Sorry, Tsukki" line.
+- **WN 009, Tanaka's quick line** kept: it is his voice, and the glossary may not cover the term yet.
+- **WN 009, Sho seeing Kageyama's face** dropped, so that moment stays Kageyama's (CORE: some private moments happen without Sho).
+- **WN 089 ending.** Options: move the cut back one scene, end on Hinata deciding, or write a new line. Chose moving the cut: no new prose, and WN 089 ends on "Karasuno hadn't won a game all week." The Webnovel tool keeps each file inside one book chapter, so the futon scene moves from the end of book ch 47 to the start of ch 48, word for word, with its Continuity line. Ending on Hinata would need Tanaka's sleep-talk moved or cut (dialogue is never cut).
+- **WN 099 Ushijima beat.** Options: one *SHO 2* line, a line after the magnet, or Sho keeping the newspaper square. Chose the *SHO 2* line: no new scene, uses what is on the page, and keeps the magnet as the arc's last image. Left out "Left-handed", because the Arc 4 plan has Sho meet the left-handed spin on court.
+- **Knock-on:** ch 52 Continuity and planning/arc4/06_soul.md line 23 (SHO 2, page 1) get *Ushijima.* in Step 5.
