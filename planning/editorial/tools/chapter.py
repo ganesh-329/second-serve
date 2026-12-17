@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Chapter tools for arc1.md (ch 1 to 20), arc2.md (21 to 37) and arc3.md (38 to 54).
-Numbers are the V2 numbers (Dec 17 rewrite; planning/revision/CHAPTER_MAP.md). Ch 38 "Light work" is
-planned but not written yet: loops skip it with a note, and asking for it by number fails loudly.
+Numbers are the V2 numbers (Dec 17 rewrite; planning/revision/CHAPTER_MAP.md). Ch 38 "Light work" was
+written on Dec 17 (NOT_WRITTEN is empty now).
 
   chapter.py stats [FIRST LAST]       prose words per chapter (default 1 to 13) and the total
   chapter.py extract N OUTDIR         writes OUTDIR/chNN_prose.md and OUTDIR/chNN_cont.md (LF)
@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 ARCS = ((1, 20, "arc1.md"), (21, 37, "arc2.md"), (38, 54, "arc3.md"))
 # Planned chapters whose heading is not in the arc file yet. Remove a number when its chapter goes in.
-NOT_WRITTEN = {38: "Light work"}
+NOT_WRITTEN = {}
 
 
 def numbers(first, last):

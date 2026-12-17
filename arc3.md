@@ -1,12 +1,12 @@
 # Second Serve: Arc 3 chapters (Tokyo expedition and summer camp)
 
-## Chapter 39: Red pen
+## Chapter 38: Light work
 
-*Late June, three weeks after Seijoh. End-of-term exams next week, and then Tokyo.*
+*Mid June, a week after Seijoh. End-of-term exams in three weeks, and then Tokyo.*
 
 Tanaka was already on the step when Nagi came up the hill on Monday, sitting on it with the key on its red string hanging from one finger and his chin on his fist, watching the bottom of the path.
 
-When Nagi came past the shrine, Tanaka stood up and put the key in the lock and turned it. *Clack.*
+When Nagi came past the bike sheds, Tanaka stood up and put the key in the lock and turned it. *Clack.*
 
 It was 4:56. The air was already warm, the first properly warm morning of the summer, and the sky over the school was pale, with one long thin cloud over the hills behind the gym.
 
@@ -56,7 +56,7 @@ Then Noya's. Then, after a long silence, Tanaka's, at shoulder height, as if he 
 
 "All of them," said Hinata.
 
-"English," said Kageyama. "And the rest."
+"Japanese," said Kageyama. "Reading. And English."
 
 "English," said Noya. "And math. And Classical. And maybe history."
 
@@ -64,7 +64,7 @@ Ukai looked at Tanaka.
 
 "Classical," said Tanaka, to the floor. "I got 33 last time."
 
-Somebody down the half circle made a small sound. Tanaka's head came around toward Nagi, at the back, with his eyes narrowed. Nagi kept a straight face.
+Somebody down the half circle made a small sound. Tanaka's head came around toward Nagi, at the back, with his eyes narrowed. On Friday he had laughed at Nagi's 41 for a whole minute. Nagi kept a straight face.
 
 "33's a pass," said Ukai. "Barely. Who are you studying with."
 
@@ -108,11 +108,9 @@ Suga had to take a step in for it.
 
 "Keep calling," said Ukai, from the chair.
 
-Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Nagi looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way around. "They're always short," he said.
+Ennoshita. "Good." Narita's pass made the same stiff, straight-armed sound as Asahi's, so Nagi looked, and the ball was fine. "Narita-san. Good." Kinoshita. "Kinoshita-san. Short." Kinoshita frowned at his own forearms on the way back to the line. "They're always short," he said.
 
 The line went around again, and again. On the third time around Nagi noticed that Noya, after each of his passes, turned his head a little toward the back of the court to wait for the call. When it came, "Noya-san, good," he punched the air, low, by his hip.
-
-Daichi kept his head still. After Nagi said "Daichi-san, a bit fast," Daichi's next pass came up off his arms softer, with more air under it, and dropped straight into Suga's hands.
 
 Tanaka, after his third "Left," stood in the line, lifted his left arm and frowned at it. When his turn came around again he bent lower, and the ball came off both arms evenly, and Nagi said "Tanaka-senpai, good," and Tanaka yelled "HA!" so loud that Ukai's next serve went into the net.
 
@@ -146,19 +144,27 @@ At the end of the drill Ukai got off the chair and came around the net with his 
 
 "Three. Maybe four."
 
-"I had you at four." Ukai tucked the clipboard under his arm. "Tomorrow, same. Ears and eyes. You hear it, you look where it tells you."
+"I had you at four." Ukai tucked the clipboard under his arm. "Tomorrow, same. You hear it, you look where it tells you."
 
 He walked away across the court. Takeda-sensei had come in during the drill with a stack of papers, and Ukai said to him, not quietly, "He's guessing from the sound, and he's right more than he's wrong." Takeda-sensei said, "Is that good?" and Ukai said, "It's IQ. Volleyball sense. You can't teach it," and blew his whistle.
 
+Nagi heard it from the end line. He took it to mean that the habit of listening was a good one to have, and went to get the mop.
+
 ---
 
-On Tuesday at lunch Nagi was walking along the first-year corridor on his way to buy bread, and he stopped by the noticeboard halfway along it. At the far end, by the window outside class 1-4, Tsukishima was leaning on the sill with his headphones around his neck and a carton of milk tea, and Yamaguchi was beside him eating an onigiri. Hinata had just come up the stairs at the other end of the corridor at a run.
+On Tuesday at lunch Nagi was walking along the first-year corridor on his way to buy bread, with his Classical textbook under his arm because he'd been trying to read it in the line at the shop, and he stopped by the noticeboard halfway along. At the far end, by the window outside class 1-4, Tsukishima was leaning on the sill with his headphones around his neck and a carton of milk tea, and Yamaguchi was beside him eating an onigiri. Hinata had just come up the stairs at the other end of the corridor at a run.
 
 Hinata saw Tsukishima. He slowed down.
 
-From the vending machines in the alcove halfway along, Kageyama came out with a carton of milk. He saw Tsukishima too, and stopped.
+From the vending machines in the alcove halfway along, Kageyama came out with a carton of milk. The first person he saw was Nagi, two steps away at the noticeboard, and he stopped.
 
-He saw Hinata, and Hinata saw him, and both of them turned and looked at Tsukishima.
+In April, on the walk home after Noya came back, Nagi had said he was all right at exams, and Kageyama had said, "...Maybe." Kageyama looked at him now as if he remembered it.
+
+Nagi lifted the book an inch, so Kageyama could read the cover. *Classical Japanese, Year One.*
+
+Kageyama read it. He nodded once, very slightly. Then he looked past Nagi, down the corridor, at Tsukishima, and his jaw set.
+
+He saw Hinata, and Hinata saw him, and both of them looked at Tsukishima.
 
 Then they both started walking toward the window, Hinata from the stairs and Kageyama from the alcove, at almost exactly the same speed, each with his eyes fixed on Tsukishima and nowhere else.
 
@@ -174,7 +180,7 @@ Tsukishima looked down at the top of Hinata's head. Then at Kageyama, who was st
 
 Kageyama's face twitched. His jaw worked. The carton in his hand made a small crumpling noise.
 
-"...Please," said Kageyama. It came out of him all at once. Then he bowed too, abruptly, from the waist, a little too far, so that the milk carton nearly hit the floor. "Teach us. English. And the rest."
+"...Please," said Kageyama. It came out of him all at once. Then he bowed too, abruptly, from the waist, a little too far, so that the milk carton nearly hit the floor. "Teach us. Japanese. And the rest."
 
 Yamaguchi had put his onigiri down on the windowsill. His shoulders were shaking.
 
@@ -190,27 +196,23 @@ Tsukishima drank some of his milk tea. He looked out of the window at the field,
 
 They came up out of the bow together, and both noticed, and both looked away from each other, and walked off in opposite directions, Hinata toward the stairs and Kageyama back to the vending machines, where he stood staring at the buttons as if he'd forgotten what milk was.
 
-Nagi went on down the corridor to buy his bread. As he passed the window, Tsukishima glanced at him over the milk tea and looked away again.
+Nagi went on down the corridor to buy his bread.
 
 ---
 
 On Wednesday after practice the library was full.
 
-It was on the third floor at the end of the corridor, and in exam season it was the most crowded room in the school. Every table was taken. The windows were open because the heat had come in early, and outside in the cherry trees the first cicadas were starting, a dry rattling sound that came and went.
+It was on the third floor at the end of the corridor, and in the weeks before exams it was the most crowded room in the school. Every table was taken. It had rained all afternoon, and the windows were open to let the damp out, and the air coming in smelled of wet concrete and the baseball team's mud.
 
 Suga had the last table by the window. He'd put his bag on the chair opposite to keep it, and moved it when Nagi came in.
 
-At a table on the far side of the room, under the clock, Tsukishima sat with a red pen in his hand and two practice tests in front of him, one from Hinata and one from Kageyama, which Hinata and Kageyama had pushed across to him from opposite ends of the table. Tsukishima was marking them. The red pen went down each page, and each time it moved Hinata flinched, Kageyama sat rigid, and Yamaguchi, sitting next to Tsukishima, watched the pen and winced on their behalf.
+At a table on the far side of the room, under the clock, Tsukishima sat with a red pen in his hand and two practice tests in front of him, one from Hinata and one from Kageyama, which Hinata and Kageyama had pushed across to him from opposite ends of the table. Tsukishima was marking them. The red pen went down each page. Each time it moved, Hinata flinched and Kageyama sat a little more rigid. Yamaguchi, sitting next to Tsukishima, watched the pen and winced for them.
 
-"Center Exam," said Suga, tapping the thick blue book in front of him. "English. This one's going to kill me." He tapped the other book, older and thinner, with a paper cover gone soft. "And this one's yours."
-
-*Classical Japanese Grammar: Complete Review.*
-
-"I got 72 in Classical last year," said Suga. "So. English for Classical."
+"Center Exam," said Suga, tapping the thick blue book in front of him. "English. This one's going to kill me." He tapped the other book, older and thinner, with a paper cover gone soft. *Classical Japanese Grammar: Complete Review.* "And this one's yours. It was mine last year. I got 72 in Classical last year. So. English for Classical."
 
 Nagi sat down.
 
-They did English first, because Suga had a practice test the next morning and said he was about three grammar points away from crying. Nagi looked at the paper. Long reading passages, the kind he'd read a thousand of in the other life: scouting reports from Italy and Poland and Brazil run through bad translation software, which he'd then had to rewrite by hand into three lines a coach could read before a match. The grammar in Suga's book was ordinary. The trick, he'd learned in a room with the lights off, had never been the grammar.
+They did English first, because Suga had a practice test the next morning and said he was about three grammar points away from crying. Nagi looked at the paper. Long reading passages, the kind he'd read a thousand of in the other life: scouting reports from Italy and Poland and Brazil run through bad translation software, which he'd then had to rewrite by hand into three lines a coach could read before a match. The grammar in Suga's book was ordinary. What he had learned, late at night in front of a screen, was how to tell which sentence mattered.
 
 "Don't read all of it straight off," said Nagi. "Find the sentence that's doing the work."
 
@@ -224,7 +226,7 @@ Suga read the sentence twice. He looked at the question under it, circled an ans
 
 "Try the next one."
 
-Suga did the next one. He read the paragraph through once, quickly, with his pencil moving down the margin, and stopped at a sentence near the end and read that one again, slowly, and circled his answer, and it was right. The one after that, he read and stopped and frowned, and read the first sentence again, and the last, and chose, and got it wrong. He swore at the book under his breath, in the polite way he swore at things, and the first year at the next table looked around.
+Suga did the next one. He read the paragraph through once, quickly, with his pencil moving down the margin. He stopped at a sentence near the end and read that one again, slowly, and circled his answer, and it was right. The one after that, he frowned at. He read the first sentence again, and the last, and chose, and got it wrong. He swore at the book under his breath, in the polite way he swore at things, and the first year at the next table looked around.
 
 "*Although*," said Nagi, pointing. "It does the same job as *however*."
 
@@ -246,7 +248,211 @@ Nagi looked at the sentence. It began *Ima wa mukashi*. He read it again under h
 
 "The emperor's crying." Suga sat back. "Yes."
 
-They went on. The light outside went from white to gold. Across the room Tsukishima finished marking and pushed the two tests back across the table, one to each end, and Hinata looked at his and put his forehead down on the table, and Kageyama looked at his and went very still, and Yamaguchi said "Tsukki, that's a lot of red," and Tsukishima said "That's their red. I just found it."
+They went on. The light outside went from gray to a dull yellow as the rain cleared. Across the room Tsukishima finished marking and pushed the two tests back across the table, one to each end. Hinata looked at his and put his forehead down on the table. Kageyama looked at his and went very still.
+
+"Tsukki, that's a lot of red," said Yamaguchi.
+
+"That's their red," said Tsukishima. "I just found it."
+
+At 7:30 the librarian started turning off the lights at the far end of the room. Suga put the Center Exam book in his bag and tapped the Classical one.
+
+"Read it out loud," he said. "Ten minutes every night. Under your breath is fine."
+
+"Out loud?"
+
+"That's how you hear who's crying."
+
+---
+
+Every night that week Nagi sat at the kitchen table after dinner and read Classical under his breath, and every night his mother's book took up a little more of the table.
+
+It had started at the far corner. By Friday it had the corner and the salt, and a pad of paper beside it, and a calculator with big gray buttons, and a row of yellow sticky tabs along the top of the pages, each one with a word on it in her small handwriting. The pages were all columns of numbers. On the calendar by the fridge, under Mio's magnet on August, Sunday, July 1 had a circle around it in red pen.
+
+Mio came in from the living room with a pudding, sat down next to their mother, and put the pudding on the closed half of the book.
+
+"Mio," said their mother, and kept writing.
+
+"It's flat."
+
+"It's not a table."
+
+Mio moved the pudding onto the real table. Their mother wiped the ring it had left on the cover with her thumb, and went back to her columns.
+
+Nagi was on the emperor again. *Ima wa mukashi.* He read a sentence under his breath, then the next one, and lost the subject halfway through the third. He went back to the start of it.
+
+"Who's crying tonight?" said his mother. She'd been listening across the table all week.
+
+"The emperor. I think. Or a monk."
+
+"Mine's all numbers," she said. "Nobody cries."
+
+"Not till the results," said Mio.
+
+Their mother laughed into her hand, which she rarely did, and turned a page.
+
+At nine Mio got the doctor's pencil out of the cup by the phone, the one with the tiny letter stuck to the top, and timed him on the clock over the sink while he did his five minutes, bringing it in slowly toward his nose until the letter went double, then out again. She counted the last ten seconds out loud. By the second week it was staying single almost all the way in.
+
+---
+
+On the second Monday Ukai didn't ask how many he'd called wrong.
+
+He sat on the chair with the cart and served, and Nagi stood on the end line and called, and the ticks went down the side of the clipboard in a short column. Nagi kept his own count in his head. Narita and Asahi still sounded the same off their arms, straight and stiff. By now Nagi had worked out that Narita's came a little later, because Narita bent his knees after the ball was already on its way down, and Asahi bent his before. Once he knew that, he only had to look when they both went late. He got two wrong.
+
+On the other side of the gym Hinata was throwing a ball at the wall and catching it, on his own. Kageyama was setting for Asahi on the far net. When the whistle went for water they reached the bottles at the same time, and each of them took one and drank facing in opposite directions.
+
+---
+
+After practice on Tuesday, while the others were putting the posts away, Kinoshita came over to the cart where Nagi was collecting balls.
+
+"Kiyose."
+
+"Kinoshita-san."
+
+Kinoshita looked at the cart instead of at him. "The calls you do in the drill. Could you do mine? After practice, twenty minutes. You throw, I pass, you tell me what it was."
+
+"For Tokyo?"
+
+Kinoshita shook his head. "Not for the matches," he said. "For me."
+
+"Okay," said Nagi.
+
+They took one side of the court. Nagi stood at the net and threw each ball over underarm, at the height and speed of one of Ukai's floats, and Kinoshita passed it toward the spot where Suga usually stood.
+
+"Short," said Nagi.
+
+"Short."
+
+"Short. Left."
+
+Kinoshita looked at his forearms after that one. He turned them over, the left one and then the right one, and then put his hands together in front of him and held them there, pressed flat, before Nagi had even picked up the next ball.
+
+"Short," said Nagi. "Higher, though."
+
+They did twenty minutes. On the second-to-last ball Kinoshita kept his hands together all the way, and the pass went up and came down on the spot.
+
+"Good," said Nagi.
+
+Kinoshita looked at the spot. Then he picked up the ball and dropped it in the cart.
+
+"One," he said. "Same time Thursday?"
+
+---
+
+On Wednesday, in the drill, Nagi got one wrong. He called Kinoshita's pass short, and it went up and dropped on the spot, because Kinoshita had pressed his hands flat before Ukai even tossed.
+
+At the end of the drill Ukai looked down the column. Then he folded the sheet in half and slid it into the back of the clipboard, under the lineups, and went to talk to Takeda-sensei about the bus.
+
+---
+
+On Thursday, June 21, at 6:02 in the morning, the club group chat went off.
+
+*I'M SIXTEEN!!!!!!!!!!!!!!*
+
+It was Hinata, with fourteen exclamation marks and a picture of a cake that turned out, when Nagi looked at it properly, to be a rice bowl with a candle in it. Noya answered at 6:03 with a row of fireworks. Tanaka answered at 6:04: *HINATA!!! A MAN!!!* Suga sent a cake. Daichi sent *Happy birthday. Practice is still at 4.* Kageyama, who was in the group like everybody else, sent nothing.
+
+At practice Tanaka came in with a crown he'd cut out of the box from a family pack of chocolate sticks. It said *FAMILY SIZE* across the front, and he put it on Hinata's head before Hinata had his shoes on.
+
+"KING FOR A DAY!" he said.
+
+Somebody at the far end of the gym looked up. It was Kageyama. He looked down again.
+
+"Sixteen!" said Noya, and Tanaka bent down so Hinata could climb onto his shoulders, and walked him once around the gym with Hinata holding the crown on with one hand and yelling, and Noya running alongside, until Ukai came in with his clipboard.
+
+"Put him down," said Ukai. "He's sixteen, he can walk." Then, as Hinata slid down Tanaka's back: "Happy birthday. Warm up."
+
+Kageyama warmed up at the far end, and set for Asahi, and didn't come near.
+
+After practice, when the gym was half empty, Hinata went to the bench for his bag. On top of it, standing up straight, was a carton of milk. It was the kind from the vending machine in the first-year corridor, still cold enough that the outside of the carton had gone wet.
+
+Hinata looked at it. Then he looked across the gym.
+
+Kageyama was sitting on the floor by the door with one shoe in his lap, tying the laces, very carefully, as if they were the only thing in the building.
+
+Hinata held the carton in both hands. Then he put it into the side pocket of his bag, upright, so it wouldn't spill, and zipped the pocket shut. Then he picked up the crown from the bench and put it on again, and went out.
+
+---
+
+On Saturday Dad took him to the clinic.
+
+It was his third time there. Mom had a work meeting she couldn't move, so Dad drove, in the car with the seat that only went halfway back, and they sat in the waiting room under the TV, where the cooking program had become a golf program with the sound off.
+
+Dad picked up a magazine from the table, opened it at the back, read a page, put it down and picked up another one. He opened that one at the back too. Nagi watched him do it three times. The third one was about gardening.
+
+The nurse called them. "Kiyose-san."
+
+The doctor did the chart and the light and the pen in the corners, the way she had before. Then she put the end of the ruler against his cheekbone and brought the little card in.
+
+"Tell me when it goes double."
+
+It came in, and in, almost to the end of his nose.
+
+"Now."
+
+She read the ruler. "Five centimeters." She wrote it down. "You've been doing the pencil."
+
+"Every day. Twice."
+
+"My daughter times him," said Dad.
+
+"Then thank your daughter." The doctor put the ruler away. "Full practice from Monday. Same rule as before. When they go heavy, you stop."
+
+"Yes."
+
+"And come back if anything changes. If nothing changes, I don't need to see you again."
+
+Dad stood up and bowed, low, the way he bowed to Mom's boss at New Year.
+
+In the car, waiting at the light by the station, Nagi asked him about the magazines.
+
+"The puzzles are at the back," said Dad. "Somebody's always done them already."
+
+"Then why do you read them?"
+
+"To see if they got them right." The light changed. "Two wrong in the gardening one."
+
+---
+
+On Monday, June 25, Nagi played.
+
+It wasn't much. Ukai put him on the wing for the hitting drill, and Kageyama set, and the first ball Nagi hit went long by a meter, because three weeks off had taken the timing out of his legs. The second went into the tape. The third went down inside the line, hard, and Tanaka, waiting behind him, said "THERE he is," quietly for Tanaka.
+
+He didn't use his eyes for anything all practice, and they never went heavy. At the water break Ukai held up his own hand, flat, at shoulder height, without saying anything, and Nagi nodded.
+
+When they came out of the gym at seven, a cicada had started in the cherry tree by the bike shed, the first one of the summer. It went on and on in one dry note, and stopped, and started again.
+
+Takeda-sensei was waiting by the door with a small stack of paper. He taught Japanese, and he'd written these himself: one page each, photocopied, with a passage at the top and ten questions under it in his neat, round handwriting.
+
+"Classical," he said, and gave one each to Tanaka, Noya, Hinata, Kageyama and Nagi. "It's the same kind of passage you'll get on the test. Fifteen minutes. Sit it with somebody who can mark it, and then come and tell me the number. I want to know where everyone is before the real thing."
+
+Nagi looked at the passage. It began *Ima wa mukashi*. Two lines down the subject had already gone.
+
+"When?" said Tanaka.
+
+Takeda-sensei smiled at them, all five, holding their pages.
+
+"Tomorrow," he said.
+
+**Continuity (ch 38)**
+
+- NEW chapter (Dec 17 rewrite, prompt 05; H-059: the two weeks after Seijoh, Jun 11 to 24, are now on the page, plus Mon Jun 25). Arc 3 begins. Nagi POV. Dateline: *Mid June, a week after Seijoh. End-of-term exams in three weeks, and then Tokyo.* The eye does not fire; no image, no "ghost". No status card.
+- **Mon Jun 11, 4:56, the step** (old ch 39 opening, kept): Tanaka waiting with the key; "Early." "EARLIER THAN YOU." For a week the net had stayed rolled up (Nagi off since Seijoh, Jun 3; true here). "Light. Coach said light." Down-balls. "Fine fine? Or fine like you said with the nose?" "Fine fine." Landmark on the school path is **the bike sheds** (H-106: the shrine stays near home).
+- **Mon before warm-up** (Ukai's ch 37 "by Monday"): Hinata "All of them"; **Kageyama "Japanese. Reading. And English."** (H-060, canon); Noya (English, math, Classical, maybe history); **Tanaka Classical, 33 last time** ("33's a pass. Barely."); on Friday (ch 37) he had laughed at Nagi's 41 for a whole minute. Tanaka and Noya at Tanaka's place; his sister threatens to drive them to Tokyo herself, "in the back with the dog" (Saeko seeded, not named). Ennoshita: "We'll come too... We're not going to Tokyo without you." (kept, slogan screen); Kinoshita and Narita nod. "Sort it out. By tomorrow."
+- **Mon receive drill:** Ukai on the chair serving floats; Nagi calls from the end line, every third turn takes one. Tanaka "Left. Short." ... "HA!" and Ukai's serve into the net. Narita and Asahi both pass with straight arms. Kinoshita "They're always short." The seam pass off Ukai's open shoulder: "You went before it crossed." "His shoulder opened, Coach. Yours." "I had you at four." "Tomorrow, same. You hear it, you look where it tells you." (Dec 17: "Ears and eyes." cut, checker). Ukai to Takeda-sensei, not quietly: "He's guessing from the sound, and he's right more than he's wrong." "Is that good?" **"It's IQ. Volleyball sense. You can't teach it."** (KEEP.md). Nagi hears it as praise for the habit of listening (GENIUS_GAP). The Daichi "a bit fast" beat was cut (checker: it made the captain smaller).
+- **Tue Jun 12, corridor (canon ask, theirs):** Nagi at the noticeboard with his school Classical textbook (*Classical Japanese, Year One*). **H-013:** Kageyama sees Nagi first, remembers the April offer (ch 11, Apr 11, "...Maybe."); Nagi lifts the book an inch; Kageyama nods and goes to Tsukishima. Hinata bows; "And the King?... just here for the view?"; Kageyama: "...Please... Teach us. Japanese. And the rest." Yamaguchi: "Tsukki. They're asking nicely." Tsukishima: "Library. After practice. Every day till exams... you can fail on your own." Swimming-pool poster. Tsukishima gives Nagi no look.
+- **Wed Jun 13, library (Suga's ch 36 "Wednesdays"):** third floor, rain all afternoon, windows open. Tsukishima marks Hinata's and Kageyama's practice tests in red; Yamaguchi: "Tsukki, that's a lot of red." Tsukishima: **"That's their red. I just found it."** (this chapter owns it; ch 39 doesn't repeat it). Suga: Center Exam English; lends Nagi **his own old review book, *Classical Japanese Grammar: Complete Review*** ("It was mine last year."); Suga got 72 in Classical. English method: find the sentence doing the work; *however*, *although*. "I watch a lot of movies." *Ima wa mukashi* (glossary); "The emperor's crying." **Library lights go off at 7:30** (Dec 17: was 6:30, which left no time after practice; ch 39 follows this). Suga's homework: read it out loud, ten minutes a night, "That's how you hear who's crying." No practice test in this chapter (it moves to ch 39, on Takeda-sensei's paper).
+- **Kitchen table, that week (FAMILY):** Mom's exam book (columns of numbers, sticky tabs, a calculator) spreads from the far corner; **Sun Jul 1 circled in red** on the calendar under Mio's August magnet. Mio's pudding on the book: "Mio." "It's flat." "It's not a table." "Who's crying tonight?" (Mom has been listening all week) "Mine's all numbers. Nobody cries." Mio: "Not till the results." Mom laughs into her hand. **Mio times the doctor's pencil** (ch 36), five minutes, at nine; by the second week it stays single almost all the way.
+- **Mon Jun 18:** Ukai stops asking; his column of ticks; Nagi counts two wrong; Narita bends his knees after the ball is on its way down, Asahi before. Hinata alone at the wall, Kageyama setting Asahi; water at the same time, drinking facing opposite ways.
+- **Tue Jun 19, Kinoshita (H-107):** "The calls you do in the drill. Could you do mine?... You throw, I pass, you tell me what it was." "For Tokyo?" **"Not for the matches. For me."** Nagi only calls ("Short." "Short. Left." "Short. Higher, though."); Kinoshita finds the flat arms himself (hands pressed together). Last ball but one on the spot. "One. Same time Thursday?"
+- **Wed Jun 20:** one wrong call, Kinoshita's (called short, came good: he'd pressed his hands flat). Ukai folds the tally sheet into the back of the clipboard and never shows it (UKAI).
+- **Thu Jun 21, Hinata turns sixteen** (SIDE_STORIES): group chat 6:02 *I'M SIXTEEN* with fourteen exclamation marks and a rice bowl with a candle; Noya fireworks; Tanaka *HINATA!!! A MAN!!!*; Suga a cake; Daichi *Happy birthday. Practice is still at 4.*; Kageyama nothing. Tanaka's crown from a family-size box of chocolate sticks, *FAMILY SIZE*: "KING FOR A DAY!" (Kageyama looks up, then down). Tanaka carries Hinata around the gym on his shoulders. Ukai: "Put him down. He's sixteen, he can walk... Happy birthday. Warm up." **Kageyama's milk** (vending-machine carton, still cold) on Hinata's bag; Kageyama tying a shoe by the door; Hinata puts it upright in his bag's side pocket, unopened, puts the crown back on and goes. They are still not speaking.
+- **Sat Jun 23, clinic with Dad** (FAMILY; third visit; Mom has a work meeting): the golf program with the sound off. Dad opens each magazine at the back (three, the third about gardening). Chart, light, pen; ruler card **five centimeters** (ch 36: eight). "My daughter times him." "Then thank your daughter." **"Full practice from Monday. Same rule as before. When they go heavy, you stop."** No more visits unless something changes. Dad bows low. In the car: "The puzzles are at the back. Somebody's always done them already." "Then why do you read them?" "To see if they got them right... Two wrong in the gardening one."
+- **Mon Jun 25, first full practice:** hitting drill on the wing, Kageyama setting: long by a meter (three weeks off took the timing out of his legs), the tape, then down inside the line; Tanaka: "THERE he is." His eyes never go heavy. Ukai holds up his own flat hand at the water break (the hand-up rule, ch 34). Out of the gym at seven: **the first cicada**, in the cherry tree by the bike shed (WORLD).
+- **Hook:** Takeda-sensei (teaches Japanese) wrote a one-page Classical practice paper, ten questions; gives one each to Tanaka, Noya, Hinata, Kageyama and Nagi: fifteen minutes, sit it with somebody who can mark it, tell him the number. It begins *Ima wa mukashi*. "When?" (Tanaka) **"Tomorrow."**
+- Scene plan and checker notes: planning/rewrite/cards/ch38.md. Who walks out bigger: Tanaka, Ennoshita, Hinata, Kageyama, Tsukishima, Kinoshita, Dad, Takeda-sensei. Noticers: Ukai only. Numbers: words, with digits for clock times, marks (33, 41, 72) and the class label 1-4.
+
+## Chapter 39: Red pen
+
+*Late June. The week before exam week.*
 
 At 6:30, when the librarian started turning off the lights at the far end of the room, Suga took a sheet of paper out of the Classical book. It was a practice test, one page, photocopied, the kind the teachers handed out in exam week.
 
@@ -303,6 +509,7 @@ Suga capped the red pen.
 - The eye (grounded rule): it does not fire. The seam pass is an ordinary read of Ukai's open shoulder and toss, seen with his eyes; no image, no "ghost", nobody notices anything beyond Ukai's "You went before it crossed."
 - No status card.
 - Medium editorial pass (Dec 10): cut decorative similes (hammock, cork, "set down on a table"), filler gestures and choppy fragment runs, fixed a few grammar slips and two "not X" phrasings, and applied the Dec 4 note that Nagi walks along the first-year corridor; every quoted line above and every score untouched.
+- Dec 17 (prompt 05): the Monday to Wednesday opening moved into NEW ch 38 "Light work"; this chapter is rewritten next (card planning/rewrite/cards/ch39.md).
 
 ## Chapter 40: Villager B
 

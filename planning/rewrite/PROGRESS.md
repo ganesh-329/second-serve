@@ -106,3 +106,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Ganesh's STORY_DEBUGGING.md added upstream (af94853). Ch 36 judged by it: double-vision line and "Then I stop." kept; warning-signs list cut; scan talk cut to the plain "No scan" answer (this commit).
 - Arc 3 slogan sweep (Step 1b): eight lines rewritten in ch 42, 45, 47 (three), 50, 51 and 54; "So beat them." kept (ch 51 callback); log in DECISIONS.md (this commit).
 - Slogan sweep correction: Ukai's "You can't teach it." put back (KEEP.md, approved Dec 17) (this commit).
+- Ch 38 "Light work" written (NEW, 4,622 words): H-059, H-060, H-013, H-107, H-106; chapter.py NOT_WRITTEN emptied; ch 39 trimmed to its practice-test part until its rewrite (this commit).
