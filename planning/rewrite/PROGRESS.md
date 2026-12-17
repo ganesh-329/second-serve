@@ -28,3 +28,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Step 1: audit/CHATGPT_CHECK.md, 108 claims checked (35 confirmed, 12 unexplained, 3 already fixed, 43 not a hole, 15 preference), with its score logs (this commit).
 - Step 2.1: audit/CLOCK.md, calendar of the whole book and 11 findings (9 confirmed, 2 unexplained; 1 Major) (this commit).
 - Step 2.3: audit/PLACES.md, maps from book quotes and 10 items (3 unexplained, 2 already fixed, 5 not a hole) (this commit).
+- Step 2.2: audit/KNOWLEDGE.md, fact ledger and 9 findings (3 confirmed, 3 unexplained; no Major; overheard talks checked, none unearned) (this commit).
