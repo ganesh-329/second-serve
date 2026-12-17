@@ -214,3 +214,12 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **The freeze's stale read must be legal.** The log has Kenma back row at 14-15 (he served after the 14-13 side-out), so a dump was impossible and an analyst would know it. The two answers are now "Kuroo, on the right" (snapshot) and "left" (the eye). The later "dumps again and again" became sets away from Hinata plus tips only when Kenma is front row.
 - **Ukai's two reasons said on the page:** in, "Yamamoto's serving at Tanaka. Take the pass off him." (with Tanaka's two bad passes shown first); out, "Sit. Breathe. You're going back on." The set 2 line drops "Same rotation" (ch 20 puts him in for Asahi).
 - **H-025 wording:** Kenma gets under the ball early and waits, so it reaches him a beat later than Nagi expects; the ball is never held.
+
+### Ch 20 (REVISE), Dec 17
+- **H-026:** the sub line keeps Ukai's "Azumane's spot", and the narration says "in Asahi's spot", so the sub is for Asahi and nobody else.
+- **Score path to 23-24 must be possible.** With one point each from 20-22 the set could not reach 23-24 tied at 23. Asahi's first serve wins a point (heavy serve, Yaku's pass off the net, Tanaka puts the overpass away), so "Your serve's next" pays off on the page and the rest goes one each. Checked with rotation.py; front-row and libero positions checked for every named hitter (Kuroo is back row at 23-24, so Inuoka makes the stuff; Hinata is off for Nishinoya on the last rally, so the ball drops between Nishinoya and Asahi).
+- **Eye cost:** one line after the uninvited dig (heavy legs, stinging eyes), per CORE. No lecture.
+- **H-027, the foot lesson shrunk:** Tanaka's line was going to be a request for lessons; options were (a) keep it as a one-off, (b) a quiet wish with no lesson, (c) cut it. Chose (b), "I'm going to hit one of those off a captain." "You will, senpai.": it keeps Tanaka's fortitude and gives him his own goal. The Arc 2 lines that leaned on the foot thing are in KNOCK_ON.md #2.
+- **Dad's door frame (design family beat):** Dad gets up with the pencil and the tape measure; Nagi says "Give it till June." It shows the family's quiet care without a number, and pays off at *187. Jun.* (KNOCK_ON #5).
+- **Noticers rationed:** Kuroo's "You quit checking on everybody" cut (CORE habit 1); Kuroo keeps his joke and his handshake line, Kenma keeps his look.
+- **The owner gets the last line:** the club room scene ends on Daichi's "Sit" and everyone sitting at once.

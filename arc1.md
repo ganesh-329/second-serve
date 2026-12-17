@@ -8030,7 +8030,7 @@ Kuroo's hands closed on it like a trap and the ball came straight back down at N
 
 "Thank you," said Kuroo, and tapped the tape.
 
-Nagi went back to the end line.
+Nagi stayed at the net on the left, in Asahi's spot.
 
 He'd seen exactly what Kuroo wanted him to see. Then he'd done exactly what Kuroo wanted him to do.
 
@@ -8042,13 +8042,7 @@ This time he swung at the door, at Kuroo's outside hand, flat and hard, and wipe
 
 19 to 17.
 
-Kuroo looked at his hand. Then he looked at Nagi over the tape.
-
-"You quit checking on everybody," he said.
-
-"My neck hurts, senpai."
-
-Kuroo laughed, once, real. "Nice swing. Do it again so I can steal it."
+Kuroo looked at his hand. Then he looked at Nagi over the tape, and laughed, once, real. "Nice swing. Do it again so I can steal it."
 
 "...I'll think about it," said Nagi.
 
@@ -8080,11 +8074,15 @@ The next rally, with the ball in the air on Nekoma's side and his head nowhere n
 
 He dug it. It went up, ugly, and Daichi saved it, and Hinata put it away.
 
+Nagi's legs had gone heavy on the dig, and the backs of his eyes stung.
+
 20 to 21.
 
 He'd asked, and nothing came. Then it came when he didn't ask, and he'd still been ready. He wrote both down in his head in the gap between rallies, side by side, like two clips for the head coach.
 
-Nekoma took the next one. At 20 to 22, Ukai brought Asahi back.
+Nekoma took the next one. 20 to 22.
+
+"Azumane," said Ukai. "Back on. Your serve's next."
 
 Nagi jogged off. Asahi slapped his hand going in, harder this time, without a word.
 
@@ -8096,15 +8094,15 @@ With Nekoma still two up, the old man in Nekoma's chair leaned forward and asked
 
 "NO," said Nekoma, all together.
 
-The points went back and forth after that, one each, nobody breaking.
+Daichi won the side-out, 21 to 22, and Asahi walked to the end line. His first serve came in so heavy that Yaku's pass went off the net, and Tanaka put the overpass away. 22 to 22. After that the points went one each, nobody breaking.
 
-Hinata glanced one off the block. Kenma set a hitter through a gap that only Kenma had seen. Daichi hit a ball straight down the line, so clean that even Yaku just watched it.
+Kenma set a hitter through a gap that only Kenma had seen. Tanaka glanced one off the block. Then Inuoka stuffed Daichi straight down, so clean that even Nishinoya just watched it.
 
 23 to 24.
 
-The last rally lasted forever. Hinata hit, Yaku dug, the ball went into the net and came back out. Kai missed one, and somebody saved it with his foot. Takeda-sensei whispered the old coach's saying to Nagi, very fast: the team that let the ball touch the floor first lost. Nagi nodded.
+The last rally lasted forever. Daichi hit, Yaku dug, the ball went into the net and came back out. Kai missed one, and somebody saved it with his foot. Takeda-sensei whispered the old coach's saying to Nagi, very fast: the team that let the ball touch the floor first lost. Nagi nodded.
 
-The ball went high. It came down in Karasuno's back court, in the empty space between Nishinoya and Hinata, who both dove and both missed.
+The ball went high. It came down in Karasuno's back court, in the empty space between Nishinoya and Asahi, who both dove and both missed.
 
 It touched the floor.
 
@@ -8182,7 +8180,7 @@ Kenma reached Nagi in the line and stopped, and stayed one step too long while t
 
 Kenma's eyes went down, once, to Nagi's feet. Then they went away again, and he moved on to Tsukishima, and that was it.
 
-Nagi kept his face exactly where it was. He didn't make a joke. Somewhere in the back of his head, Satoshi made a note in very small letters that the best scout he'd met in this life was a kid of maybe sixteen and wanted to go home and play video games.
+Nagi kept his face exactly where it was. Somewhere in the back of his head, Satoshi made a note in very small letters that the best scout he'd met in this life was a kid of maybe sixteen and wanted to go home and play video games.
 
 Kuroo was last.
 
@@ -8196,9 +8194,9 @@ Kuroo grinned. "Earn a court first."
 
 In the club room, Tanaka sat down hard on the bench beside Nagi and stared at the lockers.
 
-"That line shot," Tanaka said, to the lockers. "Off Kuroo's hand. Show me the foot thing."
+"That line shot," Tanaka said, to the lockers. "Off Kuroo's hand." He opened and closed his fingers. "I'm going to hit one of those off a captain."
 
-"Tomorrow, senpai."
+"You will, senpai."
 
 Tanaka was quiet. Somebody's locker banged shut.
 
@@ -8210,11 +8208,9 @@ Tanaka was quiet. Somebody's locker banged shut.
 
 Nagi took the notebook out, very slowly, and Tanaka grabbed for it, and Nishinoya climbed over the bench to help, and Daichi said "Sit," in the voice, and they all sat down at once.
 
-Nagi put the notebook away. He hadn't written anything. He didn't need to.
-
 ---
 
-Dinner was on the table under cling wrap when he got home. His father was behind his newspaper. He didn't lower it.
+Dinner was on the table under cling film when he got home. His father was behind his newspaper. He didn't lower it.
 
 "Lost?" said his father.
 
@@ -8244,13 +8240,21 @@ She walked over and put the pudding cup down next to his plate.
 
 "This one's free," she said. "Don't get used to it."
 
-She went back upstairs. Nagi looked at the pudding. His father turned another page of the newspaper he wasn't reading.
+She went back upstairs. Nagi looked at the pudding.
+
+His father folded the newspaper and stood up. He opened the drawer by the sink and took out the pencil and the tape measure, and looked at April's line on the door frame between the kitchen and the hall.
+
+"Give it till June," Nagi said.
+
+His father looked at the pencil in his hand. "Mm."
+
+He put them back in the drawer, sat down, unfolded the newspaper again, and turned a page he wasn't reading.
 
 ---
 
 Later, in his room, with the desk lamp on and the house quiet, Nagi opened the notebook.
 
-He wrote it all down, the way he'd write up a match. Every rally he'd played, every touch, Kuroo's hands, Kenma's look. Then, at the bottom of the page, the part that mattered.
+He wrote it all down, the way he'd write up a match. Every rally he'd played, every touch, Kuroo's hands, Kenma's look. Then, at the bottom of the page, he wrote about the eye.
 
 > It fired once in set 2, uninvited. Showed me a cross that was right.
 >
@@ -8278,6 +8282,7 @@ Through the wall, very faintly, he could hear the clock in Mio's room ticking, a
 
 **Continuity (ch 19, Arc 1 finale)**
 
+- Rewrite Dec 17 (prompt 05, REVISE; this is new ch 20, old ch 19; set-2 rally log planning/rewrite/cards/logs/ch20_nekoma_set2.log, checked by rotation.py): H-026: Ukai's sub line is "Azumane's spot. New rotation, same call. Kuroo's in front. Show him something different." and the narration says "Nagi stayed at the net on the left, in Asahi's spot." Nagi is front row for three rotations (P4, P3, P2), 18-16 to 20-22. Kuroo duel kept (18-17 "Thank you", 19-17 off the pinky, "Nice swing. Do it again so I can steal it."); the "You quit checking on everybody" / "My neck hurts, senpai." exchange is cut. Eye: asked on Kenma's serve at 19-20, nothing (19-21); fired uninvited on Yamamoto's cross next rally (20-21); cost beat "Nagi's legs had gone heavy on the dig, and the backs of his eyes stung." Ukai: "Azumane," "Back on. Your serve's next." at 20-22. Score path: Daichi wins the side-out 21-22; Asahi's heavy serve, Yaku's pass off the net, Tanaka puts the overpass away 22-22; then one each (Kenma's gap 22-23, Tanaka off the block 23-23, Inuoka stuffs Daichi 23-24); last rally drops between Nishinoya and Asahi, 23-25. H-027 (foot lesson shrunk): Tanaka in the club room says "I'm going to hit one of those off a captain." "You will, senpai."; no foot-thing request; the scene ends "and they all sat down at once." (Arc 2 lines that relied on the foot thing are listed in planning/rewrite/KNOCK_ON.md #2.) Home: dinner under cling film; after Mio's pudding, Dad takes the pencil and tape measure from the drawer and looks at April's line on the door frame; Nagi: "Give it till June." Dad: "Mm.", puts them back, turns a page he wasn't reading (KNOCK_ON #5: pays off in ch 37). Superseded in the bullets below: "Show me the foot thing." "Tomorrow, senpai.", Tanaka's foot-thing lessons as an open thread, "front row for 2 rotations", "You quit checking on everybody." "My neck hurts, senpai.", and any "went back to his spot" quote. Ukai's "Azumane. Back on." replaces "Asahi. Back on."
 - Canon covered (set 2 and after): Inuoka keeps blocking Hinata, Hinata grins ("I hate getting blocked"), Nekoma 10-5, Ukai's timeout and the Little Giant story (hit off the blockers' hands), Hinata's cross off Inuoka that Yaku can't hold, Yamamoto "I'm the ace," Tanaka off Yamamoto and Inuoka plus the Tanaka/Noya chant, Hinata's touch and glance, Karasuno 17-15, Kuroo's "Shrimpy," Kageyama's super quick (18-16), Nekoma's synchronized decoys, Fukunaga's back-row hit into Hinata's face, Kuroo's paused-approach quick, Nekomata's "scared?" / "NO," Hinata's glance, Kenma's dump, Daichi's line shot, the last ball dropping between Noya and Hinata, Nekoma 25-23. Hinata asks for more; Nekomata: "It wouldn't be a practice match without a rematch." Nekoma wins the 2 extra games in straight sets. Kageyama: an official loss would have ended it. Ukai: prelims in under a month. Kenma and Hinata's "next time" exchange (Hinata's line in direct speech, V019-05; Nagi looks away). Daichi and Kuroo's laughing handshake.
 - Invented or unverified: Ukai's exact "strong players / they've got a team" phrasing; Takeda relaying Nekomata's "ball touches the floor" saying; scores 19-20, 19-21, 20-21 (canon only fixes 17-15, 18-16, 22-20, 23-22, 24-22, 24-23); the club-room talk (was a bus ride; moved Dec 4: the match is at Karasuno's gym); Kuroo's "We'll see you in Tokyo."
 - Nagi in for Asahi at 18-16 ("Azumane's spot. New rotation, same call. Kuroo's in front."), front row for 2 rotations. Left foot stayed straight. Asahi: "Go get him." "I'll bring him back for you, senpai."
