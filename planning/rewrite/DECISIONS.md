@@ -202,3 +202,10 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **Options for the Satoshi scene:** (a) the memory told as summary in two lines, (b) the full Saturday line-up with the volunteer's name, (c) a short scene with one exchange and a ball thrown too hard. Chose (c): real dialogue, nobody named, and the man laughing keeps it light. Asahi saying Nagi's name and passing the bowl back down echoes it without comment.
 - **Mio and the wall.** She went out to the wall (ch 16's curtain) and wrote Tuesday's number on her hand. Nagi's answer "Two hundred would be good." keeps the genius gap: he can't see the progress.
 - **Water scene moved** from before the curry to after the 4:15 scene, so day one, the night, and day two run in order.
+
+### Ch 18 (REVISE), Dec 17
+- **H-023 wording.** "It was Ennoshita-san's first." could read as "his first what?"; the line is "It was Ennoshita-san's before it was mine." The card's note had Seijoh backwards (Nagi started in Ennoshita's place; Ennoshita stayed on the bench, ch 9 "Same six"); card fixed.
+- **Ennoshita gets the last beat** of the futon scene: he eats the melon bread crust first (ch 7: crust last when he's upset). Options were a line of thanks, a look, or the crust; the crust pays what's on the page and says it without words.
+- **Satoshi's first number is 14**, given by an unnamed coach at fifteen, April. Options: (a) the number matters (5 from the start), (b) a throwaway number and the notebook carries the weight, (c) no number shown. Chose (b): 5 stays his university number (ch 1, ch 54), and the inside cover is the beat.
+- **Noticers rationed:** "That's three, after Oikawa and Ennoshita." cut from the notebook (CORE habit 1); Kuroo stays a joke, Kenma's look stays.
+- **Length about 2,000.** The card's 2,800 was a ceiling; nothing added to reach it.

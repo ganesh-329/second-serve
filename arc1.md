@@ -7296,15 +7296,15 @@ On the morning run of the camp's last full day, Hinata raced Kageyama up the hil
 
 "I don't know! He didn't say!" Hinata was bouncing. "He said he doesn't like or hate volleyball. Then a tall guy with weird hair came and yelled 'Kenma!' and took him away. And he said 'See you, Shoyo.' He called me SHOYO!"
 
-Nagi, stretching his calves on the step, thought about it. A setter, lost near Karasuno, the day before the Nekoma match.
+Nagi, stretching his calves on the step, put it together. A setter, lost near Karasuno, the day before the Nekoma match.
 
 He kept it to himself. Hinata would find out tomorrow, and the look on his face then would be worth more than anything Nagi could guess now.
 
 ---
 
-On the last afternoon, Nagi got his five good passes in nine balls. On the first morning it had taken him thirty-one.
+On the last afternoon, Nagi got his five good passes in nine balls. On the first morning it had taken him thirty-one. Both days were on Takeda-sensei's clipboard, in his small careful marks, and after practice Ukai read down both columns twice, with his cigarette unlit.
 
-He wrote both numbers down and underlined neither.
+Nagi wrote both numbers down in his own notebook and underlined neither.
 
 That evening, Ukai read the lineup off a sheet of paper.
 
@@ -7313,6 +7313,10 @@ That evening, Ukai read the lineup off a sheet of paper.
 He folded the paper.
 
 "Kiyose." He didn't look up. "Bench. You go in when I say. Be ready from the first serve."
+
+Then he looked up, at all of them.
+
+"Five good passes in nine," Ukai said. "My starters pass. When something breaks, you're what I put in."
 
 "Yes, Coach."
 
@@ -7324,9 +7328,15 @@ They laid out the futons after that, and Nishinoya made Asahi apologize to Ennos
 
 "For what?" Asahi asked, already half-bowing.
 
-"For taking his spot! Against Nekoma!" Nishinoya pointed at him. "You came back and you just walked in. Apologize!"
+"For taking the wing! Against Nekoma!" Nishinoya pointed at him. "You came back and you just walked in. Apologize!"
 
 Asahi turned to Ennoshita and bowed, enormous, hands flat against his thighs. "Ennoshita, I'm sorry, I didn't think..."
+
+Then, still half bent over, he turned to Nagi, who had started on the wing against Seijoh, in Ennoshita's place. "Kiyose, you too, I..."
+
+"It was Ennoshita-san's before it was mine," said Nagi.
+
+Asahi looked from one of them to the other and bowed to Ennoshita again, lower.
 
 "It's fine," said Ennoshita. He was smoothing out a sheet. He said it very easily. "Really. I ran away once. So I can't say anything."
 
@@ -7378,6 +7388,8 @@ Narita saw it and looked around the room. "Where's ours?"
 
 Kinoshita snorted into his pillow.
 
+Ennoshita sat up, took the melon bread out of its wrapper, and started on the crust.
+
 ---
 
 Kiyoko brought the jerseys after breakfast, folded and clean, smelling of laundry soap.
@@ -7406,7 +7418,23 @@ Then she held out the last one to Nagi.
 
 Black, with orange trim, KARASUNO across the chest and a big white 13 on the back.
 
-He waited for it to mean something. Satoshi had worn 5 in college, and 5 had meant everything for two years. Thirteen was the number after twelve. It had nothing in it yet. He'd put things in it. He hoped a few of them would be kills.
+He waited for it to mean something.
+
+Satoshi had been fifteen the first time a coach handed him a number of his own. It was April, in a high school gym that was still cold, with a cardboard box of jerseys on the floor and the first years in a line beside it. The coach read the names off a list in a flat voice.
+
+"14," the coach said, and threw it to him. "Don't lose it, and don't wash it with anything red."
+
+That night, at the desk he shared at the home, Satoshi opened a new notebook and wrote three lines on the inside of the cover, in pencil, pressing hard.
+
+*Pro.*
+
+*National team.*
+
+*Best in the world.*
+
+He closed it before anyone could look over his shoulder. He never showed it to anybody. Later he wore 5, and 5 had meant everything for two years.
+
+Thirteen was the number after twelve. It had nothing in it yet. He'd put things in it. He hoped a few of them would be kills.
 
 "13," he announced. "A prime number. Main-character number."
 
@@ -7500,9 +7528,9 @@ The captains shook hands in the middle of the court.
 
 "Sawamura," said Daichi, smiling. "Looking forward to it."
 
-"Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a friendly smile that stayed on a little too long. "Me too."
+"Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a friendly smile. "Me too."
 
-They both kept shaking hands for slightly too long. Nagi, watching from the end of the line, thought it looked like two men each checking whether the other's hand had a knife in it.
+They both kept shaking hands for slightly too long. Nagi, watching from the end of the line, could see that neither of them wanted to be the one who let go first.
 
 Then Kuroo's eyes left Daichi and swept along the Karasuno line, easy, lazy, one face after another. They reached Nagi. And they stopped.
 
@@ -7518,7 +7546,7 @@ Nagi met Kuroo's eyes and smiled pleasantly.
 
 "Thank you," Nagi said. "I'm also very handsome."
 
-Kuroo's smile widened by exactly one millimeter. His eyes sharpened, then went lazy again.
+Kuroo's smile got a little wider. His eyes sharpened, then went lazy again.
 
 "Noted," said Kuroo.
 
@@ -7532,7 +7560,7 @@ When he looked up, Kenma was looking at him. Kuroo was beside Kenma, saying some
 
 It lasted a second. A quiet, flat, careful look from under two-colored hair. It went over Nagi from head to foot and back.
 
-Then Kenma looked down at his game, as if Nagi had been mildly interesting for exactly one second and he'd already finished with him.
+Then Kenma looked down at his game, as if Nagi had been mildly interesting for one second and he'd already finished with him.
 
 Nagi sat very still.
 
@@ -7542,12 +7570,13 @@ He took out the notebook and wrote two lines.
 
 > Nekoma. Kuroo, captain. Caught me watching. Didn't mind.
 >
-> Kenma, setter. Watches like I do. That's three, after Oikawa and Ennoshita.
+> Kenma, setter. Watches like I do.
 
 He closed it. On the court, Nekoma had started their warm-up, and their setter was putting the ball exactly where he wanted it, every time.
 
 **Continuity (ch 17)**
 
+- Rewrite Dec 17 (prompt 05, REVISE; this is new ch 18 after the Arc 1 renumbering, card planning/rewrite/cards/ch18.md): Sat May 5 and Sun May 6. Morning run: "Nagi... put it together." Both pass counts are on Takeda-sensei's clipboard ("in his small careful marks"); Ukai "read down both columns twice, with his cigarette unlit." The bench line, then Ukai looks up at all of them: "Five good passes in nine. My starters pass. When something breaks, you're what I put in." (UKAI.md; said once). H-023: Noya: "For taking the wing! Against Nekoma!"; Asahi bows to Ennoshita, then, still half bent, turns to Nagi ("who had started on the wing against Seijoh, in Ennoshita's place"): "Kiyose, you too, I..."; Nagi: "It was Ennoshita-san's before it was mine."; Asahi bows to Ennoshita again, lower; "It's fine," and Ennoshita's story. The melon bread scene now ends on Ennoshita: he "started on the crust" (ch 7: crust last when he's upset). NEW Satoshi scene, set off by 13: fifteen, April, "the first time a coach handed him a number of his own", a still-cold high school gym, a cardboard box of jerseys; the coach (unnamed): "14... Don't lose it, and don't wash it with anything red."; that night, at the desk he shared at the home, a new notebook, inside cover in pencil: *Pro.* *National team.* *Best in the world.*; he showed nobody; later he wore 5 (two years). The page never says it is Nagi's dream too (pays ch 48 line, KNOCK_ON). Kuroo: the handshake is "neither of them wanted to be the one who let go first"; "Kuroo's smile got a little wider." Notebook: "Kenma, setter. Watches like I do." ("That's three, after Oikawa and Ennoshita." cut: noticers rationed). Older bullets below that quote "taking his spot", "exactly one millimeter" or "That's three" are superseded.
 - Canon covered: Golden Week camp (May 2 to 6, match on the 6th), Kiyoko going home at night, Ukai's receive drills (stay on until 5 good passes), Hinata exploring every room, the bath scare (flat-haired Noya taken for a kid, Asahi with his hair down), Hinata getting lost on the last morning's run and meeting Kenma (reported; a "tall guy with weird hair" fetches him; "See you, Shoyo"), Ukai's lineup for Nekoma (Daichi, Asahi, Tanaka, Tsukishima, Hinata, Kageyama, Nishinoya libero), Noya making Asahi apologize to Ennoshita for taking his spot, Ennoshita's story while laying futons (old Ukai returned last year, Ennoshita, Narita and Kinoshita stopped coming, came back after he collapsed), jerseys on match morning (1 to 12 as canon; Hinata annoyed by 2 digits; Daichi: the Little Giant wore 10; Ukai: Karasuno haven't beaten Nekoma in years (Dec 12: ch 17's line now matches ch 49); "So beat them"), Nekoma's arrival (Yamamoto vs Tanaka, Suga and Yaku hauling them back, Yamamoto fleeing from Kiyoko, yakisoba bread bet), Hinata learning Kenma is Nekoma's setter, Kageyama interested, Daichi and Kuroo's handshake.
 - Invented or unverified: Kiyoko handing out jerseys; Takeda's printed curry recipe; the payphone; study hour; lights out at 10; the koinobori; Yamamoto's "What're you looking at?"; who made the yakisoba bet; Kenma not answering "Why didn't you say?"; Kuroo noticing Nagi.
 - Lev is not at this match. Nekoma's first years present: Inuoka, Shibayama.
