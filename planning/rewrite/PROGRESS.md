@@ -37,4 +37,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Step 3: audit/AUDIT.md, the master list: 108 open findings H-001 to H-108 after merging duplicates (69 confirmed: 7 Major, 41 Minor, 21 Cosmetic; 39 unexplained), five root causes give 84 of them, six items left for Ganesh, preference list (this commit). Prompt 03 done; the book is unchanged.
 
 ## Prompt 04: Rewrite design (started Dec 17, 2026; plans only, ends at a hard stop)
-- Inputs read; Ganesh's six answers to prompt 03 logged in DECISIONS.md; bible camp dates now match the book (d9d254b) (this commit).
+- Inputs read; Ganesh's six answers to prompt 03 logged in DECISIONS.md; bible camp dates now match the book (d9d254b) (a992d95).
+- Step 1: design/KEEP.md: the pace models, the six POV chapters, the lines and scenes to protect chapter by chapter, the running threads, the canon spine with owners, and the facts Arc 4 relies on (this commit).
