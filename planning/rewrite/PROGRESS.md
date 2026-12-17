@@ -111,3 +111,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Dec 17: ch 39 "Red pen" rewritten (2,561 words; hook now Takeda-sensei's lit window).
 - Dec 17: ch 40 "Villager B" rewritten (3,800 words): H-060 to H-064, KNOCK_ON #19, #20 step 2; Mom's exam morning (NEW).
 - Dec 17: Nagi isn't everywhere (Ganesh). Upstream reworded (soft, not a rule or quota), root cause in STORY_DEBUGGING.md and DECISIONS. Ch 40: staff-room witnessing cut (result lands in ch 41), Ukai's reason second-hand via Tanaka, Villager B as a short Yachi scene.
+- Dec 17: ch 41 Flying falls rewritten (Nekoma High host, Takeda-sensei's ask by result, game 4 won, eye cost heavy). Checker fixes applied.

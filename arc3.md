@@ -1080,21 +1080,27 @@ Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. 
 
 ## Chapter 41: Flying falls
 
-*Early July. The first trip to Tokyo: a weekend of practice matches at Fukurodani Academy.*
+*Saturday, July 7. The first trip to Tokyo: a weekend of practice matches at Nekoma High.*
 
 The bus was at the school gate at 5:40, white, with *Karasuno High School* on a card in the windscreen in Takeda-sensei's handwriting. The engine was running. The driver was a man of about sixty in a cap, reading a sports newspaper with his feet up on the dashboard.
 
-It was barely light. The street lamps along the school wall were still on, and a crow sat on top of the gate post watching them load the bags into the hold underneath. Nagi had his bag on one shoulder and the bundle Mom had tied for him in the other hand: onigiri, four of them, and a frozen bottle of barley tea wrapped in a towel to keep them cold. In the inside pocket of his bag, zipped shut, were the permission form in its clear plastic folder and, folded next to it, a Classical test with *58* on it in red.
+It was already light. The street lamps along the school wall had just gone off, and a crow sat on top of the gate post watching them load the bags into the hold underneath. Nagi had his bag on one shoulder and the bundle Mom had tied for him in the other hand: onigiri, four of them, and a frozen bottle of barley tea wrapped in a towel to keep them cold. In the inside pocket of his bag, zipped shut, were the permission form in its clear plastic folder and, folded next to it, a Classical test with *58* on it in red.
 
 Everybody was there except two.
 
-Tanaka stood by the bus door and looked up the empty street toward the station, as if a car might come around the corner any minute. Noya stood beside him and looked the same way.
+Tanaka stood by the bus door and looked up the empty street toward the station, though the make-up wouldn't even start till nine. Noya stood beside him and looked the same way.
 
-"They'll be fine," said Tanaka, still watching the street. "They'll do the test, and they'll pass it, and Saeko-nee will bring them."
+"Sensei rang Daichi-san at ten last night," said Tanaka, still watching the street. "If they pass the make-up this morning, they're allowed to come after us. Sensei wanted to know if anybody had a car, so Daichi-san rang me." He grinned at the corner. "Saeko-nee said yes before I'd finished asking."
 
-"Saeko-nee drives like a demon," said Noya.
+"The vice principal said no," said Noya. "He said it was very clear."
 
-"She drives like a demon," Tanaka agreed. "They'll be fine."
+"Now he says if they pass."
+
+"If they pass," said Noya.
+
+"If they pass." Tanaka didn't take his eyes off the corner. "Saeko-nee drives like a demon. They'll be there this afternoon."
+
+Takeda-sensei was standing a few steps away with his list. He must have heard all of it. He looked down the street the same way they were looking, said nothing, and got on the bus.
 
 Daichi counted heads twice. Takeda-sensei counted them a third time. Ukai came out of the convenience store across the road with a coffee and a bag of bread rolls and got on without counting anybody. Kiyoko sat at the front with the first-aid box on her knees. Yachi sat beside her with a clipboard she'd been given on Monday and hadn't put down since, reading the schedule for the third time with her lips moving.
 
@@ -1106,13 +1112,13 @@ Two seats near the front stayed empty. Nobody sat in them or put a bag on them.
 
 It was nearly five hours to Tokyo.
 
-Most of the bus slept for the first two. Tanaka slept with his mouth open and his head on Noya's shoulder, and Noya slept with his head on the window. Asahi slept sitting perfectly upright, like a monk, with his hair let down out of its bun and pushed back under a sports band, because on Monday Kiyoko had looked at it and told him, in one short sentence, that if he kept tying it that tight he would go bald. Tsukishima had his headphones on and his eyes shut, and Nagi couldn't tell if he was asleep. Yamaguchi slept against Nagi's arm, which Nagi let him do.
+Most of the bus slept for the first two. Tanaka slept with his mouth open and his head on Noya's shoulder, and Noya slept with his head on the window. Asahi slept sitting perfectly upright, like a monk, with his hair let down out of its bun. Tsukishima had his headphones on and his eyes shut, and Nagi couldn't tell if he was asleep. Yamaguchi slept against Nagi's arm, which Nagi let him do.
 
 Nagi looked out of the window. Somewhere south of Fukushima he realized he knew this road. Satoshi had done it at twenty, on a university team bus going the other way, north, to a tournament in Sendai, the spring before the knee went. He'd sat by the window then, too. He'd watched the same hills go by, and thought about the match, and about his left knee, which had been sore for weeks by then, a little, nothing, nothing he was going to tell anybody about.
 
 He looked down at his left knee now, Nagi's knee, under his track pants. It was fine. It had always been fine.
 
-He took out the notebook and opened it on his knee, and turned to the two pages on Nekoma, and then to a blank one, and wrote at the top: *Fukurodani Academy Group. Day 1.* Then he sat with the pen and didn't write anything else, because he didn't know anything else yet.
+He took out the notebook and opened it on his knee, and turned to the two pages on Nekoma, and then to a blank one, and wrote at the top: *Fukurodani Academy Group. Day 1.* That was what the schedule called the group, though the matches were at Nekoma's school this time. Then he sat with the pen and didn't write anything else, because he didn't know anything else yet.
 
 Around ten the whole bus woke up at once. Tanaka sat up, wiped his mouth, looked out and said, "Is that Tokyo?"
 
@@ -1126,9 +1132,17 @@ They crossed a river that was wider than any river in Miyagi, brown and slow, wi
 
 ---
 
-Fukurodani Academy had a gymnasium bigger than Karasuno's First and Second Gymnasiums put together.
+Two boys in red track jackets were waiting at the gate of Nekoma High when the bus pulled in. One was tall, with black hair that stood up on one side as if he'd slept on it and never fixed it. Nagi knew him from May: Kuroo, Nekoma's captain. The other was big and calm, with short hair. That was Kai.
 
-It was new, or newer, with a curved roof of white steel and glass and high windows all along one side, so that the light came down in bright bars across two full courts side by side. On one court a team in white and black was warming up. On the other, a team in red that Nagi knew from May. The noise came off both courts at once and went up into the roof and came back down doubled: shoes squealing, balls slapping, someone laughing, a whistle, a voice shouting "Hey hey hey!" at a volume that made two of the Karasuno first years stop in the doorway.
+"Welcome to Nekoma," said Kuroo, as Daichi came down the bus steps. He looked past Daichi, along the line of people getting off. "Where's the little one?"
+
+"Coming later," said Daichi.
+
+"Shame." Kuroo grinned. "Bokuto's been asking all morning."
+
+"The gym's this way," said Kai. "You're on court 2 at twelve, against Shinzen. Changing rooms are next to it."
+
+Nekoma's gym was bigger than Karasuno's First and Second Gymnasiums put together, with a high curved roof and windows all along one side, so that the light came down in bright bars across two full courts side by side. On one court a team in white and black was warming up. On the other, Nekoma in red. The noise came off both courts at once and went up into the roof and came back down doubled: shoes squealing, balls slapping, someone laughing, a whistle, a voice shouting "Hey hey hey!" at a volume that made two of the Karasuno first years stop in the doorway.
 
 Nagi stopped in the doorway too.
 
@@ -1138,19 +1152,13 @@ He heard everything at once, two courts and a roof full of echo, and he had no w
 
 He opened his eyes. Behind him Ennoshita said, "You're in the door," and he moved out of it.
 
-"Karasuno?" A tall man in a polo shirt with a whistle around his neck had come across from the near court. "Welcome. Fukurodani. You're on court 2 at twelve, against Shinzen. Changing rooms are that way." He pointed. "Your coach?"
-
-Ukai raised a hand.
-
-"Nekomata-sensei says hello," said the man, and nodded at the red team. "He says you've met."
-
-They had. Nagi found Kenma without trying, at the back of Nekoma's line, hair half yellow and half dark, and looked away before Kenma could look back.
+On the Nekoma bench a small old man in a red track jacket raised one hand to Ukai, and Ukai bowed back. Nekomata. Nagi found Kenma without trying, at the back of Nekoma's line, hair half yellow and half dark, and looked away before Kenma could look back.
 
 They changed, came back out and warmed up on the side of court 2 while Nekoma finished on it. Nagi stretched by the wall and watched the near court, where the team in white and black was running a hitting line.
 
 Their setter was a second year, or looked like it, with dark hair and a calm, almost sleepy face. He set every ball the same way, with quiet hands and a small pause at the top, and his face didn't change whether it was a good set or a bad one.
 
-He had *5* on his back, black on white, a little faded from washing. Satoshi had worn 5, at university, for two years, navy on white, with his name stitched on the sleeve of the team jacket.
+He had *5* on his back, black on white, a little faded from washing. Satoshi had worn 5 at university, for two years.
 
 His hand had gone to his left knee. He found it there, resting on the kneecap, and took it away.
 
@@ -1188,7 +1196,7 @@ Shinzen won 25-19.
 
 "They stopped jumping with me after one rotation," said Narita, beside him, still getting his breath back. "Can't blame them. Hinata's a lot scarier."
 
-"Penalty!" called the Fukurodani coach over his shoulder, from the near court.
+"Penalty," said Nekomata mildly, from the Nekoma bench.
 
 Karasuno lined up on the end line.
 
@@ -1196,7 +1204,7 @@ Karasuno lined up on the end line.
 
 "One length," said Daichi. "Every time we lose."
 
-He went first. He threw himself forward onto the polished floor of Fukurodani Academy's gymnasium with his arms out, and his hands caught him, and he slid on his chest the length of his own body, and got up, and went again. Suga went next. Then Asahi, enormous and graceful, sliding like a seal. Then Tanaka, who yelled "FLYING FALL!" every single time he left the ground. Then Noya, who skimmed, as if he'd been born on a polished floor.
+He went first. He threw himself forward onto the polished floor of Nekoma's gym with his arms out, and his hands caught him, and he slid on his chest the length of his own body, and got up, and went again. Suga went next. Then Asahi, enormous and graceful, sliding like a seal. Then Tanaka, who yelled "FLYING FALL!" every single time he left the ground. Then Noya, who skimmed, as if he'd been born on a polished floor.
 
 Then Nagi went. He ran three steps and threw himself forward, and the floor came up at him, polished and cool, and his hands caught it and his chest hit it and he slid, and the gym went past at the level of the floor, people's shoes, the bottom of the net, the lines. He got up and went again.
 
@@ -1212,7 +1220,7 @@ At the far end Tsukishima was standing up from his last one, brushing off his ch
 
 "Yes," said Nagi.
 
-Tsukishima looked at him a while longer. "It's a practice game," he said. "In a club. You'll still be in a club tomorrow, whether you enjoy it or not." Then he went to get water.
+Tsukishima looked at him a while longer, as if he were going to say something about it. Then he went to get water.
 
 ---
 
@@ -1254,7 +1262,7 @@ On the far side of the net Bokuto had landed and was standing quite still, point
 
 "I saw, Bokuto-san," said Akaashi.
 
-Nagi's eyes stung a little, a dull warmth at the back of them. *Stinging,* he thought. *The rule says burning. One read. At Seijoh I held it for eleven rallies.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.
+Nagi's eyes had gone heavy, and a dull weight sat behind them. *One read,* he thought. *At Seijoh I held it for eleven rallies.* He blinked twice and looked across the net while the Fukurodani server bounced the ball.
 
 The server had the ball in his hands, and Akaashi was looking past him, across the net, at Nagi. It was a short, plain look. Then Akaashi turned back to the net and put his hand behind his back for the serve.
 
@@ -1294,13 +1302,13 @@ A few rotations later Nagi came up to the front row and switched to the right si
 
 "HEY HEY HEY!" said Bokuto.
 
-Nagi stood at the net with his fingers stinging. He'd been right about the set, the cross and the angle. He'd been right too early.
+Nagi stood at the net with his fingers stinging. He'd been right about the set, the cross and the angle. He'd been right too early. Then Fukurodani sided out, and Bokuto rotated to the back row, and it was a long time before they were both at the net again.
 
-On the next one he waited, and Bokuto hit over him, because Bokuto was two years older and had about twenty centimeters of jump on him. But on the one after that he waited, and Tsukishima waited next to him, and the ball hit Tsukishima's hands and dropped onto Fukurodani's floor. Bokuto stood looking at it with his mouth open, and for the next three rallies he hit everything into the net, and Akaashi set the middle and the right side and said "Bokuto-san" twice, quietly, until he came back.
+The next time they were both in the front row, Nagi waited, and Bokuto hit over him, because Bokuto was two years older and had about twenty centimeters of jump on him. But on the one after that he waited, and Tsukishima waited next to him, and the ball hit Tsukishima's hands and dropped onto Fukurodani's floor. Bokuto stood looking at it with his mouth open, and for the next three rallies he hit everything into the net, and Akaashi set the middle and the right side and said "Bokuto-san" twice, quietly, until he came back.
 
 When he rotated to the back row, Nagi called the short ones. "Short!" when Akaashi tipped, and Daichi was there. "Line!" once, and Suga was there. He didn't call Tsukishima's blocks. Tsukishima would have looked at him.
 
-The sting at the back of his eyes stayed with him the whole game, faint and warm, and didn't get any worse.
+The weight behind his eyes stayed with him the whole game, faint, and didn't get any worse.
 
 They lost 25-17.
 
@@ -1314,7 +1322,7 @@ Then he added:
 
 *Everybody else watched the ball. He was watching me.*
 
-He looked at that. Then he wrote the line he'd been carrying since the timeout:
+He looked at that. Then he wrote the line he'd been carrying since Akaashi's look in the first rally:
 
 *Did he see me go still?*
 
@@ -1326,7 +1334,7 @@ Saeko's car arrived at 3:10.
 
 Nagi was on the bench for the third game, against Ubugawa, and heard it before anyone else did. Somewhere outside the gym a car engine was revving far too hard, and then tires squealed on the tarmac for longer than tires should. Then one car door slammed, and another.
 
-Then the side door of the gymnasium banged open, and Hinata came through it at a full sprint, in his school uniform, with his bag still on his back, and didn't stop running until he was at the edge of court 2, where he bent over with his hands on his knees.
+Then the side door of the gymnasium banged open, and Hinata came through it at a full sprint, in his school uniform, with his bag still on his back, and didn't stop running until he was at the edge of court 2, where he bent over, gasping.
 
 "WE... MADE IT!" he gasped, at the whole gym.
 
@@ -1336,21 +1344,35 @@ Behind Kageyama, in the doorway, there was a young woman with short blond hair a
 
 "RYU!" she shouted, across the whole gym. "I BROUGHT YOUR BABIES!"
 
-On the court, waiting to receive, Tanaka put his face in his hands.
+On the court, waiting to receive, Tanaka put his face in his hands. Then he took them away and shouted across the gym, "DID YOU PASS?"
+
+Hinata dug in his bag, pulled out a sheet of paper and held it up over his head with both hands. Kageyama, by the wall, held his up too, without a word. Then he put it away, walked along behind the bench to the far end, where Takeda-sensei was sitting, and bowed, short and stiff.
+
+"Sensei. The vice principal said to tell you something." He said it the way he'd been given it. "'Just this once.'"
+
+Takeda-sensei's hands went still on his notebook. "Thank you, Kageyama-kun."
+
+When Kageyama had gone back to the wall, Takeda-sensei let out a long breath. He opened his notebook, wrote one short line, and closed it again.
 
 Ubugawa won 25-21. Karasuno threw themselves down the floor again. Nagi's eyes, by then, felt like anybody else's.
 
 Ukai let Hinata and Kageyama warm up, and put them in for the last game of the day, against Shinzen again. Nagi watched from the bench as the quick came back onto the court for the first time that day: Hinata in the air before the ball left Kageyama's hands, the crack of it on the floor, Shinzen's blockers turning their heads one beat too late. Between rallies they stood at opposite ends of the net and looked anywhere but at each other. They ran the old quick, the one where Hinata shut his eyes, and it went in, and went in.
 
-Shinzen won 25-23 on everything else.
+At 24-21 Kageyama set it again without looking at anybody, and Hinata was already in the air with his eyes shut, and the ball went straight down into Shinzen's floor.
+
+Karasuno won 25-21.
+
+Tanaka and Noya ran across the court shouting. Hinata landed and turned around, and for a second he looked straight at Kageyama. Then he looked away again, and so did Kageyama.
+
+On the other side of the net Shinzen lined up on the end line and threw themselves down the floor, one after another, and Tanaka watched every one of them go with his whole face lit up.
 
 Nekoma were waiting for the next court, sitting along the wall behind the Karasuno bench. Kenma was at the end of their row with a handheld game console in his lap and his eyes on the court. He watched Hinata, the way everybody did.
 
-Nagi looked back at him once. Kenma's eyes went up with every one of Hinata's jumps and came down with him. They didn't come anywhere near the Karasuno bench.
+Nagi looked over at him once. Kenma's eyes went up with every one of Hinata's jumps and came down with him. They didn't come anywhere near the Karasuno bench.
 
 ---
 
-That night they slept on futons in a classroom on the second floor of Fukurodani Academy, thirteen futons in a row with the desks pushed to the walls, and the windows open on a Tokyo night that never got properly dark.
+That night they slept on futons in a classroom on the second floor of Nekoma High, thirteen futons in a row with the desks pushed to the walls, and the windows open on a Tokyo night that never got properly dark.
 
 At 9:30 Nagi went down to the courtyard with his phone, and sat on a bench under a light, and called home.
 
@@ -1362,15 +1384,15 @@ Mio answered on the first ring.
 
 "It's 9:30. I've been waiting since eight." Paper rustled. It was the supermarket flyer, he guessed, unfolded on her knees. "Okay. Go. Who'd you play?"
 
-He told her. Shinzen, 19 to 25. Fukurodani, 17 to 25. Ubugawa, 21 to 25. Shinzen again, after Hinata and Kageyama came, 23 to 25.
+He told her. Shinzen, 19 to 25. Fukurodani, 17 to 25. Ubugawa, 21 to 25. Shinzen again, after Hinata and Kageyama came, 25 to 21.
 
-"You lost all of them," said Mio.
+"You lost three," said Mio.
 
-"All four."
+"And won one."
 
-"So you lay on the floor four times."
+"So you lay on the floor three times."
 
-"Four times." He told her about the flying falls, and that he'd laughed, and she said "Why would you laugh?" and he said "I don't know. It was fun," and the line went quiet long enough that he wondered if she was writing it down. He told her about Saeko-san, and the car, and Tanaka-senpai putting his face in his hands, and Mio laughed so hard she dropped the phone.
+"Three times." He told her about the flying falls, and that he'd laughed, and she said "Why would you laugh?" and he said "I don't know. It was fun," and the line went quiet long enough that he wondered if she was writing it down. He told her about Saeko-san, and the car, and Tanaka-senpai putting his face in his hands, and Mio laughed so hard she dropped the phone.
 
 "Okay," she said, when she'd picked it up. "Eyes."
 
@@ -1378,11 +1400,11 @@ He told her. Shinzen, 19 to 25. Fukurodani, 17 to 25. Ubugawa, 21 to 25. Shinzen
 
 "And?"
 
-"And my eyes stung a bit."
+"And my eyes went heavy for a bit."
 
-"Where?"
+"Heavy how?"
 
-"Behind them. Like after you've been looking at a screen."
+"Like after a long day at a screen."
 
 "How long?"
 
@@ -1420,25 +1442,26 @@ There was a pause on the line while Mio worked that out.
 
 **Continuity (ch 41)**
 
-- Nagi POV, Saturday, trip 1, day 1 at Fukurodani Academy, Tokyo. The eye fired once (on Bokuto). Cost: a faint warm sting behind the eyes for the rest of that game, gone by the next (bible "Adapting"; user direction: no drama).
-- Bus at the school gate 5:40, left 6:02, nearly 5 hours (driver about 60 in a cap). Kiyoko (first-aid box) and Yachi (clipboard, schedule) aboard. 2 empty seats near the front. Mom's bundle: 4 onigiri, frozen barley tea. Permission form and the Classical 58 in the zipped pocket. Tanaka/Noya: "Saeko-nee drives like a demon."
-- **Satoshi memory:** at 20, the spring before the knee went, on a university team bus north to a tournament in Sendai (Nagi places it "south of Fukushima"); knee sore for weeks, "nothing he was going to tell anybody about" (fits bible: 3 months of pain at 20). Notebook: *Fukurodani Academy Group. Day 1.* Tanaka: "Is that Tokyo?" Ennoshita: "That's Saitama."
-- **Fukurodani's gym:** bigger than both Karasuno gyms; curved white steel and glass roof; 2 courts; echo. **Sound reads fail there** (passes blur); Nagi switches to 1 look before every serve. A Fukurodani coach (polo, whistle): "Nekomata-sensei says hello... He says you've met." Nekoma already there; Nagi sees Kenma and looks away first.
-- **Akaashi #5** (Satoshi's university number, 2 years, navy on white). Nagi's hand went to his left knee. Tsukishima: "You're staring at their setter." "He's good." "Should I get you his autograph?" Bokuto: "DID YOU SEE THAT, AKAASHI?" "I set it, Bokuto-san."
-- **Game 1, Shinzen, lost 19-25 (12:00):** Suga (S), Narita and Tsukishima (MB), Daichi, Asahi, Tanaka, Noya (L). Narita's one line, bumping Suga's fist: "Like last year, Suga-san." (Dec 12, Ganesh call 8). Nagi on the bench folding a towel ("the way he'd watched for eight years"). In at 14-18 for Asahi, back row. Asahi: "Um. Borrow it longer this time." (callback to ch 29 "Please let me borrow it for a bit"). 3 clean passes, 1 dig off the block, 1 back-row attack from the right blocked.
-- **Flying falls** (Takeda named them in ch 37 and Daichi explained them there): Yamaguchi "How many?" Daichi: "One length. Every time we lose." Order Daichi, Suga, Asahi (like a seal), Tanaka ("FLYING FALL!"), Noya (skimmed), Nagi. **Nagi laughed on the floor** on his 3rd dive. Tsukishima: "You're enjoying this." "Yes."
+- Nagi POV, Saturday, July 7, 2012, trip 1, day 1, **at Nekoma High** (H-065; the schedule still calls it the Fukurodani Academy Group). Rewritten Dec 17 (prompt 05). The eye fired once (on Bokuto). Cost (KNOCK_ON #8, Ganesh's Dec 17 rule): his eyes went heavy and a dull weight sat behind them for the rest of that game, gone by the next. Never sting or burn.
+- **Bus (H-066):** "It was already light. The street lamps along the school wall had just gone off." At the gate 5:40, left 6:02, nearly 5 hours (driver about 60 in a cap). Kiyoko (first-aid box) and Yachi (clipboard, schedule) aboard. 2 empty seats near the front. Mom's bundle: 4 onigiri, frozen barley tea. Permission form and the Classical 58 in the zipped pocket. Asahi sleeps upright with his hair let down (the Kiyoko bald line cut Dec 17, invented cute beat).
+- **KNOCK_ON #20, step 3 (Ganesh's order; the reader meets Takeda-sensei's ask only through its result, Dec 17 "Nagi isn't everywhere"):** Tanaka and Noya watch the street though the make-up won't start till nine. Tanaka: "Sensei rang Daichi-san at ten last night. If they pass the make-up this morning, they're allowed to come after us. Sensei wanted to know if anybody had a car, so Daichi-san rang me... Saeko-nee said yes before I'd finished asking." Noya: "The vice principal said no. He said it was very clear." "Now he says if they pass." "If they pass." "Saeko-nee drives like a demon. They'll be there this afternoon." Takeda-sensei, a few steps away with his list, hears it all, says nothing and gets on. Takeda-sensei and Ukai ride the bus with the team.
+- **Satoshi memory (the one this chapter):** at 20, the spring before the knee went, on a university team bus north to a tournament in Sendai (Nagi places it "south of Fukushima"); knee sore for weeks, "nothing he was going to tell anybody about" (bible: 3 months of pain at 20). Notebook: *Fukurodani Academy Group. Day 1.* ("That was what the schedule called the group, though the matches were at Nekoma's school this time.") Tanaka: "Is that Tokyo?" Ennoshita: "That's Saitama."
+- **Nekoma High (H-065, canon host):** Kuroo and Kai meet the bus at the gate. Kuroo: "Welcome to Nekoma... Where's the little one?" Daichi: "Coming later." "Shame. Bokuto's been asking all morning." Kai: court 2 at twelve against Shinzen; changing rooms next to it. Nekoma's gym bigger than both Karasuno gyms; high curved roof, windows along one side, 2 courts; Fukurodani (white and black) and Nekoma (red) warming up. **Sound reads fail there** (echo; passes blur); Nagi switches to one look before every serve. Nekomata raises a hand to Ukai from the Nekoma bench; Ukai bows. Nagi sees Kenma and looks away first. The old Fukurodani-coach greeting is cut.
+- **Akaashi #5** (Satoshi's university number, 2 years; the old navy jersey and sleeve detail cut, one line only). Nagi's hand went to his left knee (body only). Tsukishima: "You're staring at their setter." "He's good." "Should I get you his autograph?" Bokuto: "DID YOU SEE THAT, AKAASHI?" "I set it, Bokuto-san."
+- **Game 1, Shinzen, lost 19-25 (12:00):** Suga (S), Narita and Tsukishima (MB), Daichi, Asahi, Tanaka, Noya (L). Narita, bumping Suga's fist: "Like last year, Suga-san." (Dec 12, Ganesh call 8). Nagi on the bench folding a towel. In at 14-18 for Asahi, back row. Asahi: "Um. Borrow it longer this time." (callback to ch 29 "Please let me borrow your place for a bit", KNOCK_ON #13). 3 clean passes, 1 dig off the block, 1 back-row attack from the right blocked. Narita: "They stopped jumping with me after one rotation... Hinata's a lot scarier." Penalty called by Nekomata, mildly, from the Nekoma bench.
+- **Flying falls** (Takeda-sensei named them in ch 37 and Daichi explained them there): Yamaguchi "How many?" Daichi: "One length. Every time we lose." Order Daichi, Suga, Asahi (like a seal), Tanaka ("FLYING FALL!"), Noya (skimmed), Nagi. **Nagi laughed on the floor** on his 3rd dive. Tsukishima: "You're enjoying this." "Yes." He looks a while longer, as if he'd say something, and goes to get water (his old "It's a practice game... In a club" speech cut Dec 17).
 - **Game 2, Fukurodani, lost 17-25 (12:50):** Ukai started Nagi in Asahi's spot and sat Asahi beside him to watch Bokuto ("He's the best ace you'll see this summer..."; Dec 11, reader batch 7, so the ace sits for his own reason). Asahi (same year as Bokuto, no -san): "Um. Their 4. Bokuto. I watched him in warm-up. He hits cross more than line. When he's happy." Bokuto: "Kuroo says you've got a little one! A jumpy one!" Akaashi: "They're not here yet, Bokuto-san." **Eye fired on rally 1:** the read: wrist turning out, arm long: line, deep, back right (against Asahi's scouting); Nagi put his arms "where he knew the ball would come" and dug it wild; Noya scooped it over ("NICE, KIYOSE! LEAVE THE REST TO ME!"); Fukurodani scored. Bokuto: "13! You GOT it! That was my best one!" "I saw, Bokuto-san." Akaashi looked at Nagi across the net.
 - **Akaashi read Nagi:** rally 4 cross at Noya; rally 6 free ball, middle quick; rally 9 Nagi cheated toward cross, Bokuto rolled the line into the corner he'd left (1 hand, out). **Nagi saw the mechanism** (analyst habit, watch the set): tight to the net and inside = cross; out to the antenna = line. Open question: *when* Akaashi decided.
 - **Timeout at 6-11 (Den Den Mushi):** Ukai: "How did you know line?" "His wrist turned out. And he had a lot of arm left." "Hm." Nagi's 3 lines: tight = cross, out = line, watch the set. Ukai: "Tsukishima, you're on the set." "I was already on the set."
-- **Front row (right side vs Bokuto):** Nagi read it right and jumped too early; Bokuto waited and hit off his fingertips ("He'd been right too early": seeds block timing). Next he waited and was hit over (Bokuto 2 years older, about 20 cm more jump); then Tsukishima stuffed Bokuto; Bokuto sulked 3 rallies, Akaashi said "Bokuto-san" twice. **Hawk-Eye calls** from the back row ("Short!", "Line!"); never calls Tsukishima's blocks.
-- Notebook after the penalty: *Akaashi. #5. Read me in 1 dig. Stopped sending Bokuto's line to my corner. Never said a word to Bokuto. He steers with the set (tight = cross, out = line). When did he decide? / Everybody else watched the ball. He was watching me. / Did he see me go still?*
-- **Game 3, Ubugawa, lost 21-25** (Nagi benched). **3:10 Saeko's car (canon: Saeko drives them; staging invented):** squealing tires; Hinata sprinted in in uniform: "WE... MADE IT!"; Kageyama green, leaning on the wall; Saeko (short blond hair, sunglasses on her head, keys): "RYU! I BROUGHT YOUR BABIES!" Tanaka, waiting to receive, put his face in his hands.
-- **Game 4, Shinzen again, lost 23-25** with Hinata and Kageyama in; still not speaking to each other; the old eyes-shut quick went in (nobody stops it yet; Lev's block is day 2). Canon: Karasuno lose every game on trip 1.
-- **Kenma** along the wall waiting for the next court, console in his lap, eyes on the court (not playing it); watched Hinata, his eyes going up and down with every jump, and never came near the Karasuno bench (Dec 12: the look at Nagi's feet is cut).
-- Night: 13 futons in a 2nd-floor classroom. **Mio call (9:30, courtyard bench, moths; she has the flyer):** "You lost all of them." "All four." "So you lay on the floor four times." The laugh ("It was fun."). Saeko; Mio dropped the phone laughing. Eyes: "Once... stung a bit." "Where?" "Behind them. Like after you've been looking at a screen." "How long?" "Till the next game." "Less than Seijoh." "Much less." "I'm keeping score." Akaashi #5 ("It's a good number."). "He read me in one rally." "Is that bad?" "It's interesting." "That means bad." Kenma read him in May in 4 rallies. "So tomorrow it'll be zero." "Maybe." "Then don't let him."
+- **Front row (right side vs Bokuto, H-067, two turns):** first turn Nagi read it right and jumped too early; Bokuto waited and hit off his fingertips ("He'd been right too early": seeds block timing). Then Fukurodani sided out, Bokuto rotated back, and it was a long time before both were at the net again (checked with ch39_pairs.py: they meet only with Nagi at 4, Bokuto at 2, while Karasuno hold serve). Next turn he waited and was hit over (Bokuto 2 years older, about 20 cm more jump); then Tsukishima stuffed Bokuto; Bokuto sulked 3 rallies, Akaashi said "Bokuto-san" twice. Calls from the back row ("Short!", "Line!"); never calls Tsukishima's blocks.
+- Notebook after the penalty: *Akaashi. #5. Read me in 1 dig. Stopped sending Bokuto's line to my corner. Never said a word to Bokuto. He steers with the set (tight = cross, out = line). When did he decide? / Everybody else watched the ball. He was watching me. / Did he see me go still?* (the last "carried since Akaashi's look in the first rally").
+- **Game 3, Ubugawa, lost 21-25** (Nagi benched). **3:10 Saeko's car (canon: Saeko drives them; staging invented):** squealing tires; Hinata sprinted in in uniform: "WE... MADE IT!"; Kageyama green, leaning on the wall; Saeko (short blond hair, sunglasses on her head, keys): "RYU! I BROUGHT YOUR BABIES!" Tanaka, waiting to receive, put his face in his hands, then: "DID YOU PASS?" Both hold their make-up papers up (KNOCK_ON #20, step 4: they passed). **Kageyama to Takeda-sensei at the far end of the bench, short stiff bow:** "Sensei. The vice principal said to tell you something. 'Just this once.'" Takeda-sensei's hands go still on his notebook: "Thank you, Kageyama-kun." A long breath; one short line in the notebook. (This is where the reader learns Takeda-sensei asked.)
+- **Game 4, Shinzen again, WON 25-21 (H-068, canon)** with Hinata and Kageyama in; still not speaking; the old eyes-shut quick goes in and in; at 24-21 the last point is Hinata's eyes-shut quick. Nagi on the bench. Hinata looks straight at Kageyama for a second, then both look away. Shinzen do the flying falls; Tanaka watches every one, lit up.
+- **Kenma** along the wall waiting for the next court, console in his lap, eyes on the court; watched Hinata, his eyes going up and down with every jump, and never came near the Karasuno bench. Nagi looked over at him once (Dec 12: the look at Nagi's feet is cut).
+- Night: 13 futons in a 2nd-floor classroom at Nekoma High. **Mio call (9:30, courtyard bench, moths; she has the flyer):** scores 19-25, 17-25, 21-25, 25-21. "You lost three." "And won one." "So you lay on the floor three times." The laugh ("It was fun."). Saeko; Mio dropped the phone laughing. Eyes: "Once... my eyes went heavy for a bit." "Heavy how?" "Like after a long day at a screen." "How long?" "Till the next game. Then it went." "Less than Seijoh." "Much less." "I'm keeping score." Akaashi #5 ("It's a good number."). "He read me in one rally." "Is that bad?" "It's interesting." "That means bad." Kenma read him in May in 4 rallies. "So tomorrow it'll be zero." "Maybe." "Then don't let him. Goodnight. Tell me tomorrow." (KEEP)
 - Next: Ch 42 "Read" (Kenma POV, surprise POV 1): day 2 vs Nekoma; Kenma reads Nagi's stillness; Lev's block on Hinata (Lev's); loss.
 - Editorial pass (Dec 4/5, light): numbers as words under the Dec 4 rule (scores, clock times, court 2, jersey numbers and the notebook kept as written); "where the read had said" is "where he knew the ball would come" (grounded eye, plain English); "and for Nagi the gym went silent" (the silence is his, nobody else's); "like a kicked door" cut from the dig; Akaashi's look is "a short, plain look" (the word-on-a-page simile cut); "the plain block numeral" cut from Akaashi's 5 (block reads as the volleyball block); Tanaka "still watching the street" (was "to the street"); "He looked at that." (tic "for a while" cut); Kenma "with a handheld game console in his lap and his eyes on the court" (was "he wasn't playing it. He was watching the court.", a negative parallelism). Checker fixes: "Nagi felt it the way he'd felt Akaashi's look in the second game." (was "at one o'clock"); "Fukurodani got a free ball, an easy one," (was "had the ball on a free ball, an easy pass,"); "all at once" cut from the firing's first clause ("went far away, as if someone had shut a door"; "the sound came back all at once" stays).
-- The eye (grounded rule, Dec 4): one firing, on Bokuto's first spike: the noise of both courts goes far away for Nagi, everything about Bokuto (shoulder, elbow, wrist, hips, right hand) comes at him at once, and a blink early he knows the line shot deep to the back right. No image, no "ghost"; nobody else notices anything (Akaashi sees only where Nagi was standing). Cost: the faint warm sting, gone by the next game.
+- The eye (grounded rule, Dec 4): one firing, on Bokuto's first spike: the noise of both courts goes far away for Nagi, everything about Bokuto (shoulder, elbow, wrist, hips, right hand) comes at him at once, and a blink early he knows the line shot deep to the back right. No image, no "ghost"; nobody else notices anything (Akaashi sees only where Nagi was standing). Cost: heavy eyes and a dull weight, gone by the next game; the old "The rule says burning" thought and every sting line are cut (KNOCK_ON #8).
 - Cultural and volleyball first uses (grepped arc1, arc2, arc3, revised/): nothing new needs a gloss. Already used or explained earlier: onigiri, barley tea, convenience store, senpai, -san, -sensei, -nee (ch 40), Saitama and the flying fall (ch 37), Classical Japanese, futons, libero, free ball, roll shot (ch 14), the three-meter line, the quick, the antenna, the end line. Fukushima is the only town named on the road, clear from the sentence.
 - No status card.
 - Medium editorial pass (Dec 10): filler gestures cut (arms folded, hands in pockets, Asahi's nod and neck rub, Bokuto bouncing on his toes), decorative similes cut (milk sky, "the way your eyes sting", Kageyama "off a boat"), fragment runs joined (doorway echo, Shinzen game, the car arriving), small grammar fixes ("baseball fields", "harder than anything of Iwaizumi's"); every quoted line above and the notebook entries untouched.
