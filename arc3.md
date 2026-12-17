@@ -5833,6 +5833,10 @@ He sat with the pen over that line. Then he wrote under it, small:
 
 *1 more.*
 
+Under that he wrote the name from Dad's square of newspaper.
+
+*Ushijima.*
+
 And then, at the bottom, because it had been at the bottom of the old one and he wasn't finished with it:
 
 *Play all 3 sets. In a match that counts.*
@@ -5854,6 +5858,6 @@ Downstairs the television was on, low, and Mom was saying something to Dad. Outs
 - **The magnet:** Spring High prelims in the autumn in Sendai; nationals in Tokyo in January (Daichi). **The fridge calendar is 1 year on 1 sheet (June and nearly all of July crossed out in red; the camp ended Sat Jul 28, 2012); Mio's round red bank magnet moved from August to the bare fridge door below December: "January."** Dad: "Mm."
 - **Dad's pencil:** kitchen door frame, *188. Jul.* (April and June marks 1 cm lower, one on top of the other; heights moved up 5 cm, Ganesh, Dec 12; *Sho 4* at hip height). "Your sister wants to know how high you can reach. She wants to mark it on the garage wall." "I'll find some chalk." (Reach page seed.)
 - **The old notebook is full** (last line on the bus: *Bokuto: line at match point. Correct. Platform: no.*; Hinata asleep on his shoulder). The June page reread. **Mio's gift: a new pale blue notebook, *SHO 2* on the cover ("I had 3. That's the good 1." "Don't put sad things on the 1st page.").**
-- **Page 1 of SHO 2 (ace lines):** *Reach: ___. (Measure Monday. Garage wall. Mio.)* / *Weight room. Mon, Wed, Fri. 40 min. Technique 1st. Write the numbers.* / *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* / *Arms. Enough to hold Bokuto's line. Then enough to hit it.* / *The bad ball. Ask for it.* / *1 more.* / *Play all 3 sets. In a match that counts.* Final image: the red magnet on the fridge door "on its own, past the end of the year."
+- **Page 1 of SHO 2 (ace lines):** *Reach: ___. (Measure Monday. Garage wall. Mio.)* / *Weight room. Mon, Wed, Fri. 40 min. Technique 1st. Write the numbers.* / *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* / *Arms. Enough to hold Bokuto's line. Then enough to hit it.* / *The bad ball. Ask for it.* / *1 more.* / *Ushijima.* (the name from Dad's June newspaper square; added Dec 17) / *Play all 3 sets. In a match that counts.* Final image: the red magnet on the fridge door "on its own, past the end of the year."
 - Next: Arc 4 (Spring High prelims). Opens with the weight room under the old gym (Monday 7 a.m.; Ukai, Takeda's key; technique 1st, light loads) and the reach mark on the garage wall (Mio's *REACH* page, Dad's chalk). See the bible's "The ace path" (Arc 4 timeline) and the canon timeline for Arc 4.
 - Full editorial pass (Dec 10, Ganesh asked for an Arc 1 style pass): number words; yakisoba explained at first use; similes and filler gestures cut (smoke, cicada, Asahi's plate, Mom's look, Mio's magnet "like a flag"); Mio's "all of it" paragraph smoothed; Sho "opened his mouth to answer, and shut it again" (never explained); Ukai went straight from the bus to the shop; every quoted line above and the notebook entries untouched.
