@@ -1,0 +1,54 @@
+# Ch 26-27, Karasuno vs Seijoh, set 1. Book and canon [wiki: Aobajohsai High]: Seijoh 25-15.
+# The book records no set 1 serving order. This log uses the only order the ch 27 page allows after the timeout:
+#   Tsukishima serves right after Kageyama's spot (3134, 3160); Kageyama is two places before Hinata (2892, 2912);
+#   Tanaka front when Suga sets him at 20-11 (3128) -> Tsukishima, Kageyama, Tanaka, Hinata, Asahi, Daichi.
+# Karasuno serves first (ch 29 block 3896). Seijoh order Iwaizumi, Kindaichi, Kunimi, Hanamaki, Matsukawa, Oikawa
+# (fits every Seijoh server the page names: Oikawa, then Kindaichi after the timeout, Hanamaki at 20-11).
+# The timeout score here is 4-4, the lowest the page allows (see the TO3-3 log).
+team A Karasuno
+team B Seijoh
+A: Tsukishima Kageyama Tanaka Hinata Asahi Daichi
+B: Hanamaki Matsukawa Oikawa Iwaizumi Kindaichi Kunimi
+libero A Nishinoya
+first A
+B ; expect 0-1 ; note Oikawa's one-hand dump (2733)
+B ; expect 0-2 ; note Iwaizumi through Tanaka's hands, 'Seijoh was two ahead' (2737)
+A ; expect 1-2 ; note Kageyama's dump (2739)
+server A Kageyama
+B ; server Kageyama ; expect 1-3 ; note long by a meter (2745)
+server B Oikawa
+A ; server Oikawa ; expect 2-3 ; note Hinata's quick past Kindaichi (2753)
+fill 4-4
+check 4-4
+# Asahi's kill at Oikawa (2771) must be the side-out that gives Hinata the serve; Seijoh timeout (2773)
+server A Hinata
+B ; server Hinata ; expect 4-5 ; note Hanamaki hits it down (2892)
+server B Kindaichi
+B ; server Kindaichi ; expect 4-6 ; note at Asahi (2896)
+B ; server Kindaichi ; expect 4-7 ; note again (2898). 'Seijoh was ahead by three' (2908)
+A ; expect 5-7 ; note Tanaka's cross (2910)
+B ; expect 5-8 ; note Karasuno served and lost the serve right back, Kageyama's dump blocked (2912)
+fill 8-10
+B ; server Kageyama ; expect 8-11 ; note 'then it was Kageyama's turn to serve', soft serve, Seijoh sides out (2914-2916)
+server B Oikawa
+B ; server Oikawa ; expect 8-12 ; note at Tanaka. Karasuno timeout 1 (2922-2932)
+B ; server Oikawa ; expect 8-13 ; note Kindaichi (2954)
+B ; server Oikawa ; expect 8-14 ; note past the antenna (2962)
+B ; server Oikawa ; expect 8-15 ; note Tanaka blocked. Karasuno timeout 2 (2966-2978)
+A ; server Oikawa ; expect 9-15 ; note Tanaka down the line (3022)
+fill 11-19
+check 11-19
+server A Daichi
+B ; server Daichi ; expect 11-20 ; note the joust, Kageyama's toss to nobody (3086)
+sub A Sugawara for Kageyama
+server B Hanamaki
+A ; server Hanamaki ; expect 12-20 ; note Tsukishima blocks Iwaizumi (3128-3130)
+A ; server Tsukishima ; expect 13-20 ; note Hinata blocks (3134)
+A ; server Tsukishima ; expect 14-20 ; note Suga's finger, Hinata (3138)
+B ; server Tsukishima ; expect 14-21 ; note 3152
+A ; expect 15-21 ; note 'Karasuno got the next one. Suga went back to serve' (3160)
+B ; server Sugawara ; expect 15-22 ; note Iwaizumi, 22-15 (3160)
+B ; server Oikawa ; expect 15-23 ; note between Noya and Tanaka (3164)
+B ; server Oikawa ; expect 15-24 ; note short (3166)
+B ; server Oikawa ; expect 15-25 ; note Hinata's block goes out (3170-3172)
+end

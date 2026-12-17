@@ -1,0 +1,37 @@
+# ch48 day 8 Karasuno vs Shinzen, one set, 25-23 (arc3.md:4225-4367). Shinzen names are placeholders: the book names only roles.
+# Karasuno at 6-7 (Nagi serving) is derived from the 21-21 rally and "The rotation brought Nagi to the end line" (arc3.md:4295).
+# Shinzen: ShinRS is "in the front row" at Nagi's 6-7 serve (arc3.md:4237); placed at position 2 here.
+# Lines marked WITNESS are not in the book: they only split long gaps so the search can finish.
+team A Karasuno
+team B Shinzen
+start 6-7
+A: Nagi Tsukishima Tanaka Kageyama Hinata Daichi
+B: ShinOH2 ShinRS ShinMB1 ShinAce ShinSetter ShinMB2
+libero A Nishinoya
+first A
+libero A for Hinata
+A ; server Nagi ; expect 7-7 ; note arc3.md:4237-4239 float at the RS hitter in the front row
+fill 9-9
+check 9-9
+fill 11-11
+check 11-11  # WITNESS
+fill 13-13
+check 13-13
+fill 15-15
+check 15-15
+fill 17-17
+check 17-17  # WITNESS
+fill 18-18
+check 18-18
+fill 20-20
+check 20-20  # WITNESS
+fill 21-21
+check 21-21
+A ; expect 22-21 ; note arc3.md:4279-4285
+B ; expect 22-22
+B ; expect 22-23 ; note tip between Nagi and Daichi arc3.md:4291
+A ; expect 23-23 ; note Tsukishima quick arc3.md:4293
+server A Nagi
+A ; server Nagi ; expect 24-23 ; note arc3.md:4299
+A ; server Nagi ; expect 25-23 ; note arc3.md:4367
+end

@@ -1,0 +1,16 @@
+team A Karasuno
+team B Tokonami
+start 21-12
+A: Asahi Tanaka Daichi Tsukishima Hinata Kageyama
+B: T1 T2 T3 T4 T5 T6
+first A
+B ; server Asahi ; expect 21-13 ; note Tsukishima touch
+A ; expect 22-13 ; note Daichi scores
+sub A Nagi for Tanaka
+A ; server Nagi ; expect 23-13 ; note Hinata kills overpass
+rot A Nagi Daichi Tsukishima Hinata Kageyama Asahi
+A ; server Nagi ; expect 24-13 ; note Asahi back row kill
+B ; server Nagi ; expect 24-14 ; note quick off Tsukishima left hand
+sub A Tanaka for Nagi
+A ; expect 25-14 ; note Daichi down the line
+end

@@ -1,0 +1,15 @@
+# ch50 set 2, Karasuno vs Fukurodani, 25-23 (arc3.md:4881-4943). Tests the ch50 Continuity rotation note (arc3.md:4997-5012):
+# set 2 order Tanaka, Nagi, Hinata, Kageyama, Daichi, Tsukishima, with "Tsukishima is front with Nagi at 15-17".
+# Start here: 13-13, with Hinata in the front row for the new quick that landed "at 14-13" (arc3.md:4889), read as the score it made.
+# This is the note's rotation 3 side-outs after the set's start (Nagi at position 4 at the start, arc3.md:4881); first = B.
+# Fukurodani names are placeholders.
+team A Karasuno
+team B Fukurodani
+start 13-13
+A: Nagi Hinata Kageyama Daichi Tsukishima Tanaka
+B: FukP1 FukP2 FukP3 FukP4 FukP5 FukP6
+first B
+A ; expect 14-13 ; note new quick lands arc3.md:4889
+fill 15-17
+rot A Daichi Tsukishima Tanaka Nagi Hinata Kageyama   # note: Tsukishima front with Nagi at 15-17
+B ; expect 15-18 ; note arc3.md:4893

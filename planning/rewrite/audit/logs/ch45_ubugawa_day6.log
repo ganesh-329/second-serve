@@ -1,0 +1,18 @@
+# ch45 Tokyo camp day 6, Karasuno vs Ubugawa, one set, 23-25 (arc3.md:3197-3331). Karasuno score first.
+# Lineup on the page (arc3.md:3197): Kageyama, Hinata, Tsukishima, Daichi, Asahi, Nishinoya, Nagi in Tanaka's spot. The order is not on the page,
+# so this log checks the score path only; names are placeholders.
+team A Karasuno
+team B Ubugawa
+start 15-18
+A: KarP1 KarP2 KarP3 KarP4 KarP5 KarP6
+B: UbuP1 UbuP2 UbuP3 UbuP4 UbuP5 UbuP6
+first B
+B ; expect 15-19 ; note triple block on Nagi arc3.md:3267, Ubugawa served at 15-18 arc3.md:3259
+fill 21-22
+check 21-22
+B ; expect 21-23 ; note arc3.md:3291
+B ; expect 21-24 ; note jump serve arc3.md:3329
+A ; expect 22-24 ; note Nagi pass, Asahi swing
+A ; expect 23-24 ; note Tsukishima block
+B ; expect 23-25 ; note arc3.md:3331
+end

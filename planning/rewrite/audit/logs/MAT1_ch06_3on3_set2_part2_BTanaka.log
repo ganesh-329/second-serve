@@ -1,0 +1,18 @@
+# Ch 6, the 3 on 3, set 2, part 2 (arc1.md 2597-2625): 12-15 to 21-25.
+# At 12-15 Nagi's side has just sided out after Tsukishima's serve at 11-13,
+# so Yamaguchi serves next. Hinata's side's rotation here depends on part 1's
+# unknown order, so this is one of three variants (B position 1: Tanaka).
+team A Nagi's side
+team B Hinata's side
+start 12-15
+A: Yamaguchi Nagi Tsukishima
+B: Tanaka Kageyama Hinata
+first A
+
+fill 14-17
+A ; expect 15-17 ; note Tsukishima stuff on Tanaka at 14-17
+fill 16-19
+A ; expect 17-19 ; note Nagi in the back left digs, Tsukishima tips
+fill 21-24
+B ; server Tanaka ; expect 21-25 ; note match point, Hinata cross past Nagi
+end

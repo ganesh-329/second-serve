@@ -1,0 +1,32 @@
+A = Karasuno, B = Fukurodani. Positions are 1 (server) to 6.
+Start 19-21, Fukurodani serves first, set to 25.
+
+        line 10: libero Karasuno: Nishinoya in for Tsukishima (position 5)
+  1. B Konoha       serves, A wins   20-21  side out  arc3.md:5139
+        A 1:Hinata 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Daichi
+        B 1:Konoha 2:Akaashi 3:Washio 4:Bokuto 5:Sarukui 6:Onaga
+        line 11: libero Nishinoya would rotate to the front row, so Tsukishima comes back for him
+  2. A Hinata       serves, A wins   21-21
+        A 1:Hinata 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Daichi
+        B 1:Konoha 2:Akaashi 3:Washio 4:Bokuto 5:Sarukui 6:Onaga
+  3. A Hinata       serves, A wins   22-21
+        A 1:Hinata 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Daichi
+        B 1:Konoha 2:Akaashi 3:Washio 4:Bokuto 5:Sarukui 6:Onaga
+  4. A Hinata       serves, B wins   22-22  side out  Hinata served a third time, Washio quick arc3.md:5153
+        A 1:Hinata 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Daichi
+        B 1:Akaashi 2:Washio 3:Bokuto 4:Sarukui 5:Onaga 6:Konoha
+  5. B Akaashi      serves, B wins   22-23  Bokuto front row, Akaashi in from his serve arc3.md:5155-5157
+        A 1:Hinata 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Daichi
+        B 1:Akaashi 2:Washio 3:Bokuto 4:Sarukui 5:Onaga 6:Konoha
+  6. B Akaashi      serves, A wins   23-23  side out  arc3.md:5169
+        A 1:Nagi 2:Tanaka 3:Tsukishima 4:Kageyama 5:Daichi 6:Hinata
+        B 1:Akaashi 2:Washio 3:Bokuto 4:Sarukui 5:Onaga 6:Konoha
+  7. A Nagi         serves, B wins   23-24  side out  match point arc3.md:5191
+        A 1:Nagi 2:Tanaka 3:Tsukishima 4:Kageyama 5:Daichi 6:Hinata
+        B 1:Washio 2:Bokuto 3:Sarukui 4:Onaga 5:Konoha 6:Akaashi
+  8. B Washio       serves, B wins   23-25  arc3.md:5249
+        A 1:Nagi 2:Tanaka 3:Tsukishima 4:Kageyama 5:Daichi 6:Hinata
+        B 1:Washio 2:Bokuto 3:Sarukui 4:Onaga 5:Konoha 6:Akaashi
+        set to Fukurodani at 23-25
+
+No errors. Final score 23-25.

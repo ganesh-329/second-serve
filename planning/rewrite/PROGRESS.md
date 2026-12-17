@@ -23,3 +23,14 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Part B (Webnovel): main merged into duet/webnovel, 16 files updated, map rewritten (WN 060/061 cut moved two paragraphs, WN 009 ending anchor), webnovel.py check: 0 files differ (0feba48).
 - Part B: DEC17_NOTES_DONE.md, decisions, re-upload list and handofff Status line (cd197d9).
 - Follow-ups (Ganesh's six answers, Dec 17): ch 4, 10, 15 and 41, bible and handofff (15090e5, 625d28b, 6ab0046, 38cd577, a763fbc); Webnovel 0392b17 (WN 058/059 cut moved, WN 059 "Off the page"); webnovel.py check: 0 files differ; CORE project file says Nagi; logs (this commit).
+
+## Prompt 03: Plot-hole audit (started Dec 17, 2026; report only, no chapter changed)
+- Step 1: audit/CHATGPT_CHECK.md, 108 claims checked (35 confirmed, 12 unexplained, 3 already fixed, 43 not a hole, 15 preference), with its score logs (this commit).
+- Step 2.1: audit/CLOCK.md, calendar of the whole book and 11 findings (9 confirmed, 2 unexplained; 1 Major) (this commit).
+- Step 2.3: audit/PLACES.md, maps from book quotes and 10 items (3 unexplained, 2 already fixed, 5 not a hole) (this commit).
+- Step 2.2: audit/KNOWLEDGE.md, fact ledger and 9 findings (3 confirmed, 3 unexplained; no Major; overheard talks checked, none unearned) (this commit).
+- Step 2.7: audit/THREADS.md, 40 threads tracked and 8 findings (2 confirmed, 3 dropped with no plan) (this commit).
+- Step 2.5: audit/CANON.md, canon results and every canon event touched, 25 rows (8 confirmed, 2 unexplained; 3 Major: Tanaka's foot-says-cross, Kageyama's set 2 read, the Shinzen win; voices hold) (this commit).
+- Step 2.6: audit/NAGI.md, eye, ace line, praise, asks, numbers and Satoshi checks, 9 findings (4 confirmed, 5 unexplained; 1 Major) (this commit).
+- Step 2.8: audit/PEOPLE.md, page time and arcs for the cast, 6 items (4 unexplained gaps, no contradiction) (this commit).
+- Step 2.4: audit/MATCHES.md, every match and set in ch 1 to 52 run through rotation.py (logs and helper scripts in audit/logs and audit/tools), 41 open findings (31 confirmed, 10 unexplained; 2 Major) (this commit).

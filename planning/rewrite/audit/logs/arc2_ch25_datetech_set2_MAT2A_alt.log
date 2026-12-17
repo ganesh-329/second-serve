@@ -1,0 +1,63 @@
+# MAT2A ALT PATH: same as arc2_ch25_datetech_set2.log to 16-16, then the stuff on Asahi placed at 22-21 (the only place Aone can be front for it). Ch 25, Karasuno vs Date Tech, set 2. Book and canon [wiki: Date Tech High]: 25-22.
+# Karasuno serves first (rule 12.2.1). Order from bookkeeping (arc2.md:2366): Kageyama, Hinata, Daichi, Tsukishima, Tanaka, Asahi.
+# The page gives no score before 13-13 (2100) except 'Neither side got more than two ahead' (2098).
+# Lines marked WITNESS are not in the book.
+team A Karasuno
+team B DateTech
+A: Kageyama Hinata Daichi Tsukishima Tanaka Asahi
+B: Aone Kamasaki Futakuchi Obara Sasaya Moniwa
+libero A Nishinoya
+first A
+# WITNESS to 13-13, never more than two apart
+A ; expect 1-0
+B ; expect 1-1
+B ; expect 1-2
+A ; expect 2-2
+A ; expect 3-2
+B ; expect 3-3
+B ; expect 3-4
+A ; expect 4-4
+A ; expect 5-4
+B ; expect 5-5
+B ; expect 5-6
+A ; expect 6-6
+A ; expect 7-6
+B ; expect 7-7
+B ; expect 7-8
+A ; expect 8-8
+A ; expect 9-8
+B ; expect 9-9
+B ; expect 9-10
+A ; expect 10-10
+A ; expect 11-10
+B ; expect 11-11
+A ; expect 12-11
+B ; expect 12-12
+A ; expect 13-12
+B ; server Hinata ; expect 13-13 ; note the number 6 past Daichi's hip (2100)
+libero A for Hinata
+rot A Nishinoya Daichi Tsukishima Tanaka Asahi Kageyama
+sub A Nagi for Tanaka
+B ; expect 13-14 ; note Nagi goes cross into Aone, stuffed (2118-2124)
+B ; expect 13-15 ; note high ball out of the corner, Aone again (2144)
+A ; expect 14-15 ; note Tsukishima tip, side-out, Nagi slides left (2148)
+A ; server Daichi ; expect 15-15 ; note Nagi tools the right-side blocker (2148-2154)
+B ; server Daichi ; expect 15-16 ; note number 6 cross past Daichi (2162)
+sub A Tanaka for Nagi
+A ; expect 16-16 ; note bookkeeping, Tanaka's cross
+A ; server Tsukishima ; expect 17-16
+B ; server Tsukishima ; expect 17-17 ; note 'Two rallies later' Asahi blocked by the big one (2202)
+A ; expect 18-17 ; note Hinata back in front, quick on his first ball (2208)
+B ; server Tanaka ; expect 18-18 ; note the number 1 answers with a quick (2208)
+A ; expect 19-18 ; note one ahead
+A ; expect 20-18 ; note two ahead
+A ; expect 21-18 ; note three ahead
+B ; expect 21-19
+A ; expect 22-19
+B ; server Kageyama ; expect 22-20
+B ; expect 22-21 ; note number 1 and the big one stuff Asahi (2210)
+A ; expect 23-21 ; note Hinata's quick off the big one (2212-2214)
+B ; server Hinata ; expect 23-22 ; note 2216
+A ; expect 24-22 ; note 2216
+A ; server Daichi ; expect 25-22 ; note final block, Noya's foot, Asahi through (2222-2254)
+end

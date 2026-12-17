@@ -1,0 +1,25 @@
+# ch43 Tokyo camp day 2, Karasuno vs Ubugawa, one set, 21-25 (arc3.md:2575-2633). Karasuno score first.
+# Only Tanaka (at position 1 at 14-17, arc3.md:2575) and Nagi are placed on the page; other Karasuno spots are placeholders.
+# Ubugawa names are placeholders (the book names #1 and #9 only).
+team A Karasuno
+team B Ubugawa
+start 14-17
+A: Tanaka KarP2 KarP3 KarP4 KarP5 KarP6
+B: UbuP1 UbuP2 UbuP3 UbuP4 UbuP5 UbuP6
+first A
+sub A Nagi for Tanaka                    # arc3.md:2575
+A ; server Nagi ; expect 15-17 ; note ace arc3.md:2585
+B ; server Nagi ; expect 15-18 ; note a meter long arc3.md:2589
+B ; expect 15-19 ; note arc3.md:2595
+B ; expect 15-20 ; note arc3.md:2597
+A ; expect 16-20 ; note Karasuno's ball arc3.md:2605
+fill 19-22
+rot A KarP2 KarP3 KarP4 KarP5 KarP6 Nagi # arc3.md:2609 Nagi in the middle of the back row
+A ; expect 20-22 ; note arc3.md:2619
+server A KarP3                           # arc3.md:2623 Karasuno served
+B ; expect 20-23 ; note arc3.md:2627
+A ; expect 21-23 ; note rotation brings Nagi's spot to the front
+sub A Tanaka for Nagi                    # arc3.md:2633 Tanaka back on for the last two points
+B ; expect 21-24
+B ; expect 21-25
+end

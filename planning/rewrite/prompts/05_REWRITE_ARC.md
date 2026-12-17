@@ -28,7 +28,7 @@ For each chapter, in the order from Step 1. **KEEP** chapters need only Step 2.6
    - The clock: every time, day and "since" against the card and CLOCK.md.
    - Knowledge: every line where someone knows something: could they know it here?
    - Place: could each person see or hear what the text says they do?
-   - Matches: rerun `rotation.py` on every score path in the chapter. Check every rally against MATCH_MECHANICS.md's impossible-plays table.
+   - Matches: rerun `rotation.py` on every score path in the chapter. Track **both** teams' rotations, opponents included (prompt 03's main cause of match holes: opponents blocking or tipping from the back row, serving out of turn). Before a rally names an opponent, check where he stands in that rotation. Check every rally against MATCH_MECHANICS.md's impossible-plays table.
    - Canon: each canon line and event against SPINE_2012.md and the wiki; the owner keeps the moment.
    - `python3 -I planning/editorial/tools/aipatterns.py` on the whole chapter, then `repeats`. Fix real hits by rewriting the shape, never by a synonym swap or by cutting dialogue.
    - Grep for em and en dashes, " round ", bare "Takeda" in narration, digits used as words, "Sho".

@@ -1,0 +1,53 @@
+1 order(s) of the unknown rallies fit every check. The first one:
+
+A = Karasuno, B = Ubugawa. Positions are 1 (server) to 6.
+Start 14-17, Karasuno serves first, set to 25.
+
+        line 10: sub Karasuno: Nagi in for Tanaka (substitution 1 of 6)
+  1. A Nagi         serves, A wins   15-17  ace arc3.md:2585
+        A 1:Nagi 2:KarP2 3:KarP3 4:KarP4 5:KarP5 6:KarP6
+        B 1:UbuP1 2:UbuP2 3:UbuP3 4:UbuP4 5:UbuP5 6:UbuP6
+  2. A Nagi         serves, B wins   15-18  side out  a meter long arc3.md:2589
+        A 1:Nagi 2:KarP2 3:KarP3 4:KarP4 5:KarP5 6:KarP6
+        B 1:UbuP2 2:UbuP3 3:UbuP4 4:UbuP5 5:UbuP6 6:UbuP1
+  3. B UbuP2        serves, B wins   15-19  arc3.md:2595
+        A 1:Nagi 2:KarP2 3:KarP3 4:KarP4 5:KarP5 6:KarP6
+        B 1:UbuP2 2:UbuP3 3:UbuP4 4:UbuP5 5:UbuP6 6:UbuP1
+  4. B UbuP2        serves, B wins   15-20  arc3.md:2597
+        A 1:Nagi 2:KarP2 3:KarP3 4:KarP4 5:KarP5 6:KarP6
+        B 1:UbuP2 2:UbuP3 3:UbuP4 4:UbuP5 5:UbuP6 6:UbuP1
+  5. B UbuP2        serves, A wins   16-20  side out  Karasuno's ball arc3.md:2605
+        A 1:KarP2 2:KarP3 3:KarP4 4:KarP5 5:KarP6 6:Nagi
+        B 1:UbuP2 2:UbuP3 3:UbuP4 4:UbuP5 5:UbuP6 6:UbuP1
+  6. A KarP2        serves, A wins   17-20  (filled)
+        A 1:KarP2 2:KarP3 3:KarP4 4:KarP5 5:KarP6 6:Nagi
+        B 1:UbuP2 2:UbuP3 3:UbuP4 4:UbuP5 5:UbuP6 6:UbuP1
+  7. A KarP2        serves, A wins   18-20  (filled)
+        A 1:KarP2 2:KarP3 3:KarP4 4:KarP5 5:KarP6 6:Nagi
+        B 1:UbuP2 2:UbuP3 3:UbuP4 4:UbuP5 5:UbuP6 6:UbuP1
+  8. A KarP2        serves, A wins   19-20  (filled)
+        A 1:KarP2 2:KarP3 3:KarP4 4:KarP5 5:KarP6 6:Nagi
+        B 1:UbuP2 2:UbuP3 3:UbuP4 4:UbuP5 5:UbuP6 6:UbuP1
+  9. A KarP2        serves, B wins   19-21  side out  (filled)
+        A 1:KarP2 2:KarP3 3:KarP4 4:KarP5 5:KarP6 6:Nagi
+        B 1:UbuP3 2:UbuP4 3:UbuP5 4:UbuP6 5:UbuP1 6:UbuP2
+ 10. B UbuP3        serves, B wins   19-22  (filled)
+        A 1:KarP2 2:KarP3 3:KarP4 4:KarP5 5:KarP6 6:Nagi
+        B 1:UbuP3 2:UbuP4 3:UbuP5 4:UbuP6 5:UbuP1 6:UbuP2
+ 11. B UbuP3        serves, A wins   20-22  side out  arc3.md:2619
+        A 1:KarP3 2:KarP4 3:KarP5 4:KarP6 5:Nagi 6:KarP2
+        B 1:UbuP3 2:UbuP4 3:UbuP5 4:UbuP6 5:UbuP1 6:UbuP2
+ 12. A KarP3        serves, B wins   20-23  side out  arc3.md:2627
+        A 1:KarP3 2:KarP4 3:KarP5 4:KarP6 5:Nagi 6:KarP2
+        B 1:UbuP4 2:UbuP5 3:UbuP6 4:UbuP1 5:UbuP2 6:UbuP3
+ 13. B UbuP4        serves, A wins   21-23  side out  rotation brings Nagi's spot to the front
+        A 1:KarP4 2:KarP5 3:KarP6 4:Nagi 5:KarP2 6:KarP3
+        B 1:UbuP4 2:UbuP5 3:UbuP6 4:UbuP1 5:UbuP2 6:UbuP3
+        line 22: sub Karasuno: Tanaka in for Nagi (substitution 2 of 6)
+ 14. A KarP4        serves, B wins   21-24  side out
+        A 1:KarP4 2:KarP5 3:KarP6 4:Tanaka 5:KarP2 6:KarP3
+        B 1:UbuP5 2:UbuP6 3:UbuP1 4:UbuP2 5:UbuP3 6:UbuP4
+ 15. B UbuP5        serves, B wins   21-25
+        A 1:KarP4 2:KarP5 3:KarP6 4:Tanaka 5:KarP2 6:KarP3
+        B 1:UbuP5 2:UbuP6 3:UbuP1 4:UbuP2 5:UbuP3 6:UbuP4
+        set to Ubugawa at 21-25

@@ -1,0 +1,56 @@
+# Ch 24-25, Inter-High prelims round 2, Karasuno vs Date Tech, set 1. Book and canon [wiki: Date Tech High]: 25-19.
+# Karasuno order from ch 24 bookkeeping (arc2.md:1928): Kageyama, Tanaka, Hinata, Daichi, Tsukishima, Asahi.
+# Date Tech serves first; Karasuno starts 1 Asahi, 2 Kageyama, 3 Tanaka, 4 Hinata (page 1659: Hinata, Tanaka, Kageyama at the net).
+# Date Tech's order is not on the page: canon players as placeholders.
+# Lines marked WITNESS are not in the book.
+team A Karasuno
+team B DateTech
+A: Asahi Kageyama Tanaka Hinata Daichi Tsukishima
+B: Moniwa Aone Kamasaki Futakuchi Obara Sasaya
+libero A Nishinoya
+first B
+libero A for Tsukishima
+A ; expect 1-0 ; note Daichi passes, Hinata's quick past Aone (1661)
+B ; server Kageyama ; expect 1-1 ; note Asahi from the back row, three-man block (1665)
+A ; expect 2-1 ; note Tanaka blocked but Aone touches the tape (1669)
+A ; server Tanaka ; expect 3-1 ; note Asahi again from the back row, off the block (1671-1673)
+B ; server Tanaka ; expect 3-2 ; note Hinata's quick blocked by Aone (1675)
+A ; expect 4-2 ; note off Aone's fingertips, out (1691)
+B ; server Hinata ; expect 4-3 ; note 'Karasuno served', Tsukishima's quick blocked, the eye (1715-1721)
+libero A for Hinata
+A ; expect 5-3 ; note bookkeeping
+B ; server Daichi ; expect 5-4 ; note 'Two rallies later' Asahi high on the left, blocked (1727)
+A ; expect 6-4
+B ; server Tsukishima ; expect 6-5
+A ; expect 7-5 ; note Asahi to serve, Hinata back in front (1757)
+A ; server Asahi ; expect 8-5 ; note Hinata runs left, Tanaka in the middle (1759)
+libero A for Tsukishima
+A ; server Asahi ; expect 9-5 ; note Kageyama set Daichi, who is in the back row here (1761)
+A ; server Asahi ; expect 10-5 ; note Hinata's quick on the right (1763). Date Tech timeout (1769)
+A ; server Asahi ; expect 11-5 ; note Hinata over falling hands (1841)
+B ; server Asahi ; expect 11-6 ; note Aone blocks the quick (1843-1845)
+A ; expect 12-6 ; note Asahi high to the left, from the back row here (1861-1865)
+B ; server Kageyama ; expect 12-7
+B ; expect 12-8 ; note 1871
+B ; expect 12-9 ; note Hinata blocked by Aone (1881-1883)
+A ; expect 13-9 ; note ch 25, Asahi's pipe from the back middle (1934-1950)
+server A Tanaka
+# WITNESS to 24-19 (bookkeeping 2366: seven side-outs, Hinata serving at 24-19)
+B ; expect 13-10
+A ; expect 14-10
+B ; expect 14-11
+A ; expect 15-11
+B ; expect 15-12
+A ; expect 16-12
+B ; expect 16-13
+A ; expect 17-13
+B ; expect 17-14
+A ; expect 18-14
+B ; expect 18-15
+A ; expect 19-15
+fill 19-19
+A ; expect 20-19
+fill 24-19
+server A Hinata
+A ; server Hinata ; expect 25-19 ; note Asahi high on the left off the block (1970-1972)
+end

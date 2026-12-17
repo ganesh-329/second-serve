@@ -1,0 +1,21 @@
+# Ch 15, Karasuno vs the Neighborhood Association, set 2, Shimada's run (arc1.md 6535-6583).
+# The text gives no set 2 order for either side. Placeholders [unsure]:
+# Neighborhood keeps its set 1 order with Shimada at P1; Nishinoya in for Takinoue.
+# Karasuno: a placeholder with Nagi, Hinata and Tanaka in the front row and Daichi
+# in the back (all four are placed by the text in this run). Karasuno never wins a
+# rally here, so its rotation does not change.
+team A Karasuno
+team B Neighborhood
+start 18-20
+A: Kageyama Tanaka Hinata Nagi Daichi Tsukishima
+B: Shimada Asahi Fourth Uchizawa Sugawara Takinoue
+libero B Nishinoya
+first B
+
+libero B for Takinoue
+B ; server Shimada ; expect 18-21 ; note off Hinata's wrist into the bench
+B ; server Shimada ; expect 18-22 ; note seam between Hinata and Daichi
+B ; server Shimada ; expect 18-23
+B ; server Shimada ; expect 18-24 ; note four in a row, none passed
+B ; server Shimada ; expect 18-25 ; note Daichi digs, Tanaka dug by Noya, Asahi off Nagi's fingertips
+end
