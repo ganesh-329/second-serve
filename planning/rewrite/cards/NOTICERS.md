@@ -21,3 +21,24 @@ Each line is a clever or senior person reacting to what Nagi does. The 2.5 check
 ## Watch
 - Ch 18 to 20 carry Kuroo three times and Kenma and Ukai once each. At the ch 20 draft, keep Kenma's and Ukai's (they close threads: the head-turning from ch 19); judge whether Kuroo's "steal it" stays or becomes a laugh with no words. The last line of each of those scenes goes to the speaker, never to Nagi's thought about it.
 - Chapters with no noticer at all: 4 to 6 (the 3 on 3 belongs to Hinata and Kageyama), 10, 11 (Noya's return), 12, 14, 15 (Suga and Asahi), 17.
+
+# Who notices Nagi in Arc 2 (planned from the cards; updated as each chapter is drafted)
+
+| Ch | Who | What | Kind |
+|---|---|---|---|
+| 23 | Tsukishima | "So are your eyes." | a limit, never a gift |
+| 24 | Oikawa | "And Tall-kun!" | a rival's tease |
+| 26 | Ennoshita | "That was a nice one off the hand." | a senior's thanks for a point |
+| 27 | Oikawa | at the sink: counts three swings, "When you look at the hand, they'll move it." | a rival's test |
+| 29 | Ukai | "worst on this bench... twice what it was in April" | coach's number |
+| 29 | Oikawa | "Tall-kun." | a rival naming the bait |
+| 30 | Tsukishima | his eyes, said flatly | a limit |
+| 31 | Mio (POV) | what she sees from the rail | private, a sister |
+| 33 | Oikawa, Iwaizumi | how are his eyes | concern, not praise |
+| 35 | Tanaka (POV) | the wrist turn, most of a year for him | private |
+| 37 | Ukai | "Today you were saying names." | coach's follow-up |
+
+## Watch
+- Oikawa four times in ch 24 to 33. Each is a tease, a test or concern; none says Nagi is good. If two land in a row in the drafts, cut the weaker.
+- Tsukishima stays unimpressed all arc (CORE).
+- Chapters with no noticer: 21, 22, 25, 28, 32, 34, 36.

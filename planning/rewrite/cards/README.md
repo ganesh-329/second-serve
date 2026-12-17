@@ -37,3 +37,29 @@ Order of writing (RUN_PLAN.md): 1, 2, 3, 4, 5, 6, 7 (KEEP), 8, 9, 10, 11, 12, 13
 | 19, 20 | Sun | May 6 (Nekoma), home that night |
 
 Camp dates stay canon's May 2 to 6 (SPINE_2012.md, the wiki, the old text "It was May 2nd"). The design's "camp starts April 30" is corrected; see DECISIONS.md.
+
+# Chapter cards, Arc 2 (prompt 05, step 1)
+
+Same format as Arc 1. Match cards come first:
+- MATCH_TOKONAMI.md (ch 24)
+- MATCH_DATETECH.md (ch 25 to 26)
+- MATCH_SEIJOH_IH.md (ch 27 to 32)
+
+Logs in logs/ (seven, all pass rotation.py). logs/during.py prints both teams' front rows during each rally, so a named blocker or hitter can be checked against the rotation.
+
+Order of writing: 21, 22, 23, then 24, 25, 26, then 27 to 32 (31, Mio's POV, right after 30), then 33, 34, 35, 36, 37.
+
+## Calendar for Arc 2 (2012, real weekdays)
+
+| Ch | Day | Date |
+|---|---|---|
+| 21 | Mon to Fri | May 7 to 11 |
+| 22 | Sun | May 13 (with Apr 19 and 20 remembered) |
+| 23 | Mon to Fri | May 14 to Jun 1 (the eve of the prelims) |
+| 24 to 26 | Sat | Jun 2 (prelims day 1: Tokonami, Date Tech) |
+| 27 | Sat, Sun | Jun 2 evening, Jun 3 morning |
+| 28 to 33 | Sun | Jun 3 (Seijoh; the clinic opens at 4) |
+| 34 | Sun, Mon | Jun 3 evening to Jun 4, 4:14 a.m. |
+| 35 | Mon, Tue | Jun 4 to Jun 5, about 5 a.m. |
+| 36 | Wed, Thu | Jun 6 to 7 |
+| 37 | Thu to Sat | Jun 7, 11 p.m. to Jun 9 |

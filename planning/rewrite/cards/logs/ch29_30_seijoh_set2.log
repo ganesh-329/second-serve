@@ -1,0 +1,60 @@
+# Ch 29 to 30 (V2), Karasuno vs Seijoh, Inter-High day 2, set 2. Canon: 25-23 Karasuno.
+# From the audit's MAT2B_set2_fix_oikawa.log (Oikawa serves first for Seijoh at 1-1, H-038), with the
+# 8-6 to 17-17 stretch written out so Kunimi's tip lands where Kunimi and Tanaka are both front (H-039),
+# and the set point rebuilt for H-047. Karasuno serves first (Seijoh served first in set 1, H-040).
+# Lines marked WITNESS are not in the book.
+team A Karasuno
+team B Seijoh
+A: Tsukishima Kageyama Hinata Tanaka Asahi Daichi
+B: Matsukawa Oikawa Iwaizumi Kindaichi Kunimi Hanamaki
+libero A Nishinoya
+first A
+A ; server Tsukishima ; expect 1-0 ; note Hinata's silent quick, 'Kindaichi was across from him'. Kindaichi is at 4 here
+B ; expect 1-1 ; note Iwaizumi off the left, Seijoh sides out. Iwaizumi is at 3 here
+A ; server Oikawa ; expect 2-1 ; note the plain quick (H-038: Oikawa's quiet first serve, Daichi passes, Nagi notices the test)
+server A Kageyama
+A ; server Kageyama ; expect 3-1 ; note the fast quick
+A ; server Kageyama ; expect 4-1 ; note Tanaka's cross
+fill 8-4
+check 8-4
+B ; expect 8-5 ; note Seijoh timeout at 8-4. Three rallies later the serves go at people
+B ; expect 8-6 ; note short serve at Tanaka, Asahi high from back there
+A ; expect 9-6 ; note WITNESS side-out
+A ; server Hinata ; expect 10-6 ; note WITNESS
+B ; server Hinata ; expect 10-7 ; note WITNESS side-out
+B ; server Kindaichi ; expect 10-8 ; note H-039: Kunimi tips over Tanaka's block (both front here), Ennoshita's line
+B ; server Kindaichi ; expect 10-9 ; note Noya's one-arm ball, Iwaizumi's back-row swing
+A ; expect 11-9 ; note WITNESS side-out
+A ; server Tanaka ; expect 12-9 ; note WITNESS
+B ; server Tanaka ; expect 12-10 ; note WITNESS side-out
+B ; server Kunimi ; expect 12-11 ; note WITNESS
+B ; server Kunimi ; expect 12-12 ; note Iwaizumi off Daichi's forearms, from the back row
+A ; expect 13-12 ; note WITNESS side-out
+A ; server Asahi ; expect 14-12 ; note WITNESS
+B ; server Asahi ; expect 14-13 ; note WITNESS side-out
+A ; expect 15-13 ; note WITNESS side-out
+B ; server Daichi ; expect 15-14 ; note WITNESS side-out
+B ; server Matsukawa ; expect 15-15 ; note H-039: a front-row hitter (Oikawa at 2, Iwaizumi, Kindaichi in front), 'Oikawa was in position two now, front right'
+B ; server Matsukawa ; expect 15-16 ; note WITNESS
+A ; expect 16-16 ; note WITNESS side-out
+A ; server Tsukishima ; expect 17-16 ; note WITNESS
+B ; server Tsukishima ; expect 17-17 ; note Iwaizumi off the top of Tanaka's block
+server B Oikawa
+B ; server Oikawa ; expect 17-18 ; note seam between Asahi (back row, left) and Daichi
+B ; server Oikawa ; expect 17-19 ; note Asahi's pass goes over, Kindaichi swats
+B ; server Oikawa ; expect 17-20 ; note Noya passes, Tanaka into a 3-man block. Karasuno timeout
+rot A Tsukishima Kageyama Hinata Tanaka Asahi Daichi
+libero A for Tsukishima
+sub A Nagi for Asahi
+A ; server Oikawa ; expect 18-20 ; note Nagi passes, Hinata's plain quick past Kindaichi
+A ; server Kageyama ; expect 19-20 ; note Nagi line past Iwaizumi at right front
+A ; server Kageyama ; expect 20-20 ; note Kunimi's tip from the left, Noya, Tanaka kills
+A ; server Kageyama ; expect 21-20 ; note Nagi and Hinata block Iwaizumi
+B ; server Kageyama ; expect 21-21 ; note Nagi misses the free ball
+A ; server Iwaizumi ; expect 22-21 ; note Iwaizumi's jump serve at Nagi, Hinata's fast quick past Kindaichi
+B ; server Hinata ; expect 22-22 ; note Hanamaki cross past Nagi's late block
+A ; expect 23-22 ; note 'Their new server', Tanaka on the right
+B ; server Tanaka ; expect 23-23 ; note Tsukishima back on for Noya, Matsukawa's quick off Nagi
+A ; expect 24-23 ; note Oikawa front left, Nagi tools his hand
+A ; server Nagi ; expect 25-23 ; note H-047: Nagi serves, Iwaizumi's back-row swing, Kageyama pulls Tsukishima onto it, they block it, Nagi sees it from the back row as the nosebleed starts
+end

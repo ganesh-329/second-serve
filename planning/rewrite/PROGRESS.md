@@ -79,4 +79,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Ganesh's answers: ch 10 retitled "Great King" (book, bible, maps, card; Webnovel in 06); staged ch 16 copy deleted. `check 1 54` OK (61541d9).
 
 ## Prompt 05, Arc 2 (ch 21 to 37)
-- Arc 1 approved by Ganesh with no further notes (Dec 17, 7:38 PM IST); his notes and fixes logged in planning/rewrite/notes/ARC_1_NOTES.md. Arc 2 run started; main has nothing new since the last merge (8d64b2c already in rewrite/v2) (this commit).
+- Arc 1 approved by Ganesh with no further notes (Dec 17, 7:38 PM IST); his notes and fixes logged in planning/rewrite/notes/ARC_1_NOTES.md. Arc 2 run started; main has nothing new since the last merge (8d64b2c already in rewrite/v2) (e54aea8).
+- Step 1 done: cards for ch 21 to 37, three match cards (Tokonami, Date Tech, Seijoh), seven rotation logs (all pass, both teams tracked), README calendar, NOTICERS Arc 2 plan (this commit).
