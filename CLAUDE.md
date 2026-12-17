@@ -2,6 +2,8 @@
 
 Read `NEW_CHAT_PROMPT.md` first and follow it. Then `handofff.md` and the bible sections it lists.
 
+When a line, scene or fix isn't working, or Ganesh or a checker flags one, follow `STORY_DEBUGGING.md` (short; read it in full).
+
 ## CORE: Nagi and the eye (Ganesh, Dec 14, hard rule)
 
 Ganesh's standing decision (Dec 14, 5:30 PM IST; source: `CORE_SHO_AND_EYE.md` in the project files). It sits beside the other hard rules and wins over every older eye description in this file and in the plan files (ghosts, points of light, levels, status cards, "when he asks for it, it comes", "the cost lessens through Arc 3").
