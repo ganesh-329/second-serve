@@ -264,6 +264,10 @@ He sat with the pen over that line. Then he wrote under it, small:
 
 *1 more.*
 
+Under that he wrote the name from Dad's square of newspaper.
+
+*Ushijima.*
+
 And then, at the bottom, because it had been at the bottom of the old one and he wasn't finished with it:
 
 *Play all 3 sets. In a match that counts.*

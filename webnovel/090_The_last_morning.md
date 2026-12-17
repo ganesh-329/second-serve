@@ -1,5 +1,29 @@
 # The last morning
 
+In the classroom, on the futons, in the dark, Hinata whispered across the gap.
+
+"Kiyose."
+
+"Mm."
+
+"Tomorrow. We're going to win one."
+
+Sho lay on his back and looked at the dark ceiling, at the faint gray square the window made on it.
+
+"Shinzen's first," he said.
+
+"We've never beaten Shinzen."
+
+"I know."
+
+Hinata was quiet for so long that Sho thought he'd gone to sleep. Then he heard him turn over, and settle, and breathe out, long and slow, the way he did when he'd decided something.
+
+Near the door, in the dark, Tanaka said quite clearly in his sleep, "That's my spot," and then, "...rice," and was quiet.
+
+Sho lay with his aching fingers folded on his chest and listened to the cicadas start up again outside, and didn't count anything at all.
+
+---
+
 On the last morning Yaku served ten at him at 6:05, and Sho passed ten, and Yaku served the eleventh at Lev's face and went on serving at Lev's face for the rest of the half hour.
 
 At breakfast Hinata ate four bowls of rice and said "Shinzen" between every one, the way he'd said "tempo" two weeks ago.

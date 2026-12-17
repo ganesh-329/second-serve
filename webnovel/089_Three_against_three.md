@@ -99,27 +99,3 @@ They walked back across the dark grass in a bunch, Hinata in the middle, showing
 The moon was high over the hill, small and white.
 
 Tomorrow was the last day. Four games: Shinzen, then Nekoma, then Ubugawa, and Fukurodani last. Karasuno hadn't won a game all week.
-
----
-
-In the classroom, on the futons, in the dark, Hinata whispered across the gap.
-
-"Kiyose."
-
-"Mm."
-
-"Tomorrow. We're going to win one."
-
-Sho lay on his back and looked at the dark ceiling, at the faint gray square the window made on it.
-
-"Shinzen's first," he said.
-
-"We've never beaten Shinzen."
-
-"I know."
-
-Hinata was quiet for so long that Sho thought he'd gone to sleep. Then he heard him turn over, and settle, and breathe out, long and slow, the way he did when he'd decided something.
-
-Near the door, in the dark, Tanaka said quite clearly in his sleep, "That's my spot," and then, "...rice," and was quiet.
-
-Sho lay with his aching fingers folded on his chest and listened to the cicadas start up again outside, and didn't count anything at all.
