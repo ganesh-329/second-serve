@@ -1059,6 +1059,22 @@ Tomorrow at six in the morning the bus left for Tokyo. Tomorrow at nine, in this
 
 Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. There'd be no quick, and no Hinata pulling two blockers across the net every time he ran. There'd be two empty places in the lineup, and Ukai would have to fill them with somebody.
 
+---
+
+At half past five, when most of the staff room had gone home, Takeda-sensei took two test papers out of the folder on his desk and carried them over to the vice principal's desk by the window.
+
+He had never asked the vice principal for anything before.
+
+"The make-up tests are tomorrow at nine," he said. "If Hinata-kun and Kageyama-kun pass, may they join the team in Tokyo afterwards? I'll make sure they get there safely."
+
+The vice principal looked at the two papers and the red numbers on them. "I was very clear about the rule, Takeda-sensei."
+
+"Yes. I told them so myself." Takeda-sensei bowed, and stayed down.
+
+The vice principal put the papers on the desk between them. "If they pass," he said.
+
+"Thank you." Takeda-sensei bowed again, lower, and took the papers back to his desk. Then he got out his phone and rang Daichi, to ask whether anybody on the team knew someone with a car.
+
 **Continuity (ch 40)**
 
 - Nagi POV, Thursday, June 28, to Friday, July 6, 2012. Rewritten Dec 17 (prompt 05). Title "Villager B" (canon translation; "Townsperson B" also used). The eye does not fire. No status card.
@@ -1074,8 +1090,8 @@ Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. 
 - **Exams (H-062):** Tuesday to Thursday, mornings, home at noon; **the gym locked from Tuesday.** Tuesday: Nagi's verb endings before anyone else is up; Mom making round rice balls as every morning since April. Math and English Tuesday. Wednesday 1 p.m.: Suga's last practice paper, **51**; "when the subject goes, look at the verb, and ask who's lower... Listen for who's bowing." (*mōsu*). Thursday, second period, 1-5: grammar eleven of fifteen sure; the courtier and the old priest; *mōshikeru*; changed two answers. Yachi's three pencils.
 - **Results, Friday, July 6, the last day of exam week, the day before the bus (H-064):** Math 94, English 98, **Classical 58** (*Subjects in the passage much improved.*). Into the inside pocket with the permission form Dad put there **nearly a month ago** (Sat June 9; H-063, KNOCK_ON #19). **Tanaka: Classical 31, passed; Noya: 34, passed** (practice papers in ch 39 were 32 and 29). "Saeko-nee and Ennoshita made us do it till two in the morning!" Narration: "Saeko was his big sister, the one who did the voices." (first time the name is on the page; ch 39 had "Ryu's sister" and "my sister"). On Nagi's 58: "...That's private."
 - **Corridor (H-060, canon fail, theirs):** Hinata's wail from the doorway of 1-1 at the far end, paper circled twice; Kageyama halfway along out of 1-3. "...English." "...Japanese. Reading." Ten meters apart.
-- **KNOCK_ON #20, step 2 (Ganesh's order), moved off Nagi's page (Dec 17, Ganesh: Nagi isn't everywhere):** Takeda-sensei goes to the vice principal on Friday after the results, before the make-up, but nobody in this chapter sees it. Nagi goes straight down the stairs and out. The reader meets it only through its result in ch 41: the rule bent overnight, Takeda-sensei's call to Daichi about a car, and the vice principal's message carried by Kageyama ("Just this once.").
-- **Hook:** bus at six, make-up at nine; tomorrow Suga sets, no quick, no Hinata pulling two blockers; "two empty places in the lineup, and Ukai would have to fill them with somebody." (Nagi's old "wanted to be one of those hitters" cut: it read as gain from their fail.)
+- **KNOCK_ON #20, step 2 (Ganesh's order), moved off Nagi's page (Dec 17, Ganesh: Nagi isn't everywhere):** Nagi goes straight down the stairs and out and never sees the ask. **Takeda-sensei's short scene, his side, after a scene break (Dec 17 fix; replaces the ch 41 three-clue version, which Ganesh found staged):** 5:30 Friday, the staff room mostly empty; he carries the two test papers to the vice principal's desk by the window; "He had never asked the vice principal for anything before." "The make-up tests are tomorrow at nine. If Hinata-kun and Kageyama-kun pass, may they join the team in Tokyo afterwards? I'll make sure they get there safely." VP: "I was very clear about the rule, Takeda-sensei." "Yes. I told them so myself." He bows and stays down. VP puts the papers down: "If they pass." "Thank you." A lower bow; back at his desk he rings Daichi to ask whether anybody on the team knows someone with a car (Daichi rings Tanaka; Saeko). Pays off ch 39's lit staff-room window.
+- **Hook:** Takeda-sensei ringing Daichi about a car. Before it, Nagi's arithmetic: bus at six, make-up at nine; tomorrow Suga sets, no quick, no Hinata pulling two blockers; "two empty places in the lineup, and Ukai would have to fill them with somebody." (Nagi's old "wanted to be one of those hitters" cut: it read as gain from their fail.)
 - Numbers as words except marks (47, 51, 58, 94, 98, 31, 34), clock times and class labels. Glossary words used: onigiri not used (rice balls), *mōsu* / *mōshikeru* glossed in the scene, -nee. Already explained earlier: melon bread, the family seal (ch 37), the make-up test (ch 37), the quick, the antenna.
 
 ## Chapter 41: Flying falls
@@ -1090,17 +1106,7 @@ Everybody was there except two.
 
 Tanaka stood by the bus door and looked up the empty street toward the station, though the make-up wouldn't even start till nine. Noya stood beside him and looked the same way.
 
-"Sensei rang Daichi-san at ten last night," said Tanaka, still watching the street. "If they pass the make-up this morning, they're allowed to come after us. Sensei wanted to know if anybody had a car, so Daichi-san rang me." He grinned at the corner. "Saeko-nee said yes before I'd finished asking."
-
-"The vice principal said no," said Noya. "He said it was very clear."
-
-"Now he says if they pass."
-
-"If they pass," said Noya.
-
-"If they pass." Tanaka didn't take his eyes off the corner. "Saeko-nee drives like a demon. They'll be there this afternoon."
-
-Takeda-sensei was standing a few steps away with his list. He must have heard all of it. He looked down the street the same way they were looking, said nothing, and got on the bus.
+"Saeko-nee's bringing them," said Tanaka. "If they pass." He didn't take his eyes off the corner. "She drives like a demon. They'll be there this afternoon."
 
 Daichi counted heads twice. Takeda-sensei counted them a third time. Ukai came out of the convenience store across the road with a coffee and a bag of bread rolls and got on without counting anybody. Kiyoko sat at the front with the first-aid box on her knees. Yachi sat beside her with a clipboard she'd been given on Monday and hadn't put down since, reading the schedule for the third time with her lips moving.
 
@@ -1346,13 +1352,7 @@ Behind Kageyama, in the doorway, there was a young woman with short blond hair a
 
 On the court, waiting to receive, Tanaka put his face in his hands. Then he took them away and shouted across the gym, "DID YOU PASS?"
 
-Hinata dug in his bag, pulled out a sheet of paper and held it up over his head with both hands. Kageyama, by the wall, held his up too, without a word. Then he put it away, walked along behind the bench to the far end, where Takeda-sensei was sitting, and bowed, short and stiff.
-
-"Sensei. The vice principal said to tell you something." He said it the way he'd been given it. "'Just this once.'"
-
-Takeda-sensei's hands went still on his notebook. "Thank you, Kageyama-kun."
-
-When Kageyama had gone back to the wall, Takeda-sensei let out a long breath. He opened his notebook, wrote one short line, and closed it again.
+Hinata dug in his bag, pulled out a sheet of paper and held it up over his head with both hands. Kageyama, by the wall, held his up too, without a word.
 
 Ubugawa won 25-21. Karasuno threw themselves down the floor again. Nagi's eyes, by then, felt like anybody else's.
 
@@ -1444,7 +1444,7 @@ There was a pause on the line while Mio worked that out.
 
 - Nagi POV, Saturday, July 7, 2012, trip 1, day 1, **at Nekoma High** (H-065; the schedule still calls it the Fukurodani Academy Group). Rewritten Dec 17 (prompt 05). The eye fired once (on Bokuto). Cost (KNOCK_ON #8, Ganesh's Dec 17 rule): his eyes went heavy and a dull weight sat behind them for the rest of that game, gone by the next. Never sting or burn.
 - **Bus (H-066):** "It was already light. The street lamps along the school wall had just gone off." At the gate 5:40, left 6:02, nearly 5 hours (driver about 60 in a cap). Kiyoko (first-aid box) and Yachi (clipboard, schedule) aboard. 2 empty seats near the front. Mom's bundle: 4 onigiri, frozen barley tea. Permission form and the Classical 58 in the zipped pocket. Asahi sleeps upright with his hair let down (the Kiyoko bald line cut Dec 17, invented cute beat).
-- **KNOCK_ON #20, step 3 (Ganesh's order; the reader meets Takeda-sensei's ask only through its result, Dec 17 "Nagi isn't everywhere"):** Tanaka and Noya watch the street though the make-up won't start till nine. Tanaka: "Sensei rang Daichi-san at ten last night. If they pass the make-up this morning, they're allowed to come after us. Sensei wanted to know if anybody had a car, so Daichi-san rang me... Saeko-nee said yes before I'd finished asking." Noya: "The vice principal said no. He said it was very clear." "Now he says if they pass." "If they pass." "Saeko-nee drives like a demon. They'll be there this afternoon." Takeda-sensei, a few steps away with his list, hears it all, says nothing and gets on. Takeda-sensei and Ukai ride the bus with the team.
+- **KNOCK_ON #20, step 4 (Ganesh's order; the ask itself is Takeda-sensei's own short scene at the end of ch 40):** Tanaka and Noya watch the street though the make-up won't start till nine. Tanaka: "Saeko-nee's bringing them. If they pass... She drives like a demon. They'll be there this afternoon." Nobody makes a fuss. Takeda-sensei and Ukai ride the bus with the team. (Dec 17: Tanaka's "Sensei rang Daichi-san" gossip, Noya's "The vice principal said no", and Takeda-sensei overhearing them cut.)
 - **Satoshi memory (the one this chapter):** at 20, the spring before the knee went, on a university team bus north to a tournament in Sendai (Nagi places it "south of Fukushima"); knee sore for weeks, "nothing he was going to tell anybody about" (bible: 3 months of pain at 20). Notebook: *Fukurodani Academy Group. Day 1.* ("That was what the schedule called the group, though the matches were at Nekoma's school this time.") Tanaka: "Is that Tokyo?" Ennoshita: "That's Saitama."
 - **Nekoma High (H-065, canon host):** Kuroo and Kai meet the bus at the gate. Kuroo: "Welcome to Nekoma... Where's the little one?" Daichi: "Coming later." "Shame. Bokuto's been asking all morning." Kai: court 2 at twelve against Shinzen; changing rooms next to it. Nekoma's gym bigger than both Karasuno gyms; high curved roof, windows along one side, 2 courts; Fukurodani (white and black) and Nekoma (red) warming up. **Sound reads fail there** (echo; passes blur); Nagi switches to one look before every serve. Nekomata raises a hand to Ukai from the Nekoma bench; Ukai bows. Nagi sees Kenma and looks away first. The old Fukurodani-coach greeting is cut.
 - **Akaashi #5** (Satoshi's university number, 2 years; the old navy jersey and sleeve detail cut, one line only). Nagi's hand went to his left knee (body only). Tsukishima: "You're staring at their setter." "He's good." "Should I get you his autograph?" Bokuto: "DID YOU SEE THAT, AKAASHI?" "I set it, Bokuto-san."
@@ -1455,7 +1455,7 @@ There was a pause on the line while Mio worked that out.
 - **Timeout at 6-11 (Den Den Mushi):** Ukai: "How did you know line?" "His wrist turned out. And he had a lot of arm left." "Hm." Nagi's 3 lines: tight = cross, out = line, watch the set. Ukai: "Tsukishima, you're on the set." "I was already on the set."
 - **Front row (right side vs Bokuto, H-067, two turns):** first turn Nagi read it right and jumped too early; Bokuto waited and hit off his fingertips ("He'd been right too early": seeds block timing). Then Fukurodani sided out, Bokuto rotated back, and it was a long time before both were at the net again (checked with ch39_pairs.py: they meet only with Nagi at 4, Bokuto at 2, while Karasuno hold serve). Next turn he waited and was hit over (Bokuto 2 years older, about 20 cm more jump); then Tsukishima stuffed Bokuto; Bokuto sulked 3 rallies, Akaashi said "Bokuto-san" twice. Calls from the back row ("Short!", "Line!"); never calls Tsukishima's blocks.
 - Notebook after the penalty: *Akaashi. #5. Read me in 1 dig. Stopped sending Bokuto's line to my corner. Never said a word to Bokuto. He steers with the set (tight = cross, out = line). When did he decide? / Everybody else watched the ball. He was watching me. / Did he see me go still?* (the last "carried since Akaashi's look in the first rally").
-- **Game 3, Ubugawa, lost 21-25** (Nagi benched). **3:10 Saeko's car (canon: Saeko drives them; staging invented):** squealing tires; Hinata sprinted in in uniform: "WE... MADE IT!"; Kageyama green, leaning on the wall; Saeko (short blond hair, sunglasses on her head, keys): "RYU! I BROUGHT YOUR BABIES!" Tanaka, waiting to receive, put his face in his hands, then: "DID YOU PASS?" Both hold their make-up papers up (KNOCK_ON #20, step 4: they passed). **Kageyama to Takeda-sensei at the far end of the bench, short stiff bow:** "Sensei. The vice principal said to tell you something. 'Just this once.'" Takeda-sensei's hands go still on his notebook: "Thank you, Kageyama-kun." A long breath; one short line in the notebook. (This is where the reader learns Takeda-sensei asked.)
+- **Game 3, Ubugawa, lost 21-25** (Nagi benched). **3:10 Saeko's car (canon: Saeko drives them; staging invented):** squealing tires; Hinata sprinted in in uniform: "WE... MADE IT!"; Kageyama green, leaning on the wall; Saeko (short blond hair, sunglasses on her head, keys): "RYU! I BROUGHT YOUR BABIES!" Tanaka, waiting to receive, put his face in his hands, then: "DID YOU PASS?" Both hold their make-up papers up (KNOCK_ON #20, step 4: they passed). No fuss after that (Dec 17: Kageyama carrying the vice principal's "Just this once" to Takeda-sensei cut; a student wouldn't carry that message).
 - **Game 4, Shinzen again, WON 25-21 (H-068, canon)** with Hinata and Kageyama in; still not speaking; the old eyes-shut quick goes in and in; at 24-21 the last point is Hinata's eyes-shut quick. Nagi on the bench. Hinata looks straight at Kageyama for a second, then both look away. Shinzen do the flying falls; Tanaka watches every one, lit up.
 - **Kenma** along the wall waiting for the next court, console in his lap, eyes on the court; watched Hinata, his eyes going up and down with every jump, and never came near the Karasuno bench. Nagi looked over at him once (Dec 12: the look at Nagi's feet is cut).
 - Night: 13 futons in a 2nd-floor classroom at Nekoma High. **Mio call (9:30, courtyard bench, moths; she has the flyer):** scores 19-25, 17-25, 21-25, 25-21. "You lost three." "And won one." "So you lay on the floor three times." The laugh ("It was fun."). Saeko; Mio dropped the phone laughing. Eyes: "Once... my eyes went heavy for a bit." "Heavy how?" "Like after a long day at a screen." "How long?" "Till the next game. Then it went." "Less than Seijoh." "Much less." "I'm keeping score." Akaashi #5 ("It's a good number."). "He read me in one rally." "Is that bad?" "It's interesting." "That means bad." Kenma read him in May in 4 rallies. "So tomorrow it'll be zero." "Maybe." "Then don't let him. Goodnight. Tell me tomorrow." (KEEP)
