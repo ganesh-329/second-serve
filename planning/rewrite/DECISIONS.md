@@ -128,3 +128,7 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Length 4,099 against a card target of about 4,500: the new scene and wall beat earn about 600 words, and nothing else in the chapter needed more. No padding.
 - Plan item 1 is now 200 wall passes a day (was 300), to match ch 1's two hundred and the ladder's /200.
 - Checker fixes: "these new eyes" (the guess, once), "Mio came into his room", "Hinata's cut in set 1", the old volleyball from the hall cupboard (not "beach ball"), the PC scene reordered, three "the way" comparisons cut to one, "Jump too early on almost every set".
+
+### Ch 7 (KEEP), Dec 17
+- Knock-on check only. Ennoshita's memory of set 2 matches ch 6; nothing from ch 6's private PC scene, wall count or notebook reaches him; "He's been here a week." "Eight days." fits April 2; no "first week" slip. No text change.
+- Its Continuity block cites ch 17 and ch 20 by old numbers; those move to 18 and 21 in the Arc 1 renumbering commit.
