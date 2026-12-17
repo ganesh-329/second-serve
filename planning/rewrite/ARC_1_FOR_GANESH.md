@@ -15,7 +15,7 @@ Because of it, the book now uses the V2 numbers: old 16 to 36 are 17 to 37, old 
 - **Ch 11 to 13:** family breakfasts are real scenes now (Mom's sekihan, Dad's second bowl, Mio's bet moving to summer, Sunday lunch with Dad). Yachi gets her one class-duty meeting in ch 12 (the crow). Ukai is a first-time coach with a reason for every call, starting with his grandfather's clipboard.
 - **Ch 14 and 15:** the town team match. Ch 14 ends with Suga about to set somebody else; ch 15 opens in the ball's fall, with Kageyama's shout and Asahi's "ONE MORE!" kept with their owners. Yamaguchi watches and doesn't get up.
 - **Ch 17 and 18:** two new Satoshi scenes. The children's home gym and the first ball anyone threw to him on purpose (ch 17); his first number at fifteen (ch 18). Asahi bows to Ennoshita first: "It was Ennoshita-san's before it was mine."
-- **Ch 19 and 20:** Kenma sets into Nagi's checks, so the eye fires on top of his scan, gives two answers, and he freezes again. Ch 20 ends with Dad's door frame: "Give it till June."
+- **Ch 19 and 20:** Kenma sets into Nagi's checks, so the eye fires on top of his scan, gives two answers, and he freezes again. Ch 20 ends with Dad at the door frame, looking at Nagi: "Give it till June."
 
 ## Threads that moved
 
@@ -24,6 +24,11 @@ Yamaguchi's Sundays with Shimada start (to ch 22). Ennoshita feeds Nagi receive 
 ## Recheck
 
 Every Arc 1 audit finding is fixed: zero open, of any severity (`planning/rewrite/audit/ARC_1_RECHECK.md`). Every score path went through the rotation checker. The book check passes for chapters 1 to 54.
+
+## Your two notes (Dec 17), applied
+
+- **The eye's cost:** his eyes go heavy and never sting; the mental pressure is a headache; high intensity is a stamina drop. Changed in ch 5 (five lines and the notebook), ch 19 and ch 20, and upstream in CORE, CLAUDE.md and the bible. The depth loss in ch 5 stays, now coming from heavy eyes.
+- **Door frame:** Dad says "Give it till June."
 
 ## Left for Ganesh
 

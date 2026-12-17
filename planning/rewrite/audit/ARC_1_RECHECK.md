@@ -60,3 +60,9 @@ Three fixes, each small (four lines changed):
 Read and kept on purpose: Ukai's stopped drill in ch 16 ("New page, Sensei") stays a private moment Nagi doesn't hear, owned by Ukai's later POV chapter; ch 17's "all her pudding cups" points correctly at the first bet.
 
 Nothing else dragged, repeated or rang false on the read.
+
+## Ganesh's notes after the recheck (Dec 17)
+
+- **Eye cost** (his rule: eyes heavy, never sting; mental pressure is a headache; high intensity is a stamina drop). Every Arc 1 eye-cost line checked: ch 5 (on the floor after the dig: empty legs, heavy eyes, a headache like a thumb behind them; the depth coming back; "his eyes were still heavy"; the towel; the notebook's Cost line, ch 6), ch 19 (heavy eyes and a headache from two answers at once) and ch 20 (empty legs, heavy eyes, his head aching). No sting or burn is left for the eye in Arc 1; stinging hands and forearms are untouched. Upstream: CORE, CLAUDE.md and the bible's eye sections and growth table. Later chapters: KNOCK_ON #8.
+- **Door frame (ch 20):** Dad looks at Nagi and says "Give it till June."
+- `check 1 54` OK after both.

@@ -2396,7 +2396,7 @@ Nagi was still on the floor. He saw it from below: Hinata already in the air, ey
 
 23-21.
 
-He lay on his back and looked up at the gym ceiling. His forearm was buzzing. His eyes were burning and dry, as if he'd been staring into the sun, and there was a pressure behind them, a dull push, like a thumb pressing from the inside of his skull.
+He lay on his back and looked up at the gym ceiling. His forearm was buzzing, and his legs felt empty, as if he'd sprinted the length of the court ten times. His eyes had gone heavy, the way they used to at the end of a long night of tape, and a headache was starting behind them, a dull push, like a thumb pressing from the inside of his skull.
 
 He'd dug it. He'd dug a ball nobody should have been able to dig, by moving before it was hit, and two seconds later they'd done it again, and it had made no difference at all.
 
@@ -2450,7 +2450,7 @@ Kageyama served. Tsukishima passed. Yamaguchi had the ball over his head, and Na
 
 23-24.
 
-The depth came back somewhere in the next dead ball, slowly, like a camera finding focus. The net stepped back off the far wall to where it belonged. Tanaka grew a front and a back. Nagi stood in the corner and watched the gym fill back in, and his eyes stopped watering, and the thumb behind them let go.
+The depth came back somewhere in the next dead ball, slowly, like a camera finding focus. The net stepped back off the far wall to where it belonged. Tanaka grew a front and a back. Nagi stood in the corner and watched the gym fill back in, and the weight came off his eyes, and the thumb behind them let go.
 
 Three minutes, maybe less. It had felt like a whole set.
 
@@ -2476,7 +2476,7 @@ Tanaka landed and turned. He kept his shirt on. He looked at Nagi through the ne
 
 "That's the set, rookie."
 
-Nagi bowed. His arm still hurt. His eyes still burned.
+Nagi bowed. His arm still hurt, and his eyes were still heavy.
 
 "Thank you for the lesson, senpai."
 
@@ -2542,7 +2542,7 @@ Hinata grinned and let go of the post and ran back to Kageyama, who was standing
 
 Set 2. Twenty-five more points against that, with a pair of eyes that worked when they felt like it.
 
-Nagi pulled the towel off, blinked until the lights stopped stinging, and stood up.
+Nagi pulled the towel off, blinked a few times at the lights, and stood up.
 
 **Continuity (ch 5)**
 
@@ -2551,7 +2551,7 @@ Nagi pulled the towel off, blinked until the lights stopped stinging, and stood 
 - Canon: the 1st freak quick (Kageyama's fast flat set, Hinata swinging with his eyes closed); the reveal that his eyes were shut ("If I look at it, I can't stop looking at it!"; Kageyama: "I said don't LOOK at it. I didn't say close your..."); "It hit right here. Right in the middle."; the next try hits Hinata in the face and Kageyama smiles ("Don't laugh!"); Tsukishima: "It worked once. Lucky." and "Stop setting to him"; Tsukishima cheats his block and Tanaka scores in the gap; Hinata stands beside Kageyama; Tsukishima pulls Yamaguchi into the block and leaves the back court; the cut-across freak quick; Tanaka scores the last point of set 1 down the line; set 1 to Hinata's side 25-23 (canon score).
 - Divergence (ours): Nagi is in Daichi's spot; Daichi says it first from the sideline ("His eyes were closed"), and Nagi saw it too (Dec 12). On the cut-across, where canon Daichi lunged and missed [memory, unverified], Nagi digs it; Yamaguchi pushes a free ball over and Hinata scores on the next quick anyway.
 - Servers (3 on 3, rally scoring): Yamaguchi at 20-16 (the 1st quick, 20-17); Hinata at 20-17 (the ball hits Hinata's face, 21-17); Nagi at 21-17 (Hinata early into the net, 22-17) and 22-17 (the quick works with Nagi flat-footed, 22-18); Tanaka at 22-18 (Nagi reads the direction on his own, short, 22-19; Yamaguchi's pass goes straight over as a free ball, Tsukishima's shifted block, Tanaka in the gap, 22-20; Nagi's low line through the gap under Hinata's outside elbow, 23-20); Tsukishima at 23-20 (Hinata beside Kageyama; the cut-across; the dig; Yamaguchi's free ball; Hinata, 23-21); Kageyama at 23-21 (misread serve 23-22; Tsukishima covers Nagi, Nagi swings late into the net 23-23; Hinata 23-24; set point, Tanaka down the line past Nagi's block, 23-25).
-- Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug; for about a second Nagi takes in everything about Hinata at once, shoulder, hips, arm, where he looks, his gut adds it up, time seems to slow, and he knows the swing 1 blink early; nobody else notices; grounded eye rule, Dec 4; from the back right corner Nagi freezes, then his legs go, two steps along the back line, far too late; the ball lands deep left, well beyond him). Firing 2 at 23-20 on the cut-across (it comes again at once: the swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Nagi moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost: burning dry eyes, a thumb of pressure behind them, watering; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
+- Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug; for about a second Nagi takes in everything about Hinata at once, shoulder, hips, arm, where he looks, his gut adds it up, time seems to slow, and he knows the swing 1 blink early; nobody else notices; grounded eye rule, Dec 4; from the back right corner Nagi freezes, then his legs go, two steps along the back line, far too late; the ball lands deep left, well beyond him). Firing 2 at 23-20 on the cut-across (it comes again at once: the swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Nagi moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost (Ganesh, Dec 17: the eyes go heavy and never sting; mental pressure is a headache; high intensity is a stamina drop): legs empty after the dig, heavy eyes, a headache like a thumb pressing behind them; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
 - At 22-20 Nagi sees Tsukishima's block shift and the gap open, and keeps "Tsukishima, left" in his mouth (ch 4: "Don't do that again.").
 - No "Observation Haki" in this chapter (Dec 17, Ganesh: it misled the reader; the voice in his head is cut). The name comes only in ch 54, from Mio, and Nagi tells her it isn't really that. Tsukishima: "Are you concussed?" "Maybe." "Get up. You're in the way." Yamaguchi: "Your eyes are red." (ch 30 echo) "Allergies."
 - Nagi laughs on the floor after the dig (the origin of the habit; ch 41, 42 and 46).
@@ -2938,7 +2938,7 @@ He opened the gray notebook and wrote the date at the top of the first page. Und
 >
 > **Event 2.** Set 1, 23-20. *Hinata*, cut-across freak quick. Same thing. Moved before contact. Dug it.
 >
-> **Cost.** Eyes dry and burning. Pressure behind them. Depth gone about 3 minutes. Misread an easy serve (point lost), late on 1 set, didn't move for 1 quick.
+> **Cost.** Eyes heavy. Headache behind them. Legs empty after the dig. Depth gone about 3 minutes. Misread an easy serve (point lost), late on 1 set, didn't move for 1 quick.
 >
 > **Never fired:** set 2, at all, including match point, when I asked it.
 >
@@ -8175,7 +8175,7 @@ Tanaka came back in at a jog. He hit Nagi on the back as he passed, once, lightl
 
 Nagi sat down on the bench.
 
-For exactly one breath he didn't do anything at all. The gym was very loud. Somebody in red was yelling "NICE KENMA!" and Kenma was pretending he hadn't heard it. Nagi's eyes stung at the corners, less than they had in the three on three, and he blinked it away.
+For exactly one breath he didn't do anything at all. The gym was very loud. Somebody in red was yelling "NICE KENMA!" and Kenma was pretending he hadn't heard it. His eyes were heavy, a little less than in the three on three, and his head ached from getting two answers at once.
 
 Then the breath was over.
 
@@ -8439,7 +8439,7 @@ The next rally, with the ball in the air on Nekoma's side and his head nowhere n
 
 He dug it. It went up, ugly, and Daichi saved it, and Hinata put it away.
 
-Nagi's legs had gone heavy on the dig, and the backs of his eyes stung.
+The dig had emptied his legs. His eyes had gone heavy, and his head had started to ache.
 
 20 to 21.
 
@@ -8607,11 +8607,9 @@ She walked over and put the pudding cup down next to his plate.
 
 She went back upstairs. Nagi looked at the pudding.
 
-His father folded the newspaper and stood up. He opened the drawer by the sink and took out the pencil and the tape measure, and looked at April's line on the door frame between the kitchen and the hall.
+His father folded the newspaper and stood up. He opened the drawer by the sink and took out the pencil and the tape measure, and looked at April's line on the door frame between the kitchen and the hall. Then he looked at Nagi, and back at the line.
 
-"Give it till June," Nagi said.
-
-His father looked at the pencil in his hand. "Mm."
+"Give it till June," his father said.
 
 He put them back in the drawer, sat down, unfolded the newspaper again, and turned a page he wasn't reading.
 
@@ -8647,7 +8645,7 @@ Through the wall, very faintly, he could hear the clock in Mio's room ticking, a
 
 **Continuity (ch 20, Arc 1 finale)**
 
-- Rewrite Dec 17 (prompt 05, REVISE; this is new ch 20, old ch 19; set-2 rally log planning/rewrite/cards/logs/ch20_nekoma_set2.log, checked by rotation.py): H-026: Ukai's sub line is "Azumane's spot. New rotation, same call. Kuroo's in front. Show him something different." and the narration says "Nagi stayed at the net on the left, in Asahi's spot." Nagi is front row for three rotations (P4, P3, P2), 18-16 to 20-22. Kuroo duel kept (18-17 "Thank you", 19-17 off the pinky, "Nice swing. Do it again so I can steal it."); the "You quit checking on everybody" / "My neck hurts, senpai." exchange is cut. Eye: asked on Kenma's serve at 19-20, nothing (19-21); fired uninvited on Yamamoto's cross next rally (20-21); cost beat "Nagi's legs had gone heavy on the dig, and the backs of his eyes stung." Ukai: "Azumane," "Back on. Your serve's next." at 20-22. Score path: Daichi wins the side-out 21-22; Asahi's heavy serve, Yaku's pass off the net, Tanaka puts the overpass away 22-22; then one each (Kenma's gap 22-23, Tanaka off the block 23-23, Inuoka stuffs Daichi 23-24); last rally drops between Nishinoya and Asahi, 23-25. H-027 (foot lesson shrunk): Tanaka in the club room says "I'm going to hit one of those off a captain." "You will, senpai."; no foot-thing request; the scene ends "and they all sat down at once." (Arc 2 lines that relied on the foot thing are listed in planning/rewrite/KNOCK_ON.md #2.) Home: dinner under cling film; after Mio's pudding, Dad takes the pencil and tape measure from the drawer and looks at April's line on the door frame; Nagi: "Give it till June." Dad: "Mm.", puts them back, turns a page he wasn't reading (KNOCK_ON #5: pays off in ch 36). Superseded in the bullets below: "Show me the foot thing." "Tomorrow, senpai.", Tanaka's foot-thing lessons as an open thread, "front row for 2 rotations", "You quit checking on everybody." "My neck hurts, senpai.", and any "went back to his spot" quote. Ukai's "Azumane. Back on." replaces "Asahi. Back on."
+- Rewrite Dec 17 (prompt 05, REVISE; this is new ch 20, old ch 19; set-2 rally log planning/rewrite/cards/logs/ch20_nekoma_set2.log, checked by rotation.py): H-026: Ukai's sub line is "Azumane's spot. New rotation, same call. Kuroo's in front. Show him something different." and the narration says "Nagi stayed at the net on the left, in Asahi's spot." Nagi is front row for three rotations (P4, P3, P2), 18-16 to 20-22. Kuroo duel kept (18-17 "Thank you", 19-17 off the pinky, "Nice swing. Do it again so I can steal it."); the "You quit checking on everybody" / "My neck hurts, senpai." exchange is cut. Eye: asked on Kenma's serve at 19-20, nothing (19-21); fired uninvited on Yamamoto's cross next rally (20-21); cost beat "The dig had emptied his legs. His eyes had gone heavy, and his head had started to ache." (Ganesh, Dec 17: eyes heavy, never sting; headache; stamina drop) Ukai: "Azumane," "Back on. Your serve's next." at 20-22. Score path: Daichi wins the side-out 21-22; Asahi's heavy serve, Yaku's pass off the net, Tanaka puts the overpass away 22-22; then one each (Kenma's gap 22-23, Tanaka off the block 23-23, Inuoka stuffs Daichi 23-24); last rally drops between Nishinoya and Asahi, 23-25. H-027 (foot lesson shrunk): Tanaka in the club room says "I'm going to hit one of those off a captain." "You will, senpai."; no foot-thing request; the scene ends "and they all sat down at once." (Arc 2 lines that relied on the foot thing are listed in planning/rewrite/KNOCK_ON.md #2.) Home: dinner under cling film; after Mio's pudding, Dad takes the pencil and tape measure from the drawer and looks at April's line on the door frame; looks at Nagi and back at the line; Dad: "Give it till June." (Ganesh, Dec 17: Dad says it), puts them back, turns a page he wasn't reading (KNOCK_ON #5: pays off in ch 36). Superseded in the bullets below: "Show me the foot thing." "Tomorrow, senpai.", Tanaka's foot-thing lessons as an open thread, "front row for 2 rotations", "You quit checking on everybody." "My neck hurts, senpai.", and any "went back to his spot" quote. Ukai's "Azumane. Back on." replaces "Asahi. Back on."
 - Canon covered (set 2 and after): Inuoka keeps blocking Hinata, Hinata grins ("I hate getting blocked"), Nekoma 10-5, Ukai's timeout and the Little Giant story (hit off the blockers' hands), Hinata's cross off Inuoka that Yaku can't hold, Yamamoto "I'm the ace," Tanaka off Yamamoto and Inuoka plus the Tanaka/Noya chant, Hinata's touch and glance, Karasuno 17-15, Kuroo's "Shrimpy," Kageyama's super quick (18-16), Nekoma's synchronized decoys, Fukunaga's back-row hit into Hinata's face, Kuroo's paused-approach quick, Nekomata's "scared?" / "NO," Hinata's glance, Kenma's dump, Daichi's line shot, the last ball dropping between Noya and Hinata, Nekoma 25-23. Hinata asks for more; Nekomata: "It wouldn't be a practice match without a rematch." Nekoma wins the 2 extra games in straight sets. Kageyama: an official loss would have ended it. Ukai: prelims in under a month. Kenma and Hinata's "next time" exchange (Hinata's line in direct speech, V019-05; Nagi looks away). Daichi and Kuroo's laughing handshake.
 - Invented or unverified: Ukai's exact "strong players / they've got a team" phrasing; Takeda relaying Nekomata's "ball touches the floor" saying; scores 19-20, 19-21, 20-21 (canon only fixes 17-15, 18-16, 22-20, 23-22, 24-22, 24-23); the club-room talk (was a bus ride; moved Dec 4: the match is at Karasuno's gym); Kuroo's "We'll see you in Tokyo."
 - Nagi in for Asahi at 18-16 ("Azumane's spot. New rotation, same call. Kuroo's in front."), front row for 2 rotations. Left foot stayed straight. Asahi: "Go get him." "I'll bring him back for you, senpai."

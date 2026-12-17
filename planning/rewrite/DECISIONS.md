@@ -237,3 +237,8 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **"pleasantly" (ch 18, 19):** cut where it repeated; kept in ch 3 (Tsukishima) and ch 17 (Daichi), where it carries the tone.
 - **Bible:** Arc 1 outline and table now match the twenty V2 chapters (ch 7 Ennoshita's POV, new ch 16); Soul sheet entries for Yamaguchi, Ennoshita, Ukai, Mio, Dad and Mom follow what the chapters now show.
 - **handofff.md:** a Dec 17 Status line for the Arc 1 run; Next says Arc 2 starts after Ganesh's reading notes and OK. The rest of the file keeps Dec 11 numbers until prompt 06.
+
+### Ganesh's notes on ch 20, Dec 17 (relayed)
+- **The eye's cost (his words: "Let it be like his eyes became heavy not sting. Mental Pressure = Headache. High intensity means stamina drop"):** ch 5, 19 and 20 now show empty legs after the hard plays, heavy eyes and a headache; no sting or burn for the eye anywhere in Arc 1. Ch 5's depth loss is kept (his Dec 17 "keep the eye-strain beats") and now follows from the heavy eyes. Ch 19's headache comes from the two answers at once, so the mental pressure has a cause on the page. Upstream changed to match: CORE file, CLAUDE.md (CORE section and the grounded-eye rule) and the bible (both eye sections, the growth table). Arc 2 and 3 lines that still say burning or stinging (ch 30, 36, 41, 47) are KNOCK_ON #8, fixed in those runs.
+- **Door frame:** Dad says "Give it till June." after looking at Nagi and back at April's line. Nagi's answer and Dad's "Mm." are cut, so Dad owns the line and the page he isn't reading.
+

@@ -53,7 +53,7 @@ KEEP means the scene stays as it is apart from audit fixes. NEW means a new scen
 | 10 to 11 | "Did you quit yet?" "We won."; Mom's celebration meal (H-011) | RESHAPE: ch 11 opens with the meal Mom promised: his favourite, and Mio's new bet still on the table between them | Mom keeps her promises, so the reader trusts her "Promise me" in ch 33 | Mom |
 | NEW after 15 | NEW scene: a weeknight. Nagi comes home late from Ukai's first week. Everyone has eaten. Mom left a covered plate with a note: *Before the bath.* Dad is in the other room, humming the festival song with the TV off, and stops the moment Nagi's key turns. Mio, from the stairs: "He does that." | NEW | The family has lives of their own; Dad's want seeded in one line | Dad, Mio |
 | 16 | Golden Week: payphone call home, magnet to August | KEEP | The bet moves | Mio |
-| 19 | Home close to Arc 1, as a scene at the table: after the Nekoma loss Mio is in the doorway with a pudding cup (kept, arc1.md:7987). Dad stands up and takes the pencil out of the drawer for the door frame (ch 2 put it there), and Nagi says "Give it till June." Dad puts the pencil back. "Mm." | RESHAPE (a short scene) | Dad measures in months, and Nagi knows it; sets up *187. Jun.* | Dad |
+| 19 | Home close to Arc 1, as a scene at the table: after the Nekoma loss Mio is in the doorway with a pudding cup (kept, arc1.md:7987). Dad stands up and takes the pencil out of the drawer for the door frame (ch 2 put it there), looks at Nagi, says "Give it till June." and puts the pencil back. | RESHAPE (a short scene) | Dad measures in months, and Nagi knows it; sets up *187. Jun.* | Dad |
 
 ### Arc 2
 
