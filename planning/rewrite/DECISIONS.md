@@ -390,3 +390,13 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - H-056: the hook gives the message in gist; ch 37 quotes it.
 - Checker (REJECT, two lines, fixed): the Oikawa line names the tell plainly (he looks once at the seam he means to serve at) and is split; Tanaka answers Ukai's call with "Yes, Coach!" (Ukai already knew; the read is his). Nice-to-haves taken: the brain drops one picture (so no double vision); an ear, nose and throat clinic for the nose; the cover test lost its Sunday comparison (ch 33 never shows one); "for the end of a set"; the hook says "the Tokyo area" and drops "teams who'd never seen him" (Nekoma has); "the doctor had said rest them" cut; the narrator's line after "July" cut; the text to Ukai reworded; four long chains split.
 
+### Ch 37 (Invitation, REVISE, end of Arc 2)
+- H-056: Tanaka's "Did you read the part about exams?" gets "Only that it's after exams." (the message says "after end-of-term exams").
+- H-057: "He'd fought his way back into the math since April, one evening at a time." (ch 2: he couldn't do it).
+- H-058: the flat rule, then Takeda-sensei's second visit to the vice principal: pass the Saturday make-up and you can still come, but somebody's family has to drive you down. Saeko is not named; she stays ch 40's.
+- H-059: Ukai's "until the Monday before exam week. Then we'll see." The new ch 38 owns the two light weeks.
+- NEW Satoshi scene (SATOSHI.md, age nineteen): the man with the clipboard in the top row; the setter turned to Satoshi first; when the man left, Satoshi hit the next ball into the net. Nobody named.
+- NEW (SIDE_STORIES): Shimada and Takinoue at the door with drinks; Shimada to Yamaguchi about the serve on the tape ("low by this much... You didn't wave goodbye once."); "Over first."; Takinoue's van joke. The jump float is parked till Arc 4.
+- Praise: Tanaka's "You're a monster at volleyball" became "You can hear my arm through a doorway".
+- Checker (REJECT, one line, fixed): Ukai's "Everybody plays. Everybody... So nobody fails a test. Got it?" "YES!" was a rally speech; now a plain reason ("Anybody sitting a make-up is somebody I can't use."), and Daichi answers. Nice-to-haves taken: "Somebody's family"; the math sentence given a verb; "Still thinking about Sunday?"; "a match", not "a whole match"; *Set after set, all day.* (his own words from ch 36's hook); four long chains split, the plaster line's "but" turn cut. Knock-on logged: Arc 3's "nearly 2 weeks ago" for the form.
+

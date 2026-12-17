@@ -6506,15 +6506,23 @@ Daichi's message came in while Nagi was still reading. *Everyone sleep. Details 
 
 The doctor had said screens, an hour a day, not before bed. It was before bed. Nagi had already used half the hour on the group chat that evening, before Takeda-sensei's message, and he'd read this one twice.
 
-He put the phone face down on the shelf, turned off the lamp and lay down, and looked at the dark.
+He went back up to Nekomata-sensei's line. *Let's see what they've got now.*
 
-*Several sets a day.*
+At nineteen, Satoshi had played a match knowing that a man was watching him. It was a league game in a university gym in early summer, with the windows open and the cicadas loud outside. During the warm-up somebody on the bench had pointed with his chin at the top row of the stand. A man sat there alone in a polo shirt, with a clipboard on his knee. A V.League club, the whisper went. Nobody knew which one.
+
+Satoshi was the ace that year, number 5. Every time the pass went up, the setter turned his head toward Satoshi first, before anyone else. Satoshi hit everything he was given. Between rallies he looked at the floor and the tape and the server. The clipboard stayed at the edge of his sight the whole match, and he saw every time the pen moved.
+
+Late in the third set the man stood up, put the clipboard under his arm and went down the stairs. Satoshi saw him go. On the next ball he hit too hard, and it went into the net.
+
+Nagi put the phone face down on the shelf. He turned off the lamp, lay down and looked at the dark.
+
+*Set after set, all day.*
 
 Nekoma. He'd played them once, in May, in the Second Gymnasium with the spring air coming through the open windows. He could still see most of it: Kuroo at the net with one elbow on the tape, showing him the line like a door left open, then shutting it. Yaku taking a half step to his left before every serve. And Kenma, serving with no expression at all, then setting with no expression at all, and holding the ball one beat longer than any setter needed to, until Nagi's eyes moved. Then dumping it exactly where Nagi had stopped looking. By Nagi's count afterward, it had taken Kenma four rallies. In the handshake line Kenma had stayed one step too long and said, "You stopped looking," and looked down once at Nagi's feet. And Kuroo, last in the line, grinning: "Win your prelims, notebook. We'll see you in Tokyo."
 
 They were going to Tokyo on Nekoma's invitation instead.
 
-He lay awake. The crack in the plaster above the window ran from the corner almost to the light fitting, and he couldn't see it in the dark, but he knew where it was. He kept seeing the inside of a gym he'd never been in, full of teams he'd never played, and himself on the court in it, for all of it.
+He lay awake. The crack in the plaster above the window ran from the corner almost to the light fitting. He knew where it was without seeing it. He kept seeing the inside of a gym he'd never been in, full of teams he'd never played, and himself on the court in it, for all of it.
 
 ---
 
@@ -6534,9 +6542,9 @@ Tanaka came up the hill at 4:58 at a run, which he never did, with his phone in 
 
 "Did you read the part about exams?"
 
-"There wasn't a part about exams."
+"Only that it's after exams."
 
-"There's going to be a part about exams." Tanaka put the key in the lock and turned it. *Clack.* "There's always a part about exams. You wait. Sensei's going to stand there after practice with his hands together, all happy, and then he's going to say *but*."
+"There's going to be more of a part about exams than that." Tanaka put the key in the lock and turned it. *Clack.* "There's always a part about exams. You wait. Sensei's going to stand there after practice with his hands together, all happy, and then he's going to say *but*."
 
 He went in and turned the lights on, bank by bank. Nagi stayed on the step and listened: the buzz and flicker of each bank coming up, the squeal of the cart's bad wheel, and then the first ball off the wall.
 
@@ -6564,7 +6572,7 @@ Tanaka stood in the doorway with the ball under his arm, looking out over the bi
 
 Tanaka turned around. "You're bad at something?"
 
-"Classical Japanese. I can't read it. The grammar goes backward." Satoshi had sat all of this once, long ago, and forgotten every word of it the day the last exam finished. The math had come back with everything else. The English had come back better than before, after eight years of reading scouting reports in it. "I got 41 on the last test."
+"Classical Japanese. I can't read it. The grammar goes backward." Satoshi had sat all of this once, long ago, and forgotten every word of it the day the last exam finished. He'd fought his way back into the math since April, one evening at a time. The English had come back better than before, after eight years of reading scouting reports in it. "I got 41 on the last test."
 
 Tanaka stared at him. Then a grin came up across his face, slowly, all teeth.
 
@@ -6572,7 +6580,7 @@ Tanaka stared at him. Then a grin came up across his face, slowly, all teeth.
 
 "Out of 100."
 
-"41!" He threw the ball at the wall with both hands and caught it on the rebound. "You're a monster at volleyball, and you got 41 in Classical! HA!"
+"41!" He threw the ball at the wall with both hands and caught it on the rebound. "You can hear my arm through a doorway, and you got 41 in Classical! HA!"
 
 "What did you get?"
 
@@ -6632,6 +6640,14 @@ Kageyama looked at the floor. "...I'd rather not say, Daichi-san."
 
 "I'd ALSO rather not say!"
 
+"There's one more thing," said Takeda-sensei. "I went back to the vice principal this afternoon and asked again." He rubbed the back of his neck. "I bowed quite a lot. The make-up tests start at nine that Saturday morning. Anybody who sits one and passes it can still join us, the same day. But the bus will be gone, and the school can't send anyone with you. Somebody's family would have to drive you down to Tokyo."
+
+"Drive?" said Hinata. "To TOKYO?"
+
+"It's about four hours," said Takeda-sensei. "Each way. On a Saturday."
+
+Kageyama had stopped counting on his fingers. He was looking at them now, as if they'd got the sum wrong.
+
 Ukai pushed himself off the wall.
 
 "Right. Nobody fails. That's simple." He looked down the half circle. "Anybody who thinks he might fail something, I want to know by Monday. First thing Monday. Sort out who you're studying with."
@@ -6654,13 +6670,37 @@ In the front row Tanaka turned all the way around, beaming.
 
 "It's close to 30."
 
-"It's eleven more than 30. Don't let it get closer." He looked at Nagi a little longer. "Monday, light practice. Back of the court. Receive, nothing hard."
+"It's eleven more than 30. Don't let it get closer." He looked at Nagi a little longer. "Light practice from Monday. Back of the court. Receive, nothing hard, until the Monday before exam week. Then we'll see."
 
 "Yes."
 
-"And Tokyo." Ukai said it to all of them. "Several sets a day, every day. Everybody plays. Everybody." His eyes went around the half circle without stopping on anyone. "So nobody fails a test. Got it?"
+"And Tokyo." Ukai said it to all of them. "With that many sets in a day, I'll need every one of you on the court at some point. Anybody sitting a make-up is somebody I can't use."
 
-"YES!"
+"Yes, Coach," said Daichi, and the rest of them said it after him, not quite together.
+
+Shimada and Takinoue had come in at the big door during the part about exams. Shimada had a cardboard box from the shop in his arms, full of cold drinks, and Takinoue had the van keys hooked on one finger.
+
+"Ukai rang us," said Shimada, and set the box down inside the door. "Tokyo. Congratulations."
+
+Tanaka and Noya got to the box first, and Hinata got there a second behind them. Shimada stepped out of the way and looked past them for Yamaguchi. Yamaguchi came over last, slowly, with his towel in both hands.
+
+"Still thinking about Sunday?" said Shimada.
+
+"Yes." Yamaguchi looked at the box. "I'm sorry about the..."
+
+"The tape." Shimada held one hand flat at the height of his chest, then lifted it a finger's width. "It was low by this much. Your toss was right, and your arm stopped dead. You didn't wave goodbye once."
+
+Yamaguchi looked up at him.
+
+"Should I hit it harder?"
+
+"No. The same serve, a little higher over the tape. Between now and Tokyo I don't care how fast it goes. I want every one over." Shimada found Nagi at the back of the crowd around the box. "Same for you. You're still tossing yours behind you."
+
+"Yes," said Nagi.
+
+"Over first. The clever stuff can wait till after Tokyo."
+
+Takinoue jingled the keys. "And before anybody asks, if someone fails a test, the van isn't going to Tokyo. It barely makes it to Sendai."
 
 ---
 
@@ -6862,7 +6902,7 @@ That night after dinner Mom put a sheet of paper on the table, between the rice 
 
 It was the permission form. Takeda-sensei had handed them out at the end of practice, handwritten and photocopied slightly crooked. *Karasuno High School Volleyball Club: Tokyo Practice Matches and Summer Training Camp.* Two dates. A list of things to bring, with *own towel (2)* underlined. A line for the bus. A line for meals. A box for a parent's name, and a box for the seal.
 
-Dad put his chopsticks down and picked up the form and held it at arm's length and read every line of it, including the towels.
+Dad put his chopsticks down and picked up the form. He held it at arm's length and read every line of it, including the towels.
 
 "Tokyo," said Dad.
 
@@ -6880,7 +6920,7 @@ Mom looked at the line for the bus, and then at the line for the meals. She took
 
 "Eat your rice, Nagi."
 
-She sat back down with the seal and the ink pad, pressed the seal into the ink, and pressed it onto the form with her other hand flat on the paper, carefully, and lifted it. Red. *Kiyose*, in the old-fashioned characters, a little crooked. Dad wrote his name in the box beside it in his small, neat handwriting. Then he put the form in a clear plastic folder, the kind he kept the insurance papers in, and got up and put the folder in the inside pocket of Nagi's school bag himself, and zipped the pocket shut.
+She sat back down with the seal and the ink pad and pressed the seal into the ink. Then she pressed it onto the form, carefully, with her other hand flat on the paper, and lifted it. Red. *Kiyose*, in the old-fashioned characters, a little crooked. Dad wrote his name in the box beside it in his small, neat handwriting. Then he put the form in a clear plastic folder, the kind he kept the insurance papers in. He got up, put the folder in the inside pocket of Nagi's school bag himself, and zipped the pocket shut.
 
 Mio had the supermarket flyer beside her bowl. She'd been looking at it on and off all through dinner.
 
@@ -6927,18 +6967,20 @@ Under the question he wrote:
 **Continuity (ch 37)**
 
 - Nagi POV, Thursday 11 p.m. to Saturday night. The last chapter of Arc 2; no status card (see bible "Eyes as a weapon").
-- **Takeda's message** (quoted in full, minus the list of group schools, cut Dec 11 reader batch 7; ch 36 gives only the gist ("a week of matches in Tokyo"); the camp week itself is at Shinzen, Saitama): Nekomata (invented quote): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now." The Fukurodani Academy Group: Fukurodani Academy, Ubugawa, Shinzen, Nekoma. A weekend of practice matches at Fukurodani after end-of-term exams; then, a couple of weeks later, a full week's camp at Shinzen High, Saitama, when the summer holidays start (canon: "in two weeks", official timeline: July; fixed Dec 10). Money: "I am working on it!" Group replies: Hinata 11 times (TOKYO, a cat picture); Tanaka *TOKYOOOOOOO* then *wait are there girls' teams at camp*; Noya *RYU*; Kageyama *Understood.*; Ennoshita *Sensei, it's 11 at night.*; Yamaguchi a thumbs-up; Tsukishima nothing; Daichi *Everyone sleep.* Nagi put the phone down (not before bed).
+- **Takeda's message** (quoted in full, minus the list of group schools, cut Dec 11 reader batch 7; ch 36 gives only the gist, H-056: "a weekend of practice matches with strong schools from the Tokyo area"; the camp week itself is at Shinzen, Saitama): Nekomata (invented quote): "Tell old Ukai's grandson to bring them down here. Let's see what they've got now." The Fukurodani Academy Group: Fukurodani Academy, Ubugawa, Shinzen, Nekoma. A weekend of practice matches at Fukurodani after end-of-term exams; then, a couple of weeks later, a full week's camp at Shinzen High, Saitama, when the summer holidays start (canon: "in two weeks", official timeline: July; fixed Dec 10). Money: "I am working on it!" Group replies: Hinata 11 times (TOKYO, a cat picture); Tanaka *TOKYOOOOOOO* then *wait are there girls' teams at camp*; Noya *RYU*; Kageyama *Understood.*; Ennoshita *Sensei, it's 11 at night.*; Yamaguchi a thumbs-up; Tsukishima nothing; Daichi *Everyone sleep.* Nagi put the phone down (not before bed).
 - Nagi's memory of Nekoma (ch 19 to 20; Dec 4: was "ch 14 to 15", the old numbers, CHAPTER_MAP.md): Kuroo's door-left-open line; Yaku's half step to his left before every serve (ch 19's wording); Kenma's one-beat hold, dumping where Nagi stopped looking, four rallies by Nagi's count ("By Nagi's count afterward, it had taken Kenma four rallies."); in the handshake line Kenma "stayed one step too long" (ch 20); "You stopped looking."; Kuroo: "Win your prelims, notebook. We'll see you in Tokyo."
-- Friday 4:55 on the step: Tanaka predicted "a part about exams" ("Sensei's going to stand there after practice with his hands together, all happy, and then he's going to say *but*."; Dec 4: was "tomorrow", which on Friday morning meant Saturday); sound calls ("Left."). **Nagi's weak subject: Classical Japanese, 41 on the last test** (Satoshi forgot it; math and English came back, English better from eight years of scouting reports; Classical Japanese is carried by Tanaka's "some guy in a hat" line, and the Tale of Genji is not named). Tanaka didn't say his own score.
-- **Friday after practice (canon kept, wording invented):** Bokuto Kotaro, third year, top five in the country (per Nekomata); Nagi's ace line: "He wanted to be on the court when that ace was on the other side of the net." (Dec 4, bible guardrail: one line of the ace per chapter); camp matches one set each, loser does a *flying fall* the length of the court; the condition: end-of-term exams the week before trip 1; failing (below 30 in any subject, invented threshold) means a make-up test on the departure Saturday and no Tokyo (vice principal). Hinata and Kageyama "would rather not say" their English scores. Ukai: "Anybody who thinks he might fail something, I want to know by Monday... Sort out who you're studying with." Hinata and Kageyama both looked at Tsukishima, who looked at the ceiling (the asking is theirs, in ch 39; Dec 4: was "ch 30", the old number). Ukai to Nagi: "It's eleven more than 30. Don't let it get closer." Light practice Monday, back of the court. "Everybody plays. Everybody."
+- **NEW Satoshi scene (SATOSHI.md, age nineteen; Dec 17):** set off by Nekomata's *Let's see what they've got now.* A university league game in early summer, windows open, cicadas; a man alone in the top row in a polo shirt with a clipboard, "A V.League club, the whisper went. Nobody knew which one." Satoshi the ace, number 5; the setter turned to him first every time; he saw every time the pen moved; late in set 3 the man left, and Satoshi hit the next ball into the net. Nobody named. Then Nagi puts the phone face down.
+- Friday 4:55 on the step: Tanaka: "Did you read the part about exams?" Nagi (H-056): "Only that it's after exams." Tanaka predicted more of "a part about exams" ("Sensei's going to stand there after practice with his hands together, all happy, and then he's going to say *but*."; Dec 4: was "tomorrow", which on Friday morning meant Saturday); sound calls ("Left."). **Nagi's weak subject: Classical Japanese, 41 on the last test** (Satoshi forgot it; the math he'd fought his way back into since April (H-057, ch 2 he couldn't solve it); English came back, English better from eight years of scouting reports; Classical Japanese is carried by Tanaka's "some guy in a hat" line, and the Tale of Genji is not named). Tanaka: "You can hear my arm through a doorway, and you got 41 in Classical!" (Dec 17: was "a monster at volleyball", praise cut). Tanaka didn't say his own score.
+- **Friday after practice (canon kept, wording invented):** Bokuto Kotaro, third year, top five in the country (per Nekomata); Nagi's ace line: "He wanted to be on the court when that ace was on the other side of the net." (Dec 4, bible guardrail: one line of the ace per chapter); camp matches one set each, loser does a *flying fall* the length of the court; the condition: end-of-term exams the week before trip 1; failing (below 30 in any subject, invented threshold) means a make-up test on the departure Saturday (vice principal). **H-058 (Dec 17):** Takeda-sensei went back and "bowed quite a lot": make-ups start at nine that Saturday; anyone who passes one can still join the same day, but the bus will be gone and the school can't send anyone, so somebody's family has to drive them to Tokyo ("about four hours... Each way. On a Saturday."). Hinata: "Drive? To TOKYO?" Kageyama stops counting on his fingers (Saeko's drive in ch 40 stays hers; nobody names her here). Hinata and Kageyama "would rather not say" their English scores. Ukai: "Anybody who thinks he might fail something, I want to know by Monday... Sort out who you're studying with." Hinata and Kageyama both looked at Tsukishima, who looked at the ceiling (the asking is theirs, in ch 39; Dec 4: was "ch 30", the old number). Ukai to Nagi: "It's eleven more than 30. Don't let it get closer." **H-059:** "Light practice from Monday. Back of the court. Receive, nothing hard, until the Monday before exam week. Then we'll see." (ch 38 "Light work" owns Jun 11 to 24). "With that many sets in a day, I'll need every one of you on the court at some point. Anybody sitting a make-up is somebody I can't use." (Dec 17: was "Everybody plays. Everybody... So nobody fails a test. Got it?" "YES!", a slogan shape, cut); Daichi: "Yes, Coach," the rest after him. **NEW (SIDE_STORIES):** Shimada and Takinoue came in at the big door during the exam part with a box of cold drinks; "Ukai rang us... Tokyo. Congratulations." Shimada to Yamaguchi about Sunday's serve on the tape: "It was low by this much. Your toss was right, and your arm stopped dead. You didn't wave goodbye once." "Should I hit it harder?" "No. The same serve, a little higher over the tape... I want every one over." To Nagi: "You're still tossing yours behind you." "Over first. The clever stuff can wait till after Tokyo." (the jump float is parked till Arc 4). Takinoue, last: "if someone fails a test, the van isn't going to Tokyo. It barely makes it to Sendai."
 - **Hinata and Kageyama are still not speaking** (since ch 35; Dec 4: was "ch 27", the old number): Hinata looked toward Kageyama and away; at the stage Hinata left the long way when Kageyama came over; Kageyama watched Hinata's back.
 - **Saturday:** Dad walked Mio to the door holding her hand, then sat on the step with the same paper. Mio (two bunches, white sneakers, a supermarket flyer and pencil). "He has hair. It's just short." **The sound game, private:** Nagi eyes shut, called 20 passes; Mio checked on the back of the flyer (*NAGI* / *REAL*): **11 out of 20** (four Asahi/Narita mix-ups: both pass with straight arms; three called clean that went short, heard only from the setter's feet; two wrong person). Noya's passes almost silent; Daichi's solid; Tanaka's left flat and hard. Mio wrote something private at the bottom.
 - **Ukai noticed on his own** and came to the stage at the water break, following up Thursday's left-arm call (ch 36): "You had your eyes shut for most of that drill... Thursday it was Tanaka's arm. Today you were saying names." (Dec 4: "Thursday it was Tanaka's arm." added; ch 36 already had Nagi tell him about the arm by sound) Mio showed the score (11). Ukai: "Ears like a bat... That's useful. You hear a bad pass before you see it, so you know what the setter's got to work with before he's touched it. Monday, back row, light. You call the passes for me. Out loud. Who, and whether it's good... And keep your eyes open on Monday. I want you to see it too... 11's not bad. For a bat." (Ukai reads it as a skill: IQ.)
 - Mio met Hinata ("You're the orange one.") and Kageyama (brought her water: "It's hot in here." "You're the angry setter." "I'm not angry." "Thank you." "...Un."). Mio: "They're fighting... That's a stupid thing to fight about." Nagi: "It's not stupid to them."
 - **Saturday dinner:** the permission form (handwritten, photocopied crooked; two dates; *own towel (2)* underlined; bus, meals, name, seal). Dad read every line: "Tokyo." Mom stamped the family seal ("for the family seal, to stamp it"; Dec 11 reader batch 7: the longer gloss was cut; red, a little crooked); refused Nagi's New Year's money ("Eat your rice, Nagi."). Dad signed and zipped the form, in a clear insurance-papers folder, into the inside pocket of Nagi's bag. **Mio's terms:** call every night in Tokyo; all of it: who, whether he won, what his eyes did, his score ("I'm keeping score." "Even if it's bad?" "Even if it's bad." "Okay."; Dec 4: Nagi's line is a question, so the reply doesn't just mirror it).
 - After dinner, at the kitchen table across from Mio's kanji homework: Nagi opened it at the new page and turned back, past the Inter-High bracket, to May (Dec 4: was "all the way to the back"; ch 36 puts April, May and the bracket at the front of the notebook). The May Nekoma page (verbatim line, near the bottom: *Kenma saw the checks and set into them. He holds the ball for 1 beat to make me look.*; Dec 4: was "at the bottom, boxed twice"; in ch 19 only the rule line is boxed). In May: twelve snapshots in about five seconds; since Golden Week eyes-only; since Tuesday some by ear. New lines, under the box around *Kenma* (ch 19; called back in ch 39 and ch 40): *What does he see now?* / *Find out. Before he does.*
-- Next: Arc 3, ch 39 "Red pen" (Dec 4: was "ch 30", the old number) (exams; Classical; Hinata and Kageyama ask Tsukishima themselves, theirs; Suga's English Wednesdays; Monday light practice with Nagi calling passes for Ukai). See bible "Arc 3 outline".
+- Next: Arc 3, NEW ch 38 "Light work" (June 11 to 24: Monday light practice with Nagi calling passes for Ukai; the two light weeks), then ch 39 "Red pen" (exams; Classical; Hinata and Kageyama ask Tsukishima themselves, theirs; Suga's English Wednesdays). See bible "Arc 3 outline".
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (four times, eleven times, one elbow, one beat, four rallies, one step, first ball, a thousand years, eight years (was nine; Dec 12, Satoshi's analyst years), two trips, third year, top five, one set, one condition, first trip, two bunches, three steps, twenty passes, two columns, four, three, two, nine crosses, two of them, two dates, first page, two pages, twelve snapshots, five seconds). Kept as digits: clock times (4:55, 4:58, 9:58, "11 at night" in Ennoshita's text), test marks and tallies as scores ("41", "Out of 100", "Below 30", "It's eleven more than 30.", "11... Out of 20.", "11's not bad."), *own towel (2)*, and the notebook line (*1 beat*). Fixes: the tics "a long while", "for a while" (three), "for a long time"; "said a word" (twice); "Not Tuesday. Monday." (negative parallelism in Ukai's mouth) is "First thing Monday."; "He didn't turn around. He said..." is "Hinata heard him coming, said..."; "It was true, and it was a strange kind of true." cut (narrator wink); "the way you'd look at people you were about to hurt" cut; "gone off like a string of firecrackers" is "filled up"; "stopped nowhere" is "without stopping on anyone"; "from the far side of a big gym ... behind the girls with fans" is "from the far side of the gym ... past the girls with their fans" (ch 31 L189's own words; she reached the rail only late in set 3); "Kuroo's paused quick" is "Kuroo stopping halfway through his quick" (ch 20).
 - The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. Nagi's reads are by sound (eyes shut on the step and on the stage); the depth is back when he opens his eyes. No image, no "ghost". "Observation Haki" doesn't appear.
 - Cultural references (grepped arc1, arc2, arc3, revised/): Saitama (named plainly, no gloss on the page), Dec 11 (reader batch 7): the Tale of Genji is gone from the page (it was "a thousand-year-old novel" for a time); the family seal is "to stamp it"; kanji goes to the glossary. Classical Japanese is carried by Tanaka's "some guy in a hat ... a thousand years ago" and Nagi's "I can't read it. The grammar goes backward." The flying fall is explained by Daichi ("A dive... slide on your chest."). Earlier or plain: V.League (ch 11), Golden Week (ch 17), Nekoma as the cats (ch 13 and 19), "Un" (ch 28), senpai, -san, sensei, New Year's money (ch 6), konbini, the group chat, bento.
 - No status card.
+- Rewrite Dec 17 (prompt 05, REVISE, end of Arc 2): H-056 (Nagi: "Only that it's after exams."), H-057, H-058 (the softer rule), H-059 (light work until the Monday before exam week); new Satoshi scene; new Shimada and Takinoue beat; Tanaka's "monster" praise cut.
