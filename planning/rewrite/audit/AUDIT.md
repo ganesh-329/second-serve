@@ -80,7 +80,7 @@ Canon results, places, ages and turning points moved, or a canon trigger was han
 
 - H-021 (ch 15): Yamaguchi's canon trip to Shimada now follows Nagi's pitch, and no note says why.
 - H-023 (ch 17): Noya makes Asahi apologize "for taking his spot", but against Seijoh the spot was Nagi's.
-- H-024 (ch 17): **Not a hole (settled Dec 17).** High school federation score sheets allowed up to 14 players (Yamagata notice, April 2013; see RULES_2012.md, Players). Jersey 13 stays.
+- H-024 (ch 17): **Not a hole (settled Dec 17).** High school federation score sheets allowed up to 14 players (Yamagata notice, April 2013; see RULES_2012.md, Players). Ganesh: thirteen is legal everywhere in the book, nationals included. Jersey 13 stays.
 - H-027 (ch 20, 27, 34): Nagi teaches Tanaka "Foot says cross. Hand says line.", and Tanaka later says "You taught me the foot thing"; Tanaka's straight is his own canon weapon, found much later.
 - H-035 (ch 25): The ch 25 Continuity block calls the 25-22 score invented; it is canon.
 - H-042 (ch 28): Kageyama's set-2 change comes from his own questions to Suga, where canon has Suga's advice.
