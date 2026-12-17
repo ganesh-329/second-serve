@@ -10,6 +10,8 @@ Use this when Ganesh flags something, a checker flags something, or a fix has al
    3. Is the other person's feeling the point, with no reason for Nagi to be there? Then, now and then, a short scene from their side.
    4. Is Nagi there for his own reason (his drill, his class, his errand)? Then he can be there.
 
+**The recurring failure (Ganesh, Dec 17).** Every line he has hated so far was a beat invented to look clever or tender, or a moment over-staged: the ch 38 milk carton, the ch 36 athlete comparison, three stacked clues to hide Takeda-sensei's ask in ch 41, Nagi overhearing private talks. So a fix never adds a device to hide or dress up a moment. If a beat isn't from canon, his calls, the design or the plot's plain need, the default is to cut it; keep it only if it clearly passes the bar above. When something must be shown, show it plainly, once, from the side it belongs to.
+
 1. **Find the cause before you fix.** Read his note and the whole scene. Ask what he wants the reader to feel or understand there, and where the page stops doing that. A bad line is often only the symptom. The cause may sit upstream: the wrong beat, the wrong order of events, or the wrong person speaking.
 2. **Compare with what works.** Find a scene in the book or in canon that does the same job well, and name the difference.
 3. **One idea, smallest change.** Say in one sentence what's wrong, then make the smallest edit that fixes it. Cut before you add.
