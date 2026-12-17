@@ -2663,7 +2663,7 @@ Mio let go of Dad's hand when they got to the bus. She stood in front of Nagi in
 
 "9:30."
 
-She nodded, once. Then she turned around and took Dad's hand again and they walked off up the street, a tall man in shirtsleeves and a small girl in pajamas and a cardigan, and she didn't turn around, and Nagi stood by the bus door and watched them go until they turned the corner by the shrine.
+She nodded, once. Then she turned around and took Dad's hand again and they walked off up the street, a tall man in shirtsleeves and a small girl in pajamas and a cardigan, and she didn't turn around, and Nagi stood by the bus door and watched them go until they turned the corner at the end of the street.
 
 "Your sister's scary," said Tanaka, beside him, with deep respect.
 
@@ -2833,7 +2833,7 @@ Ubugawa were the jump serve school. You could tell from the sound of their warm-
 
 Nagi watched their warm-up from the bench with his eyes half shut.
 
-Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, and in Tokyo he'd found out his ears were no good for a whole court in a gym like this. One sound, from one player, was different. He could still pick that out if he sat still, shut his eyes and listened for nothing else. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
+Shinzen's gym was big and loud, like Nekoma's, with two courts going at once, and in Tokyo he'd found out his ears were no good for a whole court in a gym like this. One sound, from one player, was different. He could still pick that out if he sat still, shut his eyes and listened for nothing else. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
 
 Their #9 was a second year, by his face, a little stocky. When the ball came off his arms it made a thicker sound, a *thud*, with something soft in it, as if it had hit him a fraction too far down on the wrists, a fraction late. It happened about one time in three, and the other five passers never made that sound at all.
 
@@ -3899,9 +3899,9 @@ Karasuno played four games that afternoon and lost all four, two of them by only
 
 Hinata and Kageyama ran the new quick in games, the way Coach had said, and it went into the net, a lot. In the evening, before dinner, the two of them went off to a corner of the main gym to run it again, eyes open, and counted out loud, and shouted at each other, and ran it again.
 
-Nagi played the wing for a whole set against Nekoma.
+Nagi played the wing for a whole set against Nekoma, in Tanaka's spot again, so that Tanaka's legs could rest for one game.
 
-It was his second whole set on the wing at this camp. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass,, and Kuroo passed it.
+It was his second whole set on the wing at this camp. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it.
 
 In the third game, against Fukurodani, Kageyama set him high and outside, and Nagi went up already knowing where the ball was going. He'd picked the line on his second step, because Akaashi, at the end of Fukurodani's block, was leaning in toward Hinata, and the line was open.
 
@@ -5043,7 +5043,7 @@ Ukai looked at them both, the two of them. Every evening since they'd started sh
 
 Asahi started on the wing. Ukai said, "How's the back?" and Asahi said, "Stiff. I can play," and Ukai looked at him a beat longer and said, "You tell me," and Asahi said, "I'll tell you," and Ukai nodded.
 
-Nagi went in for Asahi after Asahi's serve, the way he'd done in May, in June, in Tokyo. He'd play receive and defense for two rotations, and then go off, and Asahi would come back on for the front row.
+Nagi went in for Asahi after Asahi's serve, the way he'd done in June and in Tokyo. He'd play receive and defense for two rotations, and then go off, and Asahi would come back on for the front row.
 
 He'd stood across a net from Fukurodani on the first day in Tokyo and lost 17-25. He'd dug Bokuto for five nights in the third gym. He knew Akaashi's sets, the tight one for cross and the one that drifted out for line, and the high slow one for when Bokuto needed bringing back. He knew Bokuto turned in the air, and that he couldn't always stop it.
 
@@ -5643,7 +5643,7 @@ Nagi opened his eyes.
 
 Nagi looked up at the plane.
 
-There was an answer. A white shirt with a navy 5 on the back, in a gym in Sendai, the spring before the knee went, going up for a ball nobody else wanted.
+There was an answer. A white shirt with a navy 5 on the back, in a university gym the year before the knee went, with his hand up for a ball nobody else wanted.
 
 "KARASUNO!" Ukai's voice came up the hill, enormous. "IF YOU WANT MEAT, GET DOWN HERE BEFORE NEKOMA EATS IT!"
 

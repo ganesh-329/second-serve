@@ -2830,7 +2830,7 @@ His father looked at the price on the box. He took his wallet out and counted it
 
 "Knee pads," said his father again, to the man, and the man brought down a pair in black.
 
-On the way home, at the konbini by the shrine near the top of their hill, Nagi stopped. "One minute," he said, and went in, and came out with a cheap gray notebook with a plain cover, 120 yen. His father didn't ask.
+On the way home, at the konbini by the shrine halfway up their hill, Nagi stopped. "One minute," he said, and went in, and came out with a cheap gray notebook with a plain cover, 120 yen. His father didn't ask.
 
 They walked the rest of the way with the bag between them. At the top of the hill, outside the house with the dog, his father said, "Did you win?"
 
@@ -2988,7 +2988,7 @@ Tomorrow was Sunday. He set his alarm for 4:15, and looked at number 4 in the no
 
 **Continuity (ch 6)**
 
-- Rewrite Dec 17 (prompt 05, REVISE): H-103 (Ganesh's call), the search, H-106 (the konbini by the shrine near the top of their hill), GENIUS_GAP ladder line *Wall: 118/200.* under *Slow.*, and line fixes (Takeda-sensei "wasn't much taller than Hinata"; Dad "did the sum in his head"; "Hinata's cut in set 1"; the eyes guess now "these new eyes", given once).
+- Rewrite Dec 17 (prompt 05, REVISE): H-103 (Ganesh's call), the search, H-106 (the konbini by the shrine halfway up their hill; ch 16 agrees, Dec 17 final check), GENIUS_GAP ladder line *Wall: 118/200.* under *Slow.*, and line fixes (Takeda-sensei "wasn't much taller than Hinata"; Dad "did the sum in his head"; "Hinata's cut in set 1"; the eyes guess now "these new eyes", given once).
 - The search (NEW, H-103; SATOSHI.md): Saturday before dinner, the family computer on a low desk in the living-room corner beside the phone. Satoshi's oldest habit: he clicks the first V.League match over an hour long on a video site, any teams, four seasons old, filmed from the stands, one drum. He knows none of the players; paused at 19-17 on a hitter's shoulder (shirt number 4). He types Satoshi's club (the one that phoned after the rehab year): no volleyball club. The university: only a list of names a little like it. The setter's name: a stranger, a man of about fifty in a gray suit in front of an office building in Kobe, selling insurance to families and small businesses, same name in the same characters, a tie with small anchors. Mio calls him to dinner twice ("NAGI. Mom says now."). He closes the man's window, then the match, and goes to the table. No line says what it means; nobody names anyone; nobody sees; he never looks again (plants ch 54 "Nobody's heard of him"; Arc 4 continuity "nobody looks him up").
 - After dinner: his two hundred with the old volleyball from the hall cupboard at the side wall by the gas meter (ch 1), counting the clean ones under his breath; the number appears only in the notebook.
 - Revised Nov 14 (revision pass of ch 1 to 31). Title changed from "One touch". No status card.
@@ -7953,7 +7953,7 @@ On the bench, Takeda-sensei leaned over to Nagi with the face of a man who'd don
 
 "It's still a terrible name, sensei."
 
-"Isn't it wonderful?"
+"Isn't it wonderful?" He had Nekoma's team sheet on his clipboard, names and numbers, and he passed it along the bench. Nagi read it twice before he handed it back.
 
 Nagi wrote *The Battle at the Garbage Dump* in the margin of his notebook.
 
