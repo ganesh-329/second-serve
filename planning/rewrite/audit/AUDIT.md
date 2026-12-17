@@ -80,7 +80,7 @@ Canon results, places, ages and turning points moved, or a canon trigger was han
 
 - H-021 (ch 15): Yamaguchi's canon trip to Shimada now follows Nagi's pitch, and no note says why.
 - H-023 (ch 17): Noya makes Asahi apologize "for taking his spot", but against Seijoh the spot was Nagi's.
-- H-024 (ch 17): Thirteen jerseys, but a 2012 tournament roster may allow only twelve [unchecked].
+- H-024 (ch 17): **Not a hole (settled Dec 17).** High school federation score sheets allowed up to 14 players (Yamagata notice, April 2013; see RULES_2012.md, Players). Jersey 13 stays.
 - H-027 (ch 20, 27, 34): Nagi teaches Tanaka "Foot says cross. Hand says line.", and Tanaka later says "You taught me the foot thing"; Tanaka's straight is his own canon weapon, found much later.
 - H-035 (ch 25): The ch 25 Continuity block calls the 25-22 score invented; it is canon.
 - H-042 (ch 28): Kageyama's set-2 change comes from his own questions to Suga, where canon has Suga's advice.
@@ -159,7 +159,7 @@ Everything else: props, places, sky, medical handling, dropped promises, thin si
 - H-027: Tanaka's foot lesson (ch 20, 27, 34). Cut it, or shrink it to Nagi watching Tanaka's feet, so the line shot stays Tanaka's own.
 - H-055: Hinata's eyes-open ask. Keep Nagi's dinner line as the trigger and mark it, or let Hinata's own memory carry it.
 - H-102 to H-104: how far the Dec 17 rule (nobody from Satoshi's life exists in Nagi's world) reaches: the ch 52 "Sendai" and number details, the V.League tape, the Arc 4 plan hooks.
-- H-024 and H-105: two facts to settle. Whether a 2012 Miyagi roster takes thirteen (unchecked), and whether the bible or the book has the camp dates right.
+- H-024 and H-105: two facts to settle. H-024 is settled: not a hole (up to 14 on a high school score sheet; RULES_2012.md). Still open: whether the bible or the book has the camp dates right.
 
 ## Every open finding
 
@@ -190,7 +190,7 @@ Severity: Major / Minor / Cosmetic. Root: see the sections above. Sources: rows 
 | H-021 | Minor | Unexplained | 15 | R5 | Yamaguchi's canon trip to Shimada now follows Nagi's pitch, and no note says why. | Yamaguchi goes to Shimada alone first; Nagi finds out later and asks to join (or asks to learn only the toss from Yamaguchi). | CAN-09 |
 | H-022 | Cosmetic | Unexplained | 16 | R4 | Golden Week is written as one block; in 2012 May 1 and 2 were school days [memory]. | "the gap day in Golden Week, with school let out for the club camp" or drop "most of Japan". | CLK-10 |
 | H-023 | Minor | Unexplained | 17 | R5 | Noya makes Asahi apologize "for taking his spot", but against Seijoh the spot was Nagi's. | Asahi bows to Ennoshita, then turns to Nagi; Nagi: "It was Ennoshita-san's first." | SS-019 |
-| H-024 | Minor | Unexplained | 17 | R5 | Thirteen jerseys, but a 2012 tournament roster may allow only twelve [unchecked]. | [unsure of the 2012 Miyagi rule] One line before the prelims that Takeda registered twelve and Narita sits in the stands in his jersey, or confirm the rule allows thirteen. | U-17 |
+| H-024 | None | Not a hole (settled Dec 17) | 17 | R5 | Thirteen jerseys, but a 2012 tournament roster may allow only twelve. | No change: high school federation score sheets allowed up to 14 players (Yamagata notice, April 2013, rule 7.3.5.4 note; RULES_2012.md, Players). Jersey 13 stays. | U-17 |
 | H-025 | Minor | Confirmed | 18 | R2 | In the Nekoma match Kenma catches and holds the ball, again and again, and the notebook says so. | Kenma gets under the ball late and keeps his hands up an extra beat before it arrives, so the delay is before contact; notebook line to "He waits 1 beat to make me look." | MAT1-05 |
 | H-026 | Cosmetic | Unexplained | 19 | R1 | Nekoma won the rally, so Nekoma serve, yet Nagi walks to "the end line" as if he were serving. | "Nagi went back to his spot on the left". | MAT1-11 |
 | H-027 | Major | Confirmed | 20, 27, 34 | R5 | Nagi teaches Tanaka "Foot says cross. Hand says line.", and Tanaka later says "You taught me the foot thing"; Tanaka's straight is his own canon weapon, found much later. | Tanaka's comeback point is his own hard spike (canon); the ch 20 lesson goes or becomes Tanaka asking Nagi only to watch his feet; the line shot stays a camp goal Ukai sets. | CAN-01 |
