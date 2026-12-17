@@ -8,15 +8,15 @@ In the huddle, Hinata talked fast. Everybody else was drinking. Hinata had a bot
 
 Daichi smiled at him. "That's a real weapon, Hinata."
 
-Sho stood at the back of the huddle with a towel around his neck, watching Kageyama. Kageyama was looking down at his own hands while Hinata talked, turning them over.
+Nagi stood at the back of the huddle with a towel around his neck, watching Kageyama. Kageyama was looking down at his own hands while Hinata talked, turning them over.
 
-Sho drank. The water had gone warm.
+Nagi drank. The water had gone warm.
 
 ---
 
 After the timeout Kageyama's next serve went long, 18-16. Seijoh's server put his into the net, 19-16, and Tanaka went back to serve and put two in a row deep into the corner, hard and flat and angry, and Seijoh passed both of them off the court. He served the third into the net, 21-17, and stood at the end line with both hands on his head, saying something to himself that Daichi pretended not to hear.
 
-Seijoh came back with two straight points off their right side, both over a block Sho got to late, with his hands still rising when the ball went past them. Then Daichi got a high ball on the right and put it off the tape and down, 22-19, and Tsukishima went back to serve.
+Seijoh came back with two straight points off their right side, both over a block Nagi got to late, with his hands still rising when the ball went past them. Then Daichi got a high ball on the right and put it off the tape and down, 22-19, and Tsukishima went back to serve.
 
 His first serve Seijoh passed badly, straight back over the net, and Hinata put the overpass down. 23-19. His second hit the tape, rolled along it, and fell on Seijoh's side, and Tsukishima looked at it as if it had embarrassed him. 24-19.
 
@@ -24,35 +24,35 @@ Set point. The careful setter did something that wasn't careful for once. He set
 
 24-20.
 
-Then Seijoh's server went at Sho.
+Then Seijoh's server went at Nagi.
 
 The first one came hard and flat at his left hip. He got his arms to it and it went up, a little toward the net, and Kageyama ran it down and set Daichi, and Seijoh's libero dug Daichi's hit, and their opposite put the return into the gap behind Hinata. 24-21.
 
-The server went at him again. Sho stood in his strip and watched the toss and knew his legs were slow before he'd moved them. It took the tape on its way over and dropped, and he lunged for it, and Daichi lunged for it from the other side, and it landed in the space between their two sets of arms, closer to his.
+The server went at him again. Nagi stood in his strip and watched the toss and knew his legs were slow before he'd moved them. It took the tape on its way over and dropped, and he lunged for it, and Daichi lunged for it from the other side, and it landed in the space between their two sets of arms, closer to his.
 
 24-22.
 
-Sho stayed down on one knee for a breath longer than he needed. His thighs had gone from humming to a dull steady ache, the kind that meant there were not many good jumps left in them. When he got up, his left knee wanted to come up last. He made it come up first.
+Nagi stayed down on one knee for a breath longer than he needed. His thighs had gone from humming to a dull steady ache, the kind that meant there were not many good jumps left in them. When he got up, his left knee wanted to come up last. He made it come up first.
 
 Kageyama walked past him toward the net, and stopped.
 
-"Can you go?" Kageyama said. He said it low, to the floor, and it took Sho a beat to understand that he was asking about Sho's legs.
+"Can you go?" Kageyama said. He said it low, to the floor, and it took Nagi a beat to understand that he was asking about Nagi's legs.
 
-"Once," said Sho. "One good one."
+"Once," said Nagi. "One good one."
 
-Kageyama looked across the net, at the pale boy, who was standing in front of Sho's lane on the left, and at Kindaichi in the middle, back in the front row again.
+Kageyama looked across the net, at the pale boy, who was standing in front of Nagi's lane on the left, and at Kindaichi in the middle, back in the front row again.
 
 "Run it," Kageyama said. "All the way. Like it's yours."
 
 He went to his spot.
 
-Seijoh served. It came to Daichi, and Daichi passed it high and perfect into the setter's spot. Sho was already going. He ran his full approach on the left with everything his legs had left, the long last step, arms back, and he made his eyes go to Kageyama's hands and his whole body say *me, me, it's mine.*
+Seijoh served. It came to Daichi, and Daichi passed it high and perfect into the setter's spot. Nagi was already going. He ran his full approach on the left with everything his legs had left, the long last step, arms back, and he made his eyes go to Kageyama's hands and his whole body say *me, me, it's mine.*
 
 The pale boy jumped with him.
 
-He jumped properly, for the first time in the match, a real jump, high, with his arms out over the net and his eyes on Sho. Whatever he'd been saving his legs for, he spent one on Sho.
+He jumped properly, for the first time in the match, a real jump, high, with his arms out over the net and his eyes on Nagi. Whatever he'd been saving his legs for, he spent one on Nagi.
 
-Sho was at the top of the best jump he had left, with his arm back, when he heard the sound to his right. The small flat slap of a ball hitting a palm.
+Nagi was at the top of the best jump he had left, with his arm back, when he heard the sound to his right. The small flat slap of a ball hitting a palm.
 
 Kageyama had set Hinata.
 
@@ -60,15 +60,15 @@ Hinata had gone, eyes shut, before Kageyama's hands had touched the ball, and Ki
 
 25-22.
 
-Sho came down on both feet, and his legs folded, and he sat down on the floor of Aoba Johsai's gym with his arms on his knees and laughed.
+Nagi came down on both feet, and his legs folded, and he sat down on the floor of Aoba Johsai's gym with his arms on his knees and laughed.
 
-Across the net, the pale boy landed a meter from him, on his own side, and looked at the ball, and at Hinata, and then down at Sho.
+Across the net, the pale boy landed a meter from him, on his own side, and looked at the ball, and at Hinata, and then down at Nagi.
 
-"Tch," he said, to nobody. It was the most effort Sho had heard him put into anything.
+"Tch," he said, to nobody. It was the most effort Nagi had heard him put into anything.
 
 One set each.
 
-Hinata ran a lap of their half of the court, yelling. Tanaka chased him. Daichi let them. On the second time around, Hinata stopped in front of Sho, who was still on the floor, and grabbed both his hands and pulled. Sho came up about halfway and stuck there.
+Hinata ran a lap of their half of the court, yelling. Tanaka chased him. Daichi let them. On the second time around, Hinata stopped in front of Nagi, who was still on the floor, and grabbed both his hands and pulled. Nagi came up about halfway and stuck there.
 
 "They jumped with YOU!" Hinata said. "The sleepy one jumped! Did you see? He went right up!"
 
@@ -80,7 +80,7 @@ Hinata ran a lap of their half of the court, yelling. Tanaka chased him. Daichi 
 
 "What it's like!" Hinata was still holding his hands, bouncing on his toes, his face bright red. "Everybody goes with you, and you don't even get the ball, and it's still yours! It's the best!"
 
-Sho got the rest of the way up. His thighs told him exactly what they thought of it.
+Nagi got the rest of the way up. His thighs told him exactly what they thought of it.
 
 "My legs are gone," he said.
 
@@ -88,7 +88,7 @@ Sho got the rest of the way up. His thighs told him exactly what they thought of
 
 ---
 
-At the bench, Sho took two bottles out of the crate. He twisted the cap of each one open and shut again, the way it had been done for him, and gave one to Ennoshita.
+At the bench, Nagi took two bottles out of the crate. He twisted the cap of each one open and shut again, the way it had been done for him, and gave one to Ennoshita.
 
 Ennoshita looked at the bottle. He tried the cap with his thumb. It turned.
 
@@ -102,7 +102,7 @@ He drank. "You came down on both feet. On the one off his fingers."
 
 Ennoshita nodded and turned the towel over on his knee.
 
-Sho sat down beside him. It was the first time he'd sat down since the set started, and his legs went on aching as if they hadn't noticed.
+Nagi sat down beside him. It was the first time he'd sat down since the set started, and his legs went on aching as if they hadn't noticed.
 
 "Ennoshita-san," he said. "Before the set. Captain looked at you."
 
@@ -114,7 +114,7 @@ Ennoshita drank again, and screwed the cap back on, and looked at the court, whe
 
 "You'd only just found it," he said. "The left side. It'd be a waste." He turned the bottle around in his hands. "And I'd have had to warm up again."
 
-Sho looked at him. Ennoshita's face was as half asleep as it always was.
+Nagi looked at him. Ennoshita's face was as half asleep as it always was.
 
 "Thank you, senpai."
 
@@ -122,7 +122,7 @@ Sho looked at him. Ennoshita's face was as half asleep as it always was.
 
 On Ennoshita's other side, Sugawara had watched all of it with his chin on his hand.
 
-"He's been watching your feet all set, you know," Sugawara said to Sho. "Just your feet."
+"He's been watching your feet all set, you know," Sugawara said to Nagi. "Just your feet."
 
 "Suga-san."
 
@@ -132,7 +132,7 @@ On Ennoshita's other side, Sugawara had watched all of it with his chin on his h
 
 Then the screaming started.
 
-It came from the balcony. Girls, maybe ten of them, all at once, leaning over the rail and waving. Sho looked up, and then followed their eyes down to the doorway.
+It came from the balcony. Girls, maybe ten of them, all at once, leaning over the rail and waving. Nagi looked up, and then followed their eyes down to the doorway.
 
 A tall boy in a Seijoh jacket had just walked in. Brown hair, arranged. He waved up at the balcony with both hands and a huge smile, and the screaming got louder. When he took the jacket off, he had a green bib on over his T-shirt, and the number on it was 13.
 
@@ -164,16 +164,16 @@ Oikawa started stretching on the sideline behind the Seijoh bench, chatting to K
 
 His eyes went to Kageyama first, and stayed there, and the smile didn't change at all, which was worse than if it had.
 
-Then they moved along the line. Hinata. Tanaka. Daichi. Tsukishima. They went over Sho without stopping, the way you'd skim the name of a stranger in a list.
+Then they moved along the line. Hinata. Tanaka. Daichi. Tsukishima. They went over Nagi without stopping, the way you'd skim the name of a stranger in a list.
 
 Then they came back.
 
-It was a small, polite, curious look. It went to Sho's face, and then down to his legs, and then back up, and Oikawa smiled at him exactly the way he'd smiled at the balcony.
+It was a small, polite, curious look. It went to Nagi's face, and then down to his legs, and then back up, and Oikawa smiled at him exactly the way he'd smiled at the balcony.
 
-Sho looked back at him. The back of his neck prickled, once.
+Nagi looked back at him. The back of his neck prickled, once.
 
-*He watches like I do,* Sho thought.
+*He watches like I do,* Nagi thought.
 
 Satoshi had looked at people like that through a monitor, with his thumb on the rewind button: a quick, friendly pass over a whole team, to see who would break first.
 
-Oikawa stood up, and stretched his arms over his head, and went to take a ball from the cart. Sho sat back down on the bench next to Ennoshita, and his legs went on aching, and he watched Oikawa's hands.
+Oikawa stood up, and stretched his arms over his head, and went to take a ball from the cart. Nagi sat back down on the bench next to Ennoshita, and his legs went on aching, and he watched Oikawa's hands.

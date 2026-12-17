@@ -1,12 +1,12 @@
 # The staff room
 
-At lunch on the seventh day Ukai stopped beside Sho's chair with his tray.
+At lunch on the seventh day Ukai stopped beside Nagi's chair with his tray.
 
 "Nekomata-sensei wants you," he said. "Half an hour, after you've eaten. The staff room. He's got tape. Half an hour. Then you come back to me."
 
 "Yes, Coach."
 
-Ukai went on to his seat. Tanaka, opposite, leaned over his rice and said in a low thrilled voice, "Nekoma's coach? What did you DO?" and Sho said he didn't know, which was true.
+Ukai went on to his seat. Tanaka, opposite, leaned over his rice and said in a low thrilled voice, "Nekoma's coach? What did you DO?" and Nagi said he didn't know, which was true.
 
 ---
 
@@ -16,29 +16,29 @@ It was a small room on the ground floor of Shinzen's main building, with a long 
 
 Kenma sat on the floor in the corner, against the wall, with his console on his knees.
 
-Kenma looked up when Sho came in behind Nekomata. He looked at Sho's face, then down at Sho's feet, and went back to the console.
+Kenma looked up when Nagi came in behind Nekomata. He looked at Nagi's face, then down at Nagi's feet, and went back to the console.
 
 "Kozume likes it in here," said Nekomata, pulling out two chairs in front of the television. "It's cool and nobody shouts. Sit."
 
-Sho sat. Nekomata sat beside him with the remote, a small old man in a cardigan who smelled of mint sweets and the gym, and pressed play.
+Nagi sat. Nekomata sat beside him with the remote, a small old man in a cardigan who smelled of mint sweets and the gym, and pressed play.
 
 ---
 
-It was Karasuno against Ubugawa, yesterday's first game, filmed high and from the side. One of Nekoma's first years had been up in the gallery with the camera; Sho remembered seeing him there, a small boy with his elbows on the rail.
+It was Karasuno against Ubugawa, yesterday's first game, filmed high and from the side. One of Nekoma's first years had been up in the gallery with the camera; Nagi remembered seeing him there, a small boy with his elbows on the rail.
 
 "Their #1," said Nekomata. "Watch him."
 
-On the screen Sho watched himself, a small figure in black at the end line, serve a plain float at #1's chest. #1 passed it, and then had to turn and run out to the antenna, late, and Ubugawa's setter looked at him and set the middle instead.
+On the screen Nagi watched himself, a small figure in black at the end line, serve a plain float at #1's chest. #1 passed it, and then had to turn and run out to the antenna, late, and Ubugawa's setter looked at him and set the middle instead.
 
 Nekomata paused it.
 
 "Why him?"
 
-"So he has to pass," said Sho. "Then he's late to hit."
+"So he has to pass," said Nagi. "Then he's late to hit."
 
 "Hm." Play. "And this."
 
-Then the soft block, from the side. Sho watched himself wait at the net, a beat and a half, his hands up and his knees bent, and then go up late with his hands angled back, and the ball go up off them into his own court, to Nishinoya.
+Then the soft block, from the side. Nagi watched himself wait at the net, a beat and a half, his hands up and his knees bent, and then go up late with his hands angled back, and the ball go up off them into his own court, to Nishinoya.
 
 "Who taught you to wait?"
 
@@ -54,13 +54,13 @@ He took the tape out and put another in.
 
 ---
 
-This one Sho hadn't played in. Fukurodani against Shinzen, from the third day, the same high angle.
+This one Nagi hadn't played in. Fukurodani against Shinzen, from the third day, the same high angle.
 
 Nekomata played a few seconds, a serve going up, a pass coming off somebody's arms, and paused it with the ball in the air.
 
 "Well?"
 
-"Middle," said Sho. "Akaashi-san's hips are square and their middle's already in the air."
+"Middle," said Nagi. "Akaashi-san's hips are square and their middle's already in the air."
 
 Play. Middle.
 
@@ -82,39 +82,39 @@ Tip.
 
 Line.
 
-It went on. Nekomata paused, and Sho called it, and Nekomata played, and it was right, and right, and once wrong, and right. Somewhere around the eighth call Sho noticed that he was sitting forward on the chair with his elbows on his knees and his chin out toward the little screen, and that the room had gone quiet apart from the air conditioner, and that he was enjoying himself. Enjoying it the way he'd enjoyed it for eight years, alone, at night, with a cold coffee going colder beside the keyboard.
+It went on. Nekomata paused, and Nagi called it, and Nekomata played, and it was right, and right, and once wrong, and right. Somewhere around the eighth call Nagi noticed that he was sitting forward on the chair with his elbows on his knees and his chin out toward the little screen, and that the room had gone quiet apart from the air conditioner, and that he was enjoying himself. Enjoying it the way he'd enjoyed it for eight years, alone, at night, with a cold coffee going colder beside the keyboard.
 
 His thumb was moving against his knee, a small movement back and forth. He looked down at it. It was the movement his thumb made on a rewind button.
 
 He sat back in the chair and put both hands flat on his thighs.
 
-Nekomata had paused the tape again with the ball in the air, and this time he was looking sideways at Sho.
+Nekomata had paused the tape again with the ball in the air, and this time he was looking sideways at Nagi.
 
 "You'd make a fine analyst," said Nekomata.
 
 In the corner, Kenma's console made a small chiming sound and stopped, as if he'd paused it too.
 
-"Thank you, sir," said Sho. "I'd rather play."
+"Thank you, sir," said Nagi. "I'd rather play."
 
 Nekomata looked at him a little longer. Then he smiled, all his wrinkles at once, and pressed the button, and the screen went blue.
 
-"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I told my boys that lookers get tired. Watching takes it out of you." He glanced at Sho's face, at his eyes, the way a doctor does. "You don't look tired."
+"Good," he said. "So would I, at your age." He started winding the cable around his hand. "In Tokyo I told my boys that lookers get tired. Watching takes it out of you." He glanced at Nagi's face, at his eyes, the way a doctor does. "You don't look tired."
 
 "I'm not, sir."
 
 "Hm," said Nekomata, and put the camcorder in its case. "Half an hour. I promised your coach. Off you go."
 
-Sho stood up and bowed. At the door he heard Kenma's voice from the corner, flat, with his eyes still on the console.
+Nagi stood up and bowed. At the door he heard Kenma's voice from the corner, flat, with his eyes still on the console.
 
 "Your stop's different."
 
-Sho turned around.
+Nagi turned around.
 
 "It used to be a dot," said Kenma. "Now it's a circle. I know you'll stop somewhere in it. I don't know where." He pressed a button. "It's annoying."
 
-"Thank you," said Sho.
+"Thank you," said Nagi.
 
-"You say that a lot," said Kenma, still playing, and Sho went out into the heat.
+"You say that a lot," said Kenma, still playing, and Nagi went out into the heat.
 
 ---
 
@@ -122,15 +122,15 @@ Karasuno played four games that afternoon and lost all four, two of them by only
 
 Hinata and Kageyama ran the new quick in games, the way Coach had said, and it went into the net, a lot. In the evening, before dinner, the two of them went off to a corner of the main gym to run it again, eyes open, and counted out loud, and shouted at each other, and ran it again.
 
-Sho played the wing for a whole set against Nekoma.
+Nagi played the wing for a whole set against Nekoma.
 
-It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Sho's corner on purpose, and never sent it anywhere Sho had crossed out, either.
+It was the second whole set of his life on the wing. He hit nine balls. Three of them went in, two were dug by Yaku as if Yaku had been told about them in advance, two were blocked, and two went out because he swung harder than the set deserved. He served Kuroo, to make Kuroo pass, and Kuroo passed it and grinned at him through the net and called him "Notebook" in a voice that meant he'd liked it. Kenma never sent a ball into Nagi's corner on purpose, and never sent it anywhere Nagi had crossed out, either.
 
-In the third game, against Fukurodani, Kageyama set him high and outside, and Sho went up already knowing where the ball was going. He'd picked the line on his second step, because Akaashi, at the end of Fukurodani's block, was leaning in toward Hinata, and the line was open.
+In the third game, against Fukurodani, Kageyama set him high and outside, and Nagi went up already knowing where the ball was going. He'd picked the line on his second step, because Akaashi, at the end of Fukurodani's block, was leaning in toward Hinata, and the line was open.
 
 At the top, Akaashi slid one step back along the net and put both hands into the line.
 
-Sho hit the ball straight into them. It came back down at his feet before he'd landed.
+Nagi hit the ball straight into them. It came back down at his feet before he'd landed.
 
 He stood and looked at the spot on the floor where it had hit. He'd made up his mind before he jumped, and it had shown all the way up, in his hips and his shoulders and the way his arm came through. Akaashi had read it in one step.
 

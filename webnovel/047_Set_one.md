@@ -1,6 +1,6 @@
 # Set 1
 
-Sho had the bottles out of the carrier before the starters got to the bench. He put them into hands as they came in. Daichi drank with his eyes on the far side of the court. Asahi held his against his chest with the cap still on and kept looking up at the seats, where the ball off Oikawa's forearms had gone. Nishinoya waved his away. He was behind Ukai, telling Asahi how loud the hit had been.
+Nagi had the bottles out of the carrier before the starters got to the bench. He put them into hands as they came in. Daichi drank with his eyes on the far side of the court. Asahi held his against his chest with the cap still on and kept looking up at the seats, where the ball off Oikawa's forearms had gone. Nishinoya waved his away. He was behind Ukai, telling Asahi how loud the hit had been.
 
 "Right over his head! Did you hear it? The whole building went *oh*!"
 
@@ -48,9 +48,9 @@ Ukai rubbed his jaw. "This early, though. If he's worked it out, why tell us?"
 
 "He was high because he left when you left. Oikawa put a hand on his shoulder and pointed at the ceiling, so he jumped. Expect him up there again."
 
-*They sat behind our bench yesterday,* thought Sho. *Oikawa said so at the sink.* And for two days they'd heard Hinata yell before every quick, the same as everyone in the building. Sho had stopped noticing the yelling weeks ago. Kageyama had noticed what Oikawa did with it.
+*They sat behind our bench yesterday,* thought Nagi. *Oikawa said so at the sink.* And for two days they'd heard Hinata yell before every quick, the same as everyone in the building. Nagi had stopped noticing the yelling weeks ago. Kageyama had noticed what Oikawa did with it.
 
-Hinata stood there with his mouth open and water running off his chin. Sho held out a towel. Hinata took it and scrubbed his whole face and gave it back wet.
+Hinata stood there with his mouth open and water running off his chin. Nagi held out a towel. Hinata took it and scrubbed his whole face and gave it back wet.
 
 "Then that's good," he said, coming out of it. "Right? Kageyama said so. The more they look at me, the better a decoy I am."
 
@@ -80,9 +80,9 @@ Kageyama looked at him. "...Un."
 
 "It missed a lot more back then. But I took it!" Nishinoya hit his own chest. "So leave it to me. Let him serve at me all day. I'll take every single one."
 
-"Okay, Noya," said Daichi. He gave Sho his empty bottle and looked around the circle. "Receive first. Like last night. Get it up and give it to Kageyama. We worry about the rest after that."
+"Okay, Noya," said Daichi. He gave Nagi his empty bottle and looked around the circle. "Receive first. Like last night. Get it up and give it to Kageyama. We worry about the rest after that."
 
-The whistle went. They walked back on, and Sho picked up what they'd left behind: Tsukishima's bottle, Tanaka's, Asahi's with one mouthful gone. Kageyama was the last one on. He went to his spot and stood there looking across the net at Kindaichi, who was looking at Hinata.
+The whistle went. They walked back on, and Nagi picked up what they'd left behind: Tsukishima's bottle, Tanaka's, Asahi's with one mouthful gone. Kageyama was the last one on. He went to his spot and stood there looking across the net at Kindaichi, who was looking at Hinata.
 
 ---
 
@@ -104,7 +104,7 @@ Takeda-sensei had his notebook open on his knee. "The path?" He looked from Kage
 
 On the scoreboard Seijoh was ahead by three.
 
-The next rally Tanaka hit a cross past the end of the block and yelled so loud the bench jumped. Yamaguchi laughed out loud. Ennoshita clapped twice, hard. Tanaka came down with both fists up and pointed at the bench, and Sho put his own fist up, because it seemed like the thing to do.
+The next rally Tanaka hit a cross past the end of the block and yelled so loud the bench jumped. Yamaguchi laughed out loud. Ennoshita clapped twice, hard. Tanaka came down with both fists up and pointed at the bench, and Nagi put his own fist up, because it seemed like the thing to do.
 
 Karasuno served and lost the serve right back. Kageyama was in the front row now, and Hinata had rotated into the back row, so Kageyama had only two hitters in front with him, and Seijoh's blockers knew it. He took the second ball off the net and tried a dump, and Seijoh's other tall middle came across and blocked it flat. Oikawa watched from under the net with his head a little to one side. Kageyama's face stayed the same. His ears had gone red.
 
@@ -166,7 +166,7 @@ It went at Tanaka a third time. He got it up, and Kageyama ran it down at the si
 
 Nobody answered him. Suga's hands had gone flat on his knees. "He's thinking about the pass now," he said. "Even when he's hitting. You can see it."
 
-*Seven mornings,* thought Sho. *He was at the gym before me every one of them.*
+*Seven mornings,* thought Nagi. *He was at the gym before me every one of them.*
 
 He didn't look at Ukai. If Ukai put him in for Tanaka now, the next serve would come at him instead, and he knew what his arms did with a ball like that.
 
@@ -186,7 +186,7 @@ Hinata closed his mouth. Ukai looked at Tanaka a while.
 
 "...Okay."
 
-Sho had a bottle held out. Tanaka took it and drank half of it standing up, and Ennoshita put a towel over his head. Tanaka kept it on.
+Nagi had a bottle held out. Tanaka took it and drank half of it standing up, and Ennoshita put a towel over his head. Tanaka kept it on.
 
 "Tanaka," said Ukai. "You don't have to get it all back in one swing. Hit it where they aren't. Get your pass up, that's your whole job for now."
 
@@ -202,16 +202,16 @@ The towel came up off Tanaka's face. "Oi! I can take my own, I'm not..." He stop
 
 "...Yeah," said Tanaka, from under the towel. "Do that."
 
-The whistle went. Tanaka stood, pulled the towel off and held it out, and Sho took it. It was wet all the way through.
+The whistle went. Tanaka stood, pulled the towel off and held it out, and Nagi took it. It was wet all the way through.
 
 "Kiyose."
 
 "Yes?"
 
-Tanaka opened his mouth and shut it. He hit Sho on the shoulder with the flat of his hand, once, and went back on.
+Tanaka opened his mouth and shut it. He hit Nagi on the shoulder with the flat of his hand, once, and went back on.
 
 Oikawa served him again.
 
 Tanaka took it on his chest. It was not a good pass. It went up crooked and high, and Hinata ran after it and got his hands under it just before it crossed the net, and Kageyama put it over. Oikawa chased it down on the other side. Seijoh's libero put it up for the number 3, who hit it hard cross-court. Nishinoya was under it. He got it to Kageyama, and Kageyama put it up high on the left.
 
-Tanaka was coming in. Sho saw his feet before he saw the ball. They were pointed across the court, at the cross, and the block went up for the cross.
+Tanaka was coming in. Nagi saw his feet before he saw the ball. They were pointed across the court, at the cross, and the block went up for the cross.

@@ -16,7 +16,7 @@ Hinata landed and stared at it.
 
 "YOU DID IT!" Bokuto picked Hinata up around the middle and swung him in a circle. "THAT'S IT! THAT'S THE ONE!"
 
-On the stage, Sho found he was grinning so hard his face ached.
+On the stage, Nagi found he was grinning so hard his face ached.
 
 Tsukishima stood at the net and looked at the ball by the post, and then at Hinata, being swung around, and pushed his glasses up, and one corner of his mouth started to go up before he stopped it.
 
@@ -26,15 +26,15 @@ A few minutes later Tsukishima came down from a block and said, to nobody in par
 
 "NO!" said Bokuto. "We're not done! It's two games to two! We need a decider!" He looked around the gym wildly, at the empty half of the floor, at the door, at the stage.
 
-His eyes landed on Sho.
+His eyes landed on Nagi.
 
 "13! You're a cat now!"
 
-Sho looked at Tsukishima, who was putting on his tracksuit top beside the stage.
+Nagi looked at Tsukishima, who was putting on his tracksuit top beside the stage.
 
 "Go on," said Tsukishima, zipping it up. "He won't shut up otherwise."
 
-Sho got down off the stage and walked onto the court and stood at the net in Tsukishima's place, on Tsukishima's side, across from Hinata.
+Nagi got down off the stage and walked onto the court and stood at the net in Tsukishima's place, on Tsukishima's side, across from Hinata.
 
 ---
 
@@ -50,31 +50,31 @@ Akaashi served. Kuroo passed, Lev set it, high and drifting and much too far off
 
 Akaashi's next serve went off Lev's arms into the net. 0-2.
 
-Akaashi served at Sho, a float that dipped at the end, and Sho saw the toss and the shoulder and moved his feet first, while he was still watching. He stopped where the ball was going to land and watched it all the way onto his arms. It went up, soft, to Lev. Lev set it to Sho at the left.
+Akaashi served at Nagi, a float that dipped at the end, and Nagi saw the toss and the shoulder and moved his feet first, while he was still watching. He stopped where the ball was going to land and watched it all the way onto his arms. It went up, soft, to Lev. Lev set it to Nagi at the left.
 
-It was too tight to the net. Bokuto was there. Sho went up into it with his whole arm, and at the last instant took some of the arm off it, and rolled it over Bokuto's hands toward the back corner, deep, where nobody was.
+It was too tight to the net. Bokuto was there. Nagi went up into it with his whole arm, and at the last instant took some of the arm off it, and rolled it over Bokuto's hands toward the back corner, deep, where nobody was.
 
-Akaashi was there. Of course Akaashi was there; he'd seen Sho take the arm off, from all the way back. He dug it up, and Hinata ran under it and pushed it back over, and Kuroo dug that, and the rally went on, and on, the ball going over the net six times, until Bokuto finally hit one so hard it went through Lev's hands and into the curtain.
+Akaashi was there. Of course Akaashi was there; he'd seen Nagi take the arm off, from all the way back. He dug it up, and Hinata ran under it and pushed it back over, and Kuroo dug that, and the rally went on, and on, the ball going over the net six times, until Bokuto finally hit one so hard it went through Lev's hands and into the curtain.
 
-0-3. Sho stood at the net, breathing hard, and looked at the curtain, which had two dents in it now.
+0-3. Nagi stood at the net, breathing hard, and looked at the curtain, which had two dents in it now.
 
 He was late on Hinata.
 
-He'd known he would be. Hinata was faster than anything he'd stood in front of, Bokuto included, and too fast for his crossing-out. On a full court, behind a block, with Yaku's feet and Ikkei's way of reading, he could get there. Here, with only three on each side, Hinata was off the ground before Sho had finished crossing anything out, and the ball was down before Sho's heels were.
+He'd known he would be. Hinata was faster than anything he'd stood in front of, Bokuto included, and too fast for his crossing-out. On a full court, behind a block, with Yaku's feet and Ikkei's way of reading, he could get there. Here, with only three on each side, Hinata was off the ground before Nagi had finished crossing anything out, and the ball was down before Nagi's heels were.
 
 "HA!" said Hinata, landing.
 
-Sho got up off the floor.
+Nagi got up off the floor.
 
-A few rallies later they'd rotated; Sho was at the back now, behind Kuroo and Lev. He tried crossing Hinata out faster and was late again. The time after that, he gave up crossing Hinata out at all and just stood where Hinata had hit the last two, and Hinata hit it somewhere else, and Sho sat down on the floor where the ball had landed and stayed there, looking at the spot, until Lev asked if he was all right.
+A few rallies later they'd rotated; Nagi was at the back now, behind Kuroo and Lev. He tried crossing Hinata out faster and was late again. The time after that, he gave up crossing Hinata out at all and just stood where Hinata had hit the last two, and Hinata hit it somewhere else, and Nagi sat down on the floor where the ball had landed and stayed there, looking at the spot, until Lev asked if he was all right.
 
 He dug two of Bokuto's, standing at the edge of Kuroo's shadow. He blocked nothing all game, and of the four balls he hit, one went in. The Owls won it 15-9, and Bokuto ran a lap of the half court with his arms out like an aeroplane.
 
-Kuroo came over and stood beside Sho at the net post, getting his breath back, and watched Bokuto go around.
+Kuroo came over and stood beside Nagi at the net post, getting his breath back, and watched Bokuto go around.
 
 "You're different tonight, notebook," said Kuroo.
 
-"Am I?" said Sho.
+"Am I?" said Nagi.
 
 Kuroo tilted his head and looked at him sideways, trying to work out how. Then he gave up.
 
@@ -84,13 +84,13 @@ Kuroo tilted his head and looked at him sideways, trying to work out how. Then h
 
 Daichi came to the door at 10:15.
 
-He stood in the doorway with the corridor light behind him, the way he stood at the gym door at Karasuno at the end of evening practice, and looked at them all: at Hinata, who'd just been put down by Bokuto and was still vibrating; at Sho, sitting on the floor against the net post; at Tsukishima, who had apparently been leaving for fifteen minutes.
+He stood in the doorway with the corridor light behind him, the way he stood at the gym door at Karasuno at the end of evening practice, and looked at them all: at Hinata, who'd just been put down by Bokuto and was still vibrating; at Nagi, sitting on the floor against the net post; at Tsukishima, who had apparently been leaving for fifteen minutes.
 
 "Lights out," said Daichi, "was at ten."
 
 "Daichi-san!" Hinata ran at him. "Daichi-san! I did a feint! A real one! Over Tsukishima!"
 
-"Tell me tomorrow," said Daichi. "Bed." His eyes went past Hinata to Sho on the floor. "You too, Kiyose."
+"Tell me tomorrow," said Daichi. "Bed." His eyes went past Hinata to Nagi on the floor. "You too, Kiyose."
 
 "Yes, Captain."
 

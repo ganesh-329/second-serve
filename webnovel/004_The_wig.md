@@ -1,6 +1,6 @@
 # The wig
 
-Sho got to the second gym at 6:50 a.m. with his form, a red nose, and a plan.
+Nagi got to the second gym at 6:50 a.m. with his form, a red nose, and a plan.
 
 The plan was to be polite to everyone older than him and get on the court.
 
@@ -12,27 +12,27 @@ It was cold. The cherry trees along the fence were still buds, and the concrete 
 
 Hinata and Kageyama. Hinata had his school bag still on one shoulder. Kageyama had a carton of milk in his hand with the straw already in.
 
-Sugawara saw Sho in the doorway and lifted a hand. "Kiyose! You came." He turned to the boy beside him, who was broad across the shoulders and had very short hair and the calm face of somebody who'd already heard this argument several times since 6:30. "Daichi. This is the one from yesterday. The face."
+Sugawara saw Nagi in the doorway and lifted a hand. "Kiyose! You came." He turned to the boy beside him, who was broad across the shoulders and had very short hair and the calm face of somebody who'd already heard this argument several times since 6:30. "Daichi. This is the one from yesterday. The face."
 
-"Good morning," said Sho, and bowed. "Kiyose Sho. 1-5. Thank you for yesterday, Sugawara-san."
+"Good morning," said Nagi, and bowed. "Kiyose Nagi. 1-5. Thank you for yesterday, Sugawara-san."
 
 "How's the nose?"
 
 "Purple."
 
-The broad one held out his hand, and Sho gave him the form. Sawamura Daichi, captain, third year. He read it from the top, all the way down. At the bottom he stopped.
+The broad one held out his hand, and Nagi gave him the form. Sawamura Daichi, captain, third year. He read it from the top, all the way down. At the bottom he stopped.
 
 "'Position,'" he read out. "'Ace.'"
 
 Hinata spun around. "ACE?"
 
-The third person by the net, a second year with a shaved head and his practice shirt sleeves rolled to the shoulder, came over and read the form across Daichi's arm. Then he looked up at Sho, and came closer, and closer, until his face was about a hand's width from Sho's and tilted to one side, with his eyebrows pulled down and his mouth pulled up.
+The third person by the net, a second year with a shaved head and his practice shirt sleeves rolled to the shoulder, came over and read the form across Daichi's arm. Then he looked up at Nagi, and came closer, and closer, until his face was about a hand's width from Nagi's and tilted to one side, with his eyebrows pulled down and his mouth pulled up.
 
 "Oi," he said. "First year. You think you can walk in here and be the ace?"
 
-Sho had seen that face before, in a lot of university locker rooms, on second years who'd been waiting their turn.
+Nagi had seen that face before, in a lot of university locker rooms, on second years who'd been waiting their turn.
 
-"I'd like to be," Sho said.
+"I'd like to be," Nagi said.
 
 "You'd LIKE to be?"
 
@@ -42,7 +42,7 @@ The face held. Then something went out of it.
 
 "...I'm not technically the ace."
 
-"Oh." Sho bowed. "Sorry. You looked like him."
+"Oh." Nagi bowed. "Sorry. You looked like him."
 
 The second year stared at him. His ears went red at the tops. He turned around, walked three steps away and stood facing the wall with his arms folded.
 
@@ -52,21 +52,21 @@ The second year stared at him. His ears went red at the tops. He turned around, 
 
 "I CAN HEAR YOU, SUGA-SAN."
 
-Hinata had come all the way across the court. He stood in front of Sho, very close, and looked up at him with his chin out.
+Hinata had come all the way across the court. He stood in front of Nagi, very close, and looked up at him with his chin out.
 
 "I'm going to be the ace," he said. "I told you."
 
-"I know," said Sho. "You said."
+"I know," said Nagi. "You said."
 
 "So you can't."
 
 "I'd still like to."
 
-Hinata looked at Daichi as if Daichi might rule on it. Daichi was folding Sho's form in half along its old crease.
+Hinata looked at Daichi as if Daichi might rule on it. Daichi was folding Nagi's form in half along its old crease.
 
 "Any experience, Kiyose?"
 
-"In a past life," said Sho.
+"In a past life," said Nagi.
 
 Daichi laughed. It was a short, real laugh. He put the form in his jacket pocket.
 
@@ -82,19 +82,19 @@ Kageyama drank his milk until the carton made the noise.
 
 Morning practice was stretching, then passing in pairs, then the bell.
 
-The second years who lived far out came only after school, so there were six of them, and Daichi paired Sho with Sugawara. Sugawara threw. Sho passed. His arms sent the ball off to the right, and off to the left, and once straight up into the lights, and Sugawara laughed and threw him another one.
+The second years who lived far out came only after school, so there were six of them, and Daichi paired Nagi with Sugawara. Sugawara threw. Nagi passed. His arms sent the ball off to the right, and off to the left, and once straight up into the lights, and Sugawara laughed and threw him another one.
 
-At eight they rolled the balls back into the cart, and Hinata and Kageyama ran for the shoe lockers arguing about who was faster, and the bell went for homeroom while Sho was still tying his indoor shoes.
+At eight they rolled the balls back into the cart, and Hinata and Kageyama ran for the shoe lockers arguing about who was faster, and the bell went for homeroom while Nagi was still tying his indoor shoes.
 
 ---
 
 School was strange.
 
-It was the same school as yesterday: the same third-floor classroom, 1-5, the window row, at the back, with the radiator that knocked and a view of the hill behind the gyms. The same teacher, a woman in her fifties who said "Well then" before everything. The same boy in front of him, Okada, who slept through homeroom with his head on his arms. Sho knew all of it. He'd known it for a week.
+It was the same school as yesterday: the same third-floor classroom, 1-5, the window row, at the back, with the radiator that knocked and a view of the hill behind the gyms. The same teacher, a woman in her fifties who said "Well then" before everything. The same boy in front of him, Okada, who slept through homeroom with his head on his arms. Nagi knew all of it. He'd known it for a week.
 
 But the twenty-nine-year-old in him hadn't sat in a high school classroom for eleven years, and he kept noticing things. How small the desks were. The smell of chalk. How every one of the thirty people in the room was so young that it was almost hard to look at, their faces round and soft and worried about the math quiz, and how he was one of them, and his own hands on the desk were the same.
 
-In math, the teacher wrote a quadratic on the board, and Sho looked at it with both lives' worth of school behind him and had no idea how to solve it.
+In math, the teacher wrote a quadratic on the board, and Nagi looked at it with both lives' worth of school behind him and had no idea how to solve it.
 
 At lunch he opened his bento. His mother had made it at six with the edamame bag still on the counter: rice, a whole row of tamagoyaki, karaage, a lot more rice under that, and a note on a strip of paper under the lid that said *eat all of it*. He ate all of it. He was hungry the way he hadn't been hungry in years, in either life.
 
@@ -102,11 +102,11 @@ Then he went down to the vending machines by the stairs, because he wanted a dri
 
 He was standing in front of the machine with a 100-yen coin, looking at the milk. There were three kinds of milk. He was looking at them as if one of them had insulted him.
 
-Sho waited behind him. Kageyama pushed a button. A carton of milk dropped. He took it out and turned around and saw Sho and stopped.
+Nagi waited behind him. Kageyama pushed a button. A carton of milk dropped. He took it out and turned around and saw Nagi and stopped.
 
 "...Kiyose," he said. He said it carefully, like a word in a test.
 
-"Kageyama-kun," Sho said.
+"Kageyama-kun," Nagi said.
 
 Kageyama stood there with the milk. He didn't move out of the way of the machine, and he didn't go.
 
@@ -116,11 +116,11 @@ Kageyama stood there with the milk. He didn't move out of the way of the machine
 
 "You can't receive either."
 
-"No," Sho agreed. "Not yet."
+"No," Nagi agreed. "Not yet."
 
 Kageyama frowned at that. He put the straw in the milk.
 
-"How long did your serve take?" Sho said. "The one you hit at Hinata."
+"How long did your serve take?" Nagi said. "The one you hit at Hinata."
 
 "Take?"
 
@@ -134,17 +134,17 @@ Kageyama thought about it seriously, with his eyes on the floor and the straw in
 
 Kageyama looked at the vending machine. "It hit your face."
 
-"His elbows bent," said Sho.
+"His elbows bent," said Nagi.
 
-"I know that," said Kageyama. Then he looked at Sho properly, for the first time.
+"I know that," said Kageyama. Then he looked at Nagi properly, for the first time.
 
-Sho bought a bottle of water, and after a look at the row of sweet canned coffee he'd lived on for eight years, a carton of milk as well. When he turned around Kageyama had gone, and the stairs were empty, and somewhere above him on the second floor he could hear Hinata shouting "KAGEYAMA! WAIT!" and feet running.
+Nagi bought a bottle of water, and after a look at the row of sweet canned coffee he'd lived on for eight years, a carton of milk as well. When he turned around Kageyama had gone, and the stairs were empty, and somewhere above him on the second floor he could hear Hinata shouting "KAGEYAMA! WAIT!" and feet running.
 
 ---
 
 After school there were more of them. Daichi, Sugawara, Tanaka. Three more second years: a quiet one with sleepy eyes called Ennoshita, and two others, Narita and Kinoshita. And a third-year girl with dark hair and glasses who sat at the side of the court with a clipboard and didn't speak to anybody. Tanaka bowed to her so low, every time he passed her, that his head nearly touched his knees.
 
-Hinata and Kageyama were there too, on the far side of the net, still arguing. They'd been arguing since four. Kageyama wanted Hinata to prove he could receive. Hinata wanted to prove it. Daichi, warming up his shoulders at the net, kept saying "You two," in a voice that was getting quieter every time, which Sho had already learned was the wrong direction.
+Hinata and Kageyama were there too, on the far side of the net, still arguing. They'd been arguing since four. Kageyama wanted Hinata to prove he could receive. Hinata wanted to prove it. Daichi, warming up his shoulders at the net, kept saying "You two," in a voice that was getting quieter every time, which Nagi had already learned was the wrong direction.
 
 "One serve," said Kageyama. "If you can receive one serve..."
 
@@ -160,7 +160,7 @@ The side door opened. A short, balding man in a gray suit came in with his hands
 
 Kageyama served.
 
-Sho watched it go. It was yesterday's hard topspin serve, and Hinata's elbows bent under it again, and Sho's own arms twitched at his sides as if they could fix it from there.
+Nagi watched it go. It was yesterday's hard topspin serve, and Hinata's elbows bent under it again, and Nagi's own arms twitched at his sides as if they could fix it from there.
 
 The ball came off Hinata's forearms in a perfect high arc across the gym and came down on top of the vice principal's head.
 
@@ -172,9 +172,9 @@ Nobody breathed.
 
 Hinata had gone white. Kageyama stood behind the end line with his serving hand still up. Tanaka had both hands over his mouth and his shoulders were shaking, and his eyes were full of water. Sugawara was looking at a spot on the floor with his whole face. The girl with the clipboard had stopped writing.
 
-Sho kept his face still.
+Nagi kept his face still.
 
-Satoshi had sat through team meetings where a general manager said something unbelievable and everybody nodded. Sho looked at the clock over the door and thought about the quadratic.
+Satoshi had sat through team meetings where a general manager said something unbelievable and everybody nodded. Nagi looked at the clock over the door and thought about the quadratic.
 
 Daichi lifted the hairpiece off his head with both hands, carefully, the way you'd lift a cake out of a tin, and turned, and held it out to the vice principal with a deep bow. The vice principal snatched it. He said several things. *Sawamura* was in most of them. Then the side door shut behind him, hard, and the gym was quiet.
 
@@ -182,7 +182,7 @@ Daichi turned around.
 
 He was smiling.
 
-"You two," he said to Hinata and Kageyama, in the kindest voice Sho had ever heard.
+"You two," he said to Hinata and Kageyama, in the kindest voice Nagi had ever heard.
 
 He went over to the bench, to his jacket, and took two forms out of the inside pocket. He held one out to each of them.
 
@@ -214,7 +214,7 @@ The receiving drill was the simplest drill in the sport. Daichi stood on a box a
 
 Satoshi had done this drill maybe 50,000 times.
 
-Daichi's first ball to Sho went into the ceiling, rang off a light, and dropped on Tanaka.
+Daichi's first ball to Nagi went into the ceiling, rang off a light, and dropped on Tanaka.
 
 "Oi!"
 
@@ -232,15 +232,15 @@ The third went straight back at Daichi, who caught it.
 
 "Again."
 
-He went again. The next one was late too. He went to the back of the line, and Narita went, and Kinoshita, and Ennoshita, who passed every one to Sugawara so neatly that Sho wanted to ask him how, and then it was Sho again. Late. Back of the line. Tanaka laughed every time, loud, with his head back, the way you'd laugh at a friend who'd fallen off a bike and was fine.
+He went again. The next one was late too. He went to the back of the line, and Narita went, and Kinoshita, and Ennoshita, who passed every one to Sugawara so neatly that Nagi wanted to ask him how, and then it was Nagi again. Late. Back of the line. Tanaka laughed every time, loud, with his head back, the way you'd laugh at a friend who'd fallen off a bike and was fine.
 
-On the eleventh ball, Sho's feet got there first.
+On the eleventh ball, Nagi's feet got there first.
 
 Arms locked. Platform flat. The ball went up in a soft arc and came down into Sugawara's hands as if it had been aimed there.
 
 "Nice receive!" Sugawara called.
 
-Sho stood very still with his arms out.
+Nagi stood very still with his arms out.
 
 It was a beginner's pass. A normal, boring, beginner's pass, the kind Satoshi used to do 1,000 of before breakfast. He wanted to run around the gym shouting.
 
@@ -250,9 +250,9 @@ He went to the back of the line.
 
 ---
 
-Then spiking, and for about three seconds Sho thought it was going to be his day.
+Then spiking, and for about three seconds Nagi thought it was going to be his day.
 
-Sugawara set. Sho ran in the way Satoshi had run in 10,000 times: left, right, left, arms swinging back, plant, up.
+Sugawara set. Nagi ran in the way Satoshi had run in 10,000 times: left, right, left, arms swinging back, plant, up.
 
 The floor went away.
 
@@ -264,4 +264,4 @@ He was early. He was much too early. He was at the top with nothing to hit, swun
 
 Tanaka fell over laughing.
 
-Sho's left hand was on his left knee before he'd straightened up. The knee was fine. He took the hand off it.
+Nagi's left hand was on his left knee before he'd straightened up. The knee was fine. He took the hand off it.

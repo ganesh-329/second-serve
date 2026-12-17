@@ -2,11 +2,11 @@
 
 On Thursday Tanaka was there first.
 
-Sho came up the path at 4:56 with the konbini bag, and the big door of the second gym was already open, with the lights on inside, and Tanaka was sitting on the step in his tracksuit with the key on its red string around his finger, watching him come.
+Nagi came up the path at 4:56 with the konbini bag, and the big door of the second gym was already open, with the lights on inside, and Tanaka was sitting on the step in his tracksuit with the key on its red string around his finger, watching him come.
 
-"Early," said Sho, and bowed.
+"Early," said Nagi, and bowed.
 
-"EARLIER THAN YOU." Tanaka stood up and held out his hand for the bag. There was one nikuman in it, the last one the steamer had, a bit flat on one side. Tanaka looked at it, and at Sho, and took it, and went in eating it.
+"EARLIER THAN YOU." Tanaka stood up and held out his hand for the bag. There was one nikuman in it, the last one the steamer had, a bit flat on one side. Tanaka looked at it, and at Nagi, and took it, and went in eating it.
 
 Hinata and Kageyama came at five on the dot, running, each trying to get to the door first.
 
@@ -32,7 +32,7 @@ The gym was quiet. Sugawara, at the cart, had stopped with a ball in each hand.
 
 Hinata made a sound like a kettle.
 
-Sho was by the stage, holding a ball he'd forgotten about. He'd wanted to see that toss go where it belonged since Monday, since the step and the tissues. On Saturday he'd be on the other side of the net from it.
+Nagi was by the stage, holding a ball he'd forgotten about. He'd wanted to see that toss go where it belonged since Monday, since the step and the tissues. On Saturday he'd be on the other side of the net from it.
 
 Hinata spun around, still red, still panting, and pointed straight at him.
 
@@ -42,7 +42,7 @@ Hinata spun around, still red, still panting, and pointed straight at him.
 
 "Promise!"
 
-Sho looked down at that face, 163 centimeters of it, glaring up at him with its chin out.
+Nagi looked down at that face, 163 centimeters of it, glaring up at him with its chin out.
 
 "I promise," he said. "I'll try my hardest to make you lose."
 
@@ -50,9 +50,9 @@ Hinata's grin split his face in half. "GOOD!"
 
 ---
 
-Tsukishima came to morning practice at seven like everybody else, and to the dawn one never. On Thursday afternoon, Sho found him at the shoe lockers.
+Tsukishima came to morning practice at seven like everybody else, and to the dawn one never. On Thursday afternoon, Nagi found him at the shoe lockers.
 
-"Ten minutes after practice," Sho said. "You, me, Yamaguchi. For Saturday."
+"Ten minutes after practice," Nagi said. "You, me, Yamaguchi. For Saturday."
 
 Tsukishima was changing into his indoor shoes. He went on doing it. "It's a club activity."
 
@@ -64,7 +64,7 @@ Tsukishima was changing into his indoor shoes. He went on doing it. "It's a club
 
 "No." Tsukishima straightened up, tipped his chin, and looked down his nose at him through his glasses. "Why do you even care? You've been playing for a week."
 
-Sho couldn't tell him the real reason at a shoe locker, or anywhere else.
+Nagi couldn't tell him the real reason at a shoe locker, or anywhere else.
 
 "I promised Hinata," he said. "That I'd try my hardest."
 
@@ -78,7 +78,7 @@ Behind him, Yamaguchi made a small noise. Then he leaned around Tsukishima's arm
 
 ---
 
-The bakery by the station sold strawberry shortcake by the slice for 380 yen. On Friday Sho bought one on the way to school and carried it all morning in its plastic box inside his bag, and at lunch he moved it into the shade under his desk because the window row got the sun. At four, before practice, he held it out to Tsukishima at the gym door with both hands, and bowed.
+The bakery by the station sold strawberry shortcake by the slice for 380 yen. On Friday Nagi bought one on the way to school and carried it all morning in its plastic box inside his bag, and at lunch he moved it into the shade under his desk because the window row got the sun. At four, before practice, he held it out to Tsukishima at the gym door with both hands, and bowed.
 
 Tsukishima looked at the box for longer than he looked at most things.
 
@@ -90,7 +90,7 @@ Tsukishima took the box. He put it on the bench by his bag, unopened, and went t
 
 After practice, Tsukishima stayed. He stood by the net with his arms folded while everybody else rolled the balls in, and when Daichi had gone and Sugawara had gone and it was the three of them in the gym, he stayed ten minutes, which Yamaguchi said afterward was ten minutes longer than he stayed for anyone.
 
-He spent them telling Sho how bad his receiving was.
+He spent them telling Nagi how bad his receiving was.
 
 "Kageyama will serve at you," Tsukishima said. "Every time. Every serve he gets. You're the hole."
 
@@ -102,13 +102,13 @@ Tsukishima stared at him. "You want me to receive for you."
 
 "That's shameless."
 
-Sho bowed.
+Nagi bowed.
 
 Tsukishima looked at the top of his head. Then he unfolded his arms and walked to the back line and moved Yamaguchi half a meter to the left with two fingers, and moved himself half a meter to the right, and looked at the gap they'd made in the corner.
 
 "There," he said. "Stand there. Move if it comes straight at you. Otherwise stay put. Who's setting?"
 
-Sho looked at Yamaguchi.
+Nagi looked at Yamaguchi.
 
 Yamaguchi looked behind himself, as if somebody else might be standing there.
 
@@ -118,7 +118,7 @@ Yamaguchi looked behind himself, as if somebody else might be standing there.
 
 "I'm a middle too," said Yamaguchi. "Sort of. I've never... I've never set. Not in a match."
 
-"You've got soft hands," said Sho. "In warm-ups yesterday, when a ball came off the cart, you caught it with your fingers, up in front of your face, like a setter."
+"You've got soft hands," said Nagi. "In warm-ups yesterday, when a ball came off the cart, you caught it with your fingers, up in front of your face, like a setter."
 
 Yamaguchi looked at his hands.
 
@@ -136,13 +136,13 @@ Yamaguchi stood at the net with a ball in his hands, looking at the door.
 
 "Thanks."
 
-"So mess it up now," said Sho. "Then on Saturday you'll have done it already."
+"So mess it up now," said Nagi. "Then on Saturday you'll have done it already."
 
-Yamaguchi laughed, short, surprised. He turned the ball over. Then he threw it up to himself and set it, high and nervous and a little too far off the net, and Sho ran in under it and hit it into the floor. It was out by a meter. They both looked at where it had gone.
+Yamaguchi laughed, short, surprised. He turned the ball over. Then he threw it up to himself and set it, high and nervous and a little too far off the net, and Nagi ran in under it and hit it into the floor. It was out by a meter. They both looked at where it had gone.
 
-"Again," said Sho.
+"Again," said Nagi.
 
-They did thirty. Yamaguchi's sets went everywhere, high, low, tight, loopy, a rainbow every time. Sho was early on almost all of them, and couldn't work out why, which bothered him more than the sets. By the end Yamaguchi's sets were coming down roughly where he aimed about half the time, and he'd stopped apologizing after each one. At 7:10 the caretaker put his head in and switched off the far lights to tell them to go home.
+They did thirty. Yamaguchi's sets went everywhere, high, low, tight, loopy, a rainbow every time. Nagi was early on almost all of them, and couldn't work out why, which bothered him more than the sets. By the end Yamaguchi's sets were coming down roughly where he aimed about half the time, and he'd stopped apologizing after each one. At 7:10 the caretaker put his head in and switched off the far lights to tell them to go home.
 
 At the door, putting his shoes on, Yamaguchi said, "Don't tell Tsukki we stayed."
 
@@ -206,7 +206,7 @@ His father picked up his tea. "The shoes," he said, to the tea. "Tomorrow. After
 
 Saturday was gray and cold.
 
-Hinata and Kageyama raced each other to the gym from the school gate. Sho, coming in the other way from the shrine, saw them go past the bike sheds at full speed, elbowing each other, and heard Hinata shout "I WON" and Kageyama shout "YOU DIDN'T, I TOUCHED IT FIRST," and the door bang. By eight the whole club was inside.
+Hinata and Kageyama raced each other to the gym from the school gate. Nagi, coming in the other way from the shrine, saw them go past the bike sheds at full speed, elbowing each other, and heard Hinata shout "I WON" and Kageyama shout "YOU DIDN'T, I TOUCHED IT FIRST," and the door bang. By eight the whole club was inside.
 
 Daichi clapped once. He was smiling his normal, kind smile.
 
@@ -224,7 +224,7 @@ Daichi let it sit. Then he picked up a ball and walked to the sideline. "Warm-up
 
 Then the dark-haired girl in glasses walked past the open doorway with a clipboard, the same one who'd sat at the side on Tuesday, and Tanaka forgot about Daichi completely. His whole body turned to follow her, like a sunflower.
 
-"What's her name?" Sho asked.
+"What's her name?" Nagi asked.
 
 "Kiyoko-san," Tanaka breathed. "Shimizu Kiyoko. Our manager. Third year. Don't look directly at her."
 
@@ -238,7 +238,7 @@ Kiyoko sat down at the scoreboard, a flip chart on a stand, and turned it to 0 a
 
 ---
 
-On Sho's side of the net, Tsukishima stretched his arms over his head and looked across at the other side.
+On Nagi's side of the net, Tsukishima stretched his arms over his head and looked across at the other side.
 
 "So who do we shut down first?" he said, to Yamaguchi, at a normal speaking volume that carried to the far wall. "The small one, I think. He's only got one thing. Once that's gone, the King's got nobody to set."
 
@@ -264,22 +264,22 @@ Tanaka ripped his shirt over his head and swung it in circles. "HOW'S THAT, TSUK
 
 Tanaka put his shirt on.
 
-Then Kageyama went back to serve, and Sho found out what it was like to be the hole.
+Then Kageyama went back to serve, and Nagi found out what it was like to be the hole.
 
 He was standing in the corner, where Tsukishima had put him. Kageyama looked at him from the end line. Only at him. He tossed, and hit it.
 
-The serve came flat and hard and dipped at the end, straight at the corner. Sho moved his feet. Late. He got his arms on it, and it went off them sideways into the wall.
+The serve came flat and hard and dipped at the end, straight at the corner. Nagi moved his feet. Late. He got his arms on it, and it went off them sideways into the wall.
 
 0-2.
 
-"Nice serve," Sho said. He meant it.
+"Nice serve," Nagi said. He meant it.
 
 Kageyama, at the end line, frowned at him as if he couldn't work out what kind of thing that was to say.
 
-The next serve came to the corner too. Sho got it up this time, high and short, nowhere near Yamaguchi, and Tsukishima had to run under it and send it back as a free ball, and Tanaka hit the free ball off Yamaguchi's arm. 0-3.
+The next serve came to the corner too. Nagi got it up this time, high and short, nowhere near Yamaguchi, and Tsukishima had to run under it and send it back as a free ball, and Tanaka hit the free ball off Yamaguchi's arm. 0-3.
 
-The third came to the corner as well, and Sho was there in time, and his arms were flat, and it still went off them into the net. 0-4.
+The third came to the corner as well, and Nagi was there in time, and his arms were flat, and it still went off them into the net. 0-4.
 
 After that Tsukishima stopped standing where he'd said he would. He took two steps to his right, into the corner, and Kageyama's next serve came there, and he passed it, flat and easy, to Yamaguchi.
 
-Yamaguchi set Sho.
+Yamaguchi set Nagi.

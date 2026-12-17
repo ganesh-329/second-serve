@@ -1,6 +1,6 @@
 # Back of the hand
 
-At home, Mio was on the sofa with her homework spread over the low table and her feet on Dad's newspaper. She looked up when Sho came in, at his face, then down at his knees, then at his hands.
+At home, Mio was on the sofa with her homework spread over the low table and her feet on Dad's newspaper. She looked up when Nagi came in, at his face, then down at his knees, then at his hands.
 
 "What's that?"
 
@@ -42,7 +42,7 @@ Hinata went on Friday, at lunch.
 
 Kageyama was waiting at the top of the first-year stairs when Hinata came out of 1-1. Nobody had asked him to. He fell in beside Hinata with his hands in his pockets, and Hinata looked around at him and let him.
 
-Sho met them on the way and went with them as far as the stairs to the third-year floor. Then he stopped on the landing and leaned on the railing.
+Nagi met them on the way and went with them as far as the stairs to the third-year floor. Then he stopped on the landing and leaned on the railing.
 
 "You're not coming?" said Hinata.
 
@@ -50,27 +50,27 @@ Sho met them on the way and went with them as far as the stairs to the third-yea
 
 "Why?"
 
-"It's his floor," said Sho. "Three of us is a lot of first years."
+"It's his floor," said Nagi. "Three of us is a lot of first years."
 
 Hinata thought about that, and seemed to decide it was a reason, and went up. Kageyama went up after him.
 
-Sho stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school.
+Nagi stayed on the landing and ate his meat bun, the first of the two he'd bought at the 7-Eleven by the station on his way to school.
 
 The third-year floor was louder than the first. He heard Hinata's "Shitsurei shimasu!" at a classroom door, much too loud, and somebody in the room call, "Azumane! Some first years here for you!" After that their voices went into the room, among thirty third years eating lunch, and he couldn't tell one from another.
 
 Then a chair scraped up there, and heavy footsteps went away down the corridor in the other direction, fast for somebody that big.
 
-Sho finished his meat bun. He folded the paper sleeve in half and in half again and put it in his pocket.
+Nagi finished his meat bun. He folded the paper sleeve in half and in half again and put it in his pocket.
 
 Hinata and Kageyama came back down five minutes later. Hinata's face had gone very still, the way it never was. Kageyama was frowning.
 
 "He said he's not the ace," said Hinata. "I told him about the Little Giant, on TV, at Nationals, and how he was small like me, and how I want to be the ace like him, and everybody says he's the ace, so I wanted to see him. Sugawara-san said my name. And then he just said it. 'I'm not the ace.'"
 
-"I heard a chair go," said Sho. "From down here."
+"I heard a chair go," said Nagi. "From down here."
 
 "He just walked away."
 
-"Somebody went down the corridor fast," said Sho. "I heard that too."
+"Somebody went down the corridor fast," said Nagi. "I heard that too."
 
 "He had his hands in his pockets," said Kageyama. "The whole time. Even when Hinata bowed." He frowned harder, at the stairs. "Hitters don't do that."
 
@@ -78,9 +78,9 @@ Hinata looked at the floor. Then his chin came up.
 
 "Then I'll be the ace," he said.
 
-Sho looked at him. All 163 centimeters of him, standing on the landing with his fists closed.
+Nagi looked at him. All 163 centimeters of him, standing on the landing with his fists closed.
 
-"Okay," said Sho.
+"Okay," said Nagi.
 
 Hinata blinked. "You're not going to say I'm too short?"
 
@@ -88,29 +88,29 @@ Hinata blinked. "You're not going to say I'm too short?"
 
 Hinata looked at Kageyama. Kageyama shrugged.
 
-"Go and eat something," said Sho. "You'll fall over in fifth period."
+"Go and eat something," said Nagi. "You'll fall over in fifth period."
 
-They went down. Sho stayed on the landing.
+They went down. Nagi stayed on the landing.
 
 He had the second meat bun in his bag. He'd been saving it for before practice. He left it there and stayed where he was, with his arms on the railing, and watched the stairs.
 
 Ten minutes before the bell, somebody came down them.
 
-He was big. That was the first thing. A little shorter than Sho, and much wider, with long dark hair pulled up into a small bun at the back of his head and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
+He was big. That was the first thing. A little shorter than Nagi, and much wider, with long dark hair pulled up into a small bun at the back of his head and a shadow of stubble on his chin, so that he looked older than any of them, like somebody's uncle who'd come to pick them up. He came down with his shoulders hunched in and his eyes on his feet, holding a carton of juice he hadn't opened.
 
-He saw Sho on the landing and stopped.
+He saw Nagi on the landing and stopped.
 
-Sho watched him take it in. The color of Sho's indoor shoes, which said first year. Sho's face. And then a small flinch, as if Sho might call him the ace too.
+Nagi watched him take it in. The color of Nagi's indoor shoes, which said first year. Nagi's face. And then a small flinch, as if Nagi might call him the ace too.
 
-Sho took the meat bun out of his bag and held it out.
+Nagi took the meat bun out of his bag and held it out.
 
 "Bought one too many," he said.
 
-The big third year looked at the meat bun. Then at Sho.
+The big third year looked at the meat bun. Then at Nagi.
 
 "...Sorry," he said, and took it.
 
-Sho gave him the small bow you give a senpai on a staircase, and walked down the stairs ahead of him to the first-year floor, and didn't look back to see whether he'd eaten it.
+Nagi gave him the small bow you give a senpai on a staircase, and walked down the stairs ahead of him to the first-year floor, and didn't look back to see whether he'd eaten it.
 
 ---
 
@@ -136,7 +136,7 @@ Kageyama had been sitting with his arms folded the whole time. He frowned.
 
 "If the ace gets blocked every time," he said, "that's the setter's fault too."
 
-Sho was looking at Sugawara's hands.
+Nagi was looking at Sugawara's hands.
 
 They'd been moving on the ball the whole time, the thumbs going over the panels, round and round, the way a setter's thumbs go before a set. When Kageyama spoke, they stopped.
 
@@ -148,13 +148,13 @@ He said it lightly, and smiled at Kageyama, an ordinary smile, and stood up off 
 
 Kageyama went. Hinata went. Tsukishima pushed himself off the wall and went.
 
-Sho went last. He looked back once. Sugawara had put the ball down on the stage and was standing beside it with his hands empty, looking at nothing, and then Daichi called his name and he turned and went.
+Nagi went last. He looked back once. Sugawara had put the ball down on the stage and was standing beside it with his hands empty, looking at nothing, and then Daichi called his name and he turned and went.
 
-In the warm-up lines Hinata ended up next to Sho, jogging in place, with his face still screwed up.
+In the warm-up lines Hinata ended up next to Nagi, jogging in place, with his face still screwed up.
 
 "Kiyose," he said. "If you got blocked every time. Every single ball. Would you come back?"
 
-Sho thought about it properly, because Hinata had asked it properly.
+Nagi thought about it properly, because Hinata had asked it properly.
 
 "I'd want the next one," he said. "Mostly so I could see what they did."
 
@@ -162,7 +162,7 @@ Sho thought about it properly, because Hinata had asked it properly.
 
 Then it was Hinata's turn in the line, and he ran.
 
-At the receive drill, Nishinoya came and stood next to Sho in the line while Daichi climbed back up on his chair.
+At the receive drill, Nishinoya came and stood next to Nagi in the line while Daichi climbed back up on his chair.
 
 "You went up there," Nishinoya said. "At lunch. Hinata said."
 
@@ -184,11 +184,11 @@ Nishinoya thought about that. Then he nodded.
 
 "He'll have eaten it," he said. "He eats when he's sad. He eats everything." He looked down at his own forearms. "After Date Tech I told him half of those blocks were mine. The ones that came back off the wall. I should've had them, and I didn't. He got mad at me for saying it. He said they were all his." He bounced on his toes, once, twice, and dropped into *shu*. "Get down. Chair. You're up next. And if you stand up on me again I'm telling Daichi-san."
 
-Sho got down onto the invisible chair. His legs were better than Thursday. He held it for six.
+Nagi got down onto the invisible chair. His legs were better than Thursday. He held it for six.
 
 ---
 
-On Friday, after practice, Sho went into Sakanoshita on his own with the 40 yen from yesterday in his pocket, and found Takeda-sensei at the register, bowing.
+On Friday, after practice, Nagi went into Sakanoshita on his own with the 40 yen from yesterday in his pocket, and found Takeda-sensei at the register, bowing.
 
 A deep bow, all the way down, with a stack of papers held against his chest.
 
@@ -200,7 +200,7 @@ A deep bow, all the way down, with a stack of papers held against his chest.
 
 "Every day this week, sensei." The man turned a page of his magazine. "Go home."
 
-Sho stopped in the doorway.
+Nagi stopped in the doorway.
 
 *Ukai.*
 
@@ -210,13 +210,13 @@ The blond man at the register, who gave him the biggest bun every time and let 4
 
 Takeda-sensei straightened up too fast, and the papers slid out of his arms and fanned out across the floor between the shelves.
 
-Sho was crouched down and gathering them before he'd thought about it. Practice schedules. A list of gym times. A sheet with *Karasuno High School Boys' Volleyball Club* across the top in Takeda-sensei's neat handwriting, and under it a list of names, third years, second years, first years. His own name was the last one. Somebody had written it in carefully and then gone over it again.
+Nagi was crouched down and gathering them before he'd thought about it. Practice schedules. A list of gym times. A sheet with *Karasuno High School Boys' Volleyball Club* across the top in Takeda-sensei's neat handwriting, and under it a list of names, third years, second years, first years. His own name was the last one. Somebody had written it in carefully and then gone over it again.
 
 He squared the edges against his knee and handed the stack back.
 
 "Kiyose-kun." Takeda-sensei had gone pink. "Ah. Thank you."
 
-The man behind the counter looked at Sho.
+The man behind the counter looked at Nagi.
 
 "That one tries to get my buns for 100," he said to Takeda-sensei.
 
@@ -224,7 +224,7 @@ The man behind the counter looked at Sho.
 
 "Tch."
 
-Sho put 120 yen on the counter, exactly, and the man took a bun out of the steamer, the biggest one in it, the way he always did, and Sho said "Thank you," and went out after Takeda-sensei.
+Nagi put 120 yen on the counter, exactly, and the man took a bun out of the steamer, the biggest one in it, the way he always did, and Nagi said "Thank you," and went out after Takeda-sensei.
 
 ---
 
@@ -232,7 +232,7 @@ On the pavement outside, Takeda-sensei stood looking back through the glass at t
 
 "Sixth time tomorrow," he said, half to himself.
 
-"Sensei," said Sho. "Why him?"
+"Sensei," said Nagi. "Why him?"
 
 "He played here," said Takeda-sensei. "At Karasuno. He was a setter. And his grandfather was our coach, back when we were strong. The one they still talk about." He held the papers a little tighter. "Everybody I ask says the same thing. If anybody in this town knows how to coach Karasuno, it's somebody named Ukai."
 
@@ -240,7 +240,7 @@ On the pavement outside, Takeda-sensei stood looking back through the glass at t
 
 "I don't know," said Takeda-sensei. "He says no very quickly. Sometimes people say no quickly because they've thought about it a lot."
 
-"The Nekoma match," said Sho. "Is that for him?"
+"The Nekoma match," said Nagi. "Is that for him?"
 
 Takeda-sensei looked at him, and then he laughed.
 
@@ -252,7 +252,7 @@ Takeda-sensei looked at him, and then he laughed.
 
 "I read about volleyball every night, Kiyose-kun, and I still don't know it. I don't know what a good receive looks like, or why Kageyama-kun's sets are special. I only know they are, because everybody's face changes when he sets." He looked down at the papers. "I don't know volleyball. You all deserve someone who does."
 
-Sho stood on the pavement with his meat bun going cold in his hand.
+Nagi stood on the pavement with his meat bun going cold in his hand.
 
 Satoshi had worked eight years under coaches who knew volleyball. He tried to think of one of them who'd have bowed to a shop counter five times in a week, for a sport that wasn't his.
 
@@ -260,14 +260,14 @@ Satoshi had worked eight years under coaches who knew volleyball. He tried to th
 
 Takeda-sensei looked surprised. "For what?"
 
-Sho didn't have an answer that wouldn't sound strange, so he bowed. Takeda-sensei bowed back, a small one, with the papers held to his chest, and walked off toward the station.
+Nagi didn't have an answer that wouldn't sound strange, so he bowed. Takeda-sensei bowed back, a small one, with the papers held to his chest, and walked off toward the station.
 
-Sho stayed where he was, with the 40 yen in his hand now, and turned back to the door to pay it.
+Nagi stayed where he was, with the 40 yen in his hand now, and turned back to the door to pay it.
 
-Through the glass, the man behind the counter had put down his magazine. He'd bent down behind the register, out of sight, and come up again with a sheet of paper in his hand, one that had gone under the counter when the stack fell, that Sho had missed. It had a table on it in ruler lines, days across the top. Takeda-sensei's Golden Week sheet.
+Through the glass, the man behind the counter had put down his magazine. He'd bent down behind the register, out of sight, and come up again with a sheet of paper in his hand, one that had gone under the counter when the stack fell, that Nagi had missed. It had a table on it in ruler lines, days across the top. Takeda-sensei's Golden Week sheet.
 
 Ukai held it up to the light from the drinks fridge and read it, top to bottom, slowly, with the unlit cigarette in the corner of his mouth. He stopped at the last day, the Nekoma match, and read it twice.
 
 Then he folded the sheet in half, and put it in the pocket of his apron, and picked his magazine back up, and stared at the same page, and left it open there.
 
-Sho put the 40 yen back in his pocket. He'd pay it on Monday.
+Nagi put the 40 yen back in his pocket. He'd pay it on Monday.

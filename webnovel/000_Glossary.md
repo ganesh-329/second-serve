@@ -8,7 +8,7 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Baka.** Idiot. Hinata's "Bakageyama" sticks it on the front of Kageyama's name.
 
-**Bento.** A boxed lunch, usually packed at home. Sho's mother packs his every day.
+**Bento.** A boxed lunch, usually packed at home. Nagi's mother packs his every day.
 
 **Boke.** A rough word for idiot. Said softly, between friends, it means almost nothing.
 
@@ -48,7 +48,7 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **-kun.** A polite name ending, mostly for boys and for people your own age or younger.
 
-**Kurushii.** "It hurts" or "it's hard." Sho's joke about jersey 9 plays on the word *ku*, which can mean both nine and suffering.
+**Kurushii.** "It hurts" or "it's hard." Nagi's joke about jersey 9 plays on the word *ku*, which can mean both nine and suffering.
 
 **Melon bread.** A round sweet bun with a crisp sugar crust. It doesn't taste of melon; it's named for its look.
 
@@ -150,7 +150,7 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Opposite.** The hitter who lines up across the court from the setter, usually hitting from the right side.
 
-**Outside hitter / wing spiker.** A hitter who attacks from the left or right edge of the net and also passes in the back row. Sho's position.
+**Outside hitter / wing spiker.** A hitter who attacks from the left or right edge of the net and also passes in the back row. Nagi's position.
 
 **Overpass.** A pass that goes straight over the net by mistake, easy for the other side to hit.
 

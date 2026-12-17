@@ -28,7 +28,7 @@ Dad finished, put his bowl in the sink, and stopped on the way out like he had t
 
 "Mm." He went into the living room with the newspaper.
 
-After dinner Sho gave his mother the uniform in a plastic bag, jersey, shorts and socks. She shook the jersey out over the sink and held it up by the shoulders, and put it in the machine with the socks.
+After dinner Nagi gave his mother the uniform in a plastic bag, jersey, shorts and socks. She shook the jersey out over the sink and held it up by the shoulders, and put it in the machine with the socks.
 
 "It won't dry by morning," she said.
 
@@ -40,7 +40,7 @@ He stayed in the bath until the water went cool. When he came out with a towel a
 
 Dad was in his chair with the newspaper.
 
-Sho went upstairs and set his alarm for 4:15.
+Nagi went upstairs and set his alarm for 4:15.
 
 ---
 
@@ -52,11 +52,11 @@ The alarm went at 4:15. Downstairs the kitchen light was already on, and his mot
 
 He put on the jersey from the hanger, dry now, and the shorts, still a little damp at the waistband.
 
-In the genkan, Mio's sneakers were lined up by the door again, toes pointing out, laces tucked in. Sho stepped around them, put his shoes on and took the umbrella without being told.
+In the genkan, Mio's sneakers were lined up by the door again, toes pointing out, laces tucked in. Nagi stepped around them, put his shoes on and took the umbrella without being told.
 
 On the bus he sat across the aisle from Tanaka.
 
-"She said thank you," Sho said. "My mom. For you."
+"She said thank you," Nagi said. "My mom. For you."
 
 Tanaka stared at him. "...Your mom said thank you to me?"
 
@@ -66,7 +66,7 @@ Tanaka stared at him. "...Your mom said thank you to me?"
 
 The lobby was emptier than the day before. Half the schools on the board had a line through them now. Karasuno and Aoba Johsai sat next to each other in the bracket, and Hinata stood in front of it with his fists clenched until Daichi steered him to the stairs.
 
-The sink by the vending machines had two taps, and only one of them ran properly. Sho had the carrier on the floor beside him and was filling the bottles one at a time, and the water came out slow.
+The sink by the vending machines had two taps, and only one of them ran properly. Nagi had the carrier on the floor beside him and was filling the bottles one at a time, and the water came out slow.
 
 Behind him a machine clunked.
 
@@ -74,7 +74,7 @@ Behind him a machine clunked.
 
 Oikawa was crouched in front of the vending machine, getting a can out of the slot. He was in Seijoh's warm-up jacket, white and teal, zipped to the chin.
 
-"Good morning," said Sho.
+"Good morning," said Nagi.
 
 "See? I wrote it down." He stood up. "You were so serious about it yesterday."
 
@@ -82,7 +82,7 @@ Oikawa was crouched in front of the vending machine, getting a can out of the sl
 
 "Did I?" Oikawa smiled. "Tall-kun's cuter. It suits you."
 
-Sho put the full bottle in the carrier and took an empty one.
+Nagi put the full bottle in the carrier and took an empty one.
 
 "You were at the rail yesterday," said Oikawa. "Next to Tobio-chan. With a little book."
 
@@ -98,7 +98,7 @@ Sho put the full bottle in the carrier and took an empty one.
 
 "Mean." Oikawa turned the can in his hand without opening it. "I was watching Tobio-chan. You kept getting in the way. Against the green ones, and the first ones. Three serves. Floats. All in, very careful. Then you came in for the boy with the buzz cut at 13 all, and Tobio-chan gave you a flat one out to the antenna." He tilted his head. "That's new, by the way. Him setting a ball because it's easier for someone."
 
-Sho turned the tap a little further. The water came out at the same speed.
+Nagi turned the tap a little further. The water came out at the same speed.
 
 "The first one, you changed your mind in the air and went into their big boy," said Oikawa. "The second one, he got you again. The third one, you looked at the end guy's hand, and then you hit the hand." He turned his chin a little, to the side and down, toward a right hand that wasn't there. "Like that. Right before you jump."
 
@@ -112,7 +112,7 @@ Sho turned the tap a little further. The water came out at the same speed.
 
 "Now you'll be thinking about your chin when you jump," said Oikawa. "It's hard to hit when you're thinking about your chin."
 
-The bottle in Sho's hand had filled. Water was running over the top, over his fingers.
+The bottle in Nagi's hand had filled. Water was running over the top, over his fingers.
 
 "Oi. Shittykawa."
 
@@ -122,19 +122,19 @@ Iwaizumi was at the end of the hallway in the same jacket, with a ball under his
 
 "Iwa-chan. He started it."
 
-"He's filling bottles." Iwaizumi came down the hallway, took a handful of the back of Oikawa's jacket and started walking with it. He looked at Sho on the way past. "Ignore him."
+"He's filling bottles." Iwaizumi came down the hallway, took a handful of the back of Oikawa's jacket and started walking with it. He looked at Nagi on the way past. "Ignore him."
 
-"Rude," said Oikawa, going backward. He lifted the can at Sho. "Today's from very close, Kiyose-kun. Like I said."
+"Rude," said Oikawa, going backward. He lifted the can at Nagi. "Today's from very close, Kiyose-kun. Like I said."
 
 They went around the corner.
 
-Sho turned the tap off. He poured a little out of the top of the bottle, capped it and put it in the carrier. Then he stood there and tried to remember where his eyes had gone before the third hit yesterday, the one off the hand. He could remember the hand, and the ball going off it into the boards, and the line judge's flag.
+Nagi turned the tap off. He poured a little out of the top of the bottle, capped it and put it in the carrier. Then he stood there and tried to remember where his eyes had gone before the third hit yesterday, the one off the hand. He could remember the hand, and the ball going off it into the boards, and the line judge's flag.
 
 ---
 
 Seijoh warmed up on the far side of the net while Karasuno stretched. Kindaichi hit quick after quick, loud, yelling on every one. Kunimi, the pale one with the sleepy, half-closed eyes, jumped about half as high as he could and put the ball where it needed to go. Iwaizumi hit one so hard it came off the floor and into the second-floor rail. Oikawa set all of them, and every set was a little different.
 
-Sho watched the hitters.
+Nagi watched the hitters.
 
 *Kunimi's saving it,* he thought. *I'd like to know what for.*
 
@@ -152,13 +152,13 @@ The lines met at the net. Daichi and Oikawa shook hands, and Oikawa held on a li
 
 Kageyama turned and glared down at him. Hinata glared back up. Oikawa laughed and went to his end.
 
-Sho sat down on the bench next to Suga with the bottles at his feet. Ennoshita sat on his other side, and Yamaguchi at the end, with his hands under his thighs.
+Nagi sat down on the bench next to Suga with the bottles at his feet. Ennoshita sat on his other side, and Yamaguchi at the end, with his hands under his thighs.
 
 The first points went fast.
 
 On one of the first rallies, Seijoh's pass went up to Oikawa, and every Karasuno blocker watched the hitters, because that was what you watched, and Oikawa jumped and slapped it straight over the net with one hand, into the middle of the court, where nobody was.
 
-He landed and pointed at Kageyama. He said something Sho couldn't hear. From the shape of his mouth, it was something like *do it again*.
+He landed and pointed at Kageyama. He said something Nagi couldn't hear. From the shape of his mouth, it was something like *do it again*.
 
 The next rally Iwaizumi hit through Tanaka's hands, and Seijoh was two ahead, and the girls on the second floor were already chanting.
 
@@ -180,7 +180,7 @@ Nishinoya passed it. It was a hard pass, a real one, straight to Kageyama. Hinat
 
 Oikawa was watching Hinata land.
 
-Hinata always yelled when he ran in. *Bring it* meant the fast quick, the one he jumped for before the ball was even set. *Send it* meant a slower ball, one that might go to him or to somebody else. He'd done it since April, every morning, at full volume, and Sho had stopped hearing it weeks ago.
+Hinata always yelled when he ran in. *Bring it* meant the fast quick, the one he jumped for before the ball was even set. *Send it* meant a slower ball, one that might go to him or to somebody else. He'd done it since April, every morning, at full volume, and Nagi had stopped hearing it weeks ago.
 
 "He served it at Noya on purpose," said Takeda-sensei slowly. "Our best receiver. If he gets an ace off Noya-kun, all of us feel it."
 
@@ -190,7 +190,7 @@ Takeda-sensei wrote it down.
 
 On the court Oikawa had walked up to Kindaichi and was talking to him with a hand on his shoulder. Kindaichi was nodding. Oikawa pointed at Hinata, and then at the ceiling.
 
-The next time Hinata went up for a quick, Kindaichi went up with him, and he got higher than Sho had ever seen him get, high enough that Hinata had to change his swing in the air.
+The next time Hinata went up for a quick, Kindaichi went up with him, and he got higher than Nagi had ever seen him get, high enough that Hinata had to change his swing in the air.
 
 "Huh," said Suga.
 
@@ -200,7 +200,7 @@ The referee blew the whistle. Seijoh's timeout.
 
 "Already?" said Yamaguchi.
 
-Sho looked at the scoreboard. It was early. They were barely into the set and nobody was running away with it.
+Nagi looked at the scoreboard. It was early. They were barely into the set and nobody was running away with it.
 
 Across the court, Seijoh's players came in to their bench. Iwaizumi was the last one, and he said something to Oikawa as he reached him, short, with his eyebrows down. Oikawa answered with a smile and a shrug and a hand held flat in the air, like he was saying *trust me*.
 

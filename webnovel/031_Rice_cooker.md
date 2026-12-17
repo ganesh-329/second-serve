@@ -22,7 +22,7 @@ Kiyoko went home at night. Ukai went home to the shop, after informing them that
 
 That left Takeda-sensei, the team, and a row of futons on the tatami.
 
-Daichi held out his hand to Sho.
+Daichi held out his hand to Nagi.
 
 "Phone," he said.
 
@@ -30,15 +30,15 @@ Daichi held out his hand to Sho.
 
 "Your alarm. Suga says you set it for 4:15."
 
-Sho looked at Sugawara. Sugawara looked at the ceiling.
+Nagi looked at Sugawara. Sugawara looked at the ceiling.
 
 "Captain, with respect, I'd like to make an argument. My training schedule is carefully designed. Eight hours of sleep, built in. I'm in bed by eight at home. If you let me go to bed at eight here too, I wake at 4:15 fully rested, so in fact I'm the most responsible person in this building..."
 
 Daichi smiled.
 
-Sho stopped talking.
+Nagi stopped talking.
 
-It was the friendly smile, the kind one, the one he'd worn when he told Hinata and Kageyama "Out" on the first day. Sho had seen general managers make that face. None of them had done it as well.
+It was the friendly smile, the kind one, the one he'd worn when he told Hinata and Kageyama "Out" on the first day. Nagi had seen general managers make that face. None of them had done it as well.
 
 He put the phone in Daichi's hand.
 
@@ -62,9 +62,9 @@ Then he made them do it. Serve receive in rotations: each player stayed on the c
 
 Hinata stayed on the court the longest.
 
-Sho stayed on almost as long, because he'd given himself a new problem on purpose.
+Nagi stayed on almost as long, because he'd given himself a new problem on purpose.
 
-Neck checks. Satoshi had watched the great passing outside hitters do it, the ones who took the serve and then went and hit off their own pass: a glance before the ball came, to see the setter, the blockers, the gaps. A snapshot of the whole court, so that when the ball arrived you already knew where everything was. Satoshi had always been able to see it on a screen, from above. Sho wanted it in his own head, on the floor.
+Neck checks. Satoshi had watched the great passing outside hitters do it, the ones who took the serve and then went and hit off their own pass: a glance before the ball came, to see the setter, the blockers, the gaps. A snapshot of the whole court, so that when the ball arrived you already knew where everything was. Satoshi had always been able to see it on a screen, from above. Nagi wanted it in his own head, on the floor.
 
 So he tried it.
 
@@ -110,27 +110,27 @@ Ukai pulled him out of the receive line one rep early on the second day.
 
 "Water."
 
-Ukai was looking at the far wall. Sho glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had taken it for nerves, back at Seijoh. Sho knew better now. It was the old habit from the other life, the foot going soft to protect a knee this body had never hurt. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Sho a minute without saying so in front of everyone.
+Ukai was looking at the far wall. Nagi glanced down. His left foot was turned out on the first step again, just slightly, the way it had been the day of the Neighborhood match. Ennoshita had taken it for nerves, back at Seijoh. Nagi knew better now. It was the old habit from the other life, the foot going soft to protect a knee this body had never hurt. He hadn't felt it happen. Ukai had seen it from across the gym, and he was giving Nagi a minute without saying so in front of everyone.
 
 He went and got water.
 
-Ukai still hadn't said whether he'd stay on as their coach after Golden Week. On the way back, because he couldn't help himself, Sho said, "Coach, you spotted my foot from across the gym. Ever thought about doing this professionally?"
+Ukai still hadn't said whether he'd stay on as their coach after Golden Week. On the way back, because he couldn't help himself, Nagi said, "Coach, you spotted my foot from across the gym. Ever thought about doing this professionally?"
 
 "Twenty more," said Ukai. "On top of your five."
 
-Sho did twenty more. He made the rest of his jokes under his breath after that.
+Nagi did twenty more. He made the rest of his jokes under his breath after that.
 
 ---
 
 They cooked curry on the first night. Takeda-sensei had a recipe printed out from the internet for twenty people, and he read it aloud like a poem while the first years chopped.
 
-Sho was put in charge of the rice cooker.
+Nagi was put in charge of the rice cooker.
 
 "I've never lost to a rice cooker," he announced.
 
 Then he lost to the rice cooker. He used the wrong cup. The rice came out with the texture of a wet sponge.
 
-Asahi looked at it, scooped it into a bowl, and started a second pot. He measured the water with his finger, a knuckle above the rice, the way Sho's mother did. When it was done, he put the good rice in front of everyone else and the sponge rice in front of Sho, and Sho ate all of it and said it was delicious, and Asahi's mouth twitched.
+Asahi looked at it, scooped it into a bowl, and started a second pot. He measured the water with his finger, a knuckle above the rice, the way Nagi's mother did. When it was done, he put the good rice in front of everyone else and the sponge rice in front of Nagi, and Nagi ate all of it and said it was delicious, and Asahi's mouth twitched.
 
 "Itadakimasu!"
 
@@ -140,7 +140,7 @@ They ate like animals. Ukai had said that eating was training, and nobody had ne
 
 "It's a RIVER of curry."
 
-Sho lay on the tatami next to him. Every muscle in his body was warm and heavy and finished. "If I die tonight," he said to the ceiling, "my notebook goes to Yamaguchi. My debts go to Tanaka-senpai."
+Nagi lay on the tatami next to him. Every muscle in his body was warm and heavy and finished. "If I die tonight," he said to the ceiling, "my notebook goes to Yamaguchi. My debts go to Tanaka-senpai."
 
 "Why do I get your DEBTS?!"
 
@@ -148,11 +148,11 @@ Sho lay on the tatami next to him. Every muscle in his body was warm and heavy a
 
 Tanaka considered this, and seemed to accept it as a compliment.
 
-Later, Asahi came by with an onigiri wrapped in plastic, put it down next to Sho's head without a word, and walked on.
+Later, Asahi came by with an onigiri wrapped in plastic, put it down next to Nagi's head without a word, and walked on.
 
 Salmon.
 
-Sho lay there and worked it out. He'd given Asahi two meat buns, and Asahi had given him one onigiri back. So Asahi still owed him a meat bun.
+Nagi lay there and worked it out. He'd given Asahi two meat buns, and Asahi had given him one onigiri back. So Asahi still owed him a meat bun.
 
 He decided he'd never ask for it.
 
@@ -160,7 +160,7 @@ He decided he'd never ask for it.
 
 The first years bathed in turns, after the seniors. Hinata and Kageyama raced each other into the tub without washing first and were both shouted at by Daichi through the door.
 
-Sho took the stool at the far end and washed slowly. The water from the tap was cold. He ran it over his left knee, out of a habit that wasn't his.
+Nagi took the stool at the far end and washed slowly. The water from the tap was cold. He ran it over his left knee, out of a habit that wasn't his.
 
 Then Hinata screamed.
 
@@ -178,7 +178,7 @@ Then Asahi walked past the door behind him, very tall, with his long wet hair do
 
 Lights out was at ten. Takeda-sensei turned the lights off himself and said goodnight to each of them by name, which was very kind and also took a long time.
 
-The futons were in two long rows. Sho had Kageyama on his left and Tsukishima on his right, which he suspected was Sugawara's doing.
+The futons were in two long rows. Nagi had Kageyama on his left and Tsukishima on his right, which he suspected was Sugawara's doing.
 
 For about five minutes it was quiet.
 
@@ -200,7 +200,7 @@ Silence. Then, very firmly: "No."
 
 "Kiyose!"
 
-Sho thought about it seriously. "The rice cooker," he said. "We have unfinished business."
+Nagi thought about it seriously. "The rice cooker," he said. "We have unfinished business."
 
 Somebody threw a pillow. It hit Tsukishima, who put it under his own head and said, "Thanks."
 
@@ -216,7 +216,7 @@ Hinata's voice, very quiet, from the other side of Kageyama.
 
 "Why'd you start volleyball? I heard you tell Coach Ukai. Soccer, swimming, kendo. You quit all of those."
 
-Sho lay on his back and looked at the dark ceiling.
+Nagi lay on his back and looked at the dark ceiling.
 
 There were a lot of true answers. Most of them he couldn't say out loud in a room full of people who had never died.
 
@@ -236,7 +236,7 @@ Hinata was asleep in about thirty seconds.
 
 ---
 
-At 4:15 the next morning, Sho opened his eyes.
+At 4:15 the next morning, Nagi opened his eyes.
 
 His body had been doing it for a month. It didn't need the phone anymore.
 
@@ -254,27 +254,27 @@ A while later, Kageyama whispered, "In the three on three. When I set Hinata the
 
 Daichi had said those same words to him after the three on three, while he sat with a towel over his head.
 
-Sho kept looking at the ceiling. "I guessed."
+Nagi kept looking at the ceiling. "I guessed."
 
 "You don't guess."
 
-"Tsukishima was drifting left," Sho said finally. "His shoulders were open. A quick that fast and that low only has one lane. So I went there. Too slow."
+"Tsukishima was drifting left," Nagi said finally. "His shoulders were open. A quick that fast and that low only has one lane. So I went there. Too slow."
 
 Silence.
 
 "...You talk like a coach," Kageyama said.
 
-Sho's hands went still on the blanket.
+Nagi's hands went still on the blanket.
 
 "I watch a lot of volleyball," he said.
 
 It was a good answer. He kept the rest to himself: knowing where Hinata's arm would go a blink before it moved, and his legs going before he told them to.
 
-Kageyama's breathing slowed, and soon he was asleep. Sho lay awake until six, thinking about the three on three. When Daichi said "Up," Sho was the first one on his feet.
+Kageyama's breathing slowed, and soon he was asleep. Nagi lay awake until six, thinking about the three on three. When Daichi said "Up," Nagi was the first one on his feet.
 
 ---
 
-On the third night, Sho called home from the green payphone in the hall, feeding it 10-yen coins, because Daichi still had his phone.
+On the third night, Nagi called home from the green payphone in the hall, feeding it 10-yen coins, because Daichi still had his phone.
 
 His mother answered. Was he eating? Was he sleeping? Was the bath clean? He said yes to all three, and only two of them were true.
 
@@ -302,4 +302,4 @@ His father came on next. He asked how practice was. Then he asked, carefully, "D
 
 "Okay," said his father. "Good."
 
-Sho hung up. He stood in the hallway with his hand still on the receiver until the phone gave his last coin back.
+Nagi hung up. He stood in the hallway with his hand still on the receiver until the phone gave his last coin back.

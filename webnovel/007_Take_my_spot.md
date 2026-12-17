@@ -10,17 +10,17 @@ Hinata and Kageyama went, with their bags, at a run, out of the door and around 
 
 ---
 
-Morning practice was the four of them, with Daichi in his scarf saying "Good morning" to the net and the net already up. He looked at it. He looked at Tanaka, who was yawning, and at Sho's purple forearms, and at the floor, which had wet footprints on it where somebody had dragged the ball cart through the dew at the door.
+Morning practice was the four of them, with Daichi in his scarf saying "Good morning" to the net and the net already up. He looked at it. He looked at Tanaka, who was yawning, and at Nagi's purple forearms, and at the floor, which had wet footprints on it where somebody had dragged the ball cart through the dew at the door.
 
 "Good," he said, and nothing else, and they stretched.
 
-They did passing in pairs again. When Daichi split them up for the last fifteen minutes, Sho went to Sugawara at the cart.
+They did passing in pairs again. When Daichi split them up for the last fifteen minutes, Nagi went to Sugawara at the cart.
 
 "Sugawara-san."
 
 "Mm?"
 
-"Could you toss to me? Real tosses. In practice." Sho bowed. "Whenever there's time. I know you're busy."
+"Could you toss to me? Real tosses. In practice." Nagi bowed. "Whenever there's time. I know you're busy."
 
 Sugawara had a ball in each hand. He stood there with them.
 
@@ -30,7 +30,7 @@ Sugawara had a ball in each hand. He stood there with them.
 
 "Kageyama's tosses are better." Sugawara said it the way you'd say the bus was late. "You saw them. I watched you see them, this morning."
 
-"Kageyama-kun is busy. He's got Hinata." Sho thought about what else to say, and the twenty-nine-year-old in him had a lot of things ready, and none of them were true enough. "And I like yours. They come down where I can find them."
+"Kageyama-kun is busy. He's got Hinata." Nagi thought about what else to say, and the twenty-nine-year-old in him had a lot of things ready, and none of them were true enough. "And I like yours. They come down where I can find them."
 
 Sugawara laughed, quick, through his nose, and looked down at the two balls in his hands.
 
@@ -42,7 +42,7 @@ Sugawara laughed, quick, through his nose, and looked down at the two balls in h
 
 "Yes, Sugawara-san."
 
-He tossed ten before the bell. Sho was early on six and late on three, and on the last one he was neither, and the ball went down into the far court, hard, and Sugawara said "There!" and Daichi, across the gym, turned his head and looked.
+He tossed ten before the bell. Nagi was early on six and late on three, and on the last one he was neither, and the ball went down into the far court, hard, and Sugawara said "There!" and Daichi, across the gym, turned his head and looked.
 
 ---
 
@@ -54,7 +54,7 @@ They stood outside on the step in their gym clothes with their school bags at th
 
 "Please!" said Hinata.
 
-Behind them, on the path, two boys Sho didn't know had stopped walking. One was blond and very tall, with glasses and headphones around his neck. The other was shorter and freckled. They had their gakuran jackets over their arms and they were watching the bowing with interest.
+Behind them, on the path, two boys Nagi didn't know had stopped walking. One was blond and very tall, with glasses and headphones around his neck. The other was shorter and freckled. They had their gakuran jackets over their arms and they were watching the bowing with interest.
 
 Daichi looked at the tops of the two heads.
 
@@ -80,11 +80,11 @@ Kageyama came up out of the bow. His jaw had gone tight. He looked at Daichi, an
 
 "Tsukishima and Yamaguchi make two," Daichi said, to the gym behind him. "I'll play with them. No." He turned his head. "Kiyose."
 
-Sho had been mid-stretch on the floor. He stopped.
+Nagi had been mid-stretch on the floor. He stopped.
 
 "You want to play, right?"
 
-Sho's hand was already up. It had gone up on its own, the way Hinata's whole body went whenever a ball was in the air.
+Nagi's hand was already up. It had gone up on its own, the way Hinata's whole body went whenever a ball was in the air.
 
 "Yes, Captain. Please."
 
@@ -92,7 +92,7 @@ Sho's hand was already up. It had gone up on its own, the way Hinata's whole bod
 
 "What?" said Tanaka, from the ball cart. "He's on the *enemy* team?"
 
-"Sorry, senpai." Sho got up and bowed. "I'll use the lesson. On you."
+"Sorry, senpai." Nagi got up and bowed. "I'll use the lesson. On you."
 
 Tanaka stared at him. Then a slow, terrible grin spread across his face.
 
@@ -100,7 +100,7 @@ Tanaka stared at him. Then a slow, terrible grin spread across his face.
 
 "Please do your best, senpai."
 
-Hinata, on the step, was looking at Sho over Daichi's arm. He looked like somebody who'd just been told where the finish line was.
+Hinata, on the step, was looking at Nagi over Daichi's arm. He looked like somebody who'd just been told where the finish line was.
 
 "Out," said Daichi to the pair, kindly. "Go and practice somewhere I can't see you."
 
@@ -108,7 +108,7 @@ They went. The blond boy watched them go, and came up the step, and gave Daichi 
 
 ---
 
-Tsukishima Kei was 188 centimeters, which Sho found out by asking.
+Tsukishima Kei was 188 centimeters, which Nagi found out by asking.
 
 "Kiyose. First year," he said, during the stretches, because he was sitting next to him, and because a first year who could look down on you from the same height was the most interesting thing that had happened all afternoon. "Did you play middle in junior high?"
 
@@ -136,9 +136,9 @@ Tsukishima lifted his chin a little and looked at him over the top of his glasse
 
 "Sorry, Tsukki!"
 
-Sho was grinning and couldn't stop. One eighty-eight and a middle for three years, and he answered every question with the smallest piece of it he could get away with, and he'd read Sho in a blink and wanted nothing from him at all.
+Nagi was grinning and couldn't stop. One eighty-eight and a middle for three years, and he answered every question with the smallest piece of it he could get away with, and he'd read Nagi in a blink and wanted nothing from him at all.
 
-"I like you," Sho said.
+"I like you," Nagi said.
 
 Tsukishima blinked. "...Please don't."
 
@@ -150,7 +150,7 @@ Tsukishima blinked. "...Please don't."
 
 After practice the first years mopped. There were three of them in the club now, officially, and three mops, so Daichi said "one each, end to end," and Yamaguchi took off.
 
-Sho hadn't known it was a race until he was four meters behind. He went after him. Yamaguchi ran a mop the way some people ran the hundred meters, head down, elbows out, and he wouldn't let Sho past on the turn, and at the far wall he slapped it with his mop and turned around with his freckled face shining.
+Nagi hadn't known it was a race until he was four meters behind. He went after him. Yamaguchi ran a mop the way some people ran the hundred meters, head down, elbows out, and he wouldn't let Nagi past on the turn, and at the far wall he slapped it with his mop and turned around with his freckled face shining.
 
 "Won," said Yamaguchi.
 
@@ -160,11 +160,11 @@ Sho hadn't known it was a race until he was four meters behind. He went after hi
 
 "Congratulations," said Tsukishima.
 
-Sugawara gave Sho his ten minutes. Then Sho changed and went out, and the light behind the gym was on.
+Sugawara gave Nagi his ten minutes. Then Nagi changed and went out, and the light behind the gym was on.
 
 Hinata and Kageyama were on the dirt under it. Kageyama had a bag of balls and was hitting them at Hinata from six meters away, hard, one after another. Hinata got in front of them, or got a hand to them, or got hit by them, and every time he got up and said "AGAIN," and every time Kageyama said "Elbows" in the same flat voice.
 
-Sho stopped by the bike racks to put his jacket on, and while he had one arm in it, Tsukishima and Yamaguchi came around the other end of the gym, walking toward the gate.
+Nagi stopped by the bike racks to put his jacket on, and while he had one arm in it, Tsukishima and Yamaguchi came around the other end of the gym, walking toward the gate.
 
 They stopped at the edge of the light.
 
@@ -184,7 +184,7 @@ Then Tsukishima turned his head and looked at Kageyama, and smiled.
 
 Kageyama moved. Before anyone could stop him, he had Tsukishima by the front of his shirt.
 
-Sho's body went half a step forward and stopped there. He stood in the dark by the bikes and kept still.
+Nagi's body went half a step forward and stopped there. He stood in the dark by the bikes and kept still.
 
 Tsukishima looked down at the hand on his shirt. He didn't seem bothered at all.
 
@@ -202,13 +202,13 @@ Tsukishima looked at his empty hand. Then at Hinata. His mouth went flat, and th
 
 "Let's go, Yamaguchi," he said.
 
-They came past the bike racks on their way to the gate. Tsukishima's eyes went over Sho in the dark and didn't slow.
+They came past the bike racks on their way to the gate. Tsukishima's eyes went over Nagi in the dark and didn't slow.
 
-"Tsukishima-kun," said Sho.
+"Tsukishima-kun," said Nagi.
 
 Tsukishima stopped. Yamaguchi stopped a step behind him.
 
-"Were you going to?" Sho said. "Not try."
+"Were you going to?" Nagi said. "Not try."
 
 Tsukishima looked at him. In the edge of the light his glasses had the bike sheds in them.
 
@@ -218,11 +218,11 @@ Tsukishima looked at him. In the edge of the light his glasses had the bike shed
 
 "Hm," said Tsukishima, and went.
 
-Yamaguchi stayed a beat, looking at Sho. Then he ran to catch up.
+Yamaguchi stayed a beat, looking at Nagi. Then he ran to catch up.
 
 Behind the gym, Kageyama picked up the ball Hinata had dropped and looked at Hinata. Then he put it in Hinata's hands and walked back under the light, and Hinata followed him.
 
-Sho went home.
+Nagi went home.
 
 ---
 
@@ -246,7 +246,7 @@ She poked it.
 
 Mio got up and went to the freezer and came back with the bag of frozen edamame wrapped in the dish towel. She dropped it on his arm, sat back down, and turned the TV up two notches.
 
-Sho sat at the table with edamame on his forearm and ate his ginger pork with his other hand.
+Nagi sat at the table with edamame on his forearm and ate his ginger pork with his other hand.
 
 "Mio."
 

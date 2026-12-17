@@ -2,7 +2,7 @@
 
 There was no point lying about it.
 
-"Oikawa-san," said Sho. "I told him. At the sink. After. I wanted to know what he'd seen in me, and he wouldn't have told me for nothing."
+"Oikawa-san," said Nagi. "I told him. At the sink. After. I wanted to know what he'd seen in me, and he wouldn't have told me for nothing."
 
 Ukai's mouth opened, and nothing came out.
 
@@ -16,7 +16,7 @@ Then he took the hand away and held up one finger.
 
 "Oh, good. A trade." Ukai threw both hands up. "And what else did you get for it? His autograph?"
 
-Sho looked at the wet concrete.
+Nagi looked at the wet concrete.
 
 "...A melon soda."
 
@@ -40,9 +40,9 @@ He went back down the awning to the others.
 
 ---
 
-Dad came with the big black umbrella, walking, because the house was twenty minutes away and he'd never once driven anywhere he could walk. He stopped at the edge of the awning and held the umbrella out, and Sho stepped under it, and they started home.
+Dad came with the big black umbrella, walking, because the house was twenty minutes away and he'd never once driven anywhere he could walk. He stopped at the edge of the awning and held the umbrella out, and Nagi stepped under it, and they started home.
 
-It was a big umbrella, and still too small for two. Dad held it tilted over toward Sho. By the end of the first block Sho could hear the rain drumming on Dad's left shoulder, and by the corner by the shrine Dad's whole left sleeve was dark. Sho tried to push the handle back toward him. Dad let him, and then a few steps later it had tilted back again.
+It was a big umbrella, and still too small for two. Dad held it tilted over toward Nagi. By the end of the first block Nagi could hear the rain drumming on Dad's left shoulder, and by the corner by the shrine Dad's whole left sleeve was dark. Nagi tried to push the handle back toward him. Dad let him, and then a few steps later it had tilted back again.
 
 The konbini by the shrine had its lights on. The streets were wet and shining and smelled of hot asphalt cooling down. At the crossing by the post office Dad stopped even though there wasn't a car anywhere, and waited for the green man, because he always did.
 
@@ -58,13 +58,13 @@ The green man came on, and they crossed.
 
 The porch light was on.
 
-Mom opened the door before Sho touched it.
+Mom opened the door before Nagi touched it.
 
 She was in her cardigan with her hair tied back, and she looked at his face. At his nose, still a little swollen. At the dried brown at the edge of one nostril that he hadn't been able to see to wash off. At his eyes, red, and not quite pointing at her. Then she looked at Dad, behind him, with the umbrella and the soaked sleeve.
 
 "Mm," said Dad, and went past them both into the house.
 
-"Tadaima," said Sho.
+"Tadaima," said Nagi.
 
 "Okaeri." Mom stood aside. Her eyes stayed on his face. "Shoes. Then the kitchen."
 
@@ -74,13 +74,13 @@ On the kitchen table, on a folded dish towel, there was a bag of frozen edamame.
 
 "Your sister put that out," said Mom. "Half an hour ago. She said you'd need it for your eyes. Then she went upstairs."
 
-Sho sat at the table and held the edamame against his eyes. It was cold and smelled faintly of freezer. Behind it, in the dark, he heard Mom put the kettle on, and pull out the chair across from him, and sit.
+Nagi sat at the table and held the edamame against his eyes. It was cold and smelled faintly of freezer. Behind it, in the dark, he heard Mom put the kettle on, and pull out the chair across from him, and sit.
 
 "Your father called me from the station," said Mom. "He said, *He'll tell you.* And then he hung up."
 
 In the living room the TV came on, low, and then went off again.
 
-"I had a nosebleed," said Sho. "At the end of the second set. And my eyes stopped working properly. Depth. I couldn't tell how far away things were. They took me to the first aid room, and then Dad took me to an eye doctor by the station. She said my eyes are healthy, just very tired. I can't play for three days, and I have to go back on Wednesday."
+"I had a nosebleed," said Nagi. "At the end of the second set. And my eyes stopped working properly. Depth. I couldn't tell how far away things were. They took me to the first aid room, and then Dad took me to an eye doctor by the station. She said my eyes are healthy, just very tired. I can't play for three days, and I have to go back on Wednesday."
 
 "Wednesday. I'll take you."
 
@@ -88,7 +88,7 @@ The kettle started to tick, heating up.
 
 He'd had *a couple of times* ready since the first aid room. He took the edamame off his eyes. Mom was a blur across the table with her hands folded on the cloth. He found her face and kept his eyes on it.
 
-"It's happened four times," said Sho. "Since April. Today was the worst. The doctor said if it happens again like this, I get an MRI."
+"It's happened four times," said Nagi. "Since April. Today was the worst. The doctor said if it happens again like this, I get an MRI."
 
 Mom sat with her hands folded. The kettle ticked, and then began the low noise it made just before it boiled.
 
@@ -98,7 +98,7 @@ She put a cup in front of him and sat back down with the other.
 
 "I know you're happy," said Mom. "Since April. I didn't know you could be happy like this. You weren't, before."
 
-Sho held his tea.
+Nagi held his tea.
 
 "You can keep playing," she said. "But you tell me. Something like this, you tell me the same day." She looked at him across the table. "Promise me."
 
@@ -112,7 +112,7 @@ Mom looked at him a while longer. Then she reached over, took the dish towel off
 
 Mio's door was shut. There was light under it.
 
-Sho knocked.
+Nagi knocked.
 
 "What."
 
@@ -134,7 +134,7 @@ He sat on the floor by the bed with his back against the side of it, so she was 
 
 The manga's pages turned, one, two, without being read.
 
-"You said answer at home," said Sho.
+"You said answer at home," said Nagi.
 
 "Yeah."
 
@@ -164,7 +164,7 @@ Mio was quiet. The bed creaked as she moved.
 
 Something cold touched the top of his head. It was a pudding cup. She was holding it on his head like a crown.
 
-"Deal," said Sho.
+"Deal," said Nagi.
 
 She dropped the pudding cup in his lap.
 
@@ -190,6 +190,6 @@ The house was quiet. Through the wall, Mio's clock ticked. Outside, the rain had
 
 Soon, across town, Tanaka would be walking up the path with the key on one finger. He'd unlock the door. He'd turn around on the step, the way he did every morning, to see who was coming up behind him.
 
-Sho stayed in bed.
+Nagi stayed in bed.
 
 It was the hardest thing he'd done all weekend.

@@ -8,7 +8,7 @@ He tossed low. Barely above his head, no spin at all. Three easy steps. A jump t
 
 Pop.
 
-The ball came over the net low and flat, maybe half a meter above the tape. Sho could see the panel lines on it. They weren't turning.
+The ball came over the net low and flat, maybe half a meter above the tape. Nagi could see the panel lines on it. They weren't turning.
 
 Hinata moved under it. He set his platform. And in the last meter the ball wobbled, lurched sideways like something had shoved it, and dropped, and went off Hinata's wrist into the bench.
 
@@ -28,7 +28,7 @@ On the sideline, Takeda-sensei leaned over. "It isn't spinning, Ukai-kun. Look a
 
 "Right," said Ukai. "Ball doesn't know where it's going. So the passer doesn't either."
 
-Sho, in the front row, was watching Shimada instead of the ball.
+Nagi, in the front row, was watching Shimada instead of the ball.
 
 Low toss. In line with the hitting shoulder. Three steps. Straight up. Flat hand, stiff wrist, contact in the middle of the ball. And the arm stopped dead. That was the whole trick. A float only floated if nothing put spin on it, and the easiest way to put spin on it was a follow-through.
 
@@ -46,7 +46,7 @@ He set Asahi. High, outside, the ace's ball.
 
 Asahi hit it.
 
-It went off Sho's fingertips and out.
+It went off Nagi's fingertips and out.
 
 18-25.
 
@@ -74,7 +74,7 @@ Asahi lifted his head and looked at him.
 
 Then he turned and bowed to the first years too, just as deep. Hinata bowed back, panicked. Kageyama bowed back stiffly. Tsukishima didn't bow. Yamaguchi bowed twice to make up for it.
 
-Sho bowed too. He held it for exactly as long as Asahi held his.
+Nagi bowed too. He held it for exactly as long as Asahi held his.
 
 "Okaeri, Asahi-san," Tanaka said, very loudly, like it was a challenge.
 
@@ -88,7 +88,7 @@ Daichi was looking at Asahi. "We've got our libero back," he said. "And our ace.
 
 Sugawara laughed. He was rubbing the fingertips of his right hand with his thumb, slowly, the way you rub something to make sure it's still there.
 
-Sho saw it. He turned around and went to fetch a stray ball from under the bleachers, so that Sugawara could have that one to himself.
+Nagi saw it. He turned around and went to fetch a stray ball from under the bleachers, so that Sugawara could have that one to himself.
 
 ---
 
@@ -98,7 +98,7 @@ He was standing with his arms crossed and his feet apart, as if he'd brought Asa
 
 "You blocked him," Nishinoya said. "I picked it up. We're even."
 
-"We're not even," said Sho. "My block was prettier."
+"We're not even," said Nagi. "My block was prettier."
 
 Nishinoya stared at him. Then he grinned. "Your feet were LATE!"
 
@@ -106,19 +106,19 @@ Nishinoya stared at him. Then he grinned. "Your feet were LATE!"
 
 "Because it's TRUE!"
 
-He slapped Sho on the arm and went off to bother Asahi again.
+He slapped Nagi on the arm and went off to bother Asahi again.
 
 ---
 
 Shimada was changing his shoes by the door.
 
-Sho had prepared for this. He'd prepared for it since the second time Shimada served a ball nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
+Nagi had prepared for this. He'd prepared for it since the second time Shimada served a ball nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
 
 He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
 
 "Sure," said Shimada.
 
-Sho stopped.
+Nagi stopped.
 
 "...The jump float."
 
@@ -128,11 +128,11 @@ Sho stopped.
 
 "Everybody's is bad, at first." Shimada stood up and looked at him, mild and friendly, completely unbothered. "Here's the main thing. Smack it and freeze. Don't wave goodbye." He made a flat hand and punched the air and stopped dead. "Your arm stops where you hit it. If it keeps going, you put spin on the ball, and the ball stops dancing."
 
-"Smack it and freeze," Sho repeated.
+"Smack it and freeze," Nagi repeated.
 
 "And look at the logo when you hit it. If you can still see it after, you didn't spin it." He picked up his bag. "Come by the store some Sunday. There's a lot behind it. I practice there."
 
-Sho stood in the doorway with his pitch half-finished and nothing to fight against, completely disarmed by a man in a supermarket polo.
+Nagi stood in the doorway with his pitch half-finished and nothing to fight against, completely disarmed by a man in a supermarket polo.
 
 Over Shimada's shoulder, he could see the bench. Yamaguchi was sitting there, still, staring at Shimada. He'd been staring at Shimada since the first of those serves.
 
@@ -146,7 +146,7 @@ His ears were red. He kept his eyes on Shimada's face.
 
 Yamaguchi stood looking at the door, as if he couldn't believe he'd said it.
 
-"Sundays," said Sho. "Behind Shimada Mart. I'll come get you."
+"Sundays," said Nagi. "Behind Shimada Mart. I'll come get you."
 
 Yamaguchi turned around. His face did three different things very quickly.
 
@@ -156,33 +156,33 @@ Yamaguchi turned around. His face did three different things very quickly.
 
 Ukai, grumbling, had gone across the road to the shop and come back with a bag of meat buns, which he dropped on the bench without a word and walked away from like it had nothing to do with him.
 
-Sho took two.
+Nagi took two.
 
 Asahi was sitting on the step outside the gym, alone, in the dark, his bag beside him. The streetlight made him look even bigger.
 
-Sho sat down a step above him and held out the second bun.
+Nagi sat down a step above him and held out the second bun.
 
-Asahi looked at it. Then up at Sho.
+Asahi looked at it. Then up at Nagi.
 
 "You're not going to say anything about the game?"
 
-"You owe me two meat buns now," said Sho. "That's all I've got."
+"You owe me two meat buns now," said Nagi. "That's all I've got."
 
 Asahi stared at him. Then he laughed. It came out shaky, and he wiped his eyes with the back of his wrist, and he took the meat bun.
 
-They ate on the step without saying anything else. After a while, Nishinoya came out and sat on Asahi's other side and stole half of Asahi's bun, and Asahi let him, and Sho got up and went home.
+They ate on the step without saying anything else. After a while, Nishinoya came out and sat on Asahi's other side and stole half of Asahi's bun, and Asahi let him, and Nagi got up and went home.
 
 ---
 
 At dinner, his mother asked if they'd won.
 
-"Lost," said Sho. "2-0. Against a bunch of twenty-six-year-olds."
+"Lost," said Nagi. "2-0. Against a bunch of twenty-six-year-olds."
 
 "Ah," said his father.
 
 Mio finished her rice. Then she got up, went to the fridge, came back, and put a pudding cup down beside his plate without a word.
 
-Sho looked at it. Then at her.
+Nagi looked at it. Then at her.
 
 She was already looking at the TV.
 

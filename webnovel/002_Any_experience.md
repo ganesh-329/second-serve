@@ -4,15 +4,15 @@ Sugawara looked at him properly.
 
 "Do you have any experience?"
 
-Sho thought about how to answer that. Yes. Twelve years. A university team in Osaka, a knee that gave, and eight years of tape. And no, none. This body had touched a volleyball in PE, badly, and once more just now, with its face.
+Nagi thought about how to answer that. Yes. Twelve years. A university team in Osaka, a knee that gave, and eight years of tape. And no, none. This body had touched a volleyball in PE, badly, and once more just now, with its face.
 
 "Some," he said.
 
-Sugawara waited, and Sho had nothing else he could say, so they sat there. Inside, the ball hit the floor, the same sound every time.
+Sugawara waited, and Nagi had nothing else he could say, so they sat there. Inside, the ball hit the floor, the same sound every time.
 
 "We're a bit short this year," Sugawara said. "We'd be glad to have you. Practice is in the morning before school and after school till six. Club doesn't properly start till the forms are in. Those two just couldn't wait." He tipped his head at the door. "Bring yours tomorrow, early, if you can. Our captain's Daichi. Sawamura. He'll want to meet you."
 
-"Thank you," said Sho. "I will." He looked at the gym. "Can I sit here and watch? Till you finish?"
+"Thank you," said Nagi. "I will." He looked at the gym. "Can I sit here and watch? Till you finish?"
 
 "With your nose like that?"
 
@@ -26,33 +26,33 @@ He sat on the step till six.
 
 The sun went down behind the clubhouse and the light in the gym went from gold to the flat white of the ceiling lamps. The cold came up out of the concrete through his trousers. Sugawara went back in, and set balls for the two of them, high ones, easy ones, and Hinata hit them into the net and over the end line and once, by luck, into the court, and screamed. Kageyama served, and Hinata received, and the ball went everywhere.
 
-Sho watched it all. He watched Kageyama go completely still before every serve. He watched Sugawara's hands. He watched Hinata's feet, which were fast and in the wrong place, every time, and his arms, which were wrong in a new way every time. His nose throbbed.
+Nagi watched it all. He watched Kageyama go completely still before every serve. He watched Sugawara's hands. He watched Hinata's feet, which were fast and in the wrong place, every time, and his arms, which were wrong in a new way every time. His nose throbbed.
 
 At ten to six, Kageyama walked to the net and tossed a ball straight up, high, for nobody in particular.
 
 Hinata went after it.
 
-He ran in from the three-meter line, painted across the floor that far back from the net. Three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Sho watched him go up. A hundred and sixty-three centimeters of kid, maybe. His hand went up past the tape, and past it, until his whole head was above the net, and at the top his hand came around and slapped the ball down into the floor on the other side. The bang went around the roof.
+He ran in from the three-meter line, painted across the floor that far back from the net. Three steps, and his last two were so fast they blurred, and he left the floor, and kept leaving it. Nagi watched him go up. A hundred and sixty-three centimeters of kid, maybe. His hand went up past the tape, and past it, until his whole head was above the net, and at the top his hand came around and slapped the ball down into the floor on the other side. The bang went around the roof.
 
-Satoshi knew what a good jump looked like. Sho sat on the step with the tissues in his nose and tried to work out where that one had come from, and the numbers wouldn't add up.
+Satoshi knew what a good jump looked like. Nagi sat on the step with the tissues in his nose and tried to work out where that one had come from, and the numbers wouldn't add up.
 
-Hinata landed and screamed "YES!" at the ceiling. Then he turned around, to the door, and pointed at Sho.
+Hinata landed and screamed "YES!" at the ceiling. Then he turned around, to the door, and pointed at Nagi.
 
 "DID YOU SEE?"
 
-"I saw," said Sho.
+"I saw," said Nagi.
 
 "Stop showing off and get the net," said Kageyama.
 
 "I was showing HIM!"
 
-They put the net down at six. Sho stood up. The world swung again, a little, and settled. He went to the door with the ball still in his hands.
+They put the net down at six. Nagi stood up. The world swung again, a little, and settled. He went to the door with the ball still in his hands.
 
 "Sugawara-san," he said. "Can I keep the ball?"
 
 "No."
 
-Sugawara held out his hand, still smiling, and waited. Sho looked at the ball, and at the hand. Then he gave it back. Sugawara took it with his fingers spread on the panels, the way setters hold a ball, and tucked it under his arm.
+Sugawara held out his hand, still smiling, and waited. Nagi looked at the ball, and at the hand. Then he gave it back. Sugawara took it with his fingers spread on the panels, the way setters hold a ball, and tucked it under his arm.
 
 "Tomorrow," he said.
 
@@ -76,7 +76,7 @@ Behind her, Mio came to the living room door in her socks. She looked at him, at
 
 "Did a girl hit you?"
 
-"A boy with orange hair," said Sho. "With a ball. By accident. I was standing in the door."
+"A boy with orange hair," said Nagi. "With a ball. By accident. I was standing in the door."
 
 "Why were you standing in the door?"
 
@@ -92,9 +92,9 @@ He took the plugs out. His mother made a noise and took them off him with the to
 
 ---
 
-His father was at the stove in his work shirt with the sleeves rolled up, stirring the pot with a ladle. He made curry on Mondays because Monday was the day he got home first, and he made it the same way every time, out of the box, with extra potato, and it was always good. His newspaper was folded small on the corner of the table, the way he left it when he'd only read half. He looked around when Sho came in with the edamame on his face, and his eyebrows went up and stayed up.
+His father was at the stove in his work shirt with the sleeves rolled up, stirring the pot with a ladle. He made curry on Mondays because Monday was the day he got home first, and he made it the same way every time, out of the box, with extra potato, and it was always good. His newspaper was folded small on the corner of the table, the way he left it when he'd only read half. He looked around when Nagi came in with the edamame on his face, and his eyebrows went up and stayed up.
 
-"Volleyball," said Sho.
+"Volleyball," said Nagi.
 
 "Mm," said his father, and went back to the pot.
 
@@ -122,7 +122,7 @@ She looked at him. He picked up his own spoon and started eating. After a while 
 
 The TV went on talking about rain in Kyushu.
 
-His father had been about to say something. Sho saw it before it happened: his father's mouth started to open and his eyes came up from his plate, and then he closed his mouth again and looked at Sho.
+His father had been about to say something. Nagi saw it before it happened: his father's mouth started to open and his eyes came up from his plate, and then he closed his mouth again and looked at Nagi.
 
 His mother put her own spoon down.
 
@@ -140,7 +140,7 @@ His mother put her own spoon down.
 
 "You said kendo was your thing. You said it at dinner. You said it right there." She pointed with her spoon at his chair. "And then you stopped going and you said it was stupid."
 
-"It was," said Sho. "For me. It was stupid for me."
+"It was," said Nagi. "For me. It was stupid for me."
 
 "And swimming."
 

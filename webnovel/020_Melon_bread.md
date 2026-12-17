@@ -2,21 +2,21 @@
 
 They lined up and bowed. "Arigatou gozaimashita!"
 
-Karasuno ran across to bow to the Seijoh bench, and ran back to bow to their own, and Sho found himself standing next to Ennoshita in the line. He stepped half a pace back, so that Ennoshita was in front of him. Ennoshita looked around at him once, and faced front again.
+Karasuno ran across to bow to the Seijoh bench, and ran back to bow to their own, and Nagi found himself standing next to Ennoshita in the line. He stepped half a pace back, so that Ennoshita was in front of him. Ennoshita looked around at him once, and faced front again.
 
-Sugawara, passing behind them with the ball bag, reached out and flicked Sho in the forehead.
+Sugawara, passing behind them with the ball bag, reached out and flicked Nagi in the forehead.
 
 "Ow."
 
-"Don't make that face at Ennoshita," Sugawara said, low. "He's fine." Then he was gone, helping Daichi with the bag, and Sho rubbed his forehead and didn't know what face he'd been making.
+"Don't make that face at Ennoshita," Sugawara said, low. "He's fine." Then he was gone, helping Daichi with the bag, and Nagi rubbed his forehead and didn't know what face he'd been making.
 
 Tsukishima was at the water bottles on his own, at the end of the bench.
 
-Sho went over for his own bottle. Tsukishima drank, put his down, and spoke before Sho had opened his mouth.
+Nagi went over for his own bottle. Tsukishima drank, put his down, and spoke before Nagi had opened his mouth.
 
 "Don't."
 
-Sho had been going to say something. He couldn't remember now what it had been. Something about the third serve, probably, which Tsukishima had passed, and which had turned into the last point.
+Nagi had been going to say something. He couldn't remember now what it had been. Something about the third serve, probably, which Tsukishima had passed, and which had turned into the last point.
 
 He picked up Tsukishima's towel off the floor, where it had fallen, and put it on the bench next to his bottle.
 
@@ -24,9 +24,9 @@ He picked up Tsukishima's towel off the floor, where it had fallen, and put it o
 
 "I know when the bus is."
 
-Tsukishima put his headphones around his neck and picked up his bag and went toward the door. He left his bottle on the bench, next to Sho's.
+Tsukishima put his headphones around his neck and picked up his bag and went toward the door. He left his bottle on the bench, next to Nagi's.
 
-Sho picked up both of them and carried them out.
+Nagi picked up both of them and carried them out.
 
 In the corridor, Takeda-sensei had them all stand in a line by the bag pile, and gave a speech.
 
@@ -40,7 +40,7 @@ He stopped. He'd gone pink to the ears.
 
 Yamaguchi stood at the end of the line with the bottle crate in his arms. He'd carried it in, and he'd sat on the bench all afternoon with a towel he never used, and now he was carrying it out. When Takeda-sensei said *team*, he looked along the line at the other four first years, still red from the court, and then down at his own shirt, which was dry.
 
-Before Takeda-sensei closed the notebook, Sho saw a word on the open page, underlined twice. *Coach.*
+Before Takeda-sensei closed the notebook, Nagi saw a word on the open page, underlined twice. *Coach.*
 
 ---
 
@@ -72,9 +72,9 @@ Hinata's head snapped around. "Our WHAT?"
 
 Oikawa looked at Daichi with his eyebrows up, interested, and seemed about to go.
 
-Up the path, a broad, short-haired boy in a Seijoh jacket had stopped walking to wait for him. Sho knew the shape of him before the face: number 4.
+Up the path, a broad, short-haired boy in a Seijoh jacket had stopped walking to wait for him. Nagi knew the shape of him before the face: number 4.
 
-Sho stepped forward.
+Nagi stepped forward.
 
 He'd decided somewhere around 24-22, while he was watching the toss for the second time.
 
@@ -86,15 +86,15 @@ The whole of Karasuno went silent.
 
 Oikawa looked at him. The smile stayed exactly where it was. Behind it, his eyes shut down, like a door closing in a lit house. It was there and then it wasn't, a half beat at most.
 
-Kageyama was right beside Sho, close enough that Sho felt him go stiff. When Sho glanced at him, Kageyama was looking at Oikawa, and his face had gone very young, and very careful.
+Kageyama was right beside Nagi, close enough that Nagi felt him go stiff. When Nagi glanced at him, Kageyama was looking at Oikawa, and his face had gone very young, and very careful.
 
-"And you are," said Oikawa, "Karasuno's..." He looked at Sho's jacket, which had no number on it. "Tall-kun?"
+"And you are," said Oikawa, "Karasuno's..." He looked at Nagi's jacket, which had no number on it. "Tall-kun?"
 
 "Kiyose."
 
 "Kiyose-kun." Oikawa said it as if he were holding it up to the light. "I'll have forgotten that by dinner."
 
-"That's fine," said Sho. "I'll remind you at the prelims."
+"That's fine," said Nagi. "I'll remind you at the prelims."
 
 Oikawa's smile got wider.
 
@@ -106,7 +106,7 @@ Number 4 came down the path, took Oikawa by the back of the collar without slowi
 
 "Iwa-chan! I was being nice!"
 
-"You were being you." Number 4 looked over his shoulder. His eyes went to Kageyama first, and stayed there a beat, and his mouth went hard. Then they went to Sho. "Great," he said. "Now there's two of you he's going to be weird about."
+"You were being you." Number 4 looked over his shoulder. His eyes went to Kageyama first, and stayed there a beat, and his mouth went hard. Then they went to Nagi. "Great," he said. "Now there's two of you he's going to be weird about."
 
 Then, to the rest of Karasuno, with a short real bow: "Sorry about him."
 
@@ -116,13 +116,13 @@ Kageyama let his breath out. He turned to the team. "Sorry," he said, stiffly. "
 
 Daichi waved it off.
 
-Tanaka turned on Sho with his eyes enormous. "You just ASKED him? To his FACE?"
+Tanaka turned on Nagi with his eyes enormous. "You just ASKED him? To his FACE?"
 
 "He said no."
 
 "He didn't say no!"
 
-Sho picked up his bag. Kageyama fell in beside him on the walk to the bus, and was quiet for most of it.
+Nagi picked up his bag. Kageyama fell in beside him on the walk to the bus, and was quiet for most of it.
 
 "He won't teach you," Kageyama said.
 
@@ -134,17 +134,17 @@ Kageyama walked three more steps.
 
 ---
 
-On the bus, Sho sat next to Ennoshita.
+On the bus, Nagi sat next to Ennoshita.
 
 He'd bought two melon breads from the vending corner by Seijoh's front door. He tore one in half, unevenly, and held out the bigger half. Ennoshita took it.
 
 They ate. The bus pulled out past the gate, where nobody was waiting now. The sky had gone orange and then a darker orange, and the streetlights were coming on along the main road.
 
-"Ennoshita-san," said Sho. "What else did you see? From the bench."
+"Ennoshita-san," said Nagi. "What else did you see? From the bench."
 
 Ennoshita looked at him sideways.
 
-"In set 3," said Sho. "Anything. I was on the court. I couldn't see anything that wasn't on top of me."
+"In set 3," said Nagi. "Anything. I was on the court. I couldn't see anything that wasn't on top of me."
 
 Ennoshita chewed, and swallowed, and looked out of the window at the dark shops going past.
 
@@ -158,47 +158,47 @@ Ennoshita chewed, and swallowed, and looked out of the window at the dark shops 
 
 "Somebody will." Ennoshita turned the paper wrapper around in his fingers. "And you."
 
-Sho waited.
+Nagi waited.
 
 "When you're nervous about a ball coming to you," Ennoshita said, "your left foot turns out. On your first step. Before you've even started running."
 
-Sho stopped chewing.
+Nagi stopped chewing.
 
 "Do I?"
 
 "In set 1, mostly. Less after."
 
-Sho sat with the bread in his hand. Satoshi had watched other people's feet through a screen, in slow motion. Nobody had ever watched his. He looked down at his left shoe on the bus floor as if it might do it now, with nobody to see.
+Nagi sat with the bread in his hand. Satoshi had watched other people's feet through a screen, in slow motion. Nobody had ever watched his. He looked down at his left shoe on the bus floor as if it might do it now, with nobody to see.
 
 "Thank you, Ennoshita-san."
 
 "Mm." Ennoshita looked out of the window again. The river went past under the bridge, black, with the lights in it. When the bridge was behind them, he said, in the same voice, "Were you scared? On the left. In set 1."
 
-Sho thought about lying, and didn't. "Yes."
+Nagi thought about lying, and didn't. "Yes."
 
-"Were you?" said Sho. "Last year. When you played."
+"Were you?" said Nagi. "Last year. When you played."
 
-Ennoshita was quiet for so long that Sho thought he hadn't heard.
+Ennoshita was quiet for so long that Nagi thought he hadn't heard.
 
 "Last year I wasn't out there much," Ennoshita said. He folded the wrapper in half, and in half again, very small. "Eat your bread."
 
-Sho ate his bread.
+Nagi ate his bread.
 
 Somewhere past the river, Takeda-sensei turned around in his seat at the front with his notebook open.
 
 "Kiyose-kun. Sorry. What do you call it when the ball touches the block and goes out? Whose point is that? I was trying to write it down."
 
-"Block-out," said Sho. "It's the attacker's point. The block touched it last."
+"Block-out," said Nagi. "It's the attacker's point. The block touched it last."
 
 "Block-out," Takeda-sensei repeated, writing. "Block-out. Thank you."
 
-He turned back around. Sho leaned forward over the seat.
+He turned back around. Nagi leaned forward over the seat.
 
 "Sensei. I can draw it for you, if you like. With the angles."
 
 Takeda-sensei turned around so fast his glasses slid. "Could you?"
 
-Sho drew it in the back of Takeda-sensei's notebook, with the bus going over every bump in Miyagi. Ennoshita watched over his shoulder and pointed at one of the arrows and said, "That one's wrong," and it was. By the time they got back to Karasuno, there were four diagrams, and Takeda-sensei had underlined *block-out* twice, right under *coach*.
+Nagi drew it in the back of Takeda-sensei's notebook, with the bus going over every bump in Miyagi. Ennoshita watched over his shoulder and pointed at one of the arrows and said, "That one's wrong," and it was. By the time they got back to Karasuno, there were four diagrams, and Takeda-sensei had underlined *block-out* twice, right under *coach*.
 
 ---
 
@@ -210,7 +210,7 @@ Mio opened the front door before he'd touched it.
 
 "Did you quit yet?"
 
-"We won," said Sho.
+"We won," said Nagi.
 
 Mio looked at his face. Then her eyes dropped, very fast, to his knees, and then to his forearms, and came back up to his face as if she'd only been looking for a sock.
 
@@ -232,7 +232,7 @@ She went back to the kitchen.
 
 ---
 
-Dinner was hamburg steak. Sho ate two and a half and could have eaten the plate.
+Dinner was hamburg steak. Nagi ate two and a half and could have eaten the plate.
 
 His father ate. Halfway through, he put down his chopsticks and said, carefully, "Is it true the libero can't serve?"
 
@@ -240,13 +240,13 @@ Everybody looked at him.
 
 "I read it somewhere," his father said, and picked his chopsticks back up.
 
-His phone was face down beside his plate. Sho knew, without having to check, what was in its search history, because on Friday night it had been read aloud to all of them until his mother said *eat*.
+His phone was face down beside his plate. Nagi knew, without having to check, what was in its search history, because on Friday night it had been read aloud to all of them until his mother said *eat*.
 
-"It depends on the rules," Sho said. "In the official ones, yes. He can't serve."
+"It depends on the rules," Nagi said. "In the official ones, yes. He can't serve."
 
 "Ah," said his father, and went back to eating.
 
-Mio had been quiet all through dinner. When Sho stood up to take his plate to the sink, she said it into her rice.
+Mio had been quiet all through dinner. When Nagi stood up to take his plate to the sink, she said it into her rice.
 
 "Fine. New bet. Two puddings says you quit by summer."
 
@@ -254,7 +254,7 @@ Mio had been quiet all through dinner. When Sho stood up to take his plate to th
 
 "I'm extending it."
 
-Sho looked at her. She was very interested in her rice.
+Nagi looked at her. She was very interested in her rice.
 
 "Deal," he said.
 

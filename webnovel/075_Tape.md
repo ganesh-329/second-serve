@@ -8,7 +8,7 @@ Hinata was in the third row on the right, by the window, with his forehead again
 
 Kageyama was in the back row on the left, as far from the third row on the right as the bus allowed.
 
-Sho had the window seat halfway down. Yamaguchi had fallen asleep against his arm at the first set of traffic lights, the only one on the bus who could. Sho let him be.
+Nagi had the window seat halfway down. Yamaguchi had fallen asleep against his arm at the first set of traffic lights, the only one on the bus who could. Nagi let him be.
 
 He had his notebook on his knee, open to the page with *Fukurodani Academy Group. Day 1.* at the top, the lines about Akaashi under it, and under those, from this morning, in the pencil he'd had behind his ear on the bench against Nekoma, three more:
 
@@ -26,7 +26,7 @@ He closed the notebook.
 
 The bus pulled into Nasukogen service area at 9:20, for the toilets and the vending machines. Ukai went straight to the smoking corner. Takeda-sensei went to buy everybody cold barley tea with his own money, which Daichi tried to stop and couldn't. "You played all weekend," Takeda-sensei told him, feeding coins into the machine. "All I did was sit and write things down. Let me do the part I can do."
 
-Sho walked to the end of the car park, where the light from the shop didn't reach and the trucks stood in a long dark row with their engines ticking, and called home.
+Nagi walked to the end of the car park, where the light from the shop didn't reach and the trucks stood in a long dark row with their engines ticking, and called home.
 
 Mio answered before it rang.
 
@@ -74,11 +74,11 @@ Scratch. "Okay. Busy with what?"
 
 "The one who read you in four." She remembered everything. "I said tomorrow it'd be zero."
 
-"Zero," said Sho. "He'd already seen it yesterday. You were right."
+"Zero," said Nagi. "He'd already seen it yesterday. You were right."
 
 "I said." She sounded pleased, and then, half a breath later, suspicious. "Seen what?"
 
-Sho looked down at his trainers on the dark tarmac.
+Nagi looked down at his trainers on the dark tarmac.
 
 "I stop," he said. "Just before I know where the ball's going. I go still. My feet go still first. He watches my feet, and when they stop, he knows I've decided, and he sends it somewhere else."
 
@@ -98,7 +98,7 @@ He hadn't known anybody watched him in the yard.
 
 "The flyer's full. I'm getting a proper one. Like yours. I've got one from school with only two pages used, for science, and the science was bad. I'll tear them out." A pause. "What else."
 
-"Our manager filmed me," said Sho. "Yachi-san. All day. I'm going to watch it on the bus."
+"Our manager filmed me," said Nagi. "Yachi-san. All day. I'm going to watch it on the bus."
 
 "The doctor said an hour of screens."
 
@@ -118,7 +118,7 @@ She hung up. He put the phone away and went back toward the light of the shop, w
 
 Yachi came down the aisle about twenty minutes after the bus pulled out again.
 
-She came carefully, the way she did everything on the team so far. She had the camcorder in both hands, held against her chest, the big silver one with *KARASUNO H.S. AV ROOM* on a strip of label tape along the side. She stopped beside Sho's seat and looked at Yamaguchi asleep on his arm.
+She came carefully, the way she did everything on the team so far. She had the camcorder in both hands, held against her chest, the big silver one with *KARASUNO H.S. AV ROOM* on a strip of label tape along the side. She stopped beside Nagi's seat and looked at Yamaguchi asleep on his arm.
 
 "Kiyose-kun," she whispered. "Um. I'm sorry."
 
@@ -132,13 +132,13 @@ Yachi's face went red, then white, then red again.
 
 "You were the easiest," she said, very small. "To keep in the picture. Everybody else runs everywhere. Hinata was out of the picture before I even pointed at him. But you stand still a lot. Just before things happen. So I could always find you again."
 
-Sho laughed. It came out of him low, so as not to wake Yamaguchi, and kept going until his shoulders shook with it, and Yachi stared at him with her mouth open.
+Nagi laughed. It came out of him low, so as not to wake Yamaguchi, and kept going until his shoulders shook with it, and Yachi stared at him with her mouth open.
 
 "Sorry," he said. "That's a very good reason. It's the best reason anybody's given me today." He held out his hands. "May I?"
 
 She handed over the camcorder with both hands, very carefully. Then she showed him, with her finger hovering above the buttons, how to flip out the little screen, and play, and pause, and which was rewind, and that if you paused it and then pressed the fast-forward button it went one picture at a time.
 
-"Frame advance," said Sho.
+"Frame advance," said Nagi.
 
 "Is that what it's called?"
 
@@ -150,7 +150,7 @@ He looked at the little rubber buttons, the play and the rewind worn shiny by ot
 
 "I used to have one," he said.
 
-She went back to her seat at the front, beside Kiyoko, who was asleep with her glasses folded in her lap. Sho moved Yamaguchi's head off his arm and onto the headrest, and Yamaguchi said something about pizza and didn't wake up.
+She went back to her seat at the front, beside Kiyoko, who was asleep with her glasses folded in her lap. Nagi moved Yamaguchi's head off his arm and onto the headrest, and Yamaguchi said something about pizza and didn't wake up.
 
 He flipped out the screen. It was about the size of a business card.
 
@@ -170,7 +170,7 @@ He fast-forwarded to 12-8, where the paddle went up and Asahi walked off and he 
 
 At 13-9 Yamamoto went up on the left, and on the screen, in the middle of the back row, the figure in black with *13* on its back stopped.
 
-Sho paused it, and went forward one picture at a time.
+Nagi paused it, and went forward one picture at a time.
 
 He found the moment as Yamamoto's arm went back. The figure that was him had been doing what receivers do, little shifts, knees, weight to one foot and back. Then, between one picture and the next, his heels came down. Both of them, flat, together. Then his knees stopped, then his hands. His head had been still the whole time. His head was always still. Three pictures of nothing at all, and then he went.
 
@@ -188,7 +188,7 @@ Three times he'd gone where it didn't go: Kuroo's quick, Kai's pipe and Kenma's 
 
 He slowed the first of the three right down.
 
-Yamamoto coming in, enormous, arm back. Kenma under the ball with his shoulders square to Yamamoto. Across the net, Sho watching Kenma's hands, then a flick of his eyes to Yamamoto's arm, then his heels coming down. And Kenma, at the top, with the ball almost in his fingers, holding there one frame longer than he needed. Kenma's chin was low, tilted down under the net, toward Karasuno's back row. He was waiting for Sho's feet.
+Yamamoto coming in, enormous, arm back. Kenma under the ball with his shoulders square to Yamamoto. Across the net, Nagi watching Kenma's hands, then a flick of his eyes to Yamamoto's arm, then his heels coming down. And Kenma, at the top, with the ball almost in his fingers, holding there one frame longer than he needed. Kenma's chin was low, tilted down under the net, toward Karasuno's back row. He was waiting for Nagi's feet.
 
 He watched it four times. Then he wrote:
 

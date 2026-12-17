@@ -1,12 +1,12 @@
 # Read and commit
 
-Sho sat back. The bench creaked.
+Nagi sat back. The bench creaked.
 
 Suga's fingers had stopped.
 
 "I set every one of those last year," Suga said. He was watching Asahi's back. "Every one he got blocked on. High on the left, because that's where he likes it." His hands were flat on his knees. "I kept giving it to him. I thought he'd get through."
 
-Sho picked a bottle off the end of the bench and held it out. Suga took it and held it with the cap still on.
+Nagi picked a bottle off the end of the bench and held it out. Suga took it and held it with the cap still on.
 
 "Thanks."
 
@@ -32,9 +32,9 @@ Date Tech called a timeout at 10-5.
 
 Across the court their coach had a whiteboard up with the green jerseys packed around it, and his voice reached the Karasuno bench in pieces. *Number 10.* *Doesn't matter where the set goes.* *Stay on him.*
 
-Karasuno came off in wet shirts. Sho had six bottles lined up at the end of the bench with the caps loosened, and he put them into hands as the hands came. Asahi took his and held it without opening it. Ukai had the whiteboard on his knee and was already talking to Daichi, low and fast, drawing arrows with the cap still on the marker.
+Karasuno came off in wet shirts. Nagi had six bottles lined up at the end of the bench with the caps loosened, and he put them into hands as the hands came. Asahi took his and held it without opening it. Ukai had the whiteboard on his knee and was already talking to Daichi, low and fast, drawing arrows with the cap still on the marker.
 
-Kageyama came last. His track jacket lay folded at the end of the bench next to Sho. He took a bottle, drank, and wiped his mouth with his wrist.
+Kageyama came last. His track jacket lay folded at the end of the bench next to Nagi. He took a bottle, drank, and wiped his mouth with his wrist.
 
 "Oi."
 
@@ -46,7 +46,7 @@ Kageyama came last. His track jacket lay folded at the end of the bench next to 
 
 "What's he doing?"
 
-"Going with Hinata," said Sho. "Every time. Doesn't matter where you set. He goes where Hinata goes."
+"Going with Hinata," said Nagi. "Every time. Doesn't matter where you set. He goes where Hinata goes."
 
 "...I know that."
 
@@ -56,7 +56,7 @@ Kageyama drank half the bottle. Behind him Ukai's voice went up a notch. "Hinata
 
 "Anything else?" said Kageyama.
 
-Sho thought back to the rail upstairs, the two of them leaning on it through Date Tech's first match, Tsukishima with his headphones around his neck.
+Nagi thought back to the rail upstairs, the two of them leaning on it through Date Tech's first match, Tsukishima with his headphones around his neck.
 
 "Their blocker on our left side is slow when Hinata goes right," he said. "He watches Hinata go and closes late."
 
@@ -74,11 +74,11 @@ Kageyama looked across the net at that blocker. He stood listening to his coach.
 
 "It's easier from high up. You can see all six of them at once."
 
-"Hm." Kageyama looked at the blocker again. Then he looked down the bench, past Sho, to where Asahi sat with the unopened bottle between his knees and his eyes on the floor.
+"Hm." Kageyama looked at the blocker again. Then he looked down the bench, past Nagi, to where Asahi sat with the unopened bottle between his knees and his eyes on the floor.
 
-Sho waited for another question. None came.
+Nagi waited for another question. None came.
 
-"Are you going to use it?" said Sho. "The left side. For Tanaka-senpai."
+"Are you going to use it?" said Nagi. "The left side. For Tanaka-senpai."
 
 "Dunno."
 
@@ -92,13 +92,13 @@ He put his bottle on the bench by his jacket and went over to Hinata, who was ho
 
 "Okay!" Hinata slapped his thighs with both hands. "Everywhere. Got it."
 
-Kageyama walked toward the court and stopped next to Asahi on the way. Sho couldn't hear him over the drum, which had started again on the far balcony. Whatever it was, it was short. Asahi looked up, said, "Eh? Ah... yes," and stood.
+Kageyama walked toward the court and stopped next to Asahi on the way. Nagi couldn't hear him over the drum, which had started again on the far balcony. Whatever it was, it was short. Asahi looked up, said, "Eh? Ah... yes," and stood.
 
-The whistle went. Sho collected the empty bottles and lined them back up at the end of the bench. He left Kageyama's half-full one where it was, beside the jacket.
+The whistle went. Nagi collected the empty bottles and lined them back up at the end of the bench. He left Kageyama's half-full one where it was, beside the jacket.
 
 ---
 
-After the timeout the big one stopped watching the ball at all. Sho could see it from the bench. When Kageyama took the pass, the big one's eyes stayed on Hinata, and when Hinata ran, he ran.
+After the timeout the big one stopped watching the ball at all. Nagi could see it from the bench. When Kageyama took the pass, the big one's eyes stayed on Hinata, and when Hinata ran, he ran.
 
 Hinata held his jump half a beat once, and the big one and the number 6 went up early and came down early, and Hinata hit over their falling hands. 11-5.
 
@@ -126,9 +126,9 @@ Asahi was already in the air. He hit it into the empty floor so hard it bounced 
 
 12-6.
 
-Asahi landed and looked at the spot on the floor, then at his hand. Beside Sho, Suga let out one long breath through his nose.
+Asahi landed and looked at the spot on the floor, then at his hand. Beside Nagi, Suga let out one long breath through his nose.
 
-*So that's what Hinata's running is for,* thought Sho.
+*So that's what Hinata's running is for,* thought Nagi.
 
 At 12-8 the door to the second floor on Karasuno's side banged open, and two men came through it out of breath, carrying konbini bags: one in a SHIMADA MART polo, the other with dyed hair.
 
@@ -136,9 +136,9 @@ At 12-8 the door to the second floor on Karasuno's side banged open, and two men
 
 "He got one!" Yamaguchi called up from the bench, then sank lower on it.
 
-Shimada waved at Yamaguchi and Sho. Sho waved back. Yamaguchi gave a very small wave and checked the sideline to see whether Tsukishima had noticed. Tsukishima, off the court while Nishinoya played the back row, was watching the big one.
+Shimada waved at Yamaguchi and Nagi. Nagi waved back. Yamaguchi gave a very small wave and checked the sideline to see whether Tsukishima had noticed. Tsukishima, off the court while Nishinoya played the back row, was watching the big one.
 
-So was Sho.
+So was Nagi.
 
 Hinata ran, cut, and jumped with his eyes shut, as high as he had jumped all day. The big one was with him from the first step. His hands came over the tape right in front of Hinata's hand, and the ball came straight down onto Hinata's own feet.
 
@@ -146,7 +146,7 @@ Hinata ran, cut, and jumped with his eyes shut, as high as he had jumped all day
 
 Up on the balcony, Takinoue said, "Oh."
 
-"That's bad," said Shimada. Sho was sitting right under them. "Everybody saw that."
+"That's bad," said Shimada. Nagi was sitting right under them. "Everybody saw that."
 
 "So?"
 
@@ -164,6 +164,6 @@ Kageyama looked at him. "...Yeah."
 
 Hinata went back to the middle, crouched, and put his hands up.
 
-Sho took the notebook out of his back pocket. Under Date Tech he'd written *read and commit* the night before, and crossed out *read* at the railing upstairs. He wrote it back in.
+Nagi took the notebook out of his back pocket. Under Date Tech he'd written *read and commit* the night before, and crossed out *read* at the railing upstairs. He wrote it back in.
 
 On the far side, the big one crouched in the middle with his hands in front of his face, and the drum started up again.

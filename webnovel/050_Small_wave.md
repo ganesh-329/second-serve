@@ -1,12 +1,12 @@
 # Small wave
 
-Sho watched them go in. He wasn't writing. The notebook was closed on his knee, and his pen was in his pocket.
+Nagi watched them go in. He wasn't writing. The notebook was closed on his knee, and his pen was in his pocket.
 
 Oikawa didn't go into the huddle straight away. He stood at the edge of it with a towel in one hand and his head turned toward Karasuno's side. He was looking at Kageyama first. Then he looked at the bench. His eyes went along it, at Ukai, at Takeda-sensei with his notebook, at Suga in his zipped-up jacket, and stopped there.
 
 He smiled. He lifted two fingers off the towel, a small wave, the kind you'd give someone you'd seen across a station.
 
-*He knows,* thought Sho. *He knows who did that to him in set 1, and it wasn't Kageyama.* Beside him Suga looked straight back across the court and didn't wave.
+*He knows,* thought Nagi. *He knows who did that to him in set 1, and it wasn't Kageyama.* Beside him Suga looked straight back across the court and didn't wave.
 
 Then Oikawa turned and went into the huddle, and Seijoh closed up around him, and a white and teal ring of backs hid him again. When they came out, Kindaichi had stopped looking at Kageyama. He looked at Hinata, and only at Hinata, and his knees were already bent.
 
@@ -16,7 +16,7 @@ Then Oikawa turned and went into the huddle, and Seijoh closed up around him, an
 
 "Yeah. If we get a good pass."
 
-He was right. Sho saw it three rallies later, when Seijoh's server stopped serving to the middle of the court and started serving at people. Every serve went at the seam between two receivers, or short at the 3-meter line, or deep at the end line at someone's feet. Nothing came up perfect. When the pass was off the net, Kageyama couldn't run the quick at all, fast or plain, and Hinata ran in as a decoy and nobody bought him, because a decoy only works if the ball could have gone to him. Kindaichi stayed on Hinata, and the other two blockers spread out to the wings, and the wings started getting stuffed.
+He was right. Nagi saw it three rallies later, when Seijoh's server stopped serving to the middle of the court and started serving at people. Every serve went at the seam between two receivers, or short at the 3-meter line, or deep at the end line at someone's feet. Nothing came up perfect. When the pass was off the net, Kageyama couldn't run the quick at all, fast or plain, and Hinata ran in as a decoy and nobody bought him, because a decoy only works if the ball could have gone to him. Kindaichi stayed on Hinata, and the other two blockers spread out to the wings, and the wings started getting stuffed.
 
 At 8-5 a serve went short, at Tanaka's feet. He got it up, but only to the three-meter line, and Kageyama had to set Asahi high from back there. Two blockers were waiting. Asahi hit into them and the ball came straight down. 8-6.
 
@@ -30,13 +30,13 @@ Kunimi tipped a ball over Tanaka's block, so soft and late that Noya, who'd been
 
 15-15.
 
-Sho had stopped seeing the score as numbers somewhere around 12. He saw it as rotations. He'd been counting since the set began without meaning to, the way Satoshi used to count in the video room, and he knew where every Seijoh player was standing and where they'd be in two rotations. He knew Oikawa was in position two now, front right. He knew that the next time Seijoh won back the serve, Oikawa would rotate to the back right corner and walk to the end line with the ball.
+Nagi had stopped seeing the score as numbers somewhere around 12. He saw it as rotations. He'd been counting since the set began without meaning to, the way Satoshi used to count in the video room, and he knew where every Seijoh player was standing and where they'd be in two rotations. He knew Oikawa was in position two now, front right. He knew that the next time Seijoh won back the serve, Oikawa would rotate to the back right corner and walk to the end line with the ball.
 
 17-16 Karasuno. Then Iwaizumi hit a ball off the top of Tanaka's block, and Seijoh had it back. 17-17.
 
 Oikawa rotated back. A ball boy bounced him the ball. He caught it and walked to the end line and put his toes four big steps behind it, the way he had all day, and the girls on the second floor went quiet before the drums did.
 
-On the bench Sho's pen was out. He didn't remember taking it out.
+On the bench Nagi's pen was out. He didn't remember taking it out.
 
 ---
 
@@ -74,11 +74,11 @@ Asahi straightened up. "Yes."
 
 "...Yes." Asahi nodded, and kept nodding a bit too long. "Okay. Yes. That's... Okay."
 
-Ukai looked down the bench. His eyes went past Ennoshita and stopped on Sho.
+Ukai looked down the bench. His eyes went past Ennoshita and stopped on Nagi.
 
 "Kiyose."
 
-Sho was already standing.
+Nagi was already standing.
 
 "You know why it's you?" said Ukai. "Your receive's the worst on this bench, and he knows it. He watched you pass at the practice match. If I put Ennoshita on, Oikawa looks around for somebody else to pick on, and I don't know who. If I put you on, he serves you. Every ball. Then I know where it's going." He turned to Noya. "Noya. Cheat toward him before the toss. You take everything you can reach."
 
@@ -86,24 +86,24 @@ Sho was already standing.
 
 "Yes."
 
-"LEAVE IT TO ME!" Noya thumped his chest. Then he turned around and grabbed Sho's arm. "Kiyose! Low! Get low and don't swing your arms! Let it hit you!"
+"LEAVE IT TO ME!" Noya thumped his chest. Then he turned around and grabbed Nagi's arm. "Kiyose! Low! Get low and don't swing your arms! Let it hit you!"
 
 "Okay."
 
 "And don't think!"
 
-Sho nodded.
+Nagi nodded.
 
-Asahi was holding out his hand. Sho didn't know what for until he saw that Asahi wanted to slap his. He slapped it. Asahi's hand was huge and wet with sweat.
+Asahi was holding out his hand. Nagi didn't know what for until he saw that Asahi wanted to slap his. He slapped it. Asahi's hand was huge and wet with sweat.
 
 "Sorry," said Asahi. "Thanks."
 
-"Please let me borrow it for a bit," said Sho.
+"Please let me borrow it for a bit," said Nagi.
 
 Asahi's face did something halfway between a laugh and a wince. He sat down on the bench. Suga moved over to make room and put a hand on his back.
 
-Sho walked to the substitution zone. The buzzer went. The second referee checked his number against the paddle and waved him on. He went to Asahi's spot in the back left, and the floor was warm through his shoes, and the lights were hard and white.
+Nagi walked to the substitution zone. The buzzer went. The second referee checked his number against the paddle and waved him on. He went to Asahi's spot in the back left, and the floor was warm through his shoes, and the lights were hard and white.
 
-Across the net, behind the end line, Oikawa was bouncing the ball. He watched Sho walk all the way to his spot. He smiled.
+Across the net, behind the end line, Oikawa was bouncing the ball. He watched Nagi walk all the way to his spot. He smiled.
 
 "Tall-kun," he said. He said it to the ball.

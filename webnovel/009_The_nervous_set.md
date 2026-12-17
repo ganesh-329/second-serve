@@ -1,16 +1,16 @@
 # The nervous set
 
-It was a high, loopy, nervous ball, exactly like the thirty on Friday night. Sho read it. He knew where it was going to come down. He started his approach, left, right, left, plant, and went.
+It was a high, loopy, nervous ball, exactly like the thirty on Friday night. Nagi read it. He knew where it was going to come down. He started his approach, left, right, left, plant, and went.
 
 He was at the top of his jump with his arm back, and the ball was still a meter above him.
 
-He came down. The ball came down after him, bounced off his forearm and dribbled over the net. Hinata dove and dug it, Kageyama set Tanaka, and Tanaka hit it into the floor between Sho and Yamaguchi before either of them had turned around.
+He came down. The ball came down after him, bounced off his forearm and dribbled over the net. Hinata dove and dug it, Kageyama set Tanaka, and Tanaka hit it into the floor between Nagi and Yamaguchi before either of them had turned around.
 
 0-5.
 
-Sho stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he couldn't do on Friday night.
+Nagi stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he couldn't do on Friday night.
 
-The timing he was using had been built for a different body, eleven centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 86 centimeters on a good day, with a bad knee waiting. Sho's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Sho's legs ran ahead of it.
+The timing he was using had been built for a different body, eleven centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 86 centimeters on a good day, with a bad knee waiting. Nagi's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Nagi's legs ran ahead of it.
 
 So: wait. Watch the ball go up. Watch it stop. Count one. Then go.
 
@@ -34,7 +34,7 @@ Yamaguchi's careful underhand serve won a point when Tanaka hit into Tsukishima'
 
 Tsukishima's first block on Hinata came at 2-6.
 
-Hinata served, a plain overhand that came in high and slow. Yamaguchi set Sho, and Sho was early again and hit it off his own fingertips into Hinata's side, where Kageyama dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
+Hinata served, a plain overhand that came in high and slow. Yamaguchi set Nagi, and Nagi was early again and hit it off his own fingertips into Hinata's side, where Kageyama dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
 
 Hinata ran in from the three-meter line and jumped. He went up higher than anybody had a right to expect, high enough that Daichi's eyebrows went up on the sideline.
 
@@ -48,7 +48,7 @@ He waited with his hands at his chest and watched Hinata go up. He went up himse
 
 Hinata glared up at him with his mouth shut tight.
 
-Sho served next. It was his first serve in a game in this body, and it went into the net. 3-7.
+Nagi served next. It was his first serve in a game in this body, and it went into the net. 3-7.
 
 He did it again at 6-7, the same way: Hinata up, Tsukishima waiting, Tsukishima late, the ball down. Tsukishima was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit. It was cold and patient and very good.
 
@@ -66,17 +66,17 @@ Hinata blinked at him. Then he shrugged.
 
 "That's middle school," he said. "I'm here now. I'll jump for every one. So toss it."
 
-Sho was three meters from Kageyama. He saw Kageyama's face before Kageyama could fix it.
+Nagi was three meters from Kageyama. He saw Kageyama's face before Kageyama could fix it.
 
 ---
 
-Tsukishima blocked Hinata a third time at 9-9, and Hinata clenched his fists. Tanaka tied it at 10-10, and Kageyama served an ace into the corner. On the next one, Sho got his feet there first and his arms flat, and passed it high, nearly to Yamaguchi. Yamaguchi set Tsukishima, who tipped it over Hinata's head into the empty middle. 11-11.
+Tsukishima blocked Hinata a third time at 9-9, and Hinata clenched his fists. Tanaka tied it at 10-10, and Kageyama served an ace into the corner. On the next one, Nagi got his feet there first and his arms flat, and passed it high, nearly to Yamaguchi. Yamaguchi set Tsukishima, who tipped it over Hinata's head into the empty middle. 11-11.
 
 Nobody cheered the pass.
 
-Yamaguchi served. Tsukishima got a touch on Tanaka's attack, and it came up off his fingers soft and high on Sho's side. Yamaguchi ran under it and sent up another nervous rainbow toward the left.
+Yamaguchi served. Tsukishima got a touch on Tanaka's attack, and it came up off his fingers soft and high on Nagi's side. Yamaguchi ran under it and sent up another nervous rainbow toward the left.
 
-This time Sho waited.
+This time Nagi waited.
 
 He watched it rise. He watched it stall at the top. His whole body wanted to go, and he let it want, and counted one in his head, and then he went.
 
@@ -84,9 +84,9 @@ Left, right, left. Plant.
 
 The ball was right there.
 
-Tanaka was in the air in front of him, both hands up, big, a little late. Sho had it before his hand did: a big blocker, and a hitter who couldn't get past him. So use him. Hit flat and hard into the outside of Tanaka's right hand, toward the antenna.
+Tanaka was in the air in front of him, both hands up, big, a little late. Nagi had it before his hand did: a big blocker, and a hitter who couldn't get past him. So use him. Hit flat and hard into the outside of Tanaka's right hand, toward the antenna.
 
-Sho swung.
+Nagi swung.
 
 The ball cracked off Tanaka's fingertips, spun sideways, and went out past the antenna into the folded bleachers with a bang.
 
@@ -96,7 +96,7 @@ It was the first ball he'd hit right in this body. His palm stung. He could feel
 
 "Nice kill!" Yamaguchi yelled, and then looked startled that he'd yelled it.
 
-Tanaka shook his hand out and stared at it. Then he looked at Sho through the net, and his face went from shock to outrage to an enormous, gleeful grin.
+Tanaka shook his hand out and stared at it. Then he looked at Nagi through the net, and his face went from shock to outrage to an enormous, gleeful grin.
 
 "You used me," Tanaka said. "You *used* my hand."
 
@@ -104,17 +104,17 @@ Tanaka shook his hand out and stared at it. Then he looked at Sho through the ne
 
 "I DID NOT TEACH YOU THAT."
 
-Satoshi had learned it at nineteen from a grumpy setter on his university team, who'd said *if you can't get around the wall, hit the wall.* Sho bowed to Tanaka.
+Satoshi had learned it at nineteen from a grumpy setter on his university team, who'd said *if you can't get around the wall, hit the wall.* Nagi bowed to Tanaka.
 
-Two rallies later, at 13-12, it was Sho's serve.
+Two rallies later, at 13-12, it was Nagi's serve.
 
-It was his second serve in a game, and this one had to go in. Satoshi's serve had been a hard jump topspin, and Sho's arms had no idea how to do it. So he stood still at the line, tossed it low and hit a plain float, flat-handed, the serve a junior high kid hits. It cleared the tape by a hand's width and dropped in front of Hinata, who passed it straight up in the air and screamed "MINE" at it on the way down.
+It was his second serve in a game, and this one had to go in. Satoshi's serve had been a hard jump topspin, and Nagi's arms had no idea how to do it. So he stood still at the line, tossed it low and hit a plain float, flat-handed, the serve a junior high kid hits. It cleared the tape by a hand's width and dropped in front of Hinata, who passed it straight up in the air and screamed "MINE" at it on the way down.
 
-Kageyama set Tanaka on the left. Sho, at the net now, went up to block him, too early again, and Tanaka waited, actually waited, hanging there, until Sho's hands had started to come down. Then he hit a cross over them into the floor.
+Kageyama set Tanaka on the left. Nagi, at the net now, went up to block him, too early again, and Tanaka waited, actually waited, hanging there, until Nagi's hands had started to come down. Then he hit a cross over them into the floor.
 
 13-13.
 
-He landed and pointed at Sho with both index fingers.
+He landed and pointed at Nagi with both index fingers.
 
 "THAT'S how it's done, rookie!"
 
@@ -126,23 +126,23 @@ Tanaka walked back to his place grinning at the floor.
 
 Tanaka served. Hinata kept the rally alive with a hand on Tsukishima's attack, and Kageyama set Tanaka on the left.
 
-Sho read him: shoulders open, chest turned toward the middle of the court.
+Nagi read him: shoulders open, chest turned toward the middle of the court.
 
-"Cross," Sho said. "He's going cross."
+"Cross," Nagi said. "He's going cross."
 
 Tsukishima set up on the line.
 
-Tanaka hit it cross. Right where Sho had said. Into the empty floor.
+Tanaka hit it cross. Right where Nagi had said. Into the empty floor.
 
 13-14.
 
 Tsukishima landed, and neither of them looked at the other.
 
-Tanaka served again, at the corner, where Tsukishima was already standing. Yamaguchi set Sho off Tsukishima's pass, and Sho watched the ball stop, counted one and hit it past Hinata's hands. 14-14.
+Tanaka served again, at the corner, where Tsukishima was already standing. Yamaguchi set Nagi off Tsukishima's pass, and Nagi watched the ball stop, counted one and hit it past Hinata's hands. 14-14.
 
 Tsukishima served. Hinata passed it, high, and Kageyama set Tanaka on the left.
 
-Sho read him again. Shoulders square this time. Hips square to the net.
+Nagi read him again. Shoulders square this time. Hips square to the net.
 
 "Line," he said, low.
 
@@ -152,11 +152,11 @@ Tanaka hit line, straight into Tsukishima's hands, and the ball went down on Tan
 
 15-14.
 
-Tsukishima landed, already looking bored, and said on the way past Sho, too low for anybody else:
+Tsukishima landed, already looking bored, and said on the way past Nagi, too low for anybody else:
 
 "Don't do that again."
 
-Sho looked at him.
+Nagi looked at him.
 
 "...Okay," he said.
 
@@ -174,11 +174,11 @@ Tsukishima kept serving. Hinata hit a set into the net, and then Kageyama set Ta
 
 The accident happened at 17-14.
 
-Tanaka passed Tsukishima's long, safe serve. Kageyama had the ball, and he hesitated, a tiny hitch in his hands, and Sho saw his eyes go to Tanaka. Then Hinata came flying in behind him from nowhere, shouting "I'M HERE! I'M HERE!" as if the gym were on fire, and Kageyama's hands changed their mind in the middle of the set.
+Tanaka passed Tsukishima's long, safe serve. Kageyama had the ball, and he hesitated, a tiny hitch in his hands, and Nagi saw his eyes go to Tanaka. Then Hinata came flying in behind him from nowhere, shouting "I'M HERE! I'M HERE!" as if the gym were on fire, and Kageyama's hands changed their mind in the middle of the set.
 
 The ball went to Hinata. Low and quick and wrong.
 
-Hinata hit it. It barely cleared the tape, dribbled off the top of the net onto Sho's side, and Sho dove for it and missed by a meter.
+Hinata hit it. It barely cleared the tape, dribbled off the top of the net onto Nagi's side, and Nagi dove for it and missed by a meter.
 
 17-15.
 
@@ -190,7 +190,7 @@ Hinata hit it. It barely cleared the tape, dribbled off the top of the net onto 
 
 "No!" said Hinata, happily.
 
-Kageyama served. Sho hit Yamaguchi's set straight into Hinata's raised hands. 17-16.
+Kageyama served. Nagi hit Yamaguchi's set straight into Hinata's raised hands. 17-16.
 
 Kageyama served again, and Tanaka dug Tsukishima's attack up to the net.
 
@@ -220,7 +220,7 @@ Kageyama stopped in the middle of it, with his mouth still open and his hands up
 
 The match had more or less stopped around them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
 
-Sho could see part of it. Kageyama was putting the ball where a finished hitter would be, a hitter with five years of timing, and Hinata had a week of it and twice anybody's speed. Kageyama was setting for the hitter in his head and yelling at the real one for being somebody else.
+Nagi could see part of it. Kageyama was putting the ball where a finished hitter would be, a hitter with five years of timing, and Hinata had a week of it and twice anybody's speed. Kageyama was setting for the hitter in his head and yelling at the real one for being somebody else.
 
 He breathed in, and held it, and let it out. They were on the other side of the net. He'd promised to try his hardest to make them lose.
 
@@ -240,7 +240,7 @@ Kageyama was looking at Sugawara. His mouth had gone tight.
 
 "I'm a little jealous, honestly," said Sugawara. He smiled. "Your hands. Your control. How fast you decide. I've had three years. I don't have that."
 
-Sho watched Sugawara's face while he said it. Satoshi had seen that smile on a teammate in college, a third-year setter, the morning the coach told him a freshman was starting ahead of him. He'd smiled exactly like that, and then he'd carried the ball cart out to the court by himself.
+Nagi watched Sugawara's face while he said it. Satoshi had seen that smile on a teammate in college, a third-year setter, the morning the coach told him a freshman was starting ahead of him. He'd smiled exactly like that, and then he'd carried the ball cart out to the court by himself.
 
 Kageyama stood on the court with his hands at his sides.
 
@@ -262,7 +262,7 @@ Yamaguchi served again. Kageyama, still red to the ears, set Tanaka high and saf
 
 20-16.
 
-Tsukishima rolled his eyes. Yamaguchi bounced on his heels at the end line, his serve again. Sho sank into his ready position in the corner and watched.
+Tsukishima rolled his eyes. Yamaguchi bounced on his heels at the end line, his serve again. Nagi sank into his ready position in the corner and watched.
 
 Yamaguchi served. Tanaka took it, a clean, ugly bump up toward the net, and Kageyama slid under it.
 
@@ -270,4 +270,4 @@ Hinata was already running.
 
 Before Kageyama had touched the ball. A small orange blur tore in from the left at full speed toward a place in the air where there was no ball yet, no set, nothing at all, and his eyes were shut.
 
-The analyst in Sho, the one who'd rewound 10,000 rallies, looked at that run and found nothing to hold.
+The analyst in Nagi, the one who'd rewound 10,000 rallies, looked at that run and found nothing to hold.

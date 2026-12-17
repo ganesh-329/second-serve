@@ -1,6 +1,6 @@
 # First Official Serve
 
-Oikawa walked away along the rail. Iwaizumi, behind him, gave Sho a short flat look that said *please don't encourage him*, and followed.
+Oikawa walked away along the rail. Iwaizumi, behind him, gave Nagi a short flat look that said *please don't encourage him*, and followed.
 
 Ukai pulled them into a circle before the match.
 
@@ -12,7 +12,7 @@ Takeda-sensei took a breath that everyone could see coming.
 
 Tanaka and Nishinoya howled. Daichi let them, for once.
 
-Then Takeda-sensei turned to Sho, who was at the edge of the circle, and leaned in. "Kiyose-kun. An official match is a page that can never be erased. Whatever you write on it today stays written, and..."
+Then Takeda-sensei turned to Nagi, who was at the edge of the circle, and leaned in. "Kiyose-kun. An official match is a page that can never be erased. Whatever you write on it today stays written, and..."
 
 "Sensei, that's a lot of pressure for a guy who might serve once."
 
@@ -30,7 +30,7 @@ The Tokonami captain served and Asahi passed it. Kageyama set Tanaka on the left
 
 The first referee blew his whistle and pointed at Daichi. Daichi bowed to the referee, turned around, and smiled at Tanaka and Nishinoya, and they stopped.
 
-Sho, on the bench, felt the gym the way Satoshi used to feel an arena before the first whistle. Wood under his shoes. Four courts. Four whistles, all overlapping, so every few seconds someone on Karasuno's bench jumped at a whistle that belonged to a stranger. Up on the second-floor rail, school banners hung side by side in a long row of colors, and Kiyoko's black 飛べ hung among them, faded, tied at the corners with new white string.
+Nagi, on the bench, felt the gym the way Satoshi used to feel an arena before the first whistle. Wood under his shoes. Four courts. Four whistles, all overlapping, so every few seconds someone on Karasuno's bench jumped at a whistle that belonged to a stranger. Up on the second-floor rail, school banners hung side by side in a long row of colors, and Kiyoko's black 飛べ hung among them, faded, tied at the corners with new white string.
 
 The Tokonami #4 hit through Daichi and Hinata, and Nishinoya dug it off the floor like it had insulted him. Asahi finished the rally through a three-man block. Two points, and the arena noise stayed ordinary.
 
@@ -40,13 +40,13 @@ Flat and fast. Hinata was already up.
 
 The ball hit Tokonami's floor before Tokonami's middle had finished bending his knees.
 
-The whole arena went quiet. Their court, the court beside it, the people in the stands with their mouths open and their phones half raised. Sho could hear a whistle two courts over, very clearly, as if someone had turned every other sound off to make room for it.
+The whole arena went quiet. Their court, the court beside it, the people in the stands with their mouths open and their phones half raised. Nagi could hear a whistle two courts over, very clearly, as if someone had turned every other sound off to make room for it.
 
-*Three blockers,* thought Sho. *And none of them even got off the floor.*
+*Three blockers,* thought Nagi. *And none of them even got off the floor.*
 
 Then noise came back all at once, and most of it was Tanaka.
 
-By 15-10, Sho was standing in the warm-up area behind the bench in his knee pads, doing calf raises in the exact spot where Ukai's eyes landed every time he turned to yell at Hinata.
+By 15-10, Nagi was standing in the warm-up area behind the bench in his knee pads, doing calf raises in the exact spot where Ukai's eyes landed every time he turned to yell at Hinata.
 
 "That's the fourth time you've stretched that hamstring," said Sugawara from the bench. He sat with a towel around his neck.
 
@@ -60,7 +60,7 @@ On court, Kageyama set Hinata again. The ball hit the floor, and Tokonami's benc
 
 16-10.
 
-"Their middle's done," said Sho. "Watch. He jumps with Hinata every time now, decoy or not. The blocker on Asahi-san's side keeps pinching in to help him. Asahi-san just got one-on-one for the rest of the set."
+"Their middle's done," said Nagi. "Watch. He jumps with Hinata every time now, decoy or not. The blocker on Asahi-san's side keeps pinching in to help him. Asahi-san just got one-on-one for the rest of the set."
 
 "Mm," said Sugawara. His right hand was moving on his knee, his fingers opening and closing in a small shape, a beat behind each of Kageyama's sets.
 
@@ -86,7 +86,7 @@ At the far end of the bench, Yamaguchi leaned over and kept his voice under the 
 
 "You held it over yourself."
 
-Tokonami's next server walked back to the line, bounced the ball three times, and tossed. Sho watched it leave the server's hand.
+Tokonami's next server walked back to the line, bounced the ball three times, and tossed. Nagi watched it leave the server's hand.
 
 "Zone 5 again. Four for four. He only serves straight."
 
@@ -98,21 +98,21 @@ Nishinoya was already standing in zone 5, the back left corner. The pass went st
 
 "Get out of it."
 
-Sho moved one step left. Ukai's eyes drifted one step left after him by reflex, and Ukai scowled at the floor.
+Nagi moved one step left. Ukai's eyes drifted one step left after him by reflex, and Ukai scowled at the floor.
 
 Yamaguchi was looking at his own knees. "I wanted to go first," he said. "In a real match. Before you."
 
-Sho didn't have an answer for that. His palms were damp. He wiped them on his shorts and kept his eyes on the court, and Yamaguchi kept his on his knees.
+Nagi didn't have an answer for that. His palms were damp. He wiped them on his shorts and kept his eyes on the court, and Yamaguchi kept his on his knees.
 
 On the court, Tokonami called their timeout. Ukai turned around.
 
 "Kiyose!"
 
-Sho was in front of him so fast the bench rattled.
+Nagi was in front of him so fast the bench rattled.
 
 "Water bottles," said Ukai. "Go."
 
-Sho came back with six full bottles hugged against his chest and handed them down the bench.
+Nagi came back with six full bottles hugged against his chest and handed them down the bench.
 
 Set 1 went on like that, all the way to 23-12.
 
@@ -122,15 +122,15 @@ Hinata served, a plain, careful serve, and the Tokonami #4 who knew Daichi dove 
 
 The Tokonami #4 stood still and looked at Daichi through the net. Daichi looked back at him. Then they both went to their own ends of the court.
 
-Sho went to refill the water bottles a second time, though nobody had asked.
+Nagi went to refill the water bottles a second time, though nobody had asked.
 
 Set 2 was Kageyama's.
 
-Sho watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
+Nagi watched one of his serves from the toss to the floor. Kageyama bounced the ball once, looked at the gap between Tokonami's libero and the #4, and tossed. The ball went over flat and angry and hit the floor in the gap, and Tokonami's whole back row turned to look at each other like the floor had betrayed them.
 
 By 17-8 he'd put down five of them, every one in the same place.
 
-At 21-12, Tokonami took their second timeout. Across the court, Sho watched them in their circle. Somebody said something with his hands open, like an apology. The #4 said something back, short and quiet, and the whole circle straightened up.
+At 21-12, Tokonami took their second timeout. Across the court, Nagi watched them in their circle. Somebody said something with his hands open, like an apology. The #4 said something back, short and quiet, and the whole circle straightened up.
 
 On the next rally, Tokonami fought. They dug Asahi. They dug Tanaka. The #4 hit a ball off Tsukishima's fingertips into the stands.
 
@@ -146,7 +146,7 @@ Ukai was writing on his clipboard.
 
 "Pinch serve. For Tanaka."
 
-Sho was standing before his name finished.
+Nagi was standing before his name finished.
 
 "Yes, Coach."
 
@@ -156,7 +156,7 @@ Sho was standing before his name finished.
 
 "Anything that makes me stand up. Go, brat."
 
-Tanaka had seen it. He was standing at the end line with the ball under his arm, looking at Sho walking toward the substitution zone with the face of a man watching his own bicycle get stolen.
+Tanaka had seen it. He was standing at the end line with the ball under his arm, looking at Nagi walking toward the substitution zone with the face of a man watching his own bicycle get stolen.
 
 "Why me?"
 
@@ -168,9 +168,9 @@ Tanaka had seen it. He was standing at the end line with the ball under his arm,
 
 "YOU'LL FIGURE IT OUT."
 
-He jogged off. As they crossed, he slapped Sho's palm hard enough to sting the bones.
+He jogged off. As they crossed, he slapped Nagi's palm hard enough to sting the bones.
 
-Kageyama was standing at the net. He turned his head as Sho went by.
+Kageyama was standing at the net. He turned his head as Nagi went by.
 
 "Their #6 can't pass a float," Kageyama said. "Serve him."
 
@@ -182,7 +182,7 @@ The end line looked farther away than it did at Karasuno.
 
 Satoshi knew the court was nine meters by eighteen in every gym on earth. It was the ceiling that did it, three times higher than at school, with the lights hanging in long rows way up there.
 
-Sho took three steps back behind the line. He bounced the ball once. The panels were damp under his fingers.
+Nagi took three steps back behind the line. He bounced the ball once. The panels were damp under his fingers.
 
 The first referee looked at him. Lifted his hand.
 

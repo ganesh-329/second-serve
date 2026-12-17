@@ -10,27 +10,27 @@ Karasuno had the serve back, and Hinata was in the front row on the right. On th
 
 "Huh," said Suga.
 
-"What?" said Sho.
+"What?" said Nagi.
 
 "He waited that time. When Hinata yells bring it, the tall one goes up with him right away. When it's send it, he waits and watches." Suga's fingers moved on his knees, and stopped. "Kageyama was right."
 
-Sho took out his notebook and wrote it under Seijoh. *Kindaichi: jumps with H on "bring it." Waits on "send it."* He looked at it and put it back.
+Nagi took out his notebook and wrote it under Seijoh. *Kindaichi: jumps with H on "bring it." Waits on "send it."* He looked at it and put it back.
 
 Kageyama's sets got faster.
 
-Sho could see it from the bench. Every set left Kageyama's hands sooner and flatter than the one before, and Hinata got to each one later. Karasuno served, and when the ball came back over, Hinata swung at nothing, and the ball went past his hand and out over the end line.
+Nagi could see it from the bench. Every set left Kageyama's hands sooner and flatter than the one before, and Hinata got to each one later. Karasuno served, and when the ball came back over, Hinata swung at nothing, and the ball went past his hand and out over the end line.
 
 "Faster!" Kageyama was at the net with his hands open. "You're late! Get up faster!"
 
 "I'm going as fast as I can!"
 
-*He's trying to beat the call,* thought Sho. *If the set's fast enough, it won't matter what they heard.*
+*He's trying to beat the call,* thought Nagi. *If the set's fast enough, it won't matter what they heard.*
 
 Karasuno got one back on a long rally, Nishinoya's dig and a Tanaka cross, and Tanaka didn't yell this time. He ran back to his spot.
 
-The next serve went to Asahi's side, and Kageyama set him so tight to the net that Asahi had to hit it straight down into the block. Sho watched the end blocker's hands. As Asahi went up on the left, the outside hand was open, out by the antenna, and at the top of the jump, when Asahi's head turned toward it, the hand turned in. Asahi hit it into the middle of the block.
+The next serve went to Asahi's side, and Kageyama set him so tight to the net that Asahi had to hit it straight down into the block. Nagi watched the end blocker's hands. As Asahi went up on the left, the outside hand was open, out by the antenna, and at the top of the jump, when Asahi's head turned toward it, the hand turned in. Asahi hit it into the middle of the block.
 
-Sho found his own chin had turned down and to the right as Asahi jumped, toward a hand he wasn't hitting. He put it back. He took out his notebook and wrote under Seijoh: *end guy moves the outside hand late. After the hitter looks.* The eye had stayed quiet so far. He hadn't asked it.
+Nagi found his own chin had turned down and to the right as Asahi jumped, toward a hand he wasn't hitting. He put it back. He took out his notebook and wrote under Seijoh: *end guy moves the outside hand late. After the hitter looks.* The eye had stayed quiet so far. He hadn't asked it.
 
 "Suga," said Ukai.
 
@@ -40,9 +40,9 @@ Suga was already sitting very straight. "Yes."
 
 "...Yes."
 
-Suga stood and unzipped his jacket. He got it halfway off and stopped, and held it out to Sho. "Hold this?"
+Suga stood and unzipped his jacket. He got it halfway off and stopped, and held it out to Nagi. "Hold this?"
 
-Sho took it. It was warm from being sat in.
+Nagi took it. It was warm from being sat in.
 
 Suga stepped out behind the bench and swung his arms in big circles, forward and then back. He rolled his wrists. He put his palms together and pushed his fingers back, and then he looked at them.
 
@@ -58,9 +58,9 @@ Behind him Seijoh kept scoring, and by the time Suga had finished warming up, th
 
 "Yes."
 
-"When he comes off, he's going to sit there." He pointed his chin at his own place on the bench, next to Sho. "Give him some water. He won't ask for it. And don't tell him what he did. He knows."
+"When he comes off, he's going to sit there." He pointed his chin at his own place on the bench, next to Nagi. "Give him some water. He won't ask for it. And don't tell him what he did. He knows."
 
-Sho nodded.
+Nagi nodded.
 
 Suga swung his arms again, slower. He was watching Kageyama. "He's going to hate this," he said.
 
@@ -68,11 +68,11 @@ Karasuno served. Seijoh's attack went at Daichi, and he dug it up, and the ball 
 
 Oikawa landed with a blank face and walked back to his spot.
 
-Sho looked at the scoreboard. 20-11.
+Nagi looked at the scoreboard. 20-11.
 
 Ukai put a hand up to the referee. Suga went to the substitution zone at a jog, the buzzer went, and the second referee waved him on. Kageyama looked over. Then he walked off.
 
-Suga said something to him as they passed, short, with a hand on his arm. Sho couldn't hear it. Kageyama said something back, or maybe he only nodded.
+Suga said something to him as they passed, short, with a hand on his arm. Nagi couldn't hear it. Kageyama said something back, or maybe he only nodded.
 
 "Don't you lose to anybody else before I beat you!" Hinata yelled after him.
 
@@ -82,7 +82,7 @@ Ukai stopped him at the end of the bench. "Sit. Watch Suga. Learn something from
 
 "...Yes."
 
-He sat in Suga's place. Sho held out a bottle.
+He sat in Suga's place. Nagi held out a bottle.
 
 Kageyama took it. He drank until it was half gone and held it on his knee with both hands.
 
@@ -90,7 +90,7 @@ Kageyama took it. He drank until it was half gone and held it on his knee with b
 
 "Don't need it."
 
-Sho put the towel down on the bench between them.
+Nagi put the towel down on the bench between them.
 
 On the court Suga went around all of them before the serve. He went to Tanaka first and said something and slapped his back, and Tanaka nodded hard. He bent a little to say something to Hinata, and Hinata laughed. He went to Asahi. To Daichi he said something that carried as far as the bench: "You've been awfully quiet, for a captain."
 
@@ -102,13 +102,13 @@ On the court Suga went around all of them before the serve. He went to Tanaka fi
 
 "Hinata was late," said Kageyama.
 
-Sho watched the court. *He wasn't,* he thought, and left it there.
+Nagi watched the court. *He wasn't,* he thought, and left it there.
 
 ---
 
 Seijoh's number 3 served. Daichi took it, and Suga got under it and set Tanaka long and wide to the left, higher and slower than anything Kageyama had set all day. Tanaka hit it. The Seijoh libero dug it up, and Iwaizumi came in from the left and hit it at the spot where Suga, front row, was supposed to be blocking.
 
-Somewhere between the dig and the hit Tsukishima had slid along the net into Suga's spot, and Suga had slid out, and Sho hadn't seen them decide it. Iwaizumi's hit went into Tsukishima's hands and came down on Seijoh's side. Across the net Oikawa had a hand up to his mouth.
+Somewhere between the dig and the hit Tsukishima had slid along the net into Suga's spot, and Suga had slid out, and Nagi hadn't seen them decide it. Iwaizumi's hit went into Tsukishima's hands and came down on Seijoh's side. Across the net Oikawa had a hand up to his mouth.
 
 Karasuno's bench was loud. Kageyama hadn't moved. His bottle was still on his knee.
 
@@ -120,15 +120,15 @@ The next rally Iwaizumi hit hard down the left, and Daichi got under it with his
 
 The other tall middle went up with him, late, with his arms half out. He'd been waiting to hear which ball was coming, and Hinata hadn't said a word.
 
-Sho wrote it down. *Suga: finger. H says nothing. Their middle late.*
+Nagi wrote it down. *Suga: finger. H says nothing. Their middle late.*
 
 Across the net Oikawa had walked up to the tall middle and Iwaizumi, and he said something to them with two fingers up. Iwaizumi shook his head.
 
 "He talks to them," said Kageyama. "Every time."
 
-Sho looked up. Kageyama was watching Suga walk back to his spot, between Asahi and Tanaka, with a hand out for each of them.
+Nagi looked up. Kageyama was watching Suga walk back to his spot, between Asahi and Tanaka, with a hand out for each of them.
 
-"Yeah," said Sho.
+"Yeah," said Nagi.
 
 They watched the next rally. Seijoh won it, and the girls on the second floor started the chant again.
 
@@ -156,7 +156,7 @@ Hinata landed on his feet and stood there with both hands still up in the air. T
 
 ---
 
-The teams changed ends. Sho picked up the carrier and the bottles and went down the sideline behind Kiyoko with Suga's jacket over his shoulder. The Seijoh girls were chanting in two halves, one half calling *Oi-ka-wa* and the other half answering. Ahead of him Kageyama carried the towel in one hand. Hinata caught up and walked next to him, and they went like that all the way to the other bench.
+The teams changed ends. Nagi picked up the carrier and the bottles and went down the sideline behind Kiyoko with Suga's jacket over his shoulder. The Seijoh girls were chanting in two halves, one half calling *Oi-ka-wa* and the other half answering. Ahead of him Kageyama carried the towel in one hand. Hinata caught up and walked next to him, and they went like that all the way to the other bench.
 
 Ukai stood in the middle and let them come to him.
 
@@ -202,8 +202,8 @@ Hinata's mouth opened. "...Okay!" He turned and took two steps toward the water 
 
 "Go drink."
 
-Sho took Suga's jacket off his shoulder and held it out. Suga took it. "Thanks, Kiyose." He held it in front of him and looked at it.
+Nagi took Suga's jacket off his shoulder and held it out. Suga took it. "Thanks, Kiyose." He held it in front of him and looked at it.
 
 On the other side of the court, Oikawa sat at the end of Seijoh's bench by himself, with a towel over his head and his elbows on his knees. The rest of Seijoh stood in a circle without him. When he lifted the towel he was looking at Suga.
 
-Sho opened his notebook. Under Seijoh he had four lines now, written small and close together. Ukai was crouched in front of Suga and Kageyama with the paper for the next set on his knee. There were maybe two minutes left.
+Nagi opened his notebook. Under Seijoh he had four lines now, written small and close together. Ukai was crouched in front of Suga and Kageyama with the paper for the next set on his knee. There were maybe two minutes left.

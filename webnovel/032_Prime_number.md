@@ -8,13 +8,13 @@ On the morning run of the camp's last full day, Hinata raced Kageyama up the hil
 
 "I don't know! He didn't say!" Hinata was bouncing. "He said he doesn't like or hate volleyball. Then a tall guy with weird hair came and yelled 'Kenma!' and took him away. And he said 'See you, Shoyo.' He called me SHOYO!"
 
-Sho, stretching his calves on the step, thought about it. A setter, lost near Karasuno, the day before the Nekoma match.
+Nagi, stretching his calves on the step, thought about it. A setter, lost near Karasuno, the day before the Nekoma match.
 
-He kept it to himself. Hinata would find out tomorrow, and the look on his face then would be worth more than anything Sho could guess now.
+He kept it to himself. Hinata would find out tomorrow, and the look on his face then would be worth more than anything Nagi could guess now.
 
 ---
 
-On the last afternoon, Sho got his five good passes in nine balls. On the first morning it had taken him thirty-one.
+On the last afternoon, Nagi got his five good passes in nine balls. On the first morning it had taken him thirty-one.
 
 He wrote both numbers down and underlined neither.
 
@@ -28,7 +28,7 @@ He folded the paper.
 
 "Yes, Coach."
 
-Sho's left foot started to turn out. He set it straight.
+Nagi's left foot started to turn out. He set it straight.
 
 ---
 
@@ -48,7 +48,7 @@ Hinata and Kageyama both stopped what they were doing.
 
 Ennoshita didn't look up from the sheet. Narita and Kinoshita, a few futons down, had both gone still.
 
-Sho was laying out the futon beside Ennoshita's. He kept smoothing his own sheet, head down, and listened.
+Nagi was laying out the futon beside Ennoshita's. He kept smoothing his own sheet, head down, and listened.
 
 Ennoshita told it like a story about somebody else.
 
@@ -70,7 +70,7 @@ Narita threw a pillow at him. Ennoshita caught it and put it at the top of his f
 
 Hinata straightened up. "Okay!"
 
-Sho finished his futon and sat back on his heels.
+Nagi finished his futon and sat back on his heels.
 
 Satoshi had a whole speech about quitting and coming back. He had it ready. But he'd taken Ennoshita's place on the court against Seijoh. He put the speech away.
 
@@ -78,7 +78,7 @@ Satoshi had a whole speech about quitting and coming back. He had it ready. But 
 
 Ennoshita turned and looked at him.
 
-"I'm still bad," Sho said. "And you see things I don't."
+"I'm still bad," Nagi said. "And you see things I don't."
 
 "Mm," Ennoshita said. "Fine."
 
@@ -86,7 +86,7 @@ The next morning, the day of the Nekoma match, there was a melon bread sitting a
 
 Narita saw it and looked around the room. "Where's ours?"
 
-"Earn your bread," said Sho.
+"Earn your bread," said Nagi.
 
 Kinoshita snorted into his pillow.
 
@@ -106,13 +106,13 @@ Hinata looked down at his jersey. His face fell.
 
 "10? It's two digits. Kageyama got one digit."
 
-"9," Sho said helpfully, from behind him. "Ku. As in kurushii. Suffering. Very fitting."
+"9," Nagi said helpfully, from behind him. "Ku. As in kurushii. Suffering. Very fitting."
 
 "Shut up," said Kageyama.
 
 "Tsukishima, 11. Yamaguchi, 12."
 
-Then she held out the last one to Sho.
+Then she held out the last one to Nagi.
 
 "Kiyose. 13."
 
@@ -136,7 +136,7 @@ Hinata looked up.
 
 Hinata went completely still.
 
-He stood with the jersey in his hands and kept looking down at it, and Sho, standing right behind him, took a step back.
+He stood with the jersey in his hands and kept looking down at it, and Nagi, standing right behind him, took a step back.
 
 Ukai, at the door, cleared his throat.
 
@@ -146,7 +146,7 @@ He looked at all of them.
 
 "So beat them," said Ukai, and walked out.
 
-Sho put on the jersey. He went out into the hallway with the phone Daichi had finally given back and typed a mail to his father. It took him a while. He kept deleting things.
+Nagi put on the jersey. He went out into the hallway with the phone Daichi had finally given back and typed a mail to his father. It took him a while. He kept deleting things.
 
 In the end he sent two characters.
 
@@ -156,7 +156,7 @@ The reply came back thirty seconds later. His father must have been holding the 
 
 > 13.
 
-Sho read it twice. Then he put the phone away and went to the gym.
+Nagi read it twice. Then he put the phone away and went to the gym.
 
 ---
 
@@ -180,7 +180,7 @@ Then Kiyoko walked past with a clipboard.
 
 The big Nekoma guy, Yamamoto, went the color of a tomato. He stared at her. Then he turned around and walked very fast out of the gym.
 
-Two Nekoma players behind him exchanged a look and a high five. Sho heard the words "yakisoba bread." Somebody had won a bet.
+Two Nekoma players behind him exchanged a look and a high five. Nagi heard the words "yakisoba bread." Somebody had won a bet.
 
 Hinata was staring past them.
 
@@ -200,7 +200,7 @@ Kenma looked at the floor and didn't answer.
 
 Hinata ran to Kageyama, pointing. "That's him! The setter! The one I met!"
 
-Kageyama looked across the gym at Kenma. Sho watched his face change. It was the face Kageyama made whenever he heard the word setter attached to anyone. He looked ready to pick a fight.
+Kageyama looked across the gym at Kenma. Nagi watched his face change. It was the face Kageyama made whenever he heard the word setter attached to anyone. He looked ready to pick a fight.
 
 "Him?" said Kageyama.
 
@@ -214,21 +214,21 @@ The captains shook hands in the middle of the court.
 
 "Kuroo," said Nekoma's captain, smiling back. He was tall, with black hair that stuck up on one side as if he'd slept on it badly for seventeen years, and a friendly smile that stayed on a little too long. "Me too."
 
-They both kept shaking hands for slightly too long. Sho, watching from the end of the line, thought it looked like two men each checking whether the other's hand had a knife in it.
+They both kept shaking hands for slightly too long. Nagi, watching from the end of the line, thought it looked like two men each checking whether the other's hand had a knife in it.
 
-Then Kuroo's eyes left Daichi and swept along the Karasuno line, easy, lazy, one face after another. They reached Sho. And they stopped.
+Then Kuroo's eyes left Daichi and swept along the Karasuno line, easy, lazy, one face after another. They reached Nagi. And they stopped.
 
-Sho had been watching Nekoma since they walked in. Who stood where. Who talked to who. Which first year carried the ball bag. Who the small sharp third year watched when the others weren't looking. He'd done it without moving his head, the way Satoshi had learned to watch a team in hotel lobbies and away gyms.
+Nagi had been watching Nekoma since they walked in. Who stood where. Who talked to who. Which first year carried the ball bag. Who the small sharp third year watched when the others weren't looking. He'd done it without moving his head, the way Satoshi had learned to watch a team in hotel lobbies and away gyms.
 
 Kuroo had caught him at it.
 
-"Hey, Sawamura," Kuroo said, still smiling, tilting his head at Sho. "Your team's got a guy taking notes."
+"Hey, Sawamura," Kuroo said, still smiling, tilting his head at Nagi. "Your team's got a guy taking notes."
 
 Daichi glanced back. "He does that to all of us," he said. "You get used to it."
 
-Sho met Kuroo's eyes and smiled pleasantly.
+Nagi met Kuroo's eyes and smiled pleasantly.
 
-"Thank you," Sho said. "I'm also very handsome."
+"Thank you," Nagi said. "I'm also very handsome."
 
 Kuroo's smile widened by exactly one millimeter. His eyes sharpened, then went lazy again.
 
@@ -238,15 +238,15 @@ He walked back to his team.
 
 ---
 
-Sho sat down on the bench, stretched his calves, and kept his eyes off Kuroo.
+Nagi sat down on the bench, stretched his calves, and kept his eyes off Kuroo.
 
 When he looked up, Kenma was looking at him. Kuroo was beside Kenma, saying something behind his hand, and Kenma's eyes had gone where Kuroo's chin pointed.
 
-It lasted a second. A quiet, flat, careful look from under two-colored hair. It went over Sho from head to foot and back.
+It lasted a second. A quiet, flat, careful look from under two-colored hair. It went over Nagi from head to foot and back.
 
-Then Kenma looked down at his game, as if Sho had been mildly interesting for exactly one second and he'd already finished with him.
+Then Kenma looked down at his game, as if Nagi had been mildly interesting for exactly one second and he'd already finished with him.
 
-Sho sat very still.
+Nagi sat very still.
 
 He knew that look. He'd worn it in a dark room in front of a monitor.
 

@@ -1,14 +1,14 @@
 # Bottle cap
 
-They changed ends. Sho carried his bottle around the net post with the cap still loose, and put it down by the Karasuno bench on the new side, and stood up, and found Daichi looking past him at the bench.
+They changed ends. Nagi carried his bottle around the net post with the cap still loose, and put it down by the Karasuno bench on the new side, and stood up, and found Daichi looking past him at the bench.
 
 Ennoshita had sat down again the way he'd sat all set, with the towel on his knee. He stayed sitting and lifted his own bottle about three centimeters off his knee, toward the court, and put it down again.
 
 Daichi turned back. "Same six," he said.
 
-It was settled in the time it took Tanaka to retie his shoe, and nobody else on the team seemed to have noticed it happen. Sho went out to the left side with his legs still humming from set 1, and put his hands on his knees, and looked at the floor until the humming went down to something he could play on.
+It was settled in the time it took Tanaka to retie his shoe, and nobody else on the team seemed to have noticed it happen. Nagi went out to the left side with his legs still humming from set 1, and put his hands on his knees, and looked at the floor until the humming went down to something he could play on.
 
-*He hasn't used it yet. Give him the set.* That was what the bottle had said. Sho was fairly sure of it.
+*He hasn't used it yet. Give him the set.* That was what the bottle had said. Nagi was fairly sure of it.
 
 ---
 
@@ -20,11 +20,11 @@ On the next one, Seijoh served at Daichi, and Daichi's pass went off his arms to
 
 It landed on Karasuno's side. 0-2.
 
-Across the net, Kindaichi said something to Hinata. Sho caught his face, which was enough: *Here it comes. Now he screams at you.*
+Across the net, Kindaichi said something to Hinata. Nagi caught his face, which was enough: *Here it comes. Now he screams at you.*
 
 Kageyama walked over to Hinata.
 
-Sho watched Hinata brace. His shoulders came up around his ears.
+Nagi watched Hinata brace. His shoulders came up around his ears.
 
 "That one was too high," Kageyama said. "My fault. I'll fix it."
 
@@ -34,27 +34,27 @@ On the other side of the net, Kindaichi's face went completely blank. The pale b
 
 Kindaichi was still holding the look he'd made for Hinata, and nobody was using it, and he didn't seem to know what to do with his face. Then he turned around and walked back to his spot, fast, with his head down.
 
-*He went up for everything,* Kageyama had said. Sho watched the back of Kindaichi's neck go red.
+*He went up for everything,* Kageyama had said. Nagi watched the back of Kindaichi's neck go red.
 
 The next set to Hinata was the fast one. Daichi passed it, Kageyama's hands went up, and Hinata was already running, eyes shut, before the ball had left them. It came out flat and low and arrived in his palm at the top of his swing, and he hit it straight down into Seijoh's court in front of the three-meter line before a single Seijoh blocker had left the floor.
 
 1-2.
 
-Hinata came down from it with both hands up and his whole face open, and looked around at all of them. At Tanaka, who was roaring. At Daichi. At Kageyama, who was looking at his own hands. At Sho, who nodded at him.
+Hinata came down from it with both hands up and his whole face open, and looked around at all of them. At Tanaka, who was roaring. At Daichi. At Kageyama, who was looking at his own hands. At Nagi, who nodded at him.
 
 ---
 
 After that, Hinata ran.
 
-He ran at every set, and Seijoh's blockers had to go with him, because the one time they didn't, he scored. On the very next rally Sho got to feel what that meant from the inside.
+He ran at every set, and Seijoh's blockers had to go with him, because the one time they didn't, he scored. On the very next rally Nagi got to feel what that meant from the inside.
 
-Daichi was serving. Seijoh's attack came off Hinata's block hand, and Daichi dug it up from the back row. Kageyama got under it at the net. Hinata went, and Kindaichi went with him, and so did the blocker beside him, and for the first time all day Sho ran in on the left and looked across the net and saw one pair of hands. Kageyama put the ball out to him, flat, on time. He went when it left Kageyama's hands, the way he'd been told, and hit it past the lone blocker's outside hand into the floor.
+Daichi was serving. Seijoh's attack came off Hinata's block hand, and Daichi dug it up from the back row. Kageyama got under it at the net. Hinata went, and Kindaichi went with him, and so did the blocker beside him, and for the first time all day Nagi ran in on the left and looked across the net and saw one pair of hands. Kageyama put the ball out to him, flat, on time. He went when it left Kageyama's hands, the way he'd been told, and hit it past the lone blocker's outside hand into the floor.
 
 2-2.
 
 "That's YOURS, Hinata!" Tanaka shouted, and Kageyama nodded.
 
-At 3-3, Sho served a plain float in, deep, and Seijoh won the rally and the serve back. On the next rally Hinata went again, with two blockers chasing him, and Tanaka came in behind the fake on the left and hit into a net with nobody standing at it. 4-4.
+At 3-3, Nagi served a plain float in, deep, and Seijoh won the rally and the serve back. On the next rally Hinata went again, with two blockers chasing him, and Tanaka came in behind the fake on the left and hit into a net with nobody standing at it. 4-4.
 
 "HARDER THAN HIM!" Tanaka bellowed at Seijoh's number 4, who had nothing to do with that rally and looked faintly puzzled.
 
@@ -72,7 +72,7 @@ Daichi had come up beside them. "You're sure?"
 
 "Yes."
 
-Sho had noticed something too.
+Nagi had noticed something too.
 
 "Their coach keeps looking at the door," he said. "Every few rallies. And there's one more bottle on their bench than there are people."
 
@@ -88,25 +88,25 @@ Kageyama went stiff all down his back, the way he did when somebody praised his 
 
 The read came at 8-7, in a long rally.
 
-Seijoh served. Daichi passed, Kageyama set Tsukishima, Tsukishima's quick was dug by the libero, and Seijoh's setter put it up for their opposite, who came in from behind the three-meter line on the right. Sho went up to block him. That was one jump. The ball went off Sho's fingertips. Daichi got it. Kageyama set Daichi in the middle of the court, a high ball, because Daichi was where the ball could reach, and Daichi hit it into the block and it came back to Karasuno's side. Tsukishima covered it. Up again. Somebody shouted "One more!" and Sho realized it had been him.
+Seijoh served. Daichi passed, Kageyama set Tsukishima, Tsukishima's quick was dug by the libero, and Seijoh's setter put it up for their opposite, who came in from behind the three-meter line on the right. Nagi went up to block him. That was one jump. The ball went off Nagi's fingertips. Daichi got it. Kageyama set Daichi in the middle of the court, a high ball, because Daichi was where the ball could reach, and Daichi hit it into the block and it came back to Karasuno's side. Tsukishima covered it. Up again. Somebody shouted "One more!" and Nagi realized it had been him.
 
 Eight touches. Nine.
 
-Sho was breathing through his mouth now. He'd been thinking about his own feet for half an hour. He made himself think about somebody else's.
+Nagi was breathing through his mouth now. He'd been thinking about his own feet for half an hour. He made himself think about somebody else's.
 
 He watched Kindaichi.
 
-Kageyama had come out of the back row to run down Tsukishima's cover, and he was on the right side of the court, near the antenna. On the other side of the net, Kindaichi's feet moved. One step, then a half step, toward the right. Toward Kageyama. It was so small that if Ennoshita hadn't said it out loud, Sho would have taken it for somebody shifting his weight.
+Kageyama had come out of the back row to run down Tsukishima's cover, and he was on the right side of the court, near the antenna. On the other side of the net, Kindaichi's feet moved. One step, then a half step, toward the right. Toward Kageyama. It was so small that if Ennoshita hadn't said it out loud, Nagi would have taken it for somebody shifting his weight.
 
-The left side opened. Sho's side.
+The left side opened. Nagi's side.
 
-In front of Sho there was one blocker now, the pale boy. And the pale boy had just watched a nine-touch rally go past him without leaving the floor once.
+In front of Nagi there was one blocker now, the pale boy. And the pale boy had just watched a nine-touch rally go past him without leaving the floor once.
 
-Kageyama saw it too, or he saw Sho, or both. The ball came out to the left, fast and flat, and Sho was already moving, because he'd been going on Kageyama's hands for twenty minutes now and his body had finally stopped arguing about it. He went up. It was a lower jump than he wanted. His thighs gave him what they had.
+Kageyama saw it too, or he saw Nagi, or both. The ball came out to the left, fast and flat, and Nagi was already moving, because he'd been going on Kageyama's hands for twenty minutes now and his body had finally stopped arguing about it. He went up. It was a lower jump than he wanted. His thighs gave him what they had.
 
 The pale boy went up late, and not very high, with his arms out in front of him like somebody holding a door for a stranger.
 
-Sho hit it high off the top of his fingertips, hard, and it went off them and out over the Seijoh bench and bounced off the wall behind it.
+Nagi hit it high off the top of his fingertips, hard, and it went off them and out over the Seijoh bench and bounced off the wall behind it.
 
 9-7.
 
@@ -114,25 +114,25 @@ He came down on both feet. He'd been doing it on purpose all set, *knees over to
 
 On the bench, Ennoshita lifted his bottle three centimeters off his knee. Sugawara, beside him, said something, and Ennoshita kept his eyes on the court.
 
-At the net, the pale boy shook out his hand and looked at Sho with the same mild, sleepy attention as before.
+At the net, the pale boy shook out his hand and looked at Nagi with the same mild, sleepy attention as before.
 
-Sho was still breathing hard. He'd gone up three times in that rally, and the boy hadn't gone up once, and the boy didn't look tired at all.
+Nagi was still breathing hard. He'd gone up three times in that rally, and the boy hadn't gone up once, and the boy didn't look tired at all.
 
-"You're coasting," Sho said.
+"You're coasting," Nagi said.
 
 The boy thought about it. "...And?"
 
-Sho liked this one.
+Nagi liked this one.
 
 ---
 
 Seijoh noticed. It took them three rallies.
 
-At 10-8, with Karasuno receiving, Seijoh's setter said something to Kindaichi with his hand over his mouth, and after that Kindaichi stopped drifting. He stayed in the middle where he belonged, and he waited, and the next time Kageyama set Sho on the left, Kindaichi was there beside the pale boy, two pairs of hands, and he stuffed Sho straight back down onto Karasuno's floor.
+At 10-8, with Karasuno receiving, Seijoh's setter said something to Kindaichi with his hand over his mouth, and after that Kindaichi stopped drifting. He stayed in the middle where he belonged, and he waited, and the next time Kageyama set Nagi on the left, Kindaichi was there beside the pale boy, two pairs of hands, and he stuffed Nagi straight back down onto Karasuno's floor.
 
 10-9.
 
-That was one thing. The other thing was Sho's legs.
+That was one thing. The other thing was Nagi's legs.
 
 On the next rally he blocked, landed, and ran out for his approach. The ball came straight back over, so he blocked again, landed on both feet the way he'd decided to, and ran out again. When the set came to him he went up and knew in the air that it was short. A full hand short. He tipped it, because tipping was all he could reach, and the libero was waiting under it as if he'd been told.
 
@@ -144,27 +144,27 @@ Daichi came over at the next dead ball, while the Seijoh server was bouncing the
 
 At twenty, a coach had asked Satoshi about his knee in almost that voice, in another gym, and Satoshi had said *fine*. He'd said it all that spring.
 
-"Heavy, Captain," Sho said. "Since about 7-all."
+"Heavy, Captain," Nagi said. "Since about 7-all."
 
 Daichi nodded. "Then pick your jumps. You're jumping with Hinata on their quick. He's got it. You're going up on balls you can't reach." He went back to the right. "Save them for the left."
 
 *Pick your jumps.*
 
-Sho stood on the left and looked across the net at the pale boy, who was standing in his spot with his arms loose.
+Nagi stood on the left and looked across the net at the pale boy, who was standing in his spot with his arms loose.
 
 *I'm copying a first year,* he thought, and almost laughed.
 
-For the next four rallies he only jumped when he could reach. When Seijoh's quick went to the middle and Hinata was already up with the hitter, Sho stayed down and turned and got ready to dig. When the ball went to Seijoh's right side, where he could actually get his hands on it, he went. He felt the difference in his thighs almost straight away. There was a little more left in them each time he did go.
+For the next four rallies he only jumped when he could reach. When Seijoh's quick went to the middle and Hinata was already up with the hitter, Nagi stayed down and turned and got ready to dig. When the ball went to Seijoh's right side, where he could actually get his hands on it, he went. He felt the difference in his thighs almost straight away. There was a little more left in them each time he did go.
 
-At 12-12, Kageyama set him on the left again. Kindaichi had gone around to the back row by then. Their other middle and the pale boy were both there. Sho went up, and it was a better jump than the last one. He looked at the four hands in front of him and hit the ball hard off the pale boy's outside hand, the one he held out late, and it flew off and out past the antenna.
+At 12-12, Kageyama set him on the left again. Kindaichi had gone around to the back row by then. Their other middle and the pale boy were both there. Nagi went up, and it was a better jump than the last one. He looked at the four hands in front of him and hit the ball hard off the pale boy's outside hand, the one he held out late, and it flew off and out past the antenna.
 
 13-12.
 
-The pale boy looked at his hand, and then at Sho, and his eyes were a fraction more open than they needed to be.
+The pale boy looked at his hand, and then at Nagi, and his eyes were a fraction more open than they needed to be.
 
 "...Huh," he said.
 
-Tanaka came past on the way to his spot and hit Sho on the back, hard, the way he did everything.
+Tanaka came past on the way to his spot and hit Nagi on the back, hard, the way he did everything.
 
 "That shot was mine, you know," Tanaka said. "Off the late hand. I've been doing that all set."
 
@@ -172,7 +172,7 @@ Tanaka came past on the way to his spot and hit Sho on the back, hard, the way h
 
 "Next one's mine," said Tanaka, and went.
 
-At 14-13 the next one was his, a high ball on the left, and he hit it off the end blocker's hands so hard it went into the balcony, and he turned around and pointed at Sho with both fingers, and Sho bowed.
+At 14-13 the next one was his, a high ball on the left, and he hit it off the end blocker's hands so hard it went into the balcony, and he turned around and pointed at Nagi with both fingers, and Nagi bowed.
 
 ---
 
@@ -190,17 +190,17 @@ Seijoh's number 4 hit from their left, against Karasuno's right side, where Kage
 
 "He hit the gap, King. Which you made."
 
-Kageyama turned and walked back to the net with his jaw set. Tsukishima went to his own spot. Sho, standing in the middle of the back row between them, decided he had never wanted less to be asked for his opinion.
+Kageyama turned and walked back to the net with his jaw set. Tsukishima went to his own spot. Nagi, standing in the middle of the back row between them, decided he had never wanted less to be asked for his opinion.
 
 The next ball went to number 4 again. Same side. Same set, high and outside.
 
-Sho watched number 4's approach the old way. Number 4 came in from outside the sideline, wide, and that made the cross easier for him than the line. His hitting hand went all the way back and disappeared behind his head. Full swing. No tip coming.
+Nagi watched number 4's approach the old way. Number 4 came in from outside the sideline, wide, and that made the cross easier for him than the line. His hitting hand went all the way back and disappeared behind his head. Full swing. No tip coming.
 
 Kageyama and Tsukishima went up together this time, shoulder to shoulder, four hands on the line with no gap between them. Neither of them had said a word about it.
 
-Sho moved before the ball was hit. Two quick steps left and back, into the lane the cross would have to use.
+Nagi moved before the ball was hit. Two quick steps left and back, into the lane the cross would have to use.
 
-Number 4 hit it cross. It hit Sho's forearms dead in the middle, hard enough to sting all the way to the elbows, and went up, high and clean, back toward the net.
+Number 4 hit it cross. It hit Nagi's forearms dead in the middle, hard enough to sting all the way to the elbows, and went up, high and clean, back toward the net.
 
 It was a read, the plain kind he'd made from a desk chair more times than he could count, and his feet had got there first.
 
@@ -210,6 +210,6 @@ Kageyama ran under it and set Tanaka on the left, and Tanaka hit it straight dow
 
 16-15.
 
-Sho's forearms were stinging. That hand going back behind the head, all the way, so nobody could see what it was going to do until it did it. *I'm having that again,* he thought.
+Nagi's forearms were stinging. That hand going back behind the head, all the way, so nobody could see what it was going to do until it did it. *I'm having that again,* he thought.
 
-Across the net, number 4 had landed and was looking past the block at the back row. At Sho. He frowned. It was an honest frown, the frown of somebody who'd hit that ball cross a lot of times and seen it come back up less often than he liked.
+Across the net, number 4 had landed and was looking past the block at the back row. At Nagi. He frowned. It was an honest frown, the frown of somebody who'd hit that ball cross a lot of times and seen it come back up less often than he liked.

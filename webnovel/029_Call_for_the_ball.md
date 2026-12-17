@@ -2,7 +2,7 @@
 
 Sugawara's hands paused at the top.
 
-Sho saw it from the floor, still crouched where he'd landed, his palms on fire. He saw Sugawara look left, at Asahi. Then he saw him look away, toward the back row, where Shimada was already starting a run-up for a back attack.
+Nagi saw it from the floor, still crouched where he'd landed, his palms on fire. He saw Sugawara look left, at Asahi. Then he saw him look away, toward the back row, where Shimada was already starting a run-up for a back attack.
 
 The safe ball. The ball that wouldn't run into three blockers.
 
@@ -10,13 +10,13 @@ Sugawara's shoulders turned.
 
 "SUGAWARA-SAN!"
 
-It came from Sho's own side of the net. Kageyama, in the back row, with his fists clenched and his whole face red.
+It came from Nagi's own side of the net. Kageyama, in the back row, with his fists clenched and his whole face red.
 
 "KEEP SETTING HIM! UNTIL IT GOES THROUGH!"
 
 Sugawara's hands were still up. His shoulders were still turned toward Shimada.
 
-Then, from across the net, a voice Sho had only ever heard low and soft and much too careful.
+Then, from across the net, a voice Nagi had only ever heard low and soft and much too careful.
 
 Now it filled the gym.
 
@@ -30,19 +30,19 @@ Sugawara's shoulders turned back.
 
 The set went left, high and outside, the ace's ball, and it left his fingers without any pause at all.
 
-Sho was up. Tanaka was already on the line, Tsukishima was beside him, and Sho closed the gap on Tsukishima's left. Three blockers again, the same three, and he went up with his elbows in and his thumbs up and his hands reaching over the net, the way he'd been taught, everything he had.
+Nagi was up. Tanaka was already on the line, Tsukishima was beside him, and Nagi closed the gap on Tsukishima's left. Three blockers again, the same three, and he went up with his elbows in and his thumbs up and his hands reaching over the net, the way he'd been taught, everything he had.
 
 Asahi's approach had no hitch in it.
 
 His arm came back and vanished, and came through.
 
-Sho felt the ball before he saw it. It hit the edge of his right hand and Tsukishima's left at the same time, at the seam between them, and it didn't care. It went through both of them like they were paper. Sho's fingers bent back. His wrist stung. The ball blasted past his ear and hit the floor behind him so hard it bounced into the second-floor railing.
+Nagi felt the ball before he saw it. It hit the edge of his right hand and Tsukishima's left at the same time, at the seam between them, and it didn't care. It went through both of them like they were paper. Nagi's fingers bent back. His wrist stung. The ball blasted past his ear and hit the floor behind him so hard it bounced into the second-floor railing.
 
 7-8.
 
 The gym went completely silent.
 
-Sho landed.
+Nagi landed.
 
 He didn't turn around to look at where the ball had gone. His left hand went down, by itself, and pressed against the side of his left knee.
 
@@ -68,11 +68,11 @@ Sugawara was the one who moved. He walked over to Asahi and put a hand on his ba
 
 "I'm not scared!" Hinata's eyes were enormous. "I can't do that. I don't have the height. Or the power." He bounced on his toes. "But I can still fight. Right? It's our turn now!"
 
-Tanaka slammed into Sho from the side and threw an arm around his neck.
+Tanaka slammed into Nagi from the side and threw an arm around his neck.
 
-"WE GOT DESTROYED!" he roared, right into Sho's ear, grinning so wide it looked like it hurt. "THAT'S OUR ACE! WE GOT ABSOLUTELY DESTROYED!"
+"WE GOT DESTROYED!" he roared, right into Nagi's ear, grinning so wide it looked like it hurt. "THAT'S OUR ACE! WE GOT ABSOLUTELY DESTROYED!"
 
-"Yes, senpai," said Sho. "It was very educational."
+"Yes, senpai," said Nagi. "It was very educational."
 
 Tanaka laughed and let go and went back to his spot, still shaking his head. Daichi, in the back row, was smiling, proud of somebody on the other team.
 
@@ -90,7 +90,7 @@ Kageyama set Hinata a quick, eyes shut, and it hit the floor before Takinoue cou
 
 Hinata blinked at him. "I knew it was coming to me."
 
-Ukai stared at him. Then he went back and sat down heavily on the bench beside Takeda-sensei, and Sho, who was closest to that side of the court, heard him mutter.
+Ukai stared at him. Then he went back and sat down heavily on the bench beside Takeda-sensei, and Nagi, who was closest to that side of the court, heard him mutter.
 
 "Kageyama's a prodigy. A quick like that takes a year of practice, normally. He's got the ability." He rubbed his face. "But Suga's got the trust. Every one of them trusts Suga."
 
@@ -100,11 +100,11 @@ Then, a moment later, sounding personally offended: "Sensei. Why didn't anybody 
 
 After 7-8 the Neighborhood side pulled away. Asahi called for every high ball now, and Sugawara kept setting him.
 
-Asahi hit a line shot past Sho's outside hand that Sho didn't even get a fingertip on. They traded points. Daichi hit one off Takinoue's block to make it 19-24.
+Asahi hit a line shot past Nagi's outside hand that Nagi didn't even get a fingertip on. They traded points. Daichi hit one off Takinoue's block to make it 19-24.
 
 On the last point of the set, Hinata went up to block Asahi alone.
 
-He jumped higher than Sho's block, higher than he had any right to. Asahi hit it hard, off Hinata's palms, and the ball went flying back past the end line.
+He jumped higher than Nagi's block, higher than he had any right to. Asahi hit it hard, off Hinata's palms, and the ball went flying back past the end line.
 
 19-25.
 
@@ -116,13 +116,13 @@ Ukai, on the bench, said, "He's built like a middle schooler, and he's blocking 
 
 ---
 
-On the way to the other side, Ukai caught Sho by the shoulder for half a second.
+On the way to the other side, Ukai caught Nagi by the shoulder for half a second.
 
 "Good block," Ukai said. "The first one. Your arms read it." He let go. "Your feet were late."
 
-Then he walked off before Sho could say anything.
+Then he walked off before Nagi could say anything.
 
-Half a compliment and half a cut. Sho had no idea which part he was supposed to keep.
+Half a compliment and half a cut. Nagi had no idea which part he was supposed to keep.
 
 ---
 
@@ -132,13 +132,13 @@ He'd been staring at Asahi. He'd been staring at Asahi for the whole break, and 
 
 The ball hit him square in the face. He went down like a dropped coat.
 
-Sho was first to him. He'd been closest, and he'd also been watching Hinata watch Asahi for five minutes and had seen it coming. He crouched down with a towel.
+Nagi was first to him. He'd been closest, and he'd also been watching Hinata watch Asahi for five minutes and had seen it coming. He crouched down with a towel.
 
-"Nice receive," Sho said. "Wrong body part."
+"Nice receive," Nagi said. "Wrong body part."
 
 Hinata, flat on his back, holding his nose, made a sound that might have been a laugh.
 
-Then Kageyama's shadow fell over both of them, and Sho shut his mouth and stood up and stepped back.
+Then Kageyama's shadow fell over both of them, and Nagi shut his mouth and stood up and stepped back.
 
 Kageyama looked down at Hinata.
 
@@ -146,7 +146,7 @@ Kageyama looked down at Hinata.
 
 Hinata sat up slowly, the towel over his nose. He didn't deny it.
 
-"A decoy who wants to be the ace," said Tsukishima, a few meters away. "How touching." Kageyama ignored him. Sho stayed where he'd stepped back to. Half the team was standing around them by then, and this wasn't the kind of thing you walked off from in the middle of a court.
+"A decoy who wants to be the ace," said Tsukishima, a few meters away. "How touching." Kageyama ignored him. Nagi stayed where he'd stepped back to. Half the team was standing around them by then, and this wasn't the kind of thing you walked off from in the middle of a court.
 
 "You can't be the ace," said Kageyama. "Not yet. You can't receive, and the ace has to hit the ball when everything's gone wrong. That isn't you."
 

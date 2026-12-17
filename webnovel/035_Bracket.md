@@ -8,7 +8,7 @@ Ukai came into the gym on the Monday after Nekoma in sandals, with a cigarette h
 
 Tanaka screamed. Nishinoya screamed on top of Tanaka. Takeda-sensei clasped his hands together, said "Ukai-kun..." and had to take his glasses off.
 
-*Satoshi had sat through four new head coaches in eight years,* Sho thought. *Press conferences. New club jackets. Flash photography. Not one of them did it in sandals.*
+*Satoshi had sat through four new head coaches in eight years,* Nagi thought. *Press conferences. New club jackets. Flash photography. Not one of them did it in sandals.*
 
 He raised his hand.
 
@@ -22,7 +22,7 @@ He raised his hand.
 
 Ukai squinted at him. "Were you."
 
-"Congratulations first. Then 'I told you so.'" Sho put a hand on his chest. "I have manners."
+"Congratulations first. Then 'I told you so.'" Nagi put a hand on his chest. "I have manners."
 
 "He has NO manners," said Tanaka.
 
@@ -36,7 +36,7 @@ Daichi smiled. It was the smile.
 
 "For timing."
 
-Sho ran twenty laps. On lap seven, Hinata joined him for no reason at all, and on lap twelve Hinata started racing him, and on lap thirteen Kageyama joined in to race Hinata, and by lap twenty Sho was the only one still running at a normal speed while the other two were arguing about who'd lapped who.
+Nagi ran twenty laps. On lap seven, Hinata joined him for no reason at all, and on lap twelve Hinata started racing him, and on lap thirteen Kageyama joined in to race Hinata, and by lap twenty Nagi was the only one still running at a normal speed while the other two were arguing about who'd lapped who.
 
 *Their race,* he thought, and then, because he couldn't help it: *I would've won, though.*
 
@@ -52,11 +52,11 @@ It was the Inter-High bracket. The Inter-High was the big summer tournament for 
 
 "Y-yeah," said Asahi. "Smash."
 
-*That was not the voice of a man about to smash anything,* Sho noted.
+*That was not the voice of a man about to smash anything,* Nagi noted.
 
 Ukai pointed the marker at the Date Tech box. "Their middle's huge. 190-something. Blocks like a wall, and the whole front row moves with him."
 
-"I think he guesses early, Coach," said Sho. "He watches the setter's hands, picks one hitter before the set and jumps with him no matter what. The other two close in beside him like a door. If he picks the wrong man, there's a gap next to him. Once a set, maybe twice."
+"I think he guesses early, Coach," said Nagi. "He watches the setter's hands, picks one hitter before the set and jumps with him no matter what. The other two close in beside him like a door. If he picks the wrong man, there's a gap next to him. Once a set, maybe twice."
 
 Ukai's marker stopped on the whiteboard, and he lowered it. "Who told you that?"
 
@@ -64,7 +64,7 @@ Ukai's marker stopped on the whiteboard, and he lowered it. "Who told you that?"
 
 "...Television."
 
-"The local channel reran last year's prelims at 5 p.m. I taped it." Sho considered. "I also taped twenty minutes of a cooking show by accident. Do you want to know how to make meat and potato stew?"
+"The local channel reran last year's prelims at 5 p.m. I taped it." Nagi considered. "I also taped twenty minutes of a cooking show by accident. Do you want to know how to make meat and potato stew?"
 
 "Do I look like I want to know how to make..."
 
@@ -72,7 +72,7 @@ Ukai's marker stopped on the whiteboard, and he lowered it. "Who told you that?"
 
 "Sensei, no," said Ukai.
 
-He turned back to Sho and narrowed his eyes.
+He turned back to Nagi and narrowed his eyes.
 
 "Don't be good at things I didn't teach you," Ukai said.
 
@@ -88,17 +88,17 @@ Ukai jabbed the marker at him. "You. Receive. After practice, every day until th
 
 "Teacher's pet," Tsukishima murmured, from the back.
 
-"Yes," said Sho. "Coach, can I start tonight?"
+"Yes," said Nagi. "Coach, can I start tonight?"
 
 Yamaguchi snorted, then clapped a hand over his mouth. "Sorry, Tsukki."
 
 ---
 
-Ennoshita fed him after practice with one basket of balls, from a box by the net, in a voice that never went up or down. Narita stood behind Sho to chase the shanks. Kinoshita sat on the bench with his chin on his fist, counting.
+Ennoshita fed him after practice with one basket of balls, from a box by the net, in a voice that never went up or down. Narita stood behind Nagi to chase the shanks. Kinoshita sat on the bench with his chin on his fist, counting.
 
 "Shoulders," said Ennoshita, and fed one.
 
-Sho passed it. "My shoulders are perfect."
+Nagi passed it. "My shoulders are perfect."
 
 "Your shoulders are early." Another ball. "They turn before your feet get there."
 
@@ -106,15 +106,15 @@ Sho passed it. "My shoulders are perfect."
 
 "Nine shanks," said Kinoshita.
 
-"Kinoshita-san," said Sho, between balls, "are you counting my sins?"
+"Kinoshita-san," said Nagi, between balls, "are you counting my sins?"
 
 "Somebody has to. I had twelve yesterday."
 
 "Ennoshita told us to count," said Narita.
 
-"I didn't tell you to tell him I told you," said Ennoshita, and fed a short one that Sho had to dive for.
+"I didn't tell you to tell him I told you," said Ennoshita, and fed a short one that Nagi had to dive for.
 
-Sho came up off the floor with his chin stinging. "Ennoshita-san. That one was personal."
+Nagi came up off the floor with his chin stinging. "Ennoshita-san. That one was personal."
 
 "That one was a free ball." Another. "You'll get four of those against Date Tech. Shoulders."
 
@@ -122,7 +122,7 @@ They did it for twenty minutes. By the end, Kinoshita had stopped counting out l
 
 "Eleven," Kinoshita said.
 
-"Narita-san," said Sho, wiping his face on his shirt, "you're my favorite."
+"Narita-san," said Nagi, wiping his face on his shirt, "you're my favorite."
 
 "I didn't do anything," said Narita.
 
@@ -132,15 +132,15 @@ Ennoshita laughed, once, through his nose. Then he picked up a ball from the flo
 
 "I watched you take my spot," he said. "Against Seijoh."
 
-Sho stopped with the basket on his hip.
+Nagi stopped with the basket on his hip.
 
 "You were stiff the whole first set," said Ennoshita, in the same voice he'd used to say *shoulders*.
 
-"I was," said Sho. "My hands were wet the whole time. I wiped them on my shorts fourteen times."
+"I was," said Nagi. "My hands were wet the whole time. I wiped them on my shorts fourteen times."
 
 "Thirteen."
 
-Sho looked at him.
+Nagi looked at him.
 
 Ennoshita put the last ball in the basket. "I had a lot of time on the bench," he said. "Eat more. You're getting thin."
 
@@ -148,11 +148,11 @@ Ennoshita put the last ball in the basket. "I had a lot of time on the bench," h
 
 "Your mom's right too," said Ennoshita, and went to get his bag.
 
-Sho already knew. His belt had gone in a notch since April. He'd started taking a second onigiri to morning practice, and it wasn't enough.
+Nagi already knew. His belt had gone in a notch since April. He'd started taking a second onigiri to morning practice, and it wasn't enough.
 
 ---
 
-The morning after Nekoma, Sho had got to the gym at 6:10 to teach Tanaka the foot thing. Tanaka was already at the far net, alone, swinging at nothing, sweating through a shirt that said FIGHTING SPIRIT in English with one of the letters backwards.
+The morning after Nekoma, Nagi had got to the gym at 6:10 to teach Tanaka the foot thing. Tanaka was already at the far net, alone, swinging at nothing, sweating through a shirt that said FIGHTING SPIRIT in English with one of the letters backwards.
 
 "You're late," said Tanaka.
 
@@ -162,17 +162,17 @@ The morning after Nekoma, Sho had got to the gym at 6:10 to teach Tanaka the foo
 
 Hinata and Kageyama were shouting at each other at the other end of the gym. Nobody paid them any attention. That was just the weather now.
 
-Sho picked up a ball. "Okay. The foot thing."
+Nagi picked up a ball. "Okay. The foot thing."
 
 "The foot thing," said Tanaka, like it was a kata. Then he frowned. "Wait. I can already hit line. I hit one past Tsukishima in the three on three."
 
-"The first one, yes. He was late." Sho turned the ball in his hands. "The second time, you squared your shoulders and hips to the net before you jumped, and I told him 'line', and he was standing right there."
+"The first one, yes. He was late." Nagi turned the ball in his hands. "The second time, you squared your shoulders and hips to the net before you jumped, and I told him 'line', and he was standing right there."
 
 "...You did do that." Tanaka's eyes narrowed. "Traitor."
 
 "I was on the other team, senpai. Your body says line before you hit it. Anybody who watches feet and hips can see it. So we make it say cross."
 
-"Your left foot is the liar. Plant it square, the same as if you're going cross, so the blocker's eyes say cross. Same approach. Same shoulders. Then, at the top, the left arm drops and the hand goes to the line." Sho mimed it, slowly, twice. "Foot says cross. Hand says line."
+"Your left foot is the liar. Plant it square, the same as if you're going cross, so the blocker's eyes say cross. Same approach. Same shoulders. Then, at the top, the left arm drops and the hand goes to the line." Nagi mimed it, slowly, twice. "Foot says cross. Hand says line."
 
 "Foot lies. Hand tells the truth."
 
@@ -180,7 +180,7 @@ Sho picked up a ball. "Okay. The foot thing."
 
 Tanaka tried it. Into the tape.
 
-"Again," said Tanaka, before Sho could.
+"Again," said Tanaka, before Nagi could.
 
 Into the tape. Then long. Then wide, into the bleachers, where it hit a folded chair with a sound like a gong. Then, on the ninth one, straight down the line, a hand's width inside, a perfect hard slap on the varnish.
 
@@ -198,15 +198,15 @@ Tanaka turned to face the empty bleachers, threw both fists in the air, and roar
 
 At the other end of the gym, Hinata and Kageyama stopped arguing to look. Then they went back to arguing.
 
-The next day Sho came at 6:00. Tanaka was already there, already sweating.
+The next day Nagi came at 6:00. Tanaka was already there, already sweating.
 
 "Senpai. Do you sleep here?"
 
 "Ha?! I LIVE here now."
 
-On Friday, Tanaka decided it was his turn. He set up on the other side of the net and blocked Sho for twenty minutes straight, hands up early, eyes on Sho's shoulders, and he stuffed him four times in a row.
+On Friday, Tanaka decided it was his turn. He set up on the other side of the net and blocked Nagi for twenty minutes straight, hands up early, eyes on Nagi's shoulders, and he stuffed him four times in a row.
 
-"Senpai," said Sho, picking himself up, "you're being mean."
+"Senpai," said Nagi, picking himself up, "you're being mean."
 
 "I'm TEACHING. I watched your shoulders the whole time. They tell me where it's going."
 
@@ -230,13 +230,13 @@ They walked a few more steps.
 
 ---
 
-At lunch on Thursday, Sho found Asahi on the concrete steps behind the gym with a bento he'd opened and then forgotten about.
+At lunch on Thursday, Nagi found Asahi on the concrete steps behind the gym with a bento he'd opened and then forgotten about.
 
-Sho sat two steps above him and held a meat bun over his shoulder.
+Nagi sat two steps above him and held a meat bun over his shoulder.
 
 "Oh," said Asahi. "No, Kiyose, I'm fine, really, I..."
 
-"It's the cheese kind," said Sho. "They're 20 yen more. I want you to understand what you mean to me."
+"It's the cheese kind," said Nagi. "They're 20 yen more. I want you to understand what you mean to me."
 
 Asahi laughed despite himself, a big helpless huff, and took it.
 
@@ -244,21 +244,21 @@ They ate. A crow landed on the railing and looked at them like it was considerin
 
 "Kiyose," Asahi said. "Have you ever been blocked so many times that you..." He stopped. He turned the bun around in his hands. "Never mind."
 
-*Here's the door,* thought Sho. *Satoshi had a whole speech for this. Fear is information. Walls are just geometry. Very inspiring. Zero percent of it is mine to say.*
+*Here's the door,* thought Nagi. *Satoshi had a whole speech for this. Fear is information. Walls are just geometry. Very inspiring. Zero percent of it is mine to say.*
 
-"Once," said Sho. "In middle school. A kid named Kobayashi. He was 160 centimeters tall and he blocked me six times in a row and then asked if I was okay. It was the worst day of my life."
+"Once," said Nagi. "In middle school. A kid named Kobayashi. He was 160 centimeters tall and he blocked me six times in a row and then asked if I was okay. It was the worst day of my life."
 
 Asahi blinked. "Why was that the worst..."
 
-"Because he asked if I was okay." Sho took a bite. "Very kind boy. I hated him for a month."
+"Because he asked if I was okay." Nagi took a bite. "Very kind boy. I hated him for a month."
 
 Asahi laughed again, smaller this time, and looked down at the bun, and finally ate the rest of it.
 
-*There was no Kobayashi,* Sho thought. *Sorry, Kobayashi.*
+*There was no Kobayashi,* Nagi thought. *Sorry, Kobayashi.*
 
 When he got up to go, Asahi said, "That's three."
 
-Sho turned around. "You're counting too?"
+Nagi turned around. "You're counting too?"
 
 "Noya says debts are sacred." Asahi rubbed the back of his neck. "He has a notebook."
 
@@ -266,13 +266,13 @@ Sho turned around. "You're counting too?"
 
 "It's mostly drawings of Kiyoko-san."
 
-"That's fair," said Sho, and went inside.
+"That's fair," said Nagi, and went inside.
 
 ---
 
 Yamaguchi had been doing a thing all week where he left with his bag like everyone else, said goodbye to Tsukishima at the gate, and then came back ten minutes later when the gym was empty.
 
-Sho, coming back from the vending machine with his one melon soda of the week, caught him at it on Thursday.
+Nagi, coming back from the vending machine with his one melon soda of the week, caught him at it on Thursday.
 
 Yamaguchi was at the far end line, alone, serving floats into the empty court. Toss. Pause. Hit. The ball wobbled over the net like it was drunk and dropped on the end line.
 
@@ -280,7 +280,7 @@ Yamaguchi saw him, and went red to the ears.
 
 "Kiyose-kun! I wasn't... I was just..."
 
-"Serving," said Sho. "Into a court. With a ball. Very suspicious."
+"Serving," said Nagi. "Into a court. With a ball. Very suspicious."
 
 "You won't tell Tsukki?"
 
@@ -292,7 +292,7 @@ Yamaguchi saw him, and went red to the ears.
 
 "...Oh." Yamaguchi deflated. "Right. Sorry."
 
-Sho popped the tab on his soda. "Your toss is the same height every time. I watched twenty in a row. Same height, same little stop at the top."
+Nagi popped the tab on his soda. "Your toss is the same height every time. I watched twenty in a row. Same height, same little stop at the top."
 
 "Is that... good?"
 
@@ -300,6 +300,6 @@ Sho popped the tab on his soda. "Your toss is the same height every time. I watc
 
 Yamaguchi stared at him. "You're not making fun of me?"
 
-"I don't lie about data," said Sho. "Ask anyone."
+"I don't lie about data," said Nagi. "Ask anyone."
 
-Yamaguchi laughed, a startled little sound, and picked up another ball. Sho drank his melon soda and left him to it, and somewhere behind him a ball hit the end line again, on purpose.
+Yamaguchi laughed, a startled little sound, and picked up another ball. Nagi drank his melon soda and left him to it, and somewhere behind him a ball hit the end line again, on purpose.

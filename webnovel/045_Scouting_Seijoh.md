@@ -8,7 +8,7 @@ The Seijoh girls screamed. Down the rail, Tanaka had both hands around the bar.
 
 The fourth one the receiver got his arms on. It went straight up into the lights and came down on Seijoh's side as a free ball, and Oikawa put it up for a hitter on the left, who hit it into the floor. Oikawa put his hands together and bowed to the row of girls.
 
-Ukai and Takeda-sensei had come up the stairs and were standing at the end of the rail by the 飛べ banner. Hinata went down the rail to them at a half run. Kageyama was already there, and Sho went after Hinata.
+Ukai and Takeda-sensei had come up the stairs and were standing at the end of the rail by the 飛べ banner. Hinata went down the rail to them at a half run. Kageyama was already there, and Nagi went after Hinata.
 
 "Coach! Coach. The Great King's serve. Why does he serve like that? He's a setter!"
 
@@ -34,7 +34,7 @@ The next ball went to the left, to their number 4, and it hit the floor so hard 
 
 "Iwaizumi," said Ukai. "Their ace. He and Oikawa have played together since they were kids. Oikawa knows what that one wants without asking." He pointed. "Now watch the tall first year in the middle."
 
-"Kindaichi," said Sho.
+"Kindaichi," said Nagi.
 
 "Him." The next pass went to Oikawa, and Kindaichi came in fast, and the set was there before he'd left the floor, low and quick, right at his hand. He hit it straight down.
 
@@ -56,13 +56,13 @@ Hinata had his mouth open. "How do you know if somebody's scared?"
 
 "...Just watch, Sensei."
 
-Sho watched. Oikawa set the left side, then the number 3 again, then faked to Kindaichi and dumped the ball over with his left hand into the empty middle of the court. Each time the hitter came down already turning toward him, and each time Oikawa had something to say to him, short, with a hand on his back.
+Nagi watched. Oikawa set the left side, then the number 3 again, then faked to Kindaichi and dumped the ball over with his left hand into the empty middle of the court. Each time the hitter came down already turning toward him, and each time Oikawa had something to say to him, short, with a hand on his back.
 
-"Coach," said Sho. "Then where do you watch? If you want to see what he's doing."
+"Coach," said Nagi. "Then where do you watch? If you want to see what he's doing."
 
 Ukai looked at him sideways. "At the hitters. When all of them look good, that's him."
 
-*So you watch the five guys who aren't him,* thought Sho. Satoshi had known that on film, with a rally he could run back ten times. From a rail, with one look at each ball, he'd been watching Oikawa like everybody else.
+*So you watch the five guys who aren't him,* thought Nagi. Satoshi had known that on film, with a rally he could run back ten times. From a rail, with one look at each ball, he'd been watching Oikawa like everybody else.
 
 Hinata had turned around. "Kageyama. You were on his team, right? In middle school?"
 
@@ -78,7 +78,7 @@ Kageyama was watching Oikawa walk back to the end line. "I asked him to teach me
 
 Hinata waited for the rest. Oikawa bounced the ball three times, held it out in both hands, and the building went quiet again.
 
-Sho took the notebook out of his back pocket. Seijoh's box had the star next to Oikawa's name and *dangerous* underlined twice. Under it he wrote *watch the hitters*, small, and put the notebook away.
+Nagi took the notebook out of his back pocket. Seijoh's box had the star next to Oikawa's name and *dangerous* underlined twice. Under it he wrote *watch the hitters*, small, and put the notebook away.
 
 Seijoh won the set, and then the second one. At the net Oikawa shook hands, then turned and gave the rail a wave. Hinata waved back before he could stop himself, and Kageyama pushed his arm down.
 
@@ -134,9 +134,9 @@ At the gate Hinata got his bike out from behind the gym and stood on the pedals.
 
 ---
 
-It was nearly 8 when Sho got home. The air hadn't moved all day, and the street smelled of somebody's mosquito coil.
+It was nearly 8 when Nagi got home. The air hadn't moved all day, and the street smelled of somebody's mosquito coil.
 
-In the genkan, Mio's sneakers were kicked off on top of each other, one on its side. Dad's shoes were next to them. Sho stood the umbrella in the stand, dry, and went through to the kitchen.
+In the genkan, Mio's sneakers were kicked off on top of each other, one on its side. Dad's shoes were next to them. Nagi stood the umbrella in the stand, dry, and went through to the kitchen.
 
 "Tadaima."
 
@@ -160,7 +160,7 @@ He gave her the blue furoshiki with the wet towel and the empty bottle inside. S
 
 Dad was at the table with his bowl and the newspaper, folded into a square the size of his hand. Mio sat across from him with her chin on her fist. Her eyes were half shut. There was a grain of rice stuck to her cheek.
 
-Sho sat. His mother put down rice, miso, and a plate of grilled mackerel, and sat down too.
+Nagi sat. His mother put down rice, miso, and a plate of grilled mackerel, and sat down too.
 
 "How was it?"
 
@@ -172,7 +172,7 @@ Sho sat. His mother put down rice, miso, and a plate of grilled mackerel, and sa
 
 Dad turned a page of the small square, which meant unfolding it and folding it back.
 
-Sho ate. The mackerel was salty and good. Halfway through the rice he remembered.
+Nagi ate. The mackerel was salty and good. Halfway through the rice he remembered.
 
 "The cutlet. A senpai ate a piece. Tanaka-senpai. He said to tell you it was really good."
 
@@ -182,7 +182,7 @@ Sho ate. The mackerel was salty and good. Halfway through the rice he remembered
 
 "The loud one with no hair?" said Mio.
 
-Sho looked at her.
+Nagi looked at her.
 
 "He has hair," he said. "It's short."
 

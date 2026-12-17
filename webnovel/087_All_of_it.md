@@ -1,8 +1,8 @@
 # All of it
 
-Sho had told Ukai at lunch, before the staff room, because that was the rule now. Ukai had listened to all three of Bokuto's tells, grunted, and said, "We don't see them till Tokyo. Spend it." So Sho asked at 6:15, after the last hill, when everybody else was going to the baths.
+Nagi had told Ukai at lunch, before the staff room, because that was the rule now. Ukai had listened to all three of Bokuto's tells, grunted, and said, "We don't see them till Tokyo. Spend it." So Nagi asked at 6:15, after the last hill, when everybody else was going to the baths.
 
-Akaashi was in the corner of the main gym, alone, picking up stray balls and putting them in the basket, as he did every evening. Sho came across the empty court and picked up the ball nearest his feet and put it in the basket too.
+Akaashi was in the corner of the main gym, alone, picking up stray balls and putting them in the basket, as he did every evening. Nagi came across the empty court and picked up the ball nearest his feet and put it in the basket too.
 
 "Akaashi-san. Could you set for me? Twenty minutes, before the third gym. Only me, on the left." He bowed. "I'll pay."
 
@@ -22,7 +22,7 @@ Akaashi's face went still, the way it went still at the top of a set.
 
 Akaashi nodded, once.
 
-"And he stops saying your name," said Sho. "When he's happy, he calls *Akaashi!* for the set, every time. The rally before he goes quiet, he still calls for it, but he says *Here!* Or *Hey!* I counted. Against Ubugawa yesterday. On the second night in the third gym. On the first day, against us. Every time."
+"And he stops saying your name," said Nagi. "When he's happy, he calls *Akaashi!* for the set, every time. The rally before he goes quiet, he still calls for it, but he says *Here!* Or *Hey!* I counted. Against Ubugawa yesterday. On the second night in the third gym. On the first day, against us. Every time."
 
 The gym was very quiet. Outside, Tanaka was yelling about the bath.
 
@@ -42,7 +42,7 @@ Akaashi picked up a ball from the basket and turned it over in his hands, as he 
 
 ---
 
-Sho went and stood on the left, at the three-meter line.
+Nagi went and stood on the left, at the three-meter line.
 
 "You know how to hit," said Akaashi. "I watched yesterday. Today, against us, you'd picked the line before you jumped. I saw it in your hips." He held the ball up above his forehead. "So I'll set you, and when you're at the top I'll say one word, *line* or *cross*. Hit where I say. If you've already decided, you won't be able to."
 
@@ -52,15 +52,15 @@ Sho went and stood on the left, at the three-meter line.
 
 He'd hung a towel over the top of the net near the far antenna, where an outside blocker's hands would be. A ball that hit the towel was blocked.
 
-The first set was perfect, high and soft, coming down a forearm's length off the net exactly where Sho wanted it. He ran in and went up, and at the top, with his arm already back, Akaashi said, "Cross."
+The first set was perfect, high and soft, coming down a forearm's length off the net exactly where Nagi wanted it. He ran in and went up, and at the top, with his arm already back, Akaashi said, "Cross."
 
-Sho hit it down the line, into the towel. His arm was already on its way there when the word arrived.
+Nagi hit it down the line, into the towel. His arm was already on its way there when the word arrived.
 
 "You'd decided," said Akaashi. "Again."
 
 They did twenty, then twenty more, then a third twenty. Akaashi set and said one word at the top and very little else. "You decided." "Your shoulder told me." "Wait." "Better." Once, setting, he said quietly, "Bokuto-san decides at the top. Sometimes after it. That's why nobody can read him, and it's why he hits so many into the net."
 
-On the first twenty, six went where Akaashi said. On the second twenty, eleven. On the third, Sho counted for himself, and it was fourteen. Akaashi made him do one more, because the twentieth set had been a bad one, and on the twenty-first Akaashi said nothing, and Sho saw the towel at the top and hit around it. Fifteen.
+On the first twenty, six went where Akaashi said. On the second twenty, eleven. On the third, Nagi counted for himself, and it was fourteen. Akaashi made him do one more, because the twentieth set had been a bad one, and on the twenty-first Akaashi said nothing, and Nagi saw the towel at the top and hit around it. Fifteen.
 
 Akaashi caught the last ball as it came back off the wall and held it.
 
@@ -70,9 +70,9 @@ Akaashi caught the last ball as it came back off the wall and held it.
 
 Akaashi took the towel down off the net and folded it in half and then in half again.
 
-"*Here,*" he said quietly, half to himself. "Instead of *Akaashi.*" Then, to Sho: "How long have you been listening to hitters?"
+"*Here,*" he said quietly, half to himself. "Instead of *Akaashi.*" Then, to Nagi: "How long have you been listening to hitters?"
 
-"A long time," said Sho.
+"A long time," said Nagi.
 
 Akaashi nodded, the way he nodded at any useful answer, and went to find Bokuto.
 
@@ -116,7 +116,7 @@ Scratch. "Okay. Eyes."
 
 He sat with the phone against his ear. He'd decided on the hill, on the third time up, with his legs full of sand, that he would tell her.
 
-"No," said Sho. "Yesterday something happened that I didn't tell you."
+"No," said Nagi. "Yesterday something happened that I didn't tell you."
 
 The line went quiet.
 
@@ -126,7 +126,7 @@ The line went quiet.
 
 "Is that good?"
 
-"It's where I want to be," said Sho. "It's where I'm supposed to be. I've been passing all summer because I'm good at passing and the team needs it."
+"It's where I want to be," said Nagi. "It's where I'm supposed to be. I've been passing all summer because I'm good at passing and the team needs it."
 
 "That's not a reason," said Mio at once.
 
@@ -158,7 +158,7 @@ He heard her breathing.
 
 "You said all of it." Her voice had gone very small and very fierce. "You promised. After counts, if you tell me after. All of it. Or I win, and you owe me five puddings."
 
-"I know," said Sho. "You win. Five puddings."
+"I know," said Nagi. "You win. Five puddings."
 
 There was a long silence on the line. He could hear the television in the living room at home, low, and Mom saying something to Dad.
 
@@ -208,13 +208,13 @@ Scratch.
 
 He sat there and checked, properly, the way he'd checked for Coach.
 
-"That's all of it," said Sho.
+"That's all of it," said Nagi.
 
 ---
 
 He was still on the bench when Hinata came past at a run in his practice clothes, his hair wet from the bath and sticking up in every direction, heading across the dark grass toward the third gym.
 
-Hinata saw Sho and skidded to a stop.
+Hinata saw Nagi and skidded to a stop.
 
 "Kiyose! I asked Bokuto-san! At dinner! I asked him to teach me how to fight in the air, and he said YES! You go every night, right? Come on! Come and watch at least!"
 
@@ -228,6 +228,6 @@ The door of the third gym banged open, and Bokuto's voice came booming out into 
 
 Hinata turned and ran.
 
-Sho stayed on the bench, looking at the lit door. His shoulder ached.
+Nagi stayed on the bench, looking at the lit door. His shoulder ached.
 
 Then he got up and went to watch.

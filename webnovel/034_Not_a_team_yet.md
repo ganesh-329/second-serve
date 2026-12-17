@@ -8,7 +8,7 @@ After the third one, Hinata landed, looked at the ball on the floor, looked at I
 
 "...Sorry?" said Inuoka.
 
-On the bench, Ennoshita passed Sho a towel and read the notebook open on Sho's knee.
+On the bench, Ennoshita passed Nagi a towel and read the notebook open on Nagi's knee.
 
 "Setter's hands first," Ennoshita said. "Then your feet go."
 
@@ -16,7 +16,7 @@ On the bench, Ennoshita passed Sho a towel and read the notebook open on Sho's k
 
 "If you freeze again, it might be me going in." He shifted on the seat. "So I'm watching too."
 
-Sho wrote two lines on a clean page. Setter's hands. Then the hitter. Under that, smaller: Then feet.
+Nagi wrote two lines on a clean page. Setter's hands. Then the hitter. Under that, smaller: Then feet.
 
 He'd copied it out four times since the end of set 1. Satoshi used to do the same thing with game plans the night before a final, until he could write them without thinking.
 
@@ -28,7 +28,7 @@ He talked to Hinata and Kageyama first, short and sharp, and Kageyama's face wen
 
 "My grandfather coached a little guy once," he said. "Our number 10. When the blockers got too tall for him, he hit the ball off their hands and let it fly out." He tapped the middle of Hinata's palm with one finger. "They're putting their hands right there for you. Use them."
 
-Sho listened with his pen still.
+Nagi listened with his pen still.
 
 He knew the move. Every pro he'd ever filmed knew the move. The hands of a good blocker were the safest place on the court to hit, if you were brave enough to aim at them.
 
@@ -36,7 +36,7 @@ Hearing it as a story about a boy in this jersey, in this gym, made it sound new
 
 Hinata went back out. Two rallies later he swung cross-court, hard, off Inuoka's fingers, and Yaku dove and couldn't hold it.
 
-Sho closed the notebook and didn't write anything about that one.
+Nagi closed the notebook and didn't write anything about that one.
 
 ---
 
@@ -58,7 +58,7 @@ Ukai didn't look away from the court.
 
 His left foot stayed straight. Ukai didn't look down at it.
 
-Asahi came off and stopped in front of him, enormous and a little sweaty. He opened his mouth, closed it, and then held out his hand, palm up, and Sho slapped it.
+Asahi came off and stopped in front of him, enormous and a little sweaty. He opened his mouth, closed it, and then held out his hand, palm up, and Nagi slapped it.
 
 "Go get him," Asahi said quietly, as if it were a secret.
 
@@ -72,19 +72,19 @@ Kuroo saw him coming.
 
 "I forgot my pen."
 
-The first ball Kageyama set him was a high one on the left. Sho took two looks. Kageyama's hands, the set. Then Kuroo's hands, at the top of his approach.
+The first ball Kageyama set him was a high one on the left. Nagi took two looks. Kageyama's hands, the set. Then Kuroo's hands, at the top of his approach.
 
 Kuroo was showing him the line. His hands sat a little inside, leaving the sideline open like a door.
 
-Sho swung cross.
+Nagi swung cross.
 
-Kuroo's hands closed on it like a trap and the ball came straight back down at Sho's feet.
+Kuroo's hands closed on it like a trap and the ball came straight back down at Nagi's feet.
 
 18 to 17.
 
 "Thank you," said Kuroo, and tapped the tape.
 
-Sho went back to the end line.
+Nagi went back to the end line.
 
 He'd seen exactly what Kuroo wanted him to see. Then he'd done exactly what Kuroo wanted him to do.
 
@@ -96,7 +96,7 @@ This time he swung at the door, at Kuroo's outside hand, flat and hard, and wipe
 
 19 to 17.
 
-Kuroo looked at his hand. Then he looked at Sho over the tape.
+Kuroo looked at his hand. Then he looked at Nagi over the tape.
 
 "You quit checking on everybody," he said.
 
@@ -104,7 +104,7 @@ Kuroo looked at his hand. Then he looked at Sho over the tape.
 
 Kuroo laughed, once, real. "Nice swing. Do it again so I can steal it."
 
-"...I'll think about it," said Sho.
+"...I'll think about it," said Nagi.
 
 ---
 
@@ -112,11 +112,11 @@ Nekoma didn't let it stay nice for long.
 
 They started sending everyone at once. Yamamoto, Kuroo and Kai, their quiet third year, all ran at the net together, and the ball went to whoever Karasuno didn't jump with. Fukunaga, a second year, came out of nowhere from the back row and hit one straight into Hinata's face. Kuroo ran a quick, then stopped halfway through his approach while all three of Karasuno's blockers went up in front of him, and then he went up alone and hit it into the floor.
 
-Sho went up with the block and went for the fake like everyone else.
+Nagi went up with the block and went for the fake like everyone else.
 
 19 to 20. Nekoma's lead again.
 
-Kenma served. Sho took Asahi's spot in the receive line.
+Kenma served. Nagi took Asahi's spot in the receive line.
 
 He took his two looks. He got his feet under him. Then he did something he'd promised himself not to do.
 
@@ -130,7 +130,7 @@ Nothing came. The gym stayed loud. The ball came at its normal speed, the way ba
 
 So the eye didn't take requests.
 
-The next rally, with the ball in the air on Nekoma's side and his head nowhere near ready, it fired on its own. The noise dropped away. Yamamoto's hitting shoulder was pulled back and open toward the middle, and his eyes were on the far corner. A blink early, Sho knew Yamamoto was going to hit it at an angle across the court. Sho was already moving. His feet had been ready for both.
+The next rally, with the ball in the air on Nekoma's side and his head nowhere near ready, it fired on its own. The noise dropped away. Yamamoto's hitting shoulder was pulled back and open toward the middle, and his eyes were on the far corner. A blink early, Nagi knew Yamamoto was going to hit it at an angle across the court. Nagi was already moving. His feet had been ready for both.
 
 He dug it. It went up, ugly, and Daichi saved it, and Hinata put it away.
 
@@ -140,7 +140,7 @@ He'd asked, and nothing came. Then it came when he didn't ask, and he'd still be
 
 Nekoma took the next one. At 20 to 22, Ukai brought Asahi back.
 
-Sho jogged off. Asahi slapped his hand going in, harder this time, without a word.
+Nagi jogged off. Asahi slapped his hand going in, harder this time, without a word.
 
 ---
 
@@ -156,7 +156,7 @@ Hinata glanced one off the block. Kenma set a hitter through a gap that only Ken
 
 23 to 24.
 
-The last rally lasted forever. Hinata hit, Yaku dug, the ball went into the net and came back out. Kai missed one, and somebody saved it with his foot. Takeda-sensei whispered the old coach's saying to Sho, very fast: the team that let the ball touch the floor first lost. Sho nodded.
+The last rally lasted forever. Hinata hit, Yaku dug, the ball went into the net and came back out. Kai missed one, and somebody saved it with his foot. Takeda-sensei whispered the old coach's saying to Nagi, very fast: the team that let the ball touch the floor first lost. Nagi nodded.
 
 The ball went high. It came down in Karasuno's back court, in the empty space between Nishinoya and Hinata, who both dove and both missed.
 
@@ -176,7 +176,7 @@ They played two more.
 
 Karasuno lost both, straight sets, every one of them close and every one of them gone.
 
-Sho played in pieces of all of them. He took his two looks every time. He froze zero times. Kuroo blocked him twice more and he hit off Kuroo's hands once more, and Kuroo said "Again?" with a hand flat on his chest.
+Nagi played in pieces of all of them. He took his two looks every time. He froze zero times. Kuroo blocked him twice more and he hit off Kuroo's hands once more, and Kuroo said "Again?" with a hand flat on his chest.
 
 In the last game, Kageyama set him a high ball on the left and he put it away, and on the way back to the line Kageyama muttered, "Your second step was late. Fix it."
 
@@ -198,7 +198,7 @@ Kageyama said, quietly, to no one, "If that had been an official match, we'd be 
 
 "Yeah," said Ukai. "Prelims start in less than a month. You lose there, you're done. You want to play these guys again, you can't lose."
 
-He walked down the line. He stopped in front of Sho, and his eyes stayed on the court behind him.
+He walked down the line. He stopped in front of Nagi, and his eyes stayed on the court behind him.
 
 "You stopped spinning your head," Ukai said. "Held it for three games."
 
@@ -208,7 +208,7 @@ He walked down the line. He stopped in front of Sho, and his eyes stayed on the 
 
 He moved on to Daichi.
 
-Sho stood where he was. He had a joke ready. He'd had one ready the whole time Ukai was walking. He didn't use it.
+Nagi stood where he was. He had a joke ready. He'd had one ready the whole time Ukai was walking. He didn't use it.
 
 ---
 
@@ -220,13 +220,13 @@ Hinata was talking. Of course he was. Kenma said something short, and Hinata wen
 
 Kenma looked at the floor in a way that, on Kenma, might have been a smile.
 
-Sho saw it from across the gym, and looked away, and packed his bag.
+Nagi saw it from across the gym, and looked away, and packed his bag.
 
 That one was theirs.
 
 The two teams shook hands in a long line. Daichi and Kuroo laughed while they did it, and gripped too hard, and both said they'd win next time, and Sugawara and the Nekoma libero looked at each other over their captains' heads like two mothers at a playground.
 
-Kenma reached Sho in the line and stopped, and stayed one step too long while the line moved on.
+Kenma reached Nagi in the line and stopped, and stayed one step too long while the line moved on.
 
 "You stopped looking," Kenma said.
 
@@ -234,13 +234,13 @@ Kenma reached Sho in the line and stopped, and stayed one step too long while th
 
 "...Mm."
 
-Kenma's eyes went down, once, to Sho's feet. Then they went away again, and he moved on to Tsukishima, and that was it.
+Kenma's eyes went down, once, to Nagi's feet. Then they went away again, and he moved on to Tsukishima, and that was it.
 
-Sho kept his face exactly where it was. He didn't make a joke. Somewhere in the back of his head, Satoshi made a note in very small letters that the best scout he'd met in this life was a kid of maybe sixteen and wanted to go home and play video games.
+Nagi kept his face exactly where it was. He didn't make a joke. Somewhere in the back of his head, Satoshi made a note in very small letters that the best scout he'd met in this life was a kid of maybe sixteen and wanted to go home and play video games.
 
 Kuroo was last.
 
-"Win your prelims, notebook," he said, shaking Sho's hand. "We'll see you in Tokyo."
+"Win your prelims, notebook," he said, shaking Nagi's hand. "We'll see you in Tokyo."
 
 "Reserve me a front-row seat."
 
@@ -248,7 +248,7 @@ Kuroo grinned. "Earn a court first."
 
 ---
 
-In the club room, Tanaka sat down hard on the bench beside Sho and stared at the lockers.
+In the club room, Tanaka sat down hard on the bench beside Nagi and stared at the lockers.
 
 "That line shot," Tanaka said, to the lockers. "Off Kuroo's hand. Show me the foot thing."
 
@@ -258,13 +258,13 @@ Tanaka was quiet. Somebody's locker banged shut.
 
 "When you froze," he said, gruffer, "I thought, good. My spot." He scratched his head. "Then you went back in and tooled their captain, and I yelled louder than anybody. Don't tell anyone."
 
-"Senpai," Sho said, "I'm writing it down."
+"Senpai," Nagi said, "I'm writing it down."
 
 "DON'T."
 
-Sho took the notebook out, very slowly, and Tanaka grabbed for it, and Nishinoya climbed over the bench to help, and Daichi said "Sit," in the voice, and they all sat down at once.
+Nagi took the notebook out, very slowly, and Tanaka grabbed for it, and Nishinoya climbed over the bench to help, and Daichi said "Sit," in the voice, and they all sat down at once.
 
-Sho put the notebook away. He hadn't written anything. He didn't need to.
+Nagi put the notebook away. He hadn't written anything. He didn't need to.
 
 ---
 
@@ -298,11 +298,11 @@ She walked over and put the pudding cup down next to his plate.
 
 "This one's free," she said. "Don't get used to it."
 
-She went back upstairs. Sho looked at the pudding. His father turned another page of the newspaper he wasn't reading.
+She went back upstairs. Nagi looked at the pudding. His father turned another page of the newspaper he wasn't reading.
 
 ---
 
-Later, in his room, with the desk lamp on and the house quiet, Sho opened the notebook.
+Later, in his room, with the desk lamp on and the house quiet, Nagi opened the notebook.
 
 He wrote it all down, the way he'd write up a match. Every rally he'd played, every touch, Kuroo's hands, Kenma's look. Then, at the bottom of the page, the part that mattered.
 

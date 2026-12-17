@@ -10,7 +10,7 @@ He hadn't turned it on. He stood on the step in the cold, under the yellow light
 
 Toss and catch. Fifteen minutes, no hitting. Right hand, ball out in front of the right shoulder, about two meters up, and catch it where it comes down without moving his feet. That was the whole exercise. It was the first line of the plan, and it was harder than it sounded.
 
-The first one went up behind his head. The second went up straight and came down a meter to his left, and he had to step for it. The third went where he'd meant it to, and the fourth didn't. Oikawa's toss had gone up the same way every time, as if it were on a thread. Sho's went up like a ball thrown by a fifteen-year-old in his yard at 4:20 in the morning.
+The first one went up behind his head. The second went up straight and came down a meter to his left, and he had to step for it. The third went where he'd meant it to, and the fourth didn't. Oikawa's toss had gone up the same way every time, as if it were on a thread. Nagi's went up like a ball thrown by a fifteen-year-old in his yard at 4:20 in the morning.
 
 He counted. Best run, four in a row in the same patch of grass. Then six. Then he dropped one on his own foot.
 
@@ -22,7 +22,7 @@ He wrote it on the back of his hand with the pen from his pocket, *6*, and went 
 
 At breakfast, Mio put down her chopsticks and announced, to the whole table, "Something beeps through my wall at four in the morning."
 
-"4:15," said Sho.
+"4:15," said Nagi.
 
 "Every day."
 
@@ -30,7 +30,7 @@ At breakfast, Mio put down her chopsticks and announced, to the whole table, "So
 
 "What do you even DO at 4:15?"
 
-"I throw a ball in the air and catch it," said Sho. "In the yard. For fifteen minutes."
+"I throw a ball in the air and catch it," said Nagi. "In the yard. For fifteen minutes."
 
 Mio stared at him.
 
@@ -40,7 +40,7 @@ Mio stared at him.
 
 "I would rather die."
 
-His mother put the plate of tamagoyaki down in front of him. There were two more pieces on it than there used to be. Nobody mentioned the porch light, and Sho didn't ask.
+His mother put the plate of tamagoyaki down in front of him. There were two more pieces on it than there used to be. Nobody mentioned the porch light, and Nagi didn't ask.
 
 Mio was looking at the *6* on the back of his hand.
 
@@ -54,7 +54,7 @@ Mio was looking at the *6* on the back of his hand.
 
 She thought about it. "That's bad."
 
-"It's very bad," Sho agreed, and ate the tamagoyaki.
+"It's very bad," Nagi agreed, and ate the tamagoyaki.
 
 ---
 
@@ -74,7 +74,7 @@ Somebody stepped in front of it.
 
 There was a soft sound. *Thup.* The ball came off the stranger's forearms and went up in a high, lazy arc and dropped into the setter's spot, a meter off the net, right where Kageyama would have wanted it.
 
-Sho, stretching against the wall, stopped stretching.
+Nagi, stretching against the wall, stopped stretching.
 
 He'd heard that sound before, from the best liberos in the V.League, and not very often. The sound of a pass with nothing wasted in it, all the pace soaked out of the ball by arms that knew how much to give.
 
@@ -148,7 +148,7 @@ Nishinoya's face shut.
 
 Daichi looked at him. Then he nodded once, and picked up the handle of the ball cart.
 
-Sho's hand was half up before he'd decided to put it there.
+Nagi's hand was half up before he'd decided to put it there.
 
 "Sorry," he said. "Who's Asahi?"
 
@@ -156,13 +156,13 @@ They all looked at him. Sugawara, for once, looked as if he didn't know what to 
 
 "Third year," Daichi said. "Wing spiker." He pushed the cart toward the middle of the court. "Receiving drill. Everybody."
 
-Sho put his hand down and got in line.
+Nagi put his hand down and got in line.
 
 ---
 
-Daichi got up on a chair on the other side of the net to hit at the receivers, and Nishinoya went to the back court to show them how. Before he went to the line, Sho asked Sugawara for one set on the left. He wanted to see something first.
+Daichi got up on a chair on the other side of the net to hit at the receivers, and Nishinoya went to the back court to show them how. Before he went to the line, Nagi asked Sugawara for one set on the left. He wanted to see something first.
 
-Sugawara set him high. Sho's legs were still wood from yesterday, and the top of the net came up level with his eyes again, so he hit the one shot he could see, a hard cross, flat and heavy, with his whole hand on it. It was the best ball he'd hit since Seijoh, where their libero had dug one just like it with a single step.
+Sugawara set him high. Nagi's legs were still wood from yesterday, and the top of the net came up level with his eyes again, so he hit the one shot he could see, a hard cross, flat and heavy, with his whole hand on it. It was the best ball he'd hit since Seijoh, where their libero had dug one just like it with a single step.
 
 Nishinoya was already there.
 
@@ -170,11 +170,11 @@ Nishinoya was already there.
 
 The ball went up soft and floated down into the setter's spot.
 
-Sho landed on both feet and stood still. That ball should have died. He'd felt it leave his hand. It should have been in the floor.
+Nagi landed on both feet and stood still. That ball should have died. He'd felt it leave his hand. It should have been in the floor.
 
 "Whoa!" Nishinoya shook out his arms, grinning. "That was heavy! My arms are buzzing! Do it again!"
 
-Sho ducked under the net and walked over and stopped in front of him, and bowed, all the way, ninety degrees.
+Nagi ducked under the net and walked over and stopped in front of him, and bowed, all the way, ninety degrees.
 
 "Nishinoya-senpai," he said, to the floor. "Please teach me to receive."
 
@@ -182,12 +182,12 @@ There was a pause.
 
 "...Is a guy that tall making fun of me?"
 
-Sho straightened up and looked down at him, a long way down, and kept his face perfectly serious.
+Nagi straightened up and looked down at him, a long way down, and kept his face perfectly serious.
 
 "No, senpai. I'm 187 centimeters and you just ate my best spike like a snack. I'm begging."
 
-Nishinoya looked at him with his mouth a little open. Then he looked down at his own forearms, still pink from the ball, and back up at Sho, and a huge grin spread over his face.
+Nishinoya looked at him with his mouth a little open. Then he looked down at his own forearms, still pink from the ball, and back up at Nagi, and a huge grin spread over his face.
 
-"Ryu," he said, without taking his eyes off Sho. "He called me senpai too."
+"Ryu," he said, without taking his eyes off Nagi. "He called me senpai too."
 
-Then he pointed up at Sho with his whole arm. "Fine! I'll teach you! Both of you! Line up!"
+Then he pointed up at Nagi with his whole arm. "Fine! I'll teach you! Both of you! Line up!"

@@ -1,10 +1,10 @@
 # Dinner
 
-Sho put his bag down by the door with the others and went down the long table to the gap.
+Nagi put his bag down by the door with the others and went down the long table to the gap.
 
 The bench was the long kind, a plank with a cushion on it, and to get to the gap he had to step over the end of it behind Noya and Ennoshita and Narita with one hand on the wall. Tanaka slid along to make the gap wider. Suga moved his elbow.
 
-Sho sat. In front of him there was a plate of ginger pork, thick slices in sauce with shredded cabbage on the side, a bowl of rice, miso, and a little dish of pickles. The steam came up off it into his face. It smelled so good his stomach hurt.
+Nagi sat. In front of him there was a plate of ginger pork, thick slices in sauce with shredded cabbage on the side, a bowl of rice, miso, and a little dish of pickles. The steam came up off it into his face. It smelled so good his stomach hurt.
 
 Every pair of chopsticks down the table was still laid across its bowl. Across from him Hinata was staring at his pork as if it had done something to him. Kageyama sat beside Hinata with his hands flat on his thighs. Asahi had his elbows on the table and his face in his hands. Noya was looking at the ceiling. Tsukishima had taken his glasses off and was cleaning them on the bottom of his shirt, slowly, the same lens over and over.
 
@@ -44,7 +44,7 @@ Across the table Hinata was eating with his head down so far his fringe nearly w
 
 At the far end Yamaguchi was crying into his miso with his hand over his eyes. Tsukishima had put his glasses back on and was eating his pickles one by one, and when Yamaguchi's hand came down from his eyes, Tsukishima pushed the pickle dish across to him and went on eating.
 
-Sho ate.
+Nagi ate.
 
 The pork was sweet and salty and hot, with ginger in it that went up his nose. The rice was the sticky good kind. There were little cubes of tofu in the miso. He'd had nothing since an onigiri at ten in the morning, and he'd played eleven rallies that felt like a hundred, and his body wanted the food more than it had ever wanted anything.
 
@@ -62,9 +62,9 @@ Tanaka's chopsticks came across into his bowl and dropped a slice of pork on his
 
 "Eat MORE." Tanaka wiped his face with the back of his wrist and smeared sauce across his cheek. "You were... in set 2, you..." He couldn't get any further, and shoved more rice in his mouth.
 
-On Sho's other side Suga had stopped eating. He was looking at his hands around his bowl. Then he took a slice of pork off his own plate and put it on Sho's rice, on top of Tanaka's, and went back to eating.
+On Nagi's other side Suga had stopped eating. He was looking at his hands around his bowl. Then he took a slice of pork off his own plate and put it on Nagi's rice, on top of Tanaka's, and went back to eating.
 
-Sho ate both.
+Nagi ate both.
 
 ---
 
@@ -78,11 +78,11 @@ Later, when the plates were mostly empty and the crying had died down, Kageyama 
 
 Hinata's chopsticks stopped.
 
-"Yes," said Sho. "One second before. Too late to say."
+"Yes," said Nagi. "One second before. Too late to say."
 
 "What did they do."
 
-Sho put his chopsticks down.
+Nagi put his chopsticks down.
 
 "Before the serve, Oikawa-san talked to each of his blockers. Then when the pass went up, they stopped watching your hands." He looked at Kageyama, and at Hinata. "They watched Hinata's feet. Only his feet."
 
@@ -94,7 +94,7 @@ Beside him Hinata was looking down, under the table, at his own feet, as if he'd
 
 Ukai paid at the counter. The team went out under the red curtain into the rain, which was heavier now, steady and warm, bouncing up off the road. The ones with umbrellas went. The ones without stood under the shop's awning and called home.
 
-Sho held his phone close to his face and found Dad's name.
+Nagi held his phone close to his face and found Dad's name.
 
 "Kiyose."
 
@@ -102,7 +102,7 @@ Ukai was beside him under the awning with an unlit cigarette in his mouth. He to
 
 "Over here."
 
-He went to the end of the awning, away from the others, where the drainpipe came down and the rain ran off it in a rope into the gutter. Sho followed. They stood with the rain falling in front of them and a streetlight blurred behind it.
+He went to the end of the awning, away from the others, where the drainpipe came down and the rain ran off it in a rope into the gutter. Nagi followed. They stood with the rain falling in front of them and a streetlight blurred behind it.
 
 "What did the doctor say."
 
@@ -124,7 +124,7 @@ The rain ran off the drainpipe.
 
 "*Especially* then."
 
-Sho thought about a locker room in Sendai, and tape pulled tight around a knee, and walking out onto the court.
+Nagi thought about a locker room in Sendai, and tape pulled tight around a knee, and walking out onto the court.
 
 "I'll put my hand up," he said. "When it starts."
 
@@ -134,7 +134,7 @@ Ukai looked at him and nodded, once, and turned to go back to the others.
 
 Ukai stopped.
 
-Sho took the notebook out of his back pocket and held it close to his face and found the crooked line at the bottom of the Seijoh page. He made himself say it before he could decide not to.
+Nagi took the notebook out of his back pocket and held it close to his face and found the crooked line at the bottom of the Seijoh page. He made himself say it before he could decide not to.
 
 "Oikawa-san looks at the gap. When he's going to serve at a seam. Once, before he walks in, and then never again. I saw it yesterday. And at 17-17 today, before his three serves." He swallowed. "I didn't tell you. I'm sorry."
 

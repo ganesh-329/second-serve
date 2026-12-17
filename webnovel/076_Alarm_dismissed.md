@@ -32,7 +32,7 @@ The bus came up the hill to Karasuno's gate at 11:52.
 
 Parents' cars were parked along the school wall with their engines running and their headlights on. Dad was standing under the third lamp post in his jacket. He'd walked, the way he always did.
 
-"Mm," said Dad, when Sho came across the road.
+"Mm," said Dad, when Nagi came across the road.
 
 "Hi, Dad."
 
@@ -42,15 +42,15 @@ Dad took the bag off his shoulder without asking and put it on his own. They wal
 
 "Till 11:20."
 
-The house was dark except for the living room. Mom was at the kitchen table in her cardigan with a cup of tea gone cold. She got up when they came in and put her hand on Sho's cheek, and looked at his face, and at his eyes, and then went to the stove to heat the miso soup she'd kept back.
+The house was dark except for the living room. Mom was at the kitchen table in her cardigan with a cup of tea gone cold. She got up when they came in and put her hand on Nagi's cheek, and looked at his face, and at his eyes, and then went to the stove to heat the miso soup she'd kept back.
 
 Mio was on the sofa, asleep on her side under the brown blanket, one arm hanging off the edge and her mouth a little open. On the floor below her hand, where it had slid when she fell asleep, was a notebook.
 
-Sho picked it up.
+Nagi picked it up.
 
 It was the cheap kind with a pale blue cover, the kind Mio used for school. The first two pages had been torn out roughly, and the stubs still stuck out of the spine. On the front, in marker pen, in big careful letters, Mio had written:
 
-*SHO*
+*NAGI*
 
 He opened it.
 
@@ -78,13 +78,13 @@ At the bottom of the page, after a gap, in smaller writing, there was one more l
 
 *5. Says "nothing" when it's something.*
 
-Sho stood in the living room in his socks with the notebook in his hands.
+Nagi stood in the living room in his socks with the notebook in his hands.
 
 Number three. He'd caught himself at it on Saturday, at Fukurodani, looking at a 5 on somebody else's back, and taken his hand away, and thought that was the end of it.
 
 For three months, at twenty, Satoshi had trained on a knee that hurt every single day. He'd put his hand on it on the bench, and on the bus, and in the changing room, over and over, and nobody on that team had ever written it down. He'd made sure nobody would look.
 
-Behind him Mom set a bowl on the table. He closed the notebook and put it back on the floor exactly where it had fallen, by Mio's hand, cover up, *SHO* on top.
+Behind him Mom set a bowl on the table. He closed the notebook and put it back on the floor exactly where it had fallen, by Mio's hand, cover up, *NAGI* on top.
 
 Then he got one arm under Mio's knees and one under her back and picked her up, blanket and all. She was heavier than the last time, and she didn't wake. She made a small cross noise into his shoulder, the noise she made when Mom turned her light on in the mornings, and her hand closed on a fistful of his T-shirt and stayed there.
 
@@ -104,7 +104,7 @@ Practice was flat. Everybody was still tired from the weekend, in their heads as
 
 He'd put Hinata and Kageyama on opposite teams.
 
-Sho was on Hinata's. Suga was setting for them, and on the fourth rally Suga gave Hinata a quick, fast and flat, the way Kageyama's went, as close as Suga could make it. Hinata went up with his eyes wide open. Sho was in the back row and saw all of it: Hinata at the top, eyes open, arm back, waiting for the ball to arrive so he could see it arrive, and the ball arriving a fraction early, and Hinata's hand meeting it late. It went into the net.
+Nagi was on Hinata's. Suga was setting for them, and on the fourth rally Suga gave Hinata a quick, fast and flat, the way Kageyama's went, as close as Suga could make it. Hinata went up with his eyes wide open. Nagi was in the back row and saw all of it: Hinata at the top, eyes open, arm back, waiting for the ball to arrive so he could see it arrive, and the ball arriving a fraction early, and Hinata's hand meeting it late. It went into the net.
 
 Across the net, Kageyama's face stayed exactly as it was.
 
@@ -118,7 +118,7 @@ Suga set it again. Hinata went up with his eyes open again. The ball went into t
 
 Ukai let him do it four more times. Then he blew the whistle and moved everybody around, and didn't say why.
 
-Sho had given Yachi the camcorder back before practice, at the club room door, with a proper bow. She'd dropped her clipboard. He'd picked it up, and thanked her, and told her she'd filmed exactly the right thing.
+Nagi had given Yachi the camcorder back before practice, at the club room door, with a proper bow. She'd dropped her clipboard. He'd picked it up, and thanked her, and told her she'd filmed exactly the right thing.
 
 "I filmed you standing still," she'd said, as if he might not have noticed.
 
@@ -134,9 +134,9 @@ Yachi had gone pink to the ears and run into the gym, and filmed the whole six-o
 
 ---
 
-At 7:30, after practice, Sho sat on the concrete step by the side door with the camcorder and the notebook and an alarm set for 8:15. The light over the side door had been broken since June. Yachi held the torch from Takeda-sensei's car over the page for him, a little too high, the way she held everything, while he counted stops in the margin.
+At 7:30, after practice, Nagi sat on the concrete step by the side door with the camcorder and the notebook and an alarm set for 8:15. The light over the side door had been broken since June. Yachi held the torch from Takeda-sensei's car over the page for him, a little too high, the way she held everything, while he counted stops in the margin.
 
-Inside, the gym lights went off bank by bank. Somebody was still in there; Sho could hear a ball thudding against a wall. Then the side door opened, and Kageyama came out with his bag on his shoulder, and Hinata came out after him, fast.
+Inside, the gym lights went off bank by bank. Somebody was still in there; Nagi could hear a ball thudding against a wall. Then the side door opened, and Kageyama came out with his bag on his shoulder, and Hinata came out after him, fast.
 
 "Kageyama."
 
@@ -158,15 +158,15 @@ Kageyama kept walking.
 
 "It doesn't need you to see!"
 
-Beside Sho, Yachi was holding her breath, and the torch had gone still, pointing at the step.
+Beside Nagi, Yachi was holding her breath, and the torch had gone still, pointing at the step.
 
-Sho shut the camcorder. His hand had closed on the strap so hard his knuckles had gone white. He made it open.
+Nagi shut the camcorder. His hand had closed on the strap so hard his knuckles had gone white. He made it open.
 
 Hinata grabbed the front of Kageyama's shirt.
 
-Kageyama grabbed Hinata's arm. They stood there holding on, glaring, and Sho thought it might stop there. Then Kageyama shoved, and Hinata shoved back, and they went sideways together into the bike rack with a crash that shook every bike in it, and Hinata swung, and Kageyama caught it on the shoulder, and they were on the ground.
+Kageyama grabbed Hinata's arm. They stood there holding on, glaring, and Nagi thought it might stop there. Then Kageyama shoved, and Hinata shoved back, and they went sideways together into the bike rack with a crash that shook every bike in it, and Hinata swung, and Kageyama caught it on the shoulder, and they were on the ground.
 
-Sho was on his feet. He'd put the camcorder into Yachi's hands without deciding to and gone two steps off the concrete.
+Nagi was on his feet. He'd put the camcorder into Yachi's hands without deciding to and gone two steps off the concrete.
 
 "OI!"
 
@@ -192,13 +192,13 @@ Hinata sat.
 
 Tanaka stayed there next to him in the dark with his tie in his hand, looking at the gate.
 
-Sho went back to the step and sat down next to Yachi, who was holding the camcorder against her chest so hard he thought the case might crack.
+Nagi went back to the step and sat down next to Yachi, who was holding the camcorder against her chest so hard he thought the case might crack.
 
 "Are they going to be okay?" Yachi whispered.
 
-Sho looked at the two shapes on the kerb. Hinata had put his head down on his knees. Tanaka had put one hand on the back of Hinata's neck and left it there.
+Nagi looked at the two shapes on the kerb. Hinata had put his head down on his knees. Tanaka had put one hand on the back of Hinata's neck and left it there.
 
-"They'll both be at practice tomorrow," said Sho. "Still angry."
+"They'll both be at practice tomorrow," said Nagi. "Still angry."
 
 "Is that good?"
 
@@ -216,7 +216,7 @@ He pressed play, and counted.
 
 Ukai came out of the club room at 8:10 with the keys, saw the two of them on the kerb, and stopped.
 
-He went over to Tanaka and Hinata first and stood above them and said something too low for Sho to hear. Then he said, "Tanaka. Walk him home," at a normal volume, and Tanaka got up and picked up both bags, his own and Hinata's, and Hinata got up too, and they went out of the gate together, Hinata with his head down, Tanaka talking loudly about ramen.
+He went over to Tanaka and Hinata first and stood above them and said something too low for Nagi to hear. Then he said, "Tanaka. Walk him home," at a normal volume, and Tanaka got up and picked up both bags, his own and Hinata's, and Hinata got up too, and they went out of the gate together, Hinata with his head down, Tanaka talking loudly about ramen.
 
 Then Ukai came to the step.
 
@@ -226,7 +226,7 @@ Then Ukai came to the step.
 
 "Stops."
 
-"Before I know where it's going, I go still. Their setter in Tokyo saw it and waited for it." Sho turned the notebook so Ukai could read it in the torchlight. "Four out of seven right on Sunday. The three wrong were all him. Today, thirteen out of fourteen. But nobody today was looking for it."
+"Before I know where it's going, I go still. Their setter in Tokyo saw it and waited for it." Nagi turned the notebook so Ukai could read it in the torchlight. "Four out of seven right on Sunday. The three wrong were all him. Today, thirteen out of fourteen. But nobody today was looking for it."
 
 Ukai read the margin all the way down, Sunday and Monday both. He stopped at the bottom of Sunday's page, where it said *So keep it. Then what?*, and stayed on it.
 
@@ -238,4 +238,4 @@ Then he took the cigarette from behind his ear and turned it over in his fingers
 
 "My grandfather's." He put the cigarette back behind his ear and tapped the bottom line of the page once with one finger, *Then what?*, and went to lock the gym.
 
-Yachi switched the torch off. In the dark, the page was just a pale shape on Sho's knee, and the last line on it was too small to read, and he didn't need to read it.
+Yachi switched the torch off. In the dark, the page was just a pale shape on Nagi's knee, and the last line on it was too small to read, and he didn't need to read it.

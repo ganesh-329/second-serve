@@ -1,16 +1,16 @@
 # Stay
 
-On Wednesday morning there was a square of newspaper beside Sho's rice bowl.
+On Wednesday morning there was a square of newspaper beside Nagi's rice bowl.
 
 It was Tuesday's paper. Dad had kept it, and folded it the way he folded everything, small, into a square the size of his palm, with one article facing up. He was already at the table behind the rest of today's paper, reading something about the price of rice.
 
-Sho picked up the square and held it close. The print was small, and it stood still on the first try, which it hadn't on Monday.
+Nagi picked up the square and held it close. The print was small, and it stood still on the first try, which it hadn't on Monday.
 
 *SHIRATORIZAWA TAKE MIYAGI INTER-HIGH TITLE. Shiratorizawa Academy beat Aoba Johsai in Monday's prefectural final to win the Miyagi Inter-High preliminaries and advance to the national tournament this summer.* There was a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn back, and the caption said *Ushijima Wakatoshi (third year)*. Further down there was one sentence for Aoba Johsai: *Aoba Johsai, led by captain and setter Oikawa Toru, lost 22-25, 23-25.*
 
 The article moved on to the girls' final.
 
-Sho read it twice. Then he folded it back along Dad's creases and put it beside his bowl.
+Nagi read it twice. Then he folded it back along Dad's creases and put it beside his bowl.
 
 *So I'll fix the looking thing tonight.* Whether Oikawa had stopped looking at the gap before he served, and whether it had made any difference against a left-handed ace with that arm, the paper didn't say.
 
@@ -26,9 +26,9 @@ Sho read it twice. Then he folded it back along Dad's creases and put it beside 
 
 "Mio," said Mom, from the stove.
 
-"He was mean to Sho. He served at him on purpose."
+"He was mean to Nagi. He served at him on purpose."
 
-"Everybody serves at the weakest player," said Sho. "That's the game. He gave me a can of melon soda afterward."
+"Everybody serves at the weakest player," said Nagi. "That's the game. He gave me a can of melon soda afterward."
 
 "I know," said Mio. "I drank it."
 
@@ -44,17 +44,17 @@ Mom put a plate of grilled fish in front of him. "Clinic's at 4:30. I'll meet yo
 
 When he got up for his bag, Dad was standing by the kitchen door frame with the pencil.
 
-Sho stood against it in his socks. The dictionary went flat on his head, the pencil scratched, and the tape measure came out of Dad's pocket. Dad looked at the new line and wrote beside it, small, *187. Jun.* It sat right on top of April's.
+Nagi stood against it in his socks. The dictionary went flat on his head, the pencil scratched, and the tape measure came out of Dad's pocket. Dad looked at the new line and wrote beside it, small, *187. Jun.* It sat right on top of April's.
 
 "Same," said Mio, from the table, as if he'd failed a test.
 
-"It's been two months," said Sho.
+"It's been two months," said Nagi.
 
 "Eat," said Mom, and put a second onigiri in his bag.
 
 ---
 
-Mom came straight from work in her office clothes, a navy cardigan over a white blouse, with her ID card still on its lanyard around her neck. She was standing at the ticket gate at 3:58 when Sho came up the stairs from the platform. Her eyes went to his face, and then down to his feet as he walked toward her, watching how he put them down.
+Mom came straight from work in her office clothes, a navy cardigan over a white blouse, with her ID card still on its lanyard around her neck. She was standing at the ticket gate at 3:58 when Nagi came up the stairs from the platform. Her eyes went to his face, and then down to his feet as he walked toward her, watching how he put them down.
 
 He walked straight to her. She turned for the gate.
 
@@ -68,7 +68,7 @@ The doctor looked up from her desk, saw Mom, and nodded as if she'd expected her
 
 "Your husband and the little one were very good. The little one especially." The doctor pushed her reading glasses up onto her head. "Sit."
 
-She did the chart. Sho read it to the bottom line, and the letters stayed where they were. She did the light, and the handheld lens. She did the pen at arm's length moving in toward his nose, and this time it didn't go double till it was almost at his face.
+She did the chart. Nagi read it to the bottom line, and the letters stayed where they were. She did the light, and the handheld lens. She did the pen at arm's length moving in toward his nose, and this time it didn't go double till it was almost at his face.
 
 Then she gave him the glasses with the gray lenses and opened the booklet to the fly.
 
@@ -92,17 +92,17 @@ On the other chair Mom let out a long breath through her nose.
 
 "How will he know when to stop?" Mom had her bag on her knees with both hands on the handle. "Before it gets like Sunday."
 
-The doctor looked at Sho.
+The doctor looked at Nagi.
 
 "You tell me. What happened first, on Sunday? Before you lost the depth."
 
-Sho made himself go through it in order, the way he'd go back over a rally.
+Nagi made himself go through it in order, the way he'd go back over a rally.
 
 "My eyes burned, first. Dry and hot, like I'd been looking at a light. Then there was pressure behind them, like a thumb pushing. It got worse. Then the depth started going in and out. Then it went."
 
 "Burning, then pressure, then depth." The doctor nodded. "Then the burning is your sign. That's the muscles telling you they're tired. Stop when it burns and you'll probably never reach the depth part again." She tapped the desk with her pen. "Stop at the burning. Every time."
 
-Sho looked at the desk.
+Nagi looked at the desk.
 
 On Sunday the burning had come on the first serve he took at 17-20, before the line shot, before the block, before he'd decided anything at all. He'd felt it, and held on, for eleven rallies.
 
@@ -122,7 +122,7 @@ She bought two. They stood at the edge of the pavement and ate them out of the p
 
 She ate her taiyaki and waited.
 
-"I'll put my hand up at it," said Sho. "Coach made a rule. When I put my hand up, he takes me off, and I don't argue. So I'll stop at it."
+"I'll put my hand up at it," said Nagi. "Coach made a rule. When I put my hand up, he takes me off, and I don't argue. So I'll stop at it."
 
 Mom ate the last of hers, the crisp tail end, and folded the paper into a small square, the way Dad did.
 
@@ -132,7 +132,7 @@ Mom ate the last of hers, the crisp tail end, and folded the paper into a small 
 
 "She knows."
 
-Sho thought about Mio standing on her seat at the rail with both hands on it, right above the bench.
+Nagi thought about Mio standing on her seat at the rail with both hands on it, right above the bench.
 
 "She can come," he said.
 
@@ -168,13 +168,13 @@ Ukai looked at him over the clipboard.
 
 "Stage," said Ukai.
 
-Sho went back to the stage.
+Nagi went back to the stage.
 
 *Best eyes in the gym,* he thought, sitting down. *Benched.*
 
 At 4:50, Takeda-sensei put his head around the side door and caught Daichi's eye, and Daichi said something to Suga and Asahi, and the three of them went out with him. Kiyoko set down the clipboard she'd been holding and went too. Ukai watched them go and went on running the drill. Nobody asked. Everybody kept looking at the side door.
 
-Sho closed his eyes.
+Nagi closed his eyes.
 
 The doctor had said *rest them*, and with them shut the gym became sound. The squeak of shoes, sharp and short, a hundred of them at once. Ukai's voice, flat, calling names. The thump of a ball off forearms, and he could hear whose forearms. Noya's almost silent. Ennoshita's careful. Tanaka's...
 
@@ -186,7 +186,7 @@ He opened his eyes. Tanaka had just passed a ball off his left arm, a little sid
 
 Ukai was at the foot of the stage.
 
-"No, Coach. Listening." Sho sat up. *Tell Coach first.* "Tanaka-senpai's left arm. It's still low. You can hear it. The ball hits the bone."
+"No, Coach. Listening." Nagi sat up. *Tell Coach first.* "Tanaka-senpai's left arm. It's still low. You can hear it. The ball hits the bone."
 
 Ukai looked across the gym at Tanaka. He watched the next two passes.
 
@@ -198,7 +198,7 @@ At 5:40 the side door opened again, and the third years came back in, in their u
 
 Ukai blew his whistle. "Bring it in."
 
-Everybody came in, in a half circle. Sho came down off the stage and stood at the back, at the end, next to Yamaguchi.
+Everybody came in, in a half circle. Nagi came down off the stage and stood at the back, at the end, next to Yamaguchi.
 
 Daichi stood in front of them, with Suga and Asahi on either side and Kiyoko a little behind. Takeda-sensei had his hands together. He looked at Daichi, and stepped back.
 
@@ -206,7 +206,7 @@ Daichi looked around the half circle, at every face.
 
 "Sensei asked us what we're doing after summer," he said. "Exams. University. Most third years quit after Inter-High."
 
-Beside Sho, Yamaguchi had stopped breathing.
+Beside Nagi, Yamaguchi had stopped breathing.
 
 "Karasuno went to Nationals once," said Daichi. "Before any of us were here. We're going back." He looked at Suga, and at Asahi, and over his shoulder at Kiyoko. "We're staying. All of us. Through Spring High."
 
@@ -218,9 +218,9 @@ Ukai stood at the side with his clipboard against his chest.
 
 "Then we've got till January," he said. "Clean up. Nets down."
 
-Sho stood at the back and did the sums, because he couldn't not.
+Nagi stood at the back and did the sums, because he couldn't not.
 
-Spring High was in January, and it was the last tournament a third year could play. June to January. Seven months. Maybe two hundred practices, if nobody got sick. Three more tournaments' worth of third years on the court. Asahi meant it, and Sho would keep coming in for him, for the same minutes as before. Suga staying meant a second setter who knew how to talk to people. Daichi staying meant the receive held.
+Spring High was in January, and it was the last tournament a third year could play. June to January. Seven months. Maybe two hundred practices, if nobody got sick. Three more tournaments' worth of third years on the court. Asahi meant it, and Nagi would keep coming in for him, for the same minutes as before. Suga staying meant a second setter who knew how to talk to people. Daichi staying meant the receive held.
 
 His hands were tight on the notebook.
 
@@ -228,7 +228,7 @@ Suga had come around the edge of the half circle while Tanaka and Noya were stil
 
 "English is going to kill me first," said Suga. "Before Spring High does."
 
-"I can help," said Sho. "With English. If you want."
+"I can help," said Nagi. "With English. If you want."
 
 Suga looked at him. "You're a first year."
 
@@ -236,19 +236,19 @@ Suga looked at him. "You're a first year."
 
 "...Since when?"
 
-"Since you need it," said Sho.
+"Since you need it," said Nagi.
 
 Suga laughed, and shook his head, and let it go.
 
 "Okay," he said. "Wednesdays. After practice. If you're so good." He nodded at the notebook. "Is my writing still in there?"
 
-Sho opened it to the Seijoh page. Suga's round handwriting was at the bottom, under his own crooked lines: *13 is saving it for the end. Told Coach straight away.* And under that, *The sleepy one jumped.*
+Nagi opened it to the Seijoh page. Suga's round handwriting was at the bottom, under his own crooked lines: *13 is saving it for the end. Told Coach straight away.* And under that, *The sleepy one jumped.*
 
 "Leave it in," said Suga, and went back into the middle of it, where Asahi was trying to peel Tanaka off Noya.
 
 ---
 
-That night Sho sat at his desk with the lamp on and the notebook open in front of him.
+That night Nagi sat at his desk with the lamp on and the notebook open in front of him.
 
 It was the same cheap gray notebook from the konbini by the shrine, 120 yen, soft at the corners, with thirty-one pages left. The front of it was April: the three on three, Hinata's run-up drawn in arrows, Kageyama's hands, Tsukishima's block timing. Then May: the foot thing, before Tokonami. Nekoma, Kuroo, Kenma, the receive pattern of a team that never let a ball drop. Then the Inter-High bracket, Tokonami crossed out, Date Tech crossed out, Oikawa's name starred and *dangerous* underlined twice.
 
@@ -266,7 +266,7 @@ He picked up the pen.
 
 *Listen.*
 
-He looked at the four lines. Then he thought about a hallway with a vending machine at the end of it, and Oikawa walking backward down it in his white and teal jacket, lifting his coffee can at Sho like a toast. *Next time, Tall-kun, play all three sets. I want to see what you look like when you can see.*
+He looked at the four lines. Then he thought about a hallway with a vending machine at the end of it, and Oikawa walking backward down it in his white and teal jacket, lifting his coffee can at Nagi like a toast. *Next time, Tall-kun, play all three sets. I want to see what you look like when you can see.*
 
 He'd played eleven rallies. Then he'd sat on the bench for a whole set, holding a cold pack.
 
@@ -284,7 +284,7 @@ It was the team group chat. A message from Takeda-sensei, sent at 10:52. It was 
 
 *Everyone! I have just got off the phone with Nekoma High School!*
 
-Sho read the second line. Then the third. Somewhere in the fourth were the words *a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day*.
+Nagi read the second line. Then the third. Somewhere in the fourth were the words *a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day*.
 
 He looked at the line at the bottom of the open page. *Play all 3 sets.*
 

@@ -1,12 +1,12 @@
 # Iron Wall
 
-The stairwell at the end of the back hallway was the only place in the building where nobody had put a bag down. Sho sat on the bottom step with the blue furoshiki on his knees and worked at the knot. His mother tied them tight.
+The stairwell at the end of the back hallway was the only place in the building where nobody had put a bag down. Nagi sat on the bottom step with the blue furoshiki on his knees and worked at the knot. His mother tied them tight.
 
 The bottle came out first. The ice was down to a lump the size of a walnut, rattling around in brown water, and the hand towel around it was soaked through. He stood it on the step. The box underneath was cold on one side.
 
 Inside were rice, an umeboshi pressed into the middle, three pieces of broccoli in the corner, and five strips of cutlet laid side by side. The breading had gone soft. It smelled like the kitchen at four in the morning.
 
-He had one strip in his mouth when Tanaka came down from the landing and sat on the step above him, knees on either side of Sho's shoulders.
+He had one strip in his mouth when Tanaka came down from the landing and sat on the step above him, knees on either side of Nagi's shoulders.
 
 "Oh. Is that katsu?"
 
@@ -14,7 +14,7 @@ He had one strip in his mouth when Tanaka came down from the landing and sat on 
 
 "For the tournament? That's so good." Tanaka leaned over his shoulder. "Can I have one?"
 
-Sho held the box up. Tanaka took a strip with his fingers and ate half of it in one bite.
+Nagi held the box up. Tanaka took a strip with his fingers and ate half of it in one bite.
 
 "Oh." He chewed with his eyes shut. "Oh, that's good. Tell your mom. Tell her Tanaka said so."
 
@@ -38,13 +38,13 @@ Hinata stopped chewing. He looked at the onigiri in his right hand and tried to 
 
 Kageyama sat down two steps up, on the other side from Tanaka, and leaned against the wall.
 
-"You watched them," Tanaka said to Sho. "Upstairs. Date Tech. The big guy with no eyebrows."
+"You watched them," Tanaka said to Nagi. "Upstairs. Date Tech. The big guy with no eyebrows."
 
 "Yeah. With Tsukishima."
 
 "Is he good?"
 
-"He's fast," said Sho. "For how big he is, really fast. And he keeps looking over at Hinata."
+"He's fast," said Nagi. "For how big he is, really fast. And he keeps looking over at Hinata."
 
 "ME?" Hinata's voice went up the stairwell and came back down.
 
@@ -56,11 +56,11 @@ Kageyama sat down two steps up, on the other side from Tanaka, and leaned agains
 
 "He SAW?"
 
-Heavy footsteps came down the hallway. Sho turned on the step.
+Heavy footsteps came down the hallway. Nagi turned on the step.
 
 Hinata was already behind Tanaka, crouched with both hands flat on Tanaka's back and the half-wrapped onigiri still in one of them.
 
-Four or five green jerseys went past the bottom of the stairwell, arguing about where the toilets were. The big one walked in the middle of them with his mouth shut. His eyes came down the stairwell, passed over Sho and the bento, and stopped on the orange hair sticking up over Tanaka's shoulder. He kept walking and kept looking until he was around the corner.
+Four or five green jerseys went past the bottom of the stairwell, arguing about where the toilets were. The big one walked in the middle of them with his mouth shut. His eyes came down the stairwell, passed over Nagi and the bento, and stopped on the orange hair sticking up over Tanaka's shoulder. He kept walking and kept looking until he was around the corner.
 
 Tanaka had his face ready: chin down, eyes wide, mouth pulled to one side. He kept it aimed at the empty corner after the green jerseys were gone.
 
@@ -86,7 +86,7 @@ Hinata opened his mouth and closed it. "...Better decoy?"
 
 "Then it's good." He nodded hard, still standing behind Tanaka. "Okay. It's good."
 
-Sho ate another strip. Tanaka reached back, brushed at his jersey, and got about half the rice.
+Nagi ate another strip. Tanaka reached back, brushed at his jersey, and got about half the rice.
 
 Lighter footsteps came down from the second floor. Suga came around the landing with his towel around his neck and stopped three steps up.
 
@@ -108,7 +108,7 @@ Tanaka watched the stairs. "What's that about?"
 
 Tanaka reached over his shoulder, missed, swore, and went off down the hallway with most of it still there.
 
-Sho ate the rest of the cutlet, then the broccoli. He looked at the umeboshi. He had hated umeboshi since he was four, and his mother would ask whether he'd eaten everything. He ate it. It was as sour as he remembered. He rinsed the box at the sink by the vending machines and drank what was left in the bottle.
+Nagi ate the rest of the cutlet, then the broccoli. He looked at the umeboshi. He had hated umeboshi since he was four, and his mother would ask whether he'd eaten everything. He ate it. It was as sour as he remembered. He rinsed the box at the sink by the vending machines and drank what was left in the bottle.
 
 ---
 
@@ -170,9 +170,9 @@ The big one got there in time. Hinata's quick hit his hands and came straight do
 
 Kageyama went over to Hinata and said something short. Hinata nodded hard.
 
-Sho sat forward on the bench. Beside him, Suga had his hands in his lap, and his fingers moved a beat behind every set Kageyama made.
+Nagi sat forward on the bench. Beside him, Suga had his hands in his lap, and his fingers moved a beat behind every set Kageyama made.
 
-"He's committing," said Sho. "To Hinata. He goes before the set."
+"He's committing," said Nagi. "To Hinata. He goes before the set."
 
 Ukai kept his arms folded. "He's reading."
 
@@ -180,11 +180,11 @@ Ukai kept his arms folded. "He's reading."
 
 "Is he?" Ukai jerked his chin at the court. "Next rally, forget Hinata. Forget the ball. Watch that guy's feet and nothing else."
 
-Daichi passed the serve. Sho watched the feet.
+Daichi passed the serve. Nagi watched the feet.
 
 They stayed planted while Kageyama's hands came up under the ball. The ball left Kageyama's fingers, and only then did the big one go: two long steps right, then up, and he was in the air by the time Hinata swung. The ball clipped his fingertips and went out past the end line.
 
-"...He waited," said Sho.
+"...He waited," said Nagi.
 
 *On tape, Satoshi always started with the feet,* he thought. *On TV last month, I started with the hands.*
 
@@ -196,7 +196,7 @@ Takeda-sensei leaned in from Ukai's other side with his notebook open. "Excuse m
 
 "But he's getting there."
 
-"Yeah. Because he's huge and he's quick. He starts late and he's still there first." Ukai looked at Sho out of the side of his eye. "That's why it looks like a commit from here. Watch the feet, brat."
+"Yeah. Because he's huge and he's quick. He starts late and he's still there first." Ukai looked at Nagi out of the side of his eye. "That's why it looks like a commit from here. Watch the feet, brat."
 
 "Yes, Coach."
 
@@ -208,13 +208,13 @@ Takeda-sensei wrote, saying it under his breath as he went. "Watch the set. Then
 
 Karasuno served. The rally came back to them, and Kageyama set Tsukishima a quick in the middle. The eye fired.
 
-It came on its own. It always had, the times it came at all. The gym noise thinned out, and for a second everything about the big one reached Sho at once: his feet, his shoulders, his eyes on Tsukishima. Sho knew where his hands were going a blink before they went, up and over the tape.
+It came on its own. It always had, the times it came at all. The gym noise thinned out, and for a second everything about the big one reached Nagi at once: his feet, his shoulders, his eyes on Tsukishima. Nagi knew where his hands were going a blink before they went, up and over the tape.
 
-They were already on their way. Same feet, same hands, same height. The big one moved at the same moment Sho knew it, so knowing gave him nothing.
+They were already on their way. Same feet, same hands, same height. The big one moved at the same moment Nagi knew it, so knowing gave him nothing.
 
 Tsukishima swung into him. The ball came down beside Daichi's shoe.
 
-The noise came back. Sho opened his right hand. His thumbnail had left a white crescent in the palm.
+The noise came back. Nagi opened his right hand. His thumbnail had left a white crescent in the palm.
 
 *The eye works fine,* he thought. *It shows me his next move, and he's already making it.*
 
@@ -222,9 +222,9 @@ Two rallies later Kageyama set Asahi high on the left, the ball Asahi liked. Asa
 
 Asahi stood with his arms at his sides. Then he crouched into his stance, a little too low.
 
-*That's twice they've stopped him,* thought Sho. *And I'm sitting here.*
+*That's twice they've stopped him,* thought Nagi. *And I'm sitting here.*
 
-"Coach," said Sho. "Put me in for Asahi-san."
+"Coach," said Nagi. "Put me in for Asahi-san."
 
 "No."
 

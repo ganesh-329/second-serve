@@ -10,7 +10,7 @@ They looked. Fukurodani's ace was hitting balls so hard they bounced into the st
 
 "YES!"
 
-After that, while the others went to warm up, he caught Sho at the side of the court.
+After that, while the others went to warm up, he caught Nagi at the side of the court.
 
 "Same rule," he said. "Hand up if it burns, and you come off."
 
@@ -18,7 +18,7 @@ After that, while the others went to warm up, he caught Sho at the side of the c
 
 "Then it won't cost you anything to keep the rule," said Ukai. "Doctor?"
 
-"120," said Sho. "If June was 100."
+"120," said Nagi. "If June was 100."
 
 Ukai's eyebrows went up. "Who's measuring?"
 
@@ -34,23 +34,23 @@ Half the team was trying something new, and nothing new was working yet. Hinata 
 
 The hill was 300 meters long and as steep as a staircase. You ran up it and walked down. By the fourth time Tanaka had stopped yelling on the way up, which nobody had ever seen.
 
-Sho only played in pieces. One of them was a rotation in the back row for Asahi, against Fukurodani, in the middle of the afternoon.
+Nagi only played in pieces. One of them was a rotation in the back row for Asahi, against Fukurodani, in the middle of the afternoon.
 
-At 14-19 Bokuto came in from the left, big and loud, and Sho did what Ikkei had told him. He looked at the shoulder, which was turned toward the cross, and at the hips, which were open. He crossed out the line, because Bokuto's shoulder was wrong for it; he'd have to turn his whole body at the top, and nobody could do that. He crossed out the tip, because the arm was all the way back. He stood in what was left, the cross, short and deep, and his heels came down.
+At 14-19 Bokuto came in from the left, big and loud, and Nagi did what Ikkei had told him. He looked at the shoulder, which was turned toward the cross, and at the hips, which were open. He crossed out the line, because Bokuto's shoulder was wrong for it; he'd have to turn his whole body at the top, and nobody could do that. He crossed out the tip, because the arm was all the way back. He stood in what was left, the cross, short and deep, and his heels came down.
 
 At the top of his jump, with the ball already in front of him, Bokuto turned.
 
-He turned his whole body in the air, the way nobody could, from the hips, and his arm came through on a different path, and he hit it hard, straight down the line, into the back right corner of Karasuno's court, the place Sho had crossed out a second before.
+He turned his whole body in the air, the way nobody could, from the hips, and his arm came through on a different path, and he hit it hard, straight down the line, into the back right corner of Karasuno's court, the place Nagi had crossed out a second before.
 
-It hit the floor three meters from Sho. He hadn't moved.
+It hit the floor three meters from Nagi. He hadn't moved.
 
 "HEY HEY HEY!" said Bokuto, landing.
 
-Sho stood in his strip, in what was left, and looked at the ball rolling away into the wall. *Terrible hitters do things that can't happen,* Ikkei had said. *So do good ones, sometimes.*
+Nagi stood in his strip, in what was left, and looked at the ball rolling away into the wall. *Terrible hitters do things that can't happen,* Ikkei had said. *So do good ones, sometimes.*
 
-Bokuto did it twice more before the rotation came around. Sho crossed out the line correctly both times, by every rule there was, and both times Bokuto decided in the air to be somebody else.
+Bokuto did it twice more before the rotation came around. Nagi crossed out the line correctly both times, by every rule there was, and both times Bokuto decided in the air to be somebody else.
 
-They lost 25-17. Sho went up the hill six times that day, and by the last time nobody had the breath to talk.
+They lost 25-17. Nagi went up the hill six times that day, and by the last time nobody had the breath to talk.
 
 ---
 
@@ -58,7 +58,7 @@ At dinner on the first night Lev stood up at Nekoma's table with a bowl of rice 
 
 "Sit down, Lev," said Yaku, without raising his voice, and Lev sat down.
 
-Sho set his alarm for 5:30.
+Nagi set his alarm for 5:30.
 
 The gym was empty at six except for two people. Yaku was standing at the service line with a basket of balls, in a T-shirt and shorts, very small and very awake. Lev was in the middle of the far court, 194 centimeters of him, holding his arms out, his face full of suffering.
 
@@ -72,17 +72,17 @@ Lev got it on his face, sort of, and his arms, partly, and it went off into the 
 
 "The ball doesn't know what time it is!"
 
-Sho stood in the doorway and watched four more serves. Yaku served with no wasted motion at all, and every serve went exactly where he wanted it, at Lev's chest, at Lev's left hip, short in front of Lev's feet, and every time, before Lev moved, Yaku was already shouting the correction.
+Nagi stood in the doorway and watched four more serves. Yaku served with no wasted motion at all, and every serve went exactly where he wanted it, at Lev's chest, at Lev's left hip, short in front of Lev's feet, and every time, before Lev moved, Yaku was already shouting the correction.
 
-Sho walked across the gym and stopped beside the basket and bowed.
+Nagi walked across the gym and stopped beside the basket and bowed.
 
 "Good morning, Yaku-san. Please bully me too. The same as Lev." He straightened up. "I'll be quieter than him."
 
-Yaku looked up at him, a long way up, and his eyes narrowed. Sho had watched Yaku play in May and in Tokyo, and he knew it was the face of a man deciding whether somebody was making fun of his height.
+Yaku looked up at him, a long way up, and his eyes narrowed. Nagi had watched Yaku play in May and in Tokyo, and he knew it was the face of a man deciding whether somebody was making fun of his height.
 
 "Why?" said Yaku.
 
-"Because you're the best receiver at this camp," said Sho. "And I'm not very good."
+"Because you're the best receiver at this camp," said Nagi. "And I'm not very good."
 
 Yaku went on looking at him, checking. Then his shoulders came down a little.
 
@@ -94,7 +94,7 @@ Yaku went on looking at him, checking. Then his shoulders came down a little.
 
 "I do not FLAIL!"
 
-Sho went and stood on the far court, three meters to Lev's left. Lev looked down at him with interest.
+Nagi went and stood on the far court, three meters to Lev's left. Lev looked down at him with interest.
 
 "You came here at six in the morning," said Lev. "On purpose."
 
@@ -106,7 +106,7 @@ Sho went and stood on the far court, three meters to Lev's left. Lev looked down
 
 "Are you sure you're a first year?" said Lev. "You play like an old man."
 
-"Thank you," said Sho, and Yaku served at him.
+"Thank you," said Nagi, and Yaku served at him.
 
 ---
 
@@ -116,9 +116,9 @@ Yaku had a test. He told them what it was after the first twenty serves, when he
 
 "It's three!"
 
-"The third one hit the tape and bounced off your knee. It's two." Yaku looked at Sho. "Go."
+"The third one hit the tape and bounced off your knee. It's two." Yaku looked at Nagi. "Go."
 
-Sho went. Yaku served the first at his right hip, topspin, and Sho saw it, the toss, the shoulder, the line of the arm, and crossed out short and crossed out left and his heels came down and he went, and passed it, and it landed on the tape.
+Nagi went. Yaku served the first at his right hip, topspin, and Nagi saw it, the toss, the shoulder, the line of the arm, and crossed out short and crossed out left and his heels came down and he went, and passed it, and it landed on the tape.
 
 "One," said Yaku.
 
@@ -130,19 +130,19 @@ The third he saw, and crossed out, and stopped, and went, and the ball was alrea
 
 Six more times that morning he had to start again from one. His best was three in a row.
 
-At 6:50 Yaku put the last ball in the basket, walked across the court and looked up at Sho.
+At 6:50 Yaku put the last ball in the basket, walked across the court and looked up at Nagi.
 
 "You see it fine," said Yaku. "You see it before I've hit it, half the time. I've been watching your eyes. You know where it's going." He pointed down. "Your feet are late."
 
-Sho looked down at his feet.
+Nagi looked down at his feet.
 
-"You look," said Yaku, "and then you stop where you're standing, and then you go. Everybody stops. Liberos stop. But we stop *there*." He pointed at a spot on the floor a step and a half from Sho's right foot. "Where it's going to land. You go while you're still looking. Feet first. You stop when you get there. And then, when you're there, you look at it again. Once. A long look. All the way onto your arms."
+"You look," said Yaku, "and then you stop where you're standing, and then you go. Everybody stops. Liberos stop. But we stop *there*." He pointed at a spot on the floor a step and a half from Nagi's right foot. "Where it's going to land. You go while you're still looking. Feet first. You stop when you get there. And then, when you're there, you look at it again. Once. A long look. All the way onto your arms."
 
-"Stop where it lands," said Sho slowly. "Then look at it again."
+"Stop where it lands," said Nagi slowly. "Then look at it again."
 
 "That's what I said." Yaku turned back to the basket. "Same time tomorrow."
 
-Sho stayed on the empty court after they'd gone, with his feet flat on the floor where Yaku had pointed at them.
+Nagi stayed on the empty court after they'd gone, with his feet flat on the floor where Yaku had pointed at them.
 
 *You see it fine. Your feet are late.*
 
@@ -156,18 +156,18 @@ That afternoon Karasuno played Ubugawa.
 
 Ubugawa were the jump serve school. You could tell from the sound of their warm-up, the long run-ups, the crack of the ball off the hand, the way all their players, even the small ones, jumped to serve. When Tanaka asked their captain about it at lunch, the captain told him loudly, like a threat: "A hundred serves each after practice. Every day."
 
-Sho watched their warm-up from the bench with his eyes half shut.
+Nagi watched their warm-up from the bench with his eyes half shut.
 
 Shinzen's gym was big and loud, like Fukurodani's, with two courts going at once, and in Tokyo he'd found out his ears were no good for a whole court in a gym like this. One sound, from one player, was different. He could still pick that out if he sat still, shut his eyes and listened for nothing else. Ubugawa's passers, taking each other's jump serves in warm-up, all made the same sound when the ball came off their arms: a clean *tok*, the sound of a platform that knew what it was doing. All of them except one.
 
 Their #9 was a second year, by his face, a little stocky. When the ball came off his arms it made a thicker sound, a *thud*, with something soft in it, as if it had hit him a fraction too far down on the wrists, a fraction late. It happened about one time in three, and the other five passers never made that sound at all.
 
-Sho opened his eyes and watched #9. His arms and his feet looked fine. Just watching, you'd never have picked him out.
+Nagi opened his eyes and watched #9. His arms and his feet looked fine. Just watching, you'd never have picked him out.
 
 He wrote, on the bench, in pencil: *U #9. Sound wrong. 1 in 3.*
 
 Ukai sent him in at 14-17, for Tanaka, who'd come back from the morning's hill with his legs shaking. The rotation had just brought Tanaka's spot around to serve.
 
-Sho walked to the end line with the ball in his hands. His own float serve was flat and a little slow, with no spin, nothing like Yamaguchi's, which wobbled in the air and was getting better every week. Sho's went where he pointed it when it went in, and too often it went into the net or a meter long.
+Nagi walked to the end line with the ball in his hands. His own float serve was flat and a little slow, with no spin, nothing like Yamaguchi's, which wobbled in the air and was getting better every week. Nagi's went where he pointed it when it went in, and too often it went into the net or a meter long.
 
 He bounced the ball twice and looked at #9, standing easy in the middle of Ubugawa's back row.

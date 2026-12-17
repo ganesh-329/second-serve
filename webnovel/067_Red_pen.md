@@ -18,7 +18,7 @@ Tsukishima drank some of his milk tea. He looked out of the window at the field,
 
 They came up out of the bow together, and both noticed, and both looked away from each other, and walked off in opposite directions, Hinata toward the stairs and Kageyama back to the vending machines, where he stood staring at the buttons as if he'd forgotten what milk was.
 
-Sho went on down the corridor to buy his bread. As he passed the window, Tsukishima glanced at him over the milk tea and looked away again.
+Nagi went on down the corridor to buy his bread. As he passed the window, Tsukishima glanced at him over the milk tea and looked away again.
 
 ---
 
@@ -26,7 +26,7 @@ On Wednesday after practice the library was full.
 
 It was on the third floor at the end of the corridor, and in exam season it was the most crowded room in the school. Every table was taken. The windows were open because the heat had come in early, and outside in the cherry trees the first cicadas were starting, a dry rattling sound that came and went.
 
-Suga had the last table by the window. He'd put his bag on the chair opposite to keep it, and moved it when Sho came in.
+Suga had the last table by the window. He'd put his bag on the chair opposite to keep it, and moved it when Nagi came in.
 
 At a table on the far side of the room, under the clock, Tsukishima sat with a red pen in his hand and two practice tests in front of him, one from Hinata and one from Kageyama, which Hinata and Kageyama had pushed across to him from opposite ends of the table. Tsukishima was marking them. The red pen went down each page, and each time it moved Hinata flinched, Kageyama sat rigid, and Yamaguchi, sitting next to Tsukishima, watched the pen and winced on their behalf.
 
@@ -36,11 +36,11 @@ At a table on the far side of the room, under the clock, Tsukishima sat with a r
 
 "I got 72 in Classical last year," said Suga. "So. English for Classical."
 
-Sho sat down.
+Nagi sat down.
 
-They did English first, because Suga had a practice test the next morning and said he was about three grammar points away from crying. Sho looked at the paper. Long reading passages, the kind he'd read a thousand of in the other life: scouting reports from Italy and Poland and Brazil run through bad translation software, which he'd then had to rewrite by hand into three lines a coach could read before a match. The grammar in Suga's book was ordinary. The trick, he'd learned in a room with the lights off, had never been the grammar.
+They did English first, because Suga had a practice test the next morning and said he was about three grammar points away from crying. Nagi looked at the paper. Long reading passages, the kind he'd read a thousand of in the other life: scouting reports from Italy and Poland and Brazil run through bad translation software, which he'd then had to rewrite by hand into three lines a coach could read before a match. The grammar in Suga's book was ordinary. The trick, he'd learned in a room with the lights off, had never been the grammar.
 
-"Don't read all of it straight off," said Sho. "Find the sentence that's doing the work."
+"Don't read all of it straight off," said Nagi. "Find the sentence that's doing the work."
 
 "How do you find it?"
 
@@ -54,11 +54,11 @@ Suga read the sentence twice. He looked at the question under it, circled an ans
 
 Suga did the next one. He read the paragraph through once, quickly, with his pencil moving down the margin, and stopped at a sentence near the end and read that one again, slowly, and circled his answer, and it was right. The one after that, he read and stopped and frowned, and read the first sentence again, and the last, and chose, and got it wrong. He swore at the book under his breath, in the polite way he swore at things, and the first year at the next table looked around.
 
-"*Although*," said Sho, pointing. "It does the same job as *however*."
+"*Although*," said Nagi, pointing. "It does the same job as *however*."
 
 Suga wrote it in the margin. *Although = however.* He did six more and got three right, then four of the next six.
 
-"I watch a lot of movies," said Sho, before Suga could ask.
+"I watch a lot of movies," said Nagi, before Suga could ask.
 
 "Hm," said Suga, and slid the paper-covered book across the table.
 
@@ -68,7 +68,7 @@ Suga explained it with his hands. The verb endings changed if the sentence was a
 
 "This ending," said Suga, tapping it with his pencil, "means somebody important. So it's the emperor. It tells you who. You just have to hear it."
 
-Sho looked at the sentence. It began *Ima wa mukashi*. He read it again under his breath, listening to the endings.
+Nagi looked at the sentence. It began *Ima wa mukashi*. He read it again under his breath, listening to the endings.
 
 "...The emperor's crying."
 
@@ -80,9 +80,9 @@ At 6:30, when the librarian started turning off the lights at the far end of the
 
 "Do this one," said Suga. "Fifteen minutes. I'll mark it."
 
-Sho did it. He did it the way he'd been doing the sentences all evening, out loud under his breath, listening to the endings. Some of them he heard. In others, halfway through a sentence, the subject slid away from him, and he couldn't tell whether it was the emperor or the lady or a monk who'd come in two lines ago, and he guessed.
+Nagi did it. He did it the way he'd been doing the sentences all evening, out loud under his breath, listening to the endings. Some of them he heard. In others, halfway through a sentence, the subject slid away from him, and he couldn't tell whether it was the emperor or the lady or a monk who'd come in two lines ago, and he guessed.
 
-At fifteen minutes Suga held out his hand, and Sho gave him the paper.
+At fifteen minutes Suga held out his hand, and Nagi gave him the paper.
 
 Suga took a red pen out of his pencil case. He marked it the way Tsukishima had marked Hinata's, steadily, down the page, the pen moving and stopping and moving. A tick. A tick. A line through a whole answer. Another line. A tick. A small circle around a verb ending, with a red arrow and a word next to it.
 
@@ -90,7 +90,7 @@ At the bottom of the page he wrote a number and put the pen down and turned the 
 
 *38*, in red, circled.
 
-Sho looked at it.
+Nagi looked at it.
 
 "It's three lower than last time," said Suga. "This one's harder than the last test. But." He tapped the number with the back of the pen. "The line's 30. That's eight away."
 
@@ -100,17 +100,17 @@ He thought about the Nekoma page in his notebook. *What does he see now?* He tho
 
 Across the room, Hinata had lifted his forehead off the table and was looking at his own red marks, and then, very slowly, picking up his pencil.
 
-"Same time tomorrow," said Sho.
+"Same time tomorrow," said Nagi.
 
 Suga raised an eyebrow. "We said Wednesdays."
 
-"Tomorrow too," said Sho. "Please. And Friday. I'll do your English every day."
+"Tomorrow too," said Nagi. "Please. And Friday. I'll do your English every day."
 
 Suga looked at him, and at the red 38, and at him again.
 
 "You really want Tokyo," said Suga.
 
-"Yes," said Sho.
+"Yes," said Nagi.
 
 Suga capped the red pen.
 

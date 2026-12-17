@@ -2,11 +2,11 @@
 
 *Early April. Club recruitment week, the first week of the new school year.*
 
-Kiyose Sho had one rule for club recruitment week, and it was to keep walking.
+Kiyose Nagi had one rule for club recruitment week, and it was to keep walking.
 
 It was the first Monday of it, and Karasuno's corridors were full of people who wanted his name. A second year with a trumpet case stood at the top of the stairs saying "Brass band, brass band" to every first year who passed. The calligraphy club had a table by the shoe lockers with a brush and an ink stone on it and a sign that said TRY IT! in very good handwriting. A boy in full kendo armor bowed at him from the doorway of the old judo room.
 
-Sho bowed back. He took the flyer. He put it in the bin by the vending machines, folded once, on top of the brass band.
+Nagi bowed back. He took the flyer. He put it in the bin by the vending machines, folded once, on top of the brass band.
 
 He knew how clubs went. Soccer at nine, because his friend Daisuke did soccer, until Daisuke moved to Nagoya. Swimming at ten, until the coach started timing them. Kendo at eleven, for four months, until a thirteen-year-old hit him on the wrist so hard he couldn't hold chopsticks, and he understood that the older kids were allowed to do that, and would keep doing it, and that the point of kendo was to get better at being hit. He'd stopped going. Nobody had made a fuss. By twelve he'd stopped trying new ones, and by fifteen nobody asked anymore except his mother.
 
@@ -16,7 +16,7 @@ She'd asked that morning, holding out his bento.
 
 "I like going home."
 
-"That's not a club, Sho."
+"That's not a club, Nagi."
 
 Mio had looked up from her cereal. She was ten and still had her pajama top on over her skirt, which was how she got dressed when she was running late, from the bottom up. "Do something cool," she'd said. "Kaho's brother's in a band."
 
@@ -38,7 +38,7 @@ Shouting came out of the second gym.
 
 "Because you served it weird!"
 
-The big sliding door was half open. Sho slowed down, because it was the way to the gate and the voices were in the way, and because one of them sounded about to cry.
+The big sliding door was half open. Nagi slowed down, because it was the way to the gate and the voices were in the way, and because one of them sounded about to cry.
 
 He looked in.
 
@@ -56,13 +56,13 @@ The dark-haired one tossed the ball up and stepped into it and hit it. It came o
 
 "That was a practice one!"
 
-Sho stood in the doorway and watched them do it again. Serve, receive, wall. He'd seen volleyball in PE. He'd been on a team of six boys who all stood still and let it land between them. This looked about the same, louder, and he was mostly thinking that if he went around by the bike sheds he'd still make the 4:20 light at the crossing.
+Nagi stood in the doorway and watched them do it again. Serve, receive, wall. He'd seen volleyball in PE. He'd been on a team of six boys who all stood still and let it land between them. This looked about the same, louder, and he was mostly thinking that if he went around by the bike sheds he'd still make the 4:20 light at the crossing.
 
 The dark-haired one served again. Harder.
 
 The orange kid's elbows bent as the ball came in. It hit the inside of his left forearm and came off it at an angle, fast, low, straight at the door.
 
-Sho saw it come. He saw the blue and the yellow turning over each other, and had about enough time to think *oh*.
+Nagi saw it come. He saw the blue and the yellow turning over each other, and had about enough time to think *oh*.
 
 It hit him in the face.
 
@@ -92,9 +92,9 @@ Sky. Pale blue, with a long flat cloud across it.
 
 A face came into the sky. Orange hair, wide brown eyes, mouth open.
 
-Sho lay on the concrete outside the second gym and didn't move, because he was busy.
+Nagi lay on the concrete outside the second gym and didn't move, because he was busy.
 
-He was Kiyose Sho. He was fifteen. He lived in a two-story house twenty minutes' walk from the school gate with his mother, who packed too much rice, and his father, who hummed in the bathroom while he shaved, and his sister, who hid his phone charger whenever she was losing an argument. He was in class 1-5, first year, fifth class. He'd quit kendo. He knew all of that the way he knew which stair at home creaked.
+He was Kiyose Nagi. He was fifteen. He lived in a two-story house twenty minutes' walk from the school gate with his mother, who packed too much rice, and his father, who hummed in the bathroom while he shaved, and his sister, who hid his phone charger whenever she was losing an argument. He was in class 1-5, first year, fifth class. He'd quit kendo. He knew all of that the way he knew which stair at home creaked.
 
 He was also Matsumoto Satoshi. He'd been twenty-nine. He'd been a wing spiker, a hitter on the outside of the net, at university until the knee, and then he'd watched tape for a living, and then he'd been sitting at his desk at 3:14 in the morning with his thumb on a button.
 
@@ -108,27 +108,27 @@ Both lives sat in his head, side by side. The fifteen years were his, the mother
 
 Something warm ran out of his nose and over his lip.
 
-"You're bleeding! Oh no. Oh no, oh no. I'm so sorry!" The orange kid dropped into a bow so deep and so fast that his forehead nearly hit Sho's knee. "That was my receive! I mean, it was his serve. But it was my receive. But his serve was really..."
+"You're bleeding! Oh no. Oh no, oh no. I'm so sorry!" The orange kid dropped into a bow so deep and so fast that his forehead nearly hit Nagi's knee. "That was my receive! I mean, it was his serve. But it was my receive. But his serve was really..."
 
 "It was your receive," said a voice from the doorway.
 
 "I *know* it was my receive!"
 
-Sho sat up.
+Nagi sat up.
 
 The world swung once and came back. He touched his upper lip, and his fingers came away red. He looked at his hand. It was a big hand, square in the palm, the nails short. A fifteen-year-old's hand, soft on the inside where Satoshi's had been hard as a shoe sole from twelve years of balls.
 
 "Are you okay?" said the orange kid. "Can you see? How many fingers?" He held up three.
 
-"Three," said Sho.
+"Three," said Nagi.
 
-The dark-haired server had come out onto the concrete. He was a little shorter than Sho, with a face that looked like it was frowning even when it wasn't. He stood over them with the ball he'd been bouncing still under his arm.
+The dark-haired server had come out onto the concrete. He was a little shorter than Nagi, with a face that looked like it was frowning even when it wasn't. He stood over them with the ball he'd been bouncing still under his arm.
 
-"Is he okay," he said to the orange kid, as if Sho were somewhere else.
+"Is he okay," he said to the orange kid, as if Nagi were somewhere else.
 
 "I don't know! I'm asking!"
 
-Sho opened his mouth and found that what he wanted to say was *Your elbows bent. Lock them, and move your feet first*, and that it was in Satoshi's voice, a grown man's voice, tired, at 3 a.m. He shut his mouth again.
+Nagi opened his mouth and found that what he wanted to say was *Your elbows bent. Lock them, and move your feet first*, and that it was in Satoshi's voice, a grown man's voice, tired, at 3 a.m. He shut his mouth again.
 
 "I'm okay," he said, in his own. "Sorry. I was in the way."
 
@@ -148,39 +148,39 @@ The other half of his head had already run the last ten seconds back. A hard top
 
 "Oh no. Was that our ball?"
 
-A third year had come around the side of the gym at a jog, carrying two more balls under his arm. He had soft gray hair and a beauty mark under one eye, and he took one look at Sho's face and winced.
+A third year had come around the side of the gym at a jog, carrying two more balls under his arm. He had soft gray hair and a beauty mark under one eye, and he took one look at Nagi's face and winced.
 
 "That was my receive," said the orange kid, pointing at himself. "Mine. I'm sorry. Sugawara-san, I'm so sorry."
 
-"Hinata. Okay. Breathe." The third year put the balls down and crouched in front of Sho. "Hi. Don't tip your head back. Forward. Like this." He put two fingers on the back of Sho's head and pushed it gently down. "Pinch here. The soft part. Hinata, there's tissues in my bag. Front pocket."
+"Hinata. Okay. Breathe." The third year put the balls down and crouched in front of Nagi. "Hi. Don't tip your head back. Forward. Like this." He put two fingers on the back of Nagi's head and pushed it gently down. "Pinch here. The soft part. Hinata, there's tissues in my bag. Front pocket."
 
 Hinata ran.
 
 "I'm Sugawara," said the third year. "I'm really sorry about this."
 
-"Kiyose," said Sho, through his pinched nose. It came out *Kiyobe*. "First year."
+"Kiyose," said Nagi, through his pinched nose. It came out *Kiyobe*. "First year."
 
-Hinata came back with a whole packet of tissues and gave him all of them. Sugawara rolled two into plugs and Sho put them in, one each side, and sat on the step of the gym with the tissue sticking out of his nose and the ball on his knee.
+Hinata came back with a whole packet of tissues and gave him all of them. Sugawara rolled two into plugs and Nagi put them in, one each side, and sat on the step of the gym with the tissue sticking out of his nose and the ball on his knee.
 
 Hinata stood in front of him and couldn't keep still. He bounced on his toes, made himself stop, and bounced again.
 
 "Are you joining? Are you a first year? Me too. 1-1. I'm from Yukigaoka, nobody's heard of it, we didn't really have a team. It was just me for ages and then three first years joined and I borrowed two more and we played one match. One. In third year." He pointed through the door at the dark-haired one, back at the end line, bouncing his ball. "Against his school. Kitagawa Daiichi. They won 2-0. He was the setter."
 
-"Ah," said Sho.
+"Ah," said Nagi.
 
-"So I came here to beat him, and he came here too, which isn't FAIR, and now we're on the same team. Nearly. If we're allowed." Hinata's eyes went up, to the top of Sho's head, and stayed there. "How tall are you?"
+"So I came here to beat him, and he came here too, which isn't FAIR, and now we're on the same team. Nearly. If we're allowed." Hinata's eyes went up, to the top of Nagi's head, and stayed there. "How tall are you?"
 
 "One eighty-seven."
 
-"One eighty-seven!" Hinata looked up at him, and then up at the place one eighty-seven would be if Sho stood, and his face did something complicated. "You'd be such a good middle blocker. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
+"One eighty-seven!" Hinata looked up at him, and then up at the place one eighty-seven would be if Nagi stood, and his face did something complicated. "You'd be such a good middle blocker. You should be a middle. You'd block everything." He stopped bouncing. "I'm going to be the ace, though. So you know."
 
-"Okay," said Sho.
+"Okay," said Nagi.
 
 "I mean it!"
 
 "I know."
 
-Sugawara was watching Sho's hand on the ball.
+Sugawara was watching Nagi's hand on the ball.
 
 "Hinata. Go and get the mop. Kageyama's going to want to do fifty more."
 
@@ -190,7 +190,7 @@ Sugawara sat down on the step.
 
 "You're a first year," he said. "Are you looking at clubs?"
 
-The form was in his pocket, folded in four. Sho could feel the corner of it through his shirt.
+The form was in his pocket, folded in four. Nagi could feel the corner of it through his shirt.
 
 "I wasn't," he said.
 

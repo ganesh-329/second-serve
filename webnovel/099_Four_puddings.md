@@ -2,11 +2,11 @@
 
 The yakisoba hissed on the hot plate. Over by the drums Tanaka and Noya were trying to teach Lev a dance. Somewhere behind the gym a cicada had started up.
 
-Sho put his chopsticks down across his plate.
+Nagi put his chopsticks down across his plate.
 
 In four months, in this life, with this mouth, he'd never once said the name out loud. He'd thought it at the desk in his room at 4:15 in the morning, and on the hill, and in the dark on the bus home from Tokyo with Yachi's tiny screen glowing on his knees.
 
-"Matsumoto," said Sho. "Number 5."
+"Matsumoto," said Nagi. "Number 5."
 
 Hinata waited for more.
 
@@ -16,11 +16,11 @@ Hinata waited for more.
 
 "Was he good?"
 
-"He was good at nineteen," Sho said. "He played on the wing. He wanted the bad ball. Whenever it all went wrong and there was no setter and nobody knew what to do, he wanted it. He used to put his hand up and shout for it before anybody else had worked out what was happening."
+"He was good at nineteen," Nagi said. "He played on the wing. He wanted the bad ball. Whenever it all went wrong and there was no setter and nobody knew what to do, he wanted it. He used to put his hand up and shout for it before anybody else had worked out what was happening."
 
 "Like you did."
 
-Sho opened his mouth to answer, and shut it again.
+Nagi opened his mouth to answer, and shut it again.
 
 "Where does he play now?" said Hinata.
 
@@ -34,7 +34,7 @@ Hinata looked down at his plate. He was quiet for long enough that the cicada st
 
 "Where did you see him?" Hinata said at last.
 
-"In a gym in Sendai," said Sho. "A long time ago."
+"In a gym in Sendai," said Nagi. "A long time ago."
 
 Hinata nodded, as if that made sense.
 
@@ -42,7 +42,7 @@ Hinata nodded, as if that made sense.
 
 "I'll remember him."
 
-Sho's left hand had gone to his left knee at some point. He found it there, resting on the kneecap, the fingers spread.
+Nagi's left hand had gone to his left knee at some point. He found it there, resting on the kneecap, the fingers spread.
 
 He left it there, and picked up his chopsticks with the other hand, and they ate the rest of the yakisoba on the step side by side while Tanaka and Noya gave up on Lev.
 
@@ -50,11 +50,11 @@ He left it there, and picked up his chopsticks with the other hand, and they ate
 
 The bus left Shinzen at nine the next morning and got to Karasuno a little after three.
 
-Sho walked out of the school gate with his bag over his shoulder and the heat coming up off the road, and went the long way, past Sakanoshita.
+Nagi walked out of the school gate with his bag over his shoulder and the heat coming up off the road, and went the long way, past Sakanoshita.
 
-The shop door was propped open with a crate of empty bottles. Ukai had gone straight from the bus to the shop and was already behind the counter in his apron, with his headband pushing his hair back, opening a box of cigarettes for the rack. He looked up when Sho came in and didn't seem surprised.
+The shop door was propped open with a crate of empty bottles. Ukai had gone straight from the bus to the shop and was already behind the counter in his apron, with his headband pushing his hair back, opening a box of cigarettes for the rack. He looked up when Nagi came in and didn't seem surprised.
 
-Sho went to the fridge cabinet at the back and took out four puddings, the custard kind with the caramel at the bottom and the little plastic spoon taped to the lid. He brought them to the counter and lined them up.
+Nagi went to the fridge cabinet at the back and took out four puddings, the custard kind with the caramel at the bottom and the little plastic spoon taped to the lid. He brought them to the counter and lined them up.
 
 Ukai looked at them.
 
@@ -64,13 +64,13 @@ Ukai looked at them.
 
 "What for?"
 
-"I told her everything," said Sho. "Except once."
+"I told her everything," said Nagi. "Except once."
 
 Ukai rang them up. He didn't ask anything else. He put them in a bag with a cold pack from under the counter, and pushed it across, and said, "Monday. Seven in the morning. The room under the old gym. Bring shoes you don't care about."
 
 "Yes, Coach."
 
-Sho paid. He looked at the steamer by the register, where the meat buns sat in their little paper cups behind the glass.
+Nagi paid. He looked at the steamer by the register, where the meat buns sat in their little paper cups behind the glass.
 
 "Coach. Is the meat bun still 120?"
 
@@ -98,7 +98,7 @@ She touched the edge of it with one finger, very lightly. Then she let go of his
 
 "Okay," said Mio, and let go, and he held up the bag, and she looked at it and then at him.
 
-"Four," said Sho. "You said telling you today counted a bit."
+"Four," said Nagi. "You said telling you today counted a bit."
 
 From the kitchen, Mom said, "Dinner before the bath," without coming out, and then she did come out, wiping her hands on a cloth, and looked him over from head to foot, the way she always did. Her eyes stopped on his arm, and then on his face.
 
@@ -154,7 +154,7 @@ She'd never asked that. All summer she'd asked *did it come* and *how long* and 
 
 She was looking at him across the table, with the pudding in one hand and the pencil in the other, waiting.
 
-"It goes quiet," said Sho slowly. "The gym. All the noise goes thin. And the person I'm looking at... I get all of them at once. Shoulders, hips, hands, where they're looking. And I just know what their hands are going to do, or their arm, just before they do it. Then they do it. And then the noise comes back."
+"It goes quiet," said Nagi slowly. "The gym. All the noise goes thin. And the person I'm looking at... I get all of them at once. Shoulders, hips, hands, where they're looking. And I just know what their hands are going to do, or their arm, just before they do it. Then they do it. And then the noise comes back."
 
 Mio ate a spoonful of pudding while she thought about that.
 
@@ -164,7 +164,7 @@ Mio ate a spoonful of pudding while she thought about that.
 
 "Like Observation Haki," said Mio. "From One Piece." She'd been reading the manga all summer.
 
-"It's not really that," said Sho. "If it is, it's a very small one. It only lasts a second, and only on one person."
+"It's not really that," said Nagi. "If it is, it's a very small one. It only lasts a second, and only on one person."
 
 "It still counts," said Mio.
 
@@ -200,13 +200,13 @@ From behind the newspaper at the other end of the table, Dad said, "Mm."
 
 After the bath, Dad was waiting in the hall with a pencil.
 
-Dad didn't say what it was for. He never did. He stood by the kitchen door frame, where the paint was scratched with years of lines, Sho's and Mio's both, little marks with dates beside them in his small square handwriting, and he held up the pencil, and waited.
+Dad didn't say what it was for. He never did. He stood by the kitchen door frame, where the paint was scratched with years of lines, Nagi's and Mio's both, little marks with dates beside them in his small square handwriting, and he held up the pencil, and waited.
 
-Sho stood with his back to the frame and his heels against the wood. Dad put the flat of a book on his head, pressed it down, and drew a line under it. Then he took the book away, and took the tape measure from his pocket, and measured, and wrote beside the line.
+Nagi stood with his back to the frame and his heels against the wood. Dad put the flat of a book on his head, pressed it down, and drew a line under it. Then he took the book away, and took the tape measure from his pocket, and measured, and wrote beside the line.
 
 *188. Jul.*
 
-The line below it, April's and June's drawn one on top of the other, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Sho's hip with *Sho 4* beside it in faded pencil.
+The line below it, April's and June's drawn one on top of the other, was a centimeter lower. Under that, the lines got lower and lower, and closer together, all the way down to a mark at about the height of Nagi's hip with *Nagi 4* beside it in faded pencil.
 
 "Mm," said Dad.
 
@@ -230,7 +230,7 @@ There was a knock on his door, a single knock with one knuckle, and Mio came in 
 
 "Here," she said, and put it on the desk.
 
-It was one of her school notebooks, pale blue and brand new, with nothing torn out of it yet. On the front, in marker, in her big careful capitals, she'd written *SHO 2*.
+It was one of her school notebooks, pale blue and brand new, with nothing torn out of it yet. On the front, in marker, in her big careful capitals, she'd written *NAGI 2*.
 
 "Yours is full," said Mio. "I looked."
 
@@ -246,7 +246,7 @@ It was one of her school notebooks, pale blue and brand new, with nothing torn o
 
 The door closed.
 
-He opened *SHO 2* to the first page and smoothed it flat with the side of his hand. The paper was very white under the lamp. He uncapped the pen and sat with it over the page.
+He opened *NAGI 2* to the first page and smoothed it flat with the side of his hand. The paper was very white under the lamp. He uncapped the pen and sat with it over the page.
 
 He wrote:
 

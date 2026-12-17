@@ -8,11 +8,11 @@ Nekomata and Fukurodani's coach were at the first drum with tongs, arguing about
 
 Nekomata waved his tongs at him and answered, and Takeda-sensei came back to the second drum and told Ukai what he'd said: that Nekomata-sensei hoped both teams would play their next match without being scared of anything, and put everything they had into it.
 
-Sho got a plate and went to the third drum, where the line was shortest, and found out why. Bokuto was cooking.
+Nagi got a plate and went to the third drum, where the line was shortest, and found out why. Bokuto was cooking.
 
 "13!" Bokuto pointed the tongs at him. A piece of beef fell off them into the coals and went up in a flame, and he didn't notice. "Plate! Give me your plate!"
 
-Sho held it out. Bokuto put three pieces of meat on it, then a fourth, then looked at Sho's forearms, the right one with the patch going from red to purple at the edges, and put on a fifth.
+Nagi held it out. Bokuto put three pieces of meat on it, then a fourth, then looked at Nagi's forearms, the right one with the patch going from red to purple at the edges, and put on a fifth.
 
 "For your arms," said Bokuto.
 
@@ -24,7 +24,7 @@ Sho held it out. Bokuto put three pieces of meat on it, then a fourth, then look
 
 ---
 
-They ate standing up, or sitting on the concrete step along the side of the gym, or on the gravel. Sho sat on the step between Asahi, who had an ice pack strapped to his lower back under his T-shirt and a plate of nothing but cabbage, and Tanaka, who had a plate of nothing but meat.
+They ate standing up, or sitting on the concrete step along the side of the gym, or on the gravel. Nagi sat on the step between Asahi, who had an ice pack strapped to his lower back under his T-shirt and a plate of nothing but cabbage, and Tanaka, who had a plate of nothing but meat.
 
 Across the gravel, Daichi was standing over Tsukishima with a full plate, holding it out and waiting, and Tsukishima was looking at it as if it were a homework assignment. Nekoma's first years were staring at Kiyoko and Yachi and Fukurodani's two managers, who were standing together by the drinks cooler, and Yamamoto was explaining to anybody who would listen, with real tears in his eyes, that Nekoma had never once had a manager, and then he went and stood with Noya between the cooler and Nekoma's first years, and Tanaka put his plate down on the step and went to join them, and the three of them folded their arms and glared at anybody who came near Kiyoko. Lev was on his third plate. Hinata was everywhere.
 
@@ -60,7 +60,7 @@ Hinata had stopped eating. He was sitting very still in the gravel with his chop
 
 The way he said it, flat, with all the bounce gone out of him, made Bokuto stop shouting and look at him properly.
 
-Sho knew the name. He'd seen it in June, in a square of newspaper Dad had folded small and left beside his bowl: a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn all the way back. Shiratorizawa had beaten Seijoh in the final. Oikawa's team. Oikawa, who'd beaten Karasuno in three sets and smiled about it at the sink. And somebody had beaten Oikawa.
+Nagi knew the name. He'd seen it in June, in a square of newspaper Dad had folded small and left beside his bowl: a grainy photo of a tall boy in purple and white at the top of a jump with his left arm drawn all the way back. Shiratorizawa had beaten Seijoh in the final. Oikawa's team. Oikawa, who'd beaten Karasuno in three sets and smiled about it at the sink. And somebody had beaten Oikawa.
 
 The other two names, a boy in Kyushu and a boy in Tokyo, meant nothing to him yet. Lists like that got written again every year. He wanted to play all three of them, one day, and find out.
 
@@ -76,15 +76,15 @@ Asahi was looking at the gravel between his feet, holding his paper plate by the
 
 "You want to be on that," he said. Very low, so it went no further than the step.
 
-Sho thought about pretending he hadn't heard. Then he thought about Asahi at the set break that afternoon, standing pale in front of Ukai, saying *I'm telling you now. Before.*
+Nagi thought about pretending he hadn't heard. Then he thought about Asahi at the set break that afternoon, standing pale in front of Ukai, saying *I'm telling you now. Before.*
 
-"Yes," said Sho.
+"Yes," said Nagi.
 
 Asahi nodded slowly.
 
 "Me too," said Asahi.
 
-He said it to the gravel, and his ears went pink, and he put a piece of cabbage in his mouth. Sho sat beside him and ate Bokuto's fifth piece of meat. In front of them, Bokuto had put his arm around Hinata's neck and was telling him about the first time he'd ever stuffed a third year, and Hinata's bounce was coming back.
+He said it to the gravel, and his ears went pink, and he put a piece of cabbage in his mouth. Nagi sat beside him and ate Bokuto's fifth piece of meat. In front of them, Bokuto had put his arm around Hinata's neck and was telling him about the first time he'd ever stuffed a third year, and Hinata's bounce was coming back.
 
 ---
 
@@ -94,17 +94,17 @@ Kenma's eyes went to his feet. Then, this time, to his face.
 
 "Next time," said Kenma, "I'll watch your ears."
 
-Sho stopped with his hand on the cooler lid.
+Nagi stopped with his hand on the cooler lid.
 
 "How did you know?"
 
-"You turned your head." Kenma tipped his own head a little toward his left shoulder, the way Sho must have done it. "The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved. That's how you got to it." He held his cup under the cooler's spout now that Lev had gone. "You still do it. You did it at the grill, when Bokuto's meat fell in the coals."
+"You turned your head." Kenma tipped his own head a little toward his left shoulder, the way Nagi must have done it. "The second time you faked me, at 14-15. I dumped it, and you heard my fingers on the ball, and you turned your head toward the sound before you moved. That's how you got to it." He held his cup under the cooler's spout now that Lev had gone. "You still do it. You did it at the grill, when Bokuto's meat fell in the coals."
 
-Sho laughed out loud.
+Nagi laughed out loud.
 
 Kenma filled his cup. On the way past, he said, "Shoyo's more fun to play."
 
-"Everybody says that," said Sho.
+"Everybody says that," said Nagi.
 
 The corner of Kenma's mouth moved the same small amount it had moved at the net that morning, and he crossed the gravel to Hinata, who was sitting under Bokuto's arm.
 
@@ -112,7 +112,7 @@ The corner of Kenma's mouth moved the same small amount it had moved at the net 
 
 It got dark. Somebody turned on the light over the gym door, and the moths found it. The coaches ran out of meat and started on yakisoba, fried noodles with cabbage and sauce, on a hot plate balanced across the last drum, and Ukai let Hinata stir it until Hinata nearly put the whole thing on the ground.
 
-Sho was back on the step, with a plate of noodles on his knee, when Hinata sat down beside him.
+Nagi was back on the step, with a plate of noodles on his knee, when Hinata sat down beside him.
 
 He sat down hard, the way he did everything, and pulled his knees up, and put his plate on top of them, and ate four mouthfuls very fast. Then he stopped.
 

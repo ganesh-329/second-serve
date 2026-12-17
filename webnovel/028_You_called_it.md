@@ -1,6 +1,6 @@
 # You called it
 
-The ball from Hinata's quick had rolled to the net post on the other side. Sho went to get it.
+The ball from Hinata's quick had rolled to the net post on the other side. Nagi went to get it.
 
 Asahi got there first. He bent down and picked it up, and straightened, and they were standing a meter apart with the net between them, and Asahi was holding the ball.
 
@@ -12,7 +12,7 @@ Asahi turned the ball over once in his big hands.
 
 "Um," he said. "Sorry. It was a... bad one."
 
-He held it out under the net. Sho took it. He couldn't think of anything to say that wasn't worse than nothing, so he bowed, a little, with the ball against his chest.
+He held it out under the net. Nagi took it. He couldn't think of anything to say that wasn't worse than nothing, so he bowed, a little, with the ball against his chest.
 
 "Asahi," said Sugawara, from the end line. "Your spot."
 
@@ -20,7 +20,7 @@ Asahi went.
 
 ---
 
-Daichi was still walking back to serve when Tanaka came back from the net and took Sho by the front of the shirt, hard enough to mean it.
+Daichi was still walking back to serve when Tanaka came back from the net and took Nagi by the front of the shirt, hard enough to mean it.
 
 "You," he said, low. "You called his tip. Out loud. In front of everybody."
 
@@ -28,13 +28,13 @@ Daichi was still walking back to serve when Tanaka came back from the net and to
 
 "Why'd you do that?"
 
-Sho looked down at him.
+Nagi looked down at him.
 
 "Because if I go easy," he said, "he'll know."
 
 "Know what?"
 
-"That we think he's going to break." Sho stopped. It sounded worse out loud. "That we're all being careful with him."
+"That we think he's going to break." Nagi stopped. It sounded worse out loud. "That we're all being careful with him."
 
 Tanaka kept hold of his shirt. His jaw was working.
 
@@ -62,7 +62,7 @@ Hinata had drifted over from the net with his eyebrows pulled together.
 
 "Kiyose," he said. "Are you being mean to Asahi-san?"
 
-"I don't know," said Sho.
+"I don't know," said Nagi.
 
 Hinata thought about that. Then he looked across the net at Asahi as if Asahi were still the ace he'd gone upstairs to see.
 
@@ -78,7 +78,7 @@ On the far side, Asahi flinched as if he'd been hit. Daichi, at the end line, le
 
 ---
 
-Daichi served, and Asahi got another set, and tipped again. This time Tsukishima called it, from the back row, quiet and bored, a half-beat before Sho opened his mouth.
+Daichi served, and Asahi got another set, and tipped again. This time Tsukishima called it, from the back row, quiet and bored, a half-beat before Nagi opened his mouth.
 
 "Tip."
 
@@ -86,19 +86,19 @@ Daichi dug it, and Kageyama set Tanaka, and Tanaka hit it into the floor so hard
 
 5-5.
 
-As they reset, Tsukishima looked sideways at Sho.
+As they reset, Tsukishima looked sideways at Nagi.
 
 "You didn't have to yell it," he said. "The first one."
 
-"...Yes," said Sho.
+"...Yes," said Nagi.
 
 Tsukishima looked at him a beat longer than he seemed to mean to. Then he pushed his glasses up and turned back to the net.
 
 Daichi served again, and the Neighborhood side sided out on a hit from Takinoue. 5-6.
 
-Between rallies, while Shimada was retying his shoe, Sho saw Asahi turn around to Nishinoya.
+Between rallies, while Shimada was retying his shoe, Nagi saw Asahi turn around to Nishinoya.
 
-They were too far away to hear. Sho could see Asahi's mouth move, only a little. He could see Nishinoya listening, and Nishinoya's face going hard, the way it did before a ball he meant to get.
+They were too far away to hear. Nagi could see Asahi's mouth move, only a little. He could see Nishinoya listening, and Nishinoya's face going hard, the way it did before a ball he meant to get.
 
 Nishinoya said something back. Even shorter.
 
@@ -110,7 +110,7 @@ Asahi turned around to face the net. He looked straight across it, and for the f
 
 Tanaka sided out with a cross into the corner. 6-6. Kageyama served one into the net, 6-7, and the Neighborhood side was serving.
 
-Sho was in the back row for it, on the left, and he got down onto Nishinoya's invisible chair, and his thighs burned holding it. Shimada's float came to him. He passed it. It went up, ugly, toward the net.
+Nagi was in the back row for it, on the left, and he got down onto Nishinoya's invisible chair, and his thighs burned holding it. Shimada's float came to him. He passed it. It went up, ugly, toward the net.
 
 Kageyama set Hinata. This time, across the net, somebody jumped with him.
 
@@ -120,7 +120,7 @@ It was Asahi. He was in the front row now, and he'd been watching Hinata all nig
 
 "NICE RECEIVE, KIYOSE!" came from the bench.
 
-It was Yamaguchi. He was sitting forward with his jacket still over his knees and both hands cupped around his mouth, and when Sho looked over he went pink and put his hands down. Ennoshita, beside him, kept his eyes on the court and was very nearly smiling.
+It was Yamaguchi. He was sitting forward with his jacket still over his knees and both hands cupped around his mouth, and when Nagi looked over he went pink and put his hands down. Ennoshita, beside him, kept his eyes on the court and was very nearly smiling.
 
 Hinata had come down shouting. "He jumped! Did you see? Asahi-san JUMPED! He touched it!"
 
@@ -132,9 +132,9 @@ On the far side, Asahi was looking across at Hinata. Hinata pointed at him with 
 
 ---
 
-The rotation brought Hinata to the end line, and Sho to the front row on the left, and Tsukishima to the middle, and Tanaka to the right.
+The rotation brought Hinata to the end line, and Nagi to the front row on the left, and Tsukishima to the middle, and Tanaka to the right.
 
-Sho's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. Two, he thought. Three, if one of them was small.
+Nagi's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. Two, he thought. Three, if one of them was small.
 
 Tanaka looked along the net at him, past Tsukishima. He held up both hands, flat, like a block, and mouthed, *Block him harder.* Then he turned back.
 
@@ -146,28 +146,28 @@ It was the kind of set you give the ace when everything else has gone wrong.
 
 Asahi went for it.
 
-He was coming in on Karasuno's right, in front of Tanaka. Sho was on the left, at the far end of the net. The ball was so high that he had time, almost. He was already moving, running along the net toward Tsukishima, watching Asahi's approach the whole way.
+He was coming in on Karasuno's right, in front of Tanaka. Nagi was on the left, at the far end of the net. The ball was so high that he had time, almost. He was already moving, running along the net toward Tsukishima, watching Asahi's approach the whole way.
 
 Asahi came in hard on all four steps, and the last one was the fastest. His arm came back big, all the way, and his hand disappeared behind his head.
 
 "BLOCK!" Tanaka roared, and went up on the line.
 
-Tsukishima closed from the middle and went up beside him. Sho's last step came down short and a beat late, his legs a little behind where his head had told them to be, and he went up a beat after Tsukishima, on Tsukishima's left, with the best jump he had left. He'd read it early, and his arms were long, and his hands got there. He drove them up and over the net the way he'd been taught, elbows in, thumbs up, shoulders to his ears, reaching over onto Asahi's side.
+Tsukishima closed from the middle and went up beside him. Nagi's last step came down short and a beat late, his legs a little behind where his head had told them to be, and he went up a beat after Tsukishima, on Tsukishima's left, with the best jump he had left. He'd read it early, and his arms were long, and his hands got there. He drove them up and over the net the way he'd been taught, elbows in, thumbs up, shoulders to his ears, reaching over onto Asahi's side.
 
 Six hands. Asahi swung into them.
 
-The ball hit Tsukishima's hands dead in the middle, and the edge of it caught Sho's right hand like a door slammed on it and drove his fingers back, and the sting went up to his elbow. The ball went straight down, hard, back onto the Neighborhood side, almost as fast as it had come.
+The ball hit Tsukishima's hands dead in the middle, and the edge of it caught Nagi's right hand like a door slammed on it and drove his fingers back, and the sting went up to his elbow. The ball went straight down, hard, back onto the Neighborhood side, almost as fast as it had come.
 
-Sho came down on both feet with his hands burning, his eyes on Asahi's face a meter away through the net. Asahi's face had gone white.
+Nagi came down on both feet with his hands burning, his eyes on Asahi's face a meter away through the net. Asahi's face had gone white.
 
-Sho kept his own face still. His knees were already bending for the next one, because the ball wasn't dead until it hit the floor, and it hadn't hit the floor. Nishinoya had dived.
+Nagi kept his own face still. His knees were already bending for the next one, because the ball wasn't dead until it hit the floor, and it hadn't hit the floor. Nishinoya had dived.
 
-Sho saw him at the edge of his eye, a small dark shape flying flat across the boards behind Asahi with one arm out and his whole body stretched. He'd started moving before Asahi swung. His fist got under the ball a hand's width above the floor, and the ball went up, high and ugly, and up.
+Nagi saw him at the edge of his eye, a small dark shape flying flat across the boards behind Asahi with one arm out and his whole body stretched. He'd started moving before Asahi swung. His fist got under the ball a hand's width above the floor, and the ball went up, high and ugly, and up.
 
 Nishinoya lifted his head off the boards, still flat on his chest, and screamed it, with everything he had, at the big third year standing frozen at the net.
 
 "ASAHI-SAN! CALL FOR IT AGAIN!"
 
-The ball was coming down. Sugawara had run in from the back and was under it, his hands up, and Sho saw them stop at the top and hold on to the ball, the way they had on Wednesday.
+The ball was coming down. Sugawara had run in from the back and was under it, his hands up, and Nagi saw them stop at the top and hold on to the ball, the way they had on Wednesday.
 
 Sugawara was about to set somebody else.

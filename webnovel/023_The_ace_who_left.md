@@ -12,21 +12,21 @@ Toss and catch. The ball went up, came down, went up. On the third go around he 
 
 At practice, Nishinoya took him again for receive.
 
-Daichi climbed up on his chair on the other side of the net with the cart beside him. Sho got down into *shu* and stayed there, and counted. On the third ball his thighs started to shake, and it hurt more getting there.
+Daichi climbed up on his chair on the other side of the net with the cart beside him. Nagi got down into *shu* and stayed there, and counted. On the third ball his thighs started to shake, and it hurt more getting there.
 
-"You're sitting on your knees!" Nishinoya came over and walked around him, looking at him from the side like somebody looking at a badly parked bicycle. "Your weight's all in the front. Here." He slapped Sho on the back of the hips, hard. "Back! Put it back here! Like there's a chair!"
+"You're sitting on your knees!" Nishinoya came over and walked around him, looking at him from the side like somebody looking at a badly parked bicycle. "Your weight's all in the front. Here." He slapped Nagi on the back of the hips, hard. "Back! Put it back here! Like there's a chair!"
 
 "There isn't a chair, senpai."
 
 "There's an INVISIBLE chair! Sit on it!"
 
-Sho pushed his hips back. He would have told any fifteen-year-old the same thing. His weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
+Nagi pushed his hips back. He would have told any fifteen-year-old the same thing. His weight came off the fronts of his thighs and went into the backs of his legs and his hips, where it was supposed to go. The shaking eased.
 
 "Like that?"
 
 "Like THAT!" Nishinoya looked delighted with himself. "See? I'm good at teaching!"
 
-Daichi hit. Sho stayed on the invisible chair. He held it for five balls before the backs of his legs started complaining too, and then he came up, and Nishinoya shouted "CHAIR!" at him from the side, and he went back down.
+Daichi hit. Nagi stayed on the invisible chair. He held it for five balls before the backs of his legs started complaining too, and then he came up, and Nishinoya shouted "CHAIR!" at him from the side, and he went back down.
 
 Out of thirty balls off Daichi's hand, eleven went up. Nishinoya shouted "GOOD!" at two of them and "THINKING!" at most of the rest.
 
@@ -68,7 +68,7 @@ Takeda-sensei smiled and pushed his glasses up his nose.
 
 "Let's just say," he said, "I'm hoping it gets someone's attention."
 
-Sho, with a ball in each hand, looked at Takeda-sensei's face. It was the face of a man who'd set a trap and was very proud of it, and couldn't hide it.
+Nagi, with a ball in each hand, looked at Takeda-sensei's face. It was the face of a man who'd set a trap and was very proud of it, and couldn't hide it.
 
 Daichi looked across the gym at the stage steps, where Nishinoya was sitting.
 
@@ -88,13 +88,13 @@ Hinata looked around at all their faces, and stopped bouncing.
 
 Sakanoshita was on the way home for four of them. Hinata bought a meat bun and ate it in the doorway. Kageyama bought milk. Tanaka bought two buns and a drink and argued with Hinata about Nekoma with his mouth full.
 
-Sho asked for a meat bun and, because he'd just watched Kageyama buy one and suddenly wanted one too, put a carton of milk on the counter beside his coins.
+Nagi asked for a meat bun and, because he'd just watched Kageyama buy one and suddenly wanted one too, put a carton of milk on the counter beside his coins.
 
 200 yen. The bun was 120 and the milk was 120.
 
 "Sorry," he said. "I'll put the milk back."
 
-The blond man at the register looked as if he'd had a long day of people. He looked at the coins, and at the milk, and at Sho.
+The blond man at the register looked as if he'd had a long day of people. He looked at the coins, and at the milk, and at Nagi.
 
 He swept the coins off the counter into his hand, took a bun out of the steamer with the tongs, and pushed it and the milk across.
 
@@ -102,7 +102,7 @@ He swept the coins off the counter into his hand, took a bun out of the steamer 
 
 "Next," said the man, and looked past him at Tanaka.
 
-Sho stood there with the milk in his hand. Then he bowed to the counter and went out.
+Nagi stood there with the milk in his hand. Then he bowed to the counter and went out.
 
 "I'll bring it tomorrow," he said, from the door.
 
@@ -126,7 +126,7 @@ Kageyama was walking a little behind, drinking his milk. "Why did he stop?"
 
 "Ask Suga-san," said Tanaka, and bit his bun so hard that half of it went in at once.
 
-Sho walked on Tanaka's other side, holding the milk he hadn't paid for all of.
+Nagi walked on Tanaka's other side, holding the milk he hadn't paid for all of.
 
 He had one question. He'd had it since Wednesday night, since Nishinoya at the door.
 
@@ -146,4 +146,4 @@ Nobody spoke after that until the next corner.
 
 "Was he cool?" said Hinata. "When he hit those?"
 
-Tanaka laughed, a short real one, and put him in a headlock. "He was SO cool," he said, into Hinata's hair, and Hinata yelled, and Kageyama stepped around them both and kept walking, and Sho followed with the milk.
+Tanaka laughed, a short real one, and put him in a headlock. "He was SO cool," he said, into Hinata's hair, and Hinata yelled, and Kageyama stepped around them both and kept walking, and Nagi followed with the milk.

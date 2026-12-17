@@ -10,7 +10,7 @@ She thought about it, hard. He could see her doing it.
 
 "Okay."
 
-"Okay?" She looked at their mother, as if their mother might stop it. Their mother was looking at Sho. "It's a bet, then. You can't take it back."
+"Okay?" She looked at their mother, as if their mother might stop it. Their mother was looking at Nagi. "It's a bet, then. You can't take it back."
 
 "I won't."
 
@@ -18,7 +18,7 @@ Mio got down from her chair. She went to the fridge, where the calendar hung on 
 
 Then she came back and sat down and picked up her spoon and went on eating.
 
-Their mother watched her do it. Then she watched Sho, and Sho ate his curry.
+Their mother watched her do it. Then she watched Nagi, and Nagi ate his curry.
 
 "Volleyball," said his father, after a while. "That's the one with the net."
 
@@ -30,9 +30,9 @@ Their mother watched her do it. Then she watched Sho, and Sho ate his curry.
 
 "Mm."
 
-He went back to the news. He was eating slowly, the way he ate when he was thinking about work, and every so often his eyes came off the TV and went to Sho's nose.
+He went back to the news. He was eating slowly, the way he ate when he was thinking about work, and every so often his eyes came off the TV and went to Nagi's nose.
 
-Sho put the edamame down and picked up his rice. The bowl was warm in his hand.
+Nagi put the edamame down and picked up his rice. The bowl was warm in his hand.
 
 "Is it bad?" his mother said. "Your nose?"
 
@@ -42,11 +42,11 @@ He looked up.
 
 She looked at him over her bowl. Then she nodded, and picked up her spoon, and asked Mio about her math test, and Mio said it was fine.
 
-When the curry was finished and his father had got up to put the pot in the sink, Sho said, "Dad."
+When the curry was finished and his father had got up to put the pot in the sink, Nagi said, "Dad."
 
 His father turned around with the pot in both hands.
 
-"If it's all right," Sho said, "I'm going to need shoes. Volleyball ones. The kind with gum soles, for the gym floor. And knee pads." He stopped. "If it's all right. I'll use them. I'm going to use them."
+"If it's all right," Nagi said, "I'm going to need shoes. Volleyball ones. The kind with gum soles, for the gym floor. And knee pads." He stopped. "If it's all right. I'll use them. I'm going to use them."
 
 His father looked at him over the pot.
 
@@ -74,7 +74,7 @@ Wall passes. The most boring drill there was. You stood three meters from a wall
 
 The first one went into the hedge.
 
-He knew why. His elbows had bent at the last instant, like Hinata's. Satoshi's half of his head had the correction ready before the ball landed: lock your arms, thumbs together, angle the platform, move your feet first so your arms don't have to. Sho's arms heard all of that and did whatever they liked.
+He knew why. His elbows had bent at the last instant, like Hinata's. Satoshi's half of his head had the correction ready before the ball landed: lock your arms, thumbs together, angle the platform, move your feet first so your arms don't have to. Nagi's arms heard all of that and did whatever they liked.
 
 The second one hit the gutter and came down on his head.
 
@@ -86,11 +86,11 @@ By 120 his thighs were shaking from staying low. This body hadn't done anything 
 
 At 11:15 the window over the kitchen slid open.
 
-"Kiyose Sho," said his mother, "it is a SCHOOL NIGHT."
+"Kiyose Nagi," said his mother, "it is a SCHOOL NIGHT."
 
 "Five more."
 
-"Now, Sho."
+"Now, Nagi."
 
 The window slid shut.
 
@@ -124,7 +124,7 @@ He took it away.
 
 Upstairs, he sat at his desk and took the entry form out of his blazer and smoothed it flat with both hands.
 
-*Name:* Kiyose Sho.
+*Name:* Kiyose Nagi.
 
 *Class:* 1-5.
 
@@ -134,7 +134,7 @@ At the bottom there was a line that said *Position (if known)*, and he sat with 
 
 He thought about a setter yelling a name that belonged to somebody dead, and the ball hanging there, high and soft, waiting for him. About an orange-haired kid going up past the top of the net with nothing above him but the roof.
 
-*I'm going to be Karasuno's ace,* the kid had said. Once to Kageyama, and once on the step, to Sho, so he'd know.
+*I'm going to be Karasuno's ace,* the kid had said. Once to Kageyama, and once on the step, to Nagi, so he'd know.
 
 A team had one of those.
 

@@ -1,8 +1,8 @@
 # Dawn reps
 
-Sho's alarm went off at 4:30 a.m., and he lay there and hated the man he used to be.
+Nagi's alarm went off at 4:30 a.m., and he lay there and hated the man he used to be.
 
-Satoshi had been a morning person. Satoshi had liked the gym at dawn, when the floor was cold and nobody was watching. Sho, until two days ago, had believed 4:30 a.m. was a rumor.
+Satoshi had been a morning person. Satoshi had liked the gym at dawn, when the floor was cold and nobody was watching. Nagi, until two days ago, had believed 4:30 a.m. was a rumor.
 
 He went downstairs in his socks with his bag over his shoulder, planning to be gone before anyone stirred. The kitchen light was on.
 
@@ -30,7 +30,7 @@ It was six degrees. He wore the jacket.
 
 ---
 
-The konbini by the shrine had two nikuman left in the steamer, the last of the season, a bit wrinkled from sitting there all night. Sho bought both. Then he ran.
+The konbini by the shrine had two nikuman left in the steamer, the last of the season, a bit wrinkled from sitting there all night. Nagi bought both. Then he ran.
 
 The streets were blue and empty. The cherry trees by the shrine were still in bud, tight and dark against the sky, and the road was wet from the night. His breath fogged. His legs wanted to go faster, so he let them, and he reached the second gym at 4:58, barely breathing hard.
 
@@ -44,21 +44,21 @@ Hinata shot to his feet. "Kiyose? What are you doing here?"
 
 "So we get two hours," said Kageyama, as if it were obvious.
 
-Sho looked at the locked door. Then at the two of them, red-nosed with cold, with a ball between them they'd clearly been passing in the dark already. Hinata's knees were still scraped from last night. Kageyama had a carton of milk in his jacket pocket.
+Nagi looked at the locked door. Then at the two of them, red-nosed with cold, with a ball between them they'd clearly been passing in the dark already. Hinata's knees were still scraped from last night. Kageyama had a carton of milk in his jacket pocket.
 
 "Tanaka-senpai has the key," he said. "He asked Daichi-san for it last night, after you two had gone. Did anyone tell you?"
 
 Silence.
 
-Kageyama looked at the locked door, then back at Sho.
+Kageyama looked at the locked door, then back at Nagi.
 
 "...Oh," said Hinata.
 
 At 5:04, footsteps came slapping up the path. Tanaka appeared in a tracksuit, yawning so wide his jaw cracked, with the key on its red string looped around one finger.
 
-"I knew it," he said. "I knew you idiots would come at five." Then he saw Sho. "Why are YOU here?"
+"I knew it," he said. "I knew you idiots would come at five." Then he saw Nagi. "Why are YOU here?"
 
-"My lesson," said Sho, and held out the plastic bag. "Cross-court. The wrist. You said two. They're the big ones."
+"My lesson," said Nagi, and held out the plastic bag. "Cross-court. The wrist. You said two. They're the big ones."
 
 Tanaka looked into the bag. Two nikuman, still steaming a little in the cold.
 
@@ -74,11 +74,11 @@ Tanaka's ears went pink. He shoved the key into the lock with a lot more force t
 
 "I was joking." He kept his eyes on the lock. "...Mostly."
 
-He ate the first bun in three bites while he wrestled the door open. The second one he wrapped back up in its paper and put inside his jacket, against his chest, and zipped the jacket up over it. Sho pretended not to see.
+He ate the first bun in three bites while he wrestled the door open. The second one he wrapped back up in its paper and put inside his jacket, against his chest, and zipped the jacket up over it. Nagi pretended not to see.
 
 ---
 
-Inside, the gym smelled of cold wood and somebody's old knee pads. Hinata bowed at the door and shouted "Onegaishimasu!" at the empty court. Kageyama bowed too, shorter and stiffer. Sho found himself bowing before he'd decided to. The older half of him had done it every morning for twelve years, and the habit had come back with everything else.
+Inside, the gym smelled of cold wood and somebody's old knee pads. Hinata bowed at the door and shouted "Onegaishimasu!" at the empty court. Kageyama bowed too, shorter and stiffer. Nagi found himself bowing before he'd decided to. The older half of him had done it every morning for twelve years, and the habit had come back with everything else.
 
 They put the net up in the blue light from the high windows. Hinata stood on the post base to reach the top and nearly fell off. Kageyama fixed the antenna, the striped rod that marks the edge of the net, three times. Tanaka sat on the edge of the stage with his jacket zipped up to his chin and supervised, which mostly meant pointing.
 
@@ -96,9 +96,9 @@ Hinata went red. "I'll get better!"
 
 "Then get better first."
 
-Sho, stretching his hamstrings against the wall, was watching Kageyama's hands while he said it. Big hands, long fingers, very still around the ball. Setter's hands.
+Nagi, stretching his hamstrings against the wall, was watching Kageyama's hands while he said it. Big hands, long fingers, very still around the ball. Setter's hands.
 
-"Kageyama-kun," Sho said. "Could you toss me one? Please."
+"Kageyama-kun," Nagi said. "Could you toss me one? Please."
 
 Both of them turned.
 
@@ -106,13 +106,13 @@ Both of them turned.
 
 "Just one."
 
-Kageyama looked at him. Then at Hinata, who was staring at Sho with the face of a boy betrayed by a stranger he'd known for two days. Kageyama nodded and picked up a ball.
+Kageyama looked at him. Then at Hinata, who was staring at Nagi with the face of a boy betrayed by a stranger he'd known for two days. Kageyama nodded and picked up a ball.
 
 "Fine. Watch, Hinata."
 
-The set was beautiful. It came off Kageyama's fingers in a clean high line and stopped right where an outside hitter would want it, high and a little off the net, as if he'd measured Sho in the doorway and built the toss to fit him.
+The set was beautiful. It came off Kageyama's fingers in a clean high line and stopped right where an outside hitter would want it, high and a little off the net, as if he'd measured Nagi in the doorway and built the toss to fit him.
 
-Sho ran in, planted, and went up.
+Nagi ran in, planted, and went up.
 
 He was early again. He was at the top of his jump with his hand back while the ball was still coming down to him, and then he was on his way down, and the ball arrived at the place he'd been. It clipped his wrist on the way past and rolled off toward the stage.
 
@@ -120,11 +120,11 @@ Tanaka coughed into his sleeve.
 
 "...Your timing," said Kageyama, "is garbage."
 
-"Yes," said Sho.
+"Yes," said Nagi.
 
 "Then why did you ask?"
 
-"I wanted to feel your toss." Sho rubbed his wrist. For eight years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game. And now a first year had put one exactly where he wanted it, in a cold gym at five in the morning. "That's the best set anyone's ever given me."
+"I wanted to feel your toss." Nagi rubbed his wrist. For eight years he'd watched the best setters in the country on a screen, in slow motion, grown men at the top of the game. And now a first year had put one exactly where he wanted it, in a cold gym at five in the morning. "That's the best set anyone's ever given me."
 
 Red came up Kageyama's neck.
 
@@ -138,13 +138,13 @@ Behind him, Hinata had started laughing, a helpless, hiccupping laugh, bent over
 
 "Hinata," said Kageyama, from under the stage. "Receive."
 
-He took Hinata to the far court and started hitting balls at him, hard, one after another. Sho went to the stage.
+He took Hinata to the far court and started hitting balls at him, hard, one after another. Nagi went to the stage.
 
 "Tanaka-senpai."
 
 Tanaka looked down at him from the edge of the stage. He had his hands in his jacket pockets, around the second bun.
 
-"The lesson," said Sho.
+"The lesson," said Nagi.
 
 "Now?"
 
@@ -166,7 +166,7 @@ He tried. He stood at the net on a chair from the stage, with a ball in his left
 
 "Sorry."
 
-Tanaka got down off the chair and stood in front of Sho and held his right arm up, bent, as if he were about to hit. "Okay. Okay. So you come in, and you're up there, and the ball's there." He pointed at the air. "And your hand's going like this, straight, at the ball. And then right at the end, you just..." He turned his wrist over. His hand went from facing forward to facing across his own body, fast, like turning a doorknob. "You just do that."
+Tanaka got down off the chair and stood in front of Nagi and held his right arm up, bent, as if he were about to hit. "Okay. Okay. So you come in, and you're up there, and the ball's there." He pointed at the air. "And your hand's going like this, straight, at the ball. And then right at the end, you just..." He turned his wrist over. His hand went from facing forward to facing across his own body, fast, like turning a doorknob. "You just do that."
 
 "When?"
 
@@ -178,7 +178,7 @@ Tanaka looked at his own hand as if it had betrayed him. "...When you touch it. 
 
 "Yes, senpai. Sorry."
 
-But it was enough. Sho had the swing in his head already, the whole shape of it, from 10,000 of his own. What he hadn't had was Tanaka's turn at the very top, so late it looked like an afterthought. He stood on the chair, the way Tanaka had, and tossed for himself, and hit it straight into the net.
+But it was enough. Nagi had the swing in his head already, the whole shape of it, from 10,000 of his own. What he hadn't had was Tanaka's turn at the very top, so late it looked like an afterthought. He stood on the chair, the way Tanaka had, and tossed for himself, and hit it straight into the net.
 
 "No," said Tanaka.
 
@@ -202,9 +202,9 @@ Tanaka stared at the curtain.
 
 "Don't THANK me. That was one. Do fifty."
 
-Sho did fifty, off the chair, while Tanaka stood beside him and said "no" and "no" and "closer" and, once, "THAT one," loud enough that Hinata missed a ball on the far court to look around.
+Nagi did fifty, off the chair, while Tanaka stood beside him and said "no" and "no" and "closer" and, once, "THAT one," loud enough that Hinata missed a ball on the far court to look around.
 
-At the end Tanaka took the ball off him and looked up at the back wall, where yesterday Sho's one heavy hit had gone and slammed.
+At the end Tanaka took the ball off him and looked up at the back wall, where yesterday Nagi's one heavy hit had gone and slammed.
 
 "Yesterday," he said. "The one off the wall."
 
@@ -226,7 +226,7 @@ He came through the door in a scarf with his hands in his pockets, looked at the
 
 So the two of them stood side by side while Sugawara fed them easy balls, and they were, together, terrible.
 
-Hinata's elbows bent. Sho's feet were late. Hinata dove for balls he didn't need to dive for and slid on his chest into the wall. Sho stood still and let one hit him in the stomach while he was still working out which way to move.
+Hinata's elbows bent. Nagi's feet were late. Hinata dove for balls he didn't need to dive for and slid on his chest into the wall. Nagi stood still and let one hit him in the stomach while he was still working out which way to move.
 
 "Kiyose," said Sugawara. "Stop thinking. Just go to it."
 
@@ -234,15 +234,15 @@ Hinata's elbows bent. Sho's feet were late. Hinata dove for balls he didn't need
 
 Hinata, beside him, threw himself at the next ball before it had left Sugawara's hands, and Sugawara held on to it and waited for him to get up off the floor.
 
-By 6:30, Sho's forearms had gone from pink to red to a blotchy purple, and he was landing maybe one clean pass in three. Hinata was about the same. Every time one of them got a good one, the other yelled "NICE!" as if it were match point at Nationals. Sugawara kept his eyes on the ball cart, and the corner of his mouth kept going.
+By 6:30, Nagi's forearms had gone from pink to red to a blotchy purple, and he was landing maybe one clean pass in three. Hinata was about the same. Every time one of them got a good one, the other yelled "NICE!" as if it were match point at Nationals. Sugawara kept his eyes on the ball cart, and the corner of his mouth kept going.
 
 ---
 
-At 6:45, Sho went out to the vending machines by the bike sheds for water. Kageyama came too.
+At 6:45, Nagi went out to the vending machines by the bike sheds for water. Kageyama came too.
 
-They stood at the machine. Sho fed in his coins and got his water. Around the corner of the gym, voices came on the cold air: Sugawara and Hinata, sitting on the step.
+They stood at the machine. Nagi fed in his coins and got his water. Around the corner of the gym, voices came on the cold air: Sugawara and Hinata, sitting on the step.
 
-Kageyama had stopped with his coin halfway to the slot, so Sho stopped too.
+Kageyama had stopped with his coin halfway to the slot, so Nagi stopped too.
 
 "...I'll set for you, if you want," Sugawara was saying. "I mean it. I'm a setter too. You wouldn't have to wait for him to decide you're good enough."
 
@@ -254,13 +254,13 @@ A pause. A bird somewhere on the gym roof.
 
 "Sorry, Sugawara-san. Sorry. Your sets are really..." Hinata's voice went up and down. "But if I took yours now, it'd be like losing. To him. I only played one match in junior high. One. And it was against his team, and they beat us so fast, and he was just standing there on the other side, looking at us like we weren't even worth beating. I want to beat that. I want to beat him. If I let somebody else set me so I don't have to deal with him, then I already lost."
 
-The wind came around the corner and took some of what Sugawara said next. Sho caught the end of it.
+The wind came around the corner and took some of what Sugawara said next. Nagi caught the end of it.
 
 "...then make him toss to you. Make him need you."
 
 Kageyama stood in front of the vending machine with the 100-yen coin in his fingers and didn't put it in.
 
-Sho put in 100 yen of his own and pressed the button for milk. The carton thumped into the tray. He took it out and held it out to Kageyama.
+Nagi put in 100 yen of his own and pressed the button for milk. The carton thumped into the tray. He took it out and held it out to Kageyama.
 
 Kageyama looked at it. "...What."
 
@@ -272,9 +272,9 @@ Kageyama looked at it. "...What."
 
 He kept holding it out. After a bit Kageyama took it.
 
-"...You're a weird guy," he muttered, looking at the carton instead of at Sho.
+"...You're a weird guy," he muttered, looking at the carton instead of at Nagi.
 
-Sho didn't have an answer to that, so he didn't give one. They walked back around the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him with his elbows on his knees. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
+Nagi didn't have an answer to that, so he didn't give one. They walked back around the corner. Hinata looked up from the step, and his eyes were a little red. Sugawara was sitting beside him with his elbows on his knees. Kageyama stopped in front of Hinata and drank half the milk in one go, standing there.
 
 Then, still without looking at anybody: "Get up. We've got ten minutes."
 

@@ -14,7 +14,7 @@ Everybody turned to look at Kageyama.
 
 Kageyama had gone stiff inside his new jacket.
 
-Sho looked at his face, and then at the paper in Takeda-sensei's hand. Seijoh was a strong school. Kageyama had come from a strong junior high. If a strong school asked for a first-year setter by name, for a whole match, somebody over there knew exactly who he was.
+Nagi looked at his face, and then at the paper in Takeda-sensei's hand. Seijoh was a strong school. Kageyama had come from a strong junior high. If a strong school asked for a first-year setter by name, for a whole match, somebody over there knew exactly who he was.
 
 Hinata spoke first. "A real match," he said slowly. "With the whole team." Then, louder: "A REAL MATCH!"
 
@@ -22,33 +22,33 @@ Sugawara spoke next.
 
 "That's fine," he said, and smiled. "That's good, actually. It's Seijoh. They want our best setter." He put his hand on Kageyama's shoulder, briefly, and took it away. "So they'll get him."
 
-Sho could hear that he meant it. Kageyama stood under the hand and then without it, and couldn't lift his eyes to Sugawara's face.
+Nagi could hear that he meant it. Kageyama stood under the hand and then without it, and couldn't lift his eyes to Sugawara's face.
 
 Takeda-sensei looked from one to the other, and lowered his paper. "I've been reading," he said, "about how a team is built. It said a team isn't decided on the day it plays. It's decided in all the days before, by who turns up. You've all been turning up at five in the morning." He blinked. "Haven't you? Sawamura-kun told me."
 
-Later, while they were packing up, Sho saw Kageyama find Sugawara by the door and bow, low, and stay bowed. He couldn't hear what was said, and he walked the other way so he wouldn't.
+Later, while they were packing up, Nagi saw Kageyama find Sugawara by the door and bow, low, and stay bowed. He couldn't hear what was said, and he walked the other way so he wouldn't.
 
 ---
 
 Practice ran on till half past five. His father was waiting at the school gate at 5:40, in his weekend jacket, with his hands in his pockets.
 
-He looked at the new black jacket. He looked at Sho's arms under it, the purple coming out past the cuffs. He said, "Mm," and they walked to the station.
+He looked at the new black jacket. He looked at Nagi's arms under it, the purple coming out past the cuffs. He said, "Mm," and they walked to the station.
 
 The sports shop was on the second floor over a pharmacy, up a narrow staircase with posters of baseball players on the wall. It smelled of new rubber. There was a wall of shoes at the back, and a man of about sixty behind the counter reading a newspaper, who folded it when they came in.
 
-"Volleyball," said Sho's father, before anybody could ask.
+"Volleyball," said Nagi's father, before anybody could ask.
 
-The man looked at Sho, up and down, the way a tailor looks at somebody. "Size?"
+The man looked at Nagi, up and down, the way a tailor looks at somebody. "Size?"
 
 "28."
 
 "Position?"
 
-Sho opened his mouth. *Ace,* he'd written on the form. He'd only said it out loud on his second day, to people who'd laughed or turned to face a wall.
+Nagi opened his mouth. *Ace,* he'd written on the form. He'd only said it out loud on his second day, to people who'd laughed or turned to face a wall.
 
 "Wing spiker," he said. "I want to be. I jump a lot."
 
-The man brought down three boxes. Sho tried on all of them, and walked up and down between the shelves, and did a small jump in the aisle that made the man say "Not in here," and stood with his weight on the balls of his feet and rocked. The third pair held his ankles like hands. When he landed in them, the floor came up to meet him a little later and a little softer than it had in his school indoor shoes.
+The man brought down three boxes. Nagi tried on all of them, and walked up and down between the shelves, and did a small jump in the aisle that made the man say "Not in here," and stood with his weight on the balls of his feet and rocked. The third pair held his ankles like hands. When he landed in them, the floor came up to meet him a little later and a little softer than it had in his school indoor shoes.
 
 "These," he said.
 
@@ -56,11 +56,11 @@ His father looked at the price on the box. He took his wallet out and counted it
 
 "Knee pads," said his father.
 
-"I've got the money for those," said Sho. "From New Year's."
+"I've got the money for those," said Nagi. "From New Year's."
 
 "Knee pads," said his father again, to the man, and the man brought down a pair in black.
 
-On the way home, at the konbini by the shrine, Sho stopped. "One minute," he said, and went in, and came out with a cheap gray notebook with a plain cover, 120 yen. His father didn't ask.
+On the way home, at the konbini by the shrine, Nagi stopped. "One minute," he said, and went in, and came out with a cheap gray notebook with a plain cover, 120 yen. His father didn't ask.
 
 They walked the rest of the way with the bag between them. At the top of the hill, outside the house with the dog, his father said, "Did you win?"
 
@@ -76,7 +76,7 @@ They walked the rest of the way with the bag between them. At the top of the hil
 
 "Mm."
 
-At the gate his father stopped and looked at the bag in Sho's hand. "Thank you, Dad," said Sho. "For the shoes."
+At the gate his father stopped and looked at the bag in Nagi's hand. "Thank you, Dad," said Nagi. "For the shoes."
 
 His father nodded at the gate. Then he went in.
 
@@ -100,7 +100,7 @@ She came and touched the sleeve, as if checking it was real. She turned the cuff
 
 "Do they take it back," she said, "if you quit?"
 
-Sho looked at her. She was looking at the tag.
+Nagi looked at her. She was looking at the tag.
 
 "I don't know," he said. "Probably."
 
@@ -152,7 +152,7 @@ He stopped at number 4 and looked at it.
 
 Satoshi's knee had gone at twenty. He'd trained through three months of a sore knee, told nobody, and only ever trained harder.
 
-Sho underlined number 4. Twice.
+Nagi underlined number 4. Twice.
 
 At the bottom he wrote:
 

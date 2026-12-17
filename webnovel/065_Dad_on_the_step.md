@@ -2,11 +2,11 @@
 
 On Saturday Dad brought Mio to watch.
 
-He walked her to the door of the Second Gymnasium at 9:58, holding her hand across the car park, which she would never have let him do in front of anyone she knew, and let go at the door. Sho saw them from the stage, where he was already sitting. Mio had her hair in two bunches and her good white sneakers on, and a pencil and a folded flyer from the supermarket in her hand.
+He walked her to the door of the Second Gymnasium at 9:58, holding her hand across the car park, which she would never have let him do in front of anyone she knew, and let go at the door. Nagi saw them from the stage, where he was already sitting. Mio had her hair in two bunches and her good white sneakers on, and a pencil and a folded flyer from the supermarket in her hand.
 
-Dad stood in the doorway and looked into the gym, at the nets going up and the boys in practice clothes running in pairs. Then at Sho, on the stage. He nodded once, bent down and said something to Mio, and went back outside. Through the open door Sho could see him sit down on the step, his step, and take the folded newspaper out of his jacket.
+Dad stood in the doorway and looked into the gym, at the nets going up and the boys in practice clothes running in pairs. Then at Nagi, on the stage. He nodded once, bent down and said something to Mio, and went back outside. Through the open door Nagi could see him sit down on the step, his step, and take the folded newspaper out of his jacket.
 
-Mio came along the wall, carefully, the way she walked through other people's houses, climbed the three steps to the stage, and sat down next to Sho with her legs over the edge like his.
+Mio came along the wall, carefully, the way she walked through other people's houses, climbed the three steps to the stage, and sat down next to Nagi with her legs over the edge like his.
 
 "Dad's on the step," she said.
 
@@ -24,13 +24,13 @@ Practice started. They bowed, and warmed up, and the noise came up off the floor
 
 "Which one's the loud one with no hair?"
 
-Sho pointed with his chin. Tanaka was in the receive line, yelling "Come on! Harder! Put it right at me!" at Ennoshita, who was serving to him and hadn't said a word.
+Nagi pointed with his chin. Tanaka was in the receive line, yelling "Come on! Harder! Put it right at me!" at Ennoshita, who was serving to him and hadn't said a word.
 
 Mio looked at Tanaka.
 
 "He has hair," she said. "It's just short."
 
-The receive drill went on. A ball came off Tanaka's arm and skidded toward the wall, and Sho, who had his eyes shut, said "Left," under his breath.
+The receive drill went on. A ball came off Tanaka's arm and skidded toward the wall, and Nagi, who had his eyes shut, said "Left," under his breath.
 
 "What's left?"
 
@@ -76,7 +76,7 @@ He kept going. Some of them he was sure of before the ball had stopped moving. N
 
 After twenty passes he opened his eyes. The light came in, bright, and the court in it, at the right distance, where it should be.
 
-Mio was looking at the flyer. Two columns, *SHO* and *REAL*, and a row of little circles and crosses down the side.
+Mio was looking at the flyer. Two columns, *NAGI* and *REAL*, and a row of little circles and crosses down the side.
 
 "11," she said. "Out of 20."
 
@@ -84,7 +84,7 @@ Mio was looking at the flyer. Two columns, *SHO* and *REAL*, and a row of little
 
 She showed him, with the pencil. Four of them were Asahi and Narita, mixed up. Three he'd called clean that had gone short. Two he'd got the wrong person altogether.
 
-Sho looked at the nine crosses.
+Nagi looked at the nine crosses.
 
 "Narita-san and Asahi-san sound the same," he said. "I'll have to listen to their feet."
 
@@ -106,27 +106,27 @@ He came the long way, around the end of the court, with his clipboard under his 
 
 "Hello," said Mio.
 
-"Hello." Ukai looked at Sho. "You had your eyes shut for most of that drill."
+"Hello." Ukai looked at Nagi. "You had your eyes shut for most of that drill."
 
 "Yes. Resting them."
 
 "Thursday it was Tanaka's arm. Today you were saying names."
 
-Sho thought about how to put it.
+Nagi thought about how to put it.
 
 "Who passed," he said. "And if it was clean. By the sound."
 
-Ukai looked at the court, where Ennoshita was picking up balls, and back at Sho.
+Ukai looked at the court, where Ennoshita was picking up balls, and back at Nagi.
 
 "How many'd you get?"
 
-Mio had the flyer out of her pocket before Sho could open his mouth. She held it up, folded, without unfolding it.
+Mio had the flyer out of her pocket before Nagi could open his mouth. She held it up, folded, without unfolding it.
 
 "11," she said. "Out of 20."
 
-"Huh." Ukai stood there a while longer, looking at the floor in front of the stage as if there was something written on it. "Ears like a bat," he said, not quite to Sho.
+"Huh." Ukai stood there a while longer, looking at the floor in front of the stage as if there was something written on it. "Ears like a bat," he said, not quite to Nagi.
 
-Then, to Sho, plainly: "That's useful. You hear a bad pass before you see it, so you know what the setter's got to work with before he's touched it. Monday, back row, light. You call the passes for me. Out loud. Who, and whether it's good. I want to hear it."
+Then, to Nagi, plainly: "That's useful. You hear a bad pass before you see it, so you know what the setter's got to work with before he's touched it. Monday, back row, light. You call the passes for me. Out loud. Who, and whether it's good. I want to hear it."
 
 "Yes."
 
@@ -134,7 +134,7 @@ Then, to Sho, plainly: "That's useful. You hear a bad pass before you see it, so
 
 He walked off around the end of the court, blowing his whistle.
 
-Mio looked at Sho.
+Mio looked at Nagi.
 
 "Is that good?" she said. "Bat?"
 
@@ -208,15 +208,15 @@ Dad put his chopsticks down and picked up the form and held it at arm's length a
 
 Mom looked at the line for the bus, and then at the line for the meals. She took the form from Dad and got up and went to the drawer by the phone for the family seal, to stamp it.
 
-"I can pay some of it," said Sho. "I've got my New Year's money."
+"I can pay some of it," said Nagi. "I've got my New Year's money."
 
 "Eat your rice."
 
 "I've been saving it since..."
 
-"Eat your rice, Sho."
+"Eat your rice, Nagi."
 
-She sat back down with the seal and the ink pad, pressed the seal into the ink, and pressed it onto the form with her other hand flat on the paper, carefully, and lifted it. Red. *Kiyose*, in the old-fashioned characters, a little crooked. Dad wrote his name in the box beside it in his small, neat handwriting. Then he put the form in a clear plastic folder, the kind he kept the insurance papers in, and got up and put the folder in the inside pocket of Sho's school bag himself, and zipped the pocket shut.
+She sat back down with the seal and the ink pad, pressed the seal into the ink, and pressed it onto the form with her other hand flat on the paper, carefully, and lifted it. Red. *Kiyose*, in the old-fashioned characters, a little crooked. Dad wrote his name in the box beside it in his small, neat handwriting. Then he put the form in a clear plastic folder, the kind he kept the insurance papers in, and got up and put the folder in the inside pocket of Nagi's school bag himself, and zipped the pocket shut.
 
 Mio had the supermarket flyer beside her bowl. She'd been looking at it on and off all through dinner.
 
@@ -230,11 +230,11 @@ Mio had the supermarket flyer beside her bowl. She'd been looking at it on and o
 
 "Even if it's bad."
 
-"Okay," said Sho.
+"Okay," said Nagi.
 
 Mio nodded and went back to her fish.
 
-After the dishes, when Mom and Dad had gone through to the TV, Sho brought his notebook to the kitchen table and sat across from Mio, who was doing her kanji homework with her tongue between her teeth.
+After the dishes, when Mom and Dad had gone through to the TV, Nagi brought his notebook to the kitchen table and sat across from Mio, who was doing her kanji homework with her tongue between her teeth.
 
 He opened it at the new page and turned back, past the Inter-High bracket, to May.
 
@@ -246,7 +246,7 @@ In May his checks had been his whole head turning, setter, middle, Kuroo, Yamamo
 
 Oikawa had still seen it. *You only move your eyes. It's hard to see.* Hard to see still meant somebody could see it.
 
-Kenma was better at seeing than Oikawa. Sho was fairly sure of that.
+Kenma was better at seeing than Oikawa. Nagi was fairly sure of that.
 
 He picked up the pen. Under the box he'd drawn around Kenma's name, in his new handwriting, the bigger one, he wrote:
 
