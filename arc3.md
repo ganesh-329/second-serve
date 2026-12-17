@@ -4687,9 +4687,9 @@ Now Ukai looked around.
 
 "And when he works that out?"
 
-"Then he has to look at something else. My feet, probably." Nagi was honest about it. "Then I'll probably lose that. He'll have had to change, though."
+"Then he has to look at something else. Where my weight sits. The front of my feet." Nagi was honest about it. "Then I'll probably lose that. He'll have had to change, though."
 
-Ukai looked from him to Kenma across the court. Kenma had stopped tossing and was holding the ball, looking back at them both.
+Ukai looked from him to Kenma across the court.
 
 "Your old stop," said Ukai. "The dot. The one from Tokyo. You can still do that?"
 
@@ -4701,7 +4701,7 @@ Ukai looked from him to Kenma across the court. Kenma had stopped tossing and wa
 
 Ukai was quiet. Then he took the cigarette from behind his ear, looked at it, and put it back.
 
-"Do it," he said. "Asahi's spot. Whole set. If he's on to it before the end, tell me at the time-out and we'll change it."
+"Asahi starts," he said. "He says his back's better after a morning off, and I want to see him hit. If Kenma starts finding holes behind him, you go in for him, and you try it. If Kenma's on to it before the end, tell me at the timeout and we'll change it."
 
 "Yes, Coach."
 
@@ -4713,21 +4713,29 @@ Nagi stopped.
 
 ---
 
-Karasuno hadn't beaten Nekoma in years. Ukai had told them in May, the morning of the first Nekoma match, and then he'd said, *So beat them,* and they hadn't. They'd lost every set in May and every set in Tokyo, nearly four weeks ago. Karasuno and Nekoma, the Battle at the Garbage Dump, and this team had never once won it.
+Karasuno hadn't beaten Nekoma in years. Ukai had told them in May, the morning of the first Nekoma match, and then he'd said, *So beat them,* and they hadn't. They'd lost every set in May and every set in Tokyo, three weeks ago. Karasuno and Nekoma, the Battle at the Garbage Dump, and this team had never once won it.
 
-Everybody on the court knew it. Tanaka stood with his chin up and his chest out, too still. Daichi kept rolling his shoulders. Hinata kept looking across the net at Kenma, and the third time, Kenma looked back, a short look, all the way up to Hinata's face, the way he only ever looked at Hinata. Then his eyes went down to the floor again.
+Everybody on the court knew it. Tanaka stood with his chin up and his chest out, too still. Daichi kept rolling his shoulders. Hinata kept looking across the net at Kenma, and the third time, Kenma looked back, a short look, all the way up to Hinata's face. Then his eyes went down to the floor again.
 
-Kenma was in the back row for the first rotation, setting from behind. Before the first serve he looked at Nagi once, at his face and then down.
-
-Nagi stood in the middle of Karasuno's back row with his weight easy and let him look.
+Kenma was in the back row for the first rotation, setting from behind.
 
 ---
 
-He played honest for the first half of the set.
+Asahi started.
+
+At 4-1 Kageyama set him high on the left, and Asahi came in with his whole run and hit it through Yamamoto's hands so hard that Yaku, behind them, only got a shoulder to it. It went into the far wall. Asahi landed shaking out his hand and looking surprised, as if he hadn't expected his back to let him.
+
+Then Lev went back to serve, and Nekoma took seven points in a row. Twice in that run Kenma found a hole in Karasuno's back court, the second time a step behind Asahi's heels, and the ball hit the floor before anyone moved.
+
+At 5-8 Ukai sent Nagi in for Asahi.
+
+---
+
+He played honest at first.
 
 Before he tried to lie to Kenma, he needed to know that Kenma was still reading the stop, and how he was reading it today. So he stood in his circle, the wide stop Ikkei had given him, heels down in a spot that was right for more than one ball, and played the way he'd played all week.
 
-It took Kenma three rallies to read it. On the fourth, Yamamoto came in loud from the left, the stampede, every step a shout, and Nagi crossed out the line and the tip and stood in the room that was left, and his heels came down, and Kenma, at the top of his set, waited a fraction longer than he needed to. Then he set Kai, Nekoma's other wing spiker, from the back row, up the middle, into the one part of the room that Nagi's heels had said was least likely.
+It took Kenma two rallies to read it. On the third, Yamamoto came in loud from the left, the stampede, every step a shout, and Nagi crossed out the line and the tip and stood in the room that was left, and his heels came down, and Kenma, at the top of his set, waited a fraction longer than he needed to. Then he set Kai, Nekoma's other wing spiker, from the back row, up the middle, into the one part of the room that Nagi's heels had said was least likely.
 
 It hit the floor a step from Nagi's right foot.
 
@@ -4735,13 +4743,13 @@ It hit the floor a step from Nagi's right foot.
 
 "I saw it," said Nagi. "Too late."
 
-It happened again at 5-7. The hole was smaller than the ones in Tokyo, and Kenma found it.
+It happened again two rallies later. The hole was smaller than the ones in Tokyo, and Kenma found it.
 
 Kenma was reading more than the stop now, Nagi thought after the second one. He was reading the shape of the room, where the heels came down and which way the circle leaned, and then putting the ball in the corner of it that Nagi was least ready for.
 
 He looked across the net at Kenma. Kenma was looking at the floor.
 
-5-8.
+8-12.
 
 ---
 
@@ -4775,10 +4783,6 @@ Tanaka landed, and turned around, and found Nagi in the back row, and pointed at
 
 On the other side of the net, Kenma stood very still, looking at the place on the floor where Kuroo's quick should have landed. Then he looked at Nagi's feet.
 
-Then he looked at Nagi's face.
-
-It was the first time Nagi could remember Kenma looking at his face for longer than a glance.
-
 ---
 
 The second lie came at 14-15.
@@ -4791,7 +4795,7 @@ Nagi went still, deep in the back corner, the old dot, with his heels down where
 
 And he listened.
 
-The main gym was loud, two courts going, the roof throwing everything back. But Kenma was six meters from him, on the other side of the net, and Nagi had been listening to Kenma's hands for a week. Kenma's sets made a sound, a soft double sound, both hands at once, *tk*. His dumps made a different one: one hand, two fingers, a push.
+The main gym was loud, two courts going, the roof throwing everything back. Kenma was nine meters from him, on the other side of the net. A week ago Nagi could pick out one sound only if he sat still with his eyes shut. He'd been listening to Kenma's hands every game since, and now he could do it on his feet. Kenma's sets made a sound, a soft double sound, both hands at once, *tk*. His dumps made a different one: one hand, two fingers, a push.
 
 Kenma rose. He waited at the top for Nagi's heels. They came down, deep.
 
@@ -4799,21 +4803,27 @@ Kenma rose. He waited at the top for Nagi's heels. They came down, deep.
 
 Nagi was already coming forward. He'd heard it before he'd seen the ball move, and his weight was already on the front of his feet, and he went three steps in and threw himself flat and got one arm under the ball a hand's width off the floor in front of Tsukishima's feet.
 
-It went up. Tsukishima, who had turned around to watch it drop, looked at the ball, then at Nagi, with no expression at all, and then turned back and blocked Yamamoto's next swing so cleanly it went straight down.
+It went up. Tsukishima, who had turned around to watch it drop, looked at the ball, then at Nagi, with no expression at all. Kageyama ran under it and pushed it back over, and Tsukishima turned back and blocked Yamamoto's next swing so cleanly it went straight down.
 
 15-15.
 
-"HE WENT BEFORE IT MOVED!" bellowed Tanaka, from the other end of the court, at nobody in particular, with his fists in the air. "DID YOU SEE THAT? BEFORE!"
-
 ---
 
-Nekomata called a timeout at 16-15.
+At 15-15 it was Tsukishima's turn to serve, and Ukai sent Yamaguchi in for him.
+
+Tsukishima walked off past him without a word. Yamaguchi went back to the line, bounced the ball twice, tossed it low in front of him and jumped, the way Shimada had taught him on Sundays behind the shop.
+
+The ball came over flat, with no spin on it, and dropped at the last moment in front of Kai, who had stepped back for it. It hit the top of his arms and went into Nekoma's bench.
+
+16-15.
+
+Nekomata called a timeout.
 
 Nagi saw him do it. He was standing at Nekoma's bench with his hands behind his back, small and old in his tracksuit, and he made the T with both hands, and while he made it he was looking straight across the court at Karasuno's back row. At Nagi.
 
-"Huh," said Daichi, beside him, quietly. "He's looking at our back row. Whatever he's planning, it's coming at the three of us."
+"Huh," said Daichi, beside him, quietly. "He's looking at our back row."
 
-In Karasuno's huddle Ukai left it alone. He talked about Kuroo's quick and Yaku's serve and told Hinata to keep his eyes shut on the normal one, and at the end, as they broke, he said to Nagi, "He's going to change," and Nagi said, "I know," and Ukai said, "Good. Watch what he changes to."
+In Karasuno's huddle Ukai left it alone. He talked about Kuroo's quick and Kai's serve and told Hinata to keep his eyes shut on the normal one, and at the end, as they broke, he said to Nagi, "He's going to change," and Nagi said, "I know," and Ukai said, "Good. Watch what he changes to."
 
 Nagi watched.
 
@@ -4821,7 +4831,19 @@ At Nekoma's bench Nekomata was talking, low, with his hands. Kuroo was grinning.
 
 ---
 
-He tried it a third time at 17-16.
+Yamaguchi served again. The ball wobbled in the air and broke left at the end, and Yaku got to it and still sent it off the side of his arm into the wall.
+
+17-15.
+
+On the third one Yaku stepped in early and passed it clean to Kenma, and Kenma set Yamamoto, and it was 17-16. Tsukishima came back on. Yamaguchi came off past the end line with his face red.
+
+"Next time," said Nagi, as he went by.
+
+"Shorter," said Yamaguchi. "He stepped in early. Next time I'll go shorter."
+
+---
+
+He tried it a third time at 17-16, with Kenma serving.
 
 Yamamoto came in loud from the left. Nagi showed the dot deep in the corner, heels down hard, with his weight on the inside of his left foot, ready to go to the middle.
 
@@ -4837,27 +4859,25 @@ So that was what Kenma had changed to. He'd stopped trusting the heels and was r
 
 Nagi got up and shook his head at himself.
 
-On the bench, Ukai caught his eye and lifted one shoulder, very slightly. *You said.*
-
-Nagi stopped lying.
+He stopped lying.
 
 He stood in his circle again, the honest one, Ikkei's room, heels down where they came down, weight where it went, and played the rest of the set the way he played. Kenma read some of it. Nagi read some of Kenma. It went point for point.
 
 ---
 
-He hit too. It was his fourth whole set on the wing, and Kageyama set him seven times.
+He hit too, on the wing in Asahi's spot, and Kageyama set him seven times.
 
 Against Nekoma, Kuroo's hands were always where he didn't want them. When he got past Kuroo, Yaku was there. At 21-21 he saw the empty place in Nekoma's court before he jumped, the back left, where Fukunaga, Nekoma's quiet wing spiker, had just come out of the block coverage a step late, a chair with nobody in it. He went up already knowing where it was and hit a soft roll over Kuroo's fingers into the empty chair.
 
 Yaku was sitting in it.
 
-He'd come across from nowhere, the way Yaku came across from nowhere, and he dug it up off the floor without even getting his knees dirty, and stood up, and looked at Nagi through the net.
+He'd come across from nowhere, the way Yaku came across from nowhere, and dug it up off the floor without even getting his knees dirty.
 
-"Nekoma doesn't leave holes," said Yaku.
+Nagi laughed out loud when he landed. Kenma set Kuroo off the dig, Tsukishima got a hand on it, and Tanaka put the next ball into the floor. 22-21.
 
-Nagi laughed out loud on the way down. Kuroo, landing beside the net, laughed too.
+On the way back to his place, Yaku looked at Nagi through the net. "Nekoma doesn't leave holes," he said.
 
-He got three of the seven in. One off Kuroo's outside hand into the stands. One straight down past Lev, who was still learning. One roll into a chair Yaku really hadn't reached. The other four Nekoma dug, or blocked, or Nagi put out. Against Nekoma, three of seven was not bad at all.
+He got three of the seven in. One off Kuroo's outside hand into the stands. One straight down past Lev, who was still learning. One roll over Kuroo's fingers that dropped. The other four Nekoma dug, or blocked, or Nagi put out. Against Nekoma, three of seven was not bad at all.
 
 ---
 
@@ -4867,7 +4887,7 @@ At 23-23 Tsukishima ran a quick, and Kuroo read it and got a hand on it, and it 
 
 Karasuno's set point.
 
-The whole of Karasuno's bench was on its feet. Yamaguchi had both hands over his mouth. Takeda-sensei was gripping the clipboard so hard it bent. On the court Hinata couldn't keep still.
+The whole of Karasuno's bench was on its feet. Yamaguchi had both hands over his mouth. Takeda-sensei was gripping the clipboard with both hands. On the court Hinata couldn't keep still.
 
 *One point from beating Nekoma.*
 
@@ -4929,15 +4949,13 @@ Nobody except a setter who'd been watching you cross things out all morning.
 
 *Terrible hitters do things that can't happen,* Ikkei had said, in the children's gym. *So do good ones, sometimes.*
 
-Nagi bent over, breathing hard. He was smiling, and he couldn't have stopped it if he'd tried.
+Nagi bent over, breathing hard, and his eyes had gone heavy. He was smiling, and he couldn't have stopped it if he'd tried.
 
 ---
 
 At the net the two teams lined up and shook hands.
 
-Kuroo gripped his hand too hard and grinned and said, "Notebook," and nothing else. Yaku shook it and said, "Your feet were good."
-
-"You lied! You lied with your FEET!" said Lev, and tried to show him how, badly.
+Kuroo gripped his hand too hard and grinned. Yaku shook it and said, "Your feet were good."
 
 Kenma reached him and stopped in front of him a beat too long, the way he had in May.
 
@@ -4947,13 +4965,13 @@ He looked down at Nagi's feet, and then up at Nagi's face, and kept looking.
 
 "Mostly," said Nagi.
 
-The very corner of Kenma's mouth moved, only a little, and he went on down the line to Tsukishima.
+He went on down the line to Tsukishima.
 
 ---
 
 Karasuno went up the hill.
 
-Nagi went up it in the middle of them, with Tanaka on one side yelling "FACE LIES!" every ten meters for no reason at all, and Hinata on the other side not yelling anything, for once, with his jaw set and his eyes on the top of the hill. Halfway up, Hinata said, "We'll beat them. At the Spring High. On the real court."
+Nagi went up it in the middle of them, with Hinata beside him not yelling anything, for once, with his jaw set and his eyes on the top of the hill. Halfway up, Hinata said, "We'll beat them. At the Spring High."
 
 "Yes," said Nagi.
 
@@ -4963,16 +4981,14 @@ Nagi went up it in the middle of them, with Tanaka on one side yelling "FACE LIE
 
 "Then lie better," said Hinata. "And while he's watching your feet, I'll hit it past his face." He ran ahead.
 
-At the top Nagi stopped and turned around and looked down at the school: the main gym, the third gym at the edge of the trees, Shinzen's players carrying the water, Nekoma in red on the grass by the door. Kenma was sitting on the step again with his console shut on his knees, looking up the hill.
-
-Down by the gym door Ukai was counting heads as they came over the top, the way he counted them onto a bus, and he stayed there until the last one turned and started down.
+At the top Nagi stopped and turned around and looked down at the school: the main gym, the third gym at the edge of the trees, Shinzen's players carrying the water, Nekoma in red on the grass by the door.
 
 Two games left. Ubugawa. And then, last of all, Fukurodani.
 
 **Continuity (ch 51)**
 
 - Nagi POV, day 8 (last day) of the Shinzen camp, game 2 vs Nekoma. **Nekoma won 26-24** (Karasuno-first: 24-26). **The lie (showcase), ears, the map (ruling out), the invited eye; the final dump into the 1 spot the map ruled out.** No status card.
-- **"Tell Coach 1st" (Den Den Mushi, 3 lines):** "Their setter reads my stop... I'm going to show him a wrong 1. A stop where I'm not." "And when he works that out?" "Then he has to look at something else. My feet, probably... Then I'll probably lose that. He'll have had to change, though." Ukai: "Your old stop. The dot... You can still do that?" "I'll know after the first one." **"Do it. Asahi's spot. Whole set... I'd rather lose to Nekoma trying something than lose to Nekoma the way we always lose to Nekoma." "You told me before you did it. Good."**
+- **"Tell Coach 1st" (Den Den Mushi, 3 lines):** "Their setter reads my stop... I'm going to show him a wrong 1. A stop where I'm not." "And when he works that out?" "Then he has to look at something else. Where my weight sits. The front of my feet." (H-091) " Then I'll probably lose that. He'll have had to change, though." Ukai: "Your old stop. The dot... You can still do that?" "I'll know after the first one." **"Asahi starts. He says his back's better after a morning off, and I want to see him hit. If Kenma starts finding holes behind him, you go in for him, and you try it." (H-088) "You told me before you did it. Good."**
 - **Stakes:** Karasuno hadn't beaten Nekoma in years (Dec 12, reader B: was "the Little Giant's team never beat Nekoma", not canon) (Ukai told them in May, the morning of the first Nekoma match, and then said *So beat them*, matching ch 18; was "Daichi... in the club room", editorial pass Dec 5); Karasuno lost every set in May and Tokyo; the Battle at the Garbage Dump. Kenma back row in the 1st rotation.
 - **Honest for the 1st 8 points:** Kenma reads the wide stop too: "the shape of the room... which way the circle leaned"; Kai's back-row middle into the least likely corner (4th rally); again at 5-7. 5-8.
 - **Lie 1 at 9-12:** Yamamoto's loud approach (every Nekoma hitter swings for real); **Nagi shows the old dot deep (heels down, knees, hands still, "Three frames of nothing", ch 43's three frames) with his weight on the inside of the left foot; Kenma sets Kuroo's quick into the space; Nagi goes off the left foot and digs it**; Daichi sets Tanaka; off Yamamoto's wrist: 10-12. **Tanaka: "THAT WAS A LIE! YOUR FACE LIED! FACE LIES!" "It was my feet, senpai." "FEET, FACE, SAME THING!... I KNEW YOU HAD IT IN YOU!"** Kenma looked at Nagi's face for the 1st time for longer than a glance (the gamer simile cut in the editorial pass).
@@ -4986,11 +5002,13 @@ Two games left. Ubugawa. And then, last of all, Fukurodani.
 - **Hill:** Tanaka "FACE LIES!" every 10 meters; Hinata: "We'll beat them. At the Spring High. On the real court." "Yes." "You'll lie to him again." "He'll be ready for it." "Then lie better." Kenma on the step looking up the hill; Ukai at the gym door counting heads as they came over the top, no wave (Dec 12).
 - **2 games left: Ubugawa, then Fukurodani last.**
 - **Review fixes (Oct 30):** Nekoma's front row in the endgame is Kenma, Kuroo, Yamamoto (Lev out; Yaku in for the back-row middle); lie 1's kill went off Yamamoto's wrist. At 24-23 Karasuno served and Kuroo's quick tied it. Yaku: "Nekoma doesn't leave holes." Nekomata made the T with both hands.
+- **Dec 17 rewrite (H-088 to H-095, SIDE_STORIES):** Asahi starts (back better after a morning off) and wins 4-1 through Yamamoto's hands; Lev's run to 5-8 with two back-court holes; Nagi in for Asahi at 5-8 ("He played honest at first"; "two rallies"; "8-12."); Tokyo "three weeks ago" (H-092); Kenma "nine meters" plus "He'd been listening to Kenma's hands every game since, and now he could do it on his feet." (H-094); Kageyama pushes lie 2's dig back over (H-093); Ukai talks about Kai's serve (H-089); Yamaguchi pinch-serves for Tsukishima at 15-15, float into Kai's arms 16-15, after the timeout one off Yaku's arm 17-15, Yaku steps in early on the third: "Next time," said Nagi. "Shorter... He stepped in early. Next time I'll go shorter." (SIDE_STORIES 3); "He hit too, on the wing in Asahi's spot" (no whole-set count, H-082); Yaku digs the roll, Nagi laughs on landing, Tanaka finishes 22-21, then "Nekoma doesn't leave holes" (H-090); eye cost "his eyes had gone heavy".
+- Dec 17 gate cuts (invented beats): Kenma holding the ball looking back at Nagi and Ukai; Kenma's pre-serve look at Nagi; "the way he only ever looked at Hinata"; Kenma looking at Nagi's face after lie 1 and "the first time Nagi could remember"; Tanaka's "HE WENT BEFORE IT MOVED!" roar; Daichi's "it's coming at the three of us"; Ukai's one-shoulder *You said.*; the clipboard bending; Kuroo's "Notebook"; Lev's "You lied with your FEET!"; the corner of Kenma's mouth; Tanaka's hill "FACE LIES!"; "On the real court."; Kenma on the step; Ukai counting heads. Kept: "So beat them" (KNOCK_ON #12), Ikkei's line, the cigarette, "Yaku was sitting in it."
 - Next: Ch 52 "The last game" (Nagi): Ubugawa (brief), then the canon final vs Fukurodani (goal: win at least one set; the other camp games are single sets, but the final is best of three); **the new quick lands (Hinata and Kageyama's, theirs)**; Nagi on court every set; **the out-of-system kill (the bad ball) finally his**; 1 rally where map and eye run together. Ch 53: last ball (Fukurodani wins, canon), "You were there. All 3." (Kageyama), laughing on the floor in the penalty.
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for scores (5-7, 5-8, 9-12, 10-12, 14-15, 15-15, 16-15, 17-16, 17-17, 21-21, 23-23, 24-23, 24-24, 24-25, 24-26). Line edits: Ukai's May line (STATE flag, checker's wording, above); Tokyo is "nearly four weeks ago" (trip 1's Sunday to day 8 is about 27 days), so "thirty times in three weeks" and "Four weeks of losing to them"; Nagi's three-weeks line to Ukai stays (Ikkei's Thursday is about 23 days back); the old dot is "the way they had in Tokyo" (was "on Sunday at Fukurodani", which read as last Sunday); "heels down in a spot that was right for more than one ball" (was "anywhere in a room"; ch 44's wording); "Against Nekoma it was like hitting into fog." cut into "Against Nekoma, Kuroo's hands were always..."; the Satoshi report aside at "three of seven" cut; Kenma's look: the "boss" sentence cut (attempt 2); Ikkei's callback now quotes ch 44 ("*Terrible hitters do things that can't happen... So do good ones, sometimes.*"); the roll moved from 19-19 to 21-21 (rotation, below); the last-rally setup split for plain English ("Karasuno had attacked, and Kai had dug it, high and slow..."; "He crossed out what he could. Kenma's hips were square to the left..."); "In the third gym, three nights ago, there'd been nothing at stake."; Hinata no longer speaks "to the top of the hill"; Lev's line is its own paragraph; Ukai's second "arms folded" at the gym door cut.
 - The eye is grounded (Dec 4 rule): invited, it comes; the gym goes quiet; everything about Yamamoto at once; a blink early Nagi knows the full cross swing; "The sound came back." No image, no "ghost", nobody notices. "it sat down on the loudest thing on the court" is now "it went straight to the loudest player on the court"; "every line in Nagi's head had gone dark over" (old image) is now "nobody was covering". Ikkei's tool stays crossing out. No cost written for this firing.
 - Cultural and volleyball first uses: nothing new needs a clause. Already explained earlier, not glossed again: senpai, libero, quick, dump, back-row attack, the Battle at the Garbage Dump (ch 19), Spring High (ch 36), the three frames (ch 43), crossing out and "Let the edges come to you" (ch 44), "Then ask it nicely" (ch 46), the hill. "Made the T" follows "called a timeout"; "the stampede" is glossed in place ("every step a shout").
-- Rotation note (editorial pass, checker's recompute): one legal path, Karasuno serving order Nagi, Tanaka, Tsukishima, Kageyama, Hinata, Daichi; Nekoma's Kai, Lev, Kuroo, Yamamoto, Kenma, Fukunaga. Nekoma serve first (Kenma back row). 3-0, the fourth rally to Nekoma (3-1), 5-1, Nekoma run to 5-8 (5-7 the second hole), 9-12 on Nekoma's serve (Nagi right back, Tanaka front); the lie-1 sideout 10-12 and Tanaka serves to 14-12; Nekoma side out 14-13 (Kenma, Kuroo, Yamamoto front) and serve to 14-15; lie 2 sides out 15-15, Tsukishima serves 16-15 (timeout); 17-16 Nekoma sideout; 17-17 on lie 3; point for point to 21-21 (Kuroo front, Fukunaga serving, back); 23-23 on Nekoma's serve (Kuroo, Yamamoto front; Tsukishima, Tanaka, Kageyama front for Karasuno); 24-23 sideout, Tanaka serves (Nagi middle back); 24-24 Nekoma sideout (Kenma, Kuroo, Yamamoto front); 24-25, 24-26.
+- Rotation note (Dec 17, H-095; replaces the old path, which failed): fitting order in planning/rewrite/audit/logs/ch49_nekoma_fitting_order.out. Karasuno, Nekoma serving first: Tanaka, Kageyama, Hinata, Daichi, Asahi/Nagi slot, Tsukishima (slot order from rally 1: 1 Tanaka 2 Kageyama 3 Hinata 4 Daichi 5 Nagi's slot 6 Tsukishima); Nekoma Kenma, Yamamoto, Lev, Fukunaga, Kai, Kuroo. Asahi plays the slot to 5-8 (his kill at 4-1, front left); Nagi in at 5-8; honest holes at 7-9 and 8-12; lie 1 on Nagi's serve from 9-12 (10-12, run to 14-12); 14-15 on Kuroo's serve, lie 2 sides out 15-15; Yamaguchi pinch-serves in Tsukishima's slot: 16-15, timeout, 17-15, Yaku passes the third, 17-16; lie 3 on Kenma's serve 17-17; 21-21 Fukunaga serving, the roll, 22-21; 23-23 on Kai's serve; 24-23; Nagi serves, 24-24; Kuroo serves 24-25, 24-26.
 - Medium editorial pass (Dec 10): fragment runs joined into full sentences, an anaphora burst and a colon reveal rewritten, filler gestures cut ("Nagi thought about it", "bouncing on his toes", "hands on his knees", Ukai's "arms folded" at the gym door, "Kenma held the look"), one decorative simile cut; no scene, score or rotation touched; every quoted line above and every dialogue line untouched.
 
 ## Chapter 52: The last game
