@@ -6105,7 +6105,7 @@ The article moved on to the girls' final.
 
 Nagi read it twice. Then he folded it back along Dad's creases and put it beside his bowl.
 
-Nobody had told Oikawa about the gap. Whether he'd found it for himself by now, and whether it would have made any difference against a left-handed ace with that arm, the paper didn't say.
+Nobody had told Oikawa that he looked once at the seam he meant to serve at. Maybe he'd worked it out for himself by now. The paper didn't say whether it would have mattered against that left arm.
 
 "Is that the face one's team?" said Mio, across the table.
 
@@ -6143,13 +6143,17 @@ Nagi stood against it in his socks. The dictionary went flat on his head, the pe
 
 "It's been two months," said Nagi.
 
+Dad put the pencil back in the drawer. "July," he said.
+
 "Eat," said Mom, and put a second onigiri in his bag.
 
 ---
 
 Mom came straight from work in her office clothes, a navy cardigan over a white blouse, with her ID card still on its lanyard around her neck. She was standing at the ticket gate at 3:58 when Nagi came up the stairs from the platform. Her eyes went to his face, and then down to his feet as he walked toward her, watching how he put them down.
 
-He walked straight to her. She turned for the gate.
+In the other life nobody had met him at a gate. The rehab clinic had been two buses from his room, and for a year he'd gone there alone, twice a week, with his knee in a brace. The waiting room had a row of blue plastic chairs bolted together so nobody could move them. Most of the people in them were old men with new hips. The young ones came with their mothers. The mothers held the coats and the forms, and when a name was called they watched their sons walk across the room to the door, every step. Satoshi had sat at the end of the row and watched the mothers.
+
+Nagi walked straight to Mom, putting his feet down carefully. She turned for the gate.
 
 At the clinic there was an old man in the waiting room again, or a different old man exactly like the first, asleep with a newspaper on his chest. The baseball on the TV had become a cooking program with the sound off.
 
@@ -6161,21 +6165,93 @@ The doctor looked up from her desk, saw Mom, and nodded as if she'd expected her
 
 "Your husband and the little one were very good. The little one especially." The doctor pushed her reading glasses up onto her head. "Sit."
 
-She did the chart. Nagi read it to the bottom line, and the letters stayed where they were. She did the light, and the handheld lens. She did the pen at arm's length moving in toward his nose, and this time it didn't go double till it was almost at his face.
+She asked questions first, and some of them she asked Mom.
+
+"Any headaches since Sunday?"
+
+"Monday morning, a little," said Nagi. "Behind my eyes. It was gone by lunch."
+
+"Worse when you wake up? Or getting worse during the day?"
+
+"No. Better every day."
+
+"Being sick? Seeing double while you're resting? Any more nosebleeds?"
+
+"No."
+
+The doctor looked at Mom.
+
+"He's been sleeping," said Mom. "A lot. He never sleeps in."
+
+"Good. That's what I asked for." The doctor rolled her chair closer. "Let's see."
+
+She did the chart, one eye and then the other, and Nagi read it to the bottom line with the letters staying where they were. She shone a small light into his right eye, then swung it across to his left and back again, and watched his pupils. She held up her pen and had him follow it with his eyes, up and down, side to side and into the corners, without moving his head.
+
+"What are you looking for?" said Mom.
+
+"Anything wrong with the nerves that work the eyes," said the doctor. "If one pupil were bigger than the other, or slow to shrink when the light hits it, or if an eye couldn't follow the pen all the way into a corner, I'd be worried about something behind them. His pupils are the same size and both quick, and his eyes go everywhere they should."
+
+She held a small black paddle over his left eye while he looked at a letter on the far wall, then moved it across to his right, back and forth, watching whichever eye she'd just uncovered. Then she did it again with a letter on a stick held close to his face.
+
+"When you cover one eye, it relaxes," she told Mom. "If it's been drifting, you see it jump back into line when I uncover it. Up close, his still drift a little."
+
+She took out a ruler with a small card on the end of it and put the end of the ruler against his cheekbone. "Tell me when it goes double."
+
+The card came in slowly toward his nose. It stayed one card almost all the way.
+
+"Now."
+
+She read the ruler. "Eight centimeters. On Sunday it went double at more than twenty. In a boy your age I'd like six or closer, so you're nearly there."
 
 Then she gave him the glasses with the gray lenses and opened the booklet to the fly.
 
 The fly was standing up off the page.
 
-Its wings came up into the air between him and the paper, gray and enormous, a hand's width high. He could see the space underneath them. He reached out, and his fingers closed on the air above the paper and pinched the wings there, and the doctor said "Good."
+Its wings came up into the air between him and the paper, gray and enormous, a hand's width high. He could see the space underneath them. He reached out. His fingers closed on the air above the paper and pinched the wings there.
+
+"Good," said the doctor.
 
 He kept his fingers there a little longer than he needed to.
 
-"Depth's back," said the doctor. She took the glasses off him. "Your eyes are working together again. The muscles that turn them inward are still a bit weak, which is normal after a rest like this. No MRI for now."
+"Depth's back," said the doctor. She took the glasses off him. "Your eyes are working together again."
+
+Last, she turned the room lights down and looked into each eye in turn through a lens held right up close, while Nagi stared at a spot over her shoulder.
+
+"And the back of his eyes is still healthy," she said, and turned the lights up. "The nerve from each eye to the brain is flat, with clear edges. If pressure were building up inside his head, that's one of the first places it would show."
+
+She turned her chair to face Mom.
+
+"Here's what I think happened on Sunday. To look at something close, both eyes have to turn in toward it and focus. To look at something far away, they relax. In a volleyball match the ball goes from far to close and back again, very fast, hundreds of times. He did that for the end of a set, as hard as he could, in a hot gym."
+
+"On very little food," said Mom, and looked at Nagi.
+
+"An onigiri at ten," said Nagi. "And some water."
+
+"So the muscles that do that work got tired, and then they gave out," said the doctor. "When they give out, the eyes drift apart, and the two pictures stop matching. So the brain stops using one of them. That's why he didn't see double. With only one picture, it can't judge how far away things are. That was the depth. The headache came from the same work. It's an eye-strain headache, behind and around the eyes."
+
+"And the nosebleed?"
+
+"That's a separate thing. Nearly every nosebleed at his age comes from small blood vessels just inside the front of the nose. Dry air in a big gym, hard breathing and rubbing his face will set one off. It has nothing to do with his eyes." The doctor looked at Nagi. "If they start coming often, or one won't stop after ten minutes of pinching, you take him to an ear, nose and throat clinic. How were your legs, at the end?"
+
+"Empty," said Nagi. "From about the middle of the set."
+
+"That's what playing that hard on one onigiri does. On match days you eat a proper breakfast and drink something between every set."
+
+"He'll eat," said Mom.
+
+"And the scan?"
+
+"No MRI for now. The nerves and the backs of his eyes are healthy, and the depth came back with rest. That's what tired muscles do. Rest wouldn't fix something pressing from behind." The doctor tapped her pen once on the desk. "But because of the ball in April, the rule stays. If it happens again like Sunday, you bring him the same day, and we do the scan."
 
 On the other chair Mom let out a long breath through her nose.
 
-"For now," said the doctor. "If it happens again like Sunday, you come back the same day, and we do the scan. That doesn't change." She wrote something down. "Light practice from Monday. Nothing hard till the end of next week. Screens, an hour a day, not before bed."
+"Bring him the same day for these too, with or without volleyball," said the doctor. "A headache that keeps getting worse. A headache that's worst when he wakes up, or makes him sick. Double vision when he's resting. One pupil bigger than the other."
+
+Mom took a pen out of her bag and wrote the list on the back of the clinic's appointment card, in her small, neat accounts handwriting.
+
+"Light practice from Monday," said the doctor. "Nothing hard till the end of next week. Screens, an hour a day, not before bed. And some homework." She took a pencil out of a cup on the desk. It had a tiny letter stuck to the top of it. "Hold it at arm's length and bring it in slowly toward your nose, and keep it single. When it goes double, stop, go back out and start again. Five minutes, twice a day. It trains those muscles like any other muscle."
+
+Nagi took the pencil and held it the way he'd hold a ball somebody had passed him.
 
 "Yes."
 
@@ -6191,13 +6267,13 @@ The doctor looked at Nagi.
 
 Nagi made himself go through it in order, the way he'd go back over a rally.
 
-"My eyes burned, first. Dry and hot, like I'd been looking at a light. Then there was pressure behind them, like a thumb pushing. It got worse. Then the depth started going in and out. Then it went."
+"My eyes went heavy first," he said. "As if I hadn't slept for two days. Then a headache started behind them, like a thumb pushing. It got worse. Then the depth started going in and out. Then it went."
 
-"Burning, then pressure, then depth." The doctor nodded. "Then the burning is your sign. That's the muscles telling you they're tired. Stop when it burns and you'll probably never reach the depth part again." She tapped the desk with her pen. "Stop at the burning. Every time."
+"Heavy, then the headache, then the depth." The doctor nodded. "That's the usual order. The heaviness is those muscles telling you they're tired. If you stop when your eyes go heavy, you'll probably never get as far as the depth again." She tapped the desk with her pen. "Stop when they go heavy. Every time."
 
 Nagi looked at the desk.
 
-On Sunday the burning had come on the first serve he took at 17-20, before the line shot, before the block, before he'd decided anything at all. He'd felt it, and held on, for eleven rallies.
+On Sunday the heaviness had come on the first serve he took at 17-20, before the line shot, before the block, before he'd decided anything at all. He'd felt it, and held on, for eleven rallies.
 
 "I understand," he said.
 
@@ -6209,13 +6285,13 @@ Outside the station there was a taiyaki stand with a striped awning and a man in
 
 "Please."
 
-She bought two. They stood at the edge of the pavement and ate them out of the paper. They were hot enough to burn the roof of his mouth, and the bean paste was sweet and grainy, and the crust was crisp at the tail where the batter had run thin.
+She bought two. They stood at the edge of the pavement and ate them out of the paper. They were hot enough to burn the roof of his mouth. The bean paste was sweet and grainy, and the crust was crisp at the tail where the batter had run thin.
 
-"The burning," said Mom.
+"The heaviness," said Mom.
 
 She ate her taiyaki and waited.
 
-"I'll put my hand up at it," said Nagi. "Coach made a rule. When I put my hand up, he takes me off, and I don't argue. So I'll stop at it."
+"I'll put my hand up when it comes," said Nagi. "Coach made a rule. When I put my hand up, he takes me off, and I don't argue. So I'll stop at it."
 
 Mom ate the last of hers, the crisp tail end, and folded the paper into a small square, the way Dad did.
 
@@ -6231,7 +6307,7 @@ Nagi thought about Mio standing on her seat at the rail with both hands on it, r
 
 On the train home he got his phone out, held it close, and texted Ukai, slowly, with one thumb:
 
-*Doctor says depth is back. No scan. Light practice from Monday. She says stop at the burning. I'll put my hand up at the burning.*
+*Doctor says depth is back. No scan. Light practice from Monday. Heavy eyes come before the rest, so she says stop then. I'll put my hand up when they go heavy.*
 
 The reply came two stations later.
 
@@ -6263,13 +6339,13 @@ Ukai looked at him over the clipboard.
 
 Nagi went back to the stage.
 
-*Best eyes in the gym,* he thought, sitting down. *Benched.*
+*Eyes back,* he thought, sitting down. *Still on the stage.*
 
-At 4:50, Takeda-sensei put his head around the side door and caught Daichi's eye, and Daichi said something to Suga and Asahi, and the three of them went out with him. Kiyoko set down the clipboard she'd been holding and went too. Ukai watched them go and went on running the drill. Nobody asked. Everybody kept looking at the side door.
+At 4:50, Takeda-sensei put his head around the side door and caught Daichi's eye. Daichi said something to Suga and Asahi, and the three of them went out with him. Kiyoko set down the clipboard she'd been holding and went too. Ukai watched them go and went on running the drill. Nobody asked. Everybody kept looking at the side door.
 
 Nagi closed his eyes.
 
-The doctor had said *rest them*, and with them shut the gym became sound. The squeak of shoes, sharp and short, a hundred of them at once. Ukai's voice, flat, calling names. The thump of a ball off forearms, and he could hear whose forearms. Noya's almost silent. Ennoshita's careful. Tanaka's...
+With them shut, the gym became sound. The squeak of shoes, sharp and short, a hundred of them at once. Ukai's voice, flat, calling names. The thump of a ball off forearms, and he could hear whose forearms. Noya's almost silent. Ennoshita's careful. Tanaka's...
 
 Tanaka's was still flatter on the left.
 
@@ -6283,7 +6359,9 @@ Ukai was at the foot of the stage.
 
 Ukai looked across the gym at Tanaka. He watched the next two passes.
 
-"I know," said Ukai. "Working on it." He went back to the drill. On the way he called out, "Tanaka. Left arm. Up." and Tanaka yelled "YES!" without knowing where it had come from.
+"I know," said Ukai. "Working on it." He went back to the drill. On the way he called out, "Tanaka. Left arm. Up."
+
+"Yes, Coach!"
 
 ---
 
@@ -6305,7 +6383,7 @@ Beside Nagi, Yamaguchi had stopped breathing.
 
 Beside him Asahi had gone red. "Um. And the ace's spot stays mine," he said. "Till January."
 
-Tanaka made a sound like a kettle and grabbed Noya, and Noya grabbed him back, and both of them burst into tears and hung off each other like two coats on one hook. Hinata yelled "YES!" so loud it came back off the far wall.
+Tanaka made a sound like a kettle and grabbed Noya. Noya grabbed him back, and both of them burst into tears and hung off each other like two coats on one hook. Hinata yelled "YES!" so loud it came back off the far wall.
 
 Ukai stood at the side with his clipboard against his chest.
 
@@ -6313,7 +6391,7 @@ Ukai stood at the side with his clipboard against his chest.
 
 Nagi stood at the back and did the sums, because he couldn't not.
 
-Spring High was in January, and it was the last tournament a third year could play. June to January. Seven months. Maybe two hundred practices, if nobody got sick. Three more tournaments' worth of third years on the court. Asahi meant it, and Nagi would keep coming in for him, for the same minutes as before. Suga staying meant a second setter who knew how to talk to people. Daichi staying meant the receive held.
+Spring High was in January, and it was the last tournament a third year could play. June to January. Seven months. Maybe two hundred practices, if nobody got sick. Asahi meant it, and Nagi would keep coming in for him, for the same minutes as before. Suga staying meant a second setter who knew how to talk to people. Daichi staying meant the receive held.
 
 His hands were tight on the notebook.
 
@@ -6343,7 +6421,7 @@ Nagi opened it to the Seijoh page. Suga's round handwriting was at the bottom, u
 
 That night Nagi sat at his desk with the lamp on and the notebook open in front of him.
 
-It was the same cheap gray notebook from the konbini by the shrine, 120 yen, soft at the corners, with thirty-one pages left. The front of it was April: the three on three, Hinata's run-up drawn in arrows, Kageyama's hands, Tsukishima's block timing. Then May: the foot thing, before Tokonami. Nekoma, Kuroo, Kenma, the receive pattern of a team that never let a ball drop. Then the Inter-High bracket, Tokonami crossed out, Date Tech crossed out, Oikawa's name starred and *dangerous* underlined twice.
+It was the same cheap gray notebook from the konbini by the shrine, 120 yen, soft at the corners, with thirty-one pages left. The front of it was April: the three on three, Hinata's run-up drawn in arrows, Kageyama's hands, Tsukishima's block timing. Then May: Nekoma, Kuroo, Kenma, the receive pattern of a team that never let a ball drop. Then the Inter-High bracket, Tokonami crossed out, Date Tech crossed out, Oikawa's name starred and *dangerous* underlined twice.
 
 He turned to the first blank page.
 
@@ -6351,7 +6429,7 @@ In the other life he'd always started notebooks with a goal on the first page. *
 
 He picked up the pen.
 
-*Hand up at the burning.*
+*Hand up when they go heavy.*
 
 *Tell Coach 1st.*
 
@@ -6373,36 +6451,38 @@ His phone buzzed on the desk beside it.
 
 He'd used half of his hour. He picked it up and held it close, just to see.
 
-It was the team group chat. A message from Takeda-sensei, sent at 10:52. It was long, and the first line said:
+It was the team group chat. A message from Takeda-sensei, sent at 10:52. It was long, and it started with Nekoma's coach and a lot of exclamation marks.
 
-*Everyone! I have just got off the phone with Nekoma High School!*
-
-Nagi read the second line. Then the third. Somewhere in the fourth were the words *a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day*.
+Nagi read down it slowly. Halfway down was a weekend of practice matches with strong schools from the Tokyo area.
 
 He looked at the line at the bottom of the open page. *Play all 3 sets.*
 
-Then he looked at the phone again, at *several sets a day*, and read it over and over with his eyes that worked.
+Practice matches meant set after set, all day long. He went back to the top of the message and read it again with his eyes that worked.
 
 **Continuity (ch 36)**
 
 - Nagi POV, Wednesday to Thursday night.
-- Wednesday breakfast: Dad kept Tuesday's paper, folded to the article: Shiratorizawa beat Aoba Johsai in Monday's Miyagi Inter-High final; grainy photo of Ushijima Wakatoshi (third year), left arm back; one line for Aoba Johsai: *led by captain and setter Oikawa Toru, lost 22-25, 23-25.* (Dec 4: was "pushed the 1st set to deuce"; the bible's Nov 13 canon fix: the final is 22-25, 23-25 with no deuce, "(ch 34)".) Nobody has told Oikawa about his gap tell (Dec 17: the ch 33 trade is cut); whether he's found it for himself is unknown. Mio: "Good." (natto) "He gave me a can of melon soda afterward." "I know. I drank it." Nagi: "Thanks, Dad. For keeping it." "Mm."
+- Wednesday breakfast: Dad kept Tuesday's paper, folded to the article: Shiratorizawa beat Aoba Johsai in Monday's Miyagi Inter-High final; grainy photo of Ushijima Wakatoshi (third year), left arm back; one line for Aoba Johsai: *led by captain and setter Oikawa Toru, lost 22-25, 23-25.* (Dec 4: was "pushed the 1st set to deuce"; the bible's Nov 13 canon fix: the final is 22-25, 23-25 with no deuce, "(ch 34)".) Nobody has told Oikawa about his tell (he looks once at the seam he means to serve at) (Dec 17: the ch 33 trade is cut); whether he's found it for himself is unknown. Mio: "Good." (natto) "He gave me a can of melon soda afterward." "I know. I drank it." Nagi: "Thanks, Dad. For keeping it." "Mm."
+- **Door frame (KNOCK_ON #5, the answer to ch 20's "Give it till June."):** *187. Jun.* right on top of April's line. Mio: "Same." Nagi: "It's been two months." Dad puts the pencil back: "July." Dad's "July" ends the beat (the narrator adds nothing). (Arc 3: *188. Jul.*)
 - Mom works an office job (navy cardigan, white blouse, ID lanyard); met Nagi at the ticket gate at 3:58, watched his feet, turned for the gate.
-- Clinic, Wednesday 4:30: chart to the bottom line; near point much closer; **the fly stood up off the page**. Depth back; the muscles that turn the eyes inward "still a bit weak" (Dec 4: was "Convergence is still a bit weak"; plain words, ch 33's own phrase); **no MRI for now** (same-day scan if it happens like Sunday again). **Cleared:** light practice from Monday; nothing hard till the end of next week; screens one hour a day, not before bed. Doctor: "Your husband and the little one were very good."
-- **Warning sign:** burning, then pressure, then depth. Doctor: "Stop at the burning. Every time." Nagi: the burning came on the first serve he took at 17-20 (Oikawa's, which he passed for 18-20; before the line shot, before the block); he held on eleven rallies (17-20 to 25-23, ch 30).
-- Taiyaki (red bean, two). Mom: "The burning," and waited. Nagi: "I'll put my hand up at it... So I'll stop at it." Mom folded the paper small like Dad. Mio will come to watch Saturday practice.
-- Nagi texted Ukai from the train (depth back, no scan, light practice from Monday, stop at the burning, hand up at the burning). Ukai: *Good. Watch Thursday. Stage only.*
-- Thursday: stage only. Nagi begged Ukai for soft tosses ("Five. Underhand." "Three?"); Ukai: "Stage." *Best eyes in the gym. Benched.* Hinata and Kageyama still not speaking, running the old quick.
-- 4:50: Takeda fetched Daichi, Suga, Asahi and Kiyoko out of practice. Nagi listened with his eyes shut, heard Tanaka's left arm, and told Ukai straight away ("Tell Coach first"); Ukai: "I know. Working on it." and called "Tanaka. Left arm. Up."
+- **Satoshi (NEW short scene, SATOSHI.md, age twenty to twenty-one):** nobody met him at a gate; the rehab clinic two buses from his room, alone, twice a week for a year, knee in a brace; blue plastic chairs bolted in a row; old men with new hips; the young patients came with their mothers, who held the coats and forms and watched their sons walk to the door; "Satoshi had sat at the end of the row and watched the mothers." Then straight back: Nagi walks to Mom "putting his feet down carefully".
+- **Clinic, Wednesday 4:30 (rewritten Dec 17 on Ganesh's note: real checks and a plausible conclusion said to a parent; research in planning/research/medical/EYE_CLINIC.md, sources EyeWiki Convergence Insufficiency, AAO EyeNet red flags, Don't Forget the Bubbles epistaxis).** History first: a little headache Monday morning, gone by lunch, better every day; none worse on waking; no vomiting, no double vision at rest, no more nosebleeds; Mom: "He's been sleeping. A lot." Checks and what each shows: acuity, each eye, to the bottom line; swinging light (pupils equal and quick) and eye movements into the corners (the nerves that work the eyes are fine); cover test far and near (up close his eyes still drift a little); near point with a card on a ruler (Sunday more than twenty centimeters, today eight; she wants six or closer); the fly stands up off the page (depth back); the back of the eye with the room dark (optic nerve flat, clear edges; no sign of pressure inside the head).
+- **The doctor's conclusion, to Mom:** near and far focusing, hundreds of times, as hard as he could, a hot gym, little food ("An onigiri at ten. And some water."); the inward-turning and focusing muscles tired, then gave out; the eyes drifted apart, two pictures stopped matching, so the brain stopped using one (no double vision) and lost depth; the headache is an eye-strain headache from the same work. The nosebleed is separate: small vessels at the front of the nose, dry gym air, hard breathing, rubbing his face; an ear, nose and throat clinic if they come often or one won't stop after ten minutes of pinching. Empty legs from about mid-set: playing hard on one onigiri; proper breakfast and a drink between sets on match days. Mom: "He'll eat." **No MRI for now** (nerves and backs of the eyes healthy, depth came back with rest; rest wouldn't fix something pressing from behind); because of the April ball, a same-day scan if it happens like Sunday again. **Red flags, same day, volleyball or not:** a headache that keeps getting worse, one worst on waking or that makes him sick, double vision at rest, one pupil bigger. Mom writes the list on the back of the appointment card. **Cleared:** light practice from Monday; nothing hard till the end of next week; screens one hour a day, not before bed. **Homework:** a pencil with a tiny letter on top, brought slowly to his nose and kept single, five minutes twice a day ("It trains those muscles like any other muscle"). Doctor: "Your husband and the little one were very good." Nobody suspects anything about the eye beyond tired muscles (CORE).
+- **Warning sign (KNOCK_ON #8, Ganesh Dec 17 cost rule):** heavy eyes ("As if I hadn't slept for two days", ch 30's words), then a headache behind them ("like a thumb pushing"), then depth. Doctor: "That's the usual order... Stop when they go heavy. Every time." Nagi: the heaviness came on the first serve he took at 17-20 (Oikawa's, which he passed for 18-20; before the line shot, before the block); he held on eleven rallies (17-20 to 25-23, ch 30).
+- Taiyaki (red bean, two). Mom: "The heaviness," and waited. Nagi: "I'll put my hand up when it comes... So I'll stop at it." Mom folded the paper small like Dad. Mio will come to watch Saturday practice.
+- Nagi texted Ukai from the train (depth back, no scan, light practice from Monday, "Heavy eyes come before the rest, so she says stop then. I'll put my hand up when they go heavy."). Ukai: *Good. Watch Thursday. Stage only.*
+- Thursday: stage only. Nagi begged Ukai for soft tosses ("Five. Underhand." "Three?"); Ukai: "Stage." *Eyes back... Still on the stage.* (Dec 17: was "Best eyes in the gym... Benched.", self-praise) Hinata and Kageyama still not speaking, running the old quick.
+- 4:50: Takeda fetched Daichi, Suga, Asahi and Kiyoko out of practice. Nagi listened with his eyes shut, heard Tanaka's left arm, and told Ukai straight away ("Tell Coach first"); Ukai: "I know. Working on it." and called "Tanaka. Left arm. Up." Tanaka: "Yes, Coach!" (Ukai already knew: his read, his call)
 - **Canon kept (via search; wording invented):** Takeda talked to the third years about after summer; they stay. Daichi at 5:40, in uniform: "Sensei asked us what we're doing after summer... Most third years quit after Inter-High." "Karasuno went to Nationals once. Before any of us were here. We're going back... We're staying. All of us. Through Spring High." (Kiyoko included.) Tanaka and Noya cried on each other; Hinata "YES!" Ukai: "Then we've got till January. Clean up. Nets down."
 - Nagi's sums: Spring High is the national tournament in January, the last one a third year can play (Ukai names it first in ch 34; explained here, Dec 4); June to January, seven months, about two hundred practices; Asahi staying keeps Nagi's minutes the same; "His hands were tight on the notebook."
 - Suga: "English is going to kill me first." Nagi offered to help with English ("Since you need it."). Suga: "Wednesdays. After practice. If you're so good." Suga's handwriting stays in the notebook ("Leave it in.").
-- **The notebook's new first page** (thirty-one pages left), written at his desk that night: *Hand up at the burning. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.* (underlined once; notebook lines word for word, digits kept). Satoshi's last first-page goal, at twenty in hospital, leg braced hip to ankle: *Back on court by spring.*
-- Hook: Takeda's group-chat message at 10:52 p.m.: *Everyone! I have just got off the phone with Nekoma High School!* ... "a week of matches in Tokyo, against Nekoma, Fukurodani and others, several sets a day". Nagi had used half of his hour of screen time (ch 37: "half the hour"). Details (dates, the exam condition) come in ch 37. (Dec 4: was "ch 29", the old number; CHAPTER_MAP.md: old 29 = Nov 14 ch 34 = current ch 37 "Invitation".)
+- **The notebook's new first page** (thirty-one pages left), written at his desk that night: *Hand up when they go heavy. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.* (underlined once; notebook lines word for word, digits kept). Satoshi's last first-page goal, at twenty in hospital, leg braced hip to ankle: *Back on court by spring.*
+- Hook (H-056, Dec 17): Takeda's group-chat message at 10:52 p.m. in gist only, no quote: long, starting with Nekoma's coach and a lot of exclamation marks; halfway down, a weekend of practice matches with strong schools from the Tokyo area. "Practice matches meant set after set, all day long." Ch 37 quotes the message in full. Nagi had used half of his hour of screen time (ch 37: "half the hour"). Details (dates, the exam condition) come in ch 37. (Dec 4: was "ch 29", the old number; CHAPTER_MAP.md: old 29 = Nov 14 ch 34 = current ch 37 "Invitation".)
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (one article, first try, third year, one sentence, twice, four o'clock "at four", first, eleven rallies, two, one thumb, two stations, first time, twenty meters, first water break, "Five.", "Three?", three of them, a hundred, first, two passes, third years, two coats on one hook, seven months, two hundred, three more, second setter, first year, thirty-one pages, three on three, first blank page, twenty, four lines, "play all three sets" (ch 33's draft), second, third, fourth). Kept as digits: clock times (4:30, 3:58, 4:50, 5:40, 10:52), scores (18-20, 22-25, 23-25), "120 yen", the notebook lines (*13 is saving it for the end.*, *Tell Coach 1st.*, *Play all 3 sets.*). Fixes: the tics "for a while" (Hinata and Kageyama's quick) and "for a long time" (the last line); "the way he'd go through a rally on tape" is "the way he'd go back over a rally" (the "on tape" tic); "before the block, before the line shot" is "before the line shot, before the block" (ch 30's order: line at 19-20, block at 21-20); the concession pivot "And none of that was why he was standing there with his hands gone tight on the notebook." is "His hands were tight on the notebook."; "which was true, in its way" was cut to "which was true" (05 audit), and on Dec 12 cut entirely (D035-03, no near-truths: Nagi now says "Since you need it."); Asahi's sums line in plain words; "waiting where she'd been put" is "right above the bench" (ch 31: Mio chose the spot so he could find her); "sat behind glass" is "sat on the bench" (ch 30's draft dropped the glass setup); "20 minutes of his hour" is "half of his hour" (ch 37's "half the hour", 05 audit).
-- The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. The costs stay physical: the fly test, depth back, eye muscles still weak, burning, pressure, then depth; screens limited. Thursday's Tanaka read is hearing. The notebook line *Build the map so I don't need the eye.* No image, no "ghost".
-- Cultural references (grepped arc1, arc2, arc3, revised/): natto and taiyaki are first uses in the book, glossed in planning/publishing/GLOSSARY.md and not in the prose (Dec 11 rule); Spring High is named first by Ukai in ch 34 and explained here (Dec 4). Observation Haki no longer appears in this chapter (Dec 12, E035-01: "Best eyes in the gym"). Earlier or plain: konbini (ch 1), Inter-High (ch 10), the three on three (ch 3), the MRI (ch 33, "a scan"), the Center Exam book (ch 35), senpai, -san, sensei, the platform (ch 1 and 2), the old quick, the group chat, melon soda.
+- The eye (grounded rule, Ganesh Dec 4): it doesn't fire in this chapter. The costs stay physical: the fly test, depth back, eye muscles still a little weak; heavy eyes, then the headache, then depth; screens limited; the doctor sees tired muscles and nothing else. Thursday's Tanaka read is hearing. The notebook line *Build the map so I don't need the eye.* No image, no "ghost".
+- Cultural references (grepped arc1, arc2, arc3, revised/): natto and taiyaki are first uses in the book, glossed in planning/publishing/GLOSSARY.md and not in the prose (Dec 11 rule); Spring High is named first by Ukai in ch 34 and explained here (Dec 4). Observation Haki no longer appears in this chapter (Dec 12, E035-01; and Dec 17 the "Best eyes in the gym" line is gone). Earlier or plain: konbini (ch 1), Inter-High (ch 10), the three on three (ch 3), the MRI (ch 33, "a scan"), the Center Exam book (ch 35), senpai, -san, sensei, the platform (ch 1 and 2), the old quick, the group chat, melon soda.
 - No status card.
+- Rewrite (Dec 17, prompt 05): the notebook's "Then May: the foot thing, before Tokonami." is cut (KNOCK_ON #2, #10: the foot is Tanaka's own find); the sums line "Three more tournaments' worth of third years on the court." cut (unclear).
 
 ## Chapter 37: Invitation
 
