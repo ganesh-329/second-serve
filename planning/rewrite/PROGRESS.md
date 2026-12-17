@@ -35,3 +35,6 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Step 2.8: audit/PEOPLE.md, page time and arcs for the cast, 6 items (4 unexplained gaps, no contradiction) (this commit).
 - Step 2.4: audit/MATCHES.md, every match and set in ch 1 to 52 run through rotation.py (logs and helper scripts in audit/logs and audit/tools), 41 open findings (31 confirmed, 10 unexplained; 2 Major) (this commit).
 - Step 3: audit/AUDIT.md, the master list: 108 open findings H-001 to H-108 after merging duplicates (69 confirmed: 7 Major, 41 Minor, 21 Cosmetic; 39 unexplained), five root causes give 84 of them, six items left for Ganesh, preference list (this commit). Prompt 03 done; the book is unchanged.
+
+## Prompt 04: Rewrite design (started Dec 17, 2026; plans only, ends at a hard stop)
+- Inputs read; Ganesh's six answers to prompt 03 logged in DECISIONS.md; bible camp dates now match the book (d9d254b) (this commit).
