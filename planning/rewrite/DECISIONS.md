@@ -270,3 +270,9 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **Length kept short (about 1,630):** a breather before six chapters of matches; the checker found nothing missing.
 - **Checker fixes taken:** the opener above; "Behind Tsukishima"; "lunch long gone"; Suga's question mark; one of two "looked up" beats cut; the funeral thought now one direction ("For this he had nothing."). The ch 27 clash went to KNOCK_ON #11.
 - **Ch 22 block's Next line** now names the drill and the eve.
+
+### Ch 24 "First Official Serve" (LIGHT)
+- **Ukai's lineup line (UKAI):** "Oi. Brats. Same six. They're the six that scared Nekoma." in the circle.
+- **A reason for the sub on the page:** Ukai: "Their #6 still looks shaky. Float it at him." Kageyama keeps his own scouting line; the checker caught that Kageyama couldn't have heard Ukai, so "Coach is right" was dropped. "Still looks shaky" fits Tokonami's circle straightening up after the timeout.
+- **H-030:** the setter "met it at the top of his reach" (no catch).
+- **H-029 (sighting only):** from the rail, the big middle runs to one side with a hitter twice, and both times the blocker at the other end watches him go and closes late. Written to match ch 25's "He watches Hinata go and closes late." and "I saw it twice upstairs." Nagi keeps crossing out *read* (his wrong read stays for Ukai to correct in ch 25).

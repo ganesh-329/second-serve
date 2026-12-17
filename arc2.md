@@ -1193,7 +1193,7 @@ Oikawa walked away along the rail. Iwaizumi, behind him, gave Nagi a short flat 
 
 Ukai pulled them into a circle before the match.
 
-"Oi. Brats. You're nervous," he said. "Good. Everybody's nervous. Their side's nervous. Nerves aren't the problem. The problem's who gets over them first." He looked around the circle. "Get over them first."
+"Oi. Brats. Same six," he said. "They're the six that scared Nekoma." He looked around the circle. "You're nervous. Good. Everybody's nervous. Their side's nervous. Nerves aren't the problem. The problem's who gets over them first. Get over them first."
 
 Takeda-sensei took a breath that everyone could see coming.
 
@@ -1339,7 +1339,7 @@ Nagi was standing before his name finished.
 
 "Yes, Coach."
 
-"Get it in. Don't get cute."
+"Their #6 still looks shaky. Float it at him. Get it in. Don't get cute."
 
 "Define cute."
 
@@ -1385,7 +1385,7 @@ Whistle.
 
 *Six. Logo up. If I can still read it on the way over, I didn't spin it.*
 
-*Five. Their #6. Kageyama said to serve him. Kageyama is always right about the ball and wrong about everything else.*
+*Five. Their #6. Coach and Kageyama both said to serve him. Kageyama is always right about the ball and wrong about everything else.*
 
 *Four. The toss. Yamaguchi's height. One forearm above my head, same every time. Stolen goods. No refunds.*
 
@@ -1417,7 +1417,7 @@ Second serve. Same toss, same jump, same freeze. This one went deep, into the ba
 
 Nagi went back to the line a third time.
 
-The third serve was the best of the three. Flat, low, aimed right at the seam between the libero and the #6. It didn't move in the air at all. The libero slid across and passed it like he'd been waiting for this one all day. Tokonami's setter caught it at the top of his reach and pushed it fast into the middle, and their quick hitter came in and hammered it off Tsukishima's left hand.
+The third serve was the best of the three. Flat, low, aimed right at the seam between the libero and the #6. It didn't move in the air at all. The libero slid across and passed it like he'd been waiting for this one all day. Tokonami's setter met it at the top of his reach and pushed it fast into the middle, and their quick hitter came in and hammered it off Tsukishima's left hand.
 
 24-14.
 
@@ -1541,7 +1541,7 @@ Ukai's voice came up the stairwell before Ukai did. "Oi! Brats! Thirty minutes! 
 
 Tsukishima pushed off the rail and went. Yamaguchi went after him, still coughing.
 
-Nagi stayed for three more rallies. He couldn't help it. The big middle blocked one of them and touched the other two, and on the last one, as he came down, he turned his head and looked up at the second floor. His eyes went along the railing, past the banners, and stopped on the black one with 飛べ across it.
+Nagi stayed for three more rallies. He couldn't help it. The big middle blocked one of them and touched the other two. Twice he ran to one side with a hitter, and both times the blocker at the other end watched him go and was late closing in, so a gap opened next to that blocker and shut again. Nobody hit into it. On the last one, as the big middle came down, he turned his head and looked up at the second floor. His eyes went along the railing, past the banners, and stopped on the black one with 飛べ across it.
 
 He took the notebook out of his back pocket and opened it to the bracket. Tokonami's line had a neat cross through it now. Date Tech's box said *wall*, and under it, from last night, *read and commit*.
 
@@ -1553,10 +1553,11 @@ Then he went to Karasuno's box, the one that was empty except for one small dot,
 
 **Continuity (ch 24)**
 
+- Rewrite Dec 17 (prompt 05, LIGHT): Ukai's "Same six. They're the six that scared Nekoma." in the circle (UKAI); Ukai's reason for the pinch serve on the page ("Their #6 still looks shaky. Float it at him."), and Kageyama gives his own reason ("Their #6 can't pass a float. Serve him."); the countdown reads "Coach and Kageyama both said to serve him."; H-030, Tokonami's setter "met it at the top of his reach" (no catch); H-029 sighting only: from the rail, "Twice he ran to one side with a hitter, and both times the blocker at the other end watched him go and was late closing in"; nobody hit into the gap. Ch 25 uses it ("He watches Hinata go and closes late." "I saw it twice upstairs."). Ukai's circle opens "Oi. Brats. Same six." Match logs ch24_tokonami_set1 and set2 pass (planning/rewrite/cards/logs).
 - Canon covered (ch 37 to 41, ep 14 to 16): Kageyama and Hinata's race to the gym (Kageyama claims 31 wins, 30 losses, 1 draw; Hinata says 32); Tanaka's bag for Hinata on the bus; Tokonami reading the board and calling Karasuno the Fallen Champions / Flightless Crows; Tanaka and Noya looming; Ikejiri (#4) spotting Daichi, Daichi walking on; the Salonpas smell; Date Tech in the hallway: Aone points at Asahi, Noya steps in, Asahi holds him back, captain Moniwa apologizes, Futakuchi pushes Aone away and says "be ready for the rematch"; Suga calls Asahi brave; Hinata's "shaving" for "shaking"; Asahi's scariest-experience advice and Hinata remembering Kageyama's face; Seijoh's arrival, Iwaizumi hitting Oikawa with a ball, Oikawa's cheerful greeting; Ukai's "who gets over nerves first"; Takeda's "flightless crows back in the air"; Tanaka scores first, the referee warns Daichi over Tanaka and Noya's yelling; Asahi through a 3-man block; the quick silences the arena; Hinata serves at 23-12, Ikejiri can't pass it (24-12), then Daichi and Tsukishima block Ikejiri for 25-12; set 2 at 17-8 with Kageyama's 5 aces; Tokonami's 2nd timeout at 21-12; 24-13 match point, Tokonami's quick for 24-14, Noya angry, Daichi "we'll get the next one"; Daichi's right-side spike for 25-14; Ikejiri asks Daichi to win for them (seen from a distance); Hinata staring at his hand.
 - Invented or unverified: Tokonami's 3-bounce server who only serves straight; 15-10 and 16-10 in set 1; 21-13 and 22-13 in set 2; Nagi's pinch serves (22-13 to 24-14) and Tanaka's return at 24-14; Futakuchi's "See you in round two"; Date Tech playing their round 1 on a far court between rounds; Aone looking up at Karasuno's banner; Oikawa at the rail above Karasuno's court; Mio and Dad in the stands. Skipped canon: the Asahi rumors and "wild image" exchange, Hinata's "shallot-head", Michimiya's girls' team.
 - Names: Nagi only knows "the Tokonami #4", "the big one" (Aone) and "the captain with the band" (Moniwa). None of them have been named to him.
-- Nagi's first official serves: Ukai sent him in to pinch serve for Tanaka at 22-13 ("Get it in. Don't get cute." "Define cute." "Anything that makes me stand up. Go, brat."). 3 serves, all jump floats, all in. Serve 1 overpassed by Tokonami's #6, Hinata killed it (23-13). Serve 2 passed clean, Asahi killed it (24-13). Serve 3 was the best one, perfectly passed, Tokonami side-out on the quick (24-14). Ukai then sent Tanaka back in for the last rally (pinch-server rule): "MY SPOT. And my serves." (Dec 12, V023-11) Kageyama's scouting: "Their #6 can't pass a float. Serve him." Toss stolen from Yamaguchi's height. His float goes where he sends it and hardly moves; Yamaguchi's moves (Dec 12, D023-02 to D023-04). No status card.
+- Nagi's first official serves: Ukai sent him in to pinch serve for Tanaka at 22-13 ("Get it in. Don't get cute." "Define cute." "Anything that makes me stand up. Go, brat."). 3 serves, all jump floats, all in. Serve 1 overpassed by Tokonami's #6, Hinata killed it (23-13). Serve 2 passed clean, Asahi killed it (24-13). Serve 3 was the best one, perfectly passed, Tokonami side-out on the quick (24-14). Ukai then sent Tanaka back in for the last rally (pinch-server rule): "MY SPOT. And my serves." (Dec 12, V023-11) Ukai's reason: "Their #6 still looks shaky. Float it at him." Kageyama's scouting: "Their #6 can't pass a float. Serve him." Toss stolen from Yamaguchi's height. His float goes where he sends it and hardly moves; Yamaguchi's moves (Dec 12, D023-02 to D023-04). No status card.
 - The eye did not fire this chapter. Nagi didn't ask.
 - Tanaka on the swap: "Why me?" "If you miss, you owe me a serve. I'm keeping count." "How do I pay back a serve, senpai?" "YOU'LL FIGURE IT OUT." (Dec 12, full review V023-06, V023-07) He brought 3 bags for Hinata ("Seijoh taught me things"); Hinata returned 1 folded; Tanaka checked inside.
 - Mio's bet: she now claims 3 puddings ("It's three now."). Nagi hasn't agreed.
@@ -1571,7 +1572,7 @@ Then he went to Karasuno's box, the one that was empty except for one small dot,
 - Aone, after his match, looked up along the 2nd-floor railing and stopped on Karasuno's 飛べ banner.
 - Notebook: crossed out Tokonami; in Date Tech's box crossed out "read" from "read and commit"; added a 2nd dot to Karasuno's box. "*Round two. The big guy has a face like a stone Buddha. I want to see Asahi-san hit against him.*" (Enies Lobby and Gear Second jokes cut, Ganesh, Dec 11, Duet readers.)
 - Ukai: round 2 in 30 minutes.
-- Next: Ch 25, Date Tech (Iron Wall). Aone reads Hinata; Asahi blocked again. Nagi on the bench reading Aone; the eye won't touch a commit block.
+- Next: Ch 25 "Iron Wall", Date Tech. Ukai corrects Nagi's read ("He's reading."); the late end blocker Nagi saw from the rail.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every quoted line kept. Numbers follow the Dec 4 rule as in ch 21 and 23 (thirty-one wins, three puddings, the countdown "*Eight.*" to "*One.*", "twenty-eight degrees", "round two", "three bags"). Kept as digits: clock times ("4:15", "4:52", "10.", "The train isn't till 8.", "At 4 in the morning?"), scores, jersey numbers (#4, #6), "Zone 5", "190 centimeters plus", the heart-rate stats, "100 percent", "It could be an 8" (a numeral Mio is reading).
 - The bracket talk at the rail is "in May" (was "last week" in three lines): "You said all that in May." "In May it was television. This is live. Two sources." "And Coach Ukai drew it on a whiteboard." Ch 21's talk is the week after Nekoma, about four weeks before the prelims.
 - The jump float is on the page: after the toss Nagi "took two steps and jumped low" (serve 2: "Same toss, same jump, same freeze."). This makes the block's "all jump floats" and ch 30's "the way he'd stolen it from Yamaguchi at Tokonami, took 2 steps, jumped low" true of ch 24's prose. "Three steps back behind the line" is where he stands, not the approach.
