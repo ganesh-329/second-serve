@@ -117,3 +117,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Dec 17: ch 42 Read (Kenma) rewritten: Nekoma host, H-060/065/069, gate cuts.
 - Dec 17: ch 43 Tape rewritten: Nekoma host, H-068/070/071/106/108, Dad's festival song walk; the fight is now Hinata, Kageyama and Tanaka's own scene (Nagi counting in the club room). Gate cuts in the Continuity block. Ch 44 "just as Nagi had told Yachi" cut.
 - Dec 17: ch 44 Ikkei: H-072 (sixty-eight), KNOCK_ON #14 line (the Seijoh ask), clipboard beat, June page matches ch 36; gate cuts in the Continuity block. Ch 54's notebook page fixed to "when they go heavy".
+- Dec 17: ch 45 Saitama: H-073 (heavy eyes, doctor and Ukai), H-075, KNOCK_ON #8 lines, Noya's "Second best." (SIDE_STORIES), omnivores slogan cut, gate cuts in the Continuity block. Ch 49 still has "The doctor said 120": fix there.

@@ -485,3 +485,8 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 ### Ch 44 (Ikkei)
 - KNOCK_ON #14 lands where Ikkei stops on the June page: Nagi knows why he wrote "Build the map so I don't need the eye", because asking worked once, at Seijoh, and cost the nosebleed. Options: in the van, at the lesson, at the June page. Chose the June page: the line explains the page Ikkei is reading.
 - Clipboard beat from design/UKAI.md kept ("That's mine." "You weren't using it."), moved to the door because Ikkei never sees the van.
+
+### Ch 45 (Saitama)
+- Eye cost lines rewritten to the Dec 17 rule: the doctor's and Ukai's rules are "if they go heavy"; at Ubugawa he waits for "the weight behind his eyes and the headache" and gets heavy legs instead.
+- Noya's "Second best." placed on day 3 after Yaku's ten, so Noya has his own want (stay the best) and his own next step (a game with Yaku), and Yaku agrees.
+- The sticky note / 120 chain cut by the gate; Mom's sleeve hold cut, the green tea kept.
