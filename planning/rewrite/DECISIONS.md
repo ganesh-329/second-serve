@@ -481,3 +481,7 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 - The fight was seen from the step by Nagi and Yachi (chance witnessing; Nagi explaining it after). Now a short scene of theirs; Nagi is in the club room for his own reason (counting stops) and meets the result later. Options: (a) keep Nagi on the step, (b) fight off the page, (c) their own scene. Chose (c): it is a canon turning point that belongs to Hinata, Kageyama and Tanaka.
 - Three stacked clues to the stop (Kenma, Mio's yard, Yachi) cut to one: Kenma, on the tape.
 - Dad's walk uses Ganesh's approved festival-song beat, three lines, "You should." "Mm."
+
+### Ch 44 (Ikkei)
+- KNOCK_ON #14 lands where Ikkei stops on the June page: Nagi knows why he wrote "Build the map so I don't need the eye", because asking worked once, at Seijoh, and cost the nosebleed. Options: in the van, at the lesson, at the June page. Chose the June page: the line explains the page Ikkei is reading.
+- Clipboard beat from design/UKAI.md kept ("That's mine." "You weren't using it."), moved to the door because Ikkei never sees the van.

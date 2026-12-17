@@ -2229,7 +2229,7 @@ Then he took the cigarette from behind his ear and turned it over in his fingers
 - **The fight (canon ch 82; theirs; Nagi not there), 7:50, bike racks under the side-door lamp (broken since June):** "Just once more. With my eyes open." / "The quick works because you don't look... It's impossible... I'm not changing it." / "Then I'll never be able to fight by myself!... I want to see." / "It doesn't need you to see!" Shirt, shove, bike rack, ground. **Tanaka came around the gym at a run: "OI!", both collars, "Enough... Not with your hands... Kageyama. Go home."** Kageyama left (red mark on his cheekbone). Tanaka sat on the kerb with Hinata. **Ukai 8:10** said something quietly to Hinata; "Tanaka. Walk him home." (both bags, ramen). Nagi learns of it later (ch 44: they aren't speaking).
 - **Club room:** Nagi counting since 7:30, alarm 8:15; Monday 13 of 14 stops right ("nobody today was looking for it"). Ukai with the keys read the margin, stopped on *So keep it. Then what?*; **"Thursday. After practice. Bring that page." "Where are we going?" "My grandfather's."** Tapped *Then what?*, went to lock the gym.
 - **Dec 17 gate cuts:** Mio's yard lines and "I knew already. The yard."; Yachi's "Just before things happen."; Kenma's chin toward the back row (a camcorder can't show it); *11:04. Mio said 11.*; Mio's fist in his T-shirt; "Nobody gave that player the ball at twenty-four all."; Nagi and Yachi on the step watching the fight, "They'll both be at practice tomorrow" / "better than one of them not coming", the torch; Takeda-sensei's speech, the frame-advance exchange, "Number five's right", the dog simile, the string line, the final torch paragraph.
-- Next: Ch 44 "Ikkei" (Nagi): Thursday at Ukai Ikkei's. Kageyama back from Oikawa: "He asked if you still squint." Hinata and Kageyama not speaking (canon: about three weeks).
+- Next: Ch 44 "Ikkei" (Nagi): Thursday at Ukai Ikkei's. Kageyama back from Oikawa ("Work it out, Tobio-chan."). Hinata and Kageyama not speaking (canon: about three weeks).
 
 ## Chapter 44: Ikkei
 
@@ -2275,25 +2275,9 @@ Nagi waited. Kageyama was one of those people you had to wait for.
 
 Tuesday, the evening Hinata had gone off in the van. Nagi kept his face straight. He could tell there was more to it from how stiffly Kageyama was holding the bottle.
 
-"I asked him how to do it. He laughed. So I bowed." Kageyama's hand tightened on the bottle. "I kept bowing until he stopped laughing. He took a picture. He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.' Then he asked about you."
+"I asked him how to do it. He laughed. So I bowed." Kageyama's hand tightened on the bottle. "I kept bowing until he stopped laughing. He took a picture. He said the setter doesn't decide. The hitter does. The setter just gets it there." Kageyama said it like something that had been stuck in his teeth for two days. "I asked what that means. He said, 'Work it out, Tobio-chan.'"
 
-"About me?"
-
-"He asked if you still squint." Kageyama finally drank, a short angry swallow. "I said I'd never noticed. He said, 'Typical.'"
-
-Nagi laughed before he could help it. Kageyama's ears went red.
-
-"Do you?" said Kageyama.
-
-"Squint?"
-
-"Still."
-
-Nagi checked. In June, after Seijoh, he'd squinted at everything till the Wednesday clinic: menus, the board, Mio's handwriting. Now the board at the front of 1-5 was sharp from the back row. Akaashi's hands had been sharp across two courts.
-
-"No," he said. "Not anymore."
-
-Kageyama nodded slowly. Out on the court, Hinata was alone at the far end, tossing a ball to himself and jumping for it with his eyes wide open, over and over, landing badly, going again.
+Out on the court, Hinata was alone at the far end, tossing a ball to himself and jumping for it with his eyes wide open, over and over, landing badly, going again.
 
 "When he jumps like that," said Kageyama. He stopped, and started again, lower. "With his eyes open. You're in the back row. You see it. What do you see?"
 
@@ -2309,7 +2293,7 @@ Kageyama kept looking at him, his eyebrows pulling together the way they did whe
 
 "Tch," said Kageyama, to nobody, and went back to the court.
 
-Ukai blew the whistle, and Nagi got up. On the way past the bench he saw Yachi on it, cross-legged, with the camcorder on her knee, and she gave him a small, very serious thumbs up.
+Ukai blew the whistle, and Nagi got up.
 
 At 6:10, in the middle of a serve drill, Ukai said, "Kiyose. Get changed," the way he'd said it to Hinata on Tuesday, and went out to the van.
 
@@ -2333,13 +2317,13 @@ Nagi had the notebook on his knee, closed, with his thumb in the page.
 
 "What happened to him?" he said. "Last year."
 
-"Collapsed," said Ukai. "In the gym. In the middle of a practice. He was seventy-one, and he'd been coaching Karasuno like it was the national team, every day, seven days a week, and his heart said no." He turned onto a narrower road between rice fields, gone blue-green in the evening. "Doctor told him to rest. Stay home. Watch television. Grow tomatoes."
+"Collapsed," said Ukai. "In the gym. In the middle of a practice. He was sixty-eight, and he'd been coaching Karasuno like it was the national team, every day, seven days a week, and his heart said no." He turned onto a narrower road between rice fields, gone blue-green in the evening. "Doctor told him to rest. Stay home. Watch television. Grow tomatoes."
 
 "Does he?"
 
 "He grows tomatoes," said Ukai. "And twice a week he coaches eight-year-olds in a community gym. That's his idea of rest." He flicked the cigarette end into an ashtray clipped to the dashboard. "He says the kids are easier on his heart than you lot were. The old you lot, I mean. My lot. I was one of the ones who wasn't easy on it."
 
-Nagi looked out of the window at the rice. A heron was standing in it, on one leg, absolutely still, watching the water.
+Nagi looked out of the window at the rice.
 
 "Why are you taking me?" he said.
 
@@ -2381,7 +2365,7 @@ Satoshi had been twenty, with a ruined knee and everything else still working, a
 
 Nagi's hands were folded on the notebook. He looked up from them at the old man, who was shouting at a seven-year-old about her feet.
 
-At seven, the parents came. The children ran off to them shrieking about who'd won, and nobody had won, because it hadn't been a game. A mother bowed to the old man and he waved her off like a fly. The girl in the yellow shirt came back from the door to give him a sweet from her pocket, and he took it and told her to go home, and put it in his own pocket, carefully.
+At seven, the parents came. The children ran off to them shrieking about who'd won, and nobody had won, because it hadn't been a game. A mother bowed to the old man and he waved her off like a fly. The girl in the yellow shirt came back from the door to give him a sweet from her pocket, and he took it and told her to go home, and put it in his pocket.
 
 Then it was quiet. Just the three of them, and the low net, and the lights humming, and the sound of cicadas through the open doors.
 
@@ -2439,7 +2423,7 @@ Ikkei looked at him with those deep sharp eyes, and Nagi let himself be looked a
 
 Ikkei read the whole notebook.
 
-He started at the first page and turned them over one by one with a dry thumb, the April pages and the May pages, Nekoma in May with the box drawn around *Kenma*, the pages from Seijoh in June in two different handwritings, Suga's round and careful where Nagi had been holding a cold pack on his face. He didn't comment. Sometimes he grunted. Once he went back a page to check something. Ukai sat on the bench with the cigarette back behind his ear and looked at the ceiling.
+He started at the first page and turned them over one by one with a dry thumb, the April pages and the May pages, Nekoma in May with the box drawn around *Kenma*, the pages from Seijoh in June in two different handwritings, Suga's round and careful where Nagi had been holding a cold pack on his face. He didn't comment. Sometimes he grunted. Once he went back a page to check something. Ukai sat on the bench with the clipboard on his knee and the cigarette back behind his ear, and looked at the ceiling.
 
 It took a long time. The cicadas went on outside. Nagi sat on the bench and kept still.
 
@@ -2447,7 +2431,7 @@ In the middle of June, Ikkei stopped.
 
 It was the page Nagi had written at his desk the night the third years said they were staying, the first page of the new part, with the date at the top and five lines under it in his own careful hand:
 
-*Hand up at the burning.*
+*Hand up when they go heavy.*
 
 *Tell Coach 1st.*
 
@@ -2459,29 +2443,13 @@ It was the page Nagi had written at his desk the night the third years said they
 
 Ikkei read it and stayed on that page.
 
-Nagi found that his left hand had gone to his left knee. It was resting there, on the kneecap, the way Mio had written it down in her notebook, *LEFT* in capitals. He felt it there and left it, because taking it away now would be worse.
+Nagi knew why he'd written the third line. He had asked the eye to come exactly once, on the set point against Seijoh, and it had come, and it had cost him a nosebleed on the bench. It was the one time asking had worked.
 
-Ikkei's eyes went once from the page to Nagi's hand on his knee, and back to the page. Then he turned it over and went on.
+Ikkei turned the page over and went on.
 
-At last he got to Sunday's page, and the bottom of it: *So keep it. Then what?*, and under that, smaller, *11:04. Mio said 11.*
+At last he got to Sunday's page, and the bottom of it: *So keep it. Then what?*
 
-He read it twice. Then he laughed.
-
-It was a short, rough laugh, and it turned into a cough halfway through, and he coughed into the towel, and Ukai half stood up, and Ikkei waved him back down.
-
-"Who's Mio?" said Ikkei.
-
-"My sister, sir. She's ten."
-
-"She said eleven?"
-
-"She said stop at eleven."
-
-"Did you?"
-
-"No," said Nagi. "Four minutes late."
-
-Ikkei grunted. "Listen to your sister," he said, and tapped *Then what?* with one finger. "Who read you? Nekomata's setter? The pudding-head Keishin told me about?"
+He read it twice, and tapped *Then what?* with one finger. "Who read you? Nekomata's setter? The pudding-head Keishin told me about?"
 
 "Kozume-san. Yes, sir."
 
@@ -2549,17 +2517,23 @@ They were at the door, Ukai jingling the van keys, when Ikkei spoke again behind
 
 Ukai turned around.
 
-"That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook." Ikkei was sitting in his folding chair with the blanket over his knees, unwrapping the sweet the little girl had given him, with his eyes on the wrapper. "Bring him back after the camp. I want to see which half he's in."
+"That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook." Ikkei was sitting in his folding chair with the blanket over his knees. "Bring him back after the camp. I want to see which half he's in."
 
 Ukai looked at his grandfather, and then at Nagi.
 
 "Yeah," he said. "Okay."
 
+Ikkei's eyes went to the clipboard under his grandson's arm. "That's mine."
+
+"You weren't using it."
+
+Ikkei grunted.
+
 Nagi bowed from the door, low, the full bow he used for Mom's parents at New Year.
 
 "Thank you very much, sir."
 
-Ikkei put the sweet in his mouth and flapped a hand at him.
+Ikkei flapped a hand at him.
 
 ---
 
@@ -2571,17 +2545,9 @@ Ukai drove back with both hands on the wheel, which he never did, and the cigare
 
 "Do you know now?"
 
-"Some of it." Ukai turned off toward Karasuno. He glanced at Nagi in the dark, and back at the road. "*Sees the hit before the hitter.* What's that about?"
+"Some of it." Ukai turned off toward Karasuno.
 
-Nagi looked out of the windscreen.
-
-"I see things early," he said. "It's IQ."
-
-Ukai's head turned. "You heard that?"
-
-"You said it to Takeda-sensei. In the gym. Before exams."
-
-"Hm." A car passed them, and then another. "Annoying old man," said Ukai.
+A car passed them, and then another. "Annoying old man," said Ukai.
 
 The car in front of them was a small blue one, in the left lane, with its indicator off.
 
@@ -2619,20 +2585,21 @@ Ukai leaned over and read it upside down, and grunted, and turned the roof light
 
 - Nagi POV, Tuesday to Thursday of the week after trip 1. No eye. No status card. Seeds: **ruling options out** ("Look at what can't happen") and **wide gaze** (taught, not working yet). Both "slow for a month."
 - **Hinata (canon, his):** left practice early on Tuesday with Keishin in the shop's white van (to Ikkei's kids' class); came back Wednesday saying "Tempo" ("I don't know yet"); jumps a little later in spike drills; mostly misses. Kageyama also left early Tuesday, separately, 10 minutes after the van. Hinata and Kageyama still not speaking; both at every other practice.
-- **Kageyama, Thursday water break:** met Oikawa on Tuesday at Ikkei's kids' class (canon: Oikawa picking up his nephew; their talk is offstage, and Kageyama brings back Oikawa's canon lesson in his own words, Dec 12: "He said the setter doesn't decide. The hitter does. The setter just gets it there." "...He said, 'Work it out, Tobio-chan.'"). **"He asked if you still squint." "I said I'd never noticed. He said, 'Typical.'"** "Do you?" "No," he said. "Not anymore." (squinted after Seijoh till the Wednesday clinic.) Kageyama: "When he jumps like that... With his eyes open... What do you see?" **Nagi: "Too much."** (guardrail line) "Too much what?" Nagi drank. "Tch." Yachi's submarine thumbs up.
+- **Kageyama, Thursday water break:** met Oikawa on Tuesday at Ikkei's kids' class (canon: Oikawa picking up his nephew; their talk is offstage, and Kageyama brings back Oikawa's canon lesson in his own words, Dec 12: "He said the setter doesn't decide. The hitter does. The setter just gets it there." "...He said, 'Work it out, Tobio-chan.'"). Kageyama: "When he jumps like that... With his eyes open... What do you see?" **Nagi: "Too much."** (guardrail line) "Too much what?" Nagi drank. "Tch."
 - **6:10 Ukai pulled Nagi out of a serve drill ("Kiyose. Get changed.")**, like Hinata on Tuesday. ("I said after practice... He finishes at seven. So I lied.")
-- **The van:** cigarettes, cardboard, fake-lemon air freshener, instant noodles, bottled tea, the summer-sale banner. "He was rude to the doctor who saved his life." "Just don't argue with him... then you're there till ten." **Ikkei (invented details): collapsed in the gym mid-practice at 71; told to rest; grows tomatoes; coaches 8-year-olds twice a week ("his idea of rest").** Keishin was "one of the ones who wasn't easy on it." Heron in the rice. "Because you wrote *Then what?*... and I don't know the answer. And he might."
-- **Community gym (canon: Ikkei teaches a kids' class; details invented):** green roof by a primary school; children's net barely over Nagi's head; about 15 kids aged 7 to 10. Ikkei: thin, blanket over his knees in July, towel around his neck, dry cough, voice bigger than his body ("5 of you after 1 ball! Is it a hamster?... Receivers stay home! STAY HOME!"); Kota (wild, gets every ball); the girl in the yellow shirt (flinches; put in the back corner; gave him a sweet). Keishin calls him "Gramps." Nagi: never watched a coach teach 8-year-olds; Satoshi at 20 chose "a room with the blinds shut" for 8 years.
+- **The van:** cigarettes, cardboard, fake-lemon air freshener, instant noodles, bottled tea, the summer-sale banner. "He was rude to the doctor who saved his life." "Just don't argue with him... then you're there till ten." **Ikkei (invented details): collapsed in the gym mid-practice last year; **sixty-eight** (H-072); told to rest; grows tomatoes; coaches 8-year-olds twice a week ("his idea of rest").** Keishin was "one of the ones who wasn't easy on it." "Because you wrote *Then what?*... and I don't know the answer. And he might."
+- **Community gym (canon: Ikkei teaches a kids' class; details invented):** green roof by a primary school; children's net barely over Nagi's head; about 15 kids aged 7 to 10. Ikkei: thin, blanket over his knees in July, towel around his neck, dry cough, voice bigger than his body ("5 of you after 1 ball! Is it a hamster?... Receivers stay home! STAY HOME!"); Kota (wild, gets every ball); the girl in the yellow shirt (flinches; put in the back corner; at seven she gave him a sweet, which he put in his pocket). Keishin calls him "Gramps." Nagi: never watched a coach teach 8-year-olds; Satoshi at 20 chose "a room with the blinds shut" for 8 years.
 - **The test:** Keishin on a folding chair hitting a children's ball from his left; Ikkei watched Nagi's feet. 10 balls (cross, line, tip...). "What are you looking at?" "His shoulder, sir. And his hips." "No. Before that." "You moved before he hit it... Three times out of ten... Keishin's a terrible hitter, and you were still early on him." Nagi's mouth started to lie (Mio's number 1); he stopped it: "I don't know how to say it. It's true. I don't know." Ikkei: "Hm."
-- **Ikkei read the whole notebook** page by page; **stopped on the June page** (written at his desk the night the third years said they were staying, ch 36) (*Hand up at the burning. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.*); **Nagi's left hand went to his left knee (Mio's number 3) and he left it there; Ikkei's eyes went once to the hand.** Then *So keep it. Then what? / 11:04. Mio said 11.*: Ikkei laughed and coughed. "Who's Mio?" "My sister, sir. She's ten." "Did you?" "No," said Nagi. "Four minutes late." "Nekomata's setter? The pudding-head Keishin told me about?" **Ikkei's tell (invented): scratched his right ear before calling a timeout; Nekomata knew by their second match and called his own timeout one second earlier for thirty years** (thirty matches Takeda's "rivals for thirty years", ch 12).
+- **Ikkei read the whole notebook** page by page; **stopped on the June page** (written at his desk the night the third years said they were staying, ch 36) (*Hand up when they go heavy. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.*, word for word as ch 36); Ukai on the bench with the clipboard. **KNOCK_ON #14 / H-048: "He had asked the eye to come exactly once, on the set point against Seijoh, and it had come, and it had cost him a nosebleed on the bench. It was the one time asking had worked."** Then *So keep it. Then what?*: Ikkei read it twice and tapped *Then what?* "Who read you? Nekomata's setter? The pudding-head Keishin told me about?" **Ikkei's tell (invented): scratched his right ear before calling a timeout; Nekomata knew by their second match and called his own timeout one second earlier for thirty years** (thirty matches Takeda's "rivals for thirty years", ch 12).
 - **The lesson:** "The stopping's fine. Everybody good stops. You can't move right from a wobble. The problem is what you've decided when you stop." "Look at what can't happen." Keishin frozen on the chair (ball held up in his left hand, right arm back): "Tell me where he can't hit it." Nagi (crossed things out on paper for 8 years, never with his feet): no hard line (shoulder turned), no deep cross (too far under), no tip (arm all the way back, hand open); **he crosses those parts out in his head; what's left is a lopsided strip ("It's somewhere in there")**; "So stand in there." Heels come down somewhere right for 3 balls. 10 more: slow; 2 misses from not finishing in time; 1 ball into a spot he'd ruled out ("Terrible hitters do things that can't happen. So do good ones, sometimes."). "It'll be slow for a month. Maybe 2... Then you'll do it without words, the way you do the other thing, whatever that is."
 - **Wide gaze:** "I watched you watch my class. Your eyes went everywhere. Flick, flick, flick. Look at the middle... Let the edges come to you." Dizzy, edges blurry. "Slow. Also for a month."
-- **At the door: "Keishin. That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook... Bring him back after the camp. I want to see which half he's in."** Nagi's full New Year bow.
-- **Drive back:** Ukai drove with both hands. "He said that to me when I was 12. About blocking. I've been working out what it means for 14 years." (Keishin 26.) "*Sees the hit before the hitter.* What's that about?" "I see things early. It's IQ." "You heard that?" "You said it to Takeda-sensei. In the gym. Before exams." (ch 39) "Annoying old man." Nagi practiced ruling out on traffic (blue car, delivery van); slow; a little ache like after Classical homework; "the most fun he'd had all week." A taxi U-turned where nothing could turn: "Taxi."
+- **At the door: "Keishin. That one sees the hit before the hitter does. Half the time. The other half he's a scarecrow with a notebook... Bring him back after the camp. I want to see which half he's in."** **Clipboard (UKAI design beat 4): "That's mine." "You weren't using it."** Ikkei grunted. Nagi's full New Year bow.
+- **Drive back:** Ukai drove with both hands. "He said that to me when I was 12. About blocking. I've been working out what it means for 14 years." (Keishin 26.) "Do you know now?" "Some of it." "Annoying old man." Nagi practiced ruling out on traffic (blue car, delivery van); slow; a little ache like after Classical homework; "the most fun he'd had all week." A taxi U-turned where nothing could turn: "Taxi."
 - **8:20 at the gate, roof light:** under *So keep it. Then what?*: *Look at what can't happen. Stand in what's left. / Slow for a month. (He said maybe 2.) / Saitama: 9 days.* (Takeda pinned the camp letter to the club room door.) Ukai read it upside down, grunted, turned the light off.
 - Editorial pass (Dec 5, light, RUN.md ch 37 to 52): numbers as words in prose (notebook lines keep their digits); the June page is now "written at his desk the night the third years said they were staying" (was "on the train home from the clinic"; ch 36 has it at his desk; STATE flag); Ikkei's rivalry with Nekomata is "thirty years" (was 40; ch 12 says thirty); "Satoshi had been twenty" (was "Nagi had been 20"); Mio "had written it down" (her number 3 is words, not a drawing); speech targets cut ("to the gym door", "to the road"); "didn't look at Nagi" and "for a beat" cut; the face simile and "the shape of a story" made plain; the blue car "can't stop: there's nobody in front of it". "You moved before he hit it." kept word for word (Daichi's line, ch 5).
 - The eye is grounded (Dec 4 rule): it never fires on the page. Nagi reads Ukai's body (shoulder, hips, arm) and his heels come down early; Ikkei sees only his feet. Nagi crosses parts of the court out in his head ("The line was out."; Dec 5: was "bits of it went dark", changed for the grounded-eye rule after the ch 43 checker); the wide gaze costs dizziness and blur. Nobody notices anything but the early feet.
 - Cultural and volleyball first uses: nothing new needs a gloss. Already explained earlier: V.League (ch 10, STATE culture note), Classical Japanese (ch 37), Saitama (ch 37), -san, -sensei, club room, pipe, libero, line and cross; Kenma's "pudding-head" rests on his half yellow, half dark hair (ch 41) and Mio's caramel pudding cups (ch 1). "Tempo" stays unexplained on purpose (Hinata: "I don't know yet").
+- **Dec 17 gate cuts:** Yachi's thumbs up; Oikawa's "if you still squint" / "Typical." and the squint exchange; Nagi's hand on his knee under Ikkei's eyes; the Mio "11:04" laugh and "Listen to your sister" (ch 43 cut the note); the heron; the IQ callback in the van; Ikkei unwrapping and eating the sweet. Eye: the June page now matches ch 36 ("when they go heavy").
 - Next: Ch 45 "Saitama" (Nagi): the doctor's check-up before leaving ("adapted, like any muscle"); midnight bus to Shinzen; the week-long camp; begs Yaku for reps; Yaku's receive reps; serve targeting on Ubugawa; the eye holds 2 rallies without soreness for the 1st time.
 - Medium editorial pass (Dec 10): filler gestures and repeated stage business trimmed ("stayed where he was", "turned his head and looked", "looked down at his own hands"), the "He saw" run and the coughing turn rewritten, two decorative as-if lines cut, the semicolon drill fragments smoothed; every quoted line above and the notebook entries untouched.
 
@@ -6121,7 +6088,7 @@ His notebook was full.
 
 He'd known it would be. He'd written the last of the Fukurodani page on the bus that morning, in the back seat, with Hinata asleep on his shoulder and drooling on his T-shirt: *Bokuto: line at match point. Correct. Platform: no.* There was no more room after that. The inside of the back cover had a column of scores in it already, and the times of Mio's calls.
 
-He sat at his desk in the lamp light and turned through it from the front. April. The first page, with Hinata's name spelled wrong. May, and Nekoma, with the box around *Kenma*. June, and Seijoh, in two different handwritings, his and Suga's. The June page that Ikkei had stopped on. *Hand up at the burning. Tell Coach 1st. Build the map so I don't need the eye. Listen. Play all 3 sets.*
+He sat at his desk in the lamp light and turned through it from the front. April. The first page, with Hinata's name spelled wrong. May, and Nekoma, with the box around *Kenma*. June, and Seijoh, in two different handwritings, his and Suga's. The June page that Ikkei had stopped on. *Hand up when they go heavy. Tell Coach 1st. Build the map so I don't need the eye. Listen. Play all 3 sets.*
 
 He stopped on the last line.
 
