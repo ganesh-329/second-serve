@@ -156,7 +156,7 @@ Pattern Arc 4 inherits: uninvited firings cost a sting early (ch 32, 33), then n
 | 32 | Front-row block vs Bokuto: right read, jumped too early | Read | Block-timing seed |
 | 33 to 34 | The stop on tape: heels, knees, hands, 3 frames; 7 stops, 4 right, 3 wrong (all Kenma) | Tape | *So keep it. Then what?* |
 | 35 | Ikkei: "Look at what can't happen." Keishin frozen on the chair: no hard line, no deep cross, no tip. Traffic on the drive home ("Taxi.") | Ruling out (debut), wide gaze | Slow "for a month. Maybe 2." |
-| 36 | 16 days in the receive line; heels down "in a wider place"; Yaku's 10 | Ruling out + Yaku's feet first | Receive steadier (shown in play) |
+| 36 | 9 days in the receive line; heels down "in a wider place"; Yaku's 10 | Ruling out + Yaku's feet first | Receive steadier (shown in play) |
 | 36 | Day 1 vs Fukurodani at 14-19: ruled out Bokuto's line correctly, Bokuto turned in the air and hit it, **3 times** | Ruling out (failed vs a great hitter) | "Good ones do things that can't happen. Sometimes." |
 | 36 | Ubugawa #9's "thud" platform heard in warm-up; Sogeking ace off #9 (15-17); Ubugawa serves him back (2 bad passes) | Sound -> serve target | Ukai: "Sounds." "Hm. Keep doing it. And get your feet sorted." |
 | 37 | Kuroo's shadow (Kagemane), night 4: 3 digs off Kuroo's outside hand | Block-shadow map | Becomes a standard tool |
@@ -177,7 +177,7 @@ Pattern Arc 4 inherits: uninvited firings cost a sting early (ch 32, 33), then n
 | Card | Ch / line | Change | What earned it on the page |
 |---|---|---|---|
 | Arc 3 start (carried from ch 13, Arc 1) | handoff 99 | The old start-of-arc card (stat letters, retired); height 187 in April (Ganesh, Dec 12) | — |
-| 1 | ch 36, 2718 | **Reception improves** | 16 days of ruling out in the receive line; Yaku: "Your feet are late... we stop *there*"; Yaku's 10 complete on day 3 (feet first; the 9th at his chest, the 10th half a step off the tape) |
+| 1 | ch 36, 2718 | **Reception improves** | 9 days of ruling out in the receive line; Yaku: "Your feet are late... we stop *there*"; Yaku's 10 complete on day 3 (feet first; the 9th at his chest, the 10th half a step off the tape) |
 | 2 | ch 39, 3820 | **Hitting: deciding late** | Akaashi sets for him and calls line or cross at the top: 6/20, 11/20, 14/20 plus a redo = 15. "Your cross is ordinary now." (Dec 12, Ganesh: Sho never sets; the old setting lesson, the 2nd-ball sets and the set to Tanaka are cut.) |
 | 3 (end of Arc 3) | ch 45, 5752 | **Serve, block and mentality improve; the eye comes when asked more often; the map rules options out; height 187 to 188** | Serve: targeting (Ubugawa #9 ace, ch 36; Ubugawa ace #1 made to pass, ch 38; Kuroo, ch 39; Shinzen right-sider and the seam serve, ch 41; Konoha, ch 43; short in front of Bokuto's knees, ch 44). Block: waiting a beat and a half (ch 38), soft blocks, his 1st stuff (ch 41), soft block on Bokuto (ch 43). Mentality: tells Mio the hand, tells Coach before the lie, laughs at losses, names his own failure plainly (ch 44). Eye: 2 rallies with no sting (ch 36), invited (ch 37, 42, 44); it still costs stamina and mental pressure (CORE, Dec 14). Map: ruling out + shadow + map-only kill (ch 43). Height: Dad's pencil *188. Jul.* (today's ch 52) |
 
@@ -270,7 +270,7 @@ Plus SCORE (Floor, Eyes, Laughed, Film), *Eyes: 2 rallies. Hurt: 0* circled, *AR
 - Kuroo has known Kenma since they were 7; "Kuro"; Kagemane.
 - Yaku: "You're Karasuno's 13. The one who goes still... Kenma told Kuroo on the train, and Kuroo told everybody."
 - Akaashi picks up balls every evening at 6:15; teaches by "Earlier." "Legs." "Your left hand's lazy."
-- Asahi started 20 jump serves a day on his own in the 16 days before camp (his); back stiff from 3 days of jump serves (ch 41), then "went on the last jump serve" (ch 43).
+- Asahi started 20 jump serves a day on his own in the 9 days before camp (his); back stiff from 3 days of jump serves (ch 41), then "went on the last jump serve" (ch 43).
 - Kageyama stays late setting to an empty court trying to stop the ball at the top (his). Kageyama met Oikawa at Ikkei's kids' class (offstage, his).
 - Tsukishima's night in the 3rd gym (moonrise) is his; 1st late block in the 3v3; 3 stops on Bokuto in the final.
 - Hinata's feint over Tsukishima's late block (3v3) is his; Bokuto's lessons are his.

@@ -12,6 +12,8 @@ When a pass starts, its thread reads this file in full, then follows the normal 
 
 ## 1. The eye pass
 
+> History (Dec 17): this pass ran on Dec 12 (see the Status line above). Kept for Ganesh's own words.
+
 ### Summary
 
 - The eye matters, but following canon sidetracks it, so readers may forget it. Make it prominent across the book and make clear how it works.
@@ -55,6 +57,8 @@ Dec 11, 11:47 UTC (Duet reviews thread, quoting the ch 6 line):
 ---
 
 ## 2. The Sho depth pass
+
+> History (Dec 17): this pass ran on Dec 12 (see the Status line above). Kept for Ganesh's own words.
 
 ### Summary
 
@@ -115,7 +119,7 @@ Dec 11, 12:02 UTC (Duet reviews thread):
 
 Synced from `/mnt/project-files/second-serve/duet/reader-reviews/DEFERRED_LOG.md` (kept by the "Apply the Duet reader reviews" thread). Last sync: Dec 11, through batch 10 and the final notes (Dec 12; all Duet reader notes applied). The final notes are meant for a new Duet prompt covering the eye, the past life and Sho's depth. Full notes per batch: `/mnt/project-files/second-serve/duet/reader-reviews/batchNN_before_after.md` (batch 4 onward). Book chapter numbers, Webnovel numbers in brackets.
 
-Reader notes from the Duet beta read that are bigger than a line fix. Nothing here is applied yet.
+Reader notes from the Duet beta read that are bigger than a line fix. History (Dec 17): these notes were logged Dec 11 and fed the Dec 12 passes; `planning/reviews/eye_and_sho/design.md` records what was applied. The part still open is "Threads readers are waiting on" below.
 
 ### For the Sho depth pass
 
@@ -185,6 +189,8 @@ Reader notes from the Duet beta read that are bigger than a line fix. Nothing he
 - Mio's ch 30 first half replays set two from the rail. Kept for now.
 
 ### Threads readers are waiting on (check they pay off)
+
+> Still open (Dec 17): check that each of these pays off in Arc 4 or later.
 
 - Oikawa's "very, very close" serve lesson (A, batch 3).
 - The Little Giant got one line before ch 17 (A, batch 3).

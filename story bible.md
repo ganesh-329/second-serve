@@ -647,7 +647,7 @@ Modeled on Lloyd Frontera from The Greatest Estate Developer.
  
 ### The eye: how it grows
  
-**THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause (CORE, Dec 14): it came with the ball to the face in ch 1, along with Satoshi's memories. Nobody knows why, Satoshi never had it, and the book never explains it (ch 6 gives Sho's guess once; never a lecture). What it works with is grounded: his IQ and vision, and eight years of reading tape as an analyst cum scout. Its cost is stamina and mental pressure: heavy legs, a tired head, and the read arriving later and less sure when he is worn out. In Arcs 1 and 2 his eyes also burn and lose depth while his body adjusts. It never leaves him bleeding or out of a match, except the ch 29 nosebleed. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule.**
+**THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause (CORE, Dec 14): it came with the ball to the face in ch 1, along with Satoshi's memories. Nobody knows why, Satoshi never had it, and the book never explains it (ch 6 gives Sho's guess once; never a lecture). What it works with is grounded: his IQ and vision, and eight years of reading tape as an analyst cum scout. Its cost is stamina and mental pressure: heavy legs, a tired head, and the read arriving later and less sure when he is worn out. It never leaves him bleeding or out of a match, except the ch 29 nosebleed. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule.**
 
 Sho never learns the name. The name is an author's label for planning only; since Nov 22 it never appears in a chapter or after one. In the prose it's just something his eyes do.
 
@@ -950,7 +950,7 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 
 ### Emperor's Eye (Elite Observational Genius): Arc 3 rules
 
-- **What it shows:** what a body will do, felt, never seen as an image. THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause (CORE, Dec 14): it came with the ball to the face in ch 1, along with Satoshi's memories. Nobody knows why, Satoshi never had it, and the book never explains it (ch 6 gives Sho's guess once; never a lecture). What it works with is grounded: his IQ and vision, and eight years of reading tape as an analyst cum scout. Its cost is stamina and mental pressure: heavy legs, a tired head, and the read arriving later and less sure when he is worn out. In Arcs 1 and 2 his eyes also burn and lose depth while his body adjusts. It never leaves him bleeding or out of a match, except the ch 29 nosebleed. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule. A decoy who really swings fools it, and it never tells him where the ball goes after contact.
+- **What it shows:** what a body will do, felt, never seen as an image. THE EYE IS GROUNDED (Ganesh, Dec 4, hard rule for every chapter and every file). Nobody, Sho included, sees anything that isn't there: no ghost, no pale shape, no points of light, no skeleton, no glowing or burning limb, no lines, trails or trajectories. Anime and manga draw such images for the audience only; this book describes what Sho experiences instead. When the eye fires, the gym noise drops away, and for about a second he takes in everything about a player at once (shoulder, hips, the arm coming through, where they look); his gut adds it up, time seems to slow, and he knows the move a blink before the body makes it. Nobody else notices anything. Its cause (CORE, Dec 14): it came with the ball to the face in ch 1, along with Satoshi's memories. Nobody knows why, Satoshi never had it, and the book never explains it (ch 6 gives Sho's guess once; never a lecture). What it works with is grounded: his IQ and vision, and eight years of reading tape as an analyst cum scout. Its cost is stamina and mental pressure: heavy legs, a tired head, and the read arriving later and less sure when he is worn out. It never leaves him bleeding or out of a match, except the ch 29 nosebleed. The word "ghost" is never used for the eye in prose or notebook entries. Older planning files that describe the old images are overridden by this rule. A decoy who really swings fools it, and it never tells him where the ball goes after contact.
 - **What raises it:** players he has studied (Long-Term Strategic Scrutiny feeds the eye), a quiet head, high stakes.
 - **The adaptation curve (the heart of Arc 3):**
 
@@ -958,7 +958,7 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 | --- | --- | --- | --- |
 | First firings | Ch 5 to 35 | Fires on its own, rarely; holding it was beyond his body (ch 29) | Burning; depth loss when held |
 | **Adapting** | Arc 3, first trip to the middle of the Saitama week | Fires more often, mostly on studied players; he can hold it 2 or 3 rallies | Soreness that fades by the next morning, then by the next set |
-| **Conditioned** | End of Arc 3 | Fires most rallies he's settled and the player is studied; he can **invite** it in calm moments (between serves, on a known setter) and it often comes, not always | Stamina and mental pressure; tired eyes after a long day |
+| **Conditioned** | End of Arc 3 | Used occasionally, on the rallies that matter, when he's settled and the player is studied (CORE, Dec 14); he can **invite** it in calm moments (between serves, on a known setter) and it often comes, not always | Stamina and mental pressure; tired eyes after a long day |
 | Later | Nationals and after | Active control (CORE); grows only as far as training on the page earns (planning/future); no levels | Stamina and mental pressure |
 
 - **The doctor thread closes quietly:** at a check-up before the Saitama week, the fly test is clean and the convergence numbers are better than in June. "Your eyes have adapted. Like any muscle you train." No MRI. The hand-up rule from ch 33 stays on the books and is barely used (see ch 45).
@@ -968,7 +968,7 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 
 ### Meta Vision (Long-Term Strategic Scrutiny): Arc 3 substages
 
-The stage names below (Scanning, Sound layer, Wide gaze, Half map, Full map, and Field map in Arc 4) are planning labels only: never in prose, never in Sho's head, and never levels (Ganesh, Dec 12).
+The stage names below (Scanning, Sound layer, Wide gaze, Half map and Full map) are planning labels only: never in prose, never in Sho's head, and never levels (Ganesh, Dec 12).
 
 | Stage | What it does | Earned by | When |
 | --- | --- | --- | --- |
@@ -1178,7 +1178,7 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 53 | Shoes you don't care about | Sho | Mon Jul 30 | gap after ch 97 to 98 | None | The room; goblet 10 kg; 324 | |
 | 54 | The light was on | Sho | Mon Aug 6 to Fri Aug 10 | gap | Map: Tanaka's pointing drill 6/10 | Tanaka's numbers; Asahi's bad balls; the 40 box | |
-| 55 | Group 4 | Sho | Sat Aug 11 a.m. | 99 to 101, Ougiminami | 1 invited, thin; **Field map forms (Kagura Shingan)** | His 1st official full set; 1 OOS kill | |
+| 55 | Group 4 | Sho | Sat Aug 11 a.m. | 99 to 101, Ougiminami | 1 invited, thin; **the full map forms (Kagura Shingan)** | His 1st official full set; 1 OOS kill | |
 | 56 | Nobody measured it | Sho | Sat Aug 11 p.m. to Sun Aug 12 | 102 to 104, Kakugawa | 0 to 1 noisy read; map on the block's shape; Shunpo | Stuffed by 2 m; high hands; **the tipped bad ball** | |
 | 57 | Behind Shimada Mart | Sho | Tue Sep 4 to Sun Sep 9 | gap | None | Jump float back, 4/10; bad balls 3/10 | |
 | 58 | Land it | Sho | Mon Sep 17 to Sat Sep 22 | gap | None (Yachi's tape: the head tilt) | Landings 10/10; the high back-row ball, rebased on ch 51's decoy run when the Arc 4 work starts (Ganesh, Dec 12); 327 | |
@@ -1186,7 +1186,7 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 | 60 | Before practice | Sho | Wed Sep 26 | gap | None | **The knee**, told before practice | |
 | 61 | Clipboard | **Takeda** | Thu Sep 27 to Fri Oct 5 | gap | None | The log; numbers to 0; squat held at 40 | |
 | 62 | Ikkei | Sho | Fri Oct 12 to Sat Oct 13 | gap | Map vs 15 children | Nordic to the floor; Ikkei says "ace" | |
-| 63 | 10 bad balls | Sho | Mon Oct 15 to Sun Oct 21 | gap | Field map snapshot on the penultimate step | **6/10 on the whiteboard**; "That's 10. Go home."; 329 | |
+| 63 | 10 bad balls | Sho | Mon Oct 15 to Sun Oct 21 | gap | Full map snapshot on the penultimate step | **6/10 on the whiteboard**; "That's 10. Go home."; 329 | |
 | 64 | Porch light | Sho | Wed Oct 24 | gap | None (20 min of tape, shut at 9) | 330 | |
 | 65 | Playground | Sho | Thu Oct 25 a.m. | ~108 to 115, Johzenji | 1 read that splits two ways, wrong; the freeze costs a point | **Jump float debut (Mirage Tempo)**; pipe late, then in; he laughs | |
 | 66 | Ennoshita's set | Sho | Thu Oct 25 p.m. | ~116 to 125, Wakutani South | 0; map on where tools go | 4-serve run; **swings at the bad ball (Getsuga)** | |
@@ -1194,7 +1194,7 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 | 68 | The hand stays there | Sho | Seijoh set 2 | | Map vs Iwaizumi's promise | Chin bait once; stuffed at 21-21 | |
 | 69 | 1 more | Sho | Seijoh set 3, evening | | 1 on Kyoutani, noisy | **"KAGEYAMA! 1 MORE!"** | |
 | 70 | The magnet | **Mio** | Sat Oct 27, sets 1 and 2 | ~149 to 190, final | Seen only as behavior, from the stands | REACH page: *USHIJIMA?* at the arrow | |
-| 71 | Guess | Sho | Final set 3 | | Invited on Shirabu, 3 good ones; "Not him!"; Kage Bunshin | His full set vs Tendou; stuffed by Ushijima | |
+| 71 | Guess | Sho | Final set 3 | | Invited on Shirabu, the first few clean, then thinner; "Not him!"; Kage Bunshin | His full set vs Tendou; stuffed by Ushijima | |
 | 72 | Arms | Sho | Final set 4 | | Mid-rally ask, late | "Again?" "Yes." Through Ohira's hands | |
 | 73 | 21-19 | Sho | Final set 5 | | 1, on its own, no lead; Tekkai | Jump float; the dig holds | |
 | 74 | January | Sho | Sat Oct 27 night to Sun Oct 28 | (Arc 5 opens) | Mio's columns 3, 1, 1 | *Arms* half ticked; *5.* | |
@@ -1202,10 +1202,10 @@ Tanaka starts every match. Sho starts only 2 sets, both for a reason a reader ca
 ### Power rules for Arc 4 (from 05)
 
 - The Conditioned eye: about 1 blink ahead, 1 player, hitters and setters only, never where the ball goes after contact. Comes on its own mostly on defense and receive when he's settled and the player is studied; invited only in dead time between rallies, except once in the final (mid-rally, and it comes too late).
-- It never hurts. In a long match its cost is time: the read arrives later and less sure (final: a full blink in set 3, thin by set 4, almost no lead in set 5). No lead numbers in prose.
+- It never hurts. Its cost is stamina and mental pressure (CORE, Dec 14): in a long match the read arrives later and less sure (final: a full blink in set 3, thin by set 4, almost no lead in set 5). No lead numbers in prose.
 - **The full map forms at Ougiminami** (ch 55): both sides of the net, updated every touch, the present only (predicting comes later, if the page earns it). It freezes while the eye fires; it shrinks back to the half map when he's tired (his own side goes first).
-- The eye loses on the page in every match after Ougiminami. If a draft has the eye winning a big point, rewrite it so the arms win. (Superseded Dec 12, Question 1: the eye comes in most matches and wins small things; the five-set final keeps the stamina fade. See `planning/reviews/eye_and_sho/design.md`, "Future (after Arc 3)", B22. Applied when the Arc 4 work starts.)
-- Weapons (planning labels only; never in prose or in Sho's head): Kagura Shingan (Field map, ch 55), Shunpo (dig into a full approach, ch 56), Mirage Tempo (his jump float, ch 65), Getsuga (back-row attack, ch 66), Kage Bunshin (same approach for line and cross, ch 71), Tekkai (the platform that holds, ch 73). The "1 more", the knee and the bad ball never get names.
+- The eye comes in most matches and wins small things (a dig, a clean pass); it never wins a big point alone, and the five-set final keeps the stamina fade (Dec 12, Question 1; `planning/reviews/eye_and_sho/design.md`, "Future (after Arc 3)", B22; this replaced the old rule that the eye loses on the page in every match after Ougiminami). Before nationals it's a probability event: an ask can fail (CORE, Dec 14).
+- Weapons (planning labels only; never in prose or in Sho's head): Kagura Shingan (the full map, ch 55), Shunpo (dig into a full approach, ch 56), Mirage Tempo (his jump float, ch 65), Getsuga (back-row attack, ch 66), Kage Bunshin (same approach for line and cross, ch 71), Tekkai (the platform that holds, ch 73). The "1 more", the knee and the bad ball never get names.
 
 ### Status cards (retired Nov 22)
 

@@ -62,5 +62,5 @@ Matsumoto Satoshi: college ace (outside hitter, #5), left ACL at 20 after traini
 
 ## Output format for every agent
 - Write your FULL report to the file path your task gives you (markdown). Be concrete: names, numbers, scores, scene ideas, lines of dialogue as SAMPLES (plain, real-sounding, no quips), and why.
-- Use digits for numbers, no em dashes or en dashes, no "Not X. Y." constructions.
+- Numbers as words, with digits only where a digit is the natural written form (scores, clock times, money, jersey numbers, sizes, numbers over 100) (Ganesh, Dec 4); no em dashes or en dashes, no "Not X. Y." constructions.
 - Your final message back: a tight summary under 700 words with the most important, concrete ideas.
