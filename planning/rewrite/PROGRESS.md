@@ -23,3 +23,6 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Part B (Webnovel): main merged into duet/webnovel, 16 files updated, map rewritten (WN 060/061 cut moved two paragraphs, WN 009 ending anchor), webnovel.py check: 0 files differ (0feba48).
 - Part B: DEC17_NOTES_DONE.md, decisions, re-upload list and handofff Status line (cd197d9).
 - Follow-ups (Ganesh's six answers, Dec 17): ch 4, 10, 15 and 41, bible and handofff (15090e5, 625d28b, 6ab0046, 38cd577, a763fbc); Webnovel 0392b17 (WN 058/059 cut moved, WN 059 "Off the page"); webnovel.py check: 0 files differ; CORE project file says Nagi; logs (this commit).
+
+## Prompt 03: Plot-hole audit (started Dec 17, 2026; report only, no chapter changed)
+- Step 1: audit/CHATGPT_CHECK.md, 108 claims checked (35 confirmed, 12 unexplained, 3 already fixed, 43 not a hole, 15 preference), with its score logs (this commit).

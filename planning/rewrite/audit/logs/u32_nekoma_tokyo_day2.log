@@ -1,0 +1,22 @@
+# Tokyo day 2 game 1, Nekoma (A) vs Karasuno (B), Kenma POV, Nekoma score first
+team A Nekoma
+team B Karasuno
+A: N1 N2 N3 N4 N5 N6
+B: Nagi K2 K3 K4 K5 K6
+first B
+start 12-8
+B ; server Nagi ; expect 12-9 ; note block touch long
+A ; server Nagi ; expect 13-9 ; note Tora puts it away
+A ; expect 14-9 ; note Hinata into the net after Nagi's dig
+B ; expect 14-10 ; note side out
+rot B K2 K3 K4 K5 K6 Nagi
+A ; expect 15-10 ; note timeout
+A ; expect 16-10
+A ; expect 17-10
+A ; expect 18-10
+A ; expect 19-10
+B ; expect 19-11 ; note side out Nagi to back left
+A ; expect 20-11
+A ; expect 21-11
+B ; expect 21-12 ; note side out Nagi spot to front then Asahi back
+rot B K4 K5 K6 Nagi K2 K3

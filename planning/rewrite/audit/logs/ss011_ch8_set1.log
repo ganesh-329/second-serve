@@ -1,0 +1,30 @@
+team A Karasuno
+team B Seijoh
+A: Nagi Hinata Kageyama Tanaka Tsukishima Daichi
+B: S1 S2 S3 S4 S5 S6
+first B
+B ; expect 0-1
+B ; expect 0-2
+B ; expect 0-3
+A ; expect 1-3
+B ; server Hinata ; expect 1-4
+fill 2-5
+A ; expect 3-5 ; server Kageyama
+B ; expect 3-6
+fill 4-7
+check 4-7
+B ; server Tanaka ; expect 4-8
+fill 5-10
+A ; server Tsukishima ; expect 6-10
+B ; expect 6-11
+fill 7-14
+check 7-14
+B ; server Daichi ; expect 7-15
+fill 7-18
+fill 8-20
+A ; server Nagi ; expect 9-20
+B ; expect 9-21
+fill 9-24
+A ; expect 10-24
+B ; server Hinata ; expect 10-25
+end
