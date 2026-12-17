@@ -6,7 +6,7 @@ Prompt 04, step 2. Chapter numbers are the book's current (old) numbers; CHAPTER
 
 Ganesh (Dec 17): the story stays Nagi's, but the people around him get stories of their own, the way Ennoshita (ch 7), Yamaguchi (ch 21) and Tanaka (ch 34) already do. Divergence is horizontal: new scenes, side stories, more time with people. A side story never changes a canon result, a turning point, or who owns a canon moment.
 
-How a side beat works (Ganesh, Dec 17: third person like the manga; this replaces "limited third person on him"): the beat can be its own short scene from its owner's side, without Nagi there, after a scene break. Or he is at the edge of it, or hears about it later, or watches it without a part to play. He never just happens to witness a private moment. The person whose beat it is gets the last line (CORE habit 3).
+How a side beat works (Ganesh, Dec 17; this replaces "limited third person on him"): mostly through Nagi. He is at the edge of it, or meets its result later, or watches it without a part to play. He never just happens to witness or overhear a private moment. Now and then, when the beat truly belongs to its owner, it can be a short scene from their side; that is guidance, not a quota. The person whose beat it is gets the last line (CORE habit 3).
 
 Each person below: what they want (bible soul sheet), what the book gives them now (audit PEOPLE.md), then one to three beats, in order. NEW means a new scene or line; RESHAPE means an existing scene changes.
 

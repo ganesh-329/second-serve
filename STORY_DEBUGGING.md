@@ -4,7 +4,11 @@ Use this when Ganesh flags something, a checker flags something, or a fix has al
 
 **The bar for the finished page (Ganesh, Dec 17):** creative, reasonable, intelligent, inferred rather than spelled out, natural and simple. A reader should never cringe, feel a jolt that breaks the story, or sense an AI pattern. If a change meets this bar, go ahead with it.
 
-**Nagi isn't everywhere (Ganesh, Dec 17: "Make him human").** The book is third person, like the manga. If a fix needs Nagi to pass an open door, hear through a wall or stand at the end line at the right moment, that is the cause, not the cure. Give the moment its own short scene from its owner's side, or let Nagi only meet the result later.
+**Nagi isn't everywhere (Ganesh, Dec 17: "Make him human").** The book stays mostly on Nagi, but he isn't present for everything. If a fix needs him to pass an open door, hear through a wall or stand at the end line at the right moment, that is usually the cause. Root cause, found Dec 17: an old rule said "he has to be in the room", so every fact the reader needed had to come in through Nagi's senses; and "never leave the reader guessing" was read as "show it directly". A reader needs a clear trace of what happened, not a witness. For any private moment that isn't Nagi's, ask in order:
+   1. Does the reader need it? If not, leave it off the page.
+   2. Can its result carry it clearly, through a natural channel (a changed rule, gossip, a message, an object, someone's face the next day)? Use that. This is the usual answer.
+   3. Is the other person's feeling the point, with no reason for Nagi to be there? Then, now and then, a short scene from their side.
+   4. Is Nagi there for his own reason (his drill, his class, his errand)? Then he can be there.
 
 1. **Find the cause before you fix.** Read his note and the whole scene. Ask what he wants the reader to feel or understand there, and where the page stops doing that. A bad line is often only the symptom. The cause may sit upstream: the wrong beat, the wrong order of events, or the wrong person speaking.
 2. **Compare with what works.** Find a scene in the book or in canon that does the same job well, and name the difference.

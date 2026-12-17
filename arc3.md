@@ -803,7 +803,7 @@ On the stage Yachi jumped every time Tanaka yelled. Her eyes went from the recei
 
 On the far court, Hinata and Kageyama had a cart of balls between them.
 
-They still weren't speaking. Ukai had put them on that net together on Monday, and when Daichi had asked him why, Nagi had heard the answer from the end line.
+They still weren't speaking. Ukai had put them on that net together on Monday. Daichi had asked him why, and by Tuesday Tanaka had told the whole club what Ukai said, doing both voices.
 
 "They don't have to talk," Ukai had said. "But they're doing it on one net, where I can watch them."
 
@@ -867,21 +867,29 @@ And under that:
 
 That evening, at the window table, the practice paper came back with 47 on it. Suga marked it in red and pushed it across the table, and then they did his English, and Suga got eight out of ten.
 
-On Friday, at lunch, Hinata came running down the first-year corridor shouting "YACHI-SAN!" at the top of his voice.
+On Friday, at lunch, Hinata came running down the first-year corridor shouting "YACHI-SAN!" at the top of his voice, and the whole of 1-5 turned around to look at Yachi Hitoka.
 
-Yachi went out into the corridor, pale, and the two of them stood by the window outside 1-5 for most of lunch: Hinata talking with both hands, Yachi listening with her arms wrapped around her middle. Nagi was at his desk at the back by the window, with his Classical book open and his bread, and Hinata's voice came through the open door the way it came through most walls. Mostly Nagi heard the shape of it, rising and falling, very fast.
+She went out into the corridor so that they would stop looking.
 
-Once Yachi's voice came through too, higher than usual.
+Hinata pulled up by the window, out of breath. "Kiyoko-san says you said yes! Is it true?"
 
-"*But I'm just Villager B! The one at the back of the school play!*"
+"I said yes." Yachi wrapped her arms around her middle. "She asked me, and she was so beautiful, and I said yes before I knew I was saying anything. Then she asked me to make a poster for the trips. A poster people would look at, and give money to." The corridor seemed much too bright. "And I have to take a form home for my mother's seal. My mother runs her own company. She never does anything halfway. I'm not that kind of person."
 
-"*I was a VILLAGER too! At my junior high it was just me for ages!*"
+"What kind of person?"
 
-Yachi said something too quiet to hear.
+"I'm just Villager B! The one at the back of the school play! The one who says 'Oh no, a dragon!' and runs off and never comes back!"
 
-"*So you GO anyway!*"
+Hinata looked at her with his whole face lit up.
 
-Nagi closed his Classical book, picked up his bread, and went to the library.
+"I was a VILLAGER too!" he said. "At my junior high it was just me for ages! No team! I practiced with the girls' club and the ladies at the community center!"
+
+"...And then?"
+
+"And then there was a tournament, so I went!" He threw both hands up. "You can't be anything if you stay at the back! So you GO anyway!"
+
+He ran off down the corridor the way he'd come. Yachi stayed by the window with her heart still going much too fast.
+
+When she went back into 1-5 she sat down at her desk, took out the sketchbook she kept under her textbooks, and turned to a clean page.
 
 ---
 
@@ -1045,11 +1053,7 @@ Halfway along, Kageyama came out of 1-3 with a paper in his hand, folded, held d
 
 They stood there ten meters apart, holding their papers, while everybody else went past them toward the stairs.
 
-Nagi went down. On the ground floor the staff room door stood open for the heat, and as he passed it he looked in without meaning to. At the far end Takeda-sensei was standing in front of the vice principal's desk with two test papers in his hands. He bowed, low, and stayed down. The vice principal took his glasses off.
-
-Nagi didn't hear a word, and he didn't stop.
-
-Outside, at the bottom of the steps, he did the arithmetic. He couldn't help it.
+Nagi went down the stairs and out. At the bottom of the steps, he did the arithmetic. He couldn't help it.
 
 Tomorrow at six in the morning the bus left for Tokyo. Tomorrow at nine, in this building, Hinata and Kageyama would be sitting a make-up test.
 
@@ -1061,16 +1065,16 @@ Tomorrow, against Fukurodani, or Nekoma, or whoever came first, Suga would set. 
 - **Corridor layout (first-year floor):** the stairs at the 1-5 end; 1-5, 1-4, 1-3, 1-2, 1-1 at the far end. Vending machines in the alcove halfway along.
 - **Thursday morning (H-061):** outside 1-4 Hinata to Yamaguchi at full volume: "WE SAW USHIWAKA!" / "I mean, I saw him. Kageyama was also there." Wednesday night after the library they both went for a run the same way, neither would stop first, and they ended up at Shiratorizawa ("We didn't MEAN to."); Ushijima was coming out of the gym (canon: they meet him; wording invented). Kageyama comes out of 1-3 and goes the other way without a word; "He won't talk about anything." "He looked at us like we were first years." "We are first years." "I KNOW!"
 - **Thursday lunch, canon kept (Kiyoko's ask; staging and wording invented):** Kiyoko looks into each classroom from 1-1; at 1-4 Tsukishima with milk tea, Yamaguchi: "Tsukki, what's she doing on our floor?" Stops Yachi coming back from the vending machines with two friends: "Are you a first year?... Are you in a club?... Would you like to be a manager? For the boys' volleyball club." "Yes." "What does a manager...?" "Come and see. After school. The Second Gymnasium." Kiyoko walks on past Nagi to the stairs. Yachi's worst-case spiral ("sell my..."). **Yachi to Nagi (SIDE_STORIES payoff of ch 12's class duty, April):** "Kiyose-kun. You're in the volleyball club." "Yes." "You said my crow was good. On class duty. So... Are they scary?" Nagi: "They're loud. Tanaka-senpai makes faces. He means well. Hinata shouts about everything. Noya-san is short and shouts louder than Hinata... Kiyoko-san's the quietest one there. When she says something, everybody stops." (The old "May, three pens" line is gone.)
-- **Thursday gym:** Yachi on the edge of the stage. Hinata and Kageyama on one net with a cart. **Ukai's reason (UKAI), said to Daichi on Monday, heard from the end line:** "They don't have to talk. But they're doing it on one net, where I can watch them." "And if they fight?" "Then I'll see what it's about." Two old quicks land (eyes shut); then Hinata keeps his eyes open and is late, again and again, while Kageyama keeps tossing the old way; neither says anything. Yachi stops flinching and watches.
+- **Thursday gym:** Yachi on the edge of the stage. Hinata and Kageyama on one net with a cart. **Ukai's reason (UKAI), said to Daichi on Monday; Nagi did not hear it: by Tuesday Tanaka had told the whole club, doing both voices (Dec 17, Nagi isn't everywhere):** "They don't have to talk. But they're doing it on one net, where I can watch them." "And if they fight?" "Then I'll see what it's about." Two old quicks land (eyes shut); then Hinata keeps his eyes open and is late, again and again, while Kageyama keeps tossing the old way; neither says anything. Yachi stops flinching and watches.
 - **Receive drill:** Nagi on the end line calling passes, every third one himself; one look at the whole far side, then only Ukai (chest square, arm straight): *Straight down the middle. At me.* Pass to Suga: "Nice." **Ennoshita (KEEP):** "You go still. Right before. Every time." "Do I?" "Thought you didn't know. I watch a lot, from the line." Nagi: at Seijoh he thought the stop belonged to the eye; today the eye hadn't fired once. Notebook, the Nekoma page from May under *What does he see now?*: *I go still before every read. With the eye or without. Every time. Ennoshita saw it from the line. / So Kenma will.*
 - **Thursday library:** Takeda-sensei's practice paper **47** (Wednesday's 44 is in ch 39); English for Suga, eight out of ten.
-- **Friday lunch (canon, theirs):** Hinata shouts "YACHI-SAN!" and talks to her by the window outside 1-5; through the door Nagi hears Yachi: "*But I'm just Villager B! The one at the back of the school play!*" and Hinata: "*I was a VILLAGER too! At my junior high it was just me for ages!*" ... "*So you GO anyway!*" Nagi goes to the library. (Nagi's old "eight years, Villager B" thought cut: the moment is theirs.)
+- **Friday lunch (canon, theirs; Yachi's short scene, Nagi not in it, Dec 17):** Hinata shouts "YACHI-SAN!" down the corridor and all of 1-5 turns to look; she goes out so they'll stop. By the window: "Kiyoko-san says you said yes!" "I said yes... she was so beautiful... a poster people would look at, and give money to." Form for her mother's seal; "My mother runs her own company. She never does anything halfway. I'm not that kind of person." "I'm just Villager B! The one at the back of the school play! The one who says 'Oh no, a dragon!' and runs off and never comes back!" Hinata: "I was a VILLAGER too! At my junior high it was just me for ages! No team! I practiced with the girls' club and the ladies at the community center!" "...And then?" "And then there was a tournament, so I went! You can't be anything if you stay at the back! So you GO anyway!" Back at her desk she takes out the sketchbook under her textbooks and turns to a clean page (seeds Monday's poster). Nagi's old through-the-door overhearing cut.
 - **Sunday, July 1, Mom's exam (FAMILY, NEW):** Nagi up at 4:14 as every day; he set the rice cooker himself the night before; salt on wet hands; his rice balls come out with corners; a salted plum in the third (she likes them; it splits). At 4:40 Mom in her cardigan: "They're square." "I made them." She eats one at the table, checking her pencil case twice, wraps the other three in the blue cloth, leaves at seven; exam at ten in Sendai. Evening: the cloth folded on the counter, empty. "How was it?" "I don't know yet. The results come at the end of the month." She sits at the table without her book. (Her pass is told on the camp call, ch 48.)
 - **Monday poster (canon):** black crow cut out of shadow, wings wide, the gym in thin lines, *KARASUNO HIGH SCHOOL VOLLEYBALL CLUB / Please support our journey.*, donation box by the office, dates of the two trips; every feather with its own edge; it looks to Nagi like the margin crow grown big. Yachi head down on her desk, bandage on her left thumb ("Don't. Please. Thank you. Don't."). At practice: tracksuit a size too big, clipboard; registration form to Takeda-sensei with **her mother's red seal**, a little crooked; Daichi introduces her; "I'm Yachi! I'll do my best! Please take care of me! I don't know anything! Sorry!" Tanaka and Noya cry ("A second... manager..."); Daichi: "Don't cry at her."
 - **Exams (H-062):** Tuesday to Thursday, mornings, home at noon; **the gym locked from Tuesday.** Tuesday: Nagi's verb endings before anyone else is up; Mom making round rice balls as every morning since April. Math and English Tuesday. Wednesday 1 p.m.: Suga's last practice paper, **51**; "when the subject goes, look at the verb, and ask who's lower... Listen for who's bowing." (*mōsu*). Thursday, second period, 1-5: grammar eleven of fifteen sure; the courtier and the old priest; *mōshikeru*; changed two answers. Yachi's three pencils.
 - **Results, Friday, July 6, the last day of exam week, the day before the bus (H-064):** Math 94, English 98, **Classical 58** (*Subjects in the passage much improved.*). Into the inside pocket with the permission form Dad put there **nearly a month ago** (Sat June 9; H-063, KNOCK_ON #19). **Tanaka: Classical 31, passed; Noya: 34, passed** (practice papers in ch 39 were 32 and 29). "Saeko-nee and Ennoshita made us do it till two in the morning!" Narration: "Saeko was his big sister, the one who did the voices." (first time the name is on the page; ch 39 had "Ryu's sister" and "my sister"). On Nagi's 58: "...That's private."
 - **Corridor (H-060, canon fail, theirs):** Hinata's wail from the doorway of 1-1 at the far end, paper circled twice; Kageyama halfway along out of 1-3. "...English." "...Japanese. Reading." Ten meters apart.
-- **KNOCK_ON #20, step 2 (Ganesh's order):** on the ground floor the staff-room door is open for the heat; at the far end Takeda-sensei stands in front of the vice principal's desk with two test papers, bows low and stays down; the vice principal takes his glasses off. Nagi hears nothing and doesn't stop. (Seeded by ch 39's lit window; ch 41 has Takeda-sensei and Ukai on the bus and Tanaka's hopeful line.)
+- **KNOCK_ON #20, step 2 (Ganesh's order), moved off Nagi's page (Dec 17, Ganesh: Nagi isn't everywhere):** Takeda-sensei goes to the vice principal on Friday after the results, before the make-up, but nobody in this chapter sees it. Nagi goes straight down the stairs and out. The reader meets it only through its result in ch 41: the rule bent overnight, Takeda-sensei's call to Daichi about a car, and the vice principal's message carried by Kageyama ("Just this once.").
 - **Hook:** bus at six, make-up at nine; tomorrow Suga sets, no quick, no Hinata pulling two blockers; "two empty places in the lineup, and Ukai would have to fill them with somebody." (Nagi's old "wanted to be one of those hitters" cut: it read as gain from their fail.)
 - Numbers as words except marks (47, 51, 58, 94, 98, 31, 34), clock times and class labels. Glossary words used: onigiri not used (rice balls), *mōsu* / *mōshikeru* glossed in the scene, -nee. Already explained earlier: melon bread, the family seal (ch 37), the make-up test (ch 37), the quick, the antenna.
 
