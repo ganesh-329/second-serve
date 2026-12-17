@@ -14,7 +14,7 @@ All seventeen chapters are the old 20 to 36, moved up one number. Two of them go
 - **Ch 32 and 34:** Nagi sees the blockers' eyes drop to Hinata's feet only as the pass goes up. At dinner he says "One second before, from the bench. Too late to say." Kageyama: "It was the right set."
 - **Ch 33 and 34:** Nagi sits on Oikawa's look at the gap because he wanted to see it once more to be sure. He tells Ukai at the dinner, and Ukai owns his own call and makes the hand-up rule.
 - **Ch 36:** a real eye exam with Mom, as you asked. The doctor checks each thing and says what she found: double vision, then lost depth from tired eye muscles; the nosebleed is a separate dry-air bleed; no MRI, with a same-day rule. Heavy eyes come first, so he stops there. There's also a short Satoshi scene: rehab, alone.
-- **Ch 37:** The strict exam rule stands: fail and you sit the make-up and don't come to Tokyo (your Dec 17 call). In Arc 3 they fail, pass the make-up, and then Takeda-sensei asks the vice principal; Saeko drives them. Ukai sets light work until the Monday before exam week, and those weeks become the new ch 38. Shimada and Takinoue come to the gym door, and there's a new Satoshi scene: the summer a club came to watch him.
+- **Ch 37:** The strict exam rule stands: fail and you sit the make-up and don't come to Tokyo (your Dec 17 call). In Arc 3 they fail, Takeda-sensei asks the vice principal before the make-up, he and Ukai leave on the bus with the team, and Saeko drives the two once they pass. Ukai sets light work until the Monday before exam week, and those weeks become the new ch 38. Shimada and Takinoue come to the gym door, and there's a new Satoshi scene: the summer a club came to watch him.
 
 ## Threads that moved
 
@@ -31,6 +31,6 @@ Every Arc 2 audit finding is fixed: zero open, of any severity (`planning/rewrit
 
 ## Left for Ganesh
 
-- Answered Dec 17: ch 37 keeps the strict rule, and Takeda-sensei's ask moves to Arc 3 (KNOCK_ON #20). Also on Dec 17 you asked to drop the doctor's athletes comparison in ch 36, so the exam is back to the earlier version.
+- Answered Dec 17: ch 37 keeps the strict rule, and Takeda-sensei asks the vice principal in Arc 3, before the make-up (KNOCK_ON #20). Also on Dec 17 you asked to drop the doctor's athletes comparison in ch 36, so the exam is back to the earlier version.
 
 I'm waiting for your reading notes before starting Arc 3.

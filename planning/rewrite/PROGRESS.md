@@ -102,3 +102,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Arc 2 checks (Step 3): recheck file (every H-ID fixed, zero open), reader-pass fixes in ch 21, 24, 26, 29, 30, 31, 32, 33, 34, 36 and 37, bible Arc 2 table and handoff updated, upstream eye-cost lines fixed (this commit). Step 4: ARC_2_FOR_GANESH.md written; waiting for Ganesh's reading notes (c55550c and the next commit).
 - Ganesh's ch 36 note: the doctor's athletes comparison for Mom (the tired kind and the injured kind), with sources in DECISIONS.md (this commit).
 - Ganesh's calls: ch 37 back to the strict make-up rule (ask moves to Arc 3, KNOCK_ON #20); ch 36 athletes comparison taken out (back to 875cc9b) (this commit).
+- Prompt 05 Arc 3 run started Dec 17 (Ganesh's go, relayed). Make-up order fixed in every note first (KNOCK_ON #20) (this commit).

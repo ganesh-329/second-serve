@@ -39,7 +39,7 @@ Arc 2 is chapters 21 to 37 in V2 numbers, all in `arc2.md` on `rewrite/v2`. Line
 | H-055 | Min | 34, 35 | Fixed | ch 34: at dinner Nagi says only that he saw it too late; Hinata's eyes-open ask comes from his own memory (ch 35). Ganesh's 03 call. |
 | H-056 | Min | 36, 37 | Fixed | ch 36 gives the message in gist; ch 37, 6543: "Only that it's after exams." and the full message match it. |
 | H-057 | Min | 37 | Fixed | ch 37, 6573: "He'd fought his way back into the math since April, one evening at a time." |
-| H-058 | Min | 37 | Fixed (Arc 2 part) | Ganesh's Dec 17 call: ch 37 keeps the strict rule ("If you fail, you sit the make-up, and you don't come to Tokyo.") and Ukai's "Anybody sitting a make-up is somebody I can't use."; Takeda-sensei's second visit and the drive talk are cut. Arc 3 part (the ask after they pass, Saeko drives) is KNOCK_ON #20. |
+| H-058 | Min | 37 | Fixed (Arc 2 part) | Ganesh's Dec 17 call: ch 37 keeps the strict rule ("If you fail, you sit the make-up, and you don't come to Tokyo.") and Ukai's "Anybody sitting a make-up is somebody I can't use."; Takeda-sensei's second visit and the drive talk are cut. Arc 3 part (Takeda-sensei asks before the make-up; the team leaves with him and Ukai; Saeko drives the two once they pass) is KNOCK_ON #20. |
 | H-059 | Maj | 37, 38 | Fixed (Arc 2 part) | ch 37, 6671: Ukai's "Light practice from Monday... until the Monday before exam week. Then we'll see." The weeks between get their own chapter, the new ch 38 "Light work" (Arc 3 run). |
 | H-106 | Min | 34, 35, 37 | Fixed (Arc 2 part) | The shrine stays on his hill (ch 34, 5545, the walk home with Dad); the school path has its own landmark, the bike sheds (ch 35, 5718; ch 37, 6565). Ch 39 and 43 belong to Arc 3. |
 
