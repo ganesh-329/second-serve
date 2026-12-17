@@ -7654,7 +7654,7 @@ Nagi looked. Yaku, small and sharp, was taking a half step to his left before ev
 
 "I'm bench." Ennoshita moved his towel to the other knee. "We have time."
 
-Nagi wrote it down. Then he wrote the rest of it, the things the bench let him see. Kuroo's hands at the net, open early, steering instead of stopping. Kenma's sets, low and quiet and always a little different. The way Nekoma's whole back row shifted one step every time Kenma touched the ball, as if they were tied to him with string.
+Nagi wrote it down. Then he wrote the rest of it, the things the bench let him see. Kuroo's hands at the net, open early, steering the ball back to his own defense. Kenma's sets, low and quiet and always a little different. The way Nekoma's whole back row shifted one step every time Kenma touched the ball, as if they were tied to him with string.
 
 Asahi swung at a ball on the left and Yaku got nothing on it. The next time, four points later, Yaku got a hand on it.
 
@@ -7692,11 +7692,13 @@ Nagi's pen stopped.
 
 Kenma had found the problem in one timeout and handed it to the one player who would chase it without getting bored.
 
+Yamamoto's serve went at Tanaka twice running. The second pass went off the net, and Nekoma put it away.
+
 "Kiyose."
 
 Ukai kept watching the court.
 
-"Tanaka's rotation. Receive first, then swing."
+"Tanaka's rotation. Yamamoto's serving at Tanaka. Take the pass off him. Receive first, then swing."
 
 "Yes, Coach."
 
@@ -7754,7 +7756,7 @@ It was the same flat look as before the match. Only this time it didn't move on.
 
 Nagi noticed the change two rallies later, and by then it was too late.
 
-Kenma's sets got slower. One beat. Maybe less. He'd catch the ball in his hands and hold it just a little longer than he needed to, his eyes down, and in that little extra time Nagi's head would turn to check the hitters.
+Kenma's sets got slower. One beat. Maybe less. He got under the ball early and waited with his hands up, still, so it reached him a beat later than Nagi expected. His face gave nothing away. In that little gap Nagi's head would turn to check the hitters.
 
 Then the ball would go to the spot he'd just looked away from.
 
@@ -7776,19 +7778,19 @@ Daichi dug Yamamoto. Kageyama set Asahi. Kuroo got a hand on it and it came back
 
 Nagi's head was turning.
 
-Setter. Middle. Kuroo. Yamamoto's run. Inuoka. Yaku. Setter again. Twelve snapshots in about five seconds, every one of them sharp and every one of them saying something.
+Setter. Middle. Kuroo. Yamamoto's run. Fukunaga. Yaku. Setter again. Twelve snapshots in about five seconds, every one of them sharp and every one of them saying something.
 
 Then the gym went quiet, and for one long second Nagi saw all of Kenma at once. The ball was coming down out in front of his forehead, where a setter takes a ball he means to push forward, and his face gave away nothing at all.
 
 A blink before his hands moved, Nagi knew Kenma was going to set the ball left, to Yamamoto, who was coming in from behind the line on the left. He was as sure of it as he'd ever been of anything.
 
-But his last snapshot had Kenma's shoulders square to the net. The snapshot said dump. The eye said left.
+But his last snapshot had Kenma's shoulders turned to the right. The snapshot said Kuroo, on the right. The eye said left.
 
 Two answers. Both of them his. Both of them true a moment ago.
 
 His feet stopped.
 
-He stood there on a varnished floor that squeaked under every other pair of shoes in the gym, and watched the ball go exactly where the eye had said, to Yamamoto on the left, and watched Yamamoto hit it into the empty floor two meters to his right, where he should have been.
+He stood on a varnished floor that squeaked under every other pair of shoes in the gym. The ball went exactly where the eye had said. Yamamoto hit it into the empty floor two meters to Nagi's right, where he should have been.
 
 The whistle went.
 
@@ -7802,11 +7804,11 @@ Nagi looked down at his feet. A clean base, set two meters from where the ball h
 
 ---
 
-Tanaka came back in at a jog. He hit Nagi on the back as he passed, once, lightly, and went to his spot.
+Tanaka came back in at a jog. He hit Nagi on the back as he passed, once, lightly.
+
+"Sit. Breathe. You're going back on," said Ukai.
 
 Nagi sat down on the bench.
-
-He put his hands flat on his knees.
 
 For exactly one breath he didn't do anything at all. The gym was very loud. Somebody in red was yelling "NICE KENMA!" and Kenma was pretending he hadn't heard it. Nagi's eyes stung at the corners, less than they had in the three on three, and he blinked it away.
 
@@ -7828,7 +7830,7 @@ He wrote down what had gone wrong.
 >
 > Eye fired on top of the scan. 2 feeds. Different answers. Body picked neither.
 >
-> Kenma saw the checks and set into them. He holds the ball for 1 beat to make me look.
+> Kenma saw the checks and set into them. He waits 1 beat to make me look.
 
 He read it back. Then, under it, slowly:
 
@@ -7860,7 +7862,7 @@ Nagi wrote that down too.
 
 On the court, the set went the way Kenma wanted it to.
 
-Hinata started reading Kenma's sets, because Hinata could read anything if it ran fast enough. So Kenma stopped setting. He dumped the ball himself, soft little tips into the holes, again and again, until Karasuno's front row didn't know whether to jump or wait.
+Hinata started reading Kenma's sets, because Hinata could read anything if it ran fast enough. So Kenma set wherever Hinata wasn't, soft and late, and whenever Kenma was in the front row he tipped the ball over himself into the holes, until Karasuno's front row didn't know whether to jump or wait.
 
 18 to 18.
 
@@ -7910,7 +7912,7 @@ Ukai walked past him on the way to the end line, and stopped.
 
 He kept his eyes on the court, the way he always did.
 
-"Set 2," said Ukai. "Same rotation. Same call. You go in when I say."
+"Set 2," said Ukai. "Same call. You go in when I say."
 
 He walked off.
 
@@ -7922,6 +7924,7 @@ He wrote one word in it.
 
 **Continuity (ch 18)**
 
+- Rewrite Dec 17 (prompt 05, LIGHT; this is new ch 19 after the Arc 1 renumbering, card planning/rewrite/cards/ch19.md): before 13-11, "Yamamoto's serve went at Tanaka twice running. The second pass went off the net, and Nekoma put it away."; Ukai's sub with its reason (UKAI.md, Yamamoto not Yaku): "Tanaka's rotation. Yamamoto's serving at Tanaka. Take the pass off him. Receive first, then swing." Bench notes: Kuroo's hands "steering the ball back to his own defense". H-025: Kenma never holds the ball; he "got under the ball early and waited with his hands up, still, so it reached him a beat later than Nagi expected." 14-13 dump (Kenma front right), 14-14 back-row set; at 14-15 Kenma is back row (he served), so the stale snapshot is "Kenma's shoulders turned to the right. The snapshot said Kuroo, on the right. The eye said left."; checks list "Fukunaga" (not Inuoka, back row). Tanaka back in with no "went to his spot"; Ukai: "Sit. Breathe. You're going back on." (the reason for the 14-15 sub-out); "hands flat on his knees" cut. Notebook: "He waits 1 beat to make me look." Later in the set Kenma "set wherever Hinata wasn't, soft and late, and whenever Kenma was in the front row he tipped the ball over himself" (no back-row dumps). End: "Set 2," said Ukai. "Same call. You go in when I say." ("Same rotation" cut: ch 20 sends him in for Asahi, a new rotation). Older bullets below that quote "holds the ball for 1 beat", "shoulders square", "dumped the ball himself" or "Same rotation" are superseded.
 - Canon covered (set 1): Inuoka calls Hinata short ("I'm not, I just noticed"), Kenma serves first at Asahi, the opening super quick point, Asahi's spike that Yaku misses then touches, Tsukishima's line about Yaku touching a spike he'd seen once, Hinata's missed serve, Tanaka's spike past Yamamoto, Karasuno 12-9, Nekomata's timeout, Kenma assigns Inuoka to Hinata, Inuoka falls for the decoy then gets fingertips on the quick, Hinata reads Kenma so Kenma dumps, 18-18, Nekoma 24-22 set point, Hinata asks for the next one, Inuoka blocks the quick clean, Nekoma 25-22.
 - Invented or unverified: Takeda's "Battle at the Garbage Dump" explanation on the bench (the name is canon; who explains it in this match is unverified); the libero swap detail; Yaku stopping at Karasuno's bench; Kenma and Kuroo's towel exchange.
 - Nagi subbed in for Tanaka at 13-11 ("Tanaka's rotation. Receive first, then swing."). Left foot turned out again; Ukai saw; Nagi set it straight.

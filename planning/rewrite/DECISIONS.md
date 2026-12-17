@@ -209,3 +209,8 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **Satoshi's first number is 14**, given by an unnamed coach at fifteen, April. Options: (a) the number matters (5 from the start), (b) a throwaway number and the notebook carries the weight, (c) no number shown. Chose (b): 5 stays his university number (ch 1, ch 54), and the inside cover is the beat.
 - **Noticers rationed:** "That's three, after Oikawa and Ennoshita." cut from the notebook (CORE habit 1); Kuroo stays a joke, Kenma's look stays.
 - **Length about 2,000.** The card's 2,800 was a ceiling; nothing added to reach it.
+
+### Ch 19 (LIGHT), Dec 17
+- **The freeze's stale read must be legal.** The log has Kenma back row at 14-15 (he served after the 14-13 side-out), so a dump was impossible and an analyst would know it. The two answers are now "Kuroo, on the right" (snapshot) and "left" (the eye). The later "dumps again and again" became sets away from Hinata plus tips only when Kenma is front row.
+- **Ukai's two reasons said on the page:** in, "Yamamoto's serving at Tanaka. Take the pass off him." (with Tanaka's two bad passes shown first); out, "Sit. Breathe. You're going back on." The set 2 line drops "Same rotation" (ch 20 puts him in for Asahi).
+- **H-025 wording:** Kenma gets under the ball early and waits, so it reaches him a beat later than Nagi expects; the ball is never held.

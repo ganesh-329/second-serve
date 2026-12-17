@@ -10,7 +10,7 @@ Canon [wiki: The Neko-Karasu Reunion; Rival]: Kenma serves first, the quick make
 
 ## Set 1 (ch 19): 22-25
 Kenma serves; 1-0 the quick. Karasuno go up 12-9; Nekomata's timeout; Kenma gives Inuoka one job (Hinata). At 13-11 Ukai: "Kiyose. Tanaka's rotation. Receive first, then swing." and the reason, "Yamamoto's serving at Tanaka. Take the pass off him." Nagi in for Tanaka at P6. 13-12 Nagi passes, Kuroo blocks Asahi; 14-12 Nagi's back-row hit down the line past Yaku (Nagi behind the three-meter line); side-out, Nagi slides to the back left; **14-13 Kenma's dump, 14-14 Kenma sets the back row, 14-15 Yamamoto from behind the line while Nagi's feet stop (H-025).** Ukai: "Kiyose. Out." Tanaka back; "Sit. Breathe. You're going back on." Then 18-18, 20-21, 22-24, 22-25.
-- **H-025 / MAT1-05:** Kenma never holds the ball (rule 9.2.2). He gets under it late and holds his hands up a beat before it arrives. Notebook: *He waits 1 beat to make me look.*
+- **H-025 / MAT1-05:** Kenma never holds the ball (rule 9.2.2). He gets under it early and waits with his hands up, still, so it reaches him a beat later than Nagi expects. At 14-15 Kenma is back row (he served), so Nagi's stale snapshot says Kuroo, never dump. Notebook: *He waits 1 beat to make me look.*
 - Log: logs/ch19_nekoma_set1.log. Result: 3500 orders fit (counted up to 1000); no errors.
 
 ## Set 2 (ch 20): 23-25
