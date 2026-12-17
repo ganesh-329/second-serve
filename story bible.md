@@ -11,6 +11,7 @@ Ganesh's standing decision (Dec 14, 5:30 PM IST; source: `CORE_SHO_AND_EYE.md` i
 - Nagi got it the moment the volleyball hit his face in ch 1, along with his memories of Satoshi's life. Nobody knows why it came, and the story never explains it: that part stays mystical. Satoshi never had it. It's an upgrade that came with the second chance.
 - What it does is grounded. It's a zone, a hyper-concentrated state like the one good athletes have, but in Nagi it goes further than in normal adult players. In it his vision becomes extraordinary, and he sees the tells a beat early. It's the IQ, vision and talent that can't normally be taught, on top of what he read and studied in eight years as an analyst cum scout. He's still improving, so he's a cut above the rest.
 - It drains his stamina. His body is still developing, so he can't hold it for a full match until his stamina improves and he grows up. Even then it puts big mental pressure on him. So he uses it occasionally and practically, on the rallies that matter.
+- How the cost shows (Ganesh, Dec 17): his eyes go heavy, never sting or burn; the mental pressure is a headache; high-intensity use is a stamina drop.
 - It never leaves him bleeding or out of a match. The ch 30 nosebleed is the one time he pushed it too far, and after that it's part of him.
 - The first time he uses it, he freezes (ch 5). Before nationals it's a probability event: sometimes it fires, sometimes it doesn't, even when he wants it (ch 53, Akaashi at 7-8). At nationals it becomes active control: he wishes, and it comes.
 - Because he spends it carefully, what the team sees most is his steady presence: even under pressure he coordinates with his teammates calmly. That's the seed for him becoming captain.
@@ -539,11 +540,15 @@ Pulled from the Haikyuu fandom wiki. Rows marked \[U\] couldn't be confirmed on 
 | --- | --- |
 | Miyagi / Sendai | Home prefecture; prelims at Sendai City Gymnasium. 1 Spring High spot |
 | Karasuno gym | Boys' club uses the Second Gymnasium |
-| Sakanoshita Market | Ukai family's shop near school; Keishin works the counter |
+| Sakanoshita Market | Ukai family's shop at the foot of the school hill; Keishin works the counter. Meat buns are 120 yen, every time. The team runs a tab: when Nagi pays back his forty yen from April, Ukai pushes the coins back with "Tab." (ch 54) |
 | Inter-High | Summer national tournament; prefecture prelim winner goes |
 | Spring High (Haruko) | January nationals at Tokyo Metropolitan Gymnasium; best of 3 until semis, best of 5 after |
 | Golden Week camp | Karasuno's spring camp, leads into the Nekoma practice match \[U\] |
-| Fukurodani Academy Group | Nekoma, Fukurodani, Shinzen, Ubugawa; Karasuno joins summer camps |
+| Fukurodani Academy Group | Nekoma, Fukurodani, Shinzen, Ubugawa; Karasuno joins summer camps. The group's name stays; trip 1 is hosted at Nekoma High (H-065) |
+| Tokyo trip 1 | Sat Jul 7 to Sun Jul 8, 2012, at Nekoma High; Karasuno lose seven of eight games; the penalty is a flying-fall dive (ch 41 to 43) |
+| Shinzen camp | Shinzen High, Saitama; the bus leaves at midnight; the camp ends Sat Jul 28, 2012; every lost game means a run up the hill (ch 45 to 54) |
+| Weight room | Under Karasuno's old gym; a squat rack from about 1990 (ch 53). Opens Mon Jul 30, 2012, at seven in the morning ("Monday. Seven in the morning.", ch 54); Arc 4's room |
+| Nagi's hill | The climb from school to Nagi's house, with the shrine on it (H-106). The neighbourhood festival poster at the shrine is for the August festival with the singing stage (Dad's want) |
 | Miyagi rookie camp | 1st-year camp at Shiratorizawa; Hinata crashes it as a ball boy |
 | All-Japan Youth camp | Ajinomoto National Training Center, Tokyo; Kageyama invited |
 | V.League | Japan's pro league |
@@ -578,17 +583,17 @@ These are the story's own rules. Canon never overrides them, and they never over
 | Field | Value |
 | --- | --- |
 | Name | Kiyose Nagi (renamed from Kiyose Sho, Ganesh, Dec 17). Nagi (凪) is a dead-calm sea, the stillness when the wind drops; it fits his habit of going still before a read (ch 40, ch 42). Never explain the meaning or that link in the prose. |
-| Past life | Matsumoto Satoshi, 29. College ace (outside hitter, wore #5), ACL tear at 20, a year of rehab, then 8 years as a V.League video analyst (Dec 12). Died at his desk at 3:14 a.m. rewinding match tape |
+| Past life | Matsumoto Satoshi, 29 (born January 1995, died February 2024). An orphan, in a children's home from about age three (ch 17). A sports recommendation took him to a Kansai-league university; college ace (outside hitter, wore #5), 198 cm. He hid three months of knee pain; the knee (ACL tear) went in spring 2015, at 20, about two months after a spring invitational in a gym in Sendai. A year of rehab, alone, then eight years (from 2016) as a V.League analyst cum scout, after the scout of a club that had watched him called (Dec 12; SATOSHI.md, approved Dec 17). Died at his desk at 3:14 a.m. rewinding match tape. The university, the club and the people in his life are never named; nobody from his life exists in Nagi's world, and after the one search in ch 6 nobody looks him up |
 | Awakening | At 15, a stray volleyball hits Nagi square in the face at Karasuno. Satoshi's memories come back, along with a strange, burning love of volleyball |
 | Before the hit | An ordinary kid who played soccer for a year, swam until 10 and did some kendo, quit every sport by 12, and never cared about volleyball |
 | After the hit | One person with both lives in his head: Nagi's 15 years and Satoshi's 29. His family is his own, and he knows them |
 | Age / school | 15, Karasuno 1st year, class 1-5 (Yachi's class) |
-| Height | 187cm, still growing (1 cm under Tsukishima; Ganesh, Dec 12) |
+| Height | 187 cm in April (1 cm under Tsukishima; Ganesh, Dec 12); 188 at the end of July (*188. Jul.*, ch 54); 190 by nationals. Only the family knows the numbers (Dad's pencil on the door frame). See Player heights |
 | Position | Sub ace until Nationals, rotation sub for Asahi and Tanaka (also Tsukishima or Hinata when needed, never Daichi or Kageyama), takes back-row receive, all-rounder goal |
 | Jersey | 13 (1 to 12 are taken) |
 | Family | Warm, loving mother and father; little sister Kiyose Mio (10); house a short walk from Karasuno |
 | Anime brain | Satoshi grew up on Naruto, One Piece, Bleach, Gintama and more. Haikyuu doesn't exist in his world, and he never saw Kuroko or Blue Lock, so he has no idea what his eyes are |
-| Dream | Pro, national team, best player in the world |
+| Dream | Pro, national team, best player in the world. It was Satoshi's first: at fifteen he wrote the three lines on the inside cover of his first notebook and showed nobody (ch 18). Nagi doesn't say it out loud in Arcs 1 to 3; Arc 4 decides when (SATOSHI.md) |
 
 ### Player heights (cm)
 
@@ -655,7 +660,7 @@ Modeled on Lloyd Frontera from The Greatest Estate Developer.
 
 Nagi never learns the name. The name is an author's label for planning only; since Nov 22 it never appears in a chapter or after one. In the prose it's just something his eyes do.
 
-**User, Oct 30:** the eye is pure talent, not a debuff. It works like any muscle: the more he uses it, the more it adapts, and as his body and training catch up it becomes his to control. The early burning is a body meeting a new demand, and it fades. (Dec 14, CORE: what stays is the stamina cost and the mental pressure, and control comes only at nationals.) Nobody treats it as shocking, and Nagi never announces it; it shows as his play changing, as he becomes an all-rounder. Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See "Eyes as a weapon".
+**User, Oct 30:** the eye is pure talent, not a debuff. It works like any muscle: the more he uses it, the more it adapts, and as his body and training catch up it becomes his to control. The early heavy eyes and lost depth are a body meeting a new demand, and the depth loss fades (Ganesh, Dec 17: heavy, never burning). (Dec 14, CORE: what stays is the stamina cost and the mental pressure, and control comes only at nationals.) Nobody treats it as shocking, and Nagi never announces it; it shows as his play changing, as he becomes an all-rounder. Planning labels only, never in prose: *Elite Observational Genius* for the eye, *Long-Term Strategic Scrutiny* for Meta Vision. See "Eyes as a weapon".
 
 **Ganesh, Dec 12 (updated Dec 14 by CORE):** the eye gives Nagi an edge, a cut above the rest, never a superpower. Before nationals it's a probability event: sometimes it comes when he asks, sometimes it doesn't. It always draws on his stamina and puts pressure on his head, so he can't hold it for a whole match while his body is still growing. Active control comes at nationals. What comes after Arc 3 is future planning, kept in `planning/reviews/eye_and_sho/design.md` under "Future (after Arc 3)".
  
@@ -664,8 +669,8 @@ Growth in plain terms (Nov 22 and Dec 10: the old ladder's levels, from "Full aw
 | When | What it does | Cost / limit |
 | --- | --- | --- |
 | Ch 1 to 4 | Nothing yet. Satoshi's analyst habits only (film brain) | None |
-| 3v3 (ch 5) to ch 36 | Fires on its own, rarely: for about a second he takes in one player all at once and knows the next move a blink ahead. Can't be called. Misses Hinata's 1st quick, digs the cut-across | Unreliable; Nagi can't plan around it, so Ukai can't either. Burning eyes and lost depth when he forces it (ch 30) |
-| Arc 3 | Fires more often, mostly on players he has studied; holds for 2 or 3 rallies; an ask can still fail (ch 53) | Stamina (heavy legs, as after a long set); the eye soreness fades |
+| 3v3 (ch 5) to ch 36 | Fires on its own, rarely: for about a second he takes in one player all at once and knows the next move a blink ahead. Can't be called. Misses Hinata's 1st quick, digs the cut-across | Unreliable; Nagi can't plan around it, so Ukai can't either. Heavy eyes, a headache and lost depth when he holds it (ch 30) |
+| Arc 3 | Fires more often, mostly on players he has studied; holds for 2 or 3 rallies; an ask can still fail (ch 53) | Stamina (heavy legs, as after a long set); heavy eyes after hard use (ch 41, 50, 51, 53); the depth loss is gone by the check-up (ch 45) |
 | End of Arc 3 to nationals | He invites it in calm moments on studied players; sometimes it doesn't come. Used occasionally, on the rallies that matter | Stamina and mental pressure; can't hold it for a whole match; the read comes later and less sure when he's worn out |
 | Nationals and after | Active control: he wishes, and it comes (CORE). Grows only as far as training on the page earns. Planned in `planning/future/` | Still stamina and mental pressure; no power scaling |
  
@@ -738,7 +743,7 @@ Ganesh's answers to the full review (`planning/reviews/full_review/`, SUMMARY.md
 - Ch 41: Narita gets one line when he goes in for Hinata.
 - Ch 41 to 52: Suga gets one small beat at camp (he hasn't given up the spot).
 - Ch 45: only the ch 45 laugh is thinned; the other laughs, ch 51's included, stay.
-- Tsukishima: one passing beat for Nagi (Yamaguchi's raised voice, Tsukishima's flat answer, Nagi walks on). The full moonrise scene, with Akiteru, stays for the later Tsukishima POV chapter (FUTURE).
+- Tsukishima: one passing beat for Nagi (Yamaguchi's raised voice, Tsukishima's flat answer, Nagi walks on). The full moonrise scene, with Akiteru, stays for the later Tsukishima POV chapter (FUTURE). (Dec 17: the passing beat became Yamaguchi and Tsukishima's own short scene behind the dorm, with Nagi not there; Tsukishima's only line to Nagi is at the side door: "You dug one ball.", ch 46.)
 - Ch 48: a line shows that Nagi told Ukai first before trading Akaashi the tells.
 - Ch 51: Tanaka claims the face lie once, in his own words. The face lie is his beat.
 - Ch 52: one line where Konoha or Komi covers for Bokuto's sulk.
@@ -759,7 +764,7 @@ The user's call: the fic had turned into canon with a guy on the bench. Every ch
 **What stays from canon**
 
 - Who people are: personality, voice, history, relationships.
-- The big results the user picks. Arc 2: Karasuno beats Tokonami and Date Tech, then loses to Seijoh in 3 sets. Shiratorizawa wins Miyagi. Nationals: Karasuno reach the Spring High final and lose it (Ganesh, Dec 10).
+- The big results the user picks. Arc 2: Karasuno beats Tokonami and Date Tech, then loses to Seijoh in 3 sets. Shiratorizawa wins Miyagi. Arc 3: canon camp losses stand except the Shinzen flip (Karasuno win 25-23, ch 50); the camp final vs Fukurodani is lost 1 set to 2 (21-25, 25-23, 23-25, ch 52 to 53). Nationals: Karasuno reach the Spring High final and lose it (Ganesh, Dec 10).
 - A short protected list of moments that define someone else. They happen, and they stay with that person:
   - Asahi breaking Date Tech's wall (done, ch 26).
   - Oikawa decoding Hinata's spoken calls in set 1 and calling the early timeout on purpose to rattle Kageyama; Suga's hand signals as the fix (Ganesh, Dec 10).
@@ -799,6 +804,7 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 - **Never says:** anything about Satoshi. Anything about being scared of the bench.
 - **Shows it:** he's always holding something (bottles, a jacket, a towel, the notebook) when he's not playing. His hands go still when he's reading a court. When he wants something badly, he gets more polite.
 - **Arc 2 question:** will he stop watching and speak? (ch 29 and 30: yes, and he pays for it.) Arc 2 after that: was it smart, or was it the knee again?
+- **Arc 3:** he says things out loud. He tells Mio all of it, the scared hand too (ch 48); tells Ukai first, before the lie (ch 51); and when the analyst life is offered, says "I'd rather play." (ch 48). He is on court in all three sets of the final (ch 53). He doesn't see the gap between himself and the others: "I'm behind." "Behind who?" gets no answer (ch 54; GENIUS_GAP).
 
 ### Hinata Shoyo (canon)
 
@@ -883,23 +889,29 @@ Each entry is the thing under the voice: what the person wants, what hurts, what
 - **Wants:** her brother to keep doing the thing that made him come alive this spring. Also to win the pudding bet (four cups on Golden Week, then two on summer).
 - **Wound (unspoken):** before the hit, Nagi quit every sport by 12. Then he came home one day different. She checks his knees and forearms at the door when she thinks nobody sees. She's scared something will take it away again.
 - **Never says:** any of that. "Only if you quit. I said fair."
-- **Shows it:** frozen edamame for his arm. Standing on her seat. Sitting down when the crowd screams for the other team. Reads his wall count under the gas meter and gives it to him on the camp payphone (ch 16, 17). Moves the magnet to August without a word.
+- **Shows it:** frozen edamame for his arm. Standing on her seat. Sitting down when the crowd screams for the other team. Reads his wall count under the gas meter and gives it to him on the camp payphone (ch 16, 17). Moves the magnet to August without a word, and in ch 54 to January ("January."). Keeps her own notebook on him all summer and the eye's score in a column; names it "Observation Haki" (ch 54); gives him the new notebook, *NAGI 2*. Wins four puddings (ch 48, paid ch 54).
 
 ### Dad (fic)
 
 - **Wants:** Nagi safe and still playing, without fuss (from the page, Ganesh Dec 12).
 - Quiet. Folds the newspaper small. Sings a slow song alone after nine, with a high part he can't reach, and stops when the key turns (ch 16); asks for the jersey number and answers "13." (ch 17, 18). Looked up libero rules on his phone. Moved his fan to dry Nagi's jersey. Came to watch without telling anyone. Says "Mm."
+- **His own want (FAMILY.md, approved Dec 17):** to sing at the neighbourhood festival's singing stage in August. He hums it (ch 16), tells Nagi about it on a walk (ch 43: "You should." "Mm."), and practises in the garage every night with the door shut (ch 54). The stage itself is Arc 4.
 
 ### Mom (fic)
 
 - **Wants:** Nagi fed, rested and honest with the family (from the page, Ganesh Dec 12).
 - Up at 4:40 making onigiri. Rarely asks him straight out; when she does, he dodges, so she watches and asks around him. Notices everything. Covered plates, "Before the bath." (the note starts in ch 16, after he falls asleep in the bath).
+- **Her own want (FAMILY.md, approved Dec 17):** a work qualification exam on Sun Jul 1. Her exam book takes a corner of the kitchen table (ch 38), Nagi answers her starred questions (ch 39), makes her square rice balls on exam morning (ch 40), and she passes (ch 48: "I passed.", and a cake).
 
-**FUTURE (Ganesh, Dec 12):** give Dad and Mom each a want of their own, outside Nagi. Some chapters may change for it later.
+**Done (Ganesh, Dec 12; written Dec 17):** Dad and Mom each have a want of their own, outside Nagi (above; `planning/rewrite/design/FAMILY.md`).
 
 ## POV chapters
 
-**User, Nov 13:** surprise POVs may now come before ch 31 too (old ch 12, now ch 15, becomes a Suga POV). Give each POV its own motive and a perspective the main narration can't provide.
+**User, Nov 13:** surprise POVs may now come before ch 31 too. (The planned Suga POV for ch 15 was dropped; ch 15 stayed in Nagi's POV, Dec 4.) Give each POV its own motive and a perspective the main narration can't provide.
+
+**POV chapters in the book (V2, Dec 17):** ch 7 "The sixth spot" (Ennoshita), ch 22 "Don't wave goodbye" (Yamaguchi), ch 31 "The rail" (Mio), ch 35 "The key" (Tanaka), ch 42 "Read" (Kenma), ch 47 "Hand up" (Ukai). Planned in Arc 4: ch 63 "Clipboard" (Takeda-sensei), ch 72 "The magnet" (Mio).
+
+**Short scenes of someone else's own, inside Nagi chapters (Nagi isn't everywhere, Dec 17):** ch 12 (Ukai finds the Golden Week sheet), ch 38 (Hinata and Kageyama ask Tsukishima to tutor them), ch 40 (Villager B, Yachi's; Takeda-sensei asks the vice principal), ch 43 (Hinata and Kageyama's fight, Tanaka breaks it up), ch 46 (Yamaguchi and Tsukishima behind the dorm). The POV pass (`planning/rewrite/POV_PASS_FOR_GANESH.md`) cut the places where Nagi overheard or watched a private moment that wasn't his.
 
 **User, Oct 30 (after ch 32):** no fixed schedule. POV chapters come as surprises, only when a moment really needs someone else's eyes, sprinkled along the way. Most chapters stay with Nagi. Never 2 POV chapters in a row. Ch 31 (Mio) is the model.
 
@@ -920,7 +932,7 @@ Ends with the Seijoh loss and the Tokyo invite. Nagi's thread from ch 29 to 30: 
 | --- | --- | --- | --- | --- |
 | 21 | Bracket | Nagi | Early May, after Golden Week. Daichi counts the bracket out for Hinata: one spot. Ukai: "Fifty a day. I'm counting." Nagi says only "Your feet, senpai."; Tanaka stares at his own feet for four days and makes "Foot lies. Hand tells the truth." his own (H-027). Ukai writes the first fifty on the clipboard and doesn't show it | Tanaka's line shot is his, found by him |
 | 22 | Don't wave goodbye | Yamaguchi | Sunday May 13 on Shimada's lot by the dock, set up on a Friday in April at the vending machine. The jump float toss; "Busy with what?" | Yamaguchi chooses something for himself |
-| 23 | Fly | Nagi | The weeks before the prelims: Tsukishima's blocking drill ("Your hands. They're early." "So are your eyes."); Ukai through the shop window with crossed-out lineups ("Buy your bun and go."); the eve of the prelims: Mom's thick exam book, "July", and Mio's pudding question | Everyone has their own exam coming |
+| 23 | Fly | Nagi | The weeks before the prelims: Tsukishima's blocking drill ("Your hands. They're early." "So are your eyes."); at Sakanoshita, Ukai turns his crossed-out lineups face down before Nagi reaches the register ("Buy your bun and go."); the eve of the prelims: Mom's thick exam book, "July", and Mio's pudding question | Everyone has their own exam coming |
 | 24 | First Official Serve | Nagi | Sat June 2, Tokonami. Ukai's plain circle. Nagi's pinch serve ("Serve the 4."): the first floats long because he arches back for the toss, the next two are clean. The late blocker seen from the rail. Mio's three puddings | His first official point is a serve somebody else taught him |
 | 25 | Iron Wall | Nagi | Date Tech set 1 (25-19). Aone's three back-row turns on the page; Hinata's quicks land while he's out. Ukai keeps Nagi off: "Not against that block. Not with your arms." Read blocking explained by Ukai | Knowing a thing from tape and seeing it live |
 | 26 | Ace | Nagi | Date Tech set 2 (25-22, canon). Asahi breaks the wall; Noya's foot save; Nagi in for Tanaka at 13-13 and tools the block off Tanaka's rule. Futakuchi in the hallway: "Nice last ball. Really annoying... Guess we're the ones who want a rematch now." Shimada names Nagi's toss drifting behind him | Asahi's day |
@@ -934,7 +946,7 @@ Ends with the Seijoh loss and the Tokyo invite. Nagi's thread from ch 29 to 30: 
 | 34 | Dinner | Nagi | Takeda-sensei's speech, the team crying over the food. Nagi says "One second before, from the bench. Too late to say."; Kageyama: "It was the right set." Nagi tells Ukai the gap tell; Ukai owns his call and makes the hand-up rule. Walk home with Dad; Mio's tell-all bet ("as long as you tell me after") | What Satoshi never had after a loss |
 | 35 | The key | Tanaka | Tanaka's POV, the mornings after: the line shot is his own; he can't find the beginner he met in April; Hinata's eyes-open ask comes from his own memory; "I'll put my hand up"; the bike sheds | Tanaka finishes what comes to him |
 | 36 | Stay | Nagi | Wed June 6, clinic with Mom: a real follow-up exam (pupils, eye movements, cover test, near point, the fly, the back of the eye); double vision, then lost depth explained; the nosebleed separate; no scan; light practice from Monday; heavy eyes come first, so stop there. A short Satoshi scene at the gate (rehab alone). The third years stay; Daichi: "We're staying. All of us. Through Spring High."; Asahi keeps the ace's spot "Till January." The notebook's new first page | What he'll do differently with the eye |
-| 37 | Invitation | Nagi | Thu June 7 to Sat June 9. Nekoma's Tokyo camp invite and the catch: exams. The strict rule: fail and you sit the make-up and don't come to Tokyo (it is there to make them work). In Arc 3 (Ganesh's order, Dec 17): Hinata and Kageyama fail; before the make-up, Takeda-sensei asks the vice principal, shown subtly; Takeda-sensei and Ukai leave on the bus with the team; the two sit the make-up, pass, and Saeko drives them to Tokyo. Ukai: light work until the Monday before exam week. Shimada and Takinoue at the gym door. A short Satoshi scene: the summer a club came to watch him. Mio meets Hinata and Kageyama; the form and Mom's seal. Ends on *Find out. Before he does.* | |
+| 37 | Invitation | Nagi | Thu June 7 to Sat June 9. Nekoma's Tokyo camp invite and the catch: exams. The strict rule: fail and you sit the make-up and don't come to Tokyo (it is there to make them work). In Arc 3 (Ganesh's order, Dec 17): Hinata and Kageyama fail; before the make-up, Takeda-sensei asks the vice principal, shown subtly (his own short scene at the end of ch 40); Takeda-sensei and Ukai leave on the bus with the team; the two sit the make-up, pass, and Saeko drives them to Tokyo. Ukai: light work until the Monday before exam week. Shimada and Takinoue at the gym door. A short Satoshi scene: the summer a club came to watch him. Mio meets Hinata and Kageyama; the form and Mom's seal. Ends on *Find out. Before he does.* | |
 
 POV chapters are not scheduled (see "POV chapters"). Use one when a moment needs it.
 
@@ -946,13 +958,13 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 
 - **The eye is pure talent, dug out. It is not a debuff.** The eye works like any muscle: the more he uses it, the more it adapts, and it becomes his weapon. The heavy eyes and lost depth were a body meeting a new demand for the first time. The depth loss fades with use; the stamina and headache cost stays (Ganesh, Dec 17).
 - **As his body and training catch up, the power becomes his to control.**
-- **Nobody, including Nagi, treats it as shocking.** No dramatic talk about burning eyes. He doesn't announce anything. **His play changes.** He is gradually becoming the all-rounder.
+- **Nobody, including Nagi, treats it as shocking.** No dramatic talk about his eyes. He doesn't announce anything. **His play changes.** He is gradually becoming the all-rounder.
 - **Ukai reads it as volleyball IQ:** elite anticipation, elite reaction, reading the game early. That interpretation keeps the eye secret without Nagi saying a word.
 - **Planning labels (never in prose; status cards are retired):** *Elite Observational Genius* (the eye) and *Long-Term Strategic Scrutiny* (Meta Vision: the analyst's habit of studying people across days and matches until their patterns are his).
 
 ### The doctrine
 
-1. **The talent adapts.** Each use conditions the eye. In Arc 3 the soreness fades, the eye fires more often, holds longer, and by the end he can invite it. When he asks, it often comes, and sometimes it doesn't (CORE, Dec 14); each ask draws on his stamina, and late in a long day it comes slower.
+1. **The talent adapts.** Each use conditions the eye. In Arc 3 the depth loss fades, the eye fires more often, holds longer, and by the end he can invite it. When he asks, it often comes, and sometimes it doesn't (CORE, Dec 14); each ask draws on his stamina, and late in a long day it comes slower.
 2. **The map and the eye grow together.** Long-Term Strategic Scrutiny (scouting, sound, memory, ruling options out) tells him which player matters; Elite Observational Genius shows what that player's body is about to do. *The map says which door. The eye says which hand opens it.*
 3. **Eyes can lie.** Once the map does the looking, his eyes are free to send false signals. He fakes the stillness opponents learn to read. That is the arc's showcase.
 4. **It shows on the court, never in speeches.** The reader sees the eye in Nagi's head; everyone else sees a 1st year who is always where the ball goes, whose passes get cleaner, whose blocks start landing, who calls the broken 2nd ball for the right man to take, who serves at the right person.
@@ -972,8 +984,8 @@ Built from 10 planning reports (science, source powers, canon, tactics, power sy
 | **Conditioned** | End of Arc 3 | Used occasionally, on the rallies that matter, when he's settled and the player is studied (CORE, Dec 14); he can **invite** it in calm moments (between serves, on a known setter) and it often comes, not always | Stamina and mental pressure; tired eyes after a long day |
 | Later | Nationals and after | Active control (CORE); grows only as far as training on the page earns (planning/future); no levels | Stamina and mental pressure |
 
-- **The doctor thread closes quietly:** at a check-up before the Saitama week, the fly test is clean and the convergence numbers are better than in June. "Your eyes have adapted. Like any muscle you train." No MRI. The hand-up rule from ch 34 stays on the books and is barely used (see ch 47).
-- **The secret stays a secret because nobody needs to ask:** Ukai, Takeda, the team and the Tokyo coaches see reading, anticipation, reflexes. Oikawa only saw a tired boy squinting (Dec 17: he never calls Nagi "strange"), and asks Kageyama in ch 44 whether he still squints. Only Ikkei comes close, and he never names it.
+- **The doctor thread closes quietly:** at a check-up before the Saitama week (Mom takes the afternoon off), the fly test and a visual field test are clean ("Full fields. Nothing missing."), and the numbers are better than June's. "They've adapted. Like any muscle you train. And like any muscle, they can still be pushed too far." No scan. Screens go up to two hours a day (ch 45). The hand-up rule from ch 34 stays on the books and is barely used (see ch 47).
+- **The secret stays a secret because nobody needs to ask:** Ukai, Takeda, the team and the Tokyo coaches see reading, anticipation, reflexes. Oikawa only saw a tired boy squinting (Dec 17: he never calls Nagi "strange"). The squint question was cut (Dec 17): Oikawa's talk with Kageyama stays offstage, and Kageyama brings back only Oikawa's own lesson ("Work it out, Tobio-chan.", ch 44). Only Ikkei comes close, and he never names it.
 - **The 25-23 re-grab in ch 30** is the 1st sign the eye can be held; Nagi knows, keeps it out of the notebook, and in Arc 3 it stops being a secret worry and becomes a skill he trains.
 - **Where it helps most:** defense (a spike reaches a digger in about 0.3 s, so a blink early nearly doubles his time), then serve receive, then reading setters for his blockers and teammates. It barely changes his own attack. Early on it makes his blocking jumpy (Oikawa saw "blocks too early"); learning to wait is one of his Arc 3 growth beats.
 
@@ -984,8 +996,8 @@ The stage names below (Scanning, Sound layer, Wide gaze, Half map and Full map) 
 | Stage | What it does | Earned by | When |
 | --- | --- | --- | --- |
 | Scanning (start) | Eyes-only scan of all 12 before serves; 2 checks max in a rally | Arc 1 to 2 | Arc 1 to 2 |
-| Sound layer | Reads passes, sets and hits on his own side by sound, eyes free | Tanaka's 5 a.m. chalk scores; eyes-shut drills; the noisy Tokyo gym at first | Arc 3 |
-| Wide gaze | Gaze on 1 anchor, the rest in peripheral vision | Ikkei ("Shut them for the ones you don't need. You'll still hear it."); Yaku | Arc 3 |
+| Sound layer | Reads passes, sets and hits on his own side by sound, eyes free | Tanaka's early mornings; Ukai's receive drill, where Nagi calls in or out by sound and Ukai tallies it (ch 38); fails in the echoing Nekoma gym at first (ch 41) | Arc 3 |
+| Wide gaze | Gaze on 1 anchor, the rest in peripheral vision | Ikkei ("Look at the middle.", "Let the edges come to you.", ch 44); slow for a month | Arc 3 |
 | **Half map** | A wordless map of the opponent's side, own side by ear; rules options out; a running file on every Tokyo setter and hitter | 2 camps of volume; the 3rd gym; Owls vs Cats | End of Arc 3 |
 | Full map | The full picture of both sides | Spring High prelims (Ougiminami) | Arc 4 |
 
@@ -1008,7 +1020,7 @@ By Spring High prelims, Ukai has a 1st year he can put in for Asahi or Tanaka, o
 | Weapon | What it is | Debut |
 | --- | --- | --- |
 | Suzumushi | Receive and cover by sound | ch 37 to 41 |
-| Byakugan, budget | 1-look snapshot of every player before the serve | ch 40 |
+| Byakugan, budget | 1-look snapshot of every player before the serve | ch 38 (drill), ch 41 (first match) |
 | Kagemane | Dig in his own block's shadow, behind an honest block | ch 46 (Kuroo) |
 | Hawk-Eye calls | Back-row 1-word calls ("Two!", "Short!", "Feint!"); never calls Tsukishima's blocks | ch 41 |
 | Kawarimi (chin bait) | Known now (Iwaizumi, Kuroo); Tanaka owns the face lie | used up |
@@ -1024,21 +1036,21 @@ Nobody names the eye. Everybody explains it as something else. "What they still 
 
 | Person | What they see | Role | What they still look at first |
 | --- | --- | --- | --- |
-| Ukai Keishin | Volleyball IQ, anticipation, reflexes. "He reads the game early." | Starts using Nagi as a weapon: puts him in for receive, for defense, for serve targeting | His starters and the match itself; Nagi is one option of many |
-| Kenma | A player who goes still before he moves; a skill with a cooldown, he thinks | Dumps when Nagi goes still; Nagi answers with "Not at him. At them." and his ears; later, the lie | Hinata |
-| Kuroo | "He reads the block, so give him one to read." | Ignores the chin bait; trades a look at the notebook: "You missed one." Tsukishima's lessons stay Tsukishima's | His own block, and Tsukishima as a middle worth teaching |
+| Ukai Keishin | Volleyball IQ, anticipation, reflexes. "It's IQ. Volleyball sense. You can't teach it." (ch 38); then "And an arm." (ch 47) | Starts using Nagi as a weapon: puts him in for receive, for defense, for serve targeting | His starters and the match itself; Nagi is one option of many |
+| Kenma | A player who goes still before he moves, feet first; a skill with a cooldown, he thinks | Runs his decoys at the stop (ch 42); "It used to be a dot. Now it's a circle." (ch 48); "You still stop." (ch 50); after the lie he reads Nagi's weight and dumps into the one spot the map ruled out (ch 51); "Next time, I'll watch your ears." (ch 54) | Hinata |
+| Kuroo | A digger who could use an honest block | Ignores the chin bait; in the third gym: "Stand on the edge of my shadow." (ch 46). Tsukishima's lessons stay Tsukishima's | His own block, and Tsukishima as a middle worth teaching |
 | Akaashi (#5, Satoshi's old number) | Someone to manage | Disguises sets; sets for Nagi and teaches him to decide late (ch 48; Nagi never sets, Ganesh Dec 12); the closest mirror | Bokuto |
 | Bokuto | A digger he can hit at | "Akaashi! He wants 50!" | Hinata |
 | Yaku | Good eyes, late feet | Receive mentor; his passing steadies | Lev, and Noya as the libero he measures himself against |
-| Nekomata | "Lookers get tired." Then, watching him not get tired: "Hm." | Shows Nagi tape: "You'd make a fine analyst." "I'd rather play." | Karasuno as a team: Ikkei's crows |
-| Ukai Ikkei | Closest: "He sees the hit before the hitter." | "Your feet wait for it. Stop waiting for sometimes." "Look at what can't happen." | Hinata and Kageyama's new quick |
-| Oikawa (via Kageyama) | "He asked if you still squint." (concern; Dec 17: no "strange one", Oikawa knows nothing of the eye) | Kageyama: "I said I'd never noticed." Oikawa's canon advice to Kageyama stays his | Kageyama |
+| Nekomata | A first year worth borrowing (asks Ukai for him, ch 47) | Shows Nagi tape: "You'd make a fine analyst." "I'd rather play." (ch 48) | Karasuno as a team: Ikkei's crows |
+| Ukai Ikkei | Closest: "That one sees the hit before the hitter does. Half the time." | Three times out of ten he went before the hand touched the ball; "Look at what can't happen."; the wide gaze; the clipboard: "That's mine." (ch 44) | Hinata and Kageyama's new quick |
+| Oikawa (via Kageyama) | Nothing of the eye (Dec 17: no "strange one"; the squint question was cut) | Their talk is offstage. Kageyama brings back Oikawa's lesson in his own words ("Work it out, Tobio-chan.") and asks Nagi what he sees: "Too much." (ch 44) | Kageyama |
 
 **Team counters:** Nekoma's synchronized attack beats a 1-player read (every hitter really swings). Fukurodani's disguised sets and Bokuto's power beat what a read is worth. Ubugawa serves the weakest passer (him, at first). Shinzen is plain, and it's where he quietly plays a whole game as an all-rounder.
 
 ### Training (June to July)
 
-The doctor's limits from ch 36 lift as the eyes adapt: Brock string with Dad holding the far end and Mio's beads; screens 1 hour a day (no match tape for the ex-analyst, so the map is built live); 5 a.m. eyes-shut sound reads with Tanaka (chalk scores); English with Suga on Wednesdays (traded for occlusion calls); Sunday walks with Dad. At camp, 4 to 6 sets a day on court. **Progress markers someone counts on the page:** players held in 1 look (4, then 6, then 8), Tanaka's chalk sound reads (7/10 to 9/10), Suga's occlusion calls (5/10 to 8/10), clean passes off jump serves (3/10 to 7/10), Bokuto digs a night (1, 3, 6), Akaashi's line-or-cross calls hit (6/20, 11/20, 14/20, ch 48).
+The doctor's limits from ch 36 lift as the eyes adapt: the clinic clears him for full practice on Mon Jun 25 (ch 38: "When they go heavy, you stop."), and screens go up to two hours a day at the check-up (ch 45). Light weeks: early mornings with Tanaka, Ukai's receive drill, Suga's Classical help every day from ch 39. At camp, sets all day on court. **Progress markers someone counts on the page (V2, Dec 17):** Ukai's tally of his end-line calls (ch 38, never shown to him), Ikkei's three times out of ten early (ch 44), Yaku's 10 (ch 45), Bokuto digs a night (1, then 3, then 6, ch 46), Akaashi's line-or-cross calls (6/20, 11/20, 14/20, ch 48), 5 of 6 Ubugawa jump serves passed (ch 52). The Brock string, beads, chalk scores and occlusion calls of the old plan are not in the book.
 
 ### The ace path (user direction, Oct 30: never forget)
 
@@ -1073,7 +1085,7 @@ The doctor's limits from ch 36 lift as the eyes adapt: Brock string with Dad hol
 - **Dad:** builds a plyo box out of scrap wood in the yard without being asked; says "Mm". **Mio:** counts reps, keeps the *REACH* page, marks his height. **Mom:** food.
 
 **Timeline.**
-- **Arc 3 (rest of it, ch 47 to 54): seed only, lightly.** Ch 47 (Ukai POV): Ukai watches his arm swing in warm-up and admits he's been using an ace as a passer with a serve; asks Takeda about a weight room. Asahi stays the ace this year, and Ukai tells him so; Tanaka works to win his place back, one step at a time (Dec 12). Ch 52 to 53: on the last day Nagi plays wing and gets the high bad ball at least once (1 kill, 1 blocked). Ch 54 (barbecue): the aces talk (top 3 aces), Satoshi's reaction is an ace's; the new notebook's 1st page carries ace lines (reach, the knee rule, "1 more").
+- **Arc 3 (rest of it, ch 47 to 54): seed only, lightly.** Ch 47 (Ukai POV): a whole set on the wing; Ukai sees an arm he'd had in the wrong box all summer ("It's IQ." "And an arm."), and Nagi asks whether there is a weight room. Asahi stays the ace this year (his "Toss it like that every time."; the "You're my ace" line was cut, Dec 17); Tanaka works to win his place back, one step at a time (Dec 12). Ch 52 to 53: Nagi takes Asahi's whole spot after Asahi's back goes; at 24-23 in set 2 Hinata leaves him the bad ball and he kills it through the seam; in set 3 Bokuto stuffs him, then he tools Bokuto, and his platform gives on the last ball ("Kiyose! Get bigger arms!"; Ukai: "That's a weight room."). Ch 54 (barbecue): the aces talk (the top three); Asahi: "You want to be on that." "Yes." "Me too."; Ukai: "Monday. Seven in the morning."; the new notebook's first page carries ace lines.
 - **Arc 4 (Spring High prelims):** the program on the page: weight room 3 times a week; approach and reach marks; jump float; the knee moment (tells Coach 1st); plays wing for Tanaka and Asahi more; back-row attack becomes a weapon; **the 1st "1 more"**. By the end of Arc 4 his arms and serve are visibly stronger, shown in numbers on the page. [FUTURE] (Ganesh, Dec 12) Nagi looks after his health and food in Arc 4, lightly and on the side, never deep or preachy; Dad measures him at the door frame again; there are family scenes when he comes home, with Dad and Mom speaking, maybe a POV. [FUTURE] (Ganesh, Dec 12) After the Tokyo camp, at the start of Arc 4, Nagi already knows the food plan he needs for the coming months, to get fit and add power alongside his ace training. He doesn't ask Mom to make one; he politely asks for her help with it, shown subtly, never named as a custom. Ties to the strength and jump program and Washijo's camp. Light, never a lecture, no near-truths. Open: the plan itself, to work out with Ganesh later.
 - **Arc 5 (Spring High nationals):** sub ace who matters; Karasuno reach the final and lose it (Ganesh, Dec 10).
 - **2nd year:** Karasuno's ace, with the arms and jump to match. **3rd year:** ace and captain (Ganesh, Dec 10). See `planning/future/LONG_TERM_DIRECTION.md`.
@@ -1083,9 +1095,9 @@ The doctor's limits from ch 36 lift as the eyes adapt: Brock string with Dad hol
 ### Soul spine
 
 - **Surface question:** can he play all 3 sets? **Real question:** what does he become when the talent is fully his? Satoshi lost his playing life at 20 and watched for 8 years. Arc 3 is the 1st time he plays among strong teams from the playing side, and he finds out he can do more than watch.
-- **The arc in 3 steps:** early, Tokyo reads him (Kenma, Akaashi) and he loses a lot; middle, he begs, trains, and the eye costs less each day and the depth loss is gone by the Saitama week, though every ask still draws on his stamina and a long day slows it; end, his play has changed and the camp notices, and he plays every set of the last day. They still lose the canon final.
-- **Mio:** he tells her about each camp day on the phone, all of it, the way he promised. She keeps her own notebook. At the end she names the eye "Observation Haki", from One Piece, which she read all summer (Dec 10), and Nagi tells her it isn't really that (Dec 12). She moves her magnet from August to January.
-- **Satoshi:** Akaashi wears #5. He laughs on the floor in the penalty dives. At the barbecue Hinata asks who his Little Giant is: "Matsumoto. Number 5. Nobody's heard of him." Hinata: "I'll remember him." (User approved; once, never explained.)
+- **The arc in 3 steps:** early, Tokyo reads him (Kenma, Akaashi) and he loses a lot; middle, he begs, trains, and the eye costs less each day and the depth loss is gone by the Saitama week, though every ask still draws on his stamina and a long day slows it; end, his play has changed and the camp notices, and he is on court in all three sets of the final ("You were there. All three sets.", ch 53). They still lose the canon final.
+- **Mio:** he tells her about each camp day on the phone, all of it, the way he promised. She keeps her own notebook. At the end she names the eye "Observation Haki", from One Piece, which she read all summer (Dec 10), and Nagi tells her it isn't really that (Dec 12). She moves her magnet from August to January. "Behind who?" gets no answer (GENIUS_GAP).
+- **Satoshi:** Akaashi wears #5. He laughs on the floor in the penalty dives. At the barbecue Hinata asks who his Little Giant is: "Matsumoto. Number 5." "Nobody's heard of him." "Where did you see him?" "A long time ago." Hinata: "I'll remember him." (User approved; once, never explained. No "Sendai" here, H-102, and nobody looks him up.)
 - No tears from Nagi this arc. Never state the hand symbolism or the Hinata mirror (Hinata wants to see more; Nagi is learning to see more with less).
 
 ### Guardrails
@@ -1094,28 +1106,30 @@ Nagi never gives notes on the new quick (at most: "What do you see?" "Too much."
 
 ## Arc 3 outline: Tokyo expedition and summer camp (ch 37 bridge, ch 38 to 54)
 
-Canon venues (03_canon): trip 1 is a weekend of away games at **Fukurodani Academy, Tokyo** (Hinata and Kageyama arrive late after make-up tests, driven by Saeko). Trip 2 is the week-long camp at **Shinzen High, Saitama** (bus at midnight). Camp games are single sets with flying-fall penalty dives [web, via search]. The final vs Fukurodani is a canon loss; its score is unsourced.
+Venues (H-065, Dec 17): trip 1 is a weekend of practice matches at **Nekoma High, Tokyo** (Sat Jul 7 to Sun Jul 8, 2012; Kuroo and Kai meet the bus; the schedule still calls the group the Fukurodani Academy Group). Takeda-sensei and Ukai ride the bus with the team. Hinata and Kageyama sit the make-up on the Saturday morning, pass, and Saeko drives just the two of them to Tokyo (Ganesh's order, Dec 17). Trip 2 is the eight-day camp at **Shinzen High, Saitama** (bus at midnight; the camp ends Sat Jul 28). Camp games are single sets with a penalty for every loss (flying falls in Tokyo, the hill at Shinzen). The final vs Fukurodani is best of 3 sets and a canon loss; canon set scores weren't found, and the book's are 21-25, 25-23, 23-25.
+
+V2 rewrite (Dec 17, prompt 05): Arc 3 is ch 38 to 54 in `arc3.md`, with one new chapter (ch 38 "Light work"). Every chapter went through the invented-beat gate (staged looks, convenient overhearing, people noticing Nagi one after another, slogans and near-truths cut; each chapter's Continuity block lists its "Dec 17 gate cuts"). No eye line stings or burns: the cost is heavy eyes, a headache or heavy legs. Nagi isn't everywhere: Hinata and Kageyama's ask to Tsukishima, Villager B, Takeda-sensei's ask, the fight, and Yamaguchi's talk with Tsukishima are other people's short scenes, and Nagi meets their results later. Recheck: `planning/rewrite/audit/ARC_3_RECHECK.md`; summary: `planning/rewrite/ARC_3_FOR_GANESH.md`.
 
 | Ch | Title | POV | Canon | The eye and the map | What happens / hook |
 | --- | --- | --- | --- | --- | --- |
-| 37 | Invitation | Nagi | 71 to 72 | Ears, eyes shut on the stage | End of Arc 2. Takeda's full message; the exam condition; Mio watches Saturday practice. No status card. Hook: Kenma read him in 4 rallies in May. What does he see now? |
-| 38 | Light work | Nagi | (fic; between canon 71 and 72) | (planned) | NEW (Dec 17), written in the Arc 3 run. June 11 to 24, the two lost weeks after Seijoh (H-059); see planning/rewrite/design/CHAPTER_MAP_V2.md |
-| 39 | Red pen | Nagi | 72 to 73 | Rest; sound drill | Exams. Satoshi's brain makes most of it easy; his honest weak subject is Classical Japanese. Tsukishima tutors (canon); Suga's English Wednesdays |
-| 40 | Villager B | Nagi | 74 to 76 | Snapshot + sound | Yachi (class 1-5, Nagi's classmate) recruited by Kiyoko and Hinata (theirs). Ennoshita: "you go still" (a tell he didn't know he had) |
-| 41 | Flying falls | Nagi | 76 to 79 | The eye fires on Bokuto; a little soreness, gone by the next game | Trip 1 at Fukurodani. The morning before Hinata and Kageyama arrive: Suga sets, Nagi plays real minutes and gets read by Akaashi. Penalty dives; he laughs on the floor |
-| 42 | Read | **Kenma (surprise POV 1)** | 79 to 81 | Fooled by a decoy | From outside: how readable Nagi is, and how much he's improved since May. Lev's arc stays Lev's. Loss to Nekoma |
-| 43 | Tape | Nagi | 82 | No eye | Nagi watches his own stillness tell on Yachi's camcorder. Hinata and Kageyama's fight; Tanaka breaks it up (theirs). Mio starts her own notebook |
-| 44 | Ikkei | Nagi | 83 to 84 | Ruling options out, seeded | Ukai takes Nagi to his grandfather on a different day from Hinata's lessons. Kageyama comes back from Oikawa: "He asked if you still squint." Hinata at the gym door, trying to say what tempo is (Dec 12) |
-| 45 | Saitama | Nagi | 85 to 86 | The eye holds 2 rallies without soreness for the 1st time | The week at Shinzen. Doctor's check-up before leaving: "adapted, like any muscle." Begs Yaku for reps; his passing steadies. Serve targeting on Ubugawa |
-| 46 | Kuroo's hands | Nagi | 87 to 89 | **He invites the eye for the 1st time** (on Bokuto, in the 3rd gym) and it comes | Akaashi sets, Nagi digs Bokuto 6 times. The moonrise night itself is Tsukishima and Yamaguchi's; Nagi has left the gym before it, and the book leaves that night off the page (Dec 12) |
-| 47 | Hand up | **Ukai (surprise POV 2)** | (fic camp game) | Ukai watches Nagi's play change | Ukai sees a 1st year become an all-rounder in a week: the dig, the block that finally waits, the serve at the right man. Once, out of habit, Nagi's hand twitches toward the rule. Ukai: "Burning?" "...No." "Then stay on." Ukai's word for it: IQ. About a third of the chapter goes to the team and to Ukai's own first-year doubts: Tanaka's line shot, Asahi's jump serve, Tsukishima's new block, the quick (Dec 12) |
-| 48 | All of it | Nagi | (fic) | Notebook of every Tokyo setter | Phone call: tells Mio all of it. Akaashi sets for him and calls line or cross at the top, so he learns to decide late. Nekomata's tape: "You'd make a fine analyst." "I'd rather play." |
-| 49 | Owls and cats | Nagi | 90 to 91 | Map only | 3v3 lineups untouched (canon). Hinata: "What's yours?" |
-| 50 | 4 into 1 | Nagi | (fic; flips the ch 91 Shinzen game) | Eye and map agree on Shinzen's setter | Karasuno beats Shinzen 25-23 (user approved). Nagi as the all-rounder: the dig, the call, the serve; Tanaka finishes it |
-| 51 | The lie | Nagi | (fic, last day game 1) | **Showcase:** the lie + ears + Half map + the eye he invites; Kai | Nekoma. He fakes the stillness Kenma learned to read and digs 2. Tanaka sees the lie work and claims it once, in his own words. Nekomata calls a timeout for #13. Kenma switches to his feet and wins it 26-24 with a dump into the 1 spot the map ruled out. "You patched it." "Mostly." |
-| 52 | The last game | Nagi | 92 to 94 | 1 rally where map and eye run together | Last day games 2 and 3: Ubugawa (brief), then the canon final vs Fukurodani. The new quick lands (theirs). Nagi on court every set |
-| 53 | Last ball | Nagi | 94 to 96 | Map right on Bokuto's last ball; arms not enough | Fukurodani wins (canon). Kageyama: "You were there. All 3." At match point Nagi is the decoy and Kageyama sets Tanaka (Dec 12). Penalty dives, laughing |
-| 54 | Barbecue | Nagi | 96 to 98 | None | The aces talk (canon speaker unconfirmed). Little Giant: "Matsumoto. Number 5." Home: Mio, "Observation Haki" ("It's not really that"), magnet to January. New notebook, new 1st page. Hook into Spring High |
+| 37 | Invitation | Nagi | 71 to 72 | Ears, eyes shut on the stage | End of Arc 2 (full row in the Arc 2 table). The Tokyo invite and the strict exam rule: fail, sit the make-up, and stay home. Hook: *Find out. Before he does.* |
+| 38 | Light work | Nagi | (fic; between canon 71 and 72) | No eye; sound guesses in Ukai's receive drill | NEW (Dec 17). Mon Jun 11 to Mon Jun 25, the two light weeks after Seijoh (H-059): 4:56 mornings with Tanaka; Hinata and Kageyama ask Tsukishima to tutor them (their own short scene); Suga lends his old Classical book; Ukai tallies Nagi's end-line calls and never shows him ("It's IQ. Volleyball sense. You can't teach it.", said to Takeda-sensei after Nagi has gone for the mop); Kinoshita asks for calls, "For me."; Hinata turns sixteen; Mom's exam book takes a corner of the table; the clinic with Dad clears him for full practice ("When they go heavy, you stop."); the first cicada. Hook: Takeda-sensei's Classical practice paper, "Tomorrow." |
+| 39 | Red pen | Nagi | 72 to 73 | No eye | Mon Jun 25 to Wed Jun 27. Mom's starred exam questions at the kitchen table. Takeda-sensei's paper: Tanaka 32, Noya 29, Nagi 38, Hinata 31, Kageyama 24 (seeds the fail). Satoshi's brain makes the rest easy; Classical Japanese is his honest weak subject. Suga every day now, English for Classical; Saeko's voices for who's talking. Short on purpose (about 2,500 words). Hook: the staff-room window still lit at 7:30 |
+| 40 | Villager B | Nagi | 74 to 76 | No eye | Thu Jun 28 to Fri Jul 6. Hinata and Kageyama ran into Ushijima (canon). Kiyoko asks Yachi (class 1-5, Nagi's classmate); Yachi asks Nagi if they're scary. Ennoshita: "You go still. Right before. Every time." (a tell Nagi didn't know he had). Villager B is Yachi's own short scene with Hinata. Mom's exam morning, Sun Jul 1: Nagi's square rice balls. The poster and her mother's seal. Exams; Nagi's Classical 58; Hinata and Kageyama fail. Hook: Takeda-sensei's own short scene: he asks the vice principal ("If they pass.") and rings Daichi about a car |
+| 41 | Flying falls | Nagi | 76 to 79 | The eye fires once, on Bokuto; heavy eyes and a dull weight for the rest of that game | Sat Jul 7, trip 1 day 1, at Nekoma High. A Satoshi memory on the road north. Sound reads fail in the echoing gym, so one look before each serve. Akaashi (#5) reads Nagi in one rally; three lines to Ukai at the timeout. Penalty dives; he laughs on the floor. Saeko brings Hinata and Kageyama at 3:10: they passed. Game 4 won vs Shinzen (canon). Mio: "Then don't let him." |
+| 42 | Read | **Kenma (surprise POV 1)** | 79 to 81 | Seen from outside: the stop, one impossible-early dig | Sun Jul 8, day 2 at Nekoma High. Kenma reads Nagi's stop (feet first) and runs his decoys at it; Nagi tries to keep moving and is worse. Lev's block touch is Lev's. Nekoma win both games. Kenma on the train home: Karasuno's manager filmed the whole day, so Nagi will see it |
+| 43 | Tape | Nagi | 82 | No eye | Bus home (seven losses, seven lengths of dives). Yachi's camcorder: Nagi's stop on tape (heels, knees, hands; three frames); Satoshi's last tape of himself. Dad walks him home humming the festival song ("You should." "Mm."). Mio's THINGS HE DOES. The fight is Hinata, Kageyama and Tanaka's own short scene. Ukai reads *So keep it. Then what?*: "My grandfather's." |
+| 44 | Ikkei | Nagi | 83 to 84 | Crossing out and the wide gaze, seeded (slow for a month) | Ukai drives Nagi to his grandfather on a different day from Hinata's lessons. Ikkei (68) tests his feet, reads the June page, and teaches "Look at what can't happen" and the wide gaze: "That one sees the hit before the hitter does. Half the time." The clipboard: "That's mine." Kageyama brings back Oikawa's lesson in his own words ("Work it out, Tobio-chan."; their talk is offstage) and asks what Nagi sees: "Too much." |
+| 45 | Saitama | Nagi | 85 to 86 | The eye holds 2 rallies on Ubugawa's ace; heavy legs, eyes fine | The nine days. The check-up with Mom: "They've adapted. Like any muscle you train." Midnight bus; Mio's door check. Day 1 lost every game, up the hill six times. Begs Yaku to bully him too; Yaku's 10 on day 3 ("Again tomorrow. Or it was luck."); Noya: "Second best." Serve targeting on Ubugawa's #9; they find him in two serves. Hook: Bokuto calls him to the third gym |
+| 46 | Kuroo's hands | Nagi | 87 to 89 | **He invites the eye for the 1st time** (night 5, on Bokuto) and it comes; legs tired, eyes clear | Nights 3 to 5 in the third gym: Akaashi sets, Bokuto hits, Nagi digs 1, then 3, then 6. Kuroo: "Stand on the edge of my shadow." Bokuto's sulk and Akaashi's high slow ball. Yamaguchi and Tsukishima behind the dorm (their own short scene); Tsukishima at the side door: "You dug one ball." The moonrise night is Tsukishima's and stays off the page. Ukai: tomorrow, a whole set in Tanaka's spot |
+| 47 | Hand up | **Ukai (surprise POV 2)** | (fic camp game) | Seen from outside: the stop, two steps early, the dig | Day 6. Nagi on the wing a whole set vs Ubugawa (lost 23-25): serves the ace, waits on the block, tools the end blocker. At 21-22 his hand goes halfway up: "Heavy?" "...No." "Then stay on." About a third of the chapter is the team's: Tanaka asks what he needs, Asahi's toss ("Toss it like that every time."), Noya's jump sets, Suga, Tsukishima, the new quick kept in games. Ukai sees an arm he had in the wrong box all summer; to Takeda-sensei: "It's IQ." "And an arm." Nekomata asks to borrow him |
+| 48 | All of it | Nagi | (fic) | No eye that day | Day 7. Nekomata's tape: "You'd make a fine analyst." "I'd rather play." Kenma: the stop "used to be a dot. Now it's a circle." Second whole set on the wing (vs Nekoma). Akaashi trades setting him for Bokuto's *Here!* tell and calls line or cross at the plant: 6/20, 11/20, 14/20; "Your line will be bad for a year." The 9:30 call: Mom passed her exam; Nagi tells Mio all of it, the hand too; "So your hand's scared." Four puddings. Hook: Bokuto said yes to Hinata |
+| 49 | Owls and cats | Nagi | 90 to 91 | No eye; map only | Night 7. The canon 3v3 (Bokuto, Akaashi, Hinata vs Kuroo, Lev, Tsukishima); Hinata's feint and Tsukishima's late block are theirs. That afternoon Asahi and Hinata collided (canon). "What's yours?" "The bad ball." "I want that ball too!" Nagi takes Tsukishima's place for the decider; Owls win 15-9 |
+| 50 | 4 into 1 | Nagi | (fic; flips the ch 91 Shinzen game) | The eye comes on its own and agrees with the map on Shinzen's setter; heavy eyes after | Day 8, game 1: Karasuno's first camp win, 25-23 (user approved). Nagi in Asahi's spot (Asahi's back stiff): serves the ace, a stuff, 4 of 6 swings in. Narita's one front-row turn and stuff. The bad ball at 21-21 is Tanaka's. Last rally: the seam serve, the dig, "DAICHI-SAN! HIGH! LEFT!", Daichi's forearm set, Tanaka's kill: "Told you. If it came to me." Kenma: "You still stop." |
+| 51 | The lie | Nagi | (fic, last day game 2) | **Showcase:** the lie, ears, crossing out, the invited eye; the dump the map ruled out | Nekoma. Nagi tells Ukai first. Asahi starts; Nagi in at 5-8. He fakes the old dot and digs twice; Tanaka claims the face lie once, in his own words. Yamaguchi's pinch serve wins two points ("Shorter."). Kenma reads his weight instead; Karasuno's first set point against Nekoma; Kenma's dump into the one spot the map ruled out, 24-26. "You patched it." "Mostly." |
+| 52 | The last game | Nagi | 92 to 94 | No eye; map only on the bad ball | Day 8, games 3 and 4. Ubugawa: 5 of 6 jump serves passed. The final vs Fukurodani, best of 3; Ukai's goal: one set. The new quick lands (theirs). At the set break Asahi tells Ukai his back has gone, before it gets worse; Nagi takes his whole spot. Set 2, 24-23: Hinata leaves him the bad ball and goes up as the decoy; Nagi hits through the seam, 25-23. "The next bad one is yours." Kageyama: "It stopped. At the top." |
+| 53 | Last ball | Nagi | 94 to 96 | Asked at 7-8 and nothing came; asked again, it came slower (8-10, on Akaashi); heavy eyes; map only on the last ball | Set 3. Bokuto stuffs Nagi, then Nagi tools him. Washio stuffs the new quick. At match point Nagi is the decoy and Kageyama sets Tanaka (Dec 12). The map puts Nagi in Bokuto's line and his platform gives: 23-25, Fukurodani win (canon). Bokuto: "Kiyose! Get bigger arms!" Takeda-sensei's huddle; Ukai: "That's a weight room." Kageyama: "You were there. All three sets." Laughing up the hill. Hinata: "Who's yours?" |
+| 54 | Barbecue | Nagi | 96 to 98 | None | End of Arc 3. The aces talk (Kuroo names the top three high school aces); Asahi: "You want to be on that." "Yes." "Me too." Kenma: "Next time I'll watch your ears." Little Giant: "Matsumoto. Number 5." "Nobody's heard of him." "A long time ago." (no "Sendai", H-102; nobody looks him up). Home: Ukai's "Tab." and Monday at seven; four puddings; Mio's "Observation Haki" ("It's not really that"); magnet to January; *188. Jul.*; Dad practises his festival song in the garage; "Behind who?" gets no answer; *NAGI 2*, page 1 in ace lines. Hook into Spring High |
 
 ### Status card plan (retired Nov 22)
 
@@ -1146,21 +1160,21 @@ Built from 10 planning reports in `planning/arc4/` (01 canon, 02 ace science, 03
 
 | Week | Dates | Weight | What happens | Chapter |
 | --- | --- | --- | --- | --- |
-| 0 | Mon Jul 30 to Sun Aug 5 | CW | Weight room opens (Ukai's "Monday. 7 in the morning"); garage wall 324 | 53 |
-| 1 | Mon Aug 6 to Sun Aug 12 | CW | Tanaka finds the room; Asahi's back; Dad's 40 box; Tanaka's pointing drill 6/10; light taper; **Sat Aug 11: Ougiminami, Kakugawa** (summer holidays); Sun Aug 12: 324 "same" | 54, 55, 56 |
-| Obon | about Mon Aug 13 to Thu Aug 16 | rest | Obon, the mid-August holiday when families visit their ancestors' graves and the club takes a few days off (the word goes in the glossary, Dec 11); now after the 1st stage (2012, Dec 14) | (a line in 57) |
+| 0 | Mon Jul 30 to Sun Aug 5 | CW | Weight room opens (Ukai's "Monday. 7 in the morning"); garage wall 324 | 55 |
+| 1 | Mon Aug 6 to Sun Aug 12 | CW | Tanaka finds the room; Asahi's back; Dad's 40 box; Tanaka's pointing drill 6/10; light taper; **Sat Aug 11: Ougiminami, Kakugawa** (summer holidays); Sun Aug 12: 324 "same" | 56, 57, 58 |
+| Obon | about Mon Aug 13 to Thu Aug 16 | rest | Obon, the mid-August holiday when families visit their ancestors' graves and the club takes a few days off (the word goes in the glossary, Dec 11); now after the 1st stage (2012, Dec 14) | (a line in 59) |
 | Holidays | Fri Aug 17 to Sun Aug 26 | CW | The rest of the summer holidays | (gap) |
 | 2 | Mon Aug 27 to Sun Sep 2 | 1L, then CW | 2nd term starts Mon 27 (1L) | (gap) |
-| 3 | Mon Sep 3 to Sun Sep 9 | CW | Jump float back (Tanaka's chalk 4/10); 10 bad balls 3/10; Sunday behind Shimada Mart | 57 |
-| 4 | Mon Sep 10 to Sun Sep 16 | **1L** | Culture festival Sat-Sun 15-16 [design, optional]; Sun: 326 | opening of 58 |
-| 5 | Mon Sep 17 (holiday) to Sun Sep 23 | CW | Landings on tape earn depth jumps; Kageyama's high ball; Asahi's feet; 327; Sat Sep 22 Equinox (holiday); **Sun Sep 23: practice match vs Date Tech [invented]**, jump ledger 152 | 58, 59 |
-| 6 | Mon Sep 24 to Sun Sep 30 | CW x3 | **Wed Sep 26: the knee**; Thu on: Takeda's clipboard | 60, 61 |
-| 7 | Mon Oct 1 to Sun Oct 7 | inside 59 | Stairs 0; approach jumps back; Dad's pencil *189. Oct.* (Mon Oct 1); clubs stop Fri Oct 5 | 61 |
-| 8 | Mon Oct 8 (Sports Day) to Sun Oct 14 | **1L**, then CW | Midterms Tue 9 to Fri 12 (1L); Fri night Nordics on the tatami; **Sat Oct 13: Ikkei** | 62 |
-| 9 | Mon Oct 15 to Sun Oct 21 | CW | High bad ball 6/10 on the whiteboard; Asahi; "That's 10. Go home."; 329 | 63 |
-| 10 | Mon Oct 22 to Wed Oct 24 | 1L, then short CW | Taper (1L); **Wed: porch light 330**; the night before | 64 |
-| Prelims | Thu Oct 25 to Sat Oct 27 | CW x9 | Thu: Johzenji, Wakutani South; Fri: Seijoh; Sat: Shiratorizawa | 65 to 73 |
-| After | Sat Oct 27 night to Sun Oct 28 | CW | Home; the magnet; Sakanoshita | 74 |
+| 3 | Mon Sep 3 to Sun Sep 9 | CW | Jump float back (Tanaka's chalk 4/10); 10 bad balls 3/10; Sunday behind Shimada Mart | 59 |
+| 4 | Mon Sep 10 to Sun Sep 16 | **1L** | Culture festival Sat-Sun 15-16 [design, optional]; Sun: 326 | opening of 60 |
+| 5 | Mon Sep 17 (holiday) to Sun Sep 23 | CW | Landings on tape earn depth jumps; Kageyama's high ball; Asahi's feet; 327; Sat Sep 22 Equinox (holiday); **Sun Sep 23: practice match vs Date Tech [invented]**, jump ledger 152 | 60, 61 |
+| 6 | Mon Sep 24 to Sun Sep 30 | CW x3 | **Wed Sep 26: the knee**; Thu on: Takeda's clipboard | 62, 63 |
+| 7 | Mon Oct 1 to Sun Oct 7 | inside 59 | Stairs 0; approach jumps back; Dad's pencil *189. Oct.* (Mon Oct 1); clubs stop Fri Oct 5 | 63 |
+| 8 | Mon Oct 8 (Sports Day) to Sun Oct 14 | **1L**, then CW | Midterms Tue 9 to Fri 12 (1L); Fri night Nordics on the tatami; **Sat Oct 13: Ikkei** | 64 |
+| 9 | Mon Oct 15 to Sun Oct 21 | CW | High bad ball 6/10 on the whiteboard; Asahi; "That's 10. Go home."; 329 | 65 |
+| 10 | Mon Oct 22 to Wed Oct 24 | 1L, then short CW | Taper (1L); **Wed: porch light 330**; the night before | 66 |
+| Prelims | Thu Oct 25 to Sat Oct 27 | CW x9 | Thu: Johzenji, Wakutani South; Fri: Seijoh; Sat: Shiratorizawa | 67 to 75 |
+| After | Sat Oct 27 night to Sun Oct 28 | CW | Home; the magnet; Sakanoshita | 76 |
 
 ### Nagi's minutes (all under the sub rules)
 

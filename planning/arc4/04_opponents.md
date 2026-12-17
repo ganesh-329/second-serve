@@ -1,10 +1,10 @@
 # Agent 4: Opponents and counters (Arc 4, Spring High Miyagi prelims)
 
-> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Nagi sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Nagi sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. How the cost shows (Ganesh, Dec 17): his eyes go heavy, never sting or burn; the mental pressure is a headache; high-intensity use is a stamina drop. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
 
-> **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
+> **Chapter numbers (V2, Dec 17).** This report now uses the V2 numbers of the rewrite: arc1 ch 1 to 20, arc2 ch 21 to 37, arc3 ch 38 to 54, and Arc 4 from ch 55 (the old "ch 44" is now ch 53, and the old "ch 45" is now ch 54). Its old numbers were moved to V2 by what each line points at. Line numbers into the arc files, where they appear, still describe the pre-V2 files. Canon manga chapter numbers are unchanged. Read any older number through `planning/rewrite/design/CHAPTER_MAP_V2.md` and `planning/revision/CHAPTER_MAP.md`.
 
-> **Overridden in part (Ganesh, Dec 12).** Nagi never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Nagi's other life, ever. At ch 51's match point Nagi's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Nagi sub has a reason on the page, some matches have none (Kakugawa has no Nagi on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Nagi never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Nagi's other life, ever. At ch 53's match point Nagi's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Nagi sub has a reason on the page, some matches have none (Kakugawa has no Nagi on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Nagi sensing the move a blink early, with nothing seen.
 
@@ -32,14 +32,14 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 | # | Tell | State at end of Arc 3 | Who knows it | Arc 4 use |
 | --- | --- | --- | --- | --- |
 | T1 | Neck checks before the serve | Mostly gone; eyes-only now | Kenma, Kuroo | Seijoh's tape from May shows it; Oikawa's file is out of date [fic] |
-| T3 | Going still, then early | Now also faked on purpose (the lie, ch 42) | Oikawa, Kenma, Ennoshita | Oikawa has the old version; he doesn't know Nagi can fake it [fic + proposal] |
-| T4 | Moves after the toss, before contact | Happens on studied servers | Oikawa (ch 25) | Oikawa's whole serve plan in the rematch rests on it |
+| T3 | Going still, then early | Now also faked on purpose (the lie, ch 51) | Oikawa, Kenma, Ennoshita | Oikawa has the old version; he doesn't know Nagi can fake it [fic + proposal] |
+| T4 | Moves after the toss, before contact | Happens on studied servers | Oikawa (ch 33) | Oikawa's whole serve plan in the rematch rests on it |
 | T5 | Chin to the blocker's hand | Used as bait; dead against Iwaizumi and Kuroo | Oikawa, Iwaizumi ("Next time you look at my hand, I'll leave it there."), Tanaka | **Tendou eats it alive** in the final |
-| T6 | Squint when tired, blocks early | Gone since the summer (Kageyama: "No. Not anymore.") | Oikawa asked Kageyama (ch 35: "Typical.") | Oikawa watches for it all match and it never comes [fic + proposal] |
-| T9 | Head tilt toward a sound | New tell, Kenma found it (ch 45) | Kenma only | Offstage until Arc 5 |
+| T6 | Squint when tired, blocks early | Gone since the summer | Oikawa (Arc 2). The summer exchange where Oikawa asked Kageyama about it ("Typical.") was cut from ch 44 at the Dec 17 gate, so nobody has told him it's gone | Oikawa watches for it all match and it never comes [fic + proposal] |
+| T9 | Head tilt toward a sound | New tell, Kenma found it (ch 54: "Next time I'll watch your ears.") | Kenma only | Offstage until Arc 5 |
 | T11 | The notebook (*NAGI 2*, pale blue) | Always on the bench | Everyone in Miyagi who's seen him | Wakutani and Johzenji players see it and joke [proposal] |
 | A1 | **The approach.** Line and cross from 2 different approaches (the Arc 3 attack) | Being rebuilt in the weight-room weeks: the same approach for both (05's Kage Bunshin) | Oikawa saw the Arc 2 approach; Bokuto, Akaashi the summer one | Tendou reads the old approach; the new one is half built by the final [proposal] |
-| A2 | **The light arms.** Bokuto's ball through his platform (ch 44) | Weight room since late July | Fukurodani only | Washijo sees the arms first: "Thin." [proposal] |
+| A2 | **The light arms.** Bokuto's ball through his platform (ch 53) | Weight room since late July | Fukurodani only | Washijo sees the arms first: "Thin." [proposal] |
 
 **What opponents believe.** Each theory is a little wrong in a way that fits the person (the Arc 3 rule, kept):
 - Oikawa: "He reads bodies. Faster than anyone, and it runs out." (05 has the same.) He thinks it's a battery.
@@ -53,9 +53,9 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 
 ## 2. Calendar and bracket (canon check)
 
-- **Structure.** Karasuno skips round 1 as an Inter-High top-16 team [fic ch 45 row / bible canon timeline]. Their 1st match is round 2 vs **Ougiminami**, then **Kakugawa** in the final of their group; winning the group sends them to the **representative decision round** [web: 1, 2, 3]. The decision round is Johzenji, Wakutani South (quarterfinal), Seijoh (semifinal), Shiratorizawa (final) [web: 4, 6, 7; bible timeline].
+- **Structure.** Karasuno skips round 1 as an Inter-High top-16 team [fic ch 54 row / bible canon timeline]. Their 1st match is round 2 vs **Ougiminami**, then **Kakugawa** in the final of their group; winning the group sends them to the **representative decision round** [web: 1, 2, 3]. The decision round is Johzenji, Wakutani South (quarterfinal), Seijoh (semifinal), Shiratorizawa (final) [web: 4, 6, 7; bible timeline].
 - **Timing.** I could not confirm the dates. My memory: the 1st stage happens soon after the camp (late summer) and the decision round is weeks later, in the autumn (October or early November) [memory, unsure on exact dates]. For the fic that gap is the weight-room block, the reach marks, the knee moment, and the practice match below. (Superseded: the bible's 2012 calendar puts the final on Sat Oct 27, and Dad's pencil reads *189. Oct.* on Mon Oct 1.)
-- **Practice opponent between the stages.** I remember no canon practice match in the gap [memory, unsure]. The Neighborhood Association (Shimada, Takinoue, Ukai's old crowd) scrimmages Karasuno in canon at other times and is safe to use [fic ch 11 to 12]. I propose 1 fic practice match vs **Date Tech** (section 3.3), flagged as invented.
+- **Practice opponent between the stages.** I remember no canon practice match in the gap [memory, unsure]. The Neighborhood Association (Shimada, Takinoue, Ukai's old crowd) scrimmages Karasuno in canon at other times and is safe to use [fic ch 14 to 15]. I propose 1 fic practice match vs **Date Tech** (section 3.3), flagged as invented.
 
 ---
 
@@ -109,7 +109,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 
 ### 3.3 Practice match between stages: Date Tech [proposal, flagged as invented]
 
-Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **Futakuchi** is captain and **Koganegawa Kanji**, a tall raw 1st-year setter, is new [bible Noun KB; memory that Koganegawa becomes their setter after the Inter-High]. **Aone** is still the core of the wall. Date Tech already know Nagi: he subbed for Tanaka against them in Arc 2 and tooled a hand after Aone stuffed him twice [fic ch 18 to 19, ch 38 memory of it].
+Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **Futakuchi** is captain and **Koganegawa Kanji**, a tall raw 1st-year setter, is new [bible Noun KB; memory that Koganegawa becomes their setter after the Inter-High]. **Aone** is still the core of the wall. Date Tech already know Nagi: he subbed for Tanaka against them in Arc 2 and tooled a hand after Aone stuffed him twice [fic ch 25 to 26, ch 47 memory of it].
 
 - **What they do to him.** Read-block him as a hitter. Aone follows the hitter, not the setter [memory]; with Koganegawa's slow sets there's always a 2-man block in front of Nagi. It's the ace's weekly lesson in a single afternoon: the bad ball against a real wall.
 - **What he does.** The weight-room numbers have moved a little (05: the stronger arms only show by the end of the final, so this is "a little"). He gets stuffed by Aone, then hits high hands once. He asks Kageyama for the ball off the net ("higher, off the net") and gets it.
@@ -123,7 +123,7 @@ Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **F
 
 ### 4.1 Johzenji (round 1 of the decision round)
 
-**Canon.** Karasuno won in straight sets [web: 4]; one roster page gives **25-21, 25-20** [web: 4] (the bible's timeline says only "Won 2-0"; use 25-21, 25-20 unless a canon check disagrees). **Kageyama's nosebleed:** he blocks a spike from **Futamata** with his face; the block works, he bleeds, Takeda calls a timeout [web: 4, season 2 episode 15]. **Narita** comes on, scores a quick in set 1, and reminds Tanaka he's the same way sometimes after Terushima's ace celebration angers him [web: 4]. **Terushima Yuji**: captain, wing spiker, 2nd year, about 178 cm, flashy offense-first play [bible Noun KB]. My memory: tongue piercing, flirts with Kiyoko, the team plays "for fun" with lots of improvised plays, everyone switching roles, alley-style tricks, and they treat the match like a party until Karasuno's structure grinds them down; Terushima's line about wanting to have more fun [memory]. Other Johzenji names [unsure]: I won't name the setter.
+**Canon.** Karasuno won in straight sets [web: 4]; one roster page gives **25-21, 25-20** [web: 4] (the bible's timeline says only "Won 2-0"; use 25-21, 25-20 unless a canon check disagrees). **Kageyama's nosebleed:** he blocks a spike from **Futamata** with his face; the block works, he bleeds, Takeda-sensei calls a timeout [web: 4, season 2 episode 15]. **Narita** comes on, scores a quick in set 1, and reminds Tanaka he's the same way sometimes after Terushima's ace celebration angers him [web: 4]. **Terushima Yuji**: captain, wing spiker, 2nd year, about 178 cm, flashy offense-first play [bible Noun KB]. My memory: tongue piercing, flirts with Kiyoko, the team plays "for fun" with lots of improvised plays, everyone switching roles, alley-style tricks, and they treat the match like a party until Karasuno's structure grinds them down; Terushima's line about wanting to have more fun [memory]. Other Johzenji names [unsure]: I won't name the setter.
 
 **Style.** Chaos with skill: tricky combinations, unplanned plays, setters who aren't setters, a celebrating server. **The anti-map**: the map rules options out by what a team usually does, and Johzenji don't usually do anything. The eye still reads them (honest bodies, they don't hide) but 05 has the right counter: their 2nd hitter really swings, and while the eye is on 1 body the board freezes and the other one scores (05's fire log: doubled tell, wrong).
 
@@ -139,7 +139,7 @@ Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **F
 - Terushima, through the net, after Nagi's dig: "Oi, 13. How'd you know?" Nagi: "You looked." "I always look." He grins. "Okay. I won't look."
 - Terushima, after a backhand tip drops past Nagi: "Sorry! I didn't know either!"
 - At the handshake, still grinning, sweaty hand: "You laughed. In the 2nd set. I saw." Nagi: "It was a good ball." "Yeah. It was."
-- Kageyama, nose plugged with tissue, on the bench: "I'm fine." Nagi hands him a carton of milk with the straw in. Kageyama looks at it for a long time and drinks it. (Ch 22 inverted. Never pointed at. Use only if the scene has room; it can feel like a callback, and the author may prefer to leave Kageyama's nosebleed alone.)
+- Kageyama, nose plugged with tissue, on the bench: "I'm fine." Nagi hands him a carton of milk with the straw in. Kageyama looks at it for a long time and drinks it. (Ch 30 inverted. Never pointed at. Use only if the scene has room; it can feel like a callback, and the author may prefer to leave Kageyama's nosebleed alone.)
 
 **Protected moments.** Kageyama's nosebleed block on Futamata and the timeout. Narita's quick and Narita talking to Tanaka (Narita's moment, rare and good). Tanaka vs Terushima's celebration. The quick. Nagi should not be the one who comes on for Kageyama (that's the setter slot; Suga's [memory]).
 
@@ -151,7 +151,7 @@ Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **F
 
 **Style.** Tenacity and the tool. Every hitter, and Nakashima above all, aims at the blocker's hands and sends the ball off them out of bounds or into the back of the court. Long rallies. They chase everything.
 
-**How they notice Nagi.** Nakashima is the 1 player in Miyagi who recognizes Nagi's attack, because it's his own: the tool off the outside hand (Kuroo in Arc 1, Oikawa at 24-23, Aone in Arc 2, Bokuto's little finger in ch 44). He sees Nagi's chin turn toward the end blocker's hand and his shoulder open. He doesn't see a reader at all. He sees a hitter who uses hands.
+**How they notice Nagi.** Nakashima is the 1 player in Miyagi who recognizes Nagi's attack, because it's his own: the tool off the outside hand (Kuroo in Arc 1, Oikawa at 24-23, Aone in Arc 2, Bokuto's little finger in ch 53). He sees Nagi's chin turn toward the end blocker's hand and his shoulder open. He doesn't see a reader at all. He sees a hitter who uses hands.
 
 **How they fight him.**
 - **Pull the hands.** When Nagi aims at Nakashima's hand, Nakashima drops it out of the way; Nagi's tool becomes a ball hit out with nobody touching it. The counter to a toolman is to give him nothing to tool. (It's what Nakashima would hate having done to him.) Nagi hits 2 out this way [proposal].
@@ -181,15 +181,15 @@ Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **F
 
 Semifinal, the revenge match; Karasuno won **25-23, 26-28, 26-24** [web: 8]. **Kyoutani Kentaro** debuts as Karasuno is closing in on set 1; he hadn't played Seijoh's 2 earlier matches [web: 8]. In the final set Hinata and Kageyama's combination forces deuce and Oikawa brings out **Kunimi** in a tense stretch [web: 9]. Sources disagree on the last point; the wiki says Karasuno win [web: 9]. My memory (check all of it): **Yamaguchi**'s jump floaters score in a pinch-serve run, and he makes up for his Inter-High miss [memory]; **Kyoutani** is a wild 2nd-year wing who hits full power, doesn't follow plans, and listens to Iwaizumi; **Yahaba** handles him and sets him when Oikawa is off; Kyoutani's serve is a big jump serve that goes out a lot; Oikawa sets Iwaizumi from far off the court late in the match; Kageyama and Oikawa's setter story peaks ("Tobio-chan"), with the final point decided by Hinata and Kageyama's quick or a broad after a long rally [memory, unsure on the last ball].
 
-**Fic facts already on the page** [fic, arc 2]: Oikawa noticed Nagi on day 1; at the sink (ch 32) he gave him a cold melon soda "For your eyes", called him "Tall-kun", saw the left eye was worse, saw him squinting from 21 all and that he couldn't find his bench, and said "Next time, Tall-kun, play all 3 sets. I want to see what you look like when you can see." No trade (Dec 17, Ganesh): Nagi kept Oikawa's tell (he looks once at the gap he'll serve before he walks in) and told only Ukai, who said to keep it for the October qualifiers (ch 33). Iwaizumi: "Next time you look at my hand, I'll leave it there." "Look after your eyes." Oikawa's knee brace. In the summer Oikawa asked Kageyama if Nagi still squints; Kageyama said he'd never noticed ("Typical.", ch 42). Kunimi wears 13, the same as Nagi. Kindaichi was beaten by Karasuno's hand signals.
+**Fic facts already on the page** [fic, arc 2]: Oikawa noticed Nagi on day 1; at the sink before the match (ch 27) he read Nagi's chin ("Your eyes stopped. Your chin didn't."); at the sink after it (ch 33) he gave him a cold melon soda "For your eyes", called him "Tall-kun", saw the left eye was worse, saw him squinting from 21 all and that he couldn't find his bench, and said "Next time, Tall-kun, play all three sets. I want to see what you look like when you can see." No trade (Dec 17, Ganesh): Nagi kept Oikawa's tell (he looks once at the gap he'll serve before he walks in) and told only Ukai, who said to keep it for the October qualifiers (ch 34). Iwaizumi: "Next time you look at my hand, I'll leave it there." "Look after your eyes." Oikawa's knee brace. The summer exchange where Oikawa asked Kageyama if Nagi still squints ("Typical.") was cut from ch 44 at the Dec 17 gate; it is not on the page. Kunimi wears 13, the same as Nagi. Kindaichi was beaten by Karasuno's hand signals.
 
 ### 5.2 What Seijoh has on Nagi (the only real scouting file in Miyagi)
 
 | Source | What it gives Oikawa | How current |
 | --- | --- | --- |
 | Inter-High tape (Seijoh films, Oikawa watches tape [memory]) | Set 2 at 17-20 to 25-23: the early pass, the chin bait, the 24-23 tool, the dig on Iwaizumi's back-row attack standing still | May. Pre-camp. Out of date |
-| His own memory (ch 22 to 25) | The stillness, moving after the toss, eyes-only scan when fresh, squint when tired, blocks too early | May |
-| Kageyama, summer | Nothing: he'd never noticed the squint (ch 42) | July |
+| His own memory (ch 29 to 33) | The stillness, moving after the toss, eyes-only scan when fresh, squint when tired, blocks too early | May |
+| Kageyama, summer | Nothing on the page (the ch 44 squint exchange was cut at the Dec 17 gate) | July |
 | **Wakutani, watched live** [web: 7, Oikawa watched] | Nagi in back-row receive for 3 sets; the back-row attack (Getsuga); Nakashima pulling his hand; Nagi not squinting at the end of set 3 | 1 day old |
 | The gap tell, found on his own tape (Dec 17 choice, see 5.3) | Nobody told him; he knows his serve routine gave something away and that a team that scouts might have it | Oikawa's own weapon now |
 
@@ -199,7 +199,7 @@ Oikawa's theory: "He reads bodies, faster than anyone, and it runs out. He's had
 
 05 already has the core ("Oikawa stops showing him things": sets from the same body every time, serves Nagi so he can't run Getsuga, sets Kyoutani when Nagi's back row). I add the bait and the order.
 
-1. **The gap tell, used as bait.** Nobody told Oikawa (Dec 17: the sink trade is cut); Karasuno have kept the tell since June for this match (ch 33). Choice (Dec 17, logged in DECISIONS.md; Ganesh can flip it): Oikawa found it himself over the summer, on his own Inter-High tape, and he did better than fix it. He keeps it, and lies with it. His 1st serve at Nagi: Oikawa looks at the seam between Nagi and Noya, walks in, and serves the line behind Daichi. Ace. He smiles at Nagi. It's Nagi's own lie (ch 42) done to him, and Ukai's October plan turned over by the man it was for. [proposal]
+1. **The gap tell, used as bait.** Nobody told Oikawa (Dec 17: the sink trade is cut); Karasuno have kept the tell since June for this match (ch 34). Choice (Dec 17, logged in DECISIONS.md; Ganesh can flip it): Oikawa found it himself over the summer, on his own Inter-High tape, and he did better than fix it. He keeps it, and lies with it. His 1st serve at Nagi: Oikawa looks at the seam between Nagi and Noya, walks in, and serves the line behind Daichi. Ace. He smiles at Nagi. It's Nagi's own lie (ch 51) done to him, and Ukai's October plan turned over by the man it was for. [proposal]
 2. **Serve him every rotation he passes.** So the eye fires (it likes servers he's studied, and he's studied Oikawa more than anyone) and so Nagi is passing instead of approaching for the pipe.
 3. **Make the 1-player read worthless.** When Nagi's eye is on Oikawa, Oikawa's body is the same for every set (his best skill, 05). Nagi reads the setter correctly and learns nothing.
 4. **Set whoever Nagi isn't watching.** If Nagi locks on Iwaizumi, Oikawa sets Kunimi. If Nagi reads Kunimi's waking up (he did in Arc 2), Oikawa sets Kyoutani.
@@ -209,7 +209,7 @@ Oikawa's theory: "He reads bodies, faster than anyone, and it runs out. He's had
 
 He promised. When Nagi attacks the right side, Iwaizumi puts his outside hand where Nagi's chin points, and leaves it. The chin bait (Kawarimi, retired in Arc 3) is dead. What Iwaizumi adds: he **turns the outside hand in**, so a tool off its edge goes back into the court [proposal]. Nagi's 1st tool attempt lands on Seijoh's side in front of Watari. Iwaizumi says nothing.
 
-**How Nagi beats him.** With arms, not lies. He hits **cross, hard, high off the inside hand** after an approach that looks like line (the same approach for line and cross, half built, so it works once). Or he goes round Iwaizumi with Getsuga from the back row when Oikawa forgets to serve him. One clean kill past Iwaizumi in the whole match is enough. Iwaizumi blocks him twice.
+**How Nagi beats him.** With arms, not lies. He hits **cross, hard, high off the inside hand** after an approach that looks like line (the same approach for line and cross, half built, so it works once). Or he goes around Iwaizumi with Getsuga from the back row when Oikawa forgets to serve him. One clean kill past Iwaizumi in the whole match is enough. Iwaizumi blocks him twice.
 
 **What Iwaizumi teaches him as an ACE: the plain ace.** Iwaizumi is the ace a setter goes to when it's bad. Oikawa's long set from off the court goes to him (canon in this match [memory]; the fic already used a version at 27-27 in Arc 2's set 3, so in the rematch keep it as canon's own moment and don't repeat Nagi's angle on it). He doesn't trick anyone. He takes the bad ball and hits it hard and fair. That's the ace Nagi's soul wants to be, the one who asks for the ball (Asahi's "1 more"). Nagi watches Iwaizumi take Oikawa's worst set of the match and kill it, and the reader should feel Nagi's want.
 
@@ -234,8 +234,8 @@ Kyoutani didn't play Seijoh's earlier matches and wasn't on court at the Inter-H
 
 ### 5.6 Kunimi, Kindaichi, Yahaba, Watari, Matsukawa, Hanamaki (short)
 
-- **Kunimi (#13, same as Nagi).** In Arc 2 Nagi caught him saving energy for the end and told Ukai straight away [fic ch 24]. Kunimi knows that, through Oikawa. In the rematch Kunimi doesn't save it, because there's no point saving it against a team that will notice [proposal]; then Oikawa brings him out in the final set's tense stretch anyway (canon, web: 9). 1 line, at the handshake, hot limp hand again: "You told on me. In May." "Yes." "...Fair." The 2 number 13s are both economists of effort, opposite ways: Kunimi saves, Nagi spends.
-- **Kindaichi.** Hand signals beat him in May. In the rematch he reads Hinata's feet, the thing Oikawa told all 3 blockers on the last ball of Arc 2 [fic ch 24]. Kindaichi and Kageyama is their story; Nagi stays away.
+- **Kunimi (#13, same as Nagi).** In Arc 2 Nagi caught him saving energy for the end and told Ukai straight away [fic ch 32]. Kunimi knows that, through Oikawa. In the rematch Kunimi doesn't save it, because there's no point saving it against a team that will notice [proposal]; then Oikawa brings him out in the final set's tense stretch anyway (canon, web: 9). 1 line, at the handshake, hot limp hand again: "You told on me. In May." "Yes." "...Fair." The 2 number 13s are both economists of effort, opposite ways: Kunimi saves, Nagi spends.
+- **Kindaichi.** Hand signals beat him in May. In the rematch he reads Hinata's feet, the thing Oikawa told all 3 blockers on the last ball of Arc 2 [fic ch 32]. Kindaichi and Kageyama is their story; Nagi stays away.
 - **Yahaba.** Sets Kyoutani when Oikawa is off; Kyoutani's handler. He's Seijoh's next captain. Plain, quick, a little sharp.
 - **Watari** (libero, can jump set from the back [bible]). He's the one who digs Nagi's back-row attack once, which is why Oikawa can let Nagi swing.
 - **Matsukawa and Hanamaki.** Matsukawa's quick went off Nagi's fingertips in Arc 2 [fic]. Hanamaki's cross went past Nagi's late block [fic]. Each gets 1 rally against Nagi where the summer's block (the one that waits) is visibly better. Neither talks to him.
@@ -276,7 +276,7 @@ Karasuno won **3-2: 16-25, 31-29, 20-25, 29-27, 21-19** [bible timeline, set 3 c
 
 My memory, all to be checked:
 - **Washijo Tanji**, about 160 cm, was a small spiker in his day and was beaten by height; he believes in height and power above everything; he recruits tall, strong players; he doesn't change his team for opponents, the opponent has to deal with them [memory].
-- **Ushijima Wakatoshi**: lefty ace, captain, top 3 in Japan (fic ch 45 has Kuroo's list); his spike spins hard off the arms; plain, literal, formal speech, no sarcasm, socially awkward; tells Oikawa he should have come to Shiratorizawa; calls Karasuno "barren land" (or similar) to Hinata; his father taught him to stay a lefty [memory].
+- **Ushijima Wakatoshi**: lefty ace, captain, top 3 in Japan (fic ch 54 has Kuroo's list); his spike spins hard off the arms; plain, literal, formal speech, no sarcasm, socially awkward; tells Oikawa he should have come to Shiratorizawa; calls Karasuno "barren land" (or similar) to Hinata; his father taught him to stay a lefty [memory].
 - **Tendou Satori**: middle, "Guess Monster", commits on his gut before the set, sings ("chop, chop" or similar), creepy and playful, reads people's tells, loves crushing hitters' confidence; reads Kageyama and Hinata [memory].
 - **Shirabu Kenjiro**: 2nd-year setter; plain, practical, a little prickly; believes his job is to deliver the ball to Ushijima without fuss; Washijo yells at him; he adjusts [memory].
 - **Semi Eita**: 3rd-year setter who lost his spot to Shirabu; comes in as pinch server with a big jump serve [bible + memory].
@@ -337,7 +337,7 @@ Very little, and they don't want more. Shiratorizawa watch Karasuno because Kara
 
 ### 6.6 Ushijima: the top-3 ace
 
-**The barbecue list.** Ushijima is the 1st name on Kuroo's list (fic ch 45), the boy in Dad's newspaper photo with his left arm drawn back, the one who beat Oikawa. Asahi: "You want to be on that." "Yes." So the final is the 1st time Nagi stands across a net from a name on the list.
+**The barbecue list.** Ushijima is the 1st name on Kuroo's list (fic ch 54), the boy in Dad's newspaper photo with his left arm drawn back, the one who beat Oikawa. Asahi: "You want to be on that." "Yes." So the final is the 1st time Nagi stands across a net from a name on the list.
 
 **How Ushijima notices Nagi.** He doesn't, for a long time. He notices strength, Oikawa and (canon) Hinata. Nagi becomes visible to him only through the ball: the 1st time Nagi's platform holds (05: Tekkai, set 5) or Nagi hits past his block.
 
@@ -410,7 +410,7 @@ Why it's right:
 
 - **Ougiminami:** Hinata and Towada in the hallway; Akimiya at the rail.
 - **Kakugawa:** Hinata's block-out off Hyakuzawa's fingertips to end it (Bokuto's lesson); Hinata's quick at 24-22.
-- **Johzenji:** Kageyama's nosebleed block on Futamata; Takeda's timeout; Narita's quick and his talk with Tanaka; Tanaka vs Terushima.
+- **Johzenji:** Kageyama's nosebleed block on Futamata; Takeda-sensei's timeout; Narita's quick and his talk with Tanaka; Tanaka vs Terushima.
 - **Wakutani South:** Daichi's injury (the collision with Tanaka); **Ennoshita's leadership** and his deflection plan; Hinata vs Nakashima; Daichi's return.
 - **Seijoh:** **Kyoutani's debut**; **Yamaguchi's floaters**; **Kageyama's and Oikawa's setter story**; Kunimi brought out late; Oikawa's long set to Iwaizumi; the final point.
 - **Shiratorizawa:** **Tsukishima's Ushijima block**, his injury and return; **Hinata vs Ushijima**; the last rally; Kageyama vs Tendou; Asahi's ace duel and jump serve; Goshiki's net touch; Semi's pinch serve; Ushijima's words to Hinata and Oikawa.

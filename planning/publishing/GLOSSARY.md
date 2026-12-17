@@ -38,8 +38,6 @@ Japanese words and volleyball terms used in *Second Serve*, in alphabetical orde
 
 **Karaage.** Japanese fried chicken.
 
-**Kata.** A set routine of moves practiced in martial arts.
-
 **Katsu.** A breaded, deep-fried pork cutlet. The word sounds like *katsu*, "to win", so mothers make it before exams and big matches.
 
 **Kendo.** Japanese sword fighting with bamboo swords and armor.

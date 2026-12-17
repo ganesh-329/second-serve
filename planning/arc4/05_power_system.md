@@ -1,8 +1,8 @@
 # 05: The eye and the map in Arc 4 (Spring High Miyagi prelims)
 
-> **This file follows CORE (Ganesh, Dec 14) as of Dec 17.** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, wins over anything older. The eye came with the ball to the face in ch 1, along with Satoshi's memories; nobody knows why, the story never explains it, and Satoshi never had it. It is a grounded zone: Nagi sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons, lines or pictures of any kind). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter. It never leaves him bleeding or out of a match; the ch 29 nosebleed is the one exception. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. The Dec 17 rewrite removed the status cards, stat letters and named stages that used to be in this file (list: `planning/maintenance/2026-12-17/POWER_SYSTEM_CHANGES.md`). Where this file and the bible's "Arc 4 outline" disagree, the bible wins.
+> **This file follows CORE (Ganesh, Dec 14) as of Dec 17.** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, wins over anything older. The eye came with the ball to the face in ch 1, along with Satoshi's memories; nobody knows why, the story never explains it, and Satoshi never had it. It is a grounded zone: Nagi sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons, lines or pictures of any kind). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter. How the cost shows (Ganesh, Dec 17): his eyes go heavy, never sting or burn; the mental pressure is a headache; high-intensity use is a stamina drop. It never leaves him bleeding or out of a match; the ch 30 nosebleed is the one exception. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. The Dec 17 rewrite removed the status cards, stat letters and named stages that used to be in this file (list: `planning/maintenance/2026-12-17/POWER_SYSTEM_CHANGES.md`). Where this file and the bible's "Arc 4 outline" disagree, the bible wins.
 
-> **Overridden in part (Ganesh, Dec 12).** Nagi never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Nagi's other life, ever. At ch 51's match point Nagi's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Nagi sub has a reason on the page, some matches have none (Kakugawa has no Nagi on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Nagi never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Nagi's other life, ever. At ch 53's match point Nagi's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Nagi sub has a reason on the page, some matches have none (Kakugawa has no Nagi on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Nagi sensing the move a blink early, with nothing seen.
 
@@ -10,7 +10,7 @@
 
 Agent 5 of 10 (Nov 12), rewritten Dec 17. Scope: how the eye and the map work in Arc 4; how the eye serves an attacker; the map growing at Ougiminami; the stamina fade across three match days and the final; the road to active control at nationals (Arc 5) without spending it; who notices; planning labels; growth markers; pitfalls and guardrails.
 
-Chapter numbers are today's (Dec 17). Sources for the rewrite: CORE; the bible's "The eye: how it grows", "Meta Vision: how the map grows" and "Arc 4 outline" (the author's Nov 12 calls, calendar, Nagi's minutes, chapter spine); the Continuity blocks of ch 37 to 52; this file's Nov 12 version (in git history).
+Chapter numbers are V2 (the Dec 17 rewrite): Arc 3 is ch 38 to 54 and Arc 4 starts at ch 55. Step 2 renumbered this file from the Dec 11 numbers. Sources for the rewrite: CORE; the bible's "The eye: how it grows", "Meta Vision: how the map grows" and "Arc 4 outline" (the author's Nov 12 calls, calendar, Nagi's minutes, chapter spine); the Continuity blocks of ch 37 to 52 in the Dec 11 numbering (now ch 39 to 54); this file's Nov 12 version (in git history).
 
 Sections marked **Author mechanics** are for the planning docs only. Nagi never learns them in these words and the prose never explains them. The prose shows them through his feet, his arms, the score, and at most one short notebook line after the rally.
 
@@ -26,24 +26,24 @@ Arc 3 made the eye familiar. Arc 4 makes it **small next to the ace.** The eye i
 
 ### 1.1 What the record already says (do not contradict)
 
-Every eye use in Arc 3, from the Nov 12 reading of the Continuity blocks, renumbered to today's chapters. Ch 39 (the sting) and ch 51 were checked again on Dec 17; the other rows were not rechecked against the revised chapters, so read the chapter before relying on a detail.
+Every eye use in Arc 3, from the Nov 12 reading of the Continuity blocks, renumbered to the V2 chapters. Rows 41, 43, 45, 46, 47, 53 and 54 were checked against the V2 book in step 2 (Dec 17); the other rows were not rechecked, so read the chapter before relying on a detail. Ch 38 (new, "Light work") has no eye use.
 
 | Ch | Target | How it came | What it showed | Result | Cost noted |
 | --- | --- | --- | --- | --- | --- |
-| 37, 38, 41, 42, 46, 47, 52 | none | | | | |
-| 39 | Bokuto (game 2, rally 1) | On its own | Wrist turned out, arm long: line, deep | Dug wild, Noya kept it, Fukurodani scored | Faint warm sting for the rest of that game, gone by the next |
-| 40 | (Kenma POV) | | From outside: stillness, one impossible-early dig, thumb to the right eye | Fooled by decoys after the timeout | |
-| 41 | (tape) | | 7 stops Sunday, 4 right, 3 wrong | | "Eyes: once, gone before the end of the next rally" |
-| 43 | Ubugawa #1, 2 rallies in a row | On its own, held | Cross (ruled out line and tip), then line | 1 dug, Asahi scored; 1 dug wild, lost | No sting. "Used, and warm, and ready for more" |
-| 44 | Bokuto, ball after 16, night 5 | **Asked, 1st time** ("*If you'd like to come, now would be a good time.*") | Bokuto's turn and high wrist; memory of ball 16 supplied the corner | Perfect dig | None |
-| 45 | (Ukai POV) | | The stop, 2 steps early | Hand halfway up, "Burning?" "...No." "Then stay on." | None |
-| 48 | Shinzen's setter, then ace | On its own, agreeing with the map | Setter's tell to the ace; ace's tell off Tsukishima's outside edge | Dig, Nagi calls Daichi, Daichi sets Tanaka, 25-23 | None |
-| 49 | Yamamoto (Kenma's bait) | Asked, last rally | Full real cross swing | Kenma dumped into the one spot the map ruled out, 24-26 | None |
-| 50 | none on the bad ball | | Map only (the eye shows hitters and setters) | Kill through the seam, 25-23 | |
-| 51 | Akaashi, at 7-8 | Asked, **didn't come** (CORE: the probability event) | | | |
-| 51 | Akaashi, after 7-10 | Asked again between serves; came, slower | Wrists pushed out late (line) | Dug Konoha's line; Daichi scored, 8-10 | Eyes "used, the way his legs did after the hill" |
-| 51 | Bokuto's last ball | **Left alone on purpose** | Map only | Right read, right place, platform gave a few degrees: 23-25 | |
-| 52 | (told to Mio) | | Plain words, no image (CORE) | *Eyes: 1. Asked. Didn't hurt. Setter.* / *OBSERVATION HAKI* | |
+| 38, 39, 40, 43, 44, 48, 49, 54 | none | | | | |
+| 41 | Bokuto (game 2, rally 1) | On its own | Wrist turned out, arm long: line, deep | Dug wild, Noya kept it, Fukurodani scored | Eyes went heavy, with a dull weight behind them, for the rest of that game; gone by the next |
+| 42 | (Kenma POV) | | From outside: stillness, one impossible-early dig, thumb to the right eye | Fooled by decoys after the timeout | |
+| 43 | (tape) | | 7 stops Sunday, 4 right, 3 wrong | | "Eyes: once, gone before the end of the next rally" |
+| 45 | Ubugawa #1, 2 rallies in a row | On its own, held | Cross (ruled out line and tip), then line | 1 dug, Asahi scored; 1 dug wild, lost | His eyes stayed fine; his thighs went heavy, "as if those two rallies had been a whole set". Mio: *Eyes: 2 rallies. Heavy: 0. Legs: yes.* |
+| 46 | Bokuto, ball after 16, night 5 | **Asked, 1st time** ("*If you'd like to come, now would be a good time.*") | Bokuto's turn and high wrist; memory of ball 16 supplied the corner | Perfect dig | Eyes none; "Did they go heavy?" "No. My legs did." |
+| 47 | (Ukai POV) | | The stop, 2 steps early | Hand halfway up, "Heavy?" "...No." "Then stay on." | None |
+| 50 | Shinzen's setter, then ace | On its own, agreeing with the map | Setter's tell to the ace; ace's tell off Tsukishima's outside edge | Dig, Nagi calls Daichi, Daichi sets Tanaka, 25-23 | None |
+| 51 | Yamamoto (Kenma's bait) | Asked, last rally | Full real cross swing | Kenma dumped into the one spot the map ruled out, 24-26 | None |
+| 52 | none on the bad ball | | Map only (the eye shows hitters and setters) | Kill through the seam, 25-23 | |
+| 53 | Akaashi, at 7-8 | Asked, **didn't come** (CORE: the probability event) | | | |
+| 53 | Akaashi, after 7-10 | Asked again between serves; came, slower | Wrists pushed out late (line) | Dug Konoha's line; Daichi scored, 8-10 | "His eyes had gone heavy, the way his legs went heavy on the hill." |
+| 53 | Bokuto's last ball | **Left alone on purpose** | Map only | Right read, right place, platform gave a few degrees: 23-25 | |
+| 54 | (told to Mio) | | Plain words, no image (CORE): "It came three times... my eyes went heavy after." | *Eyes: 3. 1 by itself. 2 asked. 1 asked, didn't come. Didn't hurt.* / *OBSERVATION HAKI* | |
 
 Lore lines in force: "The eye shows where. The body has to get there." "The map says which door. The eye says which hand opens it." "Then ask it nicely." It reads a body, so a decoy who really swings fools it, and it never shows the ball after contact. Arc 3 rate: about one played use per match day, often none.
 
@@ -59,15 +59,15 @@ Lore lines in force: "The eye shows where. The body has to get there." "The map 
 | Look (CORE) | Nothing is seen that isn't there: the gym goes quiet, he takes in the real body all at once and knows the move a beat early, then the sound comes back. Nobody else notices anything |
 | Never shows | Where the ball goes after contact (float wobble, net cord, block deflection, tooled balls, a tip that changes in the hand) |
 | On its own | Sometimes, most often when he's settled, on a player he has studied, with the ball coming at him or his zone. In Arc 4 that's **defense and serve receive** first |
-| Asked | In calm moments: between rallies, during the opponent's walk to the end line, on a known setter or server. "If you'd like to come." Before nationals it sometimes doesn't come even then (ch 51, Akaashi at 7-8), and it comes less often as he tires. Once in Arc 4 he asks mid-rally, and it comes too late (section 5) |
-| Held | Two or three rallies at most, and every rally held costs more. He rarely holds it |
-| Cost (CORE) | Stamina and mental pressure every time: heavy legs, as after a long set, and a tired head. When he's worn out the read comes later and less sure. He can't hold it for a whole match while his body is still growing. It never leaves him bleeding or out of a match |
+| Asked | In calm moments: between rallies, during the opponent's walk to the end line, on a known setter or server. "If you'd like to come." Before nationals it sometimes doesn't come even then (ch 53, Akaashi at 7-8), and it comes less often as he tires. Once in Arc 4 he asks mid-rally, and it comes too late (section 5) |
+| Held | Usually a second, the length of one read (H-100). The camp's two-rally hold on Ubugawa #1 (ch 45) is the exception, and it emptied his legs. Two or three rallies at most, and every rally held costs more. He rarely holds it |
+| Cost (CORE) | Stamina and mental pressure every time (Ganesh, Dec 17): his eyes go heavy, the mental pressure is a headache, and high-intensity use drops his stamina (heavy legs, as after a long set). Never sting or burn. When he's worn out the read comes later and less sure. He can't hold it for a whole match while his body is still growing. It never leaves him bleeding or out of a match |
 | The hand-up rule | Stays on the books, is never raised for the eyes in Arc 4. Its hand changes jobs: it goes up for the knee (tell Coach first) and up to **ask for the ball** |
 
 **What changes from Arc 3 to Arc 4** is behavior, not power:
 1. **Who the eye goes to.** In Arc 3 it went to whoever was loudest (Kenma's bait). In Arc 4 the map chooses the player and Nagi asks for the eye on that one between rallies. "The map picks; the eye confirms."
 2. **What he does with the time.** In Arc 3 the early read became a dig. In Arc 4 the early dig becomes a **swing**: the steps he saves go into his transition approach (section 2).
-3. **How often he leaves it alone.** On purpose, more often, every time the ball is the ace's job, and every time he'll need his legs later. Ch 51's last ball (map only, eye left alone) is the Arc 4 default for big swings.
+3. **How often he leaves it alone.** On purpose, more often, every time the ball is the ace's job, and every time he'll need his legs later. Ch 53's last ball (map only, eye left alone) is the Arc 4 default for big swings.
 
 ### 1.3 When it comes on its own and when he asks
 
@@ -110,8 +110,8 @@ A blocker decides after the setter, and Nagi's own swing is decided at the plant
 
 ### 2.3 How the eye serves an attacker anyway (three indirect ways)
 
-1. **The early dig is a head start for the swing (planning label: Shunpo).** A dig a beat early leaves him balanced and nearer the line he needs. He's out to the antenna, or back behind the 3 m line for the pipe, before the setter touches the ball. On the page: dig, four steps out, open, and Kageyama's set finds a hitter who's already loaded. Kill counts in transition are the marker (Takeda or Yachi counts transition swings with a full approach: 2 of 10 in September to 6 of 10 by the final).
-2. **Serve receive to attack.** A clean first pass off an asked-for read on a scouted server means he's not the passer who arrives late to hit (Ukai's ch 45 lesson, now used against him by Shiratorizawa: they serve him to make him pass). The eye buys back that half step, when it comes.
+1. **The early dig is a head start for the swing (planning label: Shunpo).** A dig a beat early leaves him balanced and nearer the line he needs. He's out to the antenna, or back behind the 3 m line for the pipe, before the setter touches the ball. On the page: dig, four steps out, open, and Kageyama's set finds a hitter who's already loaded. Kill counts in transition are the marker (Takeda-sensei or Yachi counts transition swings with a full approach: 2 of 10 in September to 6 of 10 by the final).
+2. **Serve receive to attack.** A clean first pass off an asked-for read on a scouted server means he's not the passer who arrives late to hit (Ukai's ch 47 lesson, now used against him by Shiratorizawa: they serve him to make him pass). The eye buys back that half step, when it comes.
 3. **Reading his own setter? Never.** He asks Kageyama for a set in words (canon: Kageyama asks hitters what they want). The eye never touches Kageyama, or Hinata and Kageyama's quick.
 
 ### 2.4 What the ace actually uses
@@ -150,11 +150,11 @@ What the reader gets is what he knows (Noya is a step left of him), never a pict
 
 ### 3.3 Why it grows at Ougiminami (the conditions, all on the page)
 
-1. **His ears die.** The first official gym of the prelims, Sat Aug 11 [venue unsure; canon agent to confirm], cheering, drums, a second court's whistles, the echo. Arc 3 proved the sound layer breaks in big gyms (ch 39 at Fukurodani). Without ears, his own side has to come from somewhere.
+1. **His ears die.** The first official gym of the prelims, Sat Aug 11 [venue unsure; canon agent to confirm], cheering, drums, a second court's whistles, the echo. Arc 3 proved the sound layer breaks in big gyms (ch 41, the gym at Nekoma High, where trip 1 played). Without ears, his own side has to come from somewhere.
 2. **The wide gaze is ready.** Ikkei's lesson in July ("Look at the middle. Let the edges come to you.") was "slow for a month, maybe 2". With canon's 2012 calendar the first stage is Aug 11, so it grows on about twelve days of new drills on top of Arc 3 (10_structure's note).
 3. **The match is easy.** 25-16, 25-13. Nagi starts set 2 for Tanaka and plays the whole set (bible minutes). An easy set gives a quiet head and long stretches on court. The map can't grow under pressure; it grows when nothing is at stake and he's been playing long enough to stop narrating.
 4. **Training earned it** (counted markers, so it's no gift):
-   - **Tanaka's pointing drill (chalk scores; replaces the eyes-shut sound reads):** Nagi faces the far side; Tanaka moves anywhere on Nagi's side and freezes; Nagi points without turning his head. 6/10 in week 1 (bible calendar, ch 54). Tanaka: "How are you doing that?" "You breathe loud, senpai." (A joke that's half true; the reader knows the ears are being retired.)
+   - **Tanaka's pointing drill (chalk scores; replaces the eyes-shut sound reads):** Nagi faces the far side; Tanaka moves anywhere on Nagi's side and freezes; Nagi points without turning his head. 6/10 in week 1 (bible calendar, ch 56). Tanaka: "How are you doing that?" "You breathe loud, senpai." (A joke that's half true; the reader knows the ears are being retired.)
    - **Noise and Yachi's tape:** the radio noise drill and Yachi filming 6-on-6 from the gallery rail were planned for September. On the 2012 calendar they come after Ougiminami, to keep the map working, unless the structure moves them before Aug 11. Not settled here.
 
 ### 3.4 How it shows the first time (scene sample, prose guidance)
@@ -166,7 +166,7 @@ Sample notebook line that night, the only explanation the reader gets:
 
 Sample dialogue (plain):
 - Noya: "You moved before I called it." "You were there." "I didn't say anything!" "I know."
-- Ukai, after the match, to Takeda, with Nagi out of the room (CORE: some talks happen without him): "He didn't look behind him once." Takeda: "Is that good?" Ukai: "It's IQ." (Ukai's word, used once in Arc 4 and no more.) Nagi only feels it the next day, when Ukai changes who passes beside him.
+- Ukai, after the match, to Takeda-sensei, with Nagi out of the room (CORE: some talks happen without him): "He didn't look behind him once." Takeda-sensei: "Is that good?" Ukai: "It's IQ." (Ukai's word, used once in Arc 4 and no more.) Nagi only feels it the next day, when Ukai changes who passes beside him.
 
 ### 3.5 What the map does for the ace
 
@@ -174,7 +174,7 @@ It knows where the block's hands are and where the floor is empty, live. In Arc 
 
 ### 3.6 Limits shown on the page
 
-- It drops when the eye fires: once in Arc 4 a second hitter moves during that second and Nagi misses that he's the one now unguarded (Johzenji, who love second hitters; ch 65 "the freeze costs a point").
+- It drops when the eye fires: once in Arc 4 a second hitter moves during that second and Nagi misses that he's the one now unguarded (Johzenji, who love second hitters; ch 67 "the freeze costs a point").
 - It has no future: Johzenji's improvising and Kyoutani's madness both happen inside a correct map.
 - It costs in long rallies: a 30-touch rally at deuce leaves him a beat slow on the next serve receive.
 - It thins when he's tired: his own side goes first (section 4).
@@ -194,7 +194,7 @@ The eye draws on the same legs and head he plays with (CORE). He rations it on T
 | Thu, Johzenji set 1 | One read that splits two ways, wrong | Drops for a second; a point lost | Pinch serve, then two back-row rotations |
 | Thu, Wakutani set 3 | None. He saves it | Where tools go | Four-serve run; the swing at the bad ball |
 | Fri, Seijoh | One on Oikawa, late; one on Kyoutani, noisy | Against Iwaizumi's promise | "KAGEYAMA! 1 MORE!" in set 3, about 21-22 (the author's call) |
-| Sat, final sets 1 and 2 | Bench. Ukai holds his 13th player "like a timeout" | | Mio's POV from the stands (ch 70) |
+| Sat, final sets 1 and 2 | Bench. Ukai holds his 13th player "like a timeout" | | Mio's POV from the stands (ch 72) |
 | Final set 3 (21-25) | Asked on Shirabu: the first few come clean, then they come thinner and later | Running; his own side starting to flicker | His full set vs Tendou; stuffed by Ushijima |
 | Final set 4 (29-27) | **Tell and move nearly together.** The mid-rally ask comes late, once (section 5) | His own side gone | Two back-row rotations; "Again?" "Yes." |
 | Final set 5 (21-19) | He doesn't ask. It comes once on its own, on Ushijima, with almost no lead | What's left of it, plus a check before serves | Pinch serve and one rotation; the platform holds |
@@ -204,7 +204,7 @@ The eye draws on the same legs and head he plays with (CORE). He rations it on T
 ### 4.2 The "1 more"
 
 The author's Nov 12 call: the first real "1 more" is at Seijoh, set 3, about 21-22, after Iwaizumi stuffs him twice, with Tanaka calling for the ball too. The final only echoes it:
-- Kageyama, at a dead ball in set 4: "Again?" Nagi: "Yes." (Kageyama's "Again" from ch 50, now a question.)
+- Kageyama, at a dead ball in set 4: "Again?" Nagi: "Yes." (Kageyama's "Again" from ch 52, now a question.)
 
 Asahi's canon "1 more" moments stay his; Nagi's are separate balls. Never state the link with the hand-up rule.
 
@@ -214,7 +214,7 @@ Once in set 5 the eye comes on its own on Ushijima, with almost no lead. The tel
 
 ### 4.4 Ukai sees the curve
 
-Takeda keeps a tally Ukai asked for in September ("Write down when he's early.") without knowing why. Set 3: 3 marks. Set 4: 1. Set 5: 1. At the set 4 to 5 break: Ukai: "You're later on him than in set 3." "Tired." Beat. "Then hit." That's the closest Ukai comes (section 7), and it's also the coach choosing the ace over the reader.
+Takeda-sensei keeps a tally Ukai asked for in September ("Write down when he's early.") without knowing why. Set 3: 3 marks. Set 4: 1. Set 5: 1. At the set 4 to 5 break: Ukai: "You're later on him than in set 3." "Tired." Beat. "Then hit." That's the closest Ukai comes (section 7), and it's also the coach choosing the ace over the reader.
 
 ### 4.5 After the match
 
@@ -233,7 +233,7 @@ CORE: at nationals the eye becomes active control; he wishes, and it comes. Arc 
 | Blockers | Tendou stuffs him from a block he can't read early; the map knows the block only once it's up | Final, set 3 | *Blockers decide after I go. I see them too late.* |
 | Stamina as the cost | The three-day curve itself | Prelims | (shown, never written) |
 
-**What Arc 4 must never do:** an on-time mid-rally ask (that's nationals); holding it for a whole match; two players at once; a blocker's tell; the eye running inside the full map at once (ch 29's forced fusion stays the only one).
+**What Arc 4 must never do:** an on-time mid-rally ask (that's nationals); holding it for a whole match; two players at once; a blocker's tell; the eye running inside the full map at once (ch 30's forced fusion stays the only one).
 
 **The emotional set-up:** Arc 4 ends with the ace winning with arms while the eye fades. So when the eye finally comes whenever he asks at nationals, it reads as a tool he's earned, after proving he can win without it.
 
@@ -245,12 +245,12 @@ The bible's rule ("Power rules for Arc 4"): weapon names are planning labels onl
 
 | Label | What it is | Where (bible spine) | Counter shown on the page |
 | --- | --- | --- | --- |
-| **Kagura Shingan** | The map holding both sides of the net | Ougiminami, ch 55 | Drops while the eye fires (Johzenji's second hitter); thins when tired |
-| **Shunpo** | The early dig turned into a full transition approach | Was Kakugawa, ch 56. Kakugawa has no Nagi on court (Ganesh, Dec 12), so it moves to another match when the Arc 4 work starts | A taller block stops the swing anyway once |
-| **Mirage Tempo** | His own jump float. Yamaguchi's float is Karasuno's best; Nagi's works, and it's visibly a different serve (louder toss, lower over the tape) | Back in training Tue Sep 4; match debut Johzenji (ch 65); proven at Wakutani South | Nets it under pressure; a good libero reads the toss height (Yamagata in the final) |
-| **Getsuga** | The back-row attack: pass, then pipe from behind the 3 m line | Wakutani South, set 3 (ch 66): Nagi in for Asahi; Ennoshita leads (his leadership) | Dug once by Wakutani's libero; Oikawa serves him so he can't run it |
-| **Kage Bunshin** | The same approach for line and cross | Final, set 3 (ch 71), vs Tendou | Tendou guesses wrong once, laughs, then guesses right twice. Tendou keeps the edge |
-| **Tekkai** | The platform that holds: arms from the weight room under a ball that broke them at the camp in July | Final, set 5 (ch 73), Ushijima | Set 3: Ushijima's spike goes through him (the Bokuto ball again) |
+| **Kagura Shingan** | The map holding both sides of the net | Ougiminami, ch 57 | Drops while the eye fires (Johzenji's second hitter); thins when tired |
+| **Shunpo** | The early dig turned into a full transition approach | Was Kakugawa, ch 58. Kakugawa has no Nagi on court (Ganesh, Dec 12), so it moves to another match when the Arc 4 work starts | A taller block stops the swing anyway once |
+| **Mirage Tempo** | His own jump float. Yamaguchi's float is Karasuno's best; Nagi's works, and it's visibly a different serve (louder toss, lower over the tape) | Back in training Tue Sep 4; match debut Johzenji (ch 67); proven at Wakutani South | Nets it under pressure; a good libero reads the toss height (Yamagata in the final) |
+| **Getsuga** | The back-row attack: pass, then pipe from behind the 3 m line | Wakutani South, set 3 (ch 68): Nagi in for Asahi; Ennoshita leads (his leadership) | Dug once by Wakutani's libero; Oikawa serves him so he can't run it |
+| **Kage Bunshin** | The same approach for line and cross | Final, set 3 (ch 73), vs Tendou | Tendou guesses wrong once, laughs, then guesses right twice. Tendou keeps the edge |
+| **Tekkai** | The platform that holds: arms from the weight room under a ball that broke them at the camp in July | Final, set 5 (ch 75), Ushijima | Set 3: Ushijima's spike goes through him (the Bokuto ball again) |
 
 Seijoh gets **no label**: the Seijoh match is about Oikawa taking things away (section 7), and Nagi's tools there are old ones that fail first.
 
@@ -261,19 +261,19 @@ Seijoh gets **no label**: the Seijoh match is about Oikawa taking things away (s
 Rules for all of Arc 4:
 - **No near-truths, ever.** Nobody suspects the other life. The eye is never named by anyone but Mio ("Observation Haki"), and nobody gets proof.
 - **Ration the clever people (CORE).** One person noticing him per chapter at most, many chapters none. Tsukishima stays unimpressed for the whole arc.
-- **Some talks happen without him (CORE).** Ukai and Takeda, Oikawa and Iwaizumi: Nagi feels the result the next day.
+- **Some talks happen without him (CORE).** Ukai and Takeda-sensei, Oikawa and Iwaizumi: Nagi feels the result the next day.
 - **The owner gets the last line (CORE).** When Nagi's read sets up a teammate's kill, the teammate closes the scene.
 - Each person explains what they've seen as something else, and the explanation comes from what they want (Soul sheet).
 
 | Person | What they've seen | Their theory | What they do | Most they say in Arc 4 | Closest to |
 | --- | --- | --- | --- | --- | --- |
-| **Oikawa** | Arc 2's sink (the squint, couldn't find his bench, off after set 2; Dec 17: no "strange one", no trade); his own Inter-High tape; Kageyama never noticed the squint; months to think | "He reads bodies. Faster than anyone." Correct mechanism, no name | **Stops showing him things:** sets from the same body every time (his best skill), serves at Nagi so he passes and can't run the pipe, sets Kyoutani (noisy tell) when Nagi is back row | After the match, in a corridor: "You were early on everyone today, Tall-kun. Except me." (beat) "I've been working on that since June." And the ch 32 promise paid: "All 3. Good." No more | **The mechanism** (bodies) |
+| **Oikawa** | Arc 2's sink (the squint, couldn't find his bench, off after set 2; Dec 17: no "strange one", no trade); Nagi's chin, which he read at the sink (ch 27: "Your eyes stopped. Your chin didn't."; ch 37: Oikawa had still caught it); his own Inter-High tape; months to think | "He reads bodies. Faster than anyone." Correct mechanism, no name | **Stops showing him things:** sets from the same body every time (his best skill), serves at Nagi so he passes and can't run the pipe, sets Kyoutani (noisy tell) when Nagi is back row | After the match, in a corridor: "You were early on everyone today, Tall-kun. Except me." (beat) "I've been working on that since June." And the ch 33 promise paid ("play all three sets"): "All three. Good." No more | **The mechanism** (bodies) |
 | **Tendou** | Nagi going still before the swing; the early dig on Ushijima | "A reader. Like me, but he waits. Boring." He thinks it's guessing done slowly | Teases from the block, sings; guesses Nagi's line twice (the same-approach trick beats him once) | Through the net: "Do you guess, 13? ... No. You wait. Waiting's boring~." After the set 5 dig: "Huh. That one wasn't a guess." He shrugs it off | **The kind** (another reader) |
 | **Washijo** | A tall first year who holds Ushijima's spike and hits through a block | Height and power; dismisses reading as tricks | Notices only the ace; asks about Nagi for the Miyagi 1st-year camp (the arc's last hook, bible) | To his assistant: "Karasuno's 13. Where did he play in middle school?" He never sees the eye | **The ace**, and nothing else, which is the joke |
-| **Ukai** | Everything; Takeda's "early" tally by set | IQ, and that it tires him | Uses it: who to sub for receive, when to stop relying on it | "You're later on him than in set 3." "Tired." "Then hit." He's close to knowing it's a thing that tires. He chooses not to ask | **The cost** |
+| **Ukai** | Everything; Takeda-sensei's "early" tally by set | IQ, and that it tires him | Uses it: who to sub for receive, when to stop relying on it | "You're later on him than in set 3." "Tired." "Then hit." He's close to knowing it's a thing that tires. He chooses not to ask | **The cost** |
 | **Mio** | All of it, by phone and at the final | It's a thing he has, it has a name now (hers), it gets tired | Keeps the *OBSERVATION HAKI* page; watches the final from the stands with Mom and Dad; notices that his feet stop less in set 5 | "You stopped stopping." "Yes." "Did it get tired?" "Yes." She's inside the secret; her job is to make the reader feel its size: a column of small numbers | **The truth** (she has it, and it's small) |
-| Kageyama | Told Oikawa he'd never noticed the squint (ch 42; Dec 17: "He sees it early" is not on the page) | Same | Watches Nagi's feet once; asks nothing | At most "You saw that early." "Sometimes." | |
-| Ennoshita | "You go still" (ch 38) | A habit | Leads at Wakutani (his); uses Nagi in the back row | "You didn't go still that time." (after the pipe) | |
+| Kageyama | Nothing he has said to Oikawa (the ch 44 squint exchange was cut at the Dec 17 gate; "He sees it early" is not on the page either). Ch 53: "You were there. All three sets." | Same | Watches Nagi's feet once; asks nothing | At most "You saw that early." "Sometimes." | |
+| Ennoshita | "You go still" (ch 40) | A habit | Leads at Wakutani (his); uses Nagi in the back row | "You didn't go still that time." (after the pipe) | |
 | Yachi | Films him "because you stand still a lot" | No theory | Films from the gallery rail | None needed | |
 | Tsukishima | All of it, from the next spot on the court | None he'll say | Nothing. Unimpressed all arc (CORE) | None | |
 | Kenma, Akaashi, Kuroo | Offstage in Arc 4 | | Kenma's "Next time I'll watch your ears" waits for Arc 5 | None | |
@@ -286,14 +286,14 @@ Rules for all of Arc 4:
 
 Growth shows as training numbers, match play and coach feedback. Dates and numbers follow the bible's Arc 4 calendar and chapter spine.
 
-Start (end of ch 52): 188 cm (end of July); reach about 324; arms not yet enough to hold Bokuto's line (ch 51); serve receive and defense are his strengths; a float he hasn't used in a match since ch 23's three jump floats; he never sets.
+Start (end of ch 54): 188 cm (end of July); reach about 324; arms not yet enough to hold Bokuto's line (ch 53); serve receive and defense are his strengths; a float he hasn't used in a match since ch 24's three jump floats; he never sets.
 
 | Marker | Chapters | Earned by, on the page |
 | --- | --- | --- |
-| **The map holds both sides** | 54, 55 | Tanaka's pointing drill 6/10 (ch 54); his ears useless in a loud official gym; the lost second when the eye fires; Noya's rally; the notebook line |
-| **The jump float works in a match** | 57, 65, 66 | Back in training Tue Sep 4 (Tanaka's chalk 4/10); 8/10 in zone before the prelims (the 07 plan's target: "Tanaka's chalk 8/10, 5/10 in the zone (week 9)"). Match debut at Johzenji: a pinch serve in set 1 (serve 1 breaks the pass, serve 2 an ace, serve 3 into the net). At Wakutani, a four-serve run in set 3 while Karasuno are without Daichi. Ukai: "Again." |
-| **Arms that hold and hit through** | 53 to 64, 73, 74 | The weight room log (goblet 10 kg on Mon Jul 30; squat held at 40 through the knee week; Nordics to the floor by Oct 13), three 40-minute sessions a week, technique first; reach on the garage wall 324 (Jul 30), 326 (Sep 16), 327, 329, 330 (Wed Oct 24, porch light); the high bad ball 6/10 on the whiteboard (ch 63); the knee on Wed Sep 26, told to Ukai before practice, pain to 0 in about eight days, never back; in the final, the set 5 platform on Ushijima and a tool off a real Shiratorizawa block. Bokuto's "Get bigger arms!" pays here, never on gym numbers alone |
-| **Height** | 61 | Dad's pencil *189. Oct.* on Mon Oct 1 (bible calendar; the Nov 12 plan's *189. Nov.* is replaced) |
+| **The map holds both sides** | 56, 57 | Tanaka's pointing drill 6/10 (ch 56); his ears useless in a loud official gym; the lost second when the eye fires; Noya's rally; the notebook line |
+| **The jump float works in a match** | 59, 67, 68 | Back in training Tue Sep 4 (Tanaka's chalk 4/10); 8/10 in zone before the prelims (the 07 plan's target: "Tanaka's chalk 8/10, 5/10 in the zone (week 9)"). Match debut at Johzenji: a pinch serve in set 1 (serve 1 breaks the pass, serve 2 an ace, serve 3 into the net). At Wakutani, a four-serve run in set 3 while Karasuno are without Daichi. Ukai: "Again." |
+| **Arms that hold and hit through** | 55 to 66, 75, 76 | The weight room log (goblet 10 kg on Mon Jul 30; squat held at 40 through the knee week; Nordics to the floor by Oct 13), three 40-minute sessions a week, technique first; reach on the garage wall 324 (Jul 30), 326 (Sep 16), 327, 329, 330 (Wed Oct 24, porch light); the high bad ball 6/10 on the whiteboard (ch 65); the knee on Wed Sep 26, told to Ukai before practice, pain to 0 in about eight days, never back; in the final, the set 5 platform on Ushijima and a tool off a real Shiratorizawa block. Bokuto's "Get bigger arms!" pays here, never on gym numbers alone |
+| **Height** | 63 | Dad's pencil *189. Oct.* on Mon Oct 1 (bible calendar; the Nov 12 plan's *189. Nov.* is replaced) |
 
 **What does not change in Arc 4, and why:**
 - **The eye stays a probability event.** Active control is nationals' (CORE). Nothing in Arc 4 is the reader's proof that the eye grew.
