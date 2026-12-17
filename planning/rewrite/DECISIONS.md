@@ -342,3 +342,11 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Cut: the narrated rotation-rule and libero-rule explanations (glossary rule); Oikawa's mirror clause; "somehow"; Ukai's "When all of them look good" and Noya's "Nice, Kiyose!" after the set point (praise stacking).
 - Kept: Tanaka's "You LOOKED at him!"; his "tell me after" payoff stays for ch 33 or 35 (the ch 33 card has him find the rest himself). Kept "Time seemed to slow" (CORE wording).
 - Checker (REJECT): all must-fixes applied (set-point ownership, Mio "near the Seijoh girls", chain split, Hanamaki label, Golden Week ask). Knock-ons for ch 31 logged as #14.
+
+### Ch 31 (The rail, LIGHT, Mio)
+- Retelling matched to ch 30: Noya's dig at 20-20 is his own ("already running before the boy on the other side had even touched the ball"), replacing "ran where Nagi's arm sent him"; 25-23 is Kageyama and Tsukishima's block on Iwaizumi's back-row hit, and Nagi stays "down in the back corner" (was "the corner where he'd got the last ball"). Mio calls Tsukishima "the blond one with glasses".
+- H-050: Ukai "had sat with his arms crossed almost since Nagi went on" (ch 30 has him leaning forward at 18-20, so "almost").
+- H-049: "Stay sitting up. Lean forward. Keep pinching." (checker: "Sit up" read oddly for a boy already sitting); he sits bent forward with the cold pack, never lies down; the nurse will phone around for a clinic open on Sunday (ch 32's "Your father found it." changes, KNOCK_ON #15).
+- KNOCK_ON #8: "his eyes were red all around the edges" became "his eyelids looked heavy, half shut, the way they looked when he'd been up all night before a test".
+- Checker ACCEPT. Taken: cut "Mio couldn't follow what came next" (she then follows it). Left: "dived along the floor" (Mio can't tell a flat-out dig).
+- One and-chain in the 8-4 paragraph split.

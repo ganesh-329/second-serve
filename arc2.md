@@ -4111,7 +4111,7 @@ Mio got down off her seat and sat. "Dad. The face one waved at Nagi."
 
 "Mm." Dad had stopped reading. The square of newspaper was just sitting on his knee.
 
-After that it got bad. Mio didn't understand why. The other team started serving harder, or meaner, she couldn't tell which, and Nagi's team kept getting the ball up wrong, and the orange-haired one ran around and didn't get the ball anymore. The girls started cheering again. Mio stayed sitting down.
+After that it got bad. Mio didn't understand why. The other team started serving harder, or meaner, she couldn't tell which. Nagi's team kept getting the ball up wrong, and the orange-haired one ran around and didn't get the ball anymore. The girls started cheering again. Mio stayed sitting down.
 
 At 17-17 the boy with the face walked to the back to serve. The girls held up their fans and the drums went quiet, and he served three times and won three times. 17-20.
 
@@ -4159,7 +4159,7 @@ After that Nagi was shouting.
 
 Mio had never seen him shout. At home he talked normally, or he talked to Mom in his polite voice, the one he'd started using in April, after the ball hit him in the face and he came home with a swollen nose and started saying *thank you for the food* properly. He didn't even shout at her when she took his stuff.
 
-On the court he was pointing at the net with his mouth wide open. Mio couldn't hear a word of it over the drums and the girls. The orange-haired one ran where Nagi pointed. The short one in the different shirt ran where Nagi's arm sent him. Once Nagi jumped and hit the ball, and it went right past the boy with spiky hair on the other side, and the loud one with no hair grabbed Nagi by both shoulders and shook him like a vending machine that had eaten his money.
+On the court he was pointing at the net with his mouth wide open. Mio couldn't hear a word of it over the drums and the girls. The orange-haired one ran where Nagi pointed. Once Nagi jumped and hit the ball, and it went right past the boy with spiky hair on the other side, and the loud one with no hair grabbed Nagi by both shoulders and shook him like a vending machine that had eaten his money.
 
 "What did he do?" said the ribbon girl. "Iwaizumi-san moved his hand, and then..."
 
@@ -4177,7 +4177,7 @@ Mio looked. The boy with the face had stopped smiling. He was standing at the ba
 
 Mio knew what it was. He looked at people, at everybody, before anything happened, and she had noticed in April. He did it at dinner, too, when Dad was about to say something, and he did it in the mornings when he came downstairs, looking at Mom's hands to see what she was making before she said. He did it to Mio when she was lying, and it worked every time.
 
-Nagi's team won the point, and won the next one. Mio was standing up the whole time now. 21-20.
+Nagi's team won the next point too. The short one in the different shirt was already running before the boy on the other side had even touched the ball. He dived along the floor and scooped it up, and the loud one with no hair hit it down. Then Nagi and the orange-haired one jumped together at the net and the ball bounced back off their hands. Mio was standing up the whole time now. 21-20.
 
 Then Nagi rubbed his eyes.
 
@@ -4199,7 +4199,7 @@ Dad had stopped moving.
 
 "I saw." Dad's thumb was pressing the newspaper so hard it had made a dent.
 
-On the court the short one in the different shirt was patting Nagi on the back, and Nagi put his hand up to say sorry, the way he did. Mio looked at the bench. The man with the hair band had been standing with his arms crossed since Nagi went on, and now his arms were hanging down by his sides.
+On the court the short one in the different shirt was patting Nagi on the back, and Nagi put his hand up to say sorry, the way he did. Mio looked at the bench. The man with the hair band had sat with his arms crossed almost since Nagi went on, and now his arms were hanging down by his sides.
 
 Nagi kept playing.
 
@@ -4227,7 +4227,7 @@ Then he looked up.
 
 He looked right at her. All the way across the gym, at the second floor, at the wrong side, past the girls with their fans. Mio was sure of it. She held still. She didn't wave, because Dad had said not to let him see them.
 
-He threw the ball up, low, in front, the same way he did it in the yard against the wall a hundred times after dinner, and he hit it over. Mio couldn't follow what came next. It was fast and everybody moved, and when the ball came back over, it went at Nagi in the back corner, and it came up off him, and somebody on his side hit it down.
+He threw the ball up, low, in front, the same way he did it in the yard against the wall a hundred times after dinner, and he hit it over. It was fast and everybody moved. Nagi ran in from the line to the back corner and crouched there, low, with his arms out, as if he knew the ball was coming to him. Then the boy with spiky hair jumped from the back of his court and swung. Two of Nagi's team went up together at the net, the angry setter and the blond one with glasses, and the ball hit their hands and fell straight down on the other side.
 
 The whistle went.
 
@@ -4235,7 +4235,7 @@ The whistle went.
 
 Everybody on Nagi's side of the building jumped up and screamed. The players all ran together in the middle of the court, all of them, even the ones from the bench, and jumped on each other, and the loud one was shouting, and the big one with the bun had the short one in the different shirt on his back.
 
-Nagi was still in the corner where he'd got the last ball, away from them, with his arms out in front of him. Mio watched him lift one hand to his face, and look at it.
+Nagi was still down in the back corner, away from them, with his arms out in front of him. Mio watched him lift one hand to his face, and look at it.
 
 The loud one stopped running.
 
@@ -4271,7 +4271,7 @@ A buzzer went. The players started walking back onto the court. Nagi didn't move
 
 It came out wrong. It cracked in the middle, like when she had a cold.
 
-He took the towel off and looked up. His face was white and his eyes were red all around the edges, and there was a dark smear on his top lip that hadn't come off. He looked up at the rail, and his eyes went past her. They went right past her to the left, to a man in a cap, and came back, and went past her again to the right.
+He took the towel off and looked up. His face was white and his eyelids looked heavy, half shut, the way they looked when he'd been up all night before a test, and there was a dark smear on his top lip that hadn't come off. He looked up at the rail, and his eyes went past her. They went right past her to the left, to a man in a cap, and came back, and went past her again to the right.
 
 He couldn't find her.
 
@@ -4385,7 +4385,7 @@ The lady looked at Nagi. Nagi looked at the ceiling.
 
 "...More than a little," he said.
 
-"Mm-hm." The lady wrote something on a clipboard. "Lie down. Keep pinching. I'll get you a cold pack for your eyes. I'll look at you again in ten minutes. If you feel sick, or it gets worse, your father takes you to the hospital. All right?"
+"Mm-hm." The lady wrote something on a clipboard. "Stay sitting up. Lean forward. Keep pinching. I'll get you a cold pack for your eyes. I'll look at you again in ten minutes. If you feel sick, or the headache gets worse, your father takes you to the hospital. All right?"
 
 "Can I go back to the bench?"
 
@@ -4411,7 +4411,7 @@ Takeda-sensei opened his mouth. Then he closed it, and looked at Nagi, and then 
 
 ---
 
-The lady gave Nagi a cold pack wrapped in a towel and he lay down on the paper sheet with it over his eyes, still pinching his nose with his other hand. Then the lady went out with her clipboard.
+The lady gave Nagi a cold pack wrapped in a towel. He sat on the edge of the bed, bent forward with his elbows on his knees, holding it over his eyes with one hand and pinching his nose with the other. Then the lady went out with her clipboard.
 
 It was just the three of them.
 
@@ -4451,7 +4451,7 @@ Through the wall the drums were going. Somebody's whistle. A big groan from a lo
 
 "You rubbed them, and then the easy one fell on the floor. And then you kept going."
 
-Nagi lay there with the cold pack on.
+Nagi sat there with the cold pack on.
 
 "Why didn't you come off?"
 
@@ -4493,17 +4493,17 @@ Nagi was quiet.
 
 On the chair Dad made a small sound, from his nose. Mio looked at him, and he was looking at the newspaper.
 
-Nagi put the cold pack back over his eyes. Through the wall something happened, a whistle and a lot of people going *ohhh*, the bad kind, and his whole body went toward it on the bed.
+Nagi put the cold pack back over his eyes. Through the wall something happened, a whistle and a lot of people going *ohhh*, the bad kind, and his whole body leaned toward it.
 
 "I won't quit," he said.
 
-Mio looked at him. She'd said *on purpose*. He answered the question next to the question, the way he did when Mom asked why his alarm went off at four in the morning. She waited for the real answer, and Nagi lay there under the cold pack with his head turned toward the wall.
+Mio looked at him. She'd said *on purpose*. He answered the question next to the question, the way he did when Mom asked why his alarm went off at four in the morning. She waited for the real answer, and Nagi sat bent over under the cold pack with his head turned toward the wall.
 
 ---
 
 The bleeding stopped after eight minutes. The lady came back and checked his nose, and then she held up her finger again and moved it toward his face. His eyes followed it better this time. Near the end they still went the wrong way.
 
-"Hm," she said. "Better. Not right." She said he could go to the bench as long as he kept the cold pack on and didn't play, and if anybody tried to make him play she would come up there herself. Then she turned to Dad. "After the match, you take him to an eye doctor. Today. Not tomorrow."
+"Hm," she said. "Better. Not right." She said he could go to the bench as long as he kept the cold pack on and didn't play, and if anybody tried to make him play she would come up there herself. Then she turned to Dad. "After the match, you take him to an eye doctor. Today. Not tomorrow. Most of them are shut on a Sunday, so I'll phone around and find you one that's open."
 
 "Mm," said Dad. He folded the crumpled newspaper as small as it would go and put it in his jacket pocket.
 
@@ -4511,7 +4511,7 @@ The bleeding stopped after eight minutes. The lady came back and checked his nos
 
 "Coach already said," said Nagi. "I'm done for today."
 
-He stood up off the bed. The paper sheet tore a little where he'd been lying on it. He put his hand out to the wall on the way to the door and kept it there, sliding along it, like walking to the toilet at night with the lights off.
+He stood up off the bed. The paper sheet tore a little where he'd been sitting on it. He put his hand out to the wall on the way to the door and kept it there, sliding along it, like walking to the toilet at night with the lights off.
 
 At the door he stopped and turned around.
 
@@ -4567,23 +4567,23 @@ On the court the ball went up, and came down, and everybody shouted. At the end 
 
 **Continuity (ch 31)**
 
-- First POV chapter (bible: "POV chapters"). Close third on Mio, 10. Covers the set break before set 2 through the first part of set 3. Her names for people: "the boy with the face" (Oikawa, printed on the Seijoh girls' fans), "the man with the hair band" (Ukai), "the angry setter" (Kageyama), "the orange-haired one" (Hinata), "the loud one with no hair" (Tanaka), "the big one with the bun" (Asahi), "the short one in the different shirt" (Nishinoya), "the gray-haired one" (Suga), "the boy with spiky hair" (Iwaizumi), "the tall girl with glasses" (Kiyoko), "the man with the glasses who was always writing" (Takeda).
+- First POV chapter (bible: "POV chapters"). Close third on Mio, 10. Covers the set break before set 2 through the first part of set 3. Her names for people: "the boy with the face" (Oikawa, printed on the Seijoh girls' fans), "the man with the hair band" (Ukai), "the angry setter" (Kageyama), "the orange-haired one" (Hinata), "the loud one with no hair" (Tanaka), "the big one with the bun" (Asahi), "the short one in the different shirt" (Nishinoya), "the gray-haired one" (Suga), "the boy with spiky hair" (Iwaizumi), "the tall girl with glasses" (Kiyoko), "the man with the glasses who was always writing" (Takeda-sensei), "the blond one with glasses" (Tsukishima, set point only).
 - Seats: front row at the rail on the 2nd floor, across from Karasuno's bench. 3 Seijoh girls (ponytail, teal ribbon, one on the end) stood at the rail a few seats along with fans printed with Oikawa's face, holding them up and chanting in 2 halves. Mio sat down when they went up for Oikawa and stood on her seat for Karasuno's points. Invented lines: "No idea. 13." "13's kind of scary." "It's because he's tall... Tall people always look scary. Have you noticed? Kindaichi's the same." "Did Oikawa-san just get *tooled* by 13?"
 - Mom stayed home ("if she came she'd shout at the referee"). Dad picked the far side so Nagi wouldn't see them. Nagi had seen Mio standing on a chair on day 1 (vs Tokonami) and knew all along. Now everyone knows.
-- Mio sees Nagi shout on court for the first time (pointing, mouth wide open, players moving where his arm sends them) and can't hear a word of it over the drums and the girls (Dec 17, Ganesh: she's on the far balcony, so she only sees it). The girls beside her she hears; from the court only crowd noise and the big voice yelling *KIYOSE* from Karasuno's stands.
-- What Mio saw that Nagi didn't: Nagi handing over the notebook (he never shows it to anybody; in May he took it out of her hands); Oikawa's wave; Nagi rubbing his eyes with his wrist from 21-20; Ukai's arms coming down after the free ball; Dad's thumb denting the newspaper. In the 6 points after the free ball: Nagi blinking hard, putting a hand out toward the net, looking at Kageyama's face "the way you look at a word you can't read", landing hand-first.
+- Mio sees Nagi shout on court for the first time (pointing, mouth wide open; Hinata runs where he points) and can't hear a word of it over the drums and the girls (Dec 17, Ganesh: she's on the far balcony, so she only sees it). The girls beside her she hears; from the court only crowd noise and the big voice yelling *KIYOSE* from Karasuno's stands.
+- What Mio saw that Nagi didn't: Nagi handing over the notebook (he never shows it to anybody; in May he took it out of her hands); Oikawa's wave at 8-4 (ch 29: it was at Suga, sitting beside Nagi; the girls and Mio take it for Nagi); Nagi rubbing his eyes with his wrist from 21-20; Ukai had sat with his arms crossed almost since Nagi went on (H-050; ch 30: leaning forward at 18-20, arms folded from 19-20) and they came down after the free ball at 21-21; Dad's thumb denting the newspaper. Her 19-20 to 21-20 (rewrite Dec 17, matches ch 30): Nagi hits past Iwaizumi's hand and Tanaka shakes him; Noya "was already running before the boy on the other side had even touched the ball" and dives, Tanaka kills (H-045: Noya's own dig); Nagi and Hinata block. 25-23 (H-047): Nagi serves, runs in to the back corner and crouches; Iwaizumi jumps from the back of his court; Kageyama and Tsukishima go up together and the ball falls on Seijoh's side; Nagi stays "down in the back corner, away from them" and never touches it. In the 6 points after the free ball: Nagi blinking hard, putting a hand out toward the net, looking at Kageyama's face "the way you look at a word you can't read", landing hand-first.
 - Mio tied the nosebleed to April, the week of the club flyers (ball to the face, nose packed with tissue, "Did a girl hit you?").
-- At the rail (order matches ch 30): Kageyama, sitting next to Nagi, put the milk on Nagi's knee, got up and walked away (ch 30: "The bench creaked as he stood up again."); buzzer; "NAGI!" (voice cracked); Nagi couldn't find her; Kiyoko turned him to face her; he squinted "as if she were the small print on the fridge calendar"; Dad: "Mio. Mio, wait."; she ran for the stairs, guessing they'd take him through the corner door. Dad ran after her (she'd never heard him run).
-- Hallway by the sink with 2 taps: Takeda met Dad, bowed low, explained in long sentences, started to say what Nagi did out there and stopped ("Sorry. That can wait."). Dad: "We were already in the building." Nagi: "...Today too?" Mio: "Yesterday too. Both days." Dad took Kageyama's milk.
-- First aid room: volunteer nurse (older woman, short gray hair, white jacket over a tracksuit, cooler of ice packs). Finger test: eyes went out instead of in. Mio: "He's lying." (his mouth when he says it's fine; the flu in February). Nagi: "...More than a little." Dad sent Takeda back ("I'll stay with him."). Takeda: "Rest. Please. That's an instruction from a teacher."
+- At the rail (order matches ch 30): Kageyama, sitting next to Nagi, put the milk on Nagi's knee, got up and walked away (ch 30: "The bench creaked as he stood up again."); buzzer; "NAGI!" (voice cracked); Nagi couldn't find her; Kiyoko turned him to face her; his eyelids heavy and half shut ("up all night before a test"; KNOCK_ON #8, was "red all around the edges"); he squinted "as if she were the small print on the fridge calendar"; Dad: "Mio. Mio, wait."; she ran for the stairs, guessing they'd take him through the corner door. Dad ran after her (she'd never heard him run).
+- Hallway by the sink with 2 taps: Takeda-sensei met Dad, bowed low, explained in long sentences, started to say what Nagi did out there and stopped ("Sorry. That can wait."). Dad: "We were already in the building." Nagi: "...Today too?" Mio: "Yesterday too. Both days." Dad took Kageyama's milk.
+- First aid room: volunteer nurse (older woman, short gray hair, white jacket over a tracksuit, cooler of ice packs). H-049: "Stay sitting up. Lean forward. Keep pinching." Nagi sits on the edge of the bed bent forward, cold pack over his eyes in one hand, pinching with the other; he never lies down. Finger test: eyes went out instead of in. Mio: "He's lying." (his mouth when he says it's fine; the flu in February). Nagi: "...More than a little." Dad sent Takeda-sensei back ("I'll stay with him."). Takeda-sensei: "Rest. Please. That's an instruction from a teacher."
 - Nagi knows about the door check ("Knees, then arms."). Mio moved to where his eyes landed. Nagi on why he stayed on: "if I came off, we'd lose the set... I wanted it."
 - **The new bet rule:** getting hurt doesn't count; hurting yourself on purpose counts as quitting (you have to stop playing), so Mio wins. No new pudding number. Nagi: "I won't quit." He answered the question next to the question and never agreed to the on-purpose rule. Open thread.
-- Bleeding stopped after 8 minutes. 2nd finger test: better, not right. Nurse to Dad: "After the match, you take him to an eye doctor. Today. Not tomorrow." Dad: "Mm." Nagi may go to the bench with the cold pack on and must not play. Nagi walked along the wall with 1 hand.
-- Nagi asked Dad not to tell Mom; Dad: "You can tell her yourself. At dinner. With your nose like that." Owed in ch 34 (Dec 4: was "ch 26", the old number; CHAPTER_MAP.md, grepped). The eye doctor visit after the match is owed too: ch 32 ends with Takeda's note about the eye clinic near the station and ch 33 has the clinic (Dec 4: was "ch 24 end or ch 26", the old numbers).
+- Bleeding stopped after 8 minutes. 2nd finger test: better, not right. Nurse to Dad: "After the match, you take him to an eye doctor. Today. Not tomorrow. Most of them are shut on a Sunday, so I'll phone around and find you one that's open." (H-049; ch 32's Takeda-sensei line must say the nurse found it.) Dad: "Mm." Nagi may go to the bench with the cold pack on and must not play. Nagi walked along the wall with 1 hand.
+- Nagi asked Dad not to tell Mom; Dad: "You can tell her yourself. At dinner. With your nose like that." Owed in ch 34 (Dec 4: was "ch 26", the old number; CHAPTER_MAP.md, grepped). The eye doctor visit after the match is owed too: ch 32 ends with Takeda-sensei's note about the eye clinic near the station and ch 33 has the clinic (Dec 4: was "ch 24 end or ch 26", the old numbers).
 - Dad and Mio moved to front-row seats near Karasuno's bench (old man with a towel on his head and rice crackers, a lady with a sleeping boy). Set 3 at 4-7 Seijoh when they sat (invented). Nagi took the cold pack off against the nurse's rule, held the notebook against his nose and wrote. Mio: "That's on purpose." Dad didn't deny it. Mio stood on her seat at the rail right above him, where he could find her if he looked up.
 - Next: Ch 32 "Set 3" (Nagi), from 4-7: back on the bench, half blind, writing anyway, with Mio standing above him. Ukai's "talk" is owed. Yamaguchi's pinch serve, deuce, 31-33, the final quick blocked.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added; every spoken line kept except the number words in "It's only one set." and "You said it about four times.". Numbers follow the Dec 4 rule (three girls, two halves, one article, ten and eleven o'clock, second floor, two of the players, twenty-five points, win by two, three times, all three, six more points, three or four times, a hundred times, one hand, two taps, three steps, first match, one finger, ten minutes, the three of them, one set, four times, eight minutes, two empty seats). Kept as digits: scores, the jersey number 13, "set 1", "set 2", "4 a.m.". Tics and negative parallelisms fixed: "without looking", "Not really.", "for a while" (twice), "The girls didn't see any of that." (now "missed all of that"), "Nagi wasn't with them. He was still in the corner" (now "Nagi was still in the corner ..., away from them"), "She didn't stand on her seat. She sat on it" (now "Mio got down off her seat and sat."). Not on the page: "For those she only watched him."; the prose still reads "She didn't watch the ball for those. She watched him." (cut Dec 12; the line before carries it). Seam with ch 30: Kageyama sits next to Nagi with the milk, then gets up (was "standing in front of Nagi").
-- The eye (grounded rule, Ganesh Dec 4): Mio sees only what is there (Nagi rubbing his eyes with his wrist, blinking hard, a hand out toward the net, landing hand-first, the squint, his eyes landing beside her). No eye image anywhere in the chapter; the costs stay physical (red eyes, lost depth, the eyes going out instead of in on the finger test, the headache, the nosebleed).
+- The eye (grounded rule, Ganesh Dec 4): Mio sees only what is there (Nagi rubbing his eyes with his wrist, blinking hard, a hand out toward the net, landing hand-first, the squint, his eyes landing beside her). No eye image anywhere in the chapter; the costs stay physical and visible (heavy, half-shut eyelids, rubbing, blinking, lost depth, the eyes going out instead of in on the finger test, the headache, the nosebleed).
 - Cultural references: nothing new needs a clause here. *thank you for the food* (Itadakimasu, ch 1), umeboshi (ch 3), katsu (ch 24), -san and -kun (ch 1), sensei (ch 11 and 12), pudding cups (ch 1), New Year's at Grandma's, rice crackers and grape soda are explained earlier or plain. "tooled" is shown by the sentence before it (the ball off Oikawa's hands into the seats) and by ch 30's tool; its first use in the book is ch 10's notebook ("Tooled 3.").
 - No status card.
 - The three Seijoh girls at the rail wear teal T-shirts; one of them has a teal ribbon in her hair and is "the one with the ribbon" (Dec 4 editorial pass, so readers can tell them apart).
