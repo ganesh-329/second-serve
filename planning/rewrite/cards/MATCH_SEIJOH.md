@@ -23,7 +23,7 @@ Tsukishima serves; 1-2 the quick lands; 2-2 Daichi serving, Nagi kills against o
 - Log: logs/ch09_seijoh_set2.log. Result: no errors, 25-22.
 
 ## Set 3 (ch 10): 25-23
-... 10-8 Nagi tools the end blocker beside Kindaichi; Daichi serves 13-11, 14-11; 15-13 Nagi off Kindaichi's little finger; 16-16 number 4 from the front left; 17-16 Tsukishima stuffs number 4; Kageyama serves 18-16, 19-16; 20-17 Tanaka's cross; 21-17; 21-18 number 4 off Tsukishima's hands; 22-20 Daichi; **Tsukishima serves 23-20 and 24-20: Iwaizumi hits both from behind the line (H-010), Daichi stuffs the first, the second goes long over Nagi and Daichi, and Nagi writes the back-row attack down as a thing to watch.** 24-21 tip behind Hinata; Oikawa on for Kunimi: aces 24-22, 24-23; Daichi slides at contact, 25-23.
+... 10-8 Nagi tools the end blocker beside Kindaichi; Daichi serves 13-11, 14-11; 15-13 Nagi off Kindaichi's little finger; 16-16 number 4 from the front left; 17-16 Tsukishima stuffs number 4; Kageyama serves 18-16, 19-16; 20-17 Tanaka's cross; 21-17; 21-18 number 4 off Tsukishima's hands (back row from here on: his three points to 21-20 are from behind the line too, ch 10 checker); 22-20 Daichi; **Tsukishima serves 23-20 and 24-20: Iwaizumi hits both from behind the line (H-010), Daichi stuffs the first, the second goes long over Nagi and Daichi, and Nagi writes the back-row attack down as a thing to watch.** 24-21 tip behind Hinata; Oikawa on for Kunimi: aces 24-22, 24-23; Daichi slides at contact, 25-23.
 - Log: logs/ch10_seijoh_set3.log. Result: 588 orders fit; no errors. By hand: Iwaizumi is P6 at 23-20 and 24-20, so both are back-row attacks.
 
 ## Checks for the drafts

@@ -144,3 +144,9 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - H-008: "The boy had gone up once, late, and he didn't look tired at all." It matches "The pale boy went up late" two paragraphs before.
 - Tsukishima's new line (SIDE_STORIES) goes after the 13-12 tool, before Tanaka's "That shot was mine". Options were after the 9-7 tool (it would step on Ennoshita's read and Kunimi's "...And?") or after 13-12 (chosen: it's a tool off the late hand, the exact case the line names). Nagi answers "Not yet." and Tsukishima keeps walking; no praise, so he stays off NOTICERS.
 - Banned repeats out: "his spot" five times, hands or arms on his knees twice, the coach's folded arms, "thought about it". Checker fixes: Tsukishima passes "on the rotation" (he was already back row), "stood with his arms loose, waiting", Kindaichi "turned away", Continuity's "both walk off" made to match the page.
+
+### Ch 10 (LIGHT), Dec 17
+- H-010: the checker found number 4 is back row from 21-18, not only at 23-20 and 24-20. The page now says his three points to 21-20 came from behind the three-meter line, and the notebook counts every late ball ("Every ball at the end, from 21-18 on: 3 points, then Daichi's stuff, then 1 long."). This is the "a thing to watch" beat the card asked for, in Nagi's own notes.
+- H-009: Takeda-sensei breaks off at "like a...", opens the notebook and runs his finger to the words he wrote during the match. Dropped "the way he checked his notes in front of a class": nothing in Arc 1 shows him teaching Nagi's class.
+- "Nagi thought about lying, and didn't." was a turn and a banned phrase: now "Yes," said Nagi, merged with his question back to Ennoshita.
+- Mom's sekihan promise is kept in ch 11 (H-011), per the card.
