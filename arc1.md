@@ -769,7 +769,7 @@ Arms locked. Platform flat. The ball went up in a soft arc and came down into Su
 
 Nagi stood very still with his arms out.
 
-It was a beginner's pass. A normal, boring, beginner's pass, the kind Satoshi used to do 1,000 of before breakfast. He wanted to run around the gym shouting.
+It was a beginner's pass. A normal, boring, beginner's pass, the kind Satoshi used to do before breakfast without thinking about it. He wanted to run around the gym shouting.
 
 "Next," said Daichi.
 
@@ -779,7 +779,7 @@ He went to the back of the line.
 
 Then spiking, and for about three seconds Nagi thought it was going to be his day.
 
-Sugawara set. Nagi ran in the way Satoshi had run in 10,000 times: left, right, left, arms swinging back, plant, up.
+Sugawara set. Nagi ran in the way Satoshi had always run in: left, right, left, arms swinging back, plant, up.
 
 The floor went away.
 
@@ -795,9 +795,7 @@ Nagi's left hand was on his left knee before he'd straightened up. The knee was 
 
 The second time he waited too long, and the ball dropped past his hand while he was still on his way up.
 
-The third time, he caught it right. He met it lower than he wanted, below the top of his reach, but he met it with the whole hand, and it left his hand with a sound like a door slamming. It hit the floor near the end line and kicked up and hit the back wall so hard the sound came back off it.
-
-It was about a meter out.
+The third time, he caught it right. He met it lower than he wanted, below the top of his reach, but he met it with the whole hand, and it left his hand with a sound like a door slamming. It landed about a meter past the end line and kicked up into the back wall so hard the sound came back off it.
 
 Tanaka had stopped laughing. He was looking at the back wall, then at Nagi, and his jaw had gone tight. It was the look of a hitter who wanted to hit one harder.
 
@@ -809,13 +807,13 @@ He landed, turned, and grinned at Nagi with every tooth.
 
 "That's how it's done, rookie."
 
-Nagi had already stopped hearing him. He was watching the place in the air where the wrist had turned. Late snap, high contact, the wrist rolling over the top at the last instant so the ball went across the body. That snap was worth stealing.
+Nagi had already stopped hearing him. He was watching the place in the air where the wrist had turned. Late snap, high contact, the wrist rolling over the top at the last instant so the ball went across the body. Satoshi had hit that shot for years, and his head knew every part of it. This arm was new. It would learn fastest with somebody watching the wrist from outside, somebody whose own wrist did it.
 
-"Teach me," Nagi said.
+"Senpai," Nagi said. "Will you watch my arm?"
 
 Tanaka blinked. "Huh?"
 
-"That. The cross. The thing your wrist does at the end." He bowed, properly, from the waist. "Please teach me, Tanaka-senpai."
+"When I hit cross. Watch my wrist and tell me when it's wrong. I can't see it from in here." He bowed, properly, from the waist. "Please, Tanaka-senpai."
 
 Tanaka stared at him, and around at the others, and back. His mouth moved.
 
@@ -947,7 +945,7 @@ Hinata saw him first. "Ball-to-the-face guy! You made the team?"
 
 Kageyama caught the ball and held it with both hands, close to his chest.
 
-"We're going to ask for a match," Kageyama said. "Tomorrow. Us against the second years. If we win, he has to let us in."
+"We're going to ask for a match," Kageyama said. "Tomorrow. Us against the upperclassmen. If we win, he has to let us in."
 
 "And then we're going to WIN," said Hinata.
 
@@ -1016,14 +1014,14 @@ Tomorrow, Kageyama was going to ask for his match.
 **Continuity (ch 2)**
 
 - Revised Nov 13 (revision pass of ch 1 to 31). No status card.
-- Canon: Hinata and Kageyama argue at the gym; Kageyama serves at Hinata while the vice principal is in the gym; the ball comes off Hinata and knocks off the vice principal's wig, which lands on Daichi's head; Daichi returns it with a bow, then hands Hinata and Kageyama back their forms and throws them out until they act like teammates; they pound on the door, promise to get along, and Kageyama says he'd still rather spike, toss and receive by himself. Kageyama comes up with challenging the 2nd years to a match (theirs, not Nagi's). Tanaka asks Daichi for the gym key, and Sugawara notices. Tanaka announces at the window that nobody uses the gym before 7 (canon: so the 2 hear it).
+- Canon: Hinata and Kageyama argue at the gym; Kageyama serves at Hinata while the vice principal is in the gym; the ball comes off Hinata and knocks off the vice principal's wig, which lands on Daichi's head; Daichi returns it with a bow, then hands Hinata and Kageyama back their forms and throws them out until they act like teammates; they pound on the door, promise to get along, and Kageyama says he'd still rather spike, toss and receive by himself. Kageyama comes up with challenging the upperclassmen to a match (Dec 17: canon word, was "the second years") (theirs, not Nagi's). Tanaka asks Daichi for the gym key, and Sugawara notices. Tanaka announces at the window that nobody uses the gym before 7 (canon: so the 2 hear it).
 - Divergence (ours): the wig happens at after-school practice, the day after the ball hits Nagi (canon: club day 1); the ball comes off Hinata's forearms (ch 1 used the face). Hinata and Kageyama were at morning practice before the wig. Daichi warns them at 6:50 a.m. ("This club is a team"); in canon he says it when he throws them out. Ennoshita, Narita and Kinoshita appear at this practice (canon introduces Ennoshita at the 3v3). Kiyoko sits at the side with a clipboard, unnamed to Nagi (her introduction is ch 4).
 - Invented: Tuesday, the day after ch 1. Morning practice 7 to 8; 6 people (the 2nd years who live far out come only after school). Class 1-5: window row at the back (arc3 ch 38), knocking radiator, the teacher's "Well then", Okada asleep in front of him. Bento with *eat all of it*. Lunch at the vending machines with Kageyama: "You wrote ace." "You can't receive either." "No. Not yet."; Kageyama learned the jump serve in junior high 1st year, bad for a year; "The one yesterday was a normal one. Standing."; "It hit your face." "His elbows bent." "I know that."
 - The form: Daichi reads "'Position,' 'Ace.'" aloud. Tanaka: "Oi. First year. You think you can walk in here and be the ace?" "I'd like to be." "Are you the ace, senpai?" "...I'm not technically the ace." "Sorry. You looked like him." Tanaka, to the wall: "Technically." Hinata: "I'm going to be the ace. I told you." "I'd still like to." Daichi: "Any experience?" "In a past life." (said aloud; never the name).
-- 1st practice: receive drill, the 11th ball is his 1st clean pass ("Nice receive!"). Spikes: too early (ball on his head), too late, then 1 heavy hit about 1 m out off the back wall. Tanaka's cross with the late wrist snap; "Teach me." "...two meat buns." "Big ones." (paid ch 3). 25 laps, 2nd to last, legs gone below the knee (Nov 22: body behind the brain; the jump is a tall boy's jump, quick and shallow, no load; landed on the left foot alone, knee in, hand to the knee); Ennoshita on the stage steps: "It's like that every day... In case you were wondering." "Thank you, senpai." "Don't thank me." Sugawara: "Have you played before?... So where did that spike come from? The one off the back wall." "I don't know, Sugawara-san."
+- 1st practice: receive drill, the 11th ball is his 1st clean pass ("Nice receive!"). Spikes: too early (ball on his head), too late, then 1 heavy hit about 1 m out off the back wall. Tanaka's cross with the late wrist snap; Nagi knows the shot (Satoshi hit it for years) and asks Tanaka to watch his arm (Dec 17, Ganesh: "Teach me" made him a hypocrite): "Senpai. Will you watch my arm?" "Huh?" "When I hit cross. Watch my wrist and tell me when it's wrong. I can't see it from in here." "...two meat buns." "Big ones." (paid ch 3). Tanaka hears it as teaching: "DAICHI-SAN. He wants ME to teach him." 25 laps, 2nd to last, legs gone below the knee (Nov 22: body behind the brain; the jump is a tall boy's jump, quick and shallow, no load; landed on the left foot alone, knee in, hand to the knee); Ennoshita on the stage steps: "It's like that every day... In case you were wondering." "Thank you, senpai." "Don't thank me." Sugawara: "Have you played before?... So where did that spike come from? The one off the back wall." "I don't know, Sugawara-san."
 - Tanaka takes the gym key (brass, red string, tag *Gym 2*; ch 34: "lived on a red string") to lock up and "open early"; he waits on the stage steps and locks up after Nagi and Sugawara (ch 3: he lets Hinata and Kageyama in at dawn).
 - Extra 20 (+5) minutes with Sugawara feeding (throwing, never setting him in a match; P4/06 relies on this): 1 in 6, 1 in 4, 1 in 3, last one clean. "Are you a setter?" "I am... So is Kageyama." "Your tosses are easy to pass." "That's throwing, Kiyose. Setting's harder." Nagi mops twice.
-- Behind the gym: bare dirt, the 1 working light above the fire door (ch 3, ch 34). "Provisionally." Hinata: "You got in first. On your second day. With your face." Kageyama: "We're going to ask for a match. Tomorrow. Us against the second years. If we win, he has to let us in." Hinata: "And then we're going to WIN." "Don't stand there." Nagi watches 20 minutes. Kageyama, at 7: "You're on their side. You know that." "I know."
+- Behind the gym: bare dirt, the 1 working light above the fire door (ch 3, ch 34). "Provisionally." Hinata: "You got in first. On your second day. With your face." Kageyama: "We're going to ask for a match. Tomorrow. Us against the upperclassmen. If we win, he has to let us in." Hinata: "And then we're going to WIN." "Don't stand there." Nagi watches 20 minutes. Kageyama, at 7: "You're on their side. You know that." "I know."
 - Home: Mom's covered plate, *miso in the pot*. Dad measures him at the kitchen door frame (dictionary flat on his head, pencil line, tape measure): *187. Apr.* (was 182; Ganesh, Dec 12) Older lines step down the frame, Nagi's and Mio's (pink felt-tip, then pencil); the lowest of Nagi's, *Nagi 4*, at hip height (ch 52; ch 2's prose reads *Nagi 4.* too, Dec 12). "Saturday."
 - Ace line: the 1 heavy hit off the back wall, and Tanaka's answer to it, "Suga-san. Set me one."
 - Next: Ch 3, dawn practice (Tanaka's key), Tsukishima and Yamaguchi, Kageyama asks for the match and Daichi makes it a 3v3.
