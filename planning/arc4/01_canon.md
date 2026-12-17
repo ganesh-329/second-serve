@@ -1,12 +1,12 @@
 # 01: Haikyuu Arc 4 canon, detailed (Spring High Miyagi prelims, manga ch ~98 to ~190, anime S2 ep 12 to 25 and S3 ep 1 to 10)
 
-> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Sho sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Nagi sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
 
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
-> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Nagi never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Nagi's other life, ever. At ch 51's match point Nagi's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Nagi sub has a reason on the page, some matches have none (Kakugawa has no Nagi on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
-> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
+> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Nagi changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Nagi's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
 Agent 1 of 10 (CANON). Method: 41 WebSearch calls. Every WebFetch failed on DNS or proxy blocks (haikyuu.fandom.com, breezewiki, antifandom, en.wikipedia.org, myanimelist.net, sites.google.com, animefillerguide, a fandom mirror on netlify, and HuggingFace through curl). So every [web] fact here comes from a **search snippet**, not a full page I read. That is weaker than reading the page: snippets get paraphrased by the search tool and sometimes disagree with each other. Where 2 snippets disagree I say so.
 
@@ -22,7 +22,7 @@ Quotes are paraphrases. **Write fresh lines for canon characters in the fic's vo
 ## 0. Corrections and flags for the bible (read first)
 
 1. **Johzenji: who replaced Kageyama.** The bible's Arc 4 row says "Kageyama nosebleed, Narita in". The web confirms the nosebleed: Kageyama blocks Futamata's spike with his face, and the block works [web: johz]. A snippet has **Narita talking to Tanaka from the bench** ("he's the same way sometimes") [web: johz]. My memory is that **Sugawara** came in to set while Kageyama's nose was treated, a setter for a setter [memory]. **Flag: change the row to "Suga in (check)"**, or leave it open until someone can open the wiki page.
-2. **Shiratorizawa set 3: 18-25 or 20-25?** The bible has 18-25. One snippet (the Wikipedia season 3 summary of ep 5) says Karasuno lost set 3 **20-25** [web: s3wiki]. No snippet gave 18-25. My memory leans toward 18-25 [memory, unsure]. **Flag both numbers.** If Sho changes this set anyway, the canon number doesn't matter.
+2. **Shiratorizawa set 3: 18-25 or 20-25?** The bible has 18-25. One snippet (the Wikipedia season 3 summary of ep 5) says Karasuno lost set 3 **20-25** [web: s3wiki]. No snippet gave 18-25. My memory leans toward 18-25 [memory, unsure]. **Flag both numbers.** If Nagi changes this set anyway, the canon number doesn't matter.
 3. **Semi's height is 179.5, not 177** [web: semi]. The bible's Shiratorizawa table says 177.
 4. **Ohira is a 3rd year, wing spiker and vice captain, 182.7 cm** [web: ohira]. The bible has "?" for his year and height.
 5. **Washijo's height (~160) has no source** [memory]. A snippet confirms only that his own playing career was cut short because he was small, and that this is why he wants tall, powerful players [web: washijo]. MAL lists him as 71 years old [web: washijo].
@@ -94,7 +94,7 @@ What's solid is thin. The web didn't return any plot content for ch 98 [web: ch9
 - Ukai notes that Ohgiminami's **only 3rd year has retired**, so the 2nd years are running the team [web: ohgi]. [memory: they had been crushed by Shiratorizawa at the Inter-High; their page says so [web: ohgi-page].]
 - Tanaka scores on a back row attack at **23-16** in set 1 [web: ohgi]. In one sequence Asahi receives a Towada spike [web: ohgi]. **Hinata scores the match point** [web: ohgi].
 - Mood [memory]: Ohgiminami plays for "the coolness" ("Image/Kakko", ch 100) and the bench argues about looking cool against trying hard. It's a match about pride against a team with nothing much to lose.
-- **Fic note:** this is where the bible places the full map forming (both sides of the net, updated every touch). It's a low-stakes, lopsided match, so Sho has calm time to build the map.
+- **Fic note:** this is where the bible places the full map forming (both sides of the net, updated every touch). It's a low-stakes, lopsided match, so Nagi has calm time to build the map.
 
 ### 4.2 vs Kakugawa (1st preliminary, Group 4 final): **won 2-0, 25-22, then 25-19 by inference** [web: kaku]
 
@@ -103,7 +103,7 @@ What's solid is thin. The web didn't return any plot content for ch 98 [web: ch9
 - **Hyakuzawa Yuudai**: 1st year, the tall one at about **201 cm** [memory; his page title showed in a search, his height didn't]. Raw beginner, all height ("Pure and Simple Power", ch 102). Kakugawa's offence is "keep setting it to the giant" [memory].
 - The ch 104 title "Baby Bird" [web: ch] fits Hinata's arc here: the small one learns to use a block instead of beating it [memory].
 - Hinata is the hook in canon. The "tall raw kid" mirror is Hinata's thread, and it ends in Hinata's **block-out** (protected moment: Bokuto's lesson to Hinata).
-- **Fic note:** the "Sho vs a taller hitter" hook works if Sho is the one *reading* Hyakuzawa (the eye on hitters is allowed), while the point that ends the match stays with Hinata.
+- **Fic note:** the "Nagi vs a taller hitter" hook works if Nagi is the one *reading* Hyakuzawa (the eye on hitters is allowed), while the point that ends the match stays with Hinata.
 
 ### 4.3 vs Johzenji (October round 1): **won 2-0, 25-21, then 25-20 or 25-22** [web: johz; set 2 unsure]
 
@@ -196,16 +196,16 @@ Kawanishi and Yamagata didn't show up in any snippet [unsure on numbers and heig
 
 ---
 
-## 5. The bible's Arc 4 "Sho hook" rows, checked
+## 5. The bible's Arc 4 "Nagi hook" rows, checked
 
 | Row | Canon check | Hook check |
 | --- | --- | --- |
 | vs Ougiminami (spelling is **Ohgiminami** on the wiki) | **25-16, 25-13 confirmed** [web] | The full map forms. Fine: lopsided match, calm space to build it |
-| vs Kakugawa (2 m Hyakuzawa) | Won 2-0 confirmed; **25-22, then 25-19** by inference [web] | "Sho vs a taller hitter" works if Sho reads Hyakuzawa and Hinata still ends it with the block-out (protected) |
+| vs Kakugawa (2 m Hyakuzawa) | Won 2-0 confirmed; **25-22, then 25-19** by inference [web] | "Nagi vs a taller hitter" works if Nagi reads Hyakuzawa and Hinata still ends it with the block-out (protected) |
 | vs Johzenji (Kageyama nosebleed, Narita in) | Nosebleed confirmed [web]; **"Narita in" is suspect, likely Suga** [memory]; 25-21 confirmed, set 2 25-20 or 25-22 [unsure] | No hook yet. Space for one: Johzenji's free play against the analyst |
-| vs Wakutani South (Daichi hurt, Ennoshita leads) | **25-20, 20-25 confirmed**; set 3 25-23 unconfirmed; Daichi and Tanaka collide [web] | "Ennoshita's leadership stays his; Sho takes back-row receive." Good. Watch for Sho's receiving stealing Ennoshita's late saves [web], which are his |
-| vs Aoba Johsai (Kyoutani debut, Yamaguchi floats) | 2-1 and 25-23 confirmed; Kyoutani in for Kunimi in set 1 confirmed; Yamaguchi pinch serving at the end of set 2 confirmed; 26-28 and 26-24 unconfirmed [web] | The row has no hook. Oikawa's "play all 3 sets" (ch 25) makes this the natural place for Sho's 1st full 3 set match that counts |
-| Final, ch 170 to 188 (Tsukishima blocks Ushijima, Hinata blocks Ushijima) | 16-25, 31-29 [web]; set 3 **18-25 or 20-25**; 29-27 [web]; 21-19 [web]. "Hinata blocks Ushijima" [memory]; Hinata's face stop [web]. **Chapter range unconfirmed** | "Sho vs Tendou's guess block." Good, and it fits the rule that the eye reads setters (Tendou guesses the setter; Sho can see the setter too). "Flickers come more often" fits Arc 4, where the eye is still a probability event (CORE, Dec 14) |
+| vs Wakutani South (Daichi hurt, Ennoshita leads) | **25-20, 20-25 confirmed**; set 3 25-23 unconfirmed; Daichi and Tanaka collide [web] | "Ennoshita's leadership stays his; Nagi takes back-row receive." Good. Watch for Nagi's receiving stealing Ennoshita's late saves [web], which are his |
+| vs Aoba Johsai (Kyoutani debut, Yamaguchi floats) | 2-1 and 25-23 confirmed; Kyoutani in for Kunimi in set 1 confirmed; Yamaguchi pinch serving at the end of set 2 confirmed; 26-28 and 26-24 unconfirmed [web] | The row has no hook. Oikawa's "play all 3 sets" (ch 25) makes this the natural place for Nagi's 1st full 3 set match that counts |
+| Final, ch 170 to 188 (Tsukishima blocks Ushijima, Hinata blocks Ushijima) | 16-25, 31-29 [web]; set 3 **18-25 or 20-25**; 29-27 [web]; 21-19 [web]. "Hinata blocks Ushijima" [memory]; Hinata's face stop [web]. **Chapter range unconfirmed** | "Nagi vs Tendou's guess block." Good, and it fits the rule that the eye reads setters (Tendou guesses the setter; Nagi can see the setter too). "Flickers come more often" fits Arc 4, where the eye is still a probability event (CORE, Dec 14) |
 
 ---
 
@@ -230,16 +230,16 @@ Kawanishi and Yamagata didn't show up in any snippet [unsure on numbers and heig
 
 ## 7. Questions the author must decide
 
-1. **Which matches does Sho change, and how much?** The bible's hard results (beat Seijoh, then Shiratorizawa) stay. Do the smaller results (Ohgiminami 25-16, 25-13; Kakugawa 2-0; Johzenji 2-0; Wakutani 2-1) move? Changing a score in a lopsided match costs nothing; changing a 3 set win into a 2-0 changes Ennoshita's stint.
-2. **Who replaces Kageyama against Johzenji in the fic?** If canon is Suga, that scene belongs to Suga. If the fic wants a Sho beat, it can't be setting (his Set is D).
-3. **Daichi out against Wakutani.** Does Sho come on too (for Daichi's back row receive), or only Ennoshita? If both, Ennoshita has to keep the leadership beat and his late saves.
-4. **Sho's 1st full 3 set match "that counts."** Seijoh (Oikawa's line from ch 25) or the final (5 sets)? Both can't be the 1st.
-5. **Tsukishima's injury in set 3.** Canon puts a middle on court for set 4 and Hinata alone against Ushijima. Does Sho start set 4 in a reshuffle (wing), and how does he stay clear of "Hinata vs Ushijima"?
+1. **Which matches does Nagi change, and how much?** The bible's hard results (beat Seijoh, then Shiratorizawa) stay. Do the smaller results (Ohgiminami 25-16, 25-13; Kakugawa 2-0; Johzenji 2-0; Wakutani 2-1) move? Changing a score in a lopsided match costs nothing; changing a 3 set win into a 2-0 changes Ennoshita's stint.
+2. **Who replaces Kageyama against Johzenji in the fic?** If canon is Suga, that scene belongs to Suga. If the fic wants a Nagi beat, it can't be setting (his Set is D).
+3. **Daichi out against Wakutani.** Does Nagi come on too (for Daichi's back row receive), or only Ennoshita? If both, Ennoshita has to keep the leadership beat and his late saves.
+4. **Nagi's 1st full 3 set match "that counts."** Seijoh (Oikawa's line from ch 25) or the final (5 sets)? Both can't be the 1st.
+5. **Tsukishima's injury in set 3.** Canon puts a middle on court for set 4 and Hinata alone against Ushijima. Does Nagi start set 4 in a reshuffle (wing), and how does he stay clear of "Hinata vs Ushijima"?
 6. **Set 3 of the final: 18-25 or 20-25?** Pick 1 and mark it in the bible's timeline.
 7. **The October gap.** Canon shows very little of it. How many chapters does the fic spend there on the ace program (weight room, reach, jump float, the knee)?
-8. **"1 more" timing.** Set 4 of the final (29-27) is canon's high point, and Hinata owns its last ball. Sho's 1st "1 more" probably wants a different tight set: set 2's deuce (31-29) or late in set 3 against Seijoh.
-9. **Tendou.** How much does Sho's eye "see" against a guess blocker? (By the author's rule it reads hitters and setters. Tendou is a blocker, so the eye shows Shirabu, and Tendou is the one thing it can't read: a good beat if he guesses Sho.)
-10. **Does Ushijima notice Sho?** Canon's Ushijima notices only Hinata (and dismisses Oikawa's choice). A word to Sho after the final is a big beat. Decide if it's earned.
+8. **"1 more" timing.** Set 4 of the final (29-27) is canon's high point, and Hinata owns its last ball. Nagi's 1st "1 more" probably wants a different tight set: set 2's deuce (31-29) or late in set 3 against Seijoh.
+9. **Tendou.** How much does Nagi's eye "see" against a guess blocker? (By the author's rule it reads hitters and setters. Tendou is a blocker, so the eye shows Shirabu, and Tendou is the one thing it can't read: a good beat if he guesses Nagi.)
+10. **Does Ushijima notice Nagi?** Canon's Ushijima notices only Hinata (and dismisses Oikawa's choice). A word to Nagi after the final is a big beat. Decide if it's earned.
 
 ---
 

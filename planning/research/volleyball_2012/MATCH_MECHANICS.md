@@ -1,6 +1,6 @@
 # How a match actually runs (for writing scenes)
 
-Planning reference (prompt 01, step 2, Dec 17, 2026), written for a novelist. Rules are in `RULES_2012.md`; this file is about what happens on the floor and what a scene can believably show. Most of it is coaching knowledge, tagged [memory] where I did not check a source today. Canon examples use the wiki's names. The book's own system: Karasuno plays a 5-1 with a libero, Sho (#13) is a wing spiker who never sets (CLAUDE.md, "Sho on the team").
+Planning reference (prompt 01, step 2, Dec 17, 2026), written for a novelist. Rules are in `RULES_2012.md`; this file is about what happens on the floor and what a scene can believably show. Most of it is coaching knowledge, tagged [memory] where I did not check a source today. Canon examples use the wiki's names. The book's own system: Karasuno plays a 5-1 with a libero, Nagi (#13) is a wing spiker who never sets (CLAUDE.md, "Nagi on the team").
 
 ---
 
@@ -17,7 +17,7 @@ Planning reference (prompt 01, step 2, Dec 17, 2026), written for a novelist. Ru
 
 **The setter's run.** When the setter starts in the back row (positions 1, 6 or 5), he "releases" the moment the server hits and runs to the target. He must not overlap before the hit. A back-row setter is why the front row has three hitters; a front-row setter has two hitters and can **dump** (tip the second ball over himself) [memory].
 
-**The set (second contact).** Usually overhand with the fingers. The setter chooses: quick to the middle, a high ball to the left (the "open"), a back set to the right, a back-row attack. Good setters hide the choice until the last moment. The book's rule: Sho never sets.
+**The set (second contact).** Usually overhand with the fingers. The setter chooses: quick to the middle, a high ball to the left (the "open"), a back set to the right, a back-row attack. Good setters hide the choice until the last moment. The book's rule: Nagi never sets.
 
 **The attack (third contact).** Hitters approach with three or four steps, the last two fast (the penultimate step is the brake and the power, `planning/arc4/02_ace_science.md` Part 4), jump off both feet, swing. Middle blockers run their quick early, before the set; outside hitters wait and go when the set is in the air [memory].
 
@@ -42,7 +42,7 @@ Planning reference (prompt 01, step 2, Dec 17, 2026), written for a novelist. Ru
 | A best-of-three high school match | roughly an hour; a long deuce third set adds 10 to 15 minutes | [estimate from the set times] |
 
 What that means on the page [memory; estimate]:
-- **Inside a rally, nobody thinks in sentences.** A player has time for a word or two ("Mine!", "Cover!", "Line!", a name, "One!") and for what his body already knows. Sho's long thoughts and the eye's "about a second" belong to the gaps between contacts at most, and a full paragraph of thought means the narration has slowed time down, so say so or keep it short.
+- **Inside a rally, nobody thinks in sentences.** A player has time for a word or two ("Mine!", "Cover!", "Line!", a name, "One!") and for what his body already knows. Nagi's long thoughts and the eye's "about a second" belong to the gaps between contacts at most, and a full paragraph of thought means the narration has slowed time down, so say so or keep it short.
 - **Between rallies** there are about twenty seconds: enough for a short exchange, a hand slap, a look at the bench, a coach's one-line call. A real conversation needs a time-out (30 s), a sub, or the break between sets.
 - **A voice in a full gym:** a shout carries across one court, to teammates and the near bench. A word said at normal volume reaches the player next to you. The far side's bench, the crowd on the balcony and the other team's huddle can't be heard at all over cheering, drums and whistles from other courts. Prelims run several courts at once in one hall [memory].
 - **A time-out** is a huddle at the bench: water, towels, the coach talking fast, often with a clipboard or the whiteboard; players crouch or stand. Thirty seconds fits about four or five short sentences from the coach [estimate].
@@ -50,7 +50,7 @@ What that means on the page [memory; estimate]:
 ## 3. Positions and what each does
 
 - **Setter (セッター):** runs the offence, takes the second ball, decides who hits. In a 5-1 he sets in all six rotations. Canon: Kageyama, Oikawa, Kenma, Akaashi [memory].
-- **Outside hitter / wing spiker (ウイングスパイカー):** attacks from the left (sometimes the right), passes serves, plays back-row defence. The ace is usually one of these. Sho, Asahi, Tanaka [memory].
+- **Outside hitter / wing spiker (ウイングスパイカー):** attacks from the left (sometimes the right), passes serves, plays back-row defence. The ace is usually one of these. Nagi, Asahi, Tanaka [memory].
 - **Opposite (オポジット):** lines up opposite the setter in the rotation, attacks from the right and from the back row, usually doesn't pass. Many Japanese high school teams in 2012 played with two wing spikers and no pure opposite; canon Karasuno's rotation puts its second wing in that slot [memory; unsure for "many"].
 - **Middle blocker (ミドルブロッカー):** blocks across the whole net, hits quicks. In the back row the libero usually replaces him. Hinata and Tsukishima [memory].
 - **Libero (リベロ):** back-row specialist in a different colour; passes and digs, never serves, blocks or attacks above the net (RULES_2012.md, section 3). Nishinoya.
@@ -71,7 +71,7 @@ What that means on the page [memory; estimate]:
 - **The pipe / back-row attack (バックアタック):** a back-row hitter takes off behind the attack line in the middle of the court. Legal by RULES_2012.md section 8.
 - **Synchronised attack (シンクロ攻撃):** four hitters approach at once so the block can't tell who gets the ball. Canon's Karasuno develops it at the Spring High [memory; check canon].
 - **Read blocking vs commit blocking** [memory]: a commit blocker jumps with the quick, guessing; if he guesses wrong, the outside hitter faces one blocker. A read blocker watches the setter and the ball, then moves; slower, so the quick often beats him, but the outside hitter faces two or three. Canon: Date Tech's "iron wall" commits to a read, Tsukishima learns read blocking [memory; check canon].
-- **A tool off the block (ブロックアウト):** hitting the ball off the blocker's hands on purpose, so it flies out of court and the point is the hitter's. Sho uses it (CLAUDE.md, the ch 10 line).
+- **A tool off the block (ブロックアウト):** hitting the ball off the blocker's hands on purpose, so it flies out of court and the point is the hitter's. Nagi uses it (CLAUDE.md, the ch 10 line).
 - **Line vs cross:** a hit down the side line nearest the hitter ("line", ストレート) vs diagonally across the court ("cross", クロス). The block takes one; the defence covers the other. Reading which the hitter will choose is half of defence.
 - **Serves** [memory; `planning/arc4/11_training_research.md`, section 6]:
   - **Standing float:** no spin, the ball wobbles and dips; accurate, easy on the shoulder. Yamaguchi's weapon in canon is a jump float [memory; check canon].

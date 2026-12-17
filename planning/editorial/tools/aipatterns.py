@@ -24,8 +24,8 @@ NORM = (r"(?:supposed to|should(?:n't)?|wasn't meant|weren't meant|meant to|had 
         r"no reason|nobody|no one|didn't have to|did not have to|knew better|wasn't allowed|weren't allowed|"
         r"not allowed|wasn't his|it cost|cost him|too (?:\w+)|couldn't|can't|wouldn't|never)")
 FLIP_LINE = (r"(?:[A-Z][\w' -]{0,40}\b(?:anyway|regardless|all the same|either way)\.|"
-             r"(?:It|He|She|They|Sho|That) (?:did|didn't|was|wasn't|worked|went|could|couldn't|had)\.|"
-             r"(?:It|He|She|They|Sho) (?:did|went|was doing it|said it|did it) anyway\.)")
+             r"(?:It|He|She|They|Nagi|That) (?:did|didn't|was|wasn't|worked|went|could|couldn't|had)\.|"
+             r"(?:It|He|She|They|Nagi) (?:did|went|was doing it|said it|did it) anyway\.)")
 
 PATTERNS = {
     # 1. Ganesh's first rule: a line that states a norm, then a short line that flips it for effect.
@@ -52,7 +52,7 @@ PATTERNS = {
     # 10. Anaphora bursts: "No warm-up. No coach. No excuses."
     "anaphora": r"(?:^|(?<=[.!?]\s))((?:No|Not|Every|Same|One|Too|Just|Never|All)) [^.!?\n]{1,30}[.!?]\s+\1 [^.!?\n]{1,30}[.!?](?:\s+\1 [^.!?\n]{1,30}[.!?])?",
     # 11. Present-participle openers that delay the subject.
-    "ing_opener": r"(?:^|(?<=[.!?]\s))(?!(?:Nothing|Something|Everything|Anything|Morning|Evening|During|King|Spring|Ring|Thing|Being)\b)[A-Z][a-z]{2,}ing\b[^,.!?\n]{0,40},\s+(?:he|she|they|Sho|[A-Z][a-z]+)\b",
+    "ing_opener": r"(?:^|(?<=[.!?]\s))(?!(?:Nothing|Something|Everything|Anything|Morning|Evening|During|King|Spring|Ring|Thing|Being)\b)[A-Z][a-z]{2,}ing\b[^,.!?\n]{0,40},\s+(?:he|she|they|Nagi|[A-Z][a-z]+)\b",
     # 12. Instructing the reader's imagination.
     "think_of": r"\b(?:Think of it|Think of|Picture it|Imagine it)\b",
     # 13. Objects with wants and feelings.

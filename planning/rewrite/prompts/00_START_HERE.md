@@ -36,7 +36,7 @@ Every rule in this repo exists to serve one goal: **a good fanfic in simple, nat
 
 ### 2. Sources of truth (read them; don't copy rules into your head)
 The rules live in the repo, on both branches, and you use those files, not summaries of them:
-- `CLAUDE.md`, `NEW_CHAT_PROMPT.md`, `handofff.md`, `planning/PROJECT_INSTRUCTIONS.md`: the hard rules, CORE (the eye and Sho as the centre), plain English, Japanese words, "Fix with a story beat, not a patch", Book and Webnovel in step.
+- `CLAUDE.md`, `NEW_CHAT_PROMPT.md`, `handofff.md`, `planning/PROJECT_INSTRUCTIONS.md`: the hard rules, CORE (the eye and Nagi as the centre), plain English, Japanese words, "Fix with a story beat, not a patch", Book and Webnovel in step.
 - `planning/editorial/AI_PATTERNS.md` (read in full) and the scanner `python3 -I planning/editorial/tools/aipatterns.py` (hits are places to look, never verdicts; `repeats` mode for repeated phrases).
 - `planning/editorial/EDITORIAL_REVISION_PROMPT.md`: binding for any chapter revision. Read it in full.
 - `story bible.md`: "The heart of the story" first, then the sections each prompt names.

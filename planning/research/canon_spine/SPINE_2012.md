@@ -3,7 +3,7 @@
 What canon Karasuno does in Nagi's first year, in order, so a rewritten scene knows what has already happened, what hasn't yet, and whose moment it is.
 
 How to use it:
-- **Owner** is the person whose moment it is. Nagi can be in the room, but the beat, the last line and the growth stay with the owner (CLAUDE.md "Sho as the centre"; 00_START_HERE "Nagi never overshadows Hinata").
+- **Owner** is the person whose moment it is. Nagi can be in the room, but the beat, the last line and the growth stay with the owner (CLAUDE.md "Nagi as the centre"; 00_START_HERE "Nagi never overshadows Hinata").
 - **★** marks a moment the bible protects (bible "Protected" list, lines 751 to 768, and the Arc 4 list near line 1220). Those stay as canon has them.
 - **Book** notes say where the book already differs on purpose. Results nothing may contradict live in `planning/future/LONG_TERM_DIRECTION.md`.
 - Source: the haikyuu.fandom.com wiki dump of Feb 2020, the latest revision of each page. Tags name the page: [wiki: Page]. "c" is a manga chapter. Dates come from the official Weekly Shōnen Jump timeline [wiki: Timeline] unless a row says otherwise.
@@ -46,7 +46,7 @@ How to use it:
 | June | 70 to 71 | The third years decide to stay for the Spring High; Shiratorizawa win Miyagi (beat Seijoh 25-22, 25-23); the Tokyo invite | Daichi, Suga, Asahi | [wiki: List of Matches] |
 | June | | Hinata turns 16 (June 21) | Hinata | [wiki: Timeline], [wiki: Shōyō Hinata] |
 
-**Book:** in the Inter-High Seijoh match the fic sends Sho in for Asahi at 17-20 in set 2 (bible Arc 2 table). Canon's set 1 signal story stays canon.
+**Book:** in the Inter-High Seijoh match the fic sends Nagi in for Asahi at 17-20 in set 2 (bible Arc 2 table). Canon's set 1 signal story stays canon.
 
 ## July: exams, Yachi, Tokyo
 
