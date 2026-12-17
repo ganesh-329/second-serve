@@ -50,11 +50,11 @@ Ganesh: "wiki is our source of basis... some events are common after all." Promp
 4. Commit and push ("Research: canon spine and voices").
 
 ## Step 5: Satoshi's world (background for prompt 04)
-Ganesh wants more of Matsumoto Satoshi: his parents, his dream, his life. Prompt 04 invents those facts (Ganesh approves them). This step gathers the real-world ground so the invention is true to life. Write `planning/research/satoshi_world/BACKGROUND.md`:
+Ganesh wants more of Matsumoto Satoshi's dreams and life. Decided (Dec 17): Satoshi was an orphan; the book never explores his parents; nobody from his life exists in Nagi's world. Prompt 04 proposes the rest (Ganesh approves it). This step gathers the real-world ground so it's true to life. Write `planning/research/satoshi_world/BACKGROUND.md`:
 1. University volleyball in the Kansai region (Satoshi's university team was in Osaka): the league structure (Kansai University Volleyball League), the season, the Japan Intercollegiate (全日本インカレ, held in Tokyo in December), what a university ace's year looks like, how V.League clubs scout university players.
 2. The ACL tear at about 20: what the surgery and the year of rehab were like in that era, and why a comeback to elite level often fails.
 3. What a V.League video analyst does: software in use in the 2010s and 2020s (Data Volley and its successors; check), the working hours, scouting trips, the relationship with coaches. The bible says Satoshi did this for eight years and died at his desk at 3:14 a.m.
-4. Growing up in Osaka in the years that fit Satoshi's age (work out his birth year from the bible's facts and say how you did it; if the bible doesn't fix the year his life ran, say so and leave the year for Ganesh).
+4. Growing up as an orphan in Osaka: children's homes (児童養護施設) and foster care in Japan, school life and club sport for a child in care, how such a child reaches a university team (sports recommendation, scholarships), and what happens when he leaves care at eighteen. Keep it factual and respectful; it's background for his dream, not a misery story. Work out the years his life ran from the bible's facts if you can, and say how; if the bible doesn't fix them, say so.
 5. Everything tagged with sources. No invented facts about Satoshi himself in this file.
 6. Commit and push ("Research: Satoshi's world").
 
