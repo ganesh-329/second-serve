@@ -1,10 +1,10 @@
 # Ch 4 and ch 5, the 3 on 3, set 1 (arc1.md), as the chapter text tells it.
 # Every score and every server named in the text is a check here.
 # Where the text skips rallies, a 'fill' line lets the tool try every order.
-team A Sho's side
+team A Nagi's side
 team B Hinata's side
-# Serving order on Sho's side: Tsukishima, Yamaguchi, Sho.
-A: Tsukishima Yamaguchi Sho
+# Serving order on Nagi's side: Tsukishima, Yamaguchi, Nagi.
+A: Tsukishima Yamaguchi Nagi
 # Hinata's side receives first, so its first server (Kageyama) stands at position 2.
 B: Tanaka Kageyama Hinata
 first A
@@ -19,7 +19,7 @@ A ; server Kageyama ; expect 1-5 ; note Hinata and Tanaka collide
 A ; server Yamaguchi ; expect 2-5
 B ; server Yamaguchi ; expect 2-6 ; note Yamaguchi into the net
 A ; server Hinata ; expect 3-6 ; note Tsukishima's first block on Hinata
-B ; server Sho ; expect 3-7 ; note Sho's first serve, into the net
+B ; server Nagi ; expect 3-7 ; note Nagi's first serve, into the net
 fill 6-7                                  # text skips to 6-7
 A ; expect 7-7 ; note second block, "again at 6-7"
 fill 7-8                                  # the King story at 7-8
@@ -28,12 +28,12 @@ A ; expect 10-9 ; note third block, "at 9-9"
 B ; expect 10-10 ; note Tanaka ties it
 B ; server Kageyama ; expect 10-11 ; note Kageyama's ace
 A ; server Kageyama ; expect 11-11 ; note Tsukishima tips
-A ; server Yamaguchi ; expect 12-11 ; note Sho tools Tanaka
+A ; server Yamaguchi ; expect 12-11 ; note Nagi tools Tanaka
 fill 13-12                                # "Two rallies later, at 13-12"
-server A Sho
-B ; server Sho ; expect 13-13 ; note Sho's float goes in, Hinata shouts MINE
+server A Nagi
+B ; server Nagi ; expect 13-13 ; note Nagi's float goes in, Hinata shouts MINE
 B ; server Tanaka ; expect 13-14
-A ; server Tanaka ; expect 14-14 ; note Sho past Hinata
+A ; server Tanaka ; expect 14-14 ; note Nagi past Hinata
 A ; server Tsukishima ; expect 15-14
 A ; server Tsukishima ; expect 16-14 ; note Hinata into the net
 A ; server Tsukishima ; expect 17-14 ; note set too fast for Tanaka
@@ -45,8 +45,8 @@ A ; server Yamaguchi ; expect 20-16
 # ch 5
 B ; server Yamaguchi ; expect 20-17 ; note first freak quick, eyes shut
 A ; server Hinata ; expect 21-17 ; note ball hits Hinata's face
-A ; server Sho ; expect 22-17
-B ; server Sho ; expect 22-18
+A ; server Nagi ; expect 22-17
+B ; server Nagi ; expect 22-18
 B ; server Tanaka ; expect 22-19
 B ; server Tanaka ; expect 22-20
 A ; server Tanaka ; expect 23-20

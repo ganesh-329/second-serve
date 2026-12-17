@@ -16,3 +16,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 ## Prompt 02: Rename and Dec 17 notes (started Dec 17, 2026)
 - Step 0: backups pushed: backup/before-nagi = eda6a1a (main), backup/before-nagi-webnovel = e1ae843 (duet/webnovel). Webnovel check before start: 0 files differ.
 - Step A1: rename map written (planning/rewrite/RENAME_MAP.md), committed alone.
+- Step A2: book and bible renamed (6a4346b): arc1 1,218, arc2 977, arc3 989 names, bible 317; Shoyo and every other sho- word unchanged; line endings kept; chapter.py check 1 52 round trip OK. Rules, plans, research, tools, skills renamed (this commit).

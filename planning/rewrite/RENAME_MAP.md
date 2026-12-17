@@ -91,6 +91,8 @@ Each was read in context. None is a pun, rhyme, nickname or mishearing; the book
 - `planning/rewrite/prompts/00_START_HERE.md` lines 8 and 33 (the table row "Rename Kiyose Sho to Kiyose Nagi", and the example "renaming 'Sho' inside the word 'Shoyo'"); line 39's "Sho as the centre" is renamed.
 - `planning/rewrite/prompts/05_REWRITE_ARC.md` line 34: the grep check for a stray "Sho". It is there to catch the old name, so it keeps it.
 
+- Two notes added on purpose that name the old name once: the bible's name row ("renamed from Kiyose Sho, Ganesh, Dec 17", with the meaning of Nagi for writers only) and the new top line of `handofff.md` ("Dec 17: Kiyose Sho is now Kiyose Nagi (Ganesh). Older records say Sho.").
+
 ## Out of scope (history; unchanged)
 
 `planning/reviews/`, `planning/maintenance/`, `planning/revision/`, `reviews/chatgpt/`, git history, and these records the prompt calls historical or that belong to finished passes: `planning/arc3/*` (the Arc 3 plan, written in old chapter numbers before the arc was written), `planning/editorial/` logs (`STATE.md`, `GOAL.md`, `LOOP.md`, `loop-constraints.md`, `PHASE1_ASSESSMENT.md`, `HANDOFF_NOTES_THREAD.md`, `changelog/`), `planning/editorial/EDITORIAL_REVISION_PROMPT.md` (Ganesh's prompt, saved verbatim), `planning/automation/*`, the old Duet prompts in `planning/publishing/DUET_*.md`, `planning/publishing/SPLITS.md`, and `planning/rewrite/PROGRESS.md` and `DECISIONS.md` (logs). The line at the top of `handofff.md` ("Dec 17: Kiyose Sho is now Kiyose Nagi (Ganesh). Older records say Sho.") covers all of them.

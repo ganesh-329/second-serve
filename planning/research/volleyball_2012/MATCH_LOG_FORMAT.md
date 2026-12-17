@@ -50,8 +50,8 @@ B ; server Kageyama ; expect 10-11 ; note Kageyama's ace
 | `libero A for Tsukishima` | The libero replaces a back-row player. |
 | `libero A out` | The player the libero replaced comes back. |
 | `check 18-20` | The book gives this score here. |
-| `server A Sho` | The book says Sho serves the next rally. |
-| `rot A Sho Tsukishima Yamaguchi` | The book gives side A's rotation here, position 1 first. |
+| `server A Nagi` | The book says Nagi serves the next rally. |
+| `rot A Nagi Tsukishima Yamaguchi` | The book gives side A's rotation here, position 1 first. |
 | `fill 9-9` | The book skips rallies up to 9-9. The tool tries every order of winners in the gap and keeps only the orders that fit every later check. |
 | `end` | The set ends here. An error if nobody has won it. |
 
@@ -124,9 +124,9 @@ Seijoh won the serve back at 2-2, so the serve is Seijoh's, and Iwaizumi has rot
 `logs/ch04_05_3on3_set1.log` is the 3 on 3's first set (ch 4 and ch 5) as the chapter text tells it, with a `fill` line wherever the text skips rallies. It starts:
 
 ```
-team A Sho's side
+team A Nagi's side
 team B Hinata's side
-A: Tsukishima Yamaguchi Sho
+A: Tsukishima Yamaguchi Nagi
 B: Tanaka Kageyama Hinata          # receives first, so Kageyama stands at position 2
 first A
 B ; server Tsukishima ; expect 0-1 ; note Tanaka down the line

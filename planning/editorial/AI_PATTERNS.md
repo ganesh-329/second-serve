@@ -23,7 +23,7 @@ Ganesh's reading (Dec 10): it's an advanced form of "not X but Y". The first hal
 **Why it keeps coming back.** Models are trained on writing where contrast reads as insight, so they attach a small reversal to ordinary beats to make them feel meaningful. When the marker word is banned, the same seesaw comes back with a different hinge. Ganesh caught exactly this on Dec 10: "had no idea. He wrote it down anyway." was "fixed" into "had no idea how to solve it. He copied it into his notebook like everybody else." The "anyway" was gone; the negative-then-compensating-positive shape was still there. So the check is on the shape, never on the hinge word.
 
 **The shapes it takes:**
-- The flip line: "...and a first year wasn't supposed to argue with one. Sho was doing it anyway."
+- The flip line: "...and a first year wasn't supposed to argue with one. Nagi was doing it anyway."
 - Lack, then compensation: "He had no idea how to solve it. He copied it down like everybody else." / "It was small, and he said it anyway." / "The knee was fine. He let the water run anyway."
 - Cost, then persistence: "It was just a wall. He turned his head anyway." / "The can had stopped being cold, and he kept it on his eyes."
 - Expectation, then reversal: "He should have been tired. He wasn't." / "It shouldn't have worked. It did." / "Shoyo never had to look. But Shoyo was looking."
@@ -31,7 +31,7 @@ Ganesh's reading (Dec 10): it's an advanced form of "not X but Y". The first hal
 - The hinge words it hides behind: anyway, still, even so, all the same, though, but, yet, at least, instead, long after, kept (doing it), like everybody else, either way. With no hinge word at all, the shape still counts.
 
 **How to write it naturally: one direction per beat.**
-1. **Decide which half is the point, and keep only that half.** If the lack is the point (the joke is that a grown man has forgotten quadratics), say the lack and stop: "In math, the teacher wrote a quadratic on the board, and Sho, with both lives' worth of school behind him, had no idea how to solve it." If the action is the point, say the action and drop the lack.
+1. **Decide which half is the point, and keep only that half.** If the lack is the point (the joke is that a grown man has forgotten quadratics), say the lack and stop: "In math, the teacher wrote a quadratic on the board, and Nagi, with both lives' worth of school behind him, had no idea how to solve it." If the action is the point, say the action and drop the lack.
 2. **Let the next real event carry the reaction.** "It was about a meter out. / The gym had gone quiet anyway." becomes "It was about a meter out." followed by the next paragraph, where Tanaka stops laughing. The reader sees the effect without a hinge.
 3. **Cut the setup when the scene already shows it.** "He'd believed 4:30 a.m. was a rumor. / He got up anyway." loses the second line; the next paragraph already has him going downstairs.
 4. **A real story turn stays.** If the turn is the event itself (he missed the first ball and dug the second; the plan failed and the score changed), that's plot, told in order. What goes is the decorative turn attached to a beat to make it feel deeper.
@@ -41,7 +41,7 @@ Ganesh's reading (Dec 10): it's an advanced form of "not X but Y". The first hal
 
 ## Rule 3: repeated phrases (Ganesh, Dec 10)
 
-When the same phrase keeps coming back, reading gets tedious. In this book the worst were stage business used as filler between lines: "went back to his spot" (48 times before the Dec 10 sweep), "with his arms folded" (33), "pushed his glasses up" (18), "bouncing on his toes" (16), "hands/elbows on his knees" (30), "Sho thought about it" (15), "looked at his own hands" (14), "rubbed the back of his neck" (10), "came straight back down" (14), "with his whole body" (12) and the banned "for a long time" (15).
+When the same phrase keeps coming back, reading gets tedious. In this book the worst were stage business used as filler between lines: "went back to his spot" (48 times before the Dec 10 sweep), "with his arms folded" (33), "pushed his glasses up" (18), "bouncing on his toes" (16), "hands/elbows on his knees" (30), "Nagi thought about it" (15), "looked at his own hands" (14), "rubbed the back of his neck" (10), "came straight back down" (14), "with his whole body" (12) and the banned "for a long time" (15).
 
 - Run `python3 -I planning/editorial/tools/aipatterns.py repeats` to see the book-wide list. The `file` mode flags any of those phrases in a draft.
 - Purge the pattern, not the surface. If the gesture is filler, cut it; the dialogue or the next action carries the beat. If it means something, say the specific thing ("Asahi's ears went red" tells you he's embarrassed; "rubbed the back of his neck" for the fifth time tells you nothing).
@@ -72,10 +72,10 @@ This merges the old banned-tics list in `NEW_CHAT_PROMPT.md` with the list Ganes
 - **Instructing the reader's imagination** in narration: "Think of it as...", "Picture...". A coach can say it in dialogue [think_of].
 
 ### C. Hedges and softeners
-- **Hedge stacking**: "seemed to almost", "a little bit somewhat". One hedge at most, and only when Sho really can't tell.
-- **"seemed to" / "appeared to"** when Sho can see it plainly. If Akaashi thought before speaking, write "Akaashi thought about how to say it." (The eye's "time seemed to slow" is required wording and stays.) [hedge]
+- **Hedge stacking**: "seemed to almost", "a little bit somewhat". One hedge at most, and only when Nagi really can't tell.
+- **"seemed to" / "appeared to"** when Nagi can see it plainly. If Akaashi thought before speaking, write "Akaashi thought about how to say it." (The eye's "time seemed to slow" is required wording and stays.) [hedge]
 - **Softener sprinkle**: "a little", "slightly", "a bit", "kind of" on line after line.
-- **Vague quantities**: "several", "a number of", "various". Sho counts everything; when he would count, give the number [vague_qty].
+- **Vague quantities**: "several", "a number of", "various". Nagi counts everything; when he would count, give the number [vague_qty].
 - **Minimizers** in narration: "simply", "just" making a hard thing sound trivial.
 - **Fake precision with a hedge**: "about 47 percent". Pick one: a real count or a plain estimate.
 
@@ -84,11 +84,11 @@ This merges the old banned-tics list in `NEW_CHAT_PROMPT.md` with the list Ganes
 - **Lists of three for rhythm** rather than because there were three things.
 - **Enumerating previews**: "There were three things wrong with the serve." Then the three. Start with the first one [preview].
 - **Adjective doublets**: "flat and easy", "low and slow", "cold and patient", especially the same pair coming back chapter after chapter. Keep the adjective that does the work [doublet].
-- **Participle openers** that delay the subject: "Looking at the board, Sho..." Usually "Sho looked at the board and..." reads better [ing_opener].
+- **Participle openers** that delay the subject: "Looking at the board, Nagi..." Usually "Nagi looked at the board and..." reads better [ing_opener].
 - **Runs of one-line stoic paragraphs**, strings of dramatic fragments, button endings, topper exchanges, mirrored replies, kids talking like writers (old rules).
 
 ### E. Objects with feelings
-- "The gym held its breath", "the ball wanted to go cross", "the clock didn't care". Once in a long while is fine. Sho's own body wanting something ("his legs wanted to go faster, so he let them") is a real feeling and can stay [object_wants].
+- "The gym held its breath", "the ball wanted to go cross", "the clock didn't care". Once in a long while is fine. Nagi's own body wanting something ("his legs wanted to go faster, so he let them") is a real feeling and can stay [object_wants].
 
 ### F. The old banned words and tics (unchanged, still hard)
 - Words: delve, crucial, seamless, robust, vibrant, testament, highlight, leverage, showcase, enhance, tapestry, intricate, pivotal, realm, nuanced, meticulous, underscore, foster, embark, resonate, and the rest of the AI-word list in Ganesh's preferences [banned_word].

@@ -1,12 +1,12 @@
-# 07: Training calendar. Sho's ace program from the Monday after camp to the Spring High Miyagi final
+# 07: Training calendar. Nagi's ace program from the Monday after camp to the Spring High Miyagi final
 
-> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Sho sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
+> **CORE wins (Ganesh, Dec 14, hard rule).** `CORE_SHO_AND_EYE.md`, copied at the top of the story bible, CLAUDE.md and `planning/arc4/BRIEF.md`, replaces every eye description in this file. The eye is a grounded zone: Nagi sees the real body's tells a beat early, from IQ, vision and eight analyst years, and nothing is seen that isn't there (no ghosts, points of light, skeletons or afterglow). It costs stamina and mental pressure, so he can't hold it for a full match and spends it on the rallies that matter; it never leaves him bleeding or out of a match. Before nationals it's a probability event: sometimes it doesn't come, even when he asks. Active control comes only at nationals. Levels, stat letters and cards in this file are planning shorthand, not story. Where an older line here says the eye is cheap, always answers or costs nothing, CORE wins.
 
 > **Old chapter numbers.** This report uses the OLD chapter numbers (for example "ch 44" is today's ch 51 and "ch 45" is today's ch 52). Read them through `planning/revision/CHAPTER_MAP.md`.
 
-> **Overridden in part (Ganesh, Dec 12).** Sho never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Sho's other life, ever. At ch 51's match point Sho's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Sho sub has a reason on the page, some matches have none (Kakugawa has no Sho on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
+> **Overridden in part (Ganesh, Dec 12).** Nagi never sets, in any game. Satoshi was an analyst for 8 years, stood 198 cm and peaked at about 345 cm reach (Dec 14, canon's scale; was 330). Osaka is his home; every gym memory (the 22-22 match, the setter calling *Matsumoto!*, floor wax) is in Sendai. Nobody suspects Nagi's other life, ever. At ch 51's match point Nagi's back-row run is a decoy and Kageyama sets Tanaka, whom Konoha digs. The eye comes in most Arc 4 matches and wins small things, and the five-set final keeps the stamina fade. Every Nagi sub has a reason on the page, some matches have none (Kakugawa has no Nagi on court), and he never comes on for Daichi or Kageyama. Weapon names and map stage names (Field map, Half map, Kagura Shingan and the rest) are planning labels at most, never prose. Details: `planning/reviews/eye_and_sho/design.md` ("Future (after Arc 3)" and the Decisions log) and `planning/reviews/full_review/DECISIONS.md`.
 
-> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
+> **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Nagi changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Nagi's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
 Agent 7 of 10. Tags: [web: URL] = found in a search result or page this session; [memory] = from memory, unverified; [unsure] = a guess that needs checking; [design] = my invention for the fic. Fan wiki pages (haikyuu.fandom.com and a mirror) could not be fetched from this session (host blocked), so canon dates below come from search-result snippets of those pages, not from the pages themselves.
 
@@ -14,11 +14,11 @@ Agent 7 of 10. Tags: [web: URL] = found in a search result or page this session;
 
 ## 0. The one idea that runs the whole calendar
 
-**The ace program is a ledger, and every line of it has a person holding the pencil.** Arc 3 trained the map to need fewer looks. Arc 4 trains the body the map belongs to, and the rule that keeps it honest is the rule Satoshi broke: *write the numbers, and say the bad ones out loud.* So every marker in this calendar is counted by someone other than Sho, out loud or on paper, in front of him:
+**The ace program is a ledger, and every line of it has a person holding the pencil.** Arc 3 trained the map to need fewer looks. Arc 4 trains the body the map belongs to, and the rule that keeps it honest is the rule Satoshi broke: *write the numbers, and say the bad ones out loud.* So every marker in this calendar is counted by someone other than Nagi, out loud or on paper, in front of him:
 
 | Counter | What they count | Where it lives | Why it's theirs (their want) |
 | --- | --- | --- | --- |
-| **Takeda** | Weight room: loads, sets, reps, Nordic reps; in the knee week, Sho's morning pain scores | A clipboard with a Karasuno sticker, and the library's sports-science book with bus tickets as bookmarks | He wants to be useful to the club in volleyball terms. The weight room is the first part of volleyball he can learn from a book faster than anyone else |
+| **Takeda** | Weight room: loads, sets, reps, Nordic reps; in the knee week, Nagi's morning pain scores | A clipboard with a Karasuno sticker, and the library's sports-science book with bus tickets as bookmarks | He wants to be useful to the club in volleyball terms. The weight room is the first part of volleyball he can learn from a book faster than anyone else |
 | **Mio** | Spike reach on the garage wall (*REACH* page), band rotations at home, and later the *KNEE* column | *THINGS HE DOES*, the *REACH* page; Dad's chalk and tape measure | She wants him to keep the thing that made him come alive. Measuring is how she watches over it without saying so |
 | **Dad** | Height on the kitchen door frame | Pencil marks, *188. Jul.* | "Mm." He builds things instead of talking: a plyo box, later a wedge |
 | **Mom** | Body weight, on the fridge calendar, Sundays | Small numbers in the corner of each Sunday square | She notices everything ("You're thinner", ch 45) and acts instead of asking |
@@ -49,7 +49,7 @@ Agent 7 of 10. Tags: [web: URL] = found in a search result or page this session;
 
 **Weeks 1 and 2 here are the bible's weeks 0 and 1.** Obon (about Mon Aug 13 to Thu Aug 16), the rest of the summer holidays and the 2nd term's first week (from Mon Aug 27) fall between week 2 and week 3. Standing reach is 247 at 188 cm (02, Dec 14), not 238.
 
-**What canon puts in this window that isn't Sho's** [memory]: Karasuno's post-camp team attack (the synchronized attack, everyone approaching, including back-row hitters) grows in this stretch; Tsukishima's blocking work; Hinata's and Kageyama's new quick; Asahi's jump serve; Yamaguchi's float. Sho's back-row attack sits *inside* the team system and never claims it. His jump float is visibly different from Yamaguchi's float and never takes Yamaguchi's pinch slot.
+**What canon puts in this window that isn't Nagi's** [memory]: Karasuno's post-camp team attack (the synchronized attack, everyone approaching, including back-row hitters) grows in this stretch; Tsukishima's blocking work; Hinata's and Kageyama's new quick; Asahi's jump serve; Yamaguchi's float. Nagi's back-row attack sits *inside* the team system and never claims it. His jump float is visibly different from Yamaguchi's float and never takes Yamaguchi's pinch slot.
 
 ---
 
@@ -82,9 +82,9 @@ Agent 7 of 10. Tags: [web: URL] = found in a search result or page this session;
 1. 8 min warm-up and **knee armor**: lateral band walks, single-leg landings held 3 seconds (step off a low box, land on 1 leg, freeze; Yachi films the 1st session of each week so Ukai can see whether the knee caves in), step-downs.
 2. 20 min main lifts, alternating A and B days: **A (Mon, Fri):** front squat, Romanian deadlift, push-up to bench press, rows. **B (Wed):** split squats, hip thrusts on the bench, pull-ups, calf raises, medicine ball rotational throws against the old gym's concrete wall.
 3. 8 min **Nordic hamstring curls** (Takeda holds his ankles, kneeling on a folded gym mat) and shoulder armor (Y-T-W raises with 1 kg plates, band external rotations).
-4. 4 min: write the numbers. Sho reads them out, Takeda writes, Sho checks Takeda's writing (shameless) and Takeda checks Sho's arithmetic (Takeda is right once, and that's a scene beat).
+4. 4 min: write the numbers. Nagi reads them out, Takeda writes, Nagi checks Takeda's writing (shameless) and Takeda checks Nagi's arithmetic (Takeda is right once, and that's a scene beat).
 
-**The jump budget** [design; this is what makes the knee moment honest]: Sho counts jumps per day in the back of *SHO 2*: approach jumps in hitting lines, jump floats, back-row attacks, blocks, plyo contacts. Ukai sets a ceiling after week 3 (about 120 jump contacts on a practice day, 0 plyos on a day with 60 or more serves). The ledger exists so that the knee week has a cause the reader can see: in week 6 four things go up at once.
+**The jump budget** [design; this is what makes the knee moment honest]: Nagi counts jumps per day in the back of *NAGI 2*: approach jumps in hitting lines, jump floats, back-row attacks, blocks, plyo contacts. Ukai sets a ceiling after week 3 (about 120 jump contacts on a practice day, 0 plyos on a day with 60 or more serves). The ledger exists so that the knee week has a cause the reader can see: in week 6 four things go up at once.
 
 ---
 
@@ -96,14 +96,14 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 
 | Day | What | Counter, number |
 | --- | --- | --- |
-| **Mon Jul 30** | **7:00, the room under the old gym.** Squat rack from about 1990, rusty plates, a bench with tape on the seat, 1 window at ground level so the light comes in at ankle height. Takeda's key on a red cord. Sho brings a list of 14 exercises; Ukai crosses out 5 (the 2 Satoshi put in to see if Ukai would notice, and 3 real ones: "Not this year."). **Goblet squat holding a 10 kg plate, 3 x 8.** Ukai watches the left knee on every rep | **Takeda: "10 kilos. 3 sets of 8." He writes it down like a diploma** |
+| **Mon Jul 30** | **7:00, the room under the old gym.** Squat rack from about 1990, rusty plates, a bench with tape on the seat, 1 window at ground level so the light comes in at ankle height. Takeda's key on a red cord. Nagi brings a list of 14 exercises; Ukai crosses out 5 (the 2 Satoshi put in to see if Ukai would notice, and 3 real ones: "Not this year."). **Goblet squat holding a 10 kg plate, 3 x 8.** Ukai watches the left knee on every rep | **Takeda: "10 kilos. 3 sets of 8." He writes it down like a diploma** |
 | Mon Jul 30 evening | **Garage wall.** Standing reach first (Dad's tape measure from the concrete: **238**). Then 2-step approach on the driveway, chalk on the fingertips, 3 jumps. Mio stands on the step stool and squints | **Mio: 324.** *REACH* page, line 1: *Jul 30. 324. (Standing 247.) Chalk: Dad's.* |
-| Tue Jul 31 | Morning practice. Sho asks Ukai for the jump float; Ukai: "After the 1st stage." Standing float only | 1L |
-| Wed Aug 1 | Weight room B. **Nordic curls: Takeda holds his ankles; Sho falls forward after about 30 degrees, every time** | Takeda: "0." Sho: "Write 0." |
+| Tue Jul 31 | Morning practice. Nagi asks Ukai for the jump float; Ukai: "After the 1st stage." Standing float only | 1L |
+| Wed Aug 1 | Weight room B. **Nordic curls: Takeda holds his ankles; Nagi falls forward after about 30 degrees, every time** | Takeda: "0." Nagi: "Write 0." |
 | Fri Aug 3 | Weight room A. **Front squat with the empty 20 kg bar, 3 x 5** | Takeda, 1L |
 | Sun Aug 5 | Walk with Dad. Mom's scale: **69.0** | 1L |
 
-**Why this week is a chapter:** it opens the arc on the ace and on the room; the scene is 1 exercise (goblet squat), 1 number (10), 1 counter (Takeda). The evening is a 2nd small scene (reach, 324, Mio). The conversation that carries the soul: Ukai's 5 crossings-out, and the knee rule said once by Ukai in the room so it's on record: "Anything hurts, you tell me. Before practice. Not after. I don't care if it's nothing." Sho: "Yes." That line is the gun on the wall for week 6.
+**Why this week is a chapter:** it opens the arc on the ace and on the room; the scene is 1 exercise (goblet squat), 1 number (10), 1 counter (Takeda). The evening is a 2nd small scene (reach, 324, Mio). The conversation that carries the soul: Ukai's 5 crossings-out, and the knee rule said once by Ukai in the room so it's on record: "Anything hurts, you tell me. Before practice. Not after. I don't care if it's nothing." Nagi: "Yes." That line is the gun on the wall for week 6.
 
 ### Week 2: Mon Aug 6 to Sun Aug 12 (summer holidays; **1st stage Sat Aug 11**). **CW, but the chapter belongs to the matches**
 
@@ -112,7 +112,7 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | Mon 6 | Weight room A at 7:00 (summer holidays; the 2nd term starts Mon Aug 27, after Obon) | 1L: Takeda: front squat 25 kg 3 x 5 |
 | Wed 8 | Weight room B, light (taper) | 1L |
 | Fri 10 | **No weight room** (Ukai: "Nothing heavy the day before."). Practice light | 1L |
-| **Sat 11** | **1st stage: Ohgiminami, then Kakugawa** (other agents). The full map forms vs Ohgiminami (bible). Vs Kakugawa, Sho faces a 2 m middle with 2 weeks of the program: his reach is what it was in July | Match chapters. Ace line: 1 swing into Hyakuzawa's hands that tells Sho how far he still is |
+| **Sat 11** | **1st stage: Ohgiminami, then Kakugawa** (other agents). The full map forms vs Ohgiminami (bible). Vs Kakugawa, Nagi faces a 2 m middle with 2 weeks of the program: his reach is what it was in July | Match chapters. Ace line: 1 swing into Hyakuzawa's hands that tells Nagi how far he still is |
 | Sun 12 | Rest. Walk with Dad. **Garage wall: 324** ("Same." "It's been 2 weeks." "It's still same.") | **Mio**, 1L inside a family scene |
 
 ### Week 3: Mon Sep 3 to Sun Sep 9. **1L (2 lines), plus 1 small scene: the 1st jump float**
@@ -121,7 +121,7 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | --- | --- | --- |
 | Mon 3 | Weight room A: front squat 30 kg 3 x 5; Nordic: lowers to about 45 degrees | Takeda, 1L |
 | **Tue 4** | **Jump float begins: toss only.** 20 standing floats, then 20 tosses with no hit, letting the ball land, checking it lands on a chalk X in front of his lead foot (the toss is the biggest factor). Then a small hop float. Tanaka, who came for his own line shots, chalks the wall without being asked | **Tanaka's chalk: hop float 4/10 in.** "4! That's bad, right?" "Yes, senpai." "GOOD." |
-| Tue, Sat | High bad ball: Ukai tosses from the far sideline, 4 m off the net, high; Sho hits against a 2-man block of 2nd years (Narita and Kinoshita); Tsukishima's own block work stays his | **Ukai: 3/10.** 1L ("3." "I know." "I'm telling you anyway.") |
+| Tue, Sat | High bad ball: Ukai tosses from the far sideline, 4 m off the net, high; Nagi hits against a 2-man block of 2nd years (Narita and Kinoshita); Tsukishima's own block work stays his | **Ukai: 3/10.** 1L ("3." "I know." "I'm telling you anyway.") |
 | Sun 9 | Weight **69.6** | Mom, 1L |
 
 ### Week 4: Mon Sep 10 to Sun Sep 16 (**culture festival Sat-Sun Sep 15-16**). **CW: the school chapter of the arc (breather with soul)**
@@ -129,7 +129,7 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | Day | What | Counter, number |
 | --- | --- | --- |
 | Mon to Wed | Weight room as normal; festival prep cuts practice to 2 hours on Wed and Thu [design] | Takeda: front squat 35 kg 3 x 5, 1L |
-| Thu 13 | Class 1-5 prep after school; Sho is the one who can hang the paper chain from the ceiling without a ladder (shameless: "I'm the ladder. Please pay me in tickets."). Yachi drew the sign | Scene material |
+| Thu 13 | Class 1-5 prep after school; Nagi is the one who can hang the paper chain from the ceiling without a ladder (shameless: "I'm the ladder. Please pay me in tickets."). Yachi drew the sign | Scene material |
 | Fri 14 | Weight room A (the only training scene in the chapter, if any) | |
 | **Sat 15 to Sun 16** | Festival. Mio, Mom and Dad come on Sunday. The volleyball club's 3rd years in the corridor (Daichi, Suga, Asahi): the last festival of their club life, said by nobody | Soul scene |
 | Sun 16 evening | **Garage wall: 326.** Mio writes it with the festival ticket stub taped next to it | **Mio: 326** |
@@ -144,7 +144,7 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | **Tue 18** | **Single-leg landings held 3 seconds, filmed.** Ukai's condition from week 1: no depth jumps until the left landing is as clean as the right. Yachi films from the front at knee height; on the step by the side door they count frames where the left knee drifts inside the big toe. Week 1 was **left 6/10, right 9/10** (Yachi kept the tape) | **Yachi: left 10/10, right 10/10.** She counts twice. Ukai watches it on the little screen and says: "Wednesday. 2 sets of 5. Off the box your dad made." |
 | Wed 19 | **1st depth jumps:** Dad's plyo box (scrap wood, 30 cm, built in the yard without being asked in week 2), 2 x 5, stick the landing | Takeda, 1L |
 | Wed 19 | **Back-row attack begins** in the team's back-row reps (pipe from 6, D from 1); Yachi films the takeoff foot against the 3 m line | **Yachi: 3 foot faults in 10** |
-| Thu 20 | **Penultimate step.** Asahi after practice, hitting together: Sho's long last-but-one step, which he knows in his head and his body cuts short. Asahi doesn't coach; he just goes first, every time, and Sho copies the rhythm (stealing is learning, said out loud: "I'm copying your feet." "Um. Okay. They're not very good feet.") | No count; the count comes Sunday |
+| Thu 20 | **Penultimate step.** Asahi after practice, hitting together: Nagi's long last-but-one step, which he knows in his head and his body cuts short. Asahi doesn't coach; he just goes first, every time, and Nagi copies the rhythm (stealing is learning, said out loud: "I'm copying your feet." "Um. Okay. They're not very good feet.") | No count; the count comes Sunday |
 | Sat 22 (Equinox holiday) | Jump float: full 3-step, subdued | **Tanaka's chalk: 6/10 in** |
 | Sat 22 evening | **Garage wall: 327** (the penultimate step). Weight **70.4** | Mio; Mom, 1L |
 
@@ -154,7 +154,7 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 
 | Day | What | Counter, number |
 | --- | --- | --- |
-| **Sun 23** | Practice match vs Date Tech [invented; bible]. **4 things go up at once** in the jump ledger: depth jumps (3 x 5 since the week before, Ukai's 3 sets after a clean week), the jump float now 40 a day because it finally works (Tanaka's chalk 7/10), back-row reps, and 2 full sets in Tanaka's wing spot. Jump count: about 150, past Ukai's 120 | The ledger, in Sho's own handwriting: *Sun 23: 152.* He writes it and goes to bed |
+| **Sun 23** | Practice match vs Date Tech [invented; bible]. **4 things go up at once** in the jump ledger: depth jumps (3 x 5 since the week before, Ukai's 3 sets after a clean week), the jump float now 40 a day because it finally works (Tanaka's chalk 7/10), back-row reps, and 2 full sets in Tanaka's wing spot. Jump count: about 150, past Ukai's 120 | The ledger, in Nagi's own handwriting: *Sun 23: 152.* He writes it and goes to bed |
 | Mon 24 | Weight room A + **depth jumps 3 x 5** | Takeda: front squat 40 kg 3 x 5 |
 | Tue 25 | Practice: back-row attack, foot faults **1/10** (Yachi) | |
 | **Wed 26** | **Morning: a dull ache under the left kneecap going down the stairs to the shoe lockers. 2 out of 10.** Sitting in class with his knee bent, it aches; standing up, it eases. **He tells Ukai before practice, in the gym doorway, before he's changed.** Section 5 | **Takeda's clipboard, new column: stairs 2, wedge squat 3** |
@@ -167,10 +167,10 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | Day | What | Counter, number |
 | --- | --- | --- |
 | Mon 1 | Stairs 0, wedge 1. Weight room: front squat stays at 40 kg (pain under 3, settles by the next morning, so the squat is allowed); depth jumps stay off | Takeda |
-| Tue 2 | Approach jumps back at half volume, 15. Jump float: standing float only, and **the toss gets fixed standing still**, which is the silver lining Sho sees as an analyst | **Tanaka's chalk: standing float into zone 1, 7/10** |
-| **Mon Oct 1, evening** | **Dad's pencil: 189. Oct.** (Mio insists on the 1st of the month.) Sho does the arithmetic in his head: 1 cm in 9 weeks plus 150 jumps a day. That's the knee, explained to him by a pencil line, and he says nothing | **Dad: 189**, 1 short scene at the door frame or 1L |
+| Tue 2 | Approach jumps back at half volume, 15. Jump float: standing float only, and **the toss gets fixed standing still**, which is the silver lining Nagi sees as an analyst | **Tanaka's chalk: standing float into zone 1, 7/10** |
+| **Mon Oct 1, evening** | **Dad's pencil: 189. Oct.** (Mio insists on the 1st of the month.) Nagi does the arithmetic in his head: 1 cm in 9 weeks plus 150 jumps a day. That's the knee, explained to him by a pencil line, and he says nothing | **Dad: 189**, 1 short scene at the door frame or 1L |
 | Thu 4 | Stairs 0, wedge 0. Jump float back, 20 | Tanaka: 6/10 in (rusty) |
-| Fri 5 to Fri 12 | **Clubs stop for exam week.** The weight room is a club activity, so it's locked. Takeda gives Sho the clipboard to keep for the week | |
+| Fri 5 to Fri 12 | **Clubs stop for exam week.** The weight room is a club activity, so it's locked. Takeda gives Nagi the clipboard to keep for the week | |
 
 ### Week 8: Mon Oct 8 (Sports Day holiday, inside exam week) to Sun Oct 14 (**midterms Tue 9 to Fri 12**). **CW (short) or fold into 1 chapter: "Hold my ankles"**
 
@@ -188,13 +188,13 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | --- | --- | --- |
 | Mon 15 | Clubs restart: long practice. Weight room moved to Tue | |
 | Tue 16 | Weight room A: **front squat 50 kg 3 x 5**; Nordic 3 x 3 to the floor | Takeda, 1L |
-| **Tue 16, Sat 20** | **High bad ball, in 6 v 6 conditions:** Ukai tosses from deep behind the end line (the ball a dig would make), Kageyama sets it when it's live; a real 3-man block (Tsukishima, Hinata, Ennoshita; Tsukishima's reads are his and Sho never calls them). Sho asks Kageyama for it specifically, higher and off the net, and Kageyama asks him what he wants (canon habit) | **Ukai: 6/10.** On Saturday he writes it on the whiteboard next to the rotation for the 25th, the only number he ever writes up: *Kiyose: 6/10.* |
+| **Tue 16, Sat 20** | **High bad ball, in 6 v 6 conditions:** Ukai tosses from deep behind the end line (the ball a dig would make), Kageyama sets it when it's live; a real 3-man block (Tsukishima, Hinata, Ennoshita; Tsukishima's reads are his and Nagi never calls them). Nagi asks Kageyama for it specifically, higher and off the net, and Kageyama asks him what he wants (canon habit) | **Ukai: 6/10.** On Saturday he writes it on the whiteboard next to the rotation for the 25th, the only number he ever writes up: *Kiyose: 6/10.* |
 | Wed 17 | Back-row attack in 6 v 6: Yachi counts **0 foot faults in 10**; 4 kills | Yachi, 1L |
 | Thu 18 | Jump float into zone 1 or the seam | **Tanaka's chalk: 8/10 in, 5/10 in the zone** |
 | Thu 18 | Receive upkeep | **Noya: 10 in a row** ("That's Yaku's! I'll make it 15!") 1L |
 | Sun 21 | **Garage wall: 329.** Weight **71.8** | Mio; Mom |
 
-**Why a chapter:** this is the ace pillar that carries the arc's payoff ("1 more"). Build the chapter on the 4 out of 10 that fail, and on Asahi: after practice, Asahi says what it's like to want the ball and be afraid of it; Sho, who knows exactly, says "Yes" and nothing about how he knows. Seed the "1 more" without spending it: in the drill, Sho's hand goes up to ask for 1 more after a stuffed ball, Ukai says "That's 10. Go home," and Sho goes home. The real 1st "1 more" is saved for a match that counts.
+**Why a chapter:** this is the ace pillar that carries the arc's payoff ("1 more"). Build the chapter on the 4 out of 10 that fail, and on Asahi: after practice, Asahi says what it's like to want the ball and be afraid of it; Nagi, who knows exactly, says "Yes" and nothing about how he knows. Seed the "1 more" without spending it: in the drill, Nagi's hand goes up to ask for 1 more after a stuffed ball, Ukai says "That's 10. Go home," and Nagi goes home. The real 1st "1 more" is saved for a match that counts.
 
 ### Week 10: Mon Oct 22 to Wed Oct 24 (taper). **CW (short): the night before**
 
@@ -202,12 +202,12 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | --- | --- | --- |
 | Mon 22 | Weight room A, the last heavy one: **front squat 52.5 kg 3 x 5** (from a 10 kg goblet in week 1) | Takeda |
 | Tue 23 | Weight room B at half: no plyos. Last jump float session: 20 serves | Takeda; Tanaka's chalk: 8/10 |
-| Wed 24 | **No weight room.** Short practice. Evening: **garage wall, by the porch light, 3 jumps, fresh legs: 330.** Mio writes it and then draws a line under it, the way Sho draws lines under data | **Mio: 330** |
+| Wed 24 | **No weight room.** Short practice. Evening: **garage wall, by the porch light, 3 jumps, fresh legs: 330.** Mio writes it and then draws a line under it, the way Nagi draws lines under data | **Mio: 330** |
 | Thu 25 | Day 1: Johzenji, Wakutani South (other agents) | |
 | Fri 26 | Day 2: Seijoh (other agents) | |
 | Sat 27 | Final vs Shiratorizawa (canon's Oct 25 to 27; the weekday split is ours) | |
 
-During the 3 match days: no weight room, no plyos, ice for comfort after each day, bed at 21:30, Mom's onigiri at 4:40 (the soul sheet line, now for a real reason). The ledger keeps running: Sho writes his jump count after each match day, and Takeda reads it.
+During the 3 match days: no weight room, no plyos, ice for comfort after each day, bed at 21:30, Mom's onigiri at 4:40 (the soul sheet line, now for a real reason). The ledger keeps running: Nagi writes his jump count after each match day, and Takeda reads it.
 
 ---
 
@@ -216,17 +216,17 @@ During the 3 match days: no weight room, no plyos, ice for comfort after each da
 ### 5.1 What happens in his body (for the author; never in prose)
 - **Cause:** in 1 week, jump contacts go from about 100 to about 150 a day (depth jumps, the jump float finally working, back-row reps, 2 full sets on the wing), in a boy who grew 1 cm in 6 weeks. Bones grow first; the tendon attachment under the kneecap takes the pull. This is the textbook growth-plus-jump-load story [web: fittoplay; PMC7137138, section 2].
 - **What it feels like:** a dull ache just below the left kneecap, at the bottom tip, where the tendon starts. Worst going **down** stairs and after sitting with the knee bent in class (it stiffens, then eases after a few steps). A little sore at the start of a jump, then warm and fine during, then it comes back afterwards. **No swelling, no clicking, no giving way, no pain at night, no lump on the shin.** On Ukai's scale: 2 out of 10 on the stairs, 3 on Dad's wedge squat.
-- **What Satoshi knows:** this is a tendon talking. It isn't an ACL. The ACL in the other life tore in 1 landing, but the 3 months of pain before it made him land differently, protect, cut corners, and he told nobody. Sho's fear isn't that this pain is dangerous; it's that 2 out of 10 is exactly what he used to call nothing. **The rule says anything.** That's the whole internal scene: an analyst's brain saying "noise", and a rule written in pale blue notebook ink saying "same day".
+- **What Satoshi knows:** this is a tendon talking. It isn't an ACL. The ACL in the other life tore in 1 landing, but the 3 months of pain before it made him land differently, protect, cut corners, and he told nobody. Nagi's fear isn't that this pain is dangerous; it's that 2 out of 10 is exactly what he used to call nothing. **The rule says anything.** That's the whole internal scene: an analyst's brain saying "noise", and a rule written in pale blue notebook ink saying "same day".
 
 ### 5.2 The telling (Wed Sep 26)
 - **When:** before practice, in his school shoes, in the gym doorway, before he's changed. Ukai has just come in from the shop with a carrier bag of meat buns.
 - **Sample:**
-  - Sho: "Coach. My left knee. Below the kneecap."
+  - Nagi: "Coach. My left knee. Below the kneecap."
   - Ukai puts the bag down. "Since when?"
   - "This morning. The stairs. Going down."
   - "How bad?"
   - "2. Out of 10."
-  - "Sit." Sho sits on the step. Ukai presses with his thumb, below the kneecap, then the bump on the shin, then the sides. "Here?" "Yes." "Here?" "No." "Swelling? Did it give?" "No. No." "Hurts at night?" "No."
+  - "Sit." Nagi sits on the step. Ukai presses with his thumb, below the kneecap, then the bump on the shin, then the sides. "Here?" "Yes." "Here?" "No." "Swelling? Did it give?" "No. No." "Hurts at night?" "No."
   - Ukai sits back on his heels. "Okay." Then, after a bit: "Good."
   - "Good?"
   - "You told me. That's the good part. The rest is just a knee." He stands up. "Takeda-sensei. Write this down."
@@ -254,7 +254,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 - Never dramatic: no music in the narration, no flashback in the doorway, no "his heart stopped". The knee gets 1 scene (the telling), 1 optional scene (the clinic), 1 home scene (Mio), and then numbers in 1 line a day until they're 0.
 - Never a setback that costs a match. The knee week sits in late September, a month before the representative round, so it can't threaten the final and nobody pretends it might.
 - Never cured by talent. It gets better because he did less and told someone.
-- The knee never recurs in Arc 4. If the author wants a callback, it's Sho writing *0/0* in the ledger the morning of the final, and Takeda reading it.
+- The knee never recurs in Arc 4. If the author wants a callback, it's Nagi writing *0/0* in the ledger the morning of the final, and Takeda reading it.
 
 ---
 
@@ -274,24 +274,24 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 | Back-row attack | None | 3 foot faults in 10 (wk 5) | Off | **0 in 10; 4 kills in 10** | Yachi's camcorder |
 | High bad ball | | **3/10** (wk 3) | Off | **6/10** (on the whiteboard) | Ukai |
 | Receive upkeep | Yaku's 10 brought home | 8 to 9 in a row | 9 (more reps in the knee week) | **10 in a row** | Noya |
-| Eye and map | The full map forms (Ougiminami, Aug 11) | Maintenance only | | Tape budget used for Seijoh and Shiratorizawa | Sho's timer; Takeda brings the tapes |
+| Eye and map | The full map forms (Ougiminami, Aug 11) | Maintenance only | | Tape budget used for Seijoh and Shiratorizawa | Nagi's timer; Takeda brings the tapes |
 
 ---
 
 ## 7. Eye and map upkeep (what the rules are now)
 
 - **The screen rule, checked against the chapters:** Arc 2's doctor limited screens to 1 hour a day, never before bed, which meant no match tape for the ex-analyst (Arc 3 report, section 1). At the pre-camp check (ch 35 to 36) it rose to **2 hours a day, still not before bed** (arc3.md: "You can have 2 hours of screens now. Still not before bed."). Nekomata showed him tape at camp and Ukai said "Don't use them all." So **match tape is allowed now, within 2 hours, never at night.**
-- **Arc 4 rule (Sho's own, written on page 2 of *SHO 2*)** [design]: *Tape: 20 min a day. Kitchen timer. Never after 9.* The danger isn't his eyes any more; it's 3:14 a.m. and the rewind button (ch 34: he dismissed his own alarm without noticing). Mom's rule covers the night; the timer covers him. Takeda brings Inter-High footage of Seijoh and Shiratorizawa in October; Sho watches it in 20-minute pieces at the kitchen table where Mom can see the screen.
+- **Arc 4 rule (Nagi's own, written on page 2 of *NAGI 2*)** [design]: *Tape: 20 min a day. Kitchen timer. Never after 9.* The danger isn't his eyes any more; it's 3:14 a.m. and the rewind button (ch 34: he dismissed his own alarm without noticing). Mom's rule covers the night; the timer covers him. Takeda brings Inter-High footage of Seijoh and Shiratorizawa in October; Nagi watches it in 20-minute pieces at the kitchen table where Mom can see the screen.
 - **The eye itself:** no training. Before nationals it's a probability event (CORE, Dec 14): it comes often when he's settled, he can ask for it and sometimes it doesn't come, and it drains stamina and puts mental pressure on him, so he spends it on the rallies that matter. The ace seed (reading blockers' hands a blink early) stays rare and uninvited in Arc 4 (bible). No drill targets it.
 - **The map:** the full map forms at Ougiminami (Aug 11 on the 2012 calendar). After that it's kept by playing: 6 v 6 and scrimmages. No more pudding cups.
 - **Traffic Light (Brock string):** down to 2 minutes, only on long-screen days, Dad at the far end. 1 line in the whole arc is plenty.
-- **Sunday walks with Dad:** the hill road every Sunday, about 1 hour. Dad walks; Sho walks. In Arc 3 he counted cars at the edge of his eyes; in Arc 4 the walk becomes the knee's test (week 6) and one conversation, the only one in the arc where Dad starts it. Sample: Dad: "Your sister measures you." "On Sundays." "Mm." A long stretch of road. "She keeps the chalk in her pencil case." That's the scene.
+- **Sunday walks with Dad:** the hill road every Sunday, about 1 hour. Dad walks; Nagi walks. In Arc 3 he counted cars at the edge of his eyes; in Arc 4 the walk becomes the knee's test (week 6) and one conversation, the only one in the arc where Dad starts it. Sample: Dad: "Your sister measures you." "On Sundays." "Mm." A long stretch of road. "She keeps the chalk in her pencil case." That's the scene.
 
 ---
 
 ## 8. School, food, sleep, rest (the background that keeps him a 15-year-old)
 
-- **School:** 2nd term from Aug 27; class 1-5 with Yachi; Classical Japanese is the weak subject; midterms Oct 9 to 12 (Sho's results: fine everywhere but Classical Japanese, a 68 that Mio puts on the fridge anyway) [design]; the culture festival Sep 15 to 16.
+- **School:** 2nd term from Aug 27; class 1-5 with Yachi; Classical Japanese is the weak subject; midterms Oct 9 to 12 (Nagi's results: fine everywhere but Classical Japanese, a 68 that Mio puts on the fridge anyway) [design]; the culture festival Sep 15 to 16.
 - **Food:** Mom's onigiri before the weight room (2, salmon and umeboshi), a 3rd at the 10:00 break, eggs and natto at breakfast, rice at every meal. Ukai's line from the ace path, once: "Eat. That's training." The Sakanoshita meat bun stays 120 yen; the haggling is a running 1-line joke, never a scene.
 - **Sleep:** bed 22:00 on school nights, up 5:50 on weight-room days, about 8 hours. He wants to stay up with tape; the timer and Mom stop him.
 - **Rest:** Sunday is off except the walk. No weight room the day before a match. Exam week is a forced deload, and the program treats it as one.
@@ -332,9 +332,9 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 ## 11. Guardrails
 
 - **1 exercise, 1 number, 1 counter per scene.** No montages, no "over the next weeks", no lists of lifts in prose. Takeda's clipboard can hold the list; the page holds 1 line of it.
-- **Ukai decides.** Sho proposes (shameless: "Please cross out the stupid ones"); Ukai crosses out, sets ceilings, decides minutes and the knee plan.
+- **Ukai decides.** Nagi proposes (shameless: "Please cross out the stupid ones"); Ukai crosses out, sets ceilings, decides minutes and the knee plan.
 - **The knee stays small.** Told before practice, the same day, at 2 out of 10; nothing happens; that's the point. Never explain the Satoshi parallel.
-- **Protected moments:** Yamaguchi's float (Sho's jump float is flatter and faster and moves less, and it's never in Yamaguchi's pinch slot); Asahi's jump serve; Tsukishima's blocking (Sho never calls it, including in the bad-ball drill); the team's synchronized attack is the team's, and Sho's back-row hit lives inside it; Hinata and Kageyama's quick (no notes); Tanaka's arc (the wing rivalry stays loud and generous; Sho doesn't take Tanaka's spot in this calendar except in practice 6 v 6).
+- **Protected moments:** Yamaguchi's float (Nagi's jump float is flatter and faster and moves less, and it's never in Yamaguchi's pinch slot); Asahi's jump serve; Tsukishima's blocking (Nagi never calls it, including in the bad-ball drill); the team's synchronized attack is the team's, and Nagi's back-row hit lives inside it; Hinata and Kageyama's quick (no notes); Tanaka's arc (the wing rivalry stays loud and generous; Nagi doesn't take Tanaka's spot in this calendar except in practice 6 v 6).
 - **1 line of the ace per chapter**, even in match chapters: a jump count in the ledger, a reach number, a log line.
 - **Numbers as digits, said by people.** The reader learns 324, 326, 327, 329, 330 from Mio's mouth, never from narration.
 
