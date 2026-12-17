@@ -6123,11 +6123,9 @@ Ukai's pencil stopped. His eyes went along the Karasuno side, and stopped, and h
 
 ## Chapter 14: Neighborhood
 
-Ukai wrote the Karasuno lineup standing at the sideline with the clipboard against his chest, fast, the way you'd write a shopping list.
+Ukai looked at the lineup he'd written, standing at the sideline with the clipboard against his chest. Then he crossed one name out with a line of pencil, and wrote another over it.
 
-Then he looked at it, and crossed one name out with a line of pencil, and wrote another over it.
-
-"Yamaguchi, you sit," he said. "Kiyose, you're on. Left side."
+"Kiyose, you're on. Left side, for his reach." He didn't lower his voice. "Yamaguchi, you sit. I've got nothing for you to do in a match yet. Get me something."
 
 Yamaguchi was standing right next to Nagi when he said it. He'd been stretching his arms across his chest. He stopped, and his face did a small quick thing, and then it was over, and he nodded.
 
@@ -6173,13 +6171,13 @@ Sugawara stood on their side of the net in a borrowed bib with his hands loose a
 
 The fourth alumnus served first, a float that came in flat and dropped toward Tanaka. Tanaka passed it. Kageyama came running in from the back row and set Nagi on the left, high and wide.
 
-Nagi's legs had been through two hours of Ukai already, and a reach test at the wall, with Takeda-sensei writing down the numbers. He went up into what they had. It was enough to see over the net. He hit a hard cross, flat, at the deep corner, the best ball he had.
+Nagi's legs had been through two hours of Ukai already, and a reach test at the wall, with Takeda-sensei writing down the numbers. He jumped with what they had left. It was enough to see over the net. He hit a hard cross, flat, at the deep corner, the best ball he had.
 
 Nishinoya was already there. *Thup.* The ball went up soft and floated down to Sugawara.
 
 "Too honest, Kiyose!" Nishinoya yelled, grinning.
 
-Sugawara got under the ball. His hands were still at the top for half a beat, and then Takinoue came running in for a quick, and Sugawara put the ball right where he needed it, soft and fast, and Takinoue hit it into the floor between Tsukishima and Hinata.
+Sugawara got under the ball with his hands up and quiet, and Takinoue was already running in for a quick. The ball touched Sugawara's fingers and went straight back out, soft and fast, right where Takinoue needed it, and Takinoue hit it into the floor between Tsukishima and Hinata.
 
 0-1.
 
@@ -6189,17 +6187,17 @@ Hinata stared across the net. "Suga-san can do THAT?"
 
 On the other side, Nishinoya slapped Sugawara on the back. "Suga-san! That was cool!"
 
-Sugawara laughed. Nagi, walking back to his spot, saw him look at the back of Asahi's head, and away.
+Sugawara laughed. Nagi, on his way back from the net, saw him look at the back of Asahi's head, and away.
 
 The next rally went to them too, and Nagi spent it watching Nishinoya.
 
-The fourth alumnus served again. Daichi passed. Kageyama set Daichi on the right this time, and Daichi hit a hard cross, and Nishinoya was moving before Daichi's hand came through, one long step to his left, and then a little shuffle back half a step when the ball came off the hand straighter than he'd guessed. The ball came off his forearms up to Sugawara. Sugawara set Takinoue's quick again, and Nagi went up beside Tsukishima to block it, and his fingers only got to the top of the tape. The ball went off his fingertips and down into the gap behind Hinata.
+The fourth alumnus served again. Daichi passed. Kageyama set Daichi on the right this time, and Daichi hit a hard cross. Nishinoya was moving before Daichi's hand came through. He took one long step to his left, then shuffled half a step back when the ball came off the hand straighter than he'd guessed. The ball came off his forearms up to Sugawara. Sugawara set Takinoue's quick again, and Nagi went up beside Tsukishima to block it, and his fingers only got to the top of the tape. The ball went off his fingertips and down into the gap behind Hinata.
 
 0-2.
 
 Nagi landed on both feet and looked at his hands. On fresh legs that afternoon, those fingertips would have been over the net.
 
-He'd seen it twice now, though. Nishinoya's step, and then the fix.
+He'd seen Nishinoya's step twice now, and the fix after it.
 
 Nishinoya moved first. It was the one thing he'd taught Nagi on Wednesday: don't wait to be sure, just go. So when a hitter's arm came back, Nishinoya read it and took one big step toward where the ball should go, and corrected on the way.
 
@@ -6227,15 +6225,19 @@ Nishinoya laughed, a huge laugh that went around the roof, and got up. The next 
 
 ---
 
-Tsukishima served the next one into the middle, and the Neighborhood side passed it, and Takinoue sided out off the block. 1-3.
-
-At 1-3, with Uchizawa serving, Kageyama set Nagi on the left again, and Nagi tried it again. The big swing, the late turn of the wrist, the soft roll into the short middle.
+Tsukishima served the next one into the middle. The Neighborhood side passed it, and Sugawara set Uchizawa, and Daichi dug it up, and Kageyama set Nagi on the left again. Nagi tried it again. The big swing, the late turn of the wrist, the soft roll into the short middle.
 
 Nishinoya's step had got smaller. He took it, and stopped, and was right there under the roll with his arms out, and the ball went up off them, and he was laughing before it reached Sugawara.
 
 "NOT TWICE!"
 
-Sugawara set Takinoue, and Takinoue put it down. 1-4.
+Sugawara set Takinoue, and Takinoue put it down. 1-3.
+
+The Neighborhood side rotated one place, and Shimada came up to the front row. Nishinoya trotted off the court and stood by their bench, waiting to come back on.
+
+Uchizawa served. Daichi passed, Kageyama set Daichi on the right, and Takinoue and Shimada got their hands up in front of him. Daichi's hit came back off their hands into the floor at his feet. 1-4.
+
+Nishinoya ran back on for the fourth alumnus, slapping hands with him on the way.
 
 Uchizawa served again, and Nagi got another ball. Daichi passed, Kageyama set him on the left, and across the net Shimada and Sugawara came up to block him, Shimada on the outside, late, with his hands held stiff like a man who hadn't blocked anybody in a few years. His outside hand was turned in toward the court.
 
@@ -6245,7 +6247,7 @@ Nagi had swung at a lot of hands in two lives. He hit at that one. The ball went
 
 "OW," said Shimada, shaking his hand. "Kids these days."
 
-Kageyama walked past Nagi on the way back to his spot. "That set was for the line."
+Kageyama walked past Nagi on the way back to the setter's place. "That set was for the line."
 
 "His outside hand was turned in," said Nagi.
 
@@ -6269,8 +6271,6 @@ Takinoue looked at the floor. Then at Shimada.
 
 "I don't think there's a rule against it," said Shimada slowly.
 
-On the sideline, Ukai had uncrossed his arms again.
-
 In the back row on the Neighborhood side, Asahi was watching Hinata. He watched him land, and whoop, and spin around to Kageyama with both fists up. He watched for so long that Nishinoya had to say his name twice to get him back into position.
 
 Nagi served again, and the Neighborhood side sided out on a tip from Takinoue that dropped behind Hinata. 3-5.
@@ -6283,7 +6283,7 @@ Sugawara served at Nagi on purpose. Nagi saw the decision in the toss. A float, 
 
 At the edge of his eye, Nagi saw Sugawara's right hand come up off his thigh, a couple of centimeters, almost a wave, and go down again.
 
-Kageyama set Hinata. Nishinoya dug the quick, somehow, flat on the floor, and the ball went up, and Sugawara ran in from the end line and got under it and set Asahi.
+Kageyama set Hinata. Nishinoya dug the quick flat on the floor, and the ball went up, and Sugawara ran in from the end line and got under it and set Asahi.
 
 It was a good set. High and outside on the left, where an ace wants it. Asahi came in on his approach, and he was big, and he was fast, and he was beautiful to watch for three steps.
 
@@ -6307,7 +6307,7 @@ On the sideline, Ukai said, "Oi. Kiyose."
 
 "His last step slowed down," said Nagi. "And his arm was short. And his hand opened early."
 
-Ukai looked across the net at Asahi, and kept looking at him, with his arms folded and the cigarette still behind his ear.
+Ukai looked across the net at Asahi, and kept looking at him, with the clipboard against his chest and the cigarette still behind his ear.
 
 ---
 
@@ -6325,7 +6325,7 @@ Asahi turned the ball over once in his big hands.
 
 He held it out under the net. Nagi took it. He couldn't think of anything to say that wasn't worse than nothing, so he bowed, a little, with the ball against his chest.
 
-"Asahi," said Sugawara, from the end line. "Your spot."
+"Asahi," said Sugawara, from the end line. "We're waiting on you."
 
 Asahi went.
 
@@ -6375,7 +6375,7 @@ Hinata had drifted over from the net with his eyebrows pulled together.
 
 "I don't know," said Nagi.
 
-Hinata thought about that. Then he looked across the net at Asahi as if Asahi were still the ace he'd gone upstairs to see.
+Hinata frowned. Then he looked across the net at Asahi as if Asahi were still the ace he'd gone upstairs to see.
 
 "I want to see him hit one," said Hinata. "A real one."
 
@@ -6403,11 +6403,11 @@ As they reset, Tsukishima looked sideways at Nagi.
 
 "...Yes," said Nagi.
 
-Tsukishima looked at him a beat longer than he seemed to mean to. Then he pushed his glasses up and turned back to the net.
+Tsukishima looked at him a beat longer than he seemed to mean to. Then he turned back to the net.
 
 Daichi served again, and the Neighborhood side sided out on a hit from Takinoue. 5-6.
 
-Between rallies, while Shimada was retying his shoe, Nagi saw Asahi turn around to Nishinoya.
+Between rallies, while Shimada was retying his shoe, Nagi saw Asahi walk over to the sideline, where Nishinoya was waiting by their bench to come back on.
 
 They were too far away to hear. Nagi could see Asahi's mouth move, only a little. He could see Nishinoya listening, and Nishinoya's face going hard, the way it did before a ball he meant to get.
 
@@ -6415,7 +6415,7 @@ Nishinoya said something back. Even shorter.
 
 Then he slapped Asahi on the back, hard.
 
-Asahi turned around to face the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, at the block he'd have to beat, and kept looking.
+Asahi walked back to the net. He looked straight across it, and for the first time all game he kept his eyes up. He looked along Karasuno's front row, at the block he'd have to beat, and kept looking.
 
 ---
 
@@ -6425,7 +6425,7 @@ Nagi was in the back row for it, on the left, and he got down onto Nishinoya's i
 
 Kageyama set Hinata. This time, across the net, somebody jumped with him.
 
-It was Asahi. He was in the front row now, and he'd been watching Hinata all night, and he came across from the right late and big with his arms out, and the ball went off the tips of his fingers and out of bounds before he'd got anywhere near it properly.
+It was Asahi. He was in the front row now, and he'd been watching Hinata all night, and he came across from the right late and big with his arms out, and got only the tips of his fingers to it, and the ball went out of bounds.
 
 7-7.
 
@@ -6443,7 +6443,7 @@ On the far side, Asahi was looking across at Hinata. Hinata pointed at him with 
 
 ---
 
-The rotation brought Hinata to the end line, and Nagi to the front row on the left, and Tsukishima to the middle, and Tanaka to the right.
+The rotation brought Hinata to the end line, and Nagi to the front row on the left, and Tsukishima to the middle, and Tanaka to the right. On the other side, Nishinoya ran back on for Takinoue.
 
 Nagi's legs had a few good jumps left in them. He could feel about how many, the way you can feel how much is left in a bottle by the weight. Two, he thought. Three, if one of them was small.
 
@@ -6479,40 +6479,39 @@ Nishinoya lifted his head off the boards, still flat on his chest, and screamed 
 
 "ASAHI-SAN! CALL FOR IT AGAIN!"
 
-The ball was coming down. Sugawara had run in from the back and was under it, his hands up, and Nagi saw them stop at the top and hold on to the ball, the way they had on Wednesday.
+The ball was still going up. Sugawara had run in from the back to get under it, and Nagi, still crouched where he'd landed, saw his feet. They had turned under him. His hips were square to the back row, where Shimada was starting a run-up for a back attack, and away from the left side, where Asahi stood at the net with his hands at his sides.
 
 Sugawara was about to set somebody else.
 
 **Continuity (ch 14)**
 
+- Rewrite Dec 17 (prompt 05, REVISE): Ukai's reasons for Nagi and Yamaguchi said aloud (UKAI.md, SIDE_STORIES.md); H-017 (the second roll and Noya's dig move into the rally that ends 1-3; Noya sits out the 1-4 rally); H-018 first half (Suga's feet turn under the rising ball, no hold); Noya off after 5-6 (waits by the bench, Asahi walks over to him) and back on for Takinoue after 7-7; Suga's 0-1 quick has no hold; banned repeats cut ("his spot" and Suga's "Your spot" (now "We're waiting on you."), "arms folded", "uncrossed", "glasses up", "thought about"). Logs: cards/logs/ch14_15_neighborhood_set1.log, No errors, 7-8.
 - Revised Nov 22 (revision pass of ch 1 to 36). Old ch 11. Monday evening, from Ukai's lineup to Noya's save. No status card (cards retired Nov 22).
-- Canon: the Neighborhood Association after work (Shimada of Shimada Mart, Takinoue, Uchizawa, a 4th alumnus; "Kei-chan"); Suga sets for them; Suga's quick to Takinoue for the 1st point; Daichi: "He's a real setter."; Noya: "Suga-san! That was cool!"; the 1st freak quick stuns the alumni ("...Is that allowed?" "I don't think there's a rule against it."); Asahi watching Hinata; Asahi's hesitant attacks (tips); Tanaka shouting at Asahi to keep asking for the ball; Asahi and Noya talking at the net (unheard; canon: Asahi says he still wants to hit, Noya that he'll keep the ball alive); Hinata's net-cord serve; Shimada's bad receive; Uchizawa's desperate set; Asahi's full swing; the triple block; Noya's save and "CALL FOR IT AGAIN!"; Suga's hands pause (canon: he starts to set someone else). Canon's triple block was Kageyama, Tanaka, Tsukishima; ours is Tanaka, Tsukishima, Nagi (ledger). Ages: Shimada and Takinoue 26, Uchizawa 28 (Nagi guesses "around twenty-six").
-- Divergence: Ukai crosses Yamaguchi off for Nagi, "Left side." Yamaguchi: "Okay." / "Do your best, Kiyose." (smooths his jacket; looks at Tsukishima 1st). Ennoshita: "So Coach put you on the left." "Yes, senpai." "Mm. Then a lot of his spikes are coming to you. Warm your hands up. He hits heavy." (fuller wording, Ganesh, Dec 4) Nagi on the LEFT wing (Nov 13). Ukai's thrown-together order puts Tanaka and Nagi together in the front row only once around (Hinata's serve).
+- Canon: the Neighborhood Association after work (Shimada of Shimada Mart, Takinoue, Uchizawa, a 4th alumnus; "Kei-chan"); Suga sets for them; Suga's quick to Takinoue for the 1st point; Daichi: "He's a real setter."; Noya: "Suga-san! That was cool!"; the 1st freak quick stuns the alumni ("...Is that allowed?" "I don't think there's a rule against it."); Asahi watching Hinata; Asahi's hesitant attacks (tips); Tanaka shouting at Asahi to keep asking for the ball; Asahi and Noya talking at the net (unheard; canon: Asahi says he still wants to hit, Noya that he'll keep the ball alive); Hinata's net-cord serve; Shimada's bad receive; Uchizawa's desperate set; Asahi's full swing; the triple block; Noya's save and "CALL FOR IT AGAIN!"; Suga's feet turn toward Shimada (Dec 17, H-018; canon: he starts to set someone else). Canon's triple block was Kageyama, Tanaka, Tsukishima; ours is Tanaka, Tsukishima, Nagi (ledger). Ages: Shimada and Takinoue 26, Uchizawa 28 (Nagi guesses "around twenty-six").
+- Divergence: Ukai crosses Yamaguchi off for Nagi, out loud with his reasons (Dec 17): "Kiyose, you're on. Left side, for his reach... Yamaguchi, you sit. I've got nothing for you to do in a match yet. Get me something." Yamaguchi: "Okay." / "Do your best, Kiyose." (smooths his jacket; looks at Tsukishima 1st). Ennoshita: "So Coach put you on the left." "Yes, senpai." "Mm. Then a lot of his spikes are coming to you. Warm your hands up. He hits heavy." (fuller wording, Ganesh, Dec 4) Nagi on the LEFT wing (Nov 13). Ukai's thrown-together order puts Tanaka and Nagi together in the front row only once around (Hinata's serve).
 - Karasuno order (pickup): Kageyama, Hinata, Tanaka, Tsukishima, Nagi, Daichi. Neighborhood order: the 4th alumnus, Uchizawa, Suga, Takinoue, Shimada, Asahi (Asahi front row only from Suga's serve on; Shimada back row at the climax; Suga back row at the climax). Neighborhood serves 1st; Karasuno receives with Tanaka at P1.
-- Flow: 0-1 Noya digs Nagi's cross ("Too honest, Kiyose!"), Suga's quick to Takinoue; 0-2 Daichi's cross dug (Noya's step and fix), Takinoue's quick off Nagi's fingertips at the top of the tape (**his legs: "On fresh legs that afternoon, those fingertips would have been over the net."**); 1-2 Nagi's roll shot into the short middle Noya stepped out of ("WHO taught you THAT?... ME?! I taught you that! That's MY step!"; Noya's step gets smaller); Tsukishima serves, 1-3 Takinoue; 1-4 Nagi tries the roll again, Noya digs it: "NOT TWICE!"; 2-4 Nagi tools Shimada's turned-in outside hand ("OW. Kids these days."; Kageyama: "That set was for the line." "His outside hand was turned in." "...Hn."); Nagi serves, 3-4 Hinata's 1st quick of the night; 3-5 Takinoue tip; Suga serves at Nagi on purpose, the *shu/don* pass, Suga's hand lifts 2 cm; Hinata's quick dug by Noya, Suga runs in and sets Asahi; the hitch; **"TIP! SHORT!" (loud)**; Daichi digs; Hinata, 4-5.
+- Flow: 0-1 Noya digs Nagi's cross ("Too honest, Kiyose!"), Suga's quick to Takinoue; 0-2 Daichi's cross dug (Noya's step and fix), Takinoue's quick off Nagi's fingertips at the top of the tape (**his legs: "On fresh legs that afternoon, those fingertips would have been over the net."**); 1-2 Nagi's roll shot into the short middle Noya stepped out of ("WHO taught you THAT?... ME?! I taught you that! That's MY step!"; Noya's step gets smaller); Tsukishima serves: Daichi digs Uchizawa, Nagi tries the roll again, Noya digs it ("NOT TWICE!"), Takinoue, 1-3 (H-017, Dec 17: Noya is still in for Shimada); the Neighborhood side rotates, Shimada comes to the front, Noya waits by their bench; Uchizawa serves, Takinoue and Shimada block Daichi, 1-4; Noya back on for the 4th alumnus; 2-4 Nagi tools Shimada's turned-in outside hand ("OW. Kids these days."; Kageyama: "That set was for the line." "His outside hand was turned in." "...Hn."); Nagi serves, 3-4 Hinata's 1st quick of the night; 3-5 Takinoue tip; Suga serves at Nagi on purpose, the *shu/don* pass, Suga's hand lifts 2 cm; Hinata's quick dug by Noya, Suga runs in and sets Asahi; the hitch; **"TIP! SHORT!" (loud)**; Daichi digs; Hinata, 4-5.
 - **Ukai: "How'd you know that?" Nagi: "His last step slowed down. And his arm was short. And his hand opened early."** (replaces the old "He told me."). Ukai watches Asahi.
-- **The net post: Asahi picks up the ball: "...You called it." "Yes, senpai." "Um. Sorry. It was a... bad one."** Nagi bows with the ball. Suga: "Asahi. Your spot."
+- **The net post: Asahi picks up the ball: "...You called it." "Yes, senpai." "Um. Sorry. It was a... bad one."** Nagi bows with the ball. Suga: "Asahi. We're waiting on you." (Dec 17)
 - **Tanaka's shirt grab** (unresolved): "Why'd you do that?" **"Because if I go easy, he'll know."** "Know what?" "That we think he's going to break... we're all being careful with him." "He's my senpai. He stayed late for me. Every day. When I was nothing." "I know." "You don't know anything. You've been here two weeks." "...Then block him harder. Damn it." Daichi: "Kiyose. Next time you see it, call it." Tanaka: "Daichi-san..." (no answer). Hinata: "Are you being mean to Asahi-san?" "I don't know." "I want to see him hit one. A real one." "Me too." Tanaka: "ASAHI-SAN! WE'RE COMING AT YOU WITH EVERYTHING! YOU'RE THE ACE!" (Dec 12, full review V014-01)
-- Daichi serves: Asahi's 2nd tip, Tsukishima calls it from the back row ("Tip."), Tanaka into the floor, 5-5. **Tsukishima: "You didn't have to yell it. The first one." "...Yes."** 5-6 Takinoue. Asahi and Noya at the net (unheard); Asahi keeps his eyes up, looks at Karasuno's block. 6-6 Tanaka's cross; 6-7 Kageyama nets a serve; 7-7 Hinata's quick, Asahi jumps with it (touch, out; Hinata: "He JUMPED!"; Tsukishima: "That's our point."). Yamaguchi: "NICE RECEIVE, KIYOSE!" (pink; Ennoshita nearly smiling).
-- **Climax at 7-7, Hinata serving; Karasuno front: Tanaka (right), Tsukishima (middle), Nagi (left).** Nagi's legs: "Two. Three, if one of them was small." Tanaka shows him both hands flat before the serve. Net-cord serve, Shimada's pass off the net from the back row, Uchizawa's desperate high set to the left; Asahi's full approach, the last step the fastest, hand behind his head; **Tanaka: "BLOCK!"**; Tanaka on the line, Tsukishima closes, **Nagi's last step short and a beat late, up a beat after Tsukishima, on Tsukishima's left; his hands get there by reach and the early read** (ch 15 Ukai: "Your feet were late."); stuff block (Tsukishima's hands in the middle; the edge of the ball on Nagi's right hand, the sting to his elbow; Dec 12); both feet; Noya's dive and save; "ASAHI-SAN! CALL FOR IT AGAIN!"; **ends on Suga's hands holding at the top, about to set somebody else.**
+- Daichi serves: Asahi's 2nd tip, Tsukishima calls it from the back row ("Tip."), Tanaka into the floor, 5-5. **Tsukishima: "You didn't have to yell it. The first one." "...Yes."** 5-6 Takinoue. Asahi walks to the sideline, where Noya waits to come back on (unheard; Dec 17); Asahi keeps his eyes up, looks at Karasuno's block. 6-6 Tanaka's cross; 6-7 Kageyama nets a serve; 7-7 Hinata's quick, Asahi jumps with it (touch, out; Hinata: "He JUMPED!"; Tsukishima: "That's our point."). Yamaguchi: "NICE RECEIVE, KIYOSE!" (pink; Ennoshita nearly smiling).
+- **Climax at 7-7, Hinata serving; Karasuno front: Tanaka (right), Tsukishima (middle), Nagi (left).** Nagi's legs: "Two. Three, if one of them was small." Tanaka shows him both hands flat before the serve. Net-cord serve, Shimada's pass off the net from the back row, Uchizawa's desperate high set to the left; Asahi's full approach, the last step the fastest, hand behind his head; **Tanaka: "BLOCK!"**; Tanaka on the line, Tsukishima closes, **Nagi's last step short and a beat late, up a beat after Tsukishima, on Tsukishima's left; his hands get there by reach and the early read** (ch 15 Ukai: "Your feet were late."); stuff block (Tsukishima's hands in the middle; the edge of the ball on Nagi's right hand, the sting to his elbow; Dec 12); both feet; Noya's dive and save; "ASAHI-SAN! CALL FOR IT AGAIN!"; **ends with the ball still rising: Suga runs under it, his feet turned, hips square to Shimada's back-attack run-up and away from Asahi; "Sugawara was about to set somebody else."** (H-018, Dec 17: no held ball.)
 - No eye events. Body (Nov 22): legs after Ukai's afternoon; fingertips only to the tape at 0-2; burning thighs in *shu*; the late last step at the block.
 - Ace line: the tool off Shimada; the block on the ace's full swing.
-- **For ch 15 (Suga POV, must change; all done in the Dec 4 pass, see ch 15's block):** the breakthrough score is 7-8 (was 5-7); Nagi on the left wing (no "opposite"); Tanaka was already on the line and Nagi crossed from the left; Shimada is back row (his back-attack run-up works); Asahi and Nagi have spoken at the net post ("a voice Nagi had heard once on a stairwell" no longer fits); "Asahi staring at his own hand" would be the 3rd use: vary it; ch 15 opens at Suga's held hands (Kageyama's "KEEP SETTING HIM", then Asahi's "SUGA! ONE MORE!" KEEP-WORDING).
+- (Superseded Dec 17: ch 15 is Nagi POV and opens in the ball's fall, H-018.) **For ch 15 (Suga POV, must change; all done in the Dec 4 pass, see ch 15's block):** the breakthrough score is 7-8 (was 5-7); Nagi on the left wing (no "opposite"); Tanaka was already on the line and Nagi crossed from the left; Shimada is back row (his back-attack run-up works); Asahi and Nagi have spoken at the net post ("a voice Nagi had heard once on a stairwell" no longer fits); "Asahi staring at his own hand" would be the 3rd use: vary it; ch 15 opens at Suga's held hands (Kageyama's "KEEP SETTING HIM", then Asahi's "SUGA! ONE MORE!" KEEP-WORDING).
 - Editorial pass (Dec 4, 2026): Ennoshita now sees "Asahi in the borrowed shirt" (ch 13 keeps "too tight across his shoulders", the one place the arc says it). Before the first serve "Nishinoya had moved up beside him" in the back row, so ch 13's "right behind Asahi" (before the lineup) and ch 14's back-row spots agree; no position changed. Numbers follow the Dec 4 rule in the prose and in the quotes above ("four o'clock", "two weeks", "hit one", "The first one.", "Two. Three, if one of them was small."); paraphrases keep their digits.
-- Next: Ch 15 "Call for the ball" (Suga POV).
-- Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): eight lines made plainer; Suga's held set now "stop at the top and hold on to the ball, the way they had on Wednesday" (pays off ch 13's "My hands held on to it.").
+- Next: Ch 15 "Call for the ball".
+- Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): eight lines made plainer; Suga's held set now "stop at the top and hold on to the ball, the way they had on Wednesday" (superseded Dec 17, H-018: a held ball is a catch; his feet turn instead).
 - Nagi's 1-2 point is named as a roll shot (Ganesh, Dec 4): a full swing slowed at the last instant, the ball rolled off his fingers over the block into the space Nishinoya left. Nishinoya: "A roll shot? You swung like you were going to kill it!"
 - Tanaka's shirt grab smoothed (Ganesh, Dec 4): "He's my senpai. When I was a first year and couldn't do anything, he stayed late every day and hit at me till I could." (ch 12's walk) "I know. You told me." "You've been here two weeks. You don't get to tell me how to treat him." "Yes, senpai." "...Fine. If we go easy on him, he'll know. So block him harder. Damn it." The older quote above keeps the first wording as history.
 
 ## Chapter 15: Call for the ball
 
-Sugawara's hands paused at the top.
+The ball reached the top of its climb and started down.
 
-Nagi saw it from the floor, still crouched where he'd landed, his palms on fire. He saw Sugawara look left, at Asahi. Then he saw him look away, toward the back row, where Shimada was already starting a run-up for a back attack.
+Nagi watched it from where he'd landed, his palms on fire. Under it, Sugawara looked left, at Asahi. Then he looked away, toward the back row, where Shimada was coming in on his run-up for a back attack.
 
 The safe ball. The ball that wouldn't run into three blockers.
-
-Sugawara's shoulders turned.
 
 "SUGAWARA-SAN!"
 
@@ -6520,7 +6519,7 @@ It came from Nagi's own side of the net. Kageyama, in the back row, with his fis
 
 "KEEP SETTING HIM! UNTIL IT GOES THROUGH!"
 
-Sugawara's hands were still up. His shoulders were still turned toward Shimada.
+The ball was halfway down. Sugawara's feet were still turned toward Shimada.
 
 Then, from across the net, a voice Nagi had only ever heard low and soft and much too careful.
 
@@ -6532,17 +6531,17 @@ Asahi was already backing up for his approach. He was looking straight at Sugawa
 
 "ONE MORE!"
 
-Sugawara's shoulders turned back.
+Sugawara's feet turned back under the falling ball.
 
 The set went left, high and outside, the ace's ball, and it left his fingers without any pause at all.
 
-Nagi was up. Tanaka was already on the line, Tsukishima was beside him, and Nagi closed the gap on Tsukishima's left. Three blockers again, the same three, and he went up with his elbows in and his thumbs up and his hands reaching over the net, the way he'd been taught, everything he had.
+Nagi was already moving. Tanaka was on the line, Tsukishima was beside him, and Nagi closed the gap on Tsukishima's left. Three blockers again, the same three, and he went up with his elbows in and his thumbs up and his hands reaching over the net, the way he'd been taught, everything he had.
 
 Asahi's approach had no hitch in it.
 
 His arm came back and vanished, and came through.
 
-Nagi felt the ball before he saw it. It hit the edge of his right hand and Tsukishima's left at the same time, at the seam between them, and it didn't care. It went through both of them like they were paper. Nagi's fingers bent back. His wrist stung. The ball blasted past his ear and hit the floor behind him so hard it bounced into the second-floor railing.
+Nagi felt the ball before he saw it. It hit the edge of his right hand and Tsukishima's left at the same time, at the seam between them, and went straight through. Nagi's fingers bent back. His wrist stung. The ball went past his ear and smacked into the floor behind him.
 
 7-8.
 
@@ -6550,11 +6549,11 @@ The gym went completely silent.
 
 Nagi landed.
 
-He didn't turn around to look at where the ball had gone. His left hand went down, by itself, and pressed against the side of his left knee.
+He didn't turn around to look at where the ball had gone. His left hand went down to the side of his left knee and pressed there.
 
 His hand stayed there a beat too long, pressing on a joint that had never hurt once in this body.
 
-A gym in Sendai. Floor wax. A setter calling his name and him not raising his hand.
+A gym in Sendai. Floor wax. A setter looking across at him at 22-22, and his own hand staying down at his side.
 
 He took his hand off his knee.
 
@@ -6572,7 +6571,7 @@ Sugawara was the one who moved. He walked over to Asahi and put a hand on his ba
 
 "Don't get scared now," said Kageyama.
 
-"I'm not scared!" Hinata's eyes were enormous. "I can't do that. I don't have the height. Or the power." He bounced on his toes. "But I can still fight. Right? It's our turn now!"
+"I'm not scared!" Hinata's eyes were enormous. "I can't do that. I don't have the height. Or the power." He couldn't keep still. "But I can still fight. Right? It's our turn now!"
 
 Tanaka slammed into Nagi from the side and threw an arm around his neck.
 
@@ -6580,7 +6579,7 @@ Tanaka slammed into Nagi from the side and threw an arm around his neck.
 
 "Yes, senpai," said Nagi. "It was very educational."
 
-Tanaka laughed and let go and went back to his spot, still shaking his head. Daichi, in the back row, was smiling, proud of somebody on the other team.
+Tanaka laughed and let go and walked off along the net, still shaking his head. Daichi, in the back row, was smiling, proud of somebody on the other team.
 
 On the sideline, Takeda-sensei was clasping his hands. "Nishinoya-kun's receiving! With him, they're invincible!"
 
@@ -6590,7 +6589,7 @@ On the sideline, Takeda-sensei was clasping his hands. "Nishinoya-kun's receivin
 
 Nishinoya scolded Asahi, loudly and at length, about how he couldn't jump anymore because he'd skipped a whole month. Asahi apologized in the specific tone of a big man who's been yelled at by a small one many times before. Daichi watched it from across the net with the face of someone hearing an old song on the radio.
 
-Kageyama set Hinata a quick, eyes shut, and it hit the floor before Takinoue could even twitch, and Ukai walked to the edge of the court.
+Hinata ran in with his eyes shut, Kageyama put the quick into his hand, and the ball hit the floor before Uchizawa could even twitch. Ukai walked to the edge of the court.
 
 "Oi. Shrimp. How'd you know to jump? He didn't give a signal."
 
@@ -6610,7 +6609,7 @@ Asahi hit a line shot past Nagi's outside hand that Nagi didn't even get a finge
 
 On the last point of the set, Hinata went up to block Asahi alone.
 
-He jumped higher than Nagi's block, higher than he had any right to. Asahi hit it hard, off Hinata's palms, and the ball went flying back past the end line.
+He jumped higher than Nagi had all night, higher than he had any right to. Asahi hit it hard, off Hinata's palms, and the ball went flying back past the end line.
 
 19-25.
 
@@ -6622,7 +6621,7 @@ Ukai, on the bench, said, "He's built like a middle schooler, and he's blocking 
 
 ---
 
-On the way to the other side, Ukai caught Nagi by the shoulder for half a second.
+On the way to the other side, Ukai caught Nagi by the shoulder.
 
 "Good block," Ukai said. "The first one. Your arms read it." He let go. "Your feet were late."
 
@@ -6632,11 +6631,13 @@ Half a compliment and half a cut. Nagi had no idea which part he was supposed to
 
 ---
 
-In set 2, at 2-2, Hinata got hit in the face.
+In set 2, at 2-1, Hinata got hit in the face.
 
 He'd been staring at Asahi. He'd been staring at Asahi for the whole break, and when Asahi went up for a spike, Hinata was still staring, and he forgot to move.
 
 The ball hit him square in the face. He went down like a dropped coat.
+
+2-2.
 
 Nagi was first to him. He'd been closest, and he'd also been watching Hinata watch Asahi for five minutes and had seen it coming. He crouched down with a towel.
 
@@ -6658,7 +6659,7 @@ Hinata sat up slowly, the towel over his nose. He didn't deny it.
 
 Hinata's mouth went flat behind the towel.
 
-"But you've never been blocked," said Kageyama. "Not once. Not on my sets." He frowned, getting the words out one at a time. "Every time you run, they jump with you, and while they're up there with you, somebody else gets a clear swing. Nobody else on this team can make three blockers move. So be the decoy. The strongest decoy there is. That's just as cool as any ace."
+"But nobody's blocked you," said Kageyama. "Not once since we started the quick. Not on my sets." He frowned, getting the words out one at a time. "Every time you run, they jump with you, and while they're up there with you, somebody else gets a clear swing. Nobody else on this team can make three blockers move. So be the decoy. The strongest decoy there is. That's just as cool as any ace."
 
 Then, louder, turning to the Neighborhood side of the net, so all of them could hear it: "I'm setting him. Next ball. Hinata."
 
@@ -6666,7 +6667,7 @@ Takinoue's eyebrows went up. "You're telling us?"
 
 "Yes."
 
-The next ball, Hinata ran left. Hard. All of them went with him, Takinoue, Asahi, both blockers chasing the orange blur. Then Hinata stopped dead, turned on a coin, and went right.
+The next ball, Hinata ran left. Hard. Both blockers went with him, Takinoue and Asahi, chasing the orange blur. Then Hinata stopped dead and cut back to the right.
 
 Kageyama's set was waiting for him there.
 
@@ -6698,7 +6699,7 @@ Hinata moved under it. He set his platform. And in the last meter the ball wobbl
 
 "Sorry, sorry!" Shimada called. He looked like a man who'd been waiting all evening to do that.
 
-He did it again. Same toss. Same pop. This time it went at the seam between Hinata and Daichi and changed its mind halfway there, and they both went for it, and neither of them got it.
+He did it again, with the same toss and the same pop. This time it went at the seam between Hinata and Daichi and changed its mind halfway there, and they both went for it, and neither of them got it.
 
 18-22.
 
@@ -6710,13 +6711,17 @@ On the sideline, Takeda-sensei leaned over. "It isn't spinning, Ukai-kun. Look a
 
 "Right," said Ukai. "Ball doesn't know where it's going. So the passer doesn't either."
 
-Nagi, in the front row, was watching Shimada instead of the ball.
+Nagi, at the front left, was watching Shimada instead of the ball.
 
-Low toss. In line with the hitting shoulder. Three steps. Straight up. Flat hand, stiff wrist, contact in the middle of the ball. And the arm stopped dead. That was the whole trick. A float only floated if nothing put spin on it, and the easiest way to put spin on it was a follow-through.
+Low toss. In line with the hitting shoulder. Three steps. Straight up. Flat hand, stiff wrist, contact in the middle of the ball. And the arm stopped dead.
 
 He stopped his arm. He just stopped it.
 
-Shimada served four in a row, and Karasuno passed none of them. 18-24.
+The next one came at Nagi. He was down on the invisible chair in time, with his arms out and still, and the ball dropped a hand's width under where they were waiting. It went off his wrists and into the stage.
+
+18-23.
+
+The one after that went in untouched. 18-24. Four in a row, and Karasuno hadn't passed one.
 
 On the fifth, Daichi dug it. Badly: he got under it with everything he had and it went up high and ugly, and he hit the floor, and from the floor he said, very calmly, "Got it."
 
@@ -6776,7 +6781,7 @@ Nagi saw it. He turned around and went to fetch a stray ball from under the blea
 
 Nishinoya came and stood in front of him while he was coiling the net.
 
-He was standing with his arms crossed and his feet apart, as if he'd brought Asahi back all by himself.
+He was standing with his feet apart and his chin up, as if he'd brought Asahi back all by himself.
 
 "You blocked him," Nishinoya said. "I picked it up. We're even."
 
@@ -6812,27 +6817,19 @@ Nagi stopped.
 
 "Smack it and freeze," Nagi repeated.
 
-"And look at the logo when you hit it. If you can still see it after, you didn't spin it." He picked up his bag. "Come by the store some Sunday. There's a lot behind it. I practice there."
+"And look at the logo when you hit it. If you can still see it after, you didn't spin it." He picked up his bag. "Come by the store some Sunday. There's a parking lot behind it. I practice there."
 
 Nagi stood in the doorway with his pitch half-finished and nothing to fight against, completely disarmed by a man in a supermarket polo.
 
-Over Shimada's shoulder, he could see the bench. Yamaguchi was sitting there, still, staring at Shimada. He'd been staring at Shimada since the first of those serves.
+Over Shimada's shoulder, he could see the bench. Yamaguchi was sitting there with his jacket over his knees, watching Shimada. He'd been watching Shimada since the first of those serves.
 
-Then Yamaguchi got up. He came across the floor fast, before he could talk himself out of it, and stopped in front of Shimada with his hands in fists at his sides.
+Shimada went out the door, calling something rude back to Takinoue.
 
-"Shimada-san. Can I come too? I want to learn that serve."
+Yamaguchi's eyes went to the door. His hands closed on the jacket, and his weight came forward, the way it does before you stand up.
 
-His ears were red. He kept his eyes on Shimada's face.
+He didn't get up.
 
-"Sure," said Shimada again. "Bring whoever." And he went out the door, calling something rude to Takinoue.
-
-Yamaguchi stood looking at the door, as if he couldn't believe he'd said it.
-
-"Sundays," said Nagi. "Behind Shimada Mart. I'll come get you."
-
-Yamaguchi turned around. His face did three different things very quickly.
-
-"...Okay," he said.
+Nagi saw him not get up. Yamaguchi sat back, and started folding the jacket in his lap, in half and in half again, into a smaller and smaller square.
 
 ---
 
@@ -6852,7 +6849,7 @@ Asahi looked at it. Then up at Nagi.
 
 Asahi stared at him. Then he laughed. It came out shaky, and he wiped his eyes with the back of his wrist, and he took the meat bun.
 
-They ate on the step without saying anything else. After a while, Nishinoya came out and sat on Asahi's other side and stole half of Asahi's bun, and Asahi let him, and Nagi got up and went home.
+They ate on the step without saying anything else. After a while, Nishinoya came out and sat on Asahi's other side and stole half of Asahi's bun, and Asahi let him.
 
 ---
 
@@ -6884,31 +6881,31 @@ Underneath it, he wrote:
 
 On the next page:
 
-> **Jump float (Shimada).** Low toss, in line with the hitting shoulder. 3 steps. Up, not out. Flat hand, stiff wrist, middle of the ball. **Smack it and freeze.** Check the logo. Sundays behind Shimada Mart. Bring Yamaguchi.
+> **Jump float (Shimada).** Low toss, in line with the hitting shoulder. 3 steps. Up, not out. Flat hand, stiff wrist, middle of the ball. **Smack it and freeze.** Check the logo. Sundays behind Shimada Mart.
 
 He set the alarm for 4:15. He lay in the dark and listened to the house, his father's TV low through the floor, Mio's door, the water heater ticking.
 
-He thought about the gym in Sendai, and the setter, and the ball he hadn't called for. This time his hand didn't go to his knee.
+He saw the gym in Sendai again, the setter looking across, the ball he hadn't called for. This time his hand didn't go to his knee.
 
 **Continuity (ch 15)**
 
-- Canon covered: Suga starting to set Shimada a back attack, Kageyama yelling across the net to keep setting Asahi, Asahi calling for the ball ("SUGA! ONE MORE!"), the spike through the triple block (7-8; was 5-7 before ch 14's pickup score was rebuilt), Hinata awed then "It's our turn now", Kageyama's "Don't get scared now", Ukai's "saves like that don't happen every time", Noya scolding Asahi about his jump, Ukai asking Hinata how he knew to jump ("I knew it was coming to me"), Ukai's "Kageyama's a prodigy, but Suga has the trust", "why didn't anyone tell me this team was this good" / "I did, several times", set 1 ending 19-25 on Asahi's spike off Hinata's block, Ukai doubting Hinata as a middle blocker, Hinata hit in the face at 2-2 in set 2 while staring at Asahi, Kageyama's decoy talk, announcing the set to the opponents, the "same one point" line, "decoys aren't lame anymore", Shimada's 4 straight jump float aces (18-20 to 18-24, Karasuno first, as the prose now gives them), Takinoue's "you're a jerk", Daichi's dig, the last rally (Hinata decoy, Tanaka spike, Noya dig, Suga sets Asahi), Ukai's verdict that receiving is the biggest problem, Asahi asking to come back, Daichi's "ace in name only, a greenhorn".
+- Rewrite Dec 17 (prompt 05, REVISE): H-018 second half (Kageyama's and Asahi's shouts in the ball's fall, Suga's feet turn back, the set leaves with no pause); H-019 "Not once since we started the quick."; H-020 "at 2-1"; Shimada's third ace is at Nagi (off his wrists into the stage, 18-23); H-021 Yamaguchi doesn't get up; the Sendai flash matches ch 11; the face ball makes 2-2 on the page; the step scene ends on Asahi letting Noya steal his bun; the float rule is no longer narrated (Shimada says it); the quick after 7-8 is past Uchizawa (Noya is in for Takinoue); banned repeats cut. Logs: cards/logs/ch15_neighborhood_set2.log, No errors, 18-25.
+- Canon covered: Suga starting to set Shimada a back attack, Kageyama yelling across the net to keep setting Asahi, Asahi calling for the ball ("SUGA! ONE MORE!"), the spike through the triple block (7-8; was 5-7 before ch 14's pickup score was rebuilt), Hinata awed then "It's our turn now", Kageyama's "Don't get scared now", Ukai's "saves like that don't happen every time", Noya scolding Asahi about his jump, Ukai asking Hinata how he knew to jump ("I knew it was coming to me"), Ukai's "Kageyama's a prodigy, but Suga has the trust", "why didn't anyone tell me this team was this good" / "I did, several times", set 1 ending 19-25 on Asahi's spike off Hinata's block, Ukai doubting Hinata as a middle blocker, Hinata hit in the face at 2-1 in set 2 while staring at Asahi (H-020: the face ball makes 2-2, the decoy point 3-2), Kageyama's decoy talk, announcing the set to the opponents, the "same one point" line, "decoys aren't lame anymore", Shimada's 4 straight jump float aces (18-20 to 18-24, Karasuno first, as the prose now gives them; the third, 18-23, goes off Nagi's wrists, Dec 17), Takinoue's "you're a jerk", Daichi's dig, the last rally (Hinata decoy, Tanaka spike, Noya dig, Suga sets Asahi), Ukai's verdict that receiving is the biggest problem, Asahi asking to come back, Daichi's "ace in name only, a greenhorn".
 - Inferred or invented: final score 18-25 in set 2 (canon gives 24-18 then Asahi's winner); Asahi calling "Suga" by name (canon only says he called for the ball); "you never filed a withdrawal form", "Okaeri" / "Tadaima", and Asahi bowing to the first years are mine; Ukai's meat buns after the match.
-- Triple block fix: Nagi, Tsukishima and Tanaka (with Nagi front row at opposite, Kageyama is back row). Asahi's spike went through the seam between Nagi's right hand and Tsukishima's left.
-- Nagi's reaction: hand pressed to his healthy left knee a beat too long; one flash of the Sendai gym ("a setter calling his name and him not raising his hand"); said only "...Heavy."
+- Triple block fix: Nagi, Tsukishima and Tanaka (Kageyama is back row). Asahi's spike went through the seam between Nagi's right hand and Tsukishima's left.
+- Nagi's reaction: hand pressed to his healthy left knee a beat too long; one flash of the Sendai gym ("A setter looking across at him at 22-22, and his own hand staying down at his side.", matches ch 11, Dec 17); said only "...Heavy."
 - Nagi and Ukai: "Good block. The first one. Your arms read it. Your feet were late."
 - Nagi and Tanaka: "WE GOT DESTROYED! THAT'S OUR ACE!" "It was very educational."
 - Nagi and Hinata: first to him with a towel after the face hit ("Nice receive. Wrong body part."), then stepped away for Kageyama's talk.
 - Nagi and Noya: "We're even." "My block was prettier." "Your feet were LATE!"
 - Nagi and Suga: Suga rubs his right fingertips after setting Asahi; Nagi walked away to give him the moment.
-- Nagi and Shimada: Nagi's full pitch ("...and in exchange, I'd like to stand next to you while you serve, and ask about every ball, and copy the...", Dec 17: no "teach me", Ganesh's answer to 02) was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the lot behind Shimada Mart. Yamaguchi walks up and asks Shimada himself: "Shimada-san. Can I come too? I want to learn that serve." (Ganesh, Dec 11: his own step, as in canon). Nagi: "Sundays. Behind Shimada Mart. I'll come get you."
+- Nagi and Shimada: Nagi's full pitch ("...and in exchange, I'd like to stand next to you while you serve, and ask about every ball, and copy the...", Dec 17: no "teach me", Ganesh's answer to 02) was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the parking lot behind Shimada Mart (Dec 17: "There's a parking lot behind it."). **Dec 17 (H-021): Yamaguchi watches Shimada go from the bench, his weight comes forward, and he doesn't get up; he folds his jacket into smaller and smaller squares. He goes to Shimada alone the next night (new ch 16), his own step as in canon (Ganesh, Dec 11); Nagi asks Yamaguchi, not Shimada, whether he can come on Sundays.** No "I'll come get you." (KNOCK_ON #1 fixes ch 22.)
 - Nagi and Asahi: the 2nd meat bun on the gym step. "You're not going to say anything about the game?" "You owe me two meat buns now. That's all I've got." Asahi never thanks Nagi for the block. Noya came out and stole half Asahi's bun.
 - Family: lost 2-0 "against a bunch of twenty-six-year-olds". Mio silently put a pudding cup by Nagi's plate. Nobody mentioned the bet.
-- Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues. Thinking of the Sendai gym, his hand stays off his knee.
+- Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues, ending "Sundays behind Shimada Mart." (no "Bring Yamaguchi.", Dec 17). Thinking of the Sendai gym, his hand stays off his knee.
 - No status card.
 - Editorial pass (Dec 4, 2026): the second triple block now matches ch 14's climax: Tanaka already on the line, Tsukishima beside him, Nagi closing the gap on Tsukishima's left (so "with Nagi front row at opposite" above is stale: Nagi is on the left wing, Nov 13; the seam between Nagi's right hand and Tsukishima's left is unchanged). Asahi's call comes "from across the net", from a voice Nagi "had only ever heard low and soft and much too careful" (they spoke at the net post in ch 14, so the old stairwell line is gone). After the spike Asahi "hadn't moved from where he'd landed" (the third "staring at his own hand" dropped). Breakthrough score 7-8. Set 2 scores are all Karasuno first (18-20, 18-21, 18-22, 18-24, 18-25). Numbers follow the Dec 4 rule in the prose and in the quotes above; the notebook keeps its digits.
-- In the "Next" bullet below, "first status card rank-up" is stale: status cards are retired (Nov 22).
-- Next: Ch 16, Golden Week training camp (the rice cooker, the payphone); ch 17 has the jerseys (Hinata gets #10) and Ennoshita's story of old Coach Ukai's return; first status card rank-up.
+- Next: new ch 16 "Both feet" (Apr 17 to 27; Yamaguchi goes to Shimada alone); ch 17 is the Golden Week camp (the rice cooker, the payphone).
 - Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): "Shimada's second ace" / "the first of those serves" (so "ace" can't be read as Asahi); Asahi's laugh "came out shaky".
 
 ## Chapter 16: Rice cooker

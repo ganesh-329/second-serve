@@ -157,7 +157,7 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Satoshi memory: the trigger is Noya's "he stopped asking for the ball". Grown into a short scene with the knee that already ached (told nobody, SATOSHI.md) and a tall middle who blocked him three times; the setter is unnamed.
 - Card beat 5 not followed: Kageyama keeps "...Maybe." to the exam offer, since the exam week (H-013) sends him to Tsukishima.
 - Checker fixes: "He picked up his chopsticks" (no second rice bowl), the sock payoff instead of "twice", tense in the memory, the "But" hinge cut, "Mio worked it out."
-- Length {int("4361"):,} against the card's 4,600: the breakfast and memory earn about 250 words; nothing else needed more.
+- Length 4,361 against the card's 4,600: the breakfast and memory earn about 250 words; nothing else needed more.
 
 ### Ch 12 (REVISE), Dec 17
 - Yachi: morning class duty, Friday 8:20. She can't reach the top of the board, so Nagi has a plain reason to speak first. The crow in the class log margin, "That's good.", four sorries that Nagi counts, a rubbed patch. Not in his notebook. The old ch 38 pencil-case memory is replaced by the crow when new ch 40 is rewritten.
@@ -175,3 +175,13 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - The card's beat 4 calls the left foot H-027; that finding is Tanaka's foot lesson (new ch 21). The ch 13 left foot stays as Ukai's one cue; the Satoshi line now names Satoshi and ties to ch 11's knee.
 - "Ask me again Wednesday." stays for new ch 16 (H-016). "since Friday" matches ch 12.
 - Checker fixes: Hinata no longer retells ch 2; "Nishinoya-senpai"; a chained clipboard sentence split; "drew" for "ruled"; Takeda-sensei holds the clipboard and his own notebook at the quick; new chapter numbers in the Continuity block.
+
+### Ch 14 and 15 (REVISE), Dec 17
+- Written as one piece because H-018 crosses the break: ch 14 ends with the ball going up and Nagi seeing Suga's feet turned toward Shimada ("Sugawara was about to set somebody else."); ch 15 opens in the ball's fall with Kageyama's and Asahi's shouts, and Suga's feet turn back. No held ball anywhere (the 0-1 quick lost its "half a beat" hold too).
+- Ukai's line-up: the reasons are said aloud ("Left side, for his reach." / "I've got nothing for you to do in a match yet. Get me something."), so the first-time coach has a reason on the page.
+- H-017: the libero rule is followed and shown, never defined: Noya waits by the Neighborhood bench while Shimada is in the front row, Asahi walks over to him there, and he runs back on for Takinoue before the climax. Both logs checked (7-8 and 18-25, No errors).
+- Shimada's third ace goes at Nagi, who is in place and still loses it off his wrists. Chosen over a Daichi miss: it gives Nagi a receiving flaw the body has to fix, and keeps the four-ace run as Shimada's.
+- H-021: Yamaguchi's weight comes forward, he doesn't get up, and he folds the jacket smaller. Chosen over a half-ask: the step he takes alone in new ch 16 means more after a step he didn't take here. "I'll come get you" and "Bring Yamaguchi." are gone; KNOCK_ON #1 lists every later line that leaned on them.
+- Shimada: "There's a parking lot behind it." (a reader read "a lot" as "a lot of stuff").
+- The step scene ends on Asahi letting Noya steal his bun (the owner's last line); the night ends on Nagi's hand staying off his knee.
+- Checker fixes: Noya's swaps, "rotated" for "turned around", Suga's "Your spot." now "We're waiting on you.", a lack-then-fix turn, a chained sentence split, the fingertip contradiction, the ball no longer "didn't care", the face ball's 2-2, the narrated float rule cut (Shimada says it later), "Not once since we started the quick.", stale Continuity lines.
