@@ -5295,9 +5295,9 @@ He asked before the serve. *If you'd like to come.* Nothing came. The noise of t
 
 With Bokuto at the back, Akaashi stopped being a setter with one answer and became a setter with four. Three hitters at the net, and Bokuto himself from behind the three-meter line, a pipe up the middle, if he wanted it. Nagi had a week of Bokuto in his head. Of the other three he had two sets.
 
-Akaashi seemed to know that. At 7-9 he set Konoha a ball that looked, all the way up, like it was going tight for cross. Nagi went to the cross. The ball drifted out toward the antenna at the very top, and Konoha hit it down the line past Nagi's right hand.
+Akaashi seemed to know that. At 7-8 he set Konoha a ball that looked, all the way up, like it was going tight for cross. Nagi went to the cross. The ball drifted out toward the antenna at the very top, and Konoha hit it down the line past Nagi's right hand. That made it 7-9.
 
-At 7-10 he did it again, the other way. Sarukui on the right. Nagi stayed deep for Sarukui's cross. Sarukui cut it short and sharp instead, inside the three-meter line, and it went off the side of Nagi's foot as he came forward, into the bench.
+Then he did it again, the other way. Sarukui on the right. Nagi stayed deep for Sarukui's cross. Sarukui cut it short and sharp instead, inside the three-meter line, and it went off the side of Nagi's foot as he came forward, into the bench. Sarukui's made it 7-10.
 
 "Kiyose," said Noya, from the middle of the back row, and left it there.
 
@@ -5319,9 +5319,9 @@ He was moving before Akaashi's hands touched it. Two steps to his right, toward 
 
 "Kiyose!" Tanaka swung around with his fist up. "Where did you come from? Nice!"
 
-The quiet went, and the eye let go of Akaashi. Nagi blinked twice. His eyes felt used, the way his legs did after the hill, and warm at the corners.
+The quiet went, and the eye let go of Akaashi. Nagi blinked twice. His eyes had gone heavy, the way his legs went heavy on the hill.
 
-Across the net, Akaashi had turned his head. He was looking at Nagi, the flat look that didn't tell you anything, and then he looked down at his own hands. He turned them over once, palms up, and back, as if they'd done something without asking him.
+Across the net, Akaashi had turned his head. He was looking at Nagi, the flat look that didn't tell you anything, and then he looked down at his own hands.
 
 The next time Fukurodani had the ball, he set Bokuto the pipe.
 
@@ -5339,7 +5339,7 @@ Washio had got one in the first set and been too early on every one since. This 
 
 13-15.
 
-Hinata landed and looked at the ball on the floor. Kageyama looked at his own hands. Then they both turned at the same moment and looked at each other, and Nagi, at the net beside them, saw both of their faces, and waited for the serve.
+Hinata landed and looked at the ball on the floor. Kageyama looked at his own hands. Then they turned and looked at each other.
 
 "AGAIN!" Hinata yelled at Kageyama, from two meters away.
 
@@ -5501,7 +5501,7 @@ Both forearms were red, the right one more, a patch the size of a hand above the
 
 In the room with the monitors, he'd have written it in one line. *Correct read, correct position, platform collapsed on contact (strength).* He'd written that line about other people a thousand times.
 
-This time the line had happened to his own arms, and he found he was smiling.
+He found he was smiling.
 
 ---
 
@@ -5527,19 +5527,13 @@ Bokuto got to him and grabbed his hand in both of his and pulled Nagi half over 
 
 Bokuto shook the rest of them, and looked back at Nagi twice while he did it.
 
-Akaashi got to him and shook his hand properly, one short shake, and stopped.
-
-"At 8-10," said Akaashi. "The line."
-
-Nagi waited.
-
-Akaashi thought about how to say it. Then he said, "Thank you for the match, Kiyose-kun," and gave a small bow and went on down the line.
+Akaashi got to him and shook his hand properly, one short shake. "Thank you for the match, Kiyose-kun," he said, and gave a small bow and went on down the line.
 
 ---
 
 Takeda-sensei got them together in front of the bench before anybody could go anywhere. He had his notebook shut in both hands, and his glasses had fogged up, and he didn't wipe them.
 
-"Everything you brought here works," he said. "The new quick works, and so do the serves. Every one of you used something this week that you didn't have last week." He stopped and swallowed. "It isn't national level yet. Fukurodani just showed you that, and you all know it. So please don't stop where you are."
+"Everything you brought here works," he said. "The new quick works, and so do the serves." He stopped and swallowed. "It isn't national level yet. Fukurodani just showed you that, and you all know it. So please don't stop where you are."
 
 "Yes, sensei!"
 
@@ -5563,7 +5557,7 @@ Nagi held them out. Ukai looked at the red patches.
 
 "The read was right. My feet were right. My arms gave on the right side. A few degrees."
 
-"Your platform was where it had to be. The ball was heavier than your arms are. That's it. You can't read your way out of that. Nobody can. That's a weight room."
+"Your platform was where it had to be. The ball was heavier than your arms are. That's it. You can't read your way out of that. That's a weight room."
 
 "Yes, Coach."
 
@@ -5575,7 +5569,7 @@ Nagi held them out. Ukai looked at the red patches.
 
 "Can I start on Monday?"
 
-Ukai looked at him, and nearly smiled, and stopped himself.
+Ukai looked at him.
 
 "Go run the hill," he said.
 
@@ -5607,7 +5601,7 @@ Nagi stood at the bottom of it with his arm still up. Then he put it down, and r
 
 He started laughing a third of the way up.
 
-The road went up steep between the long grass, and his legs were fine, his legs were always fine, and the sun was in his eyes, and Kageyama's back was five meters ahead of him going up and up, and the smell of the charcoal was everywhere, and it came up out of him like a hiccup and wouldn't stop.
+The road went up steep between the long grass. His legs were heavy after the eye and three sets, and the sun was in his eyes. Kageyama's back was five meters ahead of him, going up and up, and the smell of the charcoal was everywhere. The laugh came up out of him like a hiccup and wouldn't stop.
 
 "WHY'S HE LAUGHING?" Tanaka yelled, from higher up, turning around and running backward. "WE LOST!"
 
@@ -5639,7 +5633,7 @@ They lay there. A cicada started up somewhere in the grass, and stopped, and sta
 
 "Mm."
 
-"On the bad one. In the second. The way you were already out there." Hinata was looking at the sky. "Before Daichi-san even got to it. You were just out there. Waiting. Like you'd seen it before."
+"On the bad one. In the second. The way you were already out there." Hinata was looking at the sky. "Before Daichi-san even got to it. You were just out there. Waiting. Like you knew it was coming."
 
 Nagi opened his eyes.
 
@@ -5655,7 +5649,7 @@ There was an answer. A white shirt with a navy 5 on the back, in a gym in Sendai
 
 "KARASUNO!" Ukai's voice came up the hill, enormous. "IF YOU WANT MEAT, GET DOWN HERE BEFORE NEKOMA EATS IT!"
 
-Hinata was on his feet before the end of the word *meat*. Then he stopped, and stood over Nagi with the sun behind him, lighting up his hair, and pointed down at him.
+Hinata was on his feet before the end of the word *meat*. Then he stopped, and stood over Nagi and pointed down at him.
 
 "Tonight," said Hinata. "You're telling me tonight."
 
@@ -5685,6 +5679,8 @@ Nagi lay in the grass a little longer, with his red arms on his chest, and liste
 - Editorial pass (Dec 5, light): numbers as words (Dec 4 rule; scores, Bokuto's "13", the navy 5 and 1990 keep digits); "the real hands" (left over from the old eye images) is "Akaashi's hands"; the new quick "stopping dead at the top" (was "as if it had run into a wall made of air"); "for something else, just once" (was "for 1 ball", a time span); Daichi's "He said it to the court." cut (object as speech target); the eye's arrival "like somebody he knew sitting down beside him on a bench".
 - The eye is grounded (Ganesh, Dec 4): it fires once in ch 53, invited, on Akaashi in the rally that made 8-10 (Akaashi's "At 8-10. The line."): the court noise goes thin, everything about Akaashi comes at once, and a blink early Nagi knows the wrists will push out late, so the set goes wide to Konoha and Konoha hits the line; he moves two steps right and digs it. Cost: eyes used and "warm at the corners" (the third ask of the day came slower), tired on the hill. On the last ball he leaves the eye alone (map only). No image, no "ghost".
 - Cultural and volleyball first uses: nothing new needs a clause (pipe, platform, float, tool, three-meter line, antenna, quick, -kun, -sensei, senpai, Nationals, Spring High all explained earlier). The back-row decoy run at match point is explained in the scene (Nagi plants "behind the line" and "jumped as if the ball were his").
+- **Dec 17 rewrite (H-098, H-099):** score labels as results: "At 7-8 he set Konoha... That made it 7-9."; "Sarukui's made it 7-10."; 8-10 kept. The hill: "His legs were heavy after the eye and three sets... The laugh came up out of him like a hiccup and wouldn't stop." (was "his legs were always fine"). Eye cost after the 8-10 read: "His eyes had gone heavy, the way his legs went heavy on the hill." (was "used... warm at the corners"). KNOCK_ON #12: no "So beat them" in this chapter (it stays in ch 51).
+- Dec 17 gate cuts (invented beats): Akaashi turning his hands over; Akaashi's "At 8-10. The line." and the unsaid pause (now one shake, "Thank you for the match, Kiyose-kun"); Hinata and Kageyama turning "at the same moment" and Nagi seeing both faces; Takeda-sensei's "Every one of you used something this week..."; Ukai's "Nobody can."; "This time the line had happened to his own arms"; Ukai nearly smiling; the sun lighting Hinata's hair; Hinata's "Like you'd seen it before." is now "Like you knew it was coming." (near-truth). Kept: Mio's magnet on August, Yamaguchi's "*Tsukki*", Takeda-sensei and Yachi ducking, "So please don't stop where you are."
 - Next: Ch 54 "Barbecue" (Nagi), end of Arc 3: the aces talk (Bokuto on the top 3: Ushijima, Kiryu, Sakusa; speaker per 03_canon flag 3); Hinata gets his answer, once: "Matsumoto. Number 5." "Nobody's heard of him." "I'll remember him."; home: Mio names the eye "Observation Haki" (from One Piece) and moves her magnet to January; Nagi pays the 4 puddings; new notebook, ace lines on page 1.
 - Medium editorial pass (Dec 10): fragment runs and anaphora joined into full sentences (the stuff at 0-1, Akaashi's four options, the last dig), a few decorative similes and filler gestures cut, the doubled "sitting on August" and Daichi's repeated hand beat merged; no score, rotation or result changed; every quoted line above, Bokuto's match-point line and the analyst line untouched.
 
