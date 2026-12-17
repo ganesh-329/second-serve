@@ -15,6 +15,9 @@ Inputs: the approved design in `planning/rewrite/design/` (CHAPTER_MAP_V2.md is 
 2. For each chapter, write a **chapter card** in `planning/rewrite/cards/chNN.md` (new numbering): POV; date, weekday and the clock of the day (checked against `audit/CLOCK.md`); who's present and where (PLACES.md); what each person in the chapter wants (Soul sheet); the beats in order, each with its purpose and owner; the threads it carries and the H-IDs it fixes; facts it plants and pays; every match, with lineups and the score path run through `rotation.py`; what the reader must know before each line (KNOWLEDGE.md); the ending hook; the target length. One card per chapter, a page at most.
 3. Commit the cards for the arc ("Rewrite Arc N: chapter cards") and push rewrite/v2.
 
+## Step 1b: Slogan sweep (Arc 3 run only; Ganesh, Dec 17)
+Before or alongside Step 2 for Arc 3, sweep every Arc 3 chapter (ch 38 to 54) for poster, slogan or motto lines from coaches and teammates, the way the Arc 1 sweep did (07bc9b5) and Arc 2 does chapter by chapter. Cut or rewrite each one into plain, practical speech (Ukai cares through instructions). Keep jokes, instructions, comebacks and canon lines. Report every change as before -> after in DECISIONS.md, and check ch 53's callback to Ukai's "So beat them." (arc1.md ch 18) still reads true. The checker flags any slogan line it finds as MUST FIX (CLAUDE.md, "The conversations are the soul").
+
 ## Step 2: One chapter at a time
 For each chapter, in the order from Step 1. **KEEP** chapters need only Step 2.6 (the knock-on check). **LIGHT** chapters: make the line fixes, then 2.4 to 2.9.
 
@@ -35,6 +38,11 @@ For each chapter, in the order from Step 1. **KEEP** chapters need only Step 2.6
    - Read every line of dialogue for grammar, the way a native speaker would say it.
 
 2.5. **Independent review.** Run the `editorial-review` skill as a strict report-only checker on the chapter. If you can run it as a separate task or sub-agent that hasn't seen your drafting, do; if you can't, run it as a separate step after rereading AI_PATTERNS.md and the EDITORIAL_REVISION_PROMPT, and label the report "self-review". Also ask the checker these questions and answer each with a quote: Who walks out of each scene bigger? Is any canon moment taken from its owner? Does Nagi overshadow Hinata anywhere? Is any praise of Nagi stacked on another in this chapter or the last two? Is there a line a reader would have to stop and decode? Does any scene idle?
+
+2.5b. **Invented-beat gate (Ganesh, Dec 17, every chapter from now on; a fixed gate, never skipped).** Every miss he has flagged was the same failure: a beat invented to look clever or tender, or a moment over-staged (the ch 38 milk carton, the ch 36 athlete comparison, the ch 41 stacked Takeda-sensei clues, Nagi overhearing private talks).
+   1. List every beat that does not come from canon, Ganesh's own calls, the design files, or the plot's plain needs. Cut each one unless it clearly passes his bar: creative, reasonable, inferred, natural and simple, with no cringe and no jolt. The default is to cut.
+   2. Then a separate checker (a subagent with fresh eyes, told not to call mcp__hearthbot__ tools) reads the chapter only for over-orchestration: stacked clues, convenient witnessing or overhearing, staged reveals, punchline handovers, slogan lines, tender or cute gestures nobody asked for, and lines that announce their own meaning. Fix what it flags by cutting, not by adding.
+   3. The chapter report lists "Invented beats kept" (each with its actual line) and "Cut", so Ganesh sees them without reading the chapter.
 
 2.6. **Fix** every real finding. Log anything you chose to keep, with the reason, in DECISIONS.md. Then the knock-on check: grep every later chapter, the bible and `planning/arc4/` for anything this chapter's changes affect, and fix or list it (a later chapter in this arc gets fixed when you reach it; a later arc's chapter goes in `planning/rewrite/KNOCK_ON.md` for its run).
 

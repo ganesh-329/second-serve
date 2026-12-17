@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Chapter tools for arc1.md (ch 1 to 19), arc2.md (20 to 36) and arc3.md (37 to 52).
+"""Chapter tools for arc1.md (ch 1 to 20), arc2.md (21 to 37) and arc3.md (38 to 54).
+Numbers are the V2 numbers (Dec 17 rewrite; planning/revision/CHAPTER_MAP.md). Ch 38 "Light work" was
+written on Dec 17 (NOT_WRITTEN is empty now).
 
   chapter.py stats [FIRST LAST]       prose words per chapter (default 1 to 13) and the total
   chapter.py extract N OUTDIR         writes OUTDIR/chNN_prose.md and OUTDIR/chNN_cont.md (LF)
@@ -19,17 +21,32 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-ARCS = ((1, 19, "arc1.md"), (20, 36, "arc2.md"), (37, 52, "arc3.md"))
+ARCS = ((1, 20, "arc1.md"), (21, 37, "arc2.md"), (38, 54, "arc3.md"))
+# Planned chapters whose heading is not in the arc file yet. Remove a number when its chapter goes in.
+NOT_WRITTEN = {}
+
+
+def numbers(first, last):
+    """The written chapters from first to last; says so on stderr when it skips a planned one."""
+    out = []
+    for n in range(first, last + 1):
+        if n in NOT_WRITTEN:
+            print(f"(ch {n} \"{NOT_WRITTEN[n]}\" is not written yet: skipped)", file=sys.stderr)
+            continue
+        out.append(n)
+    return out
 
 
 def arc_for(n):
     for first, last, name in ARCS:
         if first <= n <= last:
             return ROOT / name
-    raise SystemExit(f"chapter {n}: no arc file covers it (1 to 52)")
+    raise SystemExit(f"chapter {n}: no arc file covers it (1 to 54)")
 
 
 def read_arc(n):
+    if n in NOT_WRITTEN:
+        raise SystemExit(f"chapter {n} (\"{NOT_WRITTEN[n]}\") is planned but not written yet")
     return arc_for(n).read_text(encoding="utf-8", newline="")
 
 
@@ -70,7 +87,7 @@ def words(prose):
 def cmd_stats(args):
     first, last = (int(args[0]), int(args[1])) if len(args) == 2 else (1, 13)
     total = 0
-    for n in range(first, last + 1):
+    for n in numbers(first, last):
         prose, _ = split_chapter(read_arc(n), n)
         title = prose.split("\n", 1)[0].replace("## ", "")
         w = words(prose)
@@ -162,7 +179,7 @@ def cmd_facts(args):
 def cmd_check(args):
     first, last = (int(args[0]), int(args[1])) if len(args) == 2 else (1, 13)
     bad = 0
-    for n in range(first, last + 1):
+    for n in numbers(first, last):
         text = read_arc(n)
         prose, cont = split_chapter(text, n)
         start, end = bounds(text, n)

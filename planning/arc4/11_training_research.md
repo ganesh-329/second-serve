@@ -128,7 +128,7 @@ The time spent near the top doesn't depend on how high you jump. Using the same 
 
 - **Speed matters most.** See section 6: harder serves raise the passer's error odds sharply [web: PMC5089979].
 - **Coaching cues** [memory]: feet to the ball early, a still, angled platform, the angle aimed at the target, pass high rather than fast when out of position (03 already uses this).
-- **What it means for Nagi.** Receive is one of his strengths (BRIEF). He learned Yaku's "feet first" at the Tokyo camp (ch 36, canon voice). In the 2nd and 3rd years he becomes a passing outside hitter who can still hit off a bad pass. That is the ace profile he grows into [estimate].
+- **What it means for Nagi.** Receive is one of his strengths (BRIEF). He learned Yaku's "feet first" at the Shinzen camp in Saitama (ch 45, canon voice). In the 2nd and 3rd years he becomes a passing outside hitter who can still hit off a bad pass. That is the ace profile he grows into [estimate].
 
 ---
 

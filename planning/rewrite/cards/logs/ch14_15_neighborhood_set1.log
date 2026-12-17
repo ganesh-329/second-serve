@@ -1,0 +1,33 @@
+# Ch 14 and 15 (new numbers), Karasuno vs the Neighborhood Association, set 1.
+# Rewrite card copy (Dec 17) of audit/logs/MAT1_ch14_15_neighbourhood_set1.log with H-017:
+# Nagi's second roll and Noya's dig move into the rally that ends 1-3, while Noya is
+# still in for Shimada (back row). When the Neighborhood side rotates, Shimada comes to
+# the front and Noya goes off. A rally must be played before he comes back in, so he
+# misses the 1-4 rally and comes on for the fourth alumnus after it.
+# Orders from the ch 14 Continuity notes. Karasuno receives first with Tanaka at P1.
+team A Karasuno
+team B Neighborhood
+A: Tanaka Tsukishima Nagi Daichi Kageyama Hinata
+B: Fourth Uchizawa Sugawara Takinoue Shimada Asahi
+libero B Nishinoya
+first B
+
+libero B for Shimada
+B ; server Fourth ; expect 0-1 ; note Noya digs Nagi's cross, Suga's quick to Takinoue
+B ; server Fourth ; expect 0-2 ; note Takinoue's quick off Nagi's fingertips
+A ; expect 1-2 ; note Nagi's roll shot into the space Noya left
+B ; server Tsukishima ; expect 1-3 ; note Daichi digs Uchizawa, Nagi's second roll, Noya digs it, Takinoue sides out (H-017)
+B ; server Uchizawa ; expect 1-4 ; note Noya waits by their bench, Takinoue and Shimada block Daichi
+libero B for Fourth
+A ; server Uchizawa ; expect 2-4 ; note Nagi tools Shimada, Shimada and Suga blocking
+A ; server Nagi ; expect 3-4 ; note Hinata's first quick
+B ; server Nagi ; expect 3-5 ; note Takinoue tip behind Hinata
+A ; server Sugawara ; expect 4-5 ; note Asahi front left, TIP SHORT
+A ; server Daichi ; expect 5-5 ; note Asahi's second tip
+B ; server Daichi ; expect 5-6 ; note Takinoue
+A ; expect 6-6 ; note Tanaka's cross
+B ; server Kageyama ; expect 6-7 ; note Kageyama nets
+A ; server Shimada ; expect 7-7 ; note Nagi back left passes, Asahi jumps from the right
+libero B for Takinoue
+rot A Hinata Tanaka Tsukishima Nagi Daichi Kageyama
+B ; server Hinata ; expect 7-8 ; note Asahi through the triple block of Tanaka, Tsukishima, Nagi

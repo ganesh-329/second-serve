@@ -36,14 +36,14 @@ The rule for a fix: one line, in Ukai's voice, said where it happens. Ukai is sh
 | 15 | Hinata to middle blocker | Yes ("He's built like a middle schooler") | None |
 | 16 | Pulls Nagi out for water | Implied (Nagi reads it as a rest given without saying so) | None; Ukai's silence is the point |
 | 16 | "Kiyose. Bench. You go in when I say." | **No** | "Five good passes in nine. My starters pass. When something breaks, you're what I put in." The clipboard tally is on the page just before |
-| 18 | In for Tanaka at 13-11, "Receive first, then swing" | Implied | Add the clause: "Yaku's serving at Tanaka. Take the pass off him." |
+| 18 | In for Tanaka at 13-11, "Receive first, then swing" | Implied | Add the clause: "Yamamoto's serving at Tanaka. Take the pass off him." (Yaku is the libero and can't serve; the page has Yamamoto serving) |
 | 18 | Out at 14-15 | **No** (the freeze) | "Sit. Breathe. You're going back on." The promise is what he keeps in set 2 |
 | 19 | Set 2, same call | Yes (faith in his own call) | None |
 | 19 | In for Asahi at 18-16 | Yes ("Kuroo's in front.") | None |
 | 19 | Asahi back at 20-22 | **No** | "Asahi. Back on. Your serve's next." |
 | 20 | "Receive. After practice, every day until the prelims." | **No** | "In June they serve whoever passes worst. Right now that's you. Fifty a day. I'm counting." (The ladder in GENIUS_GAP.md starts here) |
 | 20 | Tanaka's foot lesson | **H-027 (Major), Ganesh's call:** shrinks to Nagi watching Tanaka's feet; the line shot stays Tanaka's | Ukai's only part: "Tanaka. Your feet. Go look at them on your own time." |
-| 23 | Same lineup as Nekoma, told through Suga | **No** | Ukai at the board himself: "Same six. They're the six that scared Nekoma." |
+| 23 | Same lineup as Nekoma, told through Suga | **No** | Ukai in the circle, plain instructions: "Get your serve in, pass it high, and play the way you played against Nekoma. Nothing new today." (Ganesh, Dec 17: the "six that scared Nekoma" slogan was cut as cringe.) |
 | 23 | Pinch serve at 22-13: "Get it in. Don't get cute." | Implied (only Nagi's line to Tanaka) | "Their libero's off the floor. Serve the 4." |
 | 24 | Refuses Nagi's ask to go in against Date Tech | **No** | "Not against that block. Not with your arms. Watch his feet instead." (It points back to "Watch that guy's feet.") |
 | 25 | In for Tanaka at 13-13 | Yes (the right-side blocker has Tanaka's jump memorized) | None |

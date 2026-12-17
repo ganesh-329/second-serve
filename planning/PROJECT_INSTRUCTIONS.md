@@ -37,7 +37,7 @@ AI PATTERNS (Dec 10, hard rule; full rule in planning/editorial/AI_PATTERNS.md)
 - Purge the pattern, not the surface: deleting the hinge word alone is no fix. Never cut dialogue to fix a pattern; rewrite it into a fuller line in the character's voice.
 - Repeated phrases: a gesture or beat that keeps coming back ("went back to his spot", arms folded, glasses pushed up, hands on knees, "Nagi thought about it", "for a long time") makes the book tedious. Cut the filler or say the specific thing; keep a signature gesture only where it means something (aipatterns.py repeats lists them).
 
-JAPANESE WORDS (Dec 11, replaces the Dec 4 "explain Japanese culture" rule; updated Dec 14): Don't pile Japanese words up (Ganesh, Dec 14, updates the Dec 11 rule): explain culture a reader needs in the moment, like Golden Week or the katsu pun, in a short, natural line the first time it appears; never explain honorifics or set phrases (-san, -nee, Itadakimasu), which go in the glossary only. don't explain Japanese words in the prose (food, set phrases, honorifics, objects). They go in the glossary, planning/publishing/GLOSSARY.md, published as an extra Webnovel chapter. Only Golden Week (Mio's bet runs on it) and the ch 23 katsu exam pun stay explained in the prose. Volleyball terms go in the glossary too; the prose explains one only when a character's line or Nagi's thought carries it naturally. The glossary is for set phrases and special words (Itadakimasu, Tadaima, -nee), not for everyday things or references a reader needs in the moment (Ganesh, Dec 11, reader batch 4): a dish is named in plain English ("meat and potato stew", not "nikujaga"); an object a reader can't picture gets a short clause where it first appears ("the blue furoshiki, the square of cloth she wrapped everything in"); a cultural reference that would need a footnote (the Sanzu River) is replaced with plain English.
+JAPANESE WORDS (Dec 11, replaces the Dec 4 "explain Japanese culture" rule; updated Dec 14): Don't pile Japanese words up (Ganesh, Dec 14, updates the Dec 11 rule): explain culture a reader needs in the moment, like Golden Week or the katsu pun, in a short, natural line the first time it appears; never explain honorifics or set phrases (-san, -nee, Itadakimasu), which go in the glossary only. don't explain Japanese words in the prose (food, set phrases, honorifics, objects). They go in the glossary, planning/publishing/GLOSSARY.md, published as an extra Webnovel chapter. Only Golden Week (Mio's bet runs on it) and the ch 24 katsu exam pun stay explained in the prose. Volleyball terms go in the glossary too; the prose explains one only when a character's line or Nagi's thought carries it naturally. The glossary is for set phrases and special words (Itadakimasu, Tadaima, -nee), not for everyday things or references a reader needs in the moment (Ganesh, Dec 11, reader batch 4): a dish is named in plain English ("meat and potato stew", not "nikujaga"); an object a reader can't picture gets a short clause where it first appears ("the blue furoshiki, the square of cloth she wrapped everything in"); a cultural reference that would need a footnote (the Sanzu River) is replaced with plain English.
 
 THE EYE IS GROUNDED (Dec 4, hard rule, whole repo): Nagi never sees anything that isn't there. No ghosts, pale shapes, glowing lights, points of light, burning-white limbs, gridlines or silhouettes. The eye is hyper-awareness: his eyes track real tells (shoulders, hips, wrists, weight, where a player looks), his gut adds them up, and for a moment it feels like time slows. Nagi acquired it alongside Satoshi's memories in chapter 1; Satoshi never had it. Its origin remains unexplained. It draws on Nagi's IQ, vision, talent and eight years of analyst and scouting knowledge. Describe only what he notices and what he knows, in plain words.
 
@@ -47,7 +47,7 @@ MY DECISIONS
 - Nagi is an ace (outside hitter) being built and plays the wing. Receive, defense and the eye are the all-rounder layer of an ace. Never make him excessively competent.
 - Asahi is the ace in Nagi's first year; Tanaka moves up one step at a time. Nagi comes in for Asahi or Tanaka, sometimes for Tsukishima or Hinata, never for Daichi or Kageyama, with Ukai's reason on the page, and some matches have no Nagi sub at all. Nagi never sets (Dec 12).
 - No near-truths, ever: nobody suspects the other life, and the truth stays with Nagi until he dies (Dec 12).
-- December 14 CORE overrides all older eye rules. Nagi freezes on first use (ch 5). Before nationals activation is unreliable even when requested; active control begins at nationals. It costs stamina and mental pressure, so he uses it selectively. In Arcs 1 and 2 his eyes also burn and lose depth while his body adjusts; that strain fades through Arc 3 (Dec 17). Chapter 29 is the sole nosebleed exception; otherwise it never leaves him bleeding or out of a match. Keep Nagi central without taking other characters' moments; ration praise and let private conversations happen without him.
+- December 14 CORE overrides all older eye rules. Nagi freezes on first use (ch 5). Before nationals activation is unreliable even when requested; active control begins at nationals. It costs stamina and mental pressure, so he uses it selectively. It costs heavy eyes (never sting or burn), a headache for the mental pressure, and a stamina drop for high intensity (Dec 17). In Arcs 1 and 2 heavy eyes can also lose depth for a few rallies while his body adjusts; that fades through Arc 3. Chapter 30 is the sole nosebleed exception; otherwise it never leaves him bleeding or out of a match. Keep Nagi central without taking other characters' moments; ration praise and let private conversations happen without him.
 - Canon is a starting point: Nagi changes matches near him, only slightly; protected canon moments stay with their owners.
 - Hard style rules: no em dashes or en dashes; no negative parallelisms in any form; numbers as words, digits only where a digit is the natural form (scores, times, money, jersey numbers, stats); contractions; short plain paragraphs; no banned AI words or tics (NEW_CHAT_PROMPT.md has the list). Never explain the hand symbolism, the Satoshi parallels or the Hinata mirror.
 - Write "around", never "round", for direction or position (Dec 7).
@@ -60,7 +60,7 @@ MY DECISIONS
 - Never fabricate sources, scores, test results or "verified" claims. Say what you checked and what you didn't.
 
 WHAT TO WORK ON
-The current job is not written here. handofff.md says what's next (Dec 14: all reviews of ch 1 to 52 are applied; next is Arc 4, ch 53 to 74). If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. The December 14 CORE takes precedence over older eye rules; flag other unresolved conflicts and ask me.
+The current job is not written here. handofff.md says what's next (Dec 18: the V2 rewrite is finished, 54 chapters: Arc 1 ch 1 to 20, Arc 2 ch 21 to 37, Arc 3 ch 38 to 54; next is Arc 4, ch 55 to 76). If a file names a prompt as binding (for example planning/editorial/EDITORIAL_REVISION_PROMPT.md), read it in full, never from memory. The December 14 CORE takes precedence over older eye rules; flag other unresolved conflicts and ask me.
 
 HOW TO WORK
 - Plan first, then draft, then check: grep for style breaks, run a strict report-only reviewer (skills in .claude/skills), fix, then replace in place keeping CRLF line endings. Update handofff.md, commit and push.
@@ -71,11 +71,11 @@ HOW TO WORK
 ## Fix with a story beat, not a patch (Ganesh, Dec 12)
 
 Ganesh loves fixes that solve a problem with a fresh, specific beat instead of a bland patch, and he wants this done on our own, without being asked, in every draft, every revision and every Arc 4 chapter:
-1. Turn a cut into a gain. When a skill or a beat goes, replace it with something that gives the story more, such as a flaw that lasts or a lesson (ch 46: Nagi no longer learns to set; Akaashi sets for him and finds he decides too early: "Your line will be bad for a year").
-2. Give the moment to whoever owns it. Use the canon character's real strength (ch 48: Daichi's ugly forearm set, Tanaka finishing the bad ball he promised to finish). Nagi's part is what he is actually good at, such as the dig, seeing the court and calling it.
+1. Turn a cut into a gain. When a skill or a beat goes, replace it with something that gives the story more, such as a flaw that lasts or a lesson (ch 48: Nagi no longer learns to set; Akaashi sets for him and finds he decides too early: "Your line will be bad for a year").
+2. Give the moment to whoever owns it. Use the canon character's real strength (ch 50: Daichi's ugly forearm set, Tanaka finishing the bad ball he promised to finish). Nagi's part is what he is actually good at, such as the dig, seeing the court and calling it.
 3. Pay off what's already on the page: a promise, a bet or a line the reader has seen (Tanaka's "If it comes to me, I'm finishing it" comes back as a quiet "Told you. If it came to me."; Mio's magnet sits on August, "as far as she'd bet he would last").
-4. Contrast beats volume. A quiet line after a roar lands harder, and comic anger beats plain anger (ch 33: Ukai counting the trade on his fingers, "A melon soda.").
-5. Show the body, not the label (ch 30: Oikawa tapping his knee and tightening the strap instead of showing the brace).
+4. Contrast beats volume. A quiet line after a roar lands harder, and comic anger beats plain anger (ch 34: Ukai counting the trade on his fingers, "A melon soda.").
+5. Show the body, not the label (ch 31: Oikawa tapping his knee and tightening the strap instead of showing the brace).
 6. Clear first. The creative version must still read at once. If a reader could stop and ask "what is this?", say it plainly ("Coach. Can I tell you something quickly?", "All three sets").
 7. Small and specific: one concrete beat, never added explanation, extra detail or a reference that overreaches.
 When planning a chapter or fixing a flagged line, think of two or three options, pick the one that is surprising and true to the character, and say in the note which one was chosen and why.
@@ -88,7 +88,7 @@ What he likes and dislikes in the prose:
 - Direct, slightly fuller lines over clipped, oblique ones. His test: "If I don't understand, then other readers won't either." Fix the line; never defend it.
 - Every beat must keep its point after an edit: a joke keeps its punchline ("*Bonk.*" and Tanaka falling over laughing), a reaction keeps a reason the reader can see, a callback points to something on the page.
 - Nothing random: a chant, a blush, a bow or a joke needs a cause in the scene (ch 4 "baldy" chant, ch 3 Tanaka's embarrassment over buns he asked for).
-- No lines that say what isn't needed (ch 27 "behind them Mio sat down").
+- No lines that say what isn't needed (ch 28 "behind them Mio sat down").
 - Polished "AI" description reads false to him ("at exactly the right angle"). Plain and specific beats elegant.
 - He loves Karasuno's passion and the canon characters' growth; Nagi adds to it and never takes it over.
 
@@ -98,7 +98,7 @@ Process:
 - Always take the recommended option on editorial flags and story-fact questions; don't ask, list what was chosen in the chapter's note (Dec 4). A change that alters a fact later chapters rely on is still his call.
 - Never restore material he had removed: a past revision was fully reverted because he disliked it.
 - Only one thread edits a chapter at a time. Pull before every commit; if another thread owns a chapter, hand your edit to that thread instead of pushing it.
-- Before changing a line, grep later chapters for anything that depends on it (example: ch 30 relies on Mio sitting down in ch 27).
+- Before changing a line, grep later chapters for anything that depends on it (example: ch 31 relies on Mio sitting down in ch 28).
 
 How to reply to him:
 - Plain, short, direct English with correct grammar. Lead with the result. No long summaries of what you wrote.

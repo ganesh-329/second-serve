@@ -32,7 +32,7 @@ These settle the seven open points in planning/research/satoshi_world/BACKGROUND
 
 | Age | The dream | Where the book shows it |
 |---|---|---|
-| About nine | To be thrown the ball on purpose. A volunteer let the home's children use a primary school gym on Saturdays | Ch 16 (NEW memory) |
+| Eight | To be thrown the ball on purpose. A volunteer let the home's children use a primary school gym on Saturdays | Ch 16 (NEW memory) |
 | Fifteen | Pro, national team, best player in the world. He wrote the three things on the inside cover of his first notebook and showed nobody | Ch 17 (NEW memory) |
 | Nineteen | Within reach. A V.League club came to watch him play. He was the ace, number 5, and the setter looked at him first | Ch 1 (kept), ch 36 (NEW line) |
 | Twenty | Hold on. The knee sore for weeks; telling nobody, because telling might cost him the spot | Ch 15 (kept), ch 39 (kept) |
@@ -58,7 +58,7 @@ Rules for every beat:
 | 15 | His hand on his knee | "A gym in Sendai. Floor wax. A setter calling his name and him not raising his hand." | KEPT |
 | 16 | The team eating together at the camp, the rice cooker | **Real short scene:** the long table at the children's home, a lot of children and one rice cooker. Then a Saturday at a primary school gym, a volunteer with a whistle and a bag of balls, and the first ball anyone threw to him on purpose, with his name called before it. What he wanted after that was simple: for it to happen again | NEW scene |
 | 17 | Kiyoko hands out the jerseys; 13 | **Real short scene:** his first number at fifteen, handed over in a cold gym, and that night the inside cover of a new notebook with three lines in a fifteen-year-old's hand: *Pro. National team. Best in the world.* He showed nobody. The page doesn't say that these are Nagi's dream too; the reader sees it when Nagi's own dream is said later (Arc 4, Ganesh's call when) | NEW scene |
-| 29 | His eyes burning in set 2 | "Three months is what took the knee. This is one set." | KEPT |
+| 29 | His eyes heavy in set 2 (Ganesh, Dec 17: never burning) | "Three months is what took the knee. This is one set." | KEPT |
 | 35 | Mom waiting at the ticket gate in her office clothes | **Short scene:** the rehab clinic, the year he went alone, every time; the waiting-room chairs, the other patients' mothers. The page then goes straight back to Mom watching his feet | NEW scene |
 | 36 | Takeda-sensei's Tokyo message | **Short scene:** the summer a V.League club came to watch him, the man in the top row with a clipboard, and the setter looking at him first. Then he puts the phone down | NEW scene |
 | 39 | The bus road south of Fukushima | The same road at twenty, going north to Sendai, the knee sore and nothing he'd tell anyone. The chapter's other Satoshi lines are thinned so this is the only one (digest weak spot: memories stack) | KEPT, trimmed |

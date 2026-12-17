@@ -1,0 +1,33 @@
+# Ch 18, Karasuno vs Nekoma practice match, set 1, from Nagi's entry (arc1.md 7466-7642).
+# The text gives no starting rotation for either side. Before 13-11 it gives only
+# 1-0 and 12-9 (arc1.md 7386-7432): too little data, so the log starts at 13-11.
+# Placeholders [unsure], chosen to fit every position the text gives from 13-11 on:
+# Karasuno: Nagi in for Tanaka in the back row (P6, "Tanaka's rotation", and
+# "Nagi slid to the back left" after the side-out at 14-12); Asahi front at 13-12;
+# Nishinoya in for Tsukishima (Tsukishima leaves "for Nishinoya's rotation", 7422).
+# Nekoma: Yamamoto serving at 13-11; Kuroo front (blocks Asahi at 13-12);
+# Kenma front at 14-13 (his own dump); Yamamoto back row at 14-15 ("from behind the line").
+team A Karasuno
+team B Nekoma
+start 13-11
+A: Tsukishima Asahi Hinata Daichi Kageyama Tanaka
+B: Yamamoto Kenma Kuroo Kai Fukunaga Inuoka
+libero A Nishinoya
+first B
+
+libero A for Tsukishima
+sub A Nagi for Tanaka
+B ; server Yamamoto ; expect 13-12 ; note Nagi passes, Kuroo blocks Asahi
+A ; server Yamamoto ; expect 14-12 ; note Nagi's back-row hit down the line
+rot A Asahi Hinata Daichi Kageyama Nagi Nishinoya
+B ; expect 14-13 ; note Kenma's dump behind the block
+B ; expect 14-14 ; note Kenma sets the back row
+B ; expect 14-15 ; note Nagi freezes, Yamamoto from behind the line
+sub A Tanaka for Nagi
+fill 18-18
+check 18-18
+fill 20-21
+check 20-21
+fill 22-24
+B ; expect 22-25
+end

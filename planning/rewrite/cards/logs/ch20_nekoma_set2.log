@@ -1,0 +1,31 @@
+# Ch 19, Karasuno vs Nekoma practice match, set 2, from 17-15 (arc1.md 7749-7869).
+# Before 17-15 the text gives only 10-5 Nekoma (arc1.md 7729): too little data.
+# Placeholders [unsure], chosen to fit every position the text gives from 17-15 on:
+# Karasuno: Hinata front at the 18-16 quick and at 20-21; Asahi's spot front
+# left from 18-16 to 20-22 (Nagi in it). Nishinoya left out (no swaps given).
+# Nekoma: Kuroo comes to the front row at 17-16; Kenma serves at 19-20;
+# Fukunaga back row, Yamamoto, Kuroo and Kai front at 19-18 to 19-20.
+team A Karasuno
+team B Nekoma
+start 17-15
+A: Tsukishima Kageyama Daichi Hinata Asahi Tanaka
+B: Yamamoto Inuoka Fukunaga Kenma Kuroo Kai
+first A
+
+B ; expect 17-16 ; note Kuroo rotates to the front row
+A ; expect 18-16 ; note Kageyama's fastest quick
+sub A Nagi for Asahi
+B ; expect 18-17 ; note Kuroo stuffs Nagi's cross
+A ; expect 19-17 ; note Nagi tools Kuroo's pinky
+fill 19-20
+B ; server Kenma ; expect 19-21 ; note Kenma served, Nagi passes high
+A ; expect 20-21 ; note Nagi digs Yamamoto, Hinata puts it away
+B ; expect 20-22
+sub A Asahi for Nagi
+A ; expect 21-22 ; note Daichi wins the side-out
+A ; server Asahi ; expect 22-22 ; note Asahi's heavy serve, Yaku's pass off the net, Tanaka puts the overpass away
+B ; expect 22-23 ; note Kenma sets through a gap
+A ; expect 23-23 ; note Tanaka off the block
+B ; expect 23-24 ; note Inuoka stuffs Daichi
+B ; expect 23-25 ; note Daichi hits, Yaku digs, the ball drops between Nishinoya and Asahi
+end

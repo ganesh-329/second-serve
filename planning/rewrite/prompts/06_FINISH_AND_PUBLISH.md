@@ -2,6 +2,14 @@
 
 Read `planning/rewrite/prompts/00_START_HERE.md` in full first. Start only after Ganesh has approved all three arcs on `rewrite/v2`.
 
+## Step 0: Rigorous POV pass, ch 1 to 54 (Ganesh, Dec 17; do this first, before Step 1)
+Ganesh: the book stays mostly on Nagi, but he isn't present for everything ("Make him human"). Read CLAUDE.md CORE ("Nagi isn't everywhere") and the four questions in STORY_DEBUGGING.md before starting.
+Ganesh, the same evening: "If it's during 6, you could do a rigorous pass... find it and then use... story debugging. And then solve it."
+1. Rigorous pass. Read ch 1 to 54 in full (a subagent per arc is fine) and find every place where Nagi conveniently witnesses or overhears a private moment that isn't his (an open door, a wall, around a corner, the end line at the right second, a coach's word about him that he happens to catch, a private talk he walks into). List each with its line before fixing anything.
+2. Run each one through STORY_DEBUGGING.md: find what the moment is for, then the four questions in order (need it? result? their feeling? his own reason?). Keep it where Nagi is there for his own reason or the moment is public. Otherwise solve it with the smallest fix that keeps the beat's point: cut his witnessing and let the result reach him and the reader later through a natural channel; where the other person's feeling is the point, a short scene from their side. Not a quota. Never stack clues to hide a moment (the Dec 17 ch 41 lesson: Tanaka's gossip, Noya's gossip and Kageyama carrying the vice principal's message read as a staged puzzle; Takeda-sensei's own short scene fixed it). Grep later chapters for every line that leans on the old version and fix those in the same batch.
+3. Fix them, Arcs 1 and 2 included (Ganesh asked for the pass to solve them). Write every fix as before and after, with a one-line why, in `planning/rewrite/POV_PASS_FOR_GANESH.md`, and report it in the thread for him. A fix that changes a fact later chapters rely on is still his call: list it and ask. Known candidates: ch 3 (Nagi with Kageyama at the vending machine overhears Suga offer to set for Hinata; canon has Kageyama overhear, Nagi tagging along is the convenience; the milk he buys Kageyama there hangs on it), ch 25 (Ukai's "That kid's worth it" to Takeda-sensei within Nagi's hearing).
+4. Arc 3 chapters were written under the new rule (Dec 17 on); check them the same way.
+
 ## Step 1: Whole-book check
 1. On `rewrite/v2`: rerun every audit category over ch 1 to the end of Arc 3 as one book (CLOCK, KNOWLEDGE, PLACES, MATCHES, CANON, NAGI, THREADS, PEOPLE). Write `planning/rewrite/audit/FINAL_CHECK.md`. Every H-ID must be fixed or carry Ganesh's own decision to keep it. Fix anything new you find, with the chapter checks from prompt 05 Step 2.4 to 2.9.
 2. Check every `KNOCK_ON.md` item is closed.

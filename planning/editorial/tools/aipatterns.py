@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AI-pattern scanner for Second Serve (Ganesh, Dec 10). Rules: planning/editorial/AI_PATTERNS.md.
 
-  aipatterns.py [FIRST LAST]              counts per chapter and per pattern (default 1 to 52)
+  aipatterns.py [FIRST LAST]              counts per chapter and per pattern (default 1 to 54)
   aipatterns.py show PATTERN [FIRST LAST] [LIMIT]   prints the matching lines (PATTERN is a column name or "all")
   aipatterns.py file PATH                 scans one draft file (prose up to its Continuity block), and lists the
                                           draft's phrases that the rest of the book already repeats
@@ -104,7 +104,7 @@ def mask_dialogue(body):
 
 def units():
     out = []
-    for n in range(1, 53):
+    for n in ch.numbers(1, 54):
         out.append((str(n), n))
     return out
 
@@ -141,14 +141,14 @@ def scan(body):
     return hits
 
 
-def bodies(first=1, last=52):
-    out = [(str(n), prose(n)) for n in range(first, last + 1)]
+def bodies(first=1, last=54):
+    out = [(str(n), prose(n)) for n in ch.numbers(first, last)]
     out += interludes()  # none since Dec 11 (all POV pieces are numbered chapters); kept for any future interlude
     return out
 
 
 def cmd_table(args):
-    first, last = (int(args[0]), int(args[1])) if len(args) >= 2 else (1, 52)
+    first, last = (int(args[0]), int(args[1])) if len(args) >= 2 else (1, 54)
     short = {k: k[:7] for k in COLS}
     print("ch     words " + " ".join(f"{short[k]:>7}" for k in COLS))
     tot = {k: 0 for k in COLS}
@@ -165,7 +165,7 @@ def cmd_table(args):
 
 def cmd_show(args):
     name = args[0]
-    first, last = (int(args[1]), int(args[2])) if len(args) >= 3 else (1, 52)
+    first, last = (int(args[1]), int(args[2])) if len(args) >= 3 else (1, 54)
     limit = int(args[3]) if len(args) >= 4 else 40
     shown = 0
     for label, body in bodies(first, last):
@@ -195,7 +195,7 @@ def ngrams(body):
                     yield " ".join(g)
 
 
-def repeat_table(first=1, last=52, minc=6):
+def repeat_table(first=1, last=54, minc=6):
     import collections
     cnt, chs = collections.Counter(), collections.defaultdict(set)
     for label, body in bodies(first, last):
@@ -213,7 +213,7 @@ def repeat_table(first=1, last=52, minc=6):
 
 
 def cmd_repeats(args):
-    first, last = (int(args[0]), int(args[1])) if len(args) >= 2 else (1, 52)
+    first, last = (int(args[0]), int(args[1])) if len(args) >= 2 else (1, 54)
     minc = int(args[2]) if len(args) >= 3 else 6
     print("count chapters phrase")
     for c, nc, g in repeat_table(first, last, minc):
@@ -231,7 +231,7 @@ def cmd_file(args):
     for g in ngrams(body):
         if g in book and g not in seen:
             seen.add(g)
-            print(f"[repeat] '{g}' is already used {book[g]} times in ch 1 to 52: use it only if nothing plainer fits")
+            print(f"[repeat] '{g}' is already used {book[g]} times in ch 1 to 54: use it only if nothing plainer fits")
 
 
 if __name__ == "__main__":

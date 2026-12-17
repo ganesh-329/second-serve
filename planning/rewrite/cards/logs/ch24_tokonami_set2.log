@@ -1,0 +1,37 @@
+# Ch 24 (V2), Karasuno vs Tokonami, set 2. Canon: 25-14. Karasuno serves first (rule 12.2.1).
+# Order Tanaka, Daichi, Tsukishima, Hinata, Kageyama, Asahi. Nagi pinch-serves for Tanaka at 22-13.
+# H-030: the setter "met it at the top of his reach" at 24-14. Lines marked WITNESS are not in the book.
+team A Karasuno
+team B Tokonami
+A: Tanaka Daichi Tsukishima Hinata Kageyama Asahi
+B: Chaya Ikejiri Tamagawa Haga Shibuya Komaki
+libero A Nishinoya
+first A
+# WITNESS to 17-8
+B ; expect 0-1
+A ; expect 1-1
+B ; expect 1-2
+A ; expect 2-2
+B ; expect 2-3
+A ; expect 3-3
+fill 3-8
+A ; expect 4-8 ; note WITNESS side-out, Kageyama to serve
+server A Kageyama
+fill 17-8
+check 17-8
+# WITNESS to 21-12
+fill 17-12
+A ; expect 18-12 ; note WITNESS side-out, Asahi to serve
+fill 21-12
+check 21-12
+B ; server Asahi ; expect 21-13 ; note after Tokonami's second timeout, the number 4 off Tsukishima's fingertips
+A ; expect 22-13 ; note Daichi scores
+server A Tanaka
+sub A Nagi for Tanaka
+A ; server Nagi ; expect 23-13 ; note overpass, Hinata at the net
+A ; server Nagi ; expect 24-13 ; note Asahi from the back row
+B ; server Nagi ; expect 24-14 ; note H-030: the setter meets it at the top of his reach, quick off Tsukishima's left hand
+sub A Tanaka for Nagi
+rot A Tanaka Daichi Tsukishima Hinata Kageyama Asahi
+A ; expect 25-14 ; note Kageyama sets Daichi on the right, down the line
+end

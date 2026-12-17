@@ -1,0 +1,66 @@
+# Ch 26 (V2), Karasuno vs Date Tech, set 2. Canon [wiki: Karasuno High; Date Tech High]: 25-22.
+# Karasuno serves first (rule 12.2.1). Order (bookkeeping): Kageyama, Hinata, Daichi, Tsukishima, Tanaka, Asahi.
+# Path from the audit's MAT2A alternative (stuff on Asahi at 22-21). Date Tech's order is never on the page.
+# Placeholder built for H-033 (MAT2A-02): Aone starts at 5 and Kamasaki (the number 1) opposite him at 2, so
+# they are never front together; Moniwa (the captain with the band) at 4 is front with Aone at 22-21 and at the
+# last ball; Futakuchi (the number 6) at 3 is back row at the last ball and dives.
+# Lines marked WITNESS are not in the book.
+team A Karasuno
+team B DateTech
+A: Kageyama Hinata Daichi Tsukishima Tanaka Asahi
+B: Obara Kamasaki Futakuchi Moniwa Aone Sasaya
+libero A Nishinoya
+first A
+# WITNESS to 13-13, never more than two apart
+A ; expect 1-0
+B ; expect 1-1
+B ; expect 1-2
+A ; expect 2-2
+A ; expect 3-2
+B ; expect 3-3
+B ; expect 3-4
+A ; expect 4-4
+A ; expect 5-4
+B ; expect 5-5
+B ; expect 5-6
+A ; expect 6-6
+A ; expect 7-6
+B ; expect 7-7
+B ; expect 7-8
+A ; expect 8-8
+A ; expect 9-8
+B ; expect 9-9
+B ; expect 9-10
+A ; expect 10-10
+A ; expect 11-10
+B ; expect 11-11
+A ; expect 12-11
+B ; expect 12-12
+A ; expect 13-12
+B ; server Hinata ; expect 13-13 ; note the number 6 past Daichi's hip, Ukai: 'Kiyose. Now.'
+libero A for Hinata
+rot A Nishinoya Daichi Tsukishima Tanaka Asahi Kageyama
+sub A Nagi for Tanaka
+B ; expect 13-14 ; note Nagi goes cross into the big one, stuffed
+B ; expect 13-15 ; note high ball out of the corner, the big one again
+A ; expect 14-15 ; note Tsukishima tip, side-out, Nagi slides left
+A ; server Daichi ; expect 15-15 ; note Nagi tools the right-side blocker, the big one beside him
+B ; server Daichi ; expect 15-16 ; note the number 6 cross past Daichi (a back-row swing in this rotation)
+sub A Tanaka for Nagi
+A ; expect 16-16 ; note bookkeeping, Tanaka's cross
+A ; server Tsukishima ; expect 17-16 ; note WITNESS
+B ; server Tsukishima ; expect 17-17 ; note 'Two rallies later' after Tanaka's first swing, Asahi blocked by the big one
+A ; expect 18-17 ; note WITNESS side-out, Hinata rotates to the front
+A ; server Tanaka ; expect 19-17 ; note Hinata's quick on his first ball back
+B ; server Tanaka ; expect 19-18 ; note the number 1 answers with a quick
+A ; expect 20-18 ; note Karasuno edge ahead
+A ; server Asahi ; expect 21-18 ; note three ahead
+B ; server Asahi ; expect 21-19
+A ; expect 22-19 ; note three ahead again
+B ; server Kageyama ; expect 22-20 ; note the number 6 needles the captain between rallies
+B ; expect 22-21 ; note the captain with the band and the big one stuff Asahi's back-row swing (H-033)
+A ; expect 23-21 ; note Hinata's quick off the big one
+B ; server Hinata ; expect 23-22 ; note Hinata served, Date Tech won
+A ; expect 24-22 ; note Karasuno won the next
+A ; server Daichi ; expect 25-22 ; note the big one and the captain block, Noya's foot, Kageyama's high set, Asahi through the big one, the captain and a third hand
+end

@@ -4,6 +4,8 @@
 
 > **Overridden in part (Ganesh, Dec 4): THE EYE IS GROUNDED, the hard rule in `NEW_CHAT_PROMPT.md`.** Any ghost, pale shape, afterimage, points of light, skeleton or glowing limb in this file is retired: read it as Sho sensing the move a blink early, with nothing seen.
 
+> **Overridden in part (Ganesh, Dec 17, eye cost).** The eyes go heavy and never sting or burn; mental pressure is a headache; high-intensity use is a stamina drop. Every "burning" quoted below is old text, retired in the V2 rewrite (prompt 05, Arc 2; see `planning/rewrite/audit/ARC_2_RECHECK.md`).
+
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
 
@@ -145,10 +147,10 @@ Bible: "a tight 3rd set is 'Bankai time'" (B:520), unused so far. Rule: 1 or 2 a
 | Last-ball read, too late | ch 24 a2:4413-4441 | All 3 Seijoh blockers on Hinata's feet; "Coach..." 1 second late. "1 second and a bench were the same distance as a monitor in a dark room." |
 | Gap tell traded to Oikawa | ch 25 a2:4561-4583 | Oikawa looks at the seam once before walking in (6 times day 1, set 1 at Tanaka, 17-17). Given to the opponent before his coach. |
 | Told Ukai the gap tell | ch 26 a2:5032-5060 | "Next time, me 1st. Before your notebook. Before anybody." |
-| Dinner read | ch 26 a2:4990 area (cont. a2:5232) | Tells Kageyama only what he saw: Oikawa talked to each blocker; they watched Hinata's feet. Feeds Hinata's eyes-open request. |
+| Dinner read | ch 26 a2:4990 area (cont. a2:5232) | V2 (Dec 17, H-054/H-055): Nagi says only "One second before, from the bench. Too late to say."; Kageyama: "It was the right set." Hinata's eyes-open ask comes from his own memory. |
 | Face lesson | ch 27 a2:5433-5455 | Teaches Tanaka the chin/face trick. "Face lies if you make it." Works 1 or 2 times on good blockers, then hit the hand. |
 | SOUND READING | ch 27 a2:5565-5575; ch 28 a2:5769-5779 | Eyes shut: Tanaka's left arm is lower, "flatter sound... hits the bone." Thursday on stage he hears whose forearms; tells Ukai at once ("Tell Coach 1st"); Ukai: "I know. Working on it." |
-| Notebook 1st page | ch 28 a2:5849-5857 | *Hand up at the burning. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.* |
+| Notebook 1st page | ch 28 a2:5849-5857 | *Hand up when they go heavy. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.* |
 
 ---
 
@@ -201,9 +203,9 @@ Current: Power C, Jump B, Speed C, Stamina B, Reception D, Serve D, Block E, Set
 | Mio (agreed, "Deal"): if he does it and puts the hand up after, he tells her after "All of it. What it was like, and how long, and where it hurt." Otherwise she wins 5 puddings. | ch 26 a2:5176-5192 | |
 | Mio (NOT agreed): hurting yourself on purpose counts as quitting | ch 23 (cont. a2:4068) | open |
 | Doctor: 3 days no sport/screens; Wednesday fly test; MRI if depth not back or "if this happens again and lasts as long as today" | ch 25 a2:4773 | Dad, Mom, Sho |
-| Doctor (Wed): depth back, convergence "still a bit weak", no MRI for now, same-day scan if like Sunday; light practice from Monday, nothing hard till end of next week; screens 1 hour a day, not before bed; "Stop at the burning. Every time." Order: burning, pressure, depth. | ch 28 a2:5671-5693 | Mom, Sho, Ukai (by text a2:5731) |
+| Doctor (Wed): depth back, convergence "still a bit weak", no MRI for now, same-day scan if like Sunday; light practice from Monday, nothing hard till end of next week; screens 1 hour a day, not before bed; V2 (Dec 17, ch 36): a real follow-up exam; heavy eyes come first, so stop there. Order: heavy eyes, then a headache, then depth (Ganesh: never sting or burn). | ch 28 a2:5671-5693 | Mom, Sho, Ukai (by text a2:5731) |
 | Ukai text: *Kiyose's out till Thursday. Eyes. Doctor's orders. Nobody throw anything at his face.* | ch 27 (cont. a2:5587) | whole team |
-| Notebook page: Hand up at the burning / Tell Coach 1st / Build the map so I don't need the eye / Listen / Play all 3 sets | ch 28 a2:5849-5857 | Sho |
+| Notebook page: Hand up when they go heavy / Tell Coach 1st / Build the map so I don't need the eye / Listen / Play all 3 sets | ch 28 a2:5849-5857 | Sho |
 | Sho to Mio: "I can't promise I'll never do it again... If it's the last set of something, and it's the only way, I don't know what I'll do." | ch 26 a2:5172 | Mio |
 
 ---
@@ -230,7 +232,7 @@ Current: Power C, Jump B, Speed C, Stamina B, Reception D, Serve D, Block E, Set
 - **Seijoh girls (Mio POV):** "13's kind of scary." "He looks at people... Before the ball comes. He looks at everybody." (a2:3661-3663).
 - **Mio:** noticed the looking in April: at dinner before Dad speaks, Mom's hands in the morning, Mio when she lies "and it worked every time" (a2:3665); rubbing, blinking, hand to the net, word-you-can't-read, hand-first landing (a2:3669-3697); "He's lying" (his mouth, the February flu) (a2:3865-3869); "That's on purpose" (notebook against his nose, a2:4049); pinched the 3D fly; edamame for his eyes; door check "Knees, then arms."
 - **Dad:** "Dad, his eyes." "I know... I saw." thumb dented the newspaper (a2:3683-3687); head came up at "4"; "Tell her 4"; "You were good. In set 2."
-- **Mom:** "How will he know when to stop? Before it gets like Sunday." (a2:5683); "The burning," and waited (a2:5711).
+- **Mom:** "How will he know when to stop? Before it gets like Sunday." (a2:5683); "The heaviness," and waited (V2 ch 36).
 - **Doctor / nurse:** see section 7.
 
 **What nobody knows:** the ghost, the skeleton, the 0.2 s preview, that it fires on its own, that it can be pulled. Everyone else's model: Sho "looks too hard" / tired eye muscles. Oikawa alone knows something "strange" exists.
@@ -310,9 +312,9 @@ Current: Power C, Jump B, Speed C, Stamina B, Reception D, Serve D, Block E, Set
 1. **The eye fires on its own, about 1 blink (0.2 s) early, 1 player, the acting limb brightest.** It has fired on hitters, setters (hands), a server and a blocker, on court and from the bench. It can't be planned around (B:165, B:530). The one pull at 25-23 is the only exception and cost a nosebleed; it must stay rare, costly and secret.
 2. **Full awakening (on command, 0.5 s, about 3 reads a set) is Nationals vs Inarizaki** (B:47-51, B:531). No Emperor's Eye rank change in arc 3.
 3. **The eye stays secret.** Sho never learns the name (B:526). Nobody in-world knows about the ghost. Oikawa knows "something strange" with no name. Ukai, Mom, Dad, doctor think it's eye strain. Any new suspect (Ikkei, Kenma, Kuroo) gets a suspicion, not an explanation.
-4. **The cost order is fixed: burning, then pressure (thumb, fist, nail), then depth (in and out, doubled lines, flat faces), then nosebleed only when forced.** Burning can come from an uninvited full firing (a2:5697). Flickers (ch 14, 15, 18) have cost nothing.
+4. **The cost order is fixed (Ganesh, Dec 17): heavy eyes, then a headache (the mental pressure), then depth (double vision, then flat), with a stamina drop in the legs on high-intensity use; the nosebleed was the one overdo (ch 30 V2), a dry-air bleed the doctor separates from the eyes.** Never sting or burn. Heavy eyes can come from an uninvited full firing. Flickers (ch 14, 15, 18) have cost nothing.
 5. **Medical:** same-day MRI if it happens "like Sunday"; screens 1 hour a day, not before bed; convergence was "still a bit weak" on Wednesday. A 2nd Sunday-level episode = MRI, which is a big story event, not a throwaway.
-6. **Rules he has promised:** hand up at the burning (right hand flat, shoulder height), Ukai pulls him without questions in public, "especially" when winning; tell Coach 1st (before the notebook, before anyone); tell Mom the same day; tell Mio after, "all of it: what it was like, how long, where it hurt", or 5 puddings. In Tokyo, "same day" means a phone call.
+6. **Rules he has promised:** hand up when the eyes go heavy (right hand flat, shoulder height), Ukai pulls him without questions in public, "especially" when winning; tell Coach 1st (before the notebook, before anyone); tell Mom the same day; tell Mio after, "all of it: what it was like, how long, where it hurt", or 5 puddings. In Tokyo, "same day" means a phone call.
 7. **Reading rules:** "Don't run both"; "2 checks max" (setter's hands, then hitter, then commit the feet); "Don't ask it. Be ready for both."; "Move first. Correct after."; Ukai's "watch the feet" and "when all of them look good, that's him".
 8. **The eye is useless against a read blocker** (ghost = man, a2:1386). Kuroo, Lev, and Fukurodani's blocks are the map's job.
 9. **Meta Vision is at Scanning** (eyes-only, 2 checks in rally). Arc 3 is where it grows; "build the map so I don't need the eye" is the spine (B:758). Every rank change earned on the page; reader-only card.

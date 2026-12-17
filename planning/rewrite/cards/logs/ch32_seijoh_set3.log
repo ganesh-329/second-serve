@@ -1,0 +1,67 @@
+# Ch 32 (V2), Karasuno vs Seijoh, set 3. Canon: 31-33.
+# From the audit log (678 orders fit, no errors). Seijoh order Oikawa, Iwaizumi, Kunimi, Kindaichi, Hanamaki,
+# Matsukawa. H-052: Kunimi is back row from 12-13 to 13-14, so both his tells are back-row ones.
+# H-053: at 31-31 Kindaichi is back row ("gone before the block had left the floor").
+team A Karasuno
+team B Seijoh
+A: Daichi Tsukishima Kageyama Hinata Tanaka Asahi
+B: Matsukawa Oikawa Iwaizumi Kunimi Kindaichi Hanamaki
+libero A Nishinoya
+first B
+B ; server Matsukawa ; expect 0-1 ; note bookkeeping 4918
+B ; server Matsukawa ; expect 0-2 ; note bookkeeping
+A ; expect 1-2 ; note bookkeeping, Tsukishima to serve
+A ; server Tsukishima ; expect 2-2 ; note bookkeeping
+A ; server Tsukishima ; expect 3-2 ; note bookkeeping. KARASUNO AHEAD
+A ; server Tsukishima ; expect 4-2 ; note bookkeeping
+B ; server Tsukishima ; expect 4-3 ; note bookkeeping, Oikawa to serve
+fill 4-7
+check 4-7
+A ; server Oikawa ; expect 5-7 ; note Oikawa serves, Daichi passes, Tanaka kills
+B ; server Kageyama ; expect 5-8 ; note Seijoh side out on a quick
+server B Iwaizumi
+A ; server Iwaizumi ; expect 6-8 ; note 'Iwaizumi's serving'
+fill 8-10
+fill 11-12
+fill 12-13
+check 12-13
+# Karasuno timeout 1 at 12-13. Kunimi in the back row here.
+fill 13-14
+fill 15-15
+fill 16-17
+fill 16-19
+A ; expect 17-19 ; note Tanaka off the left, 'Karasuno had the serve back'
+server A Hinata
+sub A Yamaguchi for Hinata
+B ; server Yamaguchi ; expect 17-20 ; note into the tape. Noya in for Tsukishima
+sub A Hinata for Yamaguchi
+A ; expect 18-20 ; note 'Karasuno sided out first, at 18-20, and Tanaka went to serve'
+A ; server Tanaka ; expect 19-20 ; note Asahi down the line
+A ; server Tanaka ; expect 20-20 ; note Daichi's forearm
+B ; server Tanaka ; expect 20-21 ; note Hanamaki tip, Kunimi in the back row
+A ; expect 21-21 ; note Tsukishima quick
+A ; server Asahi ; expect 22-21 ; note ace off a shoulder. 'Karasuno ahead for the first time in the set'
+B ; server Asahi ; expect 22-22 ; note Iwaizumi
+A ; expect 23-22 ; note Daichi off the right
+B ; server Daichi ; expect 23-23 ; note 4692
+B ; expect 23-24 ; note ace on the end line. Karasuno timeout 2
+A ; expect 24-24 ; note Asahi into two blockers (back row here), then Tsukishima stuffs Kunimi
+B ; server Tsukishima ; expect 24-25 ; note Kunimi cross
+A ; expect 25-25 ; note Hinata plain quick
+B ; server Kageyama ; expect 25-26 ; note Iwaizumi line
+A ; expect 26-26 ; note Asahi high off the left
+A ; server Hinata ; expect 27-26 ; note Tanaka on the right. Seijoh timeout
+B ; server Hinata ; expect 27-27 ; note Oikawa's set from off the court
+server B Kunimi
+B ; server Kunimi ; expect 27-28 ; note off Tanaka's arms
+A ; expect 28-28 ; note Asahi high off the left
+B ; server Tanaka ; expect 28-29 ; note 4766
+A ; expect 29-29 ; note Tsukishima quick, Asahi to serve
+B ; server Asahi ; expect 29-30 ; note jump serve long
+A ; expect 30-30 ; note Daichi off the right
+B ; server Daichi ; expect 30-31 ; note Iwaizumi cross
+A ; expect 31-31 ; note H-053: Hinata's fast quick, gone before the block had left the floor (Kindaichi back row)
+B ; server Tsukishima ; expect 31-32 ; note 4784-4792
+server B Oikawa
+B ; server Oikawa ; expect 31-33 ; note 'Oikawa, with the ball under his arm', Hinata's quick blocked by three
+end
