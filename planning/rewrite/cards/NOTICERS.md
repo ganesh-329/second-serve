@@ -6,7 +6,7 @@ Each line is a clever or senior person reacting to what Nagi does. The 2.5 check
 |---|---|---|---|
 | 2 | Daichi | reads *Ace* aloud and laughs at "In a past life." | a laugh, not praise |
 | 3 | Suga | "That one toss" | one line |
-| 3 | Tanaka | "Who taught you that?" "You did. Just now." | a senior pleased with his own lesson |
+| 3 | Tanaka | "Huh." "That was kind of it." | a senior unsure how he feels about it |
 | 7 | Ennoshita (POV) | sees what Nagi is, and what it costs the bench | POV, private |
 | 8 | Daichi | "On your sixth day" (the reason he starts him) | reason, not praise |
 | 9 | Oikawa | looks the whole team over; Nagi sees him looking | no words to Nagi |

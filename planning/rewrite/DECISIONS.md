@@ -105,3 +105,8 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 ### Ch 2 (LIGHT), Dec 17
 - Applied: "He'd known it for a week" cut (H-002); two banned repeats removed (Tanaka's arms folded at the wall, hands on knees after the run); checker's fixes: "Nagi found" behind the gym (the "he" read as Tanaka), Satoshi's list split into plain sentences, the key sentence split, Suga biting his cheek at the wig, "The fifteen-year-old in him knew all of it.", two small decode fixes.
 - My call: Nagi's thought behind the gym ("If somebody ever put a set exactly where that kid's hand was going to be...") imagined the eyes-shut quick before Suga and Kageyama find it in the 3 on 3. Now "He didn't know yet what a team would do with a jump like that." The quick stays theirs.
+
+### Ch 3 (LIGHT), Dec 17
+- H-003: options were (a) Suga arrives at 5:10 and the lesson happens in front of him, (b) Suga cites only what he saw at 5:40, (c) Suga looked in at the toss and left them be. Chose (c): it gives Suga a want of his own (his serves, guessed from Tanaka's poker face) and a quiet cost ("He never got to his own serves."), and his later line cites the toss he saw.
+- Card errors fixed: "Early." "EARLIER THAN YOU." is ch 4's line; "Who taught you that?" "You did. Just now." was never in the book. The chapter keeps Tanaka's "Huh." "That was kind of it.", which avoids stacking praise beside Suga's. NOTICERS row updated.
+- H-106 (konbini near home), antenna definition cut (glossary), "hands on his knees" and "elbows on his knees" gone, "Nagi thought about what else to say" replaced with "Then Nagi gave the true reason, the simple one."
