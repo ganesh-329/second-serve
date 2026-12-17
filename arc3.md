@@ -4189,13 +4189,15 @@ Nagi went and sat on the edge of the stage with his legs hanging over, beside th
 
 ---
 
-He'd played a game like this once, three against three, on a Saturday in April in the Second Gymnasium at Karasuno. Hinata and Kageyama and Tanaka on one side. On the other, Tsukishima, Yamaguchi, and him. It was the day the eye had opened for the first time, a blink early on Hinata's first real quick, and he'd dug a ball nobody should have dug and stood there afterward on the floor without the faintest idea what had happened.
+In the last game that afternoon, a ball had come off Daichi's arms high toward the left, and Asahi had called it and gone. Hinata had gone too, from the middle, without calling anything. They met in the air. Asahi came down on his back with Hinata on top of him, and the ball hit the floor between them.
 
-Tonight Tsukishima was on the other side of the net from Hinata again, and Nagi was on the stage.
+Asahi sat up first and asked if Hinata was all right. Hinata said yes, and sorry, and he was already looking back at the spot where the ball had landed. Nagi had been at the end line, waiting to serve. Nobody said anything else about it.
+
+He'd played a game like this once, three against three, on a Saturday in April in the Second Gymnasium at Karasuno. Hinata and Kageyama and Tanaka on one side. On the other, Tsukishima, Yamaguchi, and him. It was the day the eye had come for the first time, on Hinata's first real quick, and he had stood in the back corner knowing where the ball would go while his legs didn't move. Later in the same game it had come again, and he'd dug a ball nobody should have dug, and lain on the floor afterward without the faintest idea what had happened.
 
 Akaashi set Hinata.
 
-It was a high set, the kind that hangs at the top and waits for you, and Hinata ran in under it from the left and went up, and up, with his eyes wide open. Nagi could see them from the stage. Hinata was looking at the net and at the three pairs of hands coming up across it: Kuroo's long careful ones, Lev's enormous wild ones, and Tsukishima's, quieter than both. It was the thing Hinata had shouted at Kageyama in the dark outside the gym three weeks ago, *I want to see what's in front of me*, and here it was in front of him, three people wide, and he could see all of it.
+It was a high set, the kind that hangs at the top and waits for you, and Hinata ran in under it from the left and went up, and up, with his eyes wide open. Nagi could see them from the stage. Hinata was looking at the net and at the three pairs of hands coming up across it: Kuroo's long careful ones, Lev's enormous wild ones, and Tsukishima's, quieter than both. It was what Hinata had been chasing since before the camp, the thing he'd asked Bokuto for at dinner: to fight in the air with his eyes open.
 
 He hit it as hard as he could, into the middle of them.
 
@@ -4209,7 +4211,7 @@ Akaashi's face didn't change. He walked over, picked up the ball and looked down
 
 Akaashi set him again. The wall went up. Hinata hit into it. The ball came down at his feet. Lev shouted with delight and Kuroo said "Nice, Lev," and Tsukishima came down off the block with his face shut, and Hinata picked himself up and went back to the left side, breathing hard, with his jaw set.
 
-The third time, before Akaashi could toss, Bokuto came over and crouched beside Hinata and said something, low, with his hands moving. Nagi was too far away to hear most of it. He heard the end, because Bokuto's voice never stayed low for long: "...like you're going to smash it right through their faces! And then you don't!" One of Bokuto's hands made a fist, and then opened, and pushed forward, slowly, soft.
+The third time, before Akaashi could toss, Bokuto came over and crouched beside Hinata and said something, low, with his hands moving. Nagi was too far away to hear it.
 
 Nagi looked away, at the moths going around the nearest light, and kept his eyes there until he heard Akaashi's hands on the ball.
 
@@ -4227,8 +4229,6 @@ He waited longer than he had all night. Then he went up, late and soft, with his
 
 Tsukishima came down off the block as calm as ever.
 
-Nagi breathed out.
-
 He watched from the stage, rally after rally. Hinata got stuffed again, and got up again. Bokuto shouted at Lev to jump higher, which made Lev jump later. Kuroo lay laughing on his back on the floor after a dig. The smell of old wood and cut grass came in through the windows that didn't shut.
 
 In the room with the monitors a good play had been a clip, something to cut and label and send to a coach by eight in the morning. He watched Tsukishima wait at the net again, a beat and then another beat, and go up late, and the ball come off his hands to Kuroo, and he didn't reach for a pen he didn't have.
@@ -4245,7 +4245,7 @@ Nagi passed him his bottle. Hinata sat up and drank half of it in one go and wip
 
 He looked over at Nagi, still breathing hard, with his hair stuck to his forehead in points.
 
-"Bokuto-san says everybody needs a weapon. A thing that's yours. His is everything, basically. He's like that." He held his own hand up in front of his face and looked at it, then closed it slowly and opened it again, the way Bokuto's hand had. "I'm getting mine tonight."
+"Bokuto-san says everybody needs a weapon. A thing that's yours. His is everything, basically. He's like that." He held his own hand up in front of his face and looked at it. "I'm getting mine tonight."
 
 He let the hand drop onto his chest.
 
@@ -4259,7 +4259,7 @@ He couldn't say the eye. He had said it out loud to nobody but Mio, and even Mio
 
 "I'm good at receive," he started, and stopped. Hinata was looking at him the way he looked at a ball he was about to hit.
 
-Nagi turned the bottle over in his hands. A moth landed on the back of his wrist and sat there, opening and closing its wings, and flew off again.
+Nagi turned the bottle over in his hands.
 
 "The bad ball," he said.
 
@@ -4267,7 +4267,7 @@ Hinata blinked. "Huh?"
 
 "When it's all gone wrong. No setter. Somebody has to hit it."
 
-Hinata stared at him for so long that the moths went around the light twice. Then his eyes went wide, slowly, all the way, the way they did at the top of a jump.
+Hinata stared at him. Then his eyes went wide, slowly, all the way, the way they did at the top of a jump.
 
 "That's the ace's ball," said Hinata.
 
@@ -4299,8 +4299,6 @@ Hinata landed and stared at it.
 
 "YOU DID IT!" Bokuto picked Hinata up around the middle and swung him in a circle. "THAT'S IT! THAT'S THE ONE!"
 
-On the stage, Nagi found he was grinning so hard his face ached.
-
 Tsukishima stood at the net and looked at the ball by the post, and then at Hinata, being swung around, and pushed his glasses up, and one corner of his mouth started to go up before he stopped it.
 
 ---
@@ -4323,9 +4321,7 @@ Nagi got down off the stage and walked onto the court and stood at the net in Ts
 
 Three against three. He looked across the net at them once, before the first serve, and found that once was enough.
 
-He'd dug Bokuto for five nights. He'd watched Akaashi set all week and paid him in Bokuto that evening. He'd known Hinata since the first week of school. Three people, and he knew all three by heart.
-
-At Seijoh, in June, he'd tried to hold all twelve, both sides, every hand, every foot, and his eyes had stopped working together. In Tokyo he'd held six in one look, only just. Here, there were only three, and the whole of the far court sat in his head without his reaching for it, the way your own room sits in your head in the dark.
+He'd dug Bokuto for five nights. He'd watched Akaashi set all week and paid him in Bokuto that evening. He'd known Hinata since the first week of school.
 
 He left the eye alone.
 
@@ -4339,7 +4335,7 @@ It was too tight to the net. Bokuto was there. Nagi went up into it with his who
 
 Akaashi was there. Of course Akaashi was there; he'd seen Nagi take the arm off, from all the way back. He dug it up, and Hinata ran under it and pushed it back over, and Kuroo dug that, and the rally went on, and on, the ball going over the net six times, until Bokuto finally hit one so hard it went through Lev's hands and into the curtain.
 
-0-3. Nagi stood at the net, breathing hard, and looked at the curtain, which had two dents in it now.
+0-3.
 
 He was late on Hinata.
 
@@ -4352,16 +4348,6 @@ Nagi got up off the floor.
 A few rallies later they'd rotated; Nagi was at the back now, behind Kuroo and Lev. He tried crossing Hinata out faster and was late again. The time after that, he gave up crossing Hinata out at all and just stood where Hinata had hit the last two, and Hinata hit it somewhere else, and Nagi sat down on the floor where the ball had landed and stayed there, looking at the spot, until Lev asked if he was all right.
 
 He dug two of Bokuto's, standing at the edge of Kuroo's shadow. He blocked nothing all game, and of the four balls he hit, one went in. The Owls won it 15-9, and Bokuto ran a lap of the half court with his arms out like an aeroplane.
-
-Kuroo came over and stood beside Nagi at the net post, getting his breath back, and watched Bokuto go around.
-
-"You're different tonight, notebook," said Kuroo.
-
-"Am I?" said Nagi.
-
-Kuroo tilted his head and looked at him sideways, trying to work out how. Then he gave up.
-
-"Dunno," he said, and went to drink.
 
 ---
 
@@ -4377,7 +4363,7 @@ He stood in the doorway with the corridor light behind him, the way he stood at 
 
 "Yes, Captain."
 
-They walked back across the dark grass in a bunch, Hinata in the middle, showing them the feint every few steps, the big swing and then the soft open hand at the top, pushing an invisible ball over an invisible block. Tsukishima walked at the edge with his hands in his pockets. When Hinata pushed the invisible ball for the sixth time, Tsukishima said, "We saw," in a tired voice, and Hinata did it a seventh time, at him, and Tsukishima's mouth went up at one corner again and straight back down.
+They walked back across the dark grass in a bunch, Hinata in the middle, showing them the feint every few steps, the big swing and then the soft open hand at the top, pushing an invisible ball over an invisible block. Tsukishima walked at the edge with his hands in his pockets. When Hinata pushed the invisible ball for the sixth time, Tsukishima said, "We saw," in a tired voice, and Hinata did it a seventh time, at him.
 
 The moon was high over the hill, small and white.
 
@@ -4386,18 +4372,20 @@ Tomorrow was the last day. Four games: Shinzen, then Nekoma, then Ubugawa, and F
 **Continuity (ch 49)**
 
 - Nagi POV, night 7 of the 8-day Shinzen camp, 9:40 to after 10:15. **No eye (left alone).** No status card.
-- **The canon 3v3 on a half court in the 3rd gym** (net posts dragged in): **Owls: Bokuto, Akaashi, Hinata. Cats: Kuroo, Lev, Tsukishima.** Bokuto: "OWLS versus CATS!" Lev: "Why are we cats?" Kuroo: "Because you're Nekoma. Keep up... Tonight he's a cat. Aren't you, Tsukki?" "Don't call me that." Nagi on the stage edge beside the dented curtain; notebook left in his bag.
-- **April echo:** the Saturday 3v3 at Karasuno (Hinata, Kageyama, Tanaka vs Tsukishima, Yamaguchi, Nagi), where the eye 1st opened on Hinata's 1st quick.
-- **Hinata's (canon, his):** eyes open, sees the 3 blockers ("*I want to see what's in front of me*", the fight two weeks ago, ch 43); stuffed ("a sound like a dropped book"); Akaashi: "Again?" "AGAIN!" Bokuto crouched and told him something (fist opening, pushing forward soft); Nagi looked away at the moths.
-- **Tsukishima's (canon, his):** Kuroo talking to him between rallies (flat hand); next rally Tsukishima waited and soft-blocked Bokuto up to Kuroo. Bokuto: "HEY! He WAITED!" Nagi breathed out. The monitors image: a good play was a clip; tonight "he didn't reach for a pen he didn't have."
-- **"What's yours?" (about 9:55):** Hinata on the stage with Nagi's bottle: "They blocked me every time. But I *saw* them do it... Bokuto-san says everybody needs a weapon... His is everything, basically... I'm getting mine tonight." Nagi can't say the eye; false start "I'm good at receive"; a moth on his wrist. **"The bad ball." "Huh?" "When it's all gone wrong. No setter. Somebody has to hit it." "That's the ace's ball." "Yes." "I want that ball too!... I'm going to be the ace!... we can't *both* have it!"** Nagi didn't answer. Bokuto: "OWLS! BACK! NOW!" Hinata pointed at Nagi, running backward.
-- **Hinata's feint (in the canon 3v3, Hinata's moment): Tsukishima waited "a beat longer, the way he had for Bokuto"; the feint went over his late block into the empty place between Tsukishima and Kuroo; Kuroo dived too late.** "I DID IT! BOKUTO-SAN!" "THAT'S THE ONE!" Tsukishima's mouth corner. Nagi grinning on the stage.
-- **The decider (invented):** Tsukishima: "I'm done for tonight." Bokuto (2 games to 2): "13! You're a cat now!" Tsukishima: "Go on. He won't shut up otherwise." **Nagi takes Tsukishima's place, across from Hinata.** "Three people, and he knew all three by heart." (Seijoh 12, Tokyo 6.) **He left the eye alone.** Rallies: Kuroo into Bokuto's block 0-1; Akaashi kept serving: his next serve off Lev's arms into the net, 0-2; **Nagi passes Akaashi's float (feet first), Lev's tight set, Nagi takes the arm off and rolls it deep; Akaashi digs it (saw the arm come off); long rally; Bokuto through Lev's hands into the curtain (2nd dent), 0-3. (No out-of-system kill: saved for ch 52-53.)** Late on Hinata every time ("HA!"); a few rallies later rotated to the back; sat on the floor looking at the spot ("Lev asked if he was all right"). **2 Bokuto digs at the edge of Kuroo's shadow; 0 blocks; 1 of 4 swings in. Owls won 15-9;** Bokuto's aeroplane lap. **Kuroo: "You're different tonight, notebook." "Am I?" "Dunno."**
+- **The canon 3v3 on a half court in the 3rd gym** (net posts dragged in): **Owls: Bokuto, Akaashi, Hinata. Cats: Kuroo, Lev, Tsukishima.** Bokuto: "OWLS versus CATS!" Lev: "Why are we cats?" Kuroo: "Because you're Nekoma. Keep up... Tonight he's a cat. Aren't you, Tsukki?" "Don't call me that." Nagi on the stage edge beside the dusty red curtain; notebook left in his bag.
+- **NEW canon beat (Dec 17, card):** in the last afternoon game Asahi called a high ball toward the left and went; Hinata went too from the middle without calling; they met in the air; Asahi asked if Hinata was all right; Hinata said yes, and sorry, already looking back at the spot. Nagi at the end line waiting to serve. "Nobody said anything else about it." (Theirs; it sets up Hinata's "I want that ball too!")
+- **April echo (H-085):** the Saturday 3v3 at Karasuno (Hinata, Kageyama, Tanaka vs Tsukishima, Yamaguchi, Nagi): the eye came for the first time on Hinata's first real quick and his legs didn't move (the freeze); later in the same game it came again, the dig, and he lay on the floor.
+- **Hinata's (canon, his):** eyes open, sees the 3 blockers (H-086: "what Hinata had been chasing since before the camp, the thing he'd asked Bokuto for at dinner: to fight in the air with his eyes open"; Nagi never heard the ch 43 fight); stuffed ("a sound like a dropped book"); Akaashi: "Again?" "AGAIN!" Bokuto crouched and told him something; Nagi was too far away to hear it and looked away at the moths.
+- **Tsukishima's (canon, his):** Kuroo talking to him between rallies (flat hand); next rally Tsukishima waited and soft-blocked Bokuto up to Kuroo. Bokuto: "HEY! He WAITED!" The monitors image: a good play was a clip; tonight "he didn't reach for a pen he didn't have."
+- **"What's yours?" (about 9:55):** Hinata on the stage with Nagi's bottle: "They blocked me every time. But I *saw* them do it... Bokuto-san says everybody needs a weapon... His is everything, basically... I'm getting mine tonight." Nagi can't say the eye; false start "I'm good at receive". **"The bad ball." "Huh?" "When it's all gone wrong. No setter. Somebody has to hit it." "That's the ace's ball." "Yes." "I want that ball too!... I'm going to be the ace!... we can't *both* have it!"** Nagi didn't answer. Bokuto: "OWLS! BACK! NOW!" Hinata pointed at Nagi, running backward.
+- **Hinata's feint (in the canon 3v3, Hinata's moment): Tsukishima waited "a beat longer, the way he had for Bokuto"; the feint went over his late block into the empty place between Tsukishima and Kuroo; Kuroo dived too late.** "I DID IT! BOKUTO-SAN!" "THAT'S THE ONE!" Tsukishima's mouth corner.
+- **The decider (invented):** Tsukishima: "I'm done for tonight." Bokuto (2 games to 2): "13! You're a cat now!" Tsukishima: "Go on. He won't shut up otherwise." **Nagi takes Tsukishima's place, across from Hinata.** Once was enough: he'd dug Bokuto five nights, watched Akaashi all week, known Hinata since the first week of school. **He left the eye alone.** Rallies: Kuroo into Bokuto's block 0-1; Akaashi kept serving: his next serve off Lev's arms into the net, 0-2; **Nagi passes Akaashi's float (feet first), Lev's tight set, Nagi takes the arm off and rolls it deep; Akaashi digs it (saw the arm come off); long rally; Bokuto through Lev's hands into the curtain, 0-3. (No out-of-system kill: saved for ch 52-53.)** Late on Hinata every time ("HA!"); a few rallies later rotated to the back; sat on the floor looking at the spot ("Lev asked if he was all right"). **2 Bokuto digs at the edge of Kuroo's shadow; 0 blocks; 1 of 4 swings in. Owls won 15-9;** Bokuto's aeroplane lap.
 - **Daichi at 10:15: "Lights out was at ten."** Hinata: "I did a feint! A real one! Over Tsukishima!" "Tell me tomorrow. Bed... You too, Kiyose." Walk back: Hinata's invisible feint; Tsukishima: "We saw." Tomorrow (day 8): **Shinzen, Nekoma, Ubugawa, Fukurodani last. Karasuno winless all week.**
 - Ace path: "The bad ball... Somebody has to hit it." / "That's the ace's ball." Hinata wants it too (healthy rivalry). Nagi's roll shot vs Bokuto.
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (9:40, 9:55, 10:15), Bokuto's jersey-number shout ("13!") and scores (0-1, 0-2, 0-3, 15-9). Line edits: "Somebody had dragged the net posts in" (was "net standards"); "\"Don't call me that,\" said Tsukishima." (was "to the net"); "\"Water,\" said Hinata." (the second "to the ceiling" cut; the first, "\"AGAIN!\" said Hinata, to the ceiling", stays); "his chest heaving" (was "chest going like a bellows"); "Hinata bounced off the stage and ran." (was "as if it had thrown him"); on the feint "Tsukishima waited a beat longer, the way he had for Bokuto" (was "the way Kuroo had told him": Nagi never heard what Kuroo said); "A few minutes later Tsukishima came down" (was "10 minutes later", which made his fifteen minutes of leaving impossible before 10:15); the decider's second rally "Akaashi's next serve went off Lev's arms into the net. 0-2." (was "Lev served into the net": the Owls won the first rally, so they kept the serve); "A few rallies later they'd rotated" (was "They'd rotated by the next rally": the Cats only rotate after winning a rally on the Owls' serve). Score, Nagi's numbers and the result unchanged.
 - The eye is grounded (Dec 4 rule): the eye doesn't fire in ch 49 ("He left the eye alone."). The April memory says only that the eye "opened" a blink early on Hinata's first real quick (ch 5); "three people, and he knew all three by heart" and "the whole of the far court sat in his head" are the map, not the eye. "His eyes had stopped working together" at Seijoh is the physical cost (ch 30). No image, no "ghost". Crossing out (Ikkei's tool) is named as such.
 - Cultural and volleyball first uses: "feint" is new to the book here (Hinata's "I did a feint!"); the walk back explains it in the scene ("the big swing and then the soft open hand at the top, pushing an invisible ball over an invisible block"). Already explained earlier, not glossed again: futons, -san, -senpai, float, roll (ch 14's roll shot), dig, soft block (shown on the ch 48 tape; ch 49 shows it again without the name), Kuroo's shadow (ch 46), crossing out (ch 44), the bad ball (said here in Nagi's own words).
+- **Dec 17 gate cuts (invented beats):** the overheard end of Bokuto's feint lesson and Hinata's hand echo (two clues for the feint); "three people wide"; "Tonight Tsukishima was on the other side..."; "Nagi breathed out."; the moth on his wrist and the moths going around twice; Nagi grinning on the stage; the Seijoh 12 / Tokyo 6 / room-in-the-dark chain; the curtain's two dents (the ch 46 dent is cut); Kuroo's "You're different tonight, notebook"; Tsukishima's second mouth corner on the walk back.
 - Next: Ch 50 "4 into 1" (Nagi): day 8, game 1 vs Shinzen: **Karasuno's 1st win of the camp, 25-23 (user approved flip)**; Nagi as the all-rounder (the dig, the call, the serve at the right man); eye and map agree on Shinzen's setter; **Tanaka finishes it.** 1 line of the ace.
 - Medium editorial pass (Dec 10): filler gestures trimmed (glasses on arrival, ball turned in hands, hands on knees, Daichi's folded arms, "walked back to his spot"), fragment runs joined into full sentences, the "faster than" triple and the "crossed out faster / still late" turn rewritten, one hedge cut, a few unclear lines made plainer (Tsukishima's mouth corner, Nagi's feet-first pass); every quoted line above, every score and Nagi's numbers untouched.
 
