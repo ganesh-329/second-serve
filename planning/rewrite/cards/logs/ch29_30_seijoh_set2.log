@@ -9,7 +9,7 @@ A: Tsukishima Kageyama Hinata Tanaka Asahi Daichi
 B: Matsukawa Oikawa Iwaizumi Kindaichi Kunimi Hanamaki
 libero A Nishinoya
 first A
-A ; server Tsukishima ; expect 1-0 ; note Hinata's silent quick, 'Kindaichi was across from him'. Kindaichi is at 4 here
+A ; server Tsukishima ; expect 1-0 ; note Iwaizumi's cross dug by Daichi, then Hinata's silent quick, 'Kindaichi was across from him'. Kindaichi is at 4 here
 B ; expect 1-1 ; note Iwaizumi off the left, Seijoh sides out. Iwaizumi is at 3 here
 A ; server Oikawa ; expect 2-1 ; note the plain quick (H-038: Oikawa's quiet first serve, Daichi passes, Nagi notices the test)
 server A Kageyama
@@ -34,7 +34,7 @@ A ; server Asahi ; expect 14-12 ; note WITNESS
 B ; server Asahi ; expect 14-13 ; note WITNESS side-out
 A ; expect 15-13 ; note WITNESS side-out
 B ; server Daichi ; expect 15-14 ; note WITNESS side-out
-B ; server Matsukawa ; expect 15-15 ; note H-039: a front-row hitter (Oikawa at 2, Iwaizumi, Kindaichi in front), 'Oikawa was in position two now, front right'
+B ; server Matsukawa ; expect 15-15 ; note H-039: Oikawa at 2 dumps the second ball behind Hinata, 'Oikawa was in position two now, front right'
 B ; server Matsukawa ; expect 15-16 ; note WITNESS
 A ; expect 16-16 ; note WITNESS side-out
 A ; server Tsukishima ; expect 17-16 ; note WITNESS

@@ -323,3 +323,13 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Kept Tanaka's "I wasn't playing right... That's on me." (canon) and Suga's set-break speech (canon, his voice).
 - Kept the two scanner doublets ("flat and low", "easy and low"): they describe real balls.
 - The joust toss now goes "out past Tanaka": Hinata is in the back row at 11-20.
+
+### Ch 29 (One finger, REVISE)
+- H-042: Suga, not Ennoshita, asks Kageyama "Do you do that for anybody else?" and adds "Ask them. Tsukishima first. He won't tell you unless you ask." Options weighed: cut the questions and let Kageyama go after watching Suga; keep Ennoshita. Chosen: Suga, because the wiki gives the advice to him, and it makes his sleeve grip and "He's never done that" his payoff.
+- H-038: Oikawa's first serve is a low easy float at Daichi; he watches Daichi, not the quick. Chosen over a hard serve because it plants the probing that Ukai's bait plan answers at 17-20.
+- H-039: Kunimi's tip moves to 10-8 (both front); Ennoshita's line becomes "He only does that when it's close." 15-15 is Oikawa's dump from position two, which also gives Nagi's "position two, front right" a reason on the page.
+- Legality found in drafting: rally 1 Hanamaki was back row (now Iwaizumi); 10-9 and 12-12 Iwaizumi now "from the back row".
+- Seam: cut ch 29's repeat of ch 28's last paragraph ("Four lines...", "two minutes left").
+- Checker (REJECT, four musts, all fixed): Suga's untagged "You don't yell for me."; two turns around Oikawa's serve; "stopped seeing the score as numbers... saw it as rotations"; three and-chains. Nice-to-haves taken: "seen before anybody that Seijoh were reading the calls"; a line for 4-1 to 8-4 and the reason for Seijoh's time-out; Tanaka down to one capital-letter shout; the decoy explanation cut; Ukai's temple tap cut (lighter praise); "almost said it was later" gets its reason.
+- Kept: the "Somebody else" lines in the Satoshi paragraph (his voice, the reason he speaks up); "Let him spend a few on somebody else's" (a reason, not a motto); the 120 yen notebook (one concrete detail).
+- "Please let me borrow it" became "your place" for a first-pass read; KNOCK_ON #13.

@@ -89,4 +89,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Ch 25 "Iron Wall" (REVISE): H-032 and H-034, Nagi's ask at 3-2 with Ukai's reason, eye cost, 12-6 to Tanaka; log passes (7660ad9).
 - Ch 26 "Ace" (LIGHT): H-031 hallway line, H-033 and H-034, the motto named as Tanaka's, noticers trimmed; logs pass (4e9dcbf).
 - Ch 27 "Scouting Seijoh" (LIGHT): KNOCK_ON #11 (the chin), H-036 wording, Asahi from the back row, slogan screen on Ukai, Oikawa credits the coach; log passes (cd21f58). Arc 3 slogan sweep added to prompt 05 (Step 1b) and KNOCK_ON #12 (cd21f58); logs and card plan (9652ed6).
-- Ch 28 "Set 1" (LIGHT): H-027, H-037; every rally made explicit and legal in the log; slogan screen on Ukai; Tanaka's "tell me after. Not now." (this commit).
+- Ch 28 "Set 1" (LIGHT): H-027, H-037; every rally made explicit and legal in the log; slogan screen on Ukai; Tanaka's "tell me after. Not now." (cc6a88c).
+- Ch 29 "One finger" (REVISE): H-038 (Oikawa's quiet first serve), H-039 (Kunimi's tip at 10-8, Oikawa's dump at 15-15), H-040 notes, H-041 ("next rotation"), H-042 (Suga gives Kageyama the questions); ch 28 seam fixed; KNOCK_ON #11 checked; Iwaizumi made legal at 1-0, 10-9, 12-12; log passes (this commit).
