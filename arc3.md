@@ -360,16 +360,6 @@ Somebody at the far end of the gym looked up. It was Kageyama. He looked down ag
 
 "Put him down," said Ukai. "He's sixteen, he can walk." Then, as Hinata slid down Tanaka's back: "Happy birthday. Warm up."
 
-Kageyama warmed up at the far end, and set for Asahi, and didn't come near.
-
-After practice, when the gym was half empty, Hinata went to the bench for his bag. On top of it, standing up straight, was a carton of milk. It was the kind from the vending machine in the first-year corridor, still cold enough that the outside of the carton had gone wet.
-
-Hinata looked at it. Then he looked across the gym.
-
-Kageyama was sitting on the floor by the door with one shoe in his lap, tying the laces, very carefully, as if they were the only thing in the building.
-
-Hinata held the carton in both hands. Then he put it into the side pocket of his bag, upright, so it wouldn't spill, and zipped the pocket shut. Then he picked up the crown from the bench and put it on again, and went out.
-
 ---
 
 On Saturday Dad took him to the clinic.
@@ -444,7 +434,7 @@ Takeda-sensei smiled at them, all five, holding their pages.
 - **Mon Jun 18:** Ukai stops asking; his column of ticks; Nagi counts two wrong; Narita bends his knees after the ball is on its way down, Asahi before. Hinata alone at the wall, Kageyama setting Asahi; water at the same time, drinking facing opposite ways.
 - **Tue Jun 19, Kinoshita (H-107):** "The calls you do in the drill. Could you do mine?... You throw, I pass, you tell me what it was." "For Tokyo?" **"Not for the matches. For me."** Nagi only calls ("Short." "Short. Left." "Short. Higher, though."); Kinoshita finds the flat arms himself (hands pressed together). Last ball but one on the spot. "One. Same time Thursday?"
 - **Wed Jun 20:** one wrong call, Kinoshita's (called short, came good: he'd pressed his hands flat). Ukai folds the tally sheet into the back of the clipboard and never shows it (UKAI).
-- **Thu Jun 21, Hinata turns sixteen** (SIDE_STORIES): group chat 6:02 *I'M SIXTEEN* with fourteen exclamation marks and a rice bowl with a candle; Noya fireworks; Tanaka *HINATA!!! A MAN!!!*; Suga a cake; Daichi *Happy birthday. Practice is still at 4.*; Kageyama nothing. Tanaka's crown from a family-size box of chocolate sticks, *FAMILY SIZE*: "KING FOR A DAY!" (Kageyama looks up, then down). Tanaka carries Hinata around the gym on his shoulders. Ukai: "Put him down. He's sixteen, he can walk... Happy birthday. Warm up." **Kageyama's milk** (vending-machine carton, still cold) on Hinata's bag; Kageyama tying a shoe by the door; Hinata puts it upright in his bag's side pocket, unopened, puts the crown back on and goes. They are still not speaking.
+- **Thu Jun 21, Hinata turns sixteen** (SIDE_STORIES): group chat 6:02 *I'M SIXTEEN* with fourteen exclamation marks and a rice bowl with a candle; Noya fireworks; Tanaka *HINATA!!! A MAN!!!*; Suga a cake; Daichi *Happy birthday. Practice is still at 4.*; Kageyama nothing. Tanaka's crown from a family-size box of chocolate sticks, *FAMILY SIZE*: "KING FOR A DAY!" (Kageyama looks up, then down). Tanaka carries Hinata around the gym on his shoulders. Ukai: "Put him down. He's sixteen, he can walk... Happy birthday. Warm up." The scene ends on Ukai's line. Kageyama gives Hinata nothing (a milk-carton gift was cut Dec 17 at Ganesh's ask; never restore it). They are still not speaking.
 - **Sat Jun 23, clinic with Dad** (FAMILY; third visit; Mom has a work meeting): the golf program with the sound off. Dad opens each magazine at the back (three, the third about gardening). Chart, light, pen; ruler card **five centimeters** (ch 36: eight). "My daughter times him." "Then thank your daughter." **"Full practice from Monday. Same rule as before. When they go heavy, you stop."** No more visits unless something changes. Dad bows low. In the car: "The puzzles are at the back. Somebody's always done them already." "Then why do you read them?" "To see if they got them right... Two wrong in the gardening one."
 - **Mon Jun 25, first full practice:** hitting drill on the wing, Kageyama setting: long by a meter (three weeks off took the timing out of his legs), the tape, then down inside the line; Tanaka: "THERE he is." His eyes never go heavy. Ukai holds up his own flat hand at the water break (the hand-up rule, ch 34). Out of the gym at seven: **the first cicada**, in the cherry tree by the bike shed (WORLD).
 - **Hook:** Takeda-sensei (teaches Japanese) wrote a one-page Classical practice paper, ten questions; gives one each to Tanaka, Noya, Hinata, Kageyama and Nagi: fifteen minutes, sit it with somebody who can mark it, tell him the number. It begins *Ima wa mukashi*. "When?" (Tanaka) **"Tomorrow."**
