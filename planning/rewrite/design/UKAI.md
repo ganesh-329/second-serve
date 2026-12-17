@@ -36,7 +36,7 @@ The rule for a fix: one line, in Ukai's voice, said where it happens. Ukai is sh
 | 15 | Hinata to middle blocker | Yes ("He's built like a middle schooler") | None |
 | 16 | Pulls Nagi out for water | Implied (Nagi reads it as a rest given without saying so) | None; Ukai's silence is the point |
 | 16 | "Kiyose. Bench. You go in when I say." | **No** | "Five good passes in nine. My starters pass. When something breaks, you're what I put in." The clipboard tally is on the page just before |
-| 18 | In for Tanaka at 13-11, "Receive first, then swing" | Implied | Add the clause: "Yaku's serving at Tanaka. Take the pass off him." |
+| 18 | In for Tanaka at 13-11, "Receive first, then swing" | Implied | Add the clause: "Yamamoto's serving at Tanaka. Take the pass off him." (Yaku is the libero and can't serve; the page has Yamamoto serving) |
 | 18 | Out at 14-15 | **No** (the freeze) | "Sit. Breathe. You're going back on." The promise is what he keeps in set 2 |
 | 19 | Set 2, same call | Yes (faith in his own call) | None |
 | 19 | In for Asahi at 18-16 | Yes ("Kuroo's in front.") | None |

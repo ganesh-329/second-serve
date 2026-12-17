@@ -82,3 +82,17 @@ Dec 17, later, Ganesh: "Chapters and webnovels are intricately binded. If chapte
 - GENIUS_GAP.md had two wrong dates (ch 8 is April 10, not April 21; ch 20 is May, not June). Fixed.
 - Webnovel estimate about 112 files: a chapter keeps its current file count when it still fits 1,200 to 2,600 words a file; otherwise it is split into files of up to about 2,500. Exact cuts are prompt 06's job.
 - Old-to-new numbers: old 1 to 15 stay; NEW 16; old 16 to 36 become 17 to 37; NEW 38; old 37 to 52 become 39 to 54; Arc 4 starts at 55. Design files other than the map keep old numbers where they say so; the book's own headings move in one commit at the end of the Arc 1 run, so the book never has two chapters with one number.
+
+## Prompt 05, Arc 1, step 1: chapter cards (Dec 17)
+Corrections found while carding, my calls (none changes a fact later chapters rely on except item 1, which restores the old one):
+1. Camp dates stay May 2 to 6 (canon, SPINE, arc2.md's "camp May 2 to 6", ch 22's Sundays). The design's "the camp starts April 30" and "May 1 and 2 walk to class" were wrong. In 2012 only Wednesday, May 2 is a school day inside the camp, so H-022 becomes one school day: bags to the lodge, morning practice, the walk to class in tracksuits with wet hair, Hinata asleep in homeroom, back at four. Fixed in CHAPTER_MAP_V2.md (line 9, ch 17 row, H-022 row) and WORLD.md.
+2. Ch 11: Mom's promised sekihan ("We'll have sekihan tomorrow", ch 10) is served at breakfast the next morning, with Mio's new bet on the table. The design's "a day late, kept under a cloth" would make a fourth covered plate (ch 2, 3, 16, 20 already have one), and sekihan is a morning dish anyway. Map and H-011 row updated.
+3. Ch 20 door frame: "It's not May yet." can't be said on May 6. Dad takes the pencil out of the drawer (ch 2 put it there, not on a shelf); Nagi: "Give it till June." Dad puts it back. "Mm." This sets up *187. Jun.* in ch 37. Map and FAMILY.md updated.
+4. H-026 fix text used a banned repeat ("went back to his spot"). New text: "Nagi stayed at the net on the left, in Asahi's spot." Map updated.
+5. UKAI.md's ch 19 reason said "Yaku's serving at Tanaka". Yaku is Nekoma's libero and can't serve (2009-12 rules), and the page has Yamamoto serving. Now "Yamamoto's serving at Tanaka. Take the pass off him." UKAI.md updated.
+6. Ukai's bench line ("Kiyose. Bench. You go in when I say." and its reason "Five good passes in nine...") is in old ch 17, so it stays in new ch 18, after the tally on the last camp afternoon. The map's ch 17 row mentions "the bench reason"; ch 17 keeps only the receive drill.
+7. Ch 17's wall count: Mio can't read his notebook over the phone. In ch 16 Nagi pencils each night's count on the side wall by the gas meter; in ch 17 Mio reads 171 off the wall. The exact handover is settled at the ch 17 scene plan (2.2).
+8. Ch 16 home: the covered plate with Mom's note *Before the bath.* stays (Ganesh named it); Mom's exam book is not shown before ch 23, as FAMILY.md plans.
+9. Kenma never holds the ball (rule 9.2.2, MAT1-05): he gets under it late and holds his hands up a beat before it arrives. The notebook line becomes *He waits 1 beat to make me look.*
+10. Ch 20 club room (H-027 knock-on): Tanaka no longer asks for "the foot thing"; the line shot stays his own wish.
+Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eight rotation logs, all clean, NOTICERS.md). Knock-ons for later arcs: planning/rewrite/KNOCK_ON.md.

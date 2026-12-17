@@ -1,0 +1,42 @@
+# Ch 8, Karasuno vs Seijoh practice match, set 1 (arc1.md 3451-3597).
+# Rewrite card copy (Dec 17): H-006 moves the 4-9 and 5-10 blocks to Matsukawa, front middle at Seijoh rotation 3.
+# Karasuno lineup from the ch 8 Continuity notes (arc1.md 3674): Nagi P1, Hinata P2,
+# Kageyama P3, Tanaka P4, Tsukishima P5, Daichi P6. No Karasuno libero.
+# Seijoh's order is not on the page. Placeholder [unsure]: the order that fits every
+# set 2 anchor, with Kindaichi in the middle front at the start (he blocks at 0-3).
+# Seijoh's libero (Watari) is left out: the text gives no swaps.
+team A Karasuno
+team B Seijoh
+A: Nagi Hinata Kageyama Tanaka Tsukishima Daichi
+B: Iwaizumi Yahaba Kindaichi Kunimi Hanamaki Matsukawa
+first B
+
+B ; expect 0-1 ; note Hinata cuts in front of Daichi
+B ; expect 0-2 ; note THEY'RE HUGE
+B ; expect 0-3 ; note Kindaichi slides from the middle and stuffs Tanaka
+A ; expect 1-3 ; note Tanaka tools Kindaichi
+B ; server Hinata ; expect 1-4 ; note Hinata's soft serve, Kindaichi quick
+# Prose: Nagi is front left and Kageyama comes from the back row at 4-8,
+# so Karasuno has rotated three times and Seijoh serves.
+fill 4-7
+B ; server Tanaka ; expect 4-8 ; note Tanaka serves, Seijoh sides out (Continuity notes)
+rot A Tanaka Tsukishima Daichi Nagi Hinata Kageyama
+B ; expect 4-9 ; note Seijoh serving to Daichi, Nagi front left, late, into Matsukawa's hands (H-006: Seijoh's other middle)
+B ; expect 4-10
+A ; expect 5-10 ; note Nagi tools Matsukawa's outside hand (H-006)
+A ; server Tsukishima ; expect 6-10
+B ; server Tsukishima ; expect 6-11
+fill 6-14
+A ; expect 7-14 ; note side-out (Continuity notes only)
+server A Daichi
+B ; server Daichi ; expect 7-15
+fill 7-17
+B ; expect 7-18 ; note the long rally, Daichi at P1, number 4 past Kageyama
+fill 7-20
+A ; expect 8-20 ; note side-out (Continuity notes only)
+A ; server Nagi ; expect 9-20 ; note (Continuity notes only)
+B ; server Nagi ; expect 9-21 ; note Nagi nets (Continuity notes only)
+fill 9-24
+A ; expect 10-24 ; note Tanaka off the block makes it 10-24 (H-007)
+B ; server Hinata ; expect 10-25 ; note Hinata's serve into the back of Kageyama's head
+end
