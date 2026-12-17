@@ -283,3 +283,12 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Ch 21: Daichi's "Lose once, and the summer's over." is now "If we lose one, that's it." (his look at Suga and Asahi carries the weight).
 - Ch 22: Shimada's "Last one, then. Make it count." is now "One more, then."
 - Kept, judged in the scene: Ukai's "Don't be good at things I didn't teach you," (a grumble, the joke is that he's annoyed, and he follows it with plain orders); Tanaka's "Foot lies. Hand tells the truth." (his own coined motto, and he says himself it doesn't work yet; Ganesh kept it through every pass, KEEP.md ch 34); Takeda-sensei's two speeches before Tokonami (his canon register, and Nagi deflates the second: "Then it's a short page!"); Tanaka's "That's the smell of the prelims. Breathe it in." (comic, after Hinata's grandpa line); Suga's "If it didn't bother me, I wouldn't be ready, would I?" (an answer in a conversation, not a motto).
+
+### Ch 25 "Iron Wall" (REVISE)
+- **H-032:** Aone serves after 4-3 and plays three turns in the back row; the number 1 blocks Asahi at 5-4; Hinata and Aone back at the net at 7-5 and 7-6; time-out at 10-6; after it 11-6 held jump, the needle, 12-6, 12-7 fake and cut, 12-8 arrivals, 12-9.
+- **H-034:** Date Tech rotation line in the Continuity block.
+- **Nagi's ask (UKAI):** at 3-2, "Not against that block, and not with those arms. He'd stuff you all day." then "He's reading." The second ask at 5-4 is cut; Takeda-sensei asks about pulling Asahi instead and Ukai keeps his reason.
+- **12-6 to Tanaka (log: Asahi back row).** Canon's first Asahi kill off the decoy moves to the 13-9 pipe (ch 26). Kageyama's choice and Hinata's run own the point; Nagi's tip ("The left side.") is never confirmed, and Tanaka's roar is for Daichi's dig.
+- **Eye cost:** heavy eyes for a few rallies (Dec 17 rule). The eye beat now says once that knowing came in the same blink as the move (checker MUST).
+- **Checker notes taken:** Date Tech's time-out shown on their whiteboard, not overheard across the court; "You're so fast!" in normal case; chained sentences split; "The blocker stood listening"; Tanaka's ball goes in at the sideline, not into the railing (ch 26's pipe keeps the balcony bounce); Shimada's line no longer has a narration sentence inside it.
+

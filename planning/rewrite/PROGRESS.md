@@ -85,4 +85,5 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Ch 22 "Don't wave goodbye" (LIGHT): KNOCK_ON #1 (Yamaguchi set the bus stop himself), H-028, the jump float new to Nagi's arm; checker found no must-fix (f68dc42).
 - Ch 23 "Fly" rewritten (REVISE): Tsukishima's blocking drill ("So are your eyes."), Ukai at Sakanoshita, Mom's July exam on the eve; KNOCK_ON #11 for ch 27 (4872cd8).
 - Ch 24 "First Official Serve" (LIGHT): Ukai's "Same six", the sub's reason on the page, H-029 sighting matched to ch 25, H-030; logs pass (360c0d7).
-- Slogan fix (Ganesh, Dec 17): ch 24 Ukai's circle in plain instructions; ch 21 Daichi and ch 22 Shimada lines plainer; rule in CLAUDE.md; ch 21 to 24 screened (this commit).
+- Slogan fix (Ganesh, Dec 17): ch 24 Ukai's circle in plain instructions; ch 21 Daichi and ch 22 Shimada lines plainer; rule in CLAUDE.md; ch 21 to 24 screened (53453ac).
+- Ch 25 "Iron Wall" (REVISE): H-032 and H-034, Nagi's ask at 3-2 with Ukai's reason, eye cost, 12-6 to Tanaka; log passes (this commit).
