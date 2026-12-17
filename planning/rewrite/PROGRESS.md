@@ -31,3 +31,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Step 2.2: audit/KNOWLEDGE.md, fact ledger and 9 findings (3 confirmed, 3 unexplained; no Major; overheard talks checked, none unearned) (this commit).
 - Step 2.7: audit/THREADS.md, 40 threads tracked and 8 findings (2 confirmed, 3 dropped with no plan) (this commit).
 - Step 2.5: audit/CANON.md, canon results and every canon event touched, 25 rows (8 confirmed, 2 unexplained; 3 Major: Tanaka's foot-says-cross, Kageyama's set 2 read, the Shinzen win; voices hold) (this commit).
+- Step 2.6: audit/NAGI.md, eye, ace line, praise, asks, numbers and Satoshi checks, 9 findings (4 confirmed, 5 unexplained; 1 Major) (this commit).
