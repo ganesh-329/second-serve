@@ -1,0 +1,113 @@
+23088 order(s) of the unknown rallies fit every check (counted up to 1000). The first one:
+
+A = Karasuno, B = Shinzen. Positions are 1 (server) to 6.
+Start 6-7, Karasuno serves first, set to 25.
+
+        line 12: libero Karasuno: Nishinoya in for Hinata (position 5)
+  1. A Nagi         serves, A wins     7-7  arc3.md:4237-4239 float at the RS hitter in the front row
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Nishinoya 6:Daichi
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+  2. A Nagi         serves, A wins     8-7  (filled)
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Nishinoya 6:Daichi
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+  3. A Nagi         serves, A wins     9-7  (filled)
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Nishinoya 6:Daichi
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+  4. A Nagi         serves, B wins     9-8  side out  (filled)
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Nishinoya 6:Daichi
+        B 1:ShinRS 2:ShinMB1 3:ShinAce 4:ShinSetter 5:ShinMB2 6:ShinOH2
+  5. B ShinRS       serves, B wins     9-9  (filled)
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Nishinoya 6:Daichi
+        B 1:ShinRS 2:ShinMB1 3:ShinAce 4:ShinSetter 5:ShinMB2 6:ShinOH2
+  6. B ShinRS       serves, A wins    10-9  side out  (filled)
+        A 1:Tsukishima 2:Tanaka 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:ShinRS 2:ShinMB1 3:ShinAce 4:ShinSetter 5:ShinMB2 6:ShinOH2
+        line 16: libero Nishinoya would rotate to the front row, so Hinata comes back for him
+  7. A Tsukishima   serves, A wins    11-9  (filled)
+        A 1:Tsukishima 2:Tanaka 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:ShinRS 2:ShinMB1 3:ShinAce 4:ShinSetter 5:ShinMB2 6:ShinOH2
+  8. A Tsukishima   serves, B wins   11-10  side out  (filled)
+        A 1:Tsukishima 2:Tanaka 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:ShinMB1 2:ShinAce 3:ShinSetter 4:ShinMB2 5:ShinOH2 6:ShinRS
+  9. B ShinMB1      serves, B wins   11-11  (filled)
+        A 1:Tsukishima 2:Tanaka 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:ShinMB1 2:ShinAce 3:ShinSetter 4:ShinMB2 5:ShinOH2 6:ShinRS
+ 10. B ShinMB1      serves, A wins   12-11  side out  (filled)
+        A 1:Tanaka 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tsukishima
+        B 1:ShinMB1 2:ShinAce 3:ShinSetter 4:ShinMB2 5:ShinOH2 6:ShinRS
+ 11. A Tanaka       serves, A wins   13-11  (filled)
+        A 1:Tanaka 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tsukishima
+        B 1:ShinMB1 2:ShinAce 3:ShinSetter 4:ShinMB2 5:ShinOH2 6:ShinRS
+ 12. A Tanaka       serves, B wins   13-12  side out  (filled)
+        A 1:Tanaka 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tsukishima
+        B 1:ShinAce 2:ShinSetter 3:ShinMB2 4:ShinOH2 5:ShinRS 6:ShinMB1
+ 13. B ShinAce      serves, B wins   13-13  (filled)
+        A 1:Tanaka 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tsukishima
+        B 1:ShinAce 2:ShinSetter 3:ShinMB2 4:ShinOH2 5:ShinRS 6:ShinMB1
+ 14. B ShinAce      serves, A wins   14-13  side out  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tsukishima 6:Tanaka
+        B 1:ShinAce 2:ShinSetter 3:ShinMB2 4:ShinOH2 5:ShinRS 6:ShinMB1
+ 15. A Kageyama     serves, B wins   14-14  side out  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tsukishima 6:Tanaka
+        B 1:ShinSetter 2:ShinMB2 3:ShinOH2 4:ShinRS 5:ShinMB1 6:ShinAce
+ 16. B ShinSetter   serves, A wins   15-14  side out  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tsukishima 5:Tanaka 6:Kageyama
+        B 1:ShinSetter 2:ShinMB2 3:ShinOH2 4:ShinRS 5:ShinMB1 6:ShinAce
+ 17. A Hinata       serves, B wins   15-15  side out  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tsukishima 5:Tanaka 6:Kageyama
+        B 1:ShinMB2 2:ShinOH2 3:ShinRS 4:ShinMB1 5:ShinAce 6:ShinSetter
+ 18. B ShinMB2      serves, A wins   16-15  side out  (filled)
+        A 1:Daichi 2:Nagi 3:Tsukishima 4:Tanaka 5:Kageyama 6:Hinata
+        B 1:ShinMB2 2:ShinOH2 3:ShinRS 4:ShinMB1 5:ShinAce 6:ShinSetter
+ 19. A Daichi       serves, B wins   16-16  side out  (filled)
+        A 1:Daichi 2:Nagi 3:Tsukishima 4:Tanaka 5:Kageyama 6:Hinata
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+ 20. B ShinOH2      serves, A wins   17-16  side out  (filled)
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Hinata 6:Daichi
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+ 21. A Nagi         serves, B wins   17-17  side out  (filled)
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Hinata 6:Daichi
+        B 1:ShinRS 2:ShinMB1 3:ShinAce 4:ShinSetter 5:ShinMB2 6:ShinOH2
+ 22. B ShinRS       serves, A wins   18-17  side out  (filled)
+        A 1:Tsukishima 2:Tanaka 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:ShinRS 2:ShinMB1 3:ShinAce 4:ShinSetter 5:ShinMB2 6:ShinOH2
+ 23. A Tsukishima   serves, B wins   18-18  side out  (filled)
+        A 1:Tsukishima 2:Tanaka 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:ShinMB1 2:ShinAce 3:ShinSetter 4:ShinMB2 5:ShinOH2 6:ShinRS
+ 24. B ShinMB1      serves, A wins   19-18  side out  (filled)
+        A 1:Tanaka 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tsukishima
+        B 1:ShinMB1 2:ShinAce 3:ShinSetter 4:ShinMB2 5:ShinOH2 6:ShinRS
+ 25. A Tanaka       serves, B wins   19-19  side out  (filled)
+        A 1:Tanaka 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tsukishima
+        B 1:ShinAce 2:ShinSetter 3:ShinMB2 4:ShinOH2 5:ShinRS 6:ShinMB1
+ 26. B ShinAce      serves, A wins   20-19  side out  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tsukishima 6:Tanaka
+        B 1:ShinAce 2:ShinSetter 3:ShinMB2 4:ShinOH2 5:ShinRS 6:ShinMB1
+ 27. A Kageyama     serves, B wins   20-20  side out  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tsukishima 6:Tanaka
+        B 1:ShinSetter 2:ShinMB2 3:ShinOH2 4:ShinRS 5:ShinMB1 6:ShinAce
+ 28. B ShinSetter   serves, A wins   21-20  side out  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tsukishima 5:Tanaka 6:Kageyama
+        B 1:ShinSetter 2:ShinMB2 3:ShinOH2 4:ShinRS 5:ShinMB1 6:ShinAce
+ 29. A Hinata       serves, B wins   21-21  side out  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tsukishima 5:Tanaka 6:Kageyama
+        B 1:ShinMB2 2:ShinOH2 3:ShinRS 4:ShinMB1 5:ShinAce 6:ShinSetter
+ 30. B ShinMB2      serves, A wins   22-21  side out  arc3.md:4279-4285
+        A 1:Daichi 2:Nagi 3:Tsukishima 4:Tanaka 5:Kageyama 6:Hinata
+        B 1:ShinMB2 2:ShinOH2 3:ShinRS 4:ShinMB1 5:ShinAce 6:ShinSetter
+ 31. A Daichi       serves, B wins   22-22  side out
+        A 1:Daichi 2:Nagi 3:Tsukishima 4:Tanaka 5:Kageyama 6:Hinata
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+ 32. B ShinOH2      serves, B wins   22-23  tip between Nagi and Daichi arc3.md:4291
+        A 1:Daichi 2:Nagi 3:Tsukishima 4:Tanaka 5:Kageyama 6:Hinata
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+ 33. B ShinOH2      serves, A wins   23-23  side out  Tsukishima quick arc3.md:4293
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Hinata 6:Daichi
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+ 34. A Nagi         serves, A wins   24-23  arc3.md:4299
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Hinata 6:Daichi
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+ 35. A Nagi         serves, A wins   25-23  arc3.md:4367
+        A 1:Nagi 2:Tsukishima 3:Tanaka 4:Kageyama 5:Hinata 6:Daichi
+        B 1:ShinOH2 2:ShinRS 3:ShinMB1 4:ShinAce 5:ShinSetter 6:ShinMB2
+        set to Karasuno at 25-23

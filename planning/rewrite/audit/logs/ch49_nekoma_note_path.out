@@ -1,0 +1,150 @@
+No order of the unknown rallies fits every check in the log.
+The branch that got furthest stopped at line 45. Its timeline:
+
+A = Karasuno, B = Nekoma. Positions are 1 (server) to 6.
+Start 0-0, Nekoma serves first, set to 25.
+
+  1. B Kai          serves, A wins     1-0  side out
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+  2. A Tsukishima   serves, A wins     2-0
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+  3. A Tsukishima   serves, A wins     3-0
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+  4. A Tsukishima   serves, B wins     3-1  side out  fourth rally, Kenma sets Kai from the back row arc3.md:4501
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Lev 2:Kuroo 3:Yamamoto 4:Kenma 5:Fukunaga 6:Kai
+  5. B Lev          serves, A wins     4-1  side out  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Lev 2:Kuroo 3:Yamamoto 4:Kenma 5:Fukunaga 6:Kai
+  6. A Kageyama     serves, A wins     5-1  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Lev 2:Kuroo 3:Yamamoto 4:Kenma 5:Fukunaga 6:Kai
+  7. A Kageyama     serves, B wins     5-2  side out  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+  8. B Kuroo        serves, B wins     5-3  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+  9. B Kuroo        serves, B wins     5-4  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 10. B Kuroo        serves, B wins     5-5  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 11. B Kuroo        serves, B wins     5-6  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 12. B Kuroo        serves, B wins     5-7  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 13. B Kuroo        serves, B wins     5-8  hole at 5-7 arc3.md:4509-4515
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 14. B Kuroo        serves, A wins     6-8  side out  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tanaka 5:Tsukishima 6:Kageyama
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 15. A Hinata       serves, A wins     7-8  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tanaka 5:Tsukishima 6:Kageyama
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 16. A Hinata       serves, B wins     7-9  side out  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tanaka 5:Tsukishima 6:Kageyama
+        B 1:Yamamoto 2:Kenma 3:Fukunaga 4:Kai 5:Lev 6:Kuroo
+ 17. B Yamamoto     serves, A wins     8-9  side out  (filled)
+        A 1:Daichi 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Hinata
+        B 1:Yamamoto 2:Kenma 3:Fukunaga 4:Kai 5:Lev 6:Kuroo
+ 18. A Daichi       serves, B wins    8-10  side out  (filled)
+        A 1:Daichi 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Hinata
+        B 1:Kenma 2:Fukunaga 3:Kai 4:Lev 5:Kuroo 6:Yamamoto
+ 19. B Kenma        serves, A wins    9-10  side out  (filled)
+        A 1:Nagi 2:Tanaka 3:Tsukishima 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Kenma 2:Fukunaga 3:Kai 4:Lev 5:Kuroo 6:Yamamoto
+ 20. A Nagi         serves, B wins    9-11  side out  (filled)
+        A 1:Nagi 2:Tanaka 3:Tsukishima 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 21. B Fukunaga     serves, B wins    9-12  (filled)
+        A 1:Nagi 2:Tanaka 3:Tsukishima 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 22. B Fukunaga     serves, A wins   10-12  side out  lie 1 arc3.md:4519-4537
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 23. A Tanaka       serves, A wins   11-12
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 24. A Tanaka       serves, A wins   12-12
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 25. A Tanaka       serves, A wins   13-12
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 26. A Tanaka       serves, A wins   14-12
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 27. A Tanaka       serves, B wins   14-13  side out  Nekoma side out
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+ 28. B Kai          serves, B wins   14-14
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+ 29. B Kai          serves, B wins   14-15  "Kenma was in the front row now" arc3.md:4557 is the next rally
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+ 30. B Kai          serves, A wins   15-15  side out  lie 2 arc3.md:4555-4575
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+ 31. A Tsukishima   serves, A wins   16-15  timeout arc3.md:4581
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+ 32. A Tsukishima   serves, A wins   17-15
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+ 33. A Tsukishima   serves, B wins   17-16  side out
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Lev 2:Kuroo 3:Yamamoto 4:Kenma 5:Fukunaga 6:Kai
+ 34. B Lev          serves, B wins   17-17  lie 3 at 17-16, Nekoma win it arc3.md:4595-4603
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Lev 2:Kuroo 3:Yamamoto 4:Kenma 5:Fukunaga 6:Kai
+ 35. B Lev          serves, A wins   18-17  side out  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Lev 2:Kuroo 3:Yamamoto 4:Kenma 5:Fukunaga 6:Kai
+ 36. A Kageyama     serves, B wins   18-18  side out  (filled)
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Nagi 5:Tanaka 6:Tsukishima
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 37. B Kuroo        serves, A wins   19-18  side out  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tanaka 5:Tsukishima 6:Kageyama
+        B 1:Kuroo 2:Yamamoto 3:Kenma 4:Fukunaga 5:Kai 6:Lev
+ 38. A Hinata       serves, B wins   19-19  side out  (filled)
+        A 1:Hinata 2:Daichi 3:Nagi 4:Tanaka 5:Tsukishima 6:Kageyama
+        B 1:Yamamoto 2:Kenma 3:Fukunaga 4:Kai 5:Lev 6:Kuroo
+ 39. B Yamamoto     serves, A wins   20-19  side out  (filled)
+        A 1:Daichi 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Hinata
+        B 1:Yamamoto 2:Kenma 3:Fukunaga 4:Kai 5:Lev 6:Kuroo
+ 40. A Daichi       serves, B wins   20-20  side out  (filled)
+        A 1:Daichi 2:Nagi 3:Tanaka 4:Tsukishima 5:Kageyama 6:Hinata
+        B 1:Kenma 2:Fukunaga 3:Kai 4:Lev 5:Kuroo 6:Yamamoto
+ 41. B Kenma        serves, A wins   21-20  side out  (filled)
+        A 1:Nagi 2:Tanaka 3:Tsukishima 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Kenma 2:Fukunaga 3:Kai 4:Lev 5:Kuroo 6:Yamamoto
+ 42. A Nagi         serves, B wins   21-21  side out  (filled)
+        A 1:Nagi 2:Tanaka 3:Tsukishima 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 43. B Fukunaga     serves, A wins   22-21  side out  Nagi rolls it over Kuroo arc3.md:4621
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 44. A Tanaka       serves, A wins   23-21  (filled)
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Fukunaga 2:Kai 3:Lev 4:Kuroo 5:Yamamoto 6:Kenma
+ 45. A Tanaka       serves, B wins   23-22  side out  (filled)
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+ 46. B Kai          serves, B wins   23-23  (filled)
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Hinata 5:Daichi 6:Nagi
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+ 47. B Kai          serves, A wins   24-23  side out  Tsukishima quick, Tanaka past Yamamoto arc3.md:4635-4637
+        A 1:Tsukishima 2:Kageyama 3:Hinata 4:Daichi 5:Nagi 6:Tanaka
+        B 1:Kai 2:Lev 3:Kuroo 4:Yamamoto 5:Kenma 6:Fukunaga
+
+1 error(s) on that branch:
+  - line 45 (at 24-23): the log says Tanaka serves next, the rotation gives Tsukishima

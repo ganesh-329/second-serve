@@ -1,0 +1,60 @@
+# Ch 9, Karasuno vs Seijoh, set 2 (arc1.md 3720-3960).
+# Karasuno lineup from the ch 9 Continuity notes (arc1.md 4083): Karasuno serves first,
+# Tsukishima P1, Daichi P2, Nagi P3, Hinata P4, Kageyama P5, Tanaka P6.
+# Seijoh order is not on the page. Placeholder [unsure], chosen to fit every
+# front/back anchor the prose gives (Kindaichi back row at 12-12 and so on).
+# Rally list from the Continuity flow; prose scores are marked (prose).
+team A Karasuno
+team B Seijoh
+A: Tsukishima Daichi Nagi Hinata Kageyama Tanaka
+B: Yahaba Iwaizumi Kindaichi Kunimi Hanamaki Matsukawa
+first A
+
+B ; server Tsukishima ; expect 0-1
+B ; expect 0-2 ; note high set, Kageyama's apology
+A ; expect 1-2 ; note the quick lands
+A ; server Daichi ; expect 2-2 ; note (prose) Daichi was serving, Nagi kills with one blocker
+B ; expect 2-3
+A ; expect 3-3
+B ; server Nagi ; expect 3-4 ; note (prose) At 3-3, Nagi served
+A ; expect 4-4 ; note (prose) Tanaka behind the decoy
+B ; expect 4-5 ; note (prose) not their real setter
+A ; expect 5-5
+A ; expect 6-5
+B ; expect 6-6
+A ; expect 7-6
+A ; expect 8-6
+B ; expect 8-7
+A ; expect 9-7 ; note (prose) the read, Seijoh served
+A ; expect 10-7
+B ; expect 10-8
+B ; expect 10-9 ; note (prose) Karasuno receiving, Kindaichi stuffs Nagi
+B ; expect 10-10
+B ; expect 10-11 ; note (prose) Seijoh serve off the tape
+A ; expect 11-11
+A ; expect 12-11
+B ; expect 12-12
+A ; expect 13-12 ; note (prose) Kindaichi back row, Nagi off Kunimi's hand
+A ; expect 14-12
+B ; expect 14-13
+A ; expect 15-13 ; note (prose) Tanaka into the balcony
+B ; expect 15-14
+B ; expect 15-15 ; note (prose) Iwaizumi through the gap
+A ; expect 16-15 ; note (prose) Nagi digs number 4's cross
+A ; server Kageyama ; expect 17-15
+A ; server Kageyama ; expect 18-15 ; note (prose) timeout after two Kageyama serves
+B ; server Kageyama ; expect 18-16 ; note (prose) Kageyama's serve long
+A ; expect 19-16 ; note (prose) Seijoh server nets
+A ; server Tanaka ; expect 20-16
+A ; server Tanaka ; expect 21-16
+B ; server Tanaka ; expect 21-17
+B ; expect 21-18 ; note (prose) Seijoh's right side over Nagi's late block
+B ; expect 21-19
+A ; expect 22-19 ; note (prose) Daichi off the tape
+A ; server Tsukishima ; expect 23-19 ; note (prose) overpass
+A ; server Tsukishima ; expect 24-19 ; note (prose) tape ace
+B ; server Tsukishima ; expect 24-20
+B ; expect 24-21
+B ; expect 24-22 ; note (prose) Seijoh's server went at Nagi
+A ; expect 25-22 ; note (prose) Nagi decoy, Hinata quick past Kindaichi
+end

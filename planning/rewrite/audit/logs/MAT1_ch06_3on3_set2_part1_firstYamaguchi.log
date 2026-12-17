@@ -1,0 +1,24 @@
+# Ch 6, the 3 on 3, set 2, part 1 (arc1.md 2561-2597): 0-0 to 12-15.
+# Split in two because the gaps are too long for one search.
+# Set 2 began on Kageyama's serve, so Hinata's side serves first.
+# Nagi's side keeps the set 1 order Tsukishima, Yamaguchi, Nagi [unsure]; the text
+# never says who served first for them, so this is one of three variants
+# (first server: Yamaguchi).
+team A Nagi's side
+team B Hinata's side
+A: Tsukishima Yamaguchi Nagi
+B: Kageyama Hinata Tanaka
+first B
+
+fill 3-6
+check 3-6
+fill 8-10
+A ; expect 9-10 ; note Nagi line past Hinata's elbow
+A ; expect 10-10 ; note Nagi roll shot over Tanaka
+B ; expect 10-11 ; note Hinata's side took the next three
+B ; expect 10-12
+B ; expect 10-13
+A ; expect 11-13 ; note Tsukishima stuffs a tired Tanaka
+B ; server Tsukishima ; expect 11-14 ; note then served, Tanaka hits off Hinata's decoy
+B ; expect 11-15 ; note Hinata over Yamaguchi
+A ; expect 12-15 ; note Tanaka into the antenna

@@ -1,0 +1,151 @@
+A = Karasuno, B = DateTech. Positions are 1 (server) to 6.
+Start 0-0, Karasuno serves first, set to 25.
+
+  1. A Kageyama     serves, A wins     1-0
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Tsukishima 5:Tanaka 6:Asahi
+        B 1:Aone 2:Kamasaki 3:Futakuchi 4:Obara 5:Sasaya 6:Moniwa
+  2. A Kageyama     serves, B wins     1-1  side out
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Tsukishima 5:Tanaka 6:Asahi
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+  3. B Kamasaki     serves, B wins     1-2
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Tsukishima 5:Tanaka 6:Asahi
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+  4. B Kamasaki     serves, A wins     2-2  side out
+        A 1:Hinata 2:Daichi 3:Tsukishima 4:Tanaka 5:Asahi 6:Kageyama
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+  5. A Hinata       serves, A wins     3-2
+        A 1:Hinata 2:Daichi 3:Tsukishima 4:Tanaka 5:Asahi 6:Kageyama
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+  6. A Hinata       serves, B wins     3-3  side out
+        A 1:Hinata 2:Daichi 3:Tsukishima 4:Tanaka 5:Asahi 6:Kageyama
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+  7. B Futakuchi    serves, B wins     3-4
+        A 1:Hinata 2:Daichi 3:Tsukishima 4:Tanaka 5:Asahi 6:Kageyama
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+  8. B Futakuchi    serves, A wins     4-4  side out
+        A 1:Daichi 2:Tsukishima 3:Tanaka 4:Asahi 5:Kageyama 6:Hinata
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+  9. A Daichi       serves, A wins     5-4
+        A 1:Daichi 2:Tsukishima 3:Tanaka 4:Asahi 5:Kageyama 6:Hinata
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+ 10. A Daichi       serves, B wins     5-5  side out
+        A 1:Daichi 2:Tsukishima 3:Tanaka 4:Asahi 5:Kageyama 6:Hinata
+        B 1:Obara 2:Sasaya 3:Moniwa 4:Aone 5:Kamasaki 6:Futakuchi
+ 11. B Obara        serves, B wins     5-6
+        A 1:Daichi 2:Tsukishima 3:Tanaka 4:Asahi 5:Kageyama 6:Hinata
+        B 1:Obara 2:Sasaya 3:Moniwa 4:Aone 5:Kamasaki 6:Futakuchi
+ 12. B Obara        serves, A wins     6-6  side out
+        A 1:Tsukishima 2:Tanaka 3:Asahi 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Obara 2:Sasaya 3:Moniwa 4:Aone 5:Kamasaki 6:Futakuchi
+ 13. A Tsukishima   serves, A wins     7-6
+        A 1:Tsukishima 2:Tanaka 3:Asahi 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Obara 2:Sasaya 3:Moniwa 4:Aone 5:Kamasaki 6:Futakuchi
+ 14. A Tsukishima   serves, B wins     7-7  side out
+        A 1:Tsukishima 2:Tanaka 3:Asahi 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Sasaya 2:Moniwa 3:Aone 4:Kamasaki 5:Futakuchi 6:Obara
+ 15. B Sasaya       serves, B wins     7-8
+        A 1:Tsukishima 2:Tanaka 3:Asahi 4:Kageyama 5:Hinata 6:Daichi
+        B 1:Sasaya 2:Moniwa 3:Aone 4:Kamasaki 5:Futakuchi 6:Obara
+ 16. B Sasaya       serves, A wins     8-8  side out
+        A 1:Tanaka 2:Asahi 3:Kageyama 4:Hinata 5:Daichi 6:Tsukishima
+        B 1:Sasaya 2:Moniwa 3:Aone 4:Kamasaki 5:Futakuchi 6:Obara
+ 17. A Tanaka       serves, A wins     9-8
+        A 1:Tanaka 2:Asahi 3:Kageyama 4:Hinata 5:Daichi 6:Tsukishima
+        B 1:Sasaya 2:Moniwa 3:Aone 4:Kamasaki 5:Futakuchi 6:Obara
+ 18. A Tanaka       serves, B wins     9-9  side out
+        A 1:Tanaka 2:Asahi 3:Kageyama 4:Hinata 5:Daichi 6:Tsukishima
+        B 1:Moniwa 2:Aone 3:Kamasaki 4:Futakuchi 5:Obara 6:Sasaya
+ 19. B Moniwa       serves, B wins    9-10
+        A 1:Tanaka 2:Asahi 3:Kageyama 4:Hinata 5:Daichi 6:Tsukishima
+        B 1:Moniwa 2:Aone 3:Kamasaki 4:Futakuchi 5:Obara 6:Sasaya
+ 20. B Moniwa       serves, A wins   10-10  side out
+        A 1:Asahi 2:Kageyama 3:Hinata 4:Daichi 5:Tsukishima 6:Tanaka
+        B 1:Moniwa 2:Aone 3:Kamasaki 4:Futakuchi 5:Obara 6:Sasaya
+ 21. A Asahi        serves, A wins   11-10
+        A 1:Asahi 2:Kageyama 3:Hinata 4:Daichi 5:Tsukishima 6:Tanaka
+        B 1:Moniwa 2:Aone 3:Kamasaki 4:Futakuchi 5:Obara 6:Sasaya
+ 22. A Asahi        serves, B wins   11-11  side out
+        A 1:Asahi 2:Kageyama 3:Hinata 4:Daichi 5:Tsukishima 6:Tanaka
+        B 1:Aone 2:Kamasaki 3:Futakuchi 4:Obara 5:Sasaya 6:Moniwa
+ 23. B Aone         serves, A wins   12-11  side out
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Tsukishima 5:Tanaka 6:Asahi
+        B 1:Aone 2:Kamasaki 3:Futakuchi 4:Obara 5:Sasaya 6:Moniwa
+ 24. A Kageyama     serves, B wins   12-12  side out
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Tsukishima 5:Tanaka 6:Asahi
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+ 25. B Kamasaki     serves, A wins   13-12  side out
+        A 1:Hinata 2:Daichi 3:Tsukishima 4:Tanaka 5:Asahi 6:Kageyama
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+ 26. A Hinata       serves, B wins   13-13  side out  the number 6 past Daichi's hip (2100)
+        A 1:Hinata 2:Daichi 3:Tsukishima 4:Tanaka 5:Asahi 6:Kageyama
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+        line 38: libero Karasuno: Nishinoya in for Hinata (position 1)
+        line 40: sub Karasuno: Nagi in for Tanaka (substitution 1 of 6)
+ 27. B Futakuchi    serves, B wins   13-14  Nagi goes cross into Aone, stuffed (2118-2124)
+        A 1:Nishinoya 2:Daichi 3:Tsukishima 4:Nagi 5:Asahi 6:Kageyama
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+ 28. B Futakuchi    serves, B wins   13-15  high ball out of the corner, Aone again (2144)
+        A 1:Nishinoya 2:Daichi 3:Tsukishima 4:Nagi 5:Asahi 6:Kageyama
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+ 29. B Futakuchi    serves, A wins   14-15  side out  Tsukishima tip, side-out, Nagi slides left (2148)
+        A 1:Daichi 2:Tsukishima 3:Nagi 4:Asahi 5:Kageyama 6:Nishinoya
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+ 30. A Daichi       serves, A wins   15-15  Nagi tools the right-side blocker (2148-2154)
+        A 1:Daichi 2:Tsukishima 3:Nagi 4:Asahi 5:Kageyama 6:Nishinoya
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+ 31. A Daichi       serves, B wins   15-16  side out  number 6 cross past Daichi (2162)
+        A 1:Daichi 2:Tsukishima 3:Nagi 4:Asahi 5:Kageyama 6:Nishinoya
+        B 1:Obara 2:Sasaya 3:Moniwa 4:Aone 5:Kamasaki 6:Futakuchi
+        line 46: sub Karasuno: Tanaka in for Nagi (substitution 2 of 6)
+ 32. B Obara        serves, A wins   16-16  side out  bookkeeping, Tanaka's cross
+        A 1:Tsukishima 2:Tanaka 3:Asahi 4:Kageyama 5:Nishinoya 6:Daichi
+        B 1:Obara 2:Sasaya 3:Moniwa 4:Aone 5:Kamasaki 6:Futakuchi
+ 33. A Tsukishima   serves, A wins   17-16
+        A 1:Tsukishima 2:Tanaka 3:Asahi 4:Kageyama 5:Nishinoya 6:Daichi
+        B 1:Obara 2:Sasaya 3:Moniwa 4:Aone 5:Kamasaki 6:Futakuchi
+ 34. A Tsukishima   serves, B wins   17-17  side out  Asahi blocked
+        A 1:Tsukishima 2:Tanaka 3:Asahi 4:Kageyama 5:Nishinoya 6:Daichi
+        B 1:Sasaya 2:Moniwa 3:Aone 4:Kamasaki 5:Futakuchi 6:Obara
+ 35. B Sasaya       serves, A wins   18-17  side out
+        A 1:Tanaka 2:Asahi 3:Kageyama 4:Hinata 5:Daichi 6:Tsukishima
+        B 1:Sasaya 2:Moniwa 3:Aone 4:Kamasaki 5:Futakuchi 6:Obara
+        line 50: libero Nishinoya would rotate to the front row, so Hinata comes back for him
+ 36. A Tanaka       serves, A wins   19-17  Hinata's quick
+        A 1:Tanaka 2:Asahi 3:Kageyama 4:Hinata 5:Daichi 6:Tsukishima
+        B 1:Sasaya 2:Moniwa 3:Aone 4:Kamasaki 5:Futakuchi 6:Obara
+ 37. A Tanaka       serves, B wins   19-18  side out
+        A 1:Tanaka 2:Asahi 3:Kageyama 4:Hinata 5:Daichi 6:Tsukishima
+        B 1:Moniwa 2:Aone 3:Kamasaki 4:Futakuchi 5:Obara 6:Sasaya
+ 38. B Moniwa       serves, A wins   20-18  side out
+        A 1:Asahi 2:Kageyama 3:Hinata 4:Daichi 5:Tsukishima 6:Tanaka
+        B 1:Moniwa 2:Aone 3:Kamasaki 4:Futakuchi 5:Obara 6:Sasaya
+ 39. A Asahi        serves, A wins   21-18
+        A 1:Asahi 2:Kageyama 3:Hinata 4:Daichi 5:Tsukishima 6:Tanaka
+        B 1:Moniwa 2:Aone 3:Kamasaki 4:Futakuchi 5:Obara 6:Sasaya
+ 40. A Asahi        serves, B wins   21-19  side out  Asahi's back-row hit stuffed
+        A 1:Asahi 2:Kageyama 3:Hinata 4:Daichi 5:Tsukishima 6:Tanaka
+        B 1:Aone 2:Kamasaki 3:Futakuchi 4:Obara 5:Sasaya 6:Moniwa
+ 41. B Aone         serves, A wins   22-19  side out
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Tsukishima 5:Tanaka 6:Asahi
+        B 1:Aone 2:Kamasaki 3:Futakuchi 4:Obara 5:Sasaya 6:Moniwa
+ 42. A Kageyama     serves, B wins   22-20  side out
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Tsukishima 5:Tanaka 6:Asahi
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+ 43. B Kamasaki     serves, B wins   22-21
+        A 1:Kageyama 2:Hinata 3:Daichi 4:Tsukishima 5:Tanaka 6:Asahi
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+ 44. B Kamasaki     serves, A wins   23-21  side out  Hinata's quick off Aone (2214)
+        A 1:Hinata 2:Daichi 3:Tsukishima 4:Tanaka 5:Asahi 6:Kageyama
+        B 1:Kamasaki 2:Futakuchi 3:Obara 4:Sasaya 5:Moniwa 6:Aone
+ 45. A Hinata       serves, B wins   23-22  side out  'Hinata served the next ball, and Date Tech won the rally' (2216)
+        A 1:Hinata 2:Daichi 3:Tsukishima 4:Tanaka 5:Asahi 6:Kageyama
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+ 46. B Futakuchi    serves, A wins   24-22  side out  'Karasuno won the one after that' (2216)
+        A 1:Daichi 2:Tsukishima 3:Tanaka 4:Asahi 5:Kageyama 6:Hinata
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+ 47. A Daichi       serves, A wins   25-22  'Karasuno served', Asahi on the left, Noya's foot, Asahi through (2222-2254)
+        A 1:Daichi 2:Tsukishima 3:Tanaka 4:Asahi 5:Kageyama 6:Hinata
+        B 1:Futakuchi 2:Obara 3:Sasaya 4:Moniwa 5:Aone 6:Kamasaki
+        set to Karasuno at 25-22
+
+No errors. Final score 25-22.

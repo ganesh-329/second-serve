@@ -1,0 +1,32 @@
+# ch40 Tokyo trip day 2, game 1, Nekoma vs Karasuno, one set, Nekoma 25-17 (arc3.md:1155-1289). Scores Nekoma first, as the book gives them.
+# Nekoma order is not on the page before 15-10. arc3.md:1251 gives it at 15-10 (Kenma front right, Kuroo middle, Tora left;
+# Kai, Fukunaga, Yaku back; Nekoma serving). Two Nekoma side-outs back (13-9 and 15-10) gives the order below.
+# Lev at position 5 at 15-10 is forced: at position 1 he would serve with Yaku on, at position 6 he would serve the 13-9 and 14-9 rallies while "the next ball came to him from Yaku" (arc3.md:1195).
+# Karasuno at 12-8 from the ch40 Continuity notes and "brought the big ace around to the back" (arc3.md:1157).
+team A Nekoma
+team B Karasuno
+start 12-8
+A: Lev Kai Fukunaga Kenma Kuroo Tora
+B: Asahi Tanaka Hinata Kageyama Daichi Tsukishima
+libero A Yaku
+libero B Nishinoya
+first B
+libero A for Lev
+libero B for Tsukishima
+sub B Nagi for Asahi                     # arc3.md:1155 "13 came in at 12-8, to serve"
+B ; server Nagi ; expect 12-9 ; note Tora hit it down the line arc3.md:1167
+A ; server Nagi ; expect 13-9 ; note Tora put it away arc3.md:1173
+A ; expect 14-9 ; note Tora up on the left against Kageyama and Hinata arc3.md:1177
+B ; expect 14-10 ; note Tora into the middle of the back row arc3.md:1195-1199
+A ; expect 15-10 ; note timeout arc3.md:1209
+rot A Fukunaga Kenma Kuroo Tora Yaku Kai  # arc3.md:1251
+A ; expect 16-10 ; note arc3.md:1263
+A ; expect 17-10
+A ; expect 18-10 ; note dump arc3.md:1271
+A ; expect 19-10 ; note arc3.md:1281
+fill 21-11
+B ; expect 21-12 ; note arc3.md:1285 Karasuno won a rally at 21-12, Asahi back
+rot B Kageyama Daichi Tsukishima Nagi Tanaka Hinata   # arc3.md:1285 "carried his spot to the front" (Nagi at position 4)
+sub B Asahi for Nagi
+fill 25-17
+end

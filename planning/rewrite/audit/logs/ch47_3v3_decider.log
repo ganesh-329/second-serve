@@ -1,0 +1,13 @@
+# ch47 night 7, 3 on 3 decider, Cats (Kuroo, Lev, Nagi) vs Owls (Bokuto, Akaashi, Hinata), to 15, Owls 15-9 (arc3.md:4055-4099). Cats score first.
+# Akaashi serves first (arc3.md:4077). The Cats' order is not on the page (Nagi starts at the net, later "at the back now, behind Kuroo and Lev").
+team A Cats
+team B Owls
+target 15
+A: Kuroo Nagi Lev
+B: Akaashi Bokuto Hinata
+first B
+B ; server Akaashi ; expect 0-1 ; note Kuroo hits into Bokuto's hands arc3.md:4077
+B ; server Akaashi ; expect 0-2 ; note off Lev's arms arc3.md:4079
+B ; server Akaashi ; expect 0-3 ; note long rally arc3.md:4081-4087
+fill 9-15
+end

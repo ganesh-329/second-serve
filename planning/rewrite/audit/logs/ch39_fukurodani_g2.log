@@ -1,0 +1,11 @@
+# ch39 Tokyo trip day 1, game 2, Karasuno vs Fukurodani, one set, 17-25 (arc3.md:762-886).
+# Only Nagi's start (back right, arc3.md:776) and Fukurodani's front row at the start (Akaashi right, Bokuto left) are on the page.
+# Other names are placeholders. Fukurodani served first (arc3.md:778).
+team A Karasuno
+team B Fukurodani
+A: Nagi KarP2 KarP3 KarP4 KarP5 KarP6
+B: FukP1 Akaashi FukP3 Bokuto FukP5 FukP6
+first B
+B ; expect 0-1 ; note arc3.md:790 1-0 to them
+fill 6-11
+check 6-11   # timeout arc3.md:820

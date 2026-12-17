@@ -1,0 +1,61 @@
+# ch49 Karasuno vs Nekoma, 24-26, with one order pair that fits every front/back-row line in the prose
+# (found by /tmp/audit/tools/ch49_standard.py; both teams' middles opposite each other). Not the book's order: the book gives none outside the Continuity note.
+# Karasuno P1..P6 at start: Tsukishima Tanaka Kageyama Hinata Daichi Nagi (Nagi middle back, arc3.md:4493).
+# Nekoma P1..P6 at start: Kenma Yamamoto Lev Fukunaga Kai Kuroo (Kenma back row, serving first, arc3.md:4491).
+# Rally winners are one witness path from /tmp/audit/tools/ch49_witness.py; expect lines are only the scores the prose gives.
+team A Karasuno
+team B Nekoma
+A: Tsukishima Tanaka Kageyama Hinata Daichi Nagi
+B: Kenma Yamamoto Lev Fukunaga Kai Kuroo
+first B
+A
+A
+A
+B
+A
+A
+B
+B
+B
+B
+B
+B ; expect 5-7 ; note arc3.md:4509
+B ; expect 5-8 ; note arc3.md:4515
+A
+A
+B
+A
+B
+B
+B
+A ; expect 9-12 ; note lie 1 next, arc3.md:4519
+A ; expect 10-12 ; note arc3.md:4537
+A
+A
+A
+A
+B
+B
+B ; expect 14-15 ; note lie 2 next, Kenma front arc3.md:4557
+A ; expect 15-15 ; note arc3.md:4575
+A ; expect 16-15 ; note timeout arc3.md:4581
+A
+B ; expect 17-16 ; note lie 3 next arc3.md:4595
+B ; expect 17-17 ; note arc3.md:4603
+A
+A
+B
+A
+B
+A
+B
+B ; expect 21-21 ; note Nagi roll next arc3.md:4621
+A
+A
+B
+B ; expect 23-23 ; note Tsukishima quick next arc3.md:4635
+A ; expect 24-23 ; note Karasuno served next arc3.md:4647
+B ; expect 24-24 ; note Nekoma served next arc3.md:4651
+B ; expect 24-25 ; note Kenma front arc3.md:4657
+B ; expect 24-26 ; note arc3.md:4689
+end

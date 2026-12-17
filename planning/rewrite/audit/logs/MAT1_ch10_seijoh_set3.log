@@ -1,0 +1,47 @@
+# Ch 10, Karasuno vs Seijoh, set 3 (arc1.md 4095-4260).
+# Karasuno lineup from the ch 10 Continuity notes (arc1.md 4561): Seijoh serves first,
+# Nagi P1, Hinata P2, Kageyama P3, Tanaka P4, Tsukishima P5, Daichi P6.
+# Seijoh set 3 order is not on the page. Placeholder [unsure]: the set 2 order, started
+# from the one rotation (of six tried) that puts Kunimi on serve at 24-21.
+team A Karasuno
+team B Seijoh
+A: Nagi Hinata Kageyama Tanaka Tsukishima Daichi
+B: Matsukawa Yahaba Iwaizumi Kindaichi Kunimi Hanamaki
+first B
+
+fill 3-4
+check 3-4
+fill 5-6
+check 5-6
+fill 8-7
+check 8-7
+fill 9-8
+A ; expect 10-8 ; note Nagi tools the end blocker beside Kindaichi
+fill 12-11
+A ; server Daichi ; expect 13-11 ; note Nagi off the other blocker's hand
+A ; server Daichi ; expect 14-11
+B ; server Daichi ; expect 14-12 ; note Seijoh sided out
+B ; expect 14-13
+rot A Daichi Nagi Hinata Kageyama Tanaka Tsukishima
+A ; expect 15-13 ; note Daichi at the back right, Nagi at the net, off Kindaichi's little finger
+fill 16-16
+rot A Hinata Kageyama Tanaka Tsukishima Daichi Nagi
+A ; expect 17-16 ; note Tsukishima's stuff on number 4
+A ; server Kageyama ; expect 18-16
+A ; server Kageyama ; expect 19-16 ; note libero shanks it
+B ; server Kageyama ; expect 19-17
+A ; expect 20-17 ; note Tanaka's cross
+A ; server Tanaka ; expect 21-17
+B ; server Tanaka ; expect 21-18 ; note number 4 off Tsukishima's hands
+B ; expect 21-19
+B ; expect 21-20
+A ; expect 22-20 ; note Daichi off the block
+A ; server Tsukishima ; expect 23-20 ; note Daichi stuffs number 4
+A ; server Tsukishima ; expect 24-20 ; note number 4 long over Nagi and Daichi
+B ; server Tsukishima ; expect 24-21 ; note tip behind Hinata
+rot A Tsukishima Daichi Nagi Hinata Kageyama Tanaka
+sub B Oikawa for Kunimi
+B ; server Oikawa ; expect 24-22 ; note Oikawa ace
+B ; server Oikawa ; expect 24-23 ; note Oikawa ace
+A ; server Oikawa ; expect 25-23 ; note Daichi slides at contact
+end

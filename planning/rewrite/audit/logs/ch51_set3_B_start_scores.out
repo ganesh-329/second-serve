@@ -1,0 +1,18 @@
+A = Karasuno, B = Fukurodani. Positions are 1 (server) to 6.
+Start 7-8, Fukurodani serves first, set to 25.
+
+  1. B Bokuto       serves, B wins     7-9  the rally before 7-9 is not on the page
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Daichi 5:Hinata 6:Nagi
+        B 1:Bokuto 2:Sarukui 3:Onaga 4:Konoha 5:Akaashi 6:Washio
+  2. B Bokuto       serves, B wins    7-10  Konoha down the line, at 7-9 arc3.md:5057
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Daichi 5:Hinata 6:Nagi
+        B 1:Bokuto 2:Sarukui 3:Onaga 4:Konoha 5:Akaashi 6:Washio
+  3. B Bokuto       serves, B wins    7-11  Sarukui short, at 7-10 arc3.md:5059
+        A 1:Tanaka 2:Tsukishima 3:Kageyama 4:Daichi 5:Hinata 6:Nagi
+        B 1:Bokuto 2:Sarukui 3:Onaga 4:Konoha 5:Akaashi 6:Washio
+  4. B Bokuto       serves, A wins    8-11  side out  the eye rally arc3.md:5077
+        A 1:Tsukishima 2:Kageyama 3:Daichi 4:Hinata 5:Nagi 6:Tanaka
+        B 1:Bokuto 2:Sarukui 3:Onaga 4:Konoha 5:Akaashi 6:Washio
+
+1 error(s):
+  - line 13 (at 8-11): the log expects 8-10 after this rally, the rallies give 8-11

@@ -1,0 +1,22 @@
+# ch51 set 3 endgame from the 19-21 timeout (arc3.md:5109-5249). Orders from the ch51 Continuity note (arc3.md:5443):
+# Daichi served 14-19 to 19-19, Fukurodani sided out 19-20 with Konoha serving (Bokuto front left).
+team A Karasuno
+team B Fukurodani
+start 19-21
+A: Daichi Hinata Nagi Tanaka Tsukishima Kageyama
+B: Konoha Akaashi Washio Bokuto Sarukui Onaga
+libero A Nishinoya
+first B
+libero A for Tsukishima
+A ; server Konoha ; expect 20-21 ; note arc3.md:5139
+rot A Hinata Nagi Tanaka Tsukishima Kageyama Daichi   # arc3.md:5141 Hinata back to serve, Nagi front right, Noya off for Tsukishima
+A ; server Hinata ; expect 21-21
+A ; server Hinata ; expect 22-21
+B ; server Hinata ; expect 22-22 ; note Hinata served a third time, Washio quick arc3.md:5153
+server B Akaashi                                      # arc3.md:5155
+B ; server Akaashi ; expect 22-23 ; note Bokuto front row, Akaashi in from his serve arc3.md:5155-5157
+A ; expect 23-23 ; note arc3.md:5169
+server A Nagi                                         # arc3.md:5175
+B ; server Nagi ; expect 23-24 ; note match point arc3.md:5191
+B ; expect 23-25 ; note arc3.md:5249
+end

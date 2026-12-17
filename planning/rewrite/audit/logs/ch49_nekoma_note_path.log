@@ -1,0 +1,50 @@
+# ch49 camp day 8 (last morning game), Karasuno vs Nekoma, one set, 24-26 (arc3.md:4483-4689). Karasuno score first.
+# Orders from the ch49 Continuity rotation note (arc3.md:4764): Karasuno serving order Nagi, Tanaka, Tsukishima, Kageyama, Hinata, Daichi;
+# Nekoma Kai, Lev, Kuroo, Yamamoto, Kenma, Fukunaga; Nekoma serve first with Kenma in the back row (arc3.md:4491).
+# Nagi starts "in the middle of Karasuno's back row" (arc3.md:4493), so Karasuno's position 6.
+# Liberos left out: they don't move anyone's rotation spot. Scores the book skips are filled; the note's path is used where the prose is silent.
+team A Karasuno
+team B Nekoma
+A: Tanaka Tsukishima Kageyama Hinata Daichi Nagi
+B: Kai Lev Kuroo Yamamoto Kenma Fukunaga
+first B
+A ; expect 1-0
+A ; expect 2-0
+A ; expect 3-0
+B ; expect 3-1 ; note fourth rally, Kenma sets Kai from the back row arc3.md:4501
+fill 5-1
+check 5-1
+fill 5-7
+B ; expect 5-8 ; note hole at 5-7 arc3.md:4509-4515
+fill 9-12
+check 9-12
+rot A Nagi Tanaka Tsukishima Kageyama Hinata Daichi   # note: Nagi right back at 9-12
+A ; expect 10-12 ; note lie 1 arc3.md:4519-4537
+server A Tanaka
+A ; server Tanaka ; expect 11-12
+A ; server Tanaka ; expect 12-12
+A ; server Tanaka ; expect 13-12
+A ; server Tanaka ; expect 14-12
+B ; expect 14-13 ; note Nekoma side out
+B ; expect 14-14
+check 14-14
+B ; expect 14-15 ; note "Kenma was in the front row now" arc3.md:4557 is the next rally
+A ; expect 15-15 ; note lie 2 arc3.md:4555-4575
+server A Tsukishima
+A ; server Tsukishima ; expect 16-15 ; note timeout arc3.md:4581
+A ; server Tsukishima ; expect 17-15
+B ; expect 17-16
+B ; expect 17-17 ; note lie 3 at 17-16, Nekoma win it arc3.md:4595-4603
+fill 21-21
+check 21-21
+server B Fukunaga
+A ; server Fukunaga ; expect 22-21 ; note Nagi rolls it over Kuroo arc3.md:4621
+fill 23-23
+check 23-23
+A ; expect 24-23 ; note Tsukishima quick, Tanaka past Yamamoto arc3.md:4635-4637
+server A Tanaka
+rot A Tanaka Tsukishima Kageyama Hinata Daichi Nagi   # Nagi in the middle of the back row arc3.md:4645
+B ; server Tanaka ; expect 24-24 ; note Kuroo quick past Tsukishima arc3.md:4647-4649
+B ; expect 24-25 ; note Yamamoto through Tsukishima arc3.md:4651-4653
+B ; expect 24-26 ; note arc3.md:4689
+end

@@ -1,0 +1,54 @@
+# MAT2B FIX TEST B (not the book): Iwaizumi serves at 1-1 (he just scored off the left, 3408), and Seijoh's order is
+# Oikawa, Iwaizumi, Kunimi, Kindaichi, Hanamaki, Matsukawa, so Kunimi is front left for his tip at 15-15.
+# Ch 28-29, Inter-High prelims round 3, Karasuno vs Seijoh, set 2. Book and canon [wiki: Aobajohsai High]: Karasuno 25-23.
+# FIX TEST (not the book): Oikawa, not Hanamaki, serves after Seijoh's first side-out (3408-3412). Everything else as on the page.
+# Karasuno order (ch 31 bookkeeping 4907, 'as in set 2'): Tsukishima, Kageyama, Hinata, Tanaka, Asahi, Daichi.
+# Seijoh order: Oikawa, Iwaizumi, Kindaichi, Kunimi, Hanamaki, Matsukawa (ch 29 bookkeeping 3904, from 21-21).
+# Oikawa as Seijoh's first server puts Seijoh at 1 Matsukawa, 2 Oikawa, 3 Iwaizumi, 4 Kindaichi, 5 Kunimi, 6 Hanamaki.
+team A Karasuno
+team B Seijoh
+A: Tsukishima Kageyama Hinata Tanaka Asahi Daichi
+B: Oikawa Iwaizumi Kunimi Kindaichi Hanamaki Matsukawa
+libero A Nishinoya
+first A
+A ; server Tsukishima ; expect 1-0 ; note Hinata's silent quick, 'Kindaichi was across from him' (3382). Kindaichi is at 4 here, Hanamaki at 5 (back row)
+B ; expect 1-1 ; note Iwaizumi off the left, Seijoh sides out (3408). Iwaizumi is at 2 here
+A ; server Iwaizumi ; expect 2-1 ; note the plain quick (3412)
+server A Kageyama
+A ; server Kageyama ; expect 3-1 ; note the fast quick (3416)
+A ; server Kageyama ; expect 4-1 ; note Tanaka's cross (3416)
+fill 8-4
+check 8-4
+B ; expect 8-5 ; note Seijoh timeout at 8-4 (3432). Three rallies later the serves go at people (3452)
+B ; expect 8-6 ; note short serve at Tanaka, Asahi high from back there (3454)
+fill 10-8
+B ; expect 10-9 ; note Noya's one-arm ball, Iwaizumi (3456)
+fill 12-11
+B ; expect 12-12 ; note Iwaizumi off Daichi's forearms (3458)
+fill 15-14
+B ; server Matsukawa ; expect 15-15 ; note Kunimi tips over Tanaka's block (3460-3464)
+rot B Matsukawa Oikawa Iwaizumi Kunimi Kindaichi Hanamaki
+# 3466: 'He knew Oikawa was in position two now, front right.'
+fill 17-16
+rot B Matsukawa Oikawa Iwaizumi Kunimi Kindaichi Hanamaki
+# 3466-3468: Oikawa at 2 until Seijoh 'had it back' at 17-17 (a side-out)
+B ; expect 17-17 ; note Iwaizumi off the top of Tanaka's block (3468)
+server B Oikawa
+B ; server Oikawa ; expect 17-18 ; note seam between Asahi (back row, left) and Daichi (3476)
+B ; server Oikawa ; expect 17-19 ; note Asahi's pass goes over, Kindaichi swats (3482)
+B ; server Oikawa ; expect 17-20 ; note Noya passes, Tanaka into a 3-man block (3490). Karasuno timeout
+rot A Tsukishima Kageyama Hinata Tanaka Asahi Daichi
+libero A for Tsukishima
+sub A Nagi for Asahi
+A ; server Oikawa ; expect 18-20 ; note Nagi passes, Hinata's plain quick past Kindaichi (3585)
+A ; server Kageyama ; expect 19-20 ; note Nagi line past Iwaizumi at right front (3617-3643)
+A ; server Kageyama ; expect 20-20 ; note Kunimi's tip from the left, Noya, Tanaka kills (3657-3663)
+A ; server Kageyama ; expect 21-20 ; note Nagi and Hinata block Iwaizumi (3673-3679)
+B ; server Kageyama ; expect 21-21 ; note Nagi misses the free ball (3697-3703)
+A ; server Iwaizumi ; expect 22-21 ; note Iwaizumi's jump serve at Nagi, Hinata's fast quick past Kindaichi (3713-3719)
+B ; server Hinata ; expect 22-22 ; note Hanamaki cross past Nagi's late block (3721-3723)
+A ; expect 23-22 ; note 'Their new server', Tanaka on the right (3725-3727)
+B ; server Tanaka ; expect 23-23 ; note Tsukishima back on for Noya (3729), Matsukawa's quick off Nagi (3737-3739)
+A ; expect 24-23 ; note Oikawa front left, Nagi tools his hand (3755-3771)
+A ; server Nagi ; expect 25-23 ; note Iwaizumi back-row attack, Nagi digs, Daichi kills (3791-3813)
+end

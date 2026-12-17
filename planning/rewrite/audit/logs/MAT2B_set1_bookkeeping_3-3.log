@@ -1,0 +1,29 @@
+# Ch 26-27, Karasuno vs Seijoh, set 1. Book and canon [wiki: Aobajohsai High]: Seijoh 25-15.
+# The book records no set 1 serving order. This log uses the only order the ch 27 page allows after the timeout:
+#   Tsukishima serves right after Kageyama's spot (3134, 3160); Kageyama is two places before Hinata (2892, 2912);
+#   Tanaka front when Suga sets him at 20-11 (3128) -> Tsukishima, Kageyama, Tanaka, Hinata, Asahi, Daichi.
+# Karasuno serves first (ch 29 block 3896). Seijoh order Iwaizumi, Kindaichi, Kunimi, Hanamaki, Matsukawa, Oikawa
+# (fits every Seijoh server the page names: Oikawa, then Kindaichi after the timeout, Hanamaki at 20-11).
+# The timeout score 3-3 is the ch 27 bookkeeping's (3234).
+team A Karasuno
+team B Seijoh
+A: Tsukishima Kageyama Tanaka Hinata Asahi Daichi
+B: Hanamaki Matsukawa Oikawa Iwaizumi Kindaichi Kunimi
+libero A Nishinoya
+first A
+B ; expect 0-1 ; note Oikawa's one-hand dump (2733)
+B ; expect 0-2 ; note Iwaizumi through Tanaka's hands, 'Seijoh was two ahead' (2737)
+A ; expect 1-2 ; note Kageyama's dump (2739)
+server A Kageyama
+B ; server Kageyama ; expect 1-3 ; note long by a meter (2745)
+server B Oikawa
+A ; server Oikawa ; expect 2-3 ; note Hinata's quick past Kindaichi (2753)
+fill 3-3
+check 3-3
+# Asahi's kill at Oikawa (2771) must be the side-out that gives Hinata the serve; Seijoh timeout (2773)
+server A Hinata
+B ; server Hinata ; expect 3-4 ; note Hanamaki hits it down (2892)
+server B Kindaichi
+B ; server Kindaichi ; expect 3-5 ; note at Asahi (2896)
+B ; server Kindaichi ; expect 3-6 ; note again (2898). 'Seijoh was ahead by three' (2908)
+end

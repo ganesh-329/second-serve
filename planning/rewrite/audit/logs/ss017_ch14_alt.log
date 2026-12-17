@@ -1,0 +1,24 @@
+team A Karasuno
+team B Neighborhood
+A: Tanaka Tsukishima Nagi Daichi Kageyama Hinata
+B: Alum4 Uchizawa Suga Takinoue Shimada Asahi
+libero B Nishinoya
+first B
+libero B for Shimada
+B ; server Alum4 ; expect 0-1 ; note Noya digs Nagi cross
+B ; expect 0-2 ; note Noya digs Daichi cross
+A ; expect 1-2 ; note Nagi roll shot into the space Noya left
+B ; server Tsukishima ; expect 1-3
+libero B for Alum4
+B ; server Uchizawa ; expect 1-4 ; note Noya digs the second roll NOT TWICE
+A ; expect 2-4 ; note Nagi tools Shimada
+A ; server Nagi ; expect 3-4 ; note Hinata first quick
+B ; expect 3-5 ; note Takinoue tip
+rot B Suga Takinoue Shimada Asahi Alum4 Uchizawa
+A ; server Suga ; expect 4-5 ; note Noya digs quick then Asahi tip called
+A ; server Daichi ; expect 5-5
+B ; expect 5-6
+A ; expect 6-6
+B ; server Kageyama ; expect 6-7
+A ; server Shimada ; expect 7-7
+B ; server Hinata ; expect 7-8 ; note Asahi through the block
