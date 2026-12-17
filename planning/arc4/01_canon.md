@@ -94,7 +94,7 @@ What's solid is thin. The web didn't return any plot content for ch 98 [web: ch9
 - Ukai notes that Ohgiminami's **only 3rd year has retired**, so the 2nd years are running the team [web: ohgi]. [memory: they had been crushed by Shiratorizawa at the Inter-High; their page says so [web: ohgi-page].]
 - Tanaka scores on a back row attack at **23-16** in set 1 [web: ohgi]. In one sequence Asahi receives a Towada spike [web: ohgi]. **Hinata scores the match point** [web: ohgi].
 - Mood [memory]: Ohgiminami plays for "the coolness" ("Image/Kakko", ch 100) and the bench argues about looking cool against trying hard. It's a match about pride against a team with nothing much to lose.
-- **Fic note:** this is where the bible places Field map Lv1 forming. It's a low-stakes, lopsided match, so Sho has calm time to build the map.
+- **Fic note:** this is where the bible places the full map forming (both sides of the net, updated every touch). It's a low-stakes, lopsided match, so Sho has calm time to build the map.
 
 ### 4.2 vs Kakugawa (1st preliminary, Group 4 final): **won 2-0, 25-22, then 25-19 by inference** [web: kaku]
 
@@ -200,12 +200,12 @@ Kawanishi and Yamagata didn't show up in any snippet [unsure on numbers and heig
 
 | Row | Canon check | Hook check |
 | --- | --- | --- |
-| vs Ougiminami (spelling is **Ohgiminami** on the wiki) | **25-16, 25-13 confirmed** [web] | Field map Lv1 forms. Fine: lopsided match, calm space to build it |
+| vs Ougiminami (spelling is **Ohgiminami** on the wiki) | **25-16, 25-13 confirmed** [web] | The full map forms. Fine: lopsided match, calm space to build it |
 | vs Kakugawa (2 m Hyakuzawa) | Won 2-0 confirmed; **25-22, then 25-19** by inference [web] | "Sho vs a taller hitter" works if Sho reads Hyakuzawa and Hinata still ends it with the block-out (protected) |
 | vs Johzenji (Kageyama nosebleed, Narita in) | Nosebleed confirmed [web]; **"Narita in" is suspect, likely Suga** [memory]; 25-21 confirmed, set 2 25-20 or 25-22 [unsure] | No hook yet. Space for one: Johzenji's free play against the analyst |
 | vs Wakutani South (Daichi hurt, Ennoshita leads) | **25-20, 20-25 confirmed**; set 3 25-23 unconfirmed; Daichi and Tanaka collide [web] | "Ennoshita's leadership stays his; Sho takes back-row receive." Good. Watch for Sho's receiving stealing Ennoshita's late saves [web], which are his |
 | vs Aoba Johsai (Kyoutani debut, Yamaguchi floats) | 2-1 and 25-23 confirmed; Kyoutani in for Kunimi in set 1 confirmed; Yamaguchi pinch serving at the end of set 2 confirmed; 26-28 and 26-24 unconfirmed [web] | The row has no hook. Oikawa's "play all 3 sets" (ch 25) makes this the natural place for Sho's 1st full 3 set match that counts |
-| Final, ch 170 to 188 (Tsukishima blocks Ushijima, Hinata blocks Ushijima) | 16-25, 31-29 [web]; set 3 **18-25 or 20-25**; 29-27 [web]; 21-19 [web]. "Hinata blocks Ushijima" [memory]; Hinata's face stop [web]. **Chapter range unconfirmed** | "Sho vs Tendou's guess block." Good, and it fits the rule that the eye reads setters (Tendou guesses the setter; Sho can see the setter too). "Flickers come more often" fits Conditioned |
+| Final, ch 170 to 188 (Tsukishima blocks Ushijima, Hinata blocks Ushijima) | 16-25, 31-29 [web]; set 3 **18-25 or 20-25**; 29-27 [web]; 21-19 [web]. "Hinata blocks Ushijima" [memory]; Hinata's face stop [web]. **Chapter range unconfirmed** | "Sho vs Tendou's guess block." Good, and it fits the rule that the eye reads setters (Tendou guesses the setter; Sho can see the setter too). "Flickers come more often" fits Arc 4, where the eye is still a probability event (CORE, Dec 14) |
 
 ---
 

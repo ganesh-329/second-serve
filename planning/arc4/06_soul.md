@@ -8,7 +8,7 @@
 
 > **Overridden in part (Ganesh, Nov 22 and Dec 10).** Status cards, stat letters and named power stages ("Full awakening", "Lv1" to "Lv4", "Field map Lv1", "Predictive map") are retired: growth shows through training numbers, match play and coach feedback. Sho changes canon only slightly, and canon reads stay with their owners (Seijoh, Inter-High: Hinata shouts the quick calls, Oikawa decodes them himself, Suga's hand signals are the fix). Karasuno reach the Spring High final in Sho's 1st year and lose it; later years are in `planning/future/LONG_TERM_DIRECTION.md`. The wiki dump in the repo now works, so notes here saying the wiki was blocked or a fact is unconfirmed are stale. Where this file disagrees, the story bible and `NEW_CHAT_PROMPT.md` win.
 
-Sources read: planning/arc4/BRIEF.md; bible "Master prompt", "Writing guide", "Sho's place on the team", "Canon and divergence", "Soul sheet", "POV chapters", "Eyes as a weapon" (incl. "The ace path", "Soul spine", "Guardrails"), "Arc 3 outline", "Status card plan", "Dialogue playbook", canon timeline Arc 4 rows; handofff.md (status, hard rules, threads); arc3.md ch 39 to 45 in full; arc1.md lines on Osaka and Asahi (ch 1, ch 10, ch 12); arc2.md lines on the knee and Oikawa's brace (ch 22, ch 25, ch 28); planning/arc3/07_soul.md for format.
+Sources read: planning/arc4/BRIEF.md; bible "Master prompt", "Writing guide", "Sho's place on the team", "Canon and divergence", "Soul sheet", "POV chapters", "Eyes as a weapon" (incl. "The ace path", "Soul spine", "Guardrails"), "Arc 3 outline", "Status card plan" (retired Nov 22), "Dialogue playbook", canon timeline Arc 4 rows; handofff.md (status, hard rules, threads); arc3.md ch 39 to 45 in full; arc1.md lines on Osaka and Asahi (ch 1, ch 10, ch 12); arc2.md lines on the knee and Oikawa's brace (ch 22, ch 25, ch 28); planning/arc3/07_soul.md for format.
 
 Tags: [bible], [ch N] = established in the fic. [memory] = canon detail from memory, unverified. [unsure] = guess; the canon agent should confirm. Everything else is a proposal.
 
@@ -16,8 +16,8 @@ Tags: [bible], [ch N] = established in the fic. [memory] = canon detail from mem
 
 ## 0. The starting line (end of ch 45)
 
-- **Body:** 188 cm. Power C, Jump B. Spike reach about 324 (bible target; not yet measured on the page). The forearm bruise from Bokuto's last ball is the size of a hand, purple. His arms "gave a few degrees" [ch 44]. He knows exactly why.
-- **Mind:** Mentality A. He laughed up the hill after losing. The eye is a muscle now (Conditioned), tired like legs, nothing more. He refused the analyst's job to Nekomata's face ("I'd rather play") and caught his thumb making the rewind motion [ch 39].
+- **Body:** 188 cm. Arms not yet strong; jump good. Spike reach about 324 (bible target; not yet measured on the page). The forearm bruise from Bokuto's last ball is the size of a hand, purple. His arms "gave a few degrees" [ch 44]. He knows exactly why.
+- **Mind:** He laughed up the hill after losing. The eye costs him stamina and mental pressure and sometimes doesn't come when he asks (CORE, Dec 14), nothing more. He refused the analyst's job to Nekomata's face ("I'd rather play") and caught his thumb making the rewind motion [ch 39].
 - **What he said aloud for the 1st time in this life:** "Matsumoto. Number 5... His knee." To Hinata, on a step, with his left hand on his left knee [ch 45]. Hinata: "I'll remember him."
 - **Promises on the books:** hand up at the burning (barely used); Coach 1st, same day; Mom the same day; Mio "all of it" after; *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* (SHO 2, page 1).
 - **SHO 2, page 1:** *Reach: ___ / Weight room Mon Wed Fri 40 min, technique 1st, write the numbers / Knees: anything hurts, hand up, tell Coach 1st, same day / Arms: enough to hold Bokuto's line, then enough to hit it / The bad ball. Ask for it. / 1 more. / Play all 3 sets. In a match that counts.*
@@ -51,7 +51,7 @@ Arc 3 asked what he becomes when the talent is his. The answer was an all-rounde
 - The notebook as hiding place -> the notebook as a log someone else also writes in (Takeda writes the knee; Tanaka's squat numbers go in it).
 - The analyst at night -> closes the camcorder at 11 because sleep is training.
 
-**What does not move:** cold, counting, polite, a sub, shameless, never scared of his power. Power C to B by the end (earned in the weight room). He still can't hit through Ushijima's block. "Then enough to hit it" stays open for Arc 5.
+**What does not move:** cold, counting, polite, a sub, shameless, never scared of his power. Stronger arms by the end (earned in the weight room). He still can't hit through Ushijima's block. "Then enough to hit it" stays open for Arc 5.
 
 ---
 
@@ -221,7 +221,7 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 ### Act 2: The tournament (days 1 and 2). Engine: single elimination, the 3rd years' clock, Hinata's claim, Oikawa.
 
 **Beat 11. Hinata's bad ball (day 1, vs Ougiminami)**
-- Field map Lv1 forms here (power agent). The map shows him the whole court, and in it, Hinata running for the bad ball. Sho is closer. The ball would be his.
+- The full map forms here (power agent). He knows the whole court without looking, and in it, Hinata running for the bad ball. Sho is closer. The ball would be his.
 - He shouts "HINATA!" and goes up past it as the decoy, a 188 cm decoy, and Ougiminami's block follows him. Hinata kills it.
 - Pays "the next bad 1 is mine" [ch 43, ch 44] in the 1st match that counts, freely. The giving costs him nothing he says; he wanted it.
 
@@ -304,7 +304,7 @@ Chapter numbers are placeholders from ch 46; the structure agent sets real ones.
 - Mio takes the red magnet out of her pocket, takes it off the bare fridge door, and puts it on the printed January of the new calendar. It clicks.
 - "It's real now," said Mio. Dad: "Mm."
 - SHO 2: he looks at *Arms. Enough to hold Bokuto's line. Then enough to hit it.* and ticks the 1st half. At the bottom, under *Play all 3 sets. In a match that counts.*, he writes a new line, small: *5.*
-- Status card (power agent): Power C to B; Serve C to B (jump float); Field map Lv1.
+- Growth on the page (power agent; no cards since Nov 22): stronger arms; the jump float; the full map.
 - Hook: from somebody's soul, set by the structure agent (candidates: Ukai with a letter for a camp invitation [bible Arc 5 row: "Sho invited to 1 camp"]; Hinata asking if Matsumoto ever played in Tokyo; Kageyama's youth camp). My pick for soul: Hinata, on the walk home from the final, "Did he ever play in Tokyo? Matsumoto." "No." Hinata thinks. "Okay." He runs ahead. (Risky; use only if it reads plain. See section 11.)
 
 ---
@@ -490,7 +490,7 @@ Every chapter carries at least 2 of these engines, and each engine is a want aga
 
 1. **Minutes (Ukai vs Sho).** Sho wants the wing; Ukai keeps Tanaka starting and says why. Every lineup read is a small stake.
 2. **Tanaka (rival in the room and on court).** Who lifts more, who gets the bad ball, who comes back in.
-3. **The body clock.** Numbers that go up slowly; the knee week; Power C to B earned rep by rep. A training chapter always has 1 number someone counts and 1 person counting it.
+3. **The body clock.** Numbers that go up slowly; the knee week; the stronger arms earned rep by rep. A training chapter always has 1 number someone counts and 1 person counting it.
 4. **Single elimination and the 3rd years' clock.** Any lost match ends Daichi's, Suga's and Asahi's high school volleyball. Sho is the 1 who sees it clearly and stops himself counting.
 5. **Hinata's claim and Hinata's hunger.** The bad ball promised, given, then open. Hinata wants to be the ace too.
 6. **Opponents who want things.** Oikawa's last chance; Kyoutani's wildness; Terushima's fun; Wakutani's pride; Ushijima's contempt for Karasuno [memory]; Tendou's joy in guessing.

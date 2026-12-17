@@ -21,7 +21,7 @@ How every Arc 4 opponent notices Sho the sub ace and reader, how they fight him,
 
 ## 0. The big idea in one paragraph
 
-Arc 3's opponents attacked the reader. Arc 4's opponents mostly attack the **ace**, and the ones who attack the reader do it with information Sho handed them himself. The bracket climbs a ladder that matches the ace program: **Ougiminami** is plain and gives him a quiet gym to see the whole floor (Field map Lv1). **Kakugawa** puts a 2 m 1st year in front of him: reach beats reading at the net. **Johzenji** has no patterns to rule out and doesn't care if they're read, and teaches him that an ace is allowed to enjoy it. **Wakutani South** is a mirror: Nakashima is a small ace who lives by hitting off hands, which is the trick Sho has been using all year, done as a whole identity. **Seijoh** is the only team with tape, memory and a theory of Sho, and Oikawa uses the tell Sho gave him at the sink as bait, while Iwaizumi keeps his promise and leaves his hand there, and Kyoutani arrives with no file at all. **Shiratorizawa** doesn't care what Sho sees: Washijo believes in height and power, Shirabu sets Ushijima anyway, Tendou guesses before anyone's body knows, and Ushijima's ball goes through a correct read the way Bokuto's did. Every counter points the same way as page 1 of *SHO 2*: *Arms. Enough to hold Bokuto's line. Then enough to hit it.* The opponents turn the reader into an ace by making reading insufficient.
+Arc 3's opponents attacked the reader. Arc 4's opponents mostly attack the **ace**, and the ones who attack the reader do it with information Sho handed them himself. The bracket climbs a ladder that matches the ace program: **Ougiminami** is plain and gives him a quiet gym to know the whole floor (the full map). **Kakugawa** puts a 2 m 1st year in front of him: reach beats reading at the net. **Johzenji** has no patterns to rule out and doesn't care if they're read, and teaches him that an ace is allowed to enjoy it. **Wakutani South** is a mirror: Nakashima is a small ace who lives by hitting off hands, which is the trick Sho has been using all year, done as a whole identity. **Seijoh** is the only team with tape, memory and a theory of Sho, and Oikawa uses the tell Sho gave him at the sink as bait, while Iwaizumi keeps his promise and leaves his hand there, and Kyoutani arrives with no file at all. **Shiratorizawa** doesn't care what Sho sees: Washijo believes in height and power, Shirabu sets Ushijima anyway, Tendou guesses before anyone's body knows, and Ushijima's ball goes through a correct read the way Bokuto's did. Every counter points the same way as page 1 of *SHO 2*: *Arms. Enough to hold Bokuto's line. Then enough to hit it.* The opponents turn the reader into an ace by making reading insufficient.
 
 ---
 
@@ -54,7 +54,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 ## 2. Calendar and bracket (canon check)
 
 - **Structure.** Karasuno skips round 1 as an Inter-High top-16 team [fic ch 45 row / bible canon timeline]. Their 1st match is round 2 vs **Ougiminami**, then **Kakugawa** in the final of their group; winning the group sends them to the **representative decision round** [web: 1, 2, 3]. The decision round is Johzenji, Wakutani South (quarterfinal), Seijoh (semifinal), Shiratorizawa (final) [web: 4, 6, 7; bible timeline].
-- **Timing.** I could not confirm the dates. My memory: the 1st stage happens soon after the camp (late summer) and the decision round is weeks later, in the autumn (October or early November) [memory, unsure on exact dates]. For the fic that gap is the weight-room block, the reach marks, the knee moment, and the practice match below. The final should land in early November so Dad's pencil can read *189. Nov.* (05's card plan).
+- **Timing.** I could not confirm the dates. My memory: the 1st stage happens soon after the camp (late summer) and the decision round is weeks later, in the autumn (October or early November) [memory, unsure on exact dates]. For the fic that gap is the weight-room block, the reach marks, the knee moment, and the practice match below. (Superseded: the bible's 2012 calendar puts the final on Sat Oct 27, and Dad's pencil reads *189. Oct.* on Mon Oct 1.)
 - **Practice opponent between the stages.** I remember no canon practice match in the gap [memory, unsure]. The Neighborhood Association (Shimada, Takinoue, Ukai's old crowd) scrimmages Karasuno in canon at other times and is safe to use [fic ch 11 to 12]. I propose 1 fic practice match vs **Date Tech** (section 3.3), flagged as invented.
 
 ---
@@ -65,7 +65,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 
 **Canon.** Round 2 of the Miyagi Spring High prelims and Karasuno's 1st match; Karasuno won in straight sets, **25-16, 25-13** [web: 1, 2]. Captain **Towada Yoshiki** meets Hinata in the hallway before the match [web: 2]. Ougiminami had lost to Shiratorizawa at the Inter-High, and Towada is discouraged by it [web: 2]. Their former captain **Akimiya Noboru** comes to the venue to cheer for them [web: 2]. A plain, honest, mid-level team with 3rd years playing what may be their last tournament [memory for the tone].
 
-**Style.** Sound and ordinary: high outside sets, a libero who's fine, no tricks [memory, unsure on players]. That's why the bible puts Field map Lv1 here: a loud official gym kills Sho's sound layer, and a plain team gives the map clean data on every touch (05 section 3).
+**Style.** Sound and ordinary: high outside sets, a libero who's fine, no tricks [memory, unsure on players]. That's why the bible puts the full map here: a loud official gym kills Sho's sound layer, and a plain team gives the map clean data on every touch (05 section 3).
 
 **How they notice Sho.** They don't scout. They notice the way plain teams notice: their outside hitter gets dug 3 times by a 1st year in the same spot and starts looking at him before he swings. By set 2 their setter avoids his side. That's the whole counter [proposal].
 
@@ -78,7 +78,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 - Akimiya (at the rail, to his old team, overheard by Sho on the way to the bench): "You did good. You did good."
 - Their libero to his setter, after Sho's 3rd dig: "Don't give it to that side. The tall 1st year's always there."
 
-**Protected moments.** Hinata and Towada in the hallway (Hinata's). The 1st quick of the tournament (Hinata and Kageyama's). Field map Lv1 is Sho's own and can happen here.
+**Protected moments.** Hinata and Towada in the hallway (Hinata's). The 1st quick of the tournament (Hinata and Kageyama's). The full map is Sho's own and can happen here.
 
 **Arc 5 carry.** None needed. Towada's tears are a seed for the 3rd years' story in Arc 5, which Sho watches with the same eyes.
 
@@ -91,7 +91,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 **How they notice Sho.** Hyakuzawa doesn't think about opponents; he thinks about whether he's more than tall. What he notices is that the 188 cm number 13 keeps measuring him: Sho blocks him, then backs off and digs him, then tools his hands. Kakugawa's coach sees Sho dig the big ball and tells his setter to send Hyakuzawa to the other wing [proposal].
 
 **How they fight him.** Height. That's it, and it works. When Sho blocks Hyakuzawa, Hyakuzawa's hand is above Sho's hands; when Sho attacks, Hyakuzawa's hands are above Sho's ball. **The eye reads Hyakuzawa clean and it doesn't matter at the net** (05: "Height beats reading at the net"). Sho's attempts:
-1. Blocks him straight: the ball goes over his hands, Noya digs it, barely. Block D at 188 cm against 201 cm.
+1. Blocks him straight: the ball goes over his hands, Noya digs it, barely. His block is his weak skill: 188 cm against 201 cm.
 2. Stops blocking him and stands where the ball goes: Shunpo (05): dig, 4 steps out, a full transition approach. That's how he gets a swing at all.
 3. Hits at the 2 m block: stuffed once, flat. Then hits high off the top of Hyakuzawa's hands and out (a tool off the highest hand in Miyagi), which only works because his contact point is higher than it was in August. The reach number earns its page.
 
@@ -112,7 +112,7 @@ Updated from the Arc 3 tell list (planning/arc3/06_opponents.md section 1) with 
 Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **Futakuchi** is captain and **Koganegawa Kanji**, a tall raw 1st-year setter, is new [bible Noun KB; memory that Koganegawa becomes their setter after the Inter-High]. **Aone** is still the core of the wall. Date Tech already know Sho: he subbed for Tanaka against them in Arc 2 and tooled a hand after Aone stuffed him twice [fic ch 18 to 19, ch 38 memory of it].
 
 - **What they do to him.** Read-block him as a hitter. Aone follows the hitter, not the setter [memory]; with Koganegawa's slow sets there's always a 2-man block in front of Sho. It's the ace's weekly lesson in a single afternoon: the bad ball against a real wall.
-- **What he does.** The weight-room numbers have moved a little (05: Power C to B arrives at the end of the final, so this is "a little"). He gets stuffed by Aone, then hits high hands once. He asks Kageyama for the ball off the net ("higher, off the net") and gets it.
+- **What he does.** The weight-room numbers have moved a little (05: the stronger arms only show by the end of the final, so this is "a little"). He gets stuffed by Aone, then hits high hands once. He asks Kageyama for the ball off the net ("higher, off the net") and gets it.
 - **Futakuchi** needles: "Oh, it's the one who tooled Aone. Do it again, I dare you." Aone says nothing and nods once after Sho's tool. Koganegawa, loud: "Your arms got bigger! Did they? They did!"
 - **Why it earns its length.** It's the cleanest place to put the knee moment (the bible's ace path: a sore left knee after plyometrics, told to Ukai before practice). If the knee is sore the morning of the Date Tech match, Sho tells Ukai at 7 a.m. and sits the 1st set. Nothing happens. He plays sets 2 and 3. The opponent being a wall makes the cost of sitting out real. (The structure agent owns where the knee goes; this is one good option.)
 - **Arc 5 carry.** Koganegawa is at the 1st-year camp in canon [memory]. Futakuchi and Aone are Miyagi's future in Hinata's 2nd year [memory: Date Tech beats Karasuno in a later Inter-High final, bible Arc 6 row].
@@ -155,10 +155,10 @@ Why Date Tech: they're the tall block in Miyagi, the 3rd years have retired, **F
 
 **How they fight him.**
 - **Pull the hands.** When Sho aims at Nakashima's hand, Nakashima drops it out of the way; Sho's tool becomes a ball hit out with nobody touching it. The counter to a toolman is to give him nothing to tool. (It's what Nakashima would hate having done to him.) Sho hits 2 out this way [proposal].
-- **Tool Sho's block.** When Sho blocks (Block D), Nakashima hits off Sho's hands. Sho's eye shows the swing honestly and the swing *is* the tool; the eye can't tell him which way the ball leaves his own fingers (05: "the eye shows the swing, the block decides where it goes").
+- **Tool Sho's block.** When Sho blocks (his weak skill), Nakashima hits off Sho's hands. Sho's eye shows the swing honestly and the swing *is* the tool; the eye can't tell him which way the ball leaves his own fingers (05: "the eye shows the swing, the block decides where it goes").
 - **Serve the seam** between Sho in the back row and whoever replaced Daichi.
 
-**How Sho adapts.** This is the match where Sho's **block** learns something earned (Block stays D in 05's card plan; this is texture, no rank): against a toolman, take the hands down at the last instant or turn the outside hand in, toward the court. He learns it by being tooled 3 times. And the map wins where the eye can't: where tooled balls go off which hand (05). In the back row, after Daichi's injury, Sho is behind Tanaka on Ennoshita's order, and Ennoshita's plan is the one that works. As an ace, Getsuga (05: the back-row attack's match debut here, set 3, Ennoshita calls it).
+**How Sho adapts.** This is the match where Sho's **block** learns something earned (blocking stays Tsukishima's story; this is texture, no growth marker): against a toolman, take the hands down at the last instant or turn the outside hand in, toward the court. He learns it by being tooled 3 times. And the map wins where the eye can't: where tooled balls go off which hand (05). In the back row, after Daichi's injury, Sho is behind Tanaka on Ennoshita's order, and Ennoshita's plan is the one that works. As an ace, Getsuga (05: the back-row attack's match debut here, set 3, Ennoshita calls it).
 
 **What Nakashima teaches him as an ACE: the mirror.** Nakashima is what a hitter becomes when he can't hit over people: he hits *through* them. Sho at 188 has been using the tool as a trick, an analyst's shot. Nakashima at 173 uses it because it's all he has, every ball, for 3 years. Sho sees the cost and the pride of it in the same body. The lesson is plain: the tool is a shot, and an ace needs the shot that goes through the hands too, and the arms to hit it. Sho has an option Nakashima never had. He doesn't say any of this.
 
@@ -220,7 +220,7 @@ He promised. When Sho attacks the right side, Iwaizumi puts his outside hand whe
 
 ### 5.5 Kyoutani: the player with no file
 
-Kyoutani didn't play Seijoh's earlier matches and wasn't on court at the Inter-High [web: 8; fic]. **The map has nothing on him.** No tape, no history, no tendencies to rule out. And his own setter can't plan him, because he doesn't follow plans [memory]. Field map Lv1 is useless for the 1st 10 rallies he plays.
+Kyoutani didn't play Seijoh's earlier matches and wasn't on court at the Inter-High [web: 8; fic]. **The map has nothing on him.** No tape, no history, no tendencies to rule out. And his own setter can't plan him, because he doesn't follow plans [memory]. The full map is useless for the 1st 10 rallies he plays.
 
 **The eye on Kyoutani.** He's honest in a violent way: his body commits to a full swing every time, and the tell shows it clearly. The trouble is the ball: he hits so hard and so wild that knowing the swing doesn't tell Sho where it's going to end up (high off the block, out, into the 2nd row, a hand's width inside the line). 05 calls it a noisy tell. Kyoutani's errors are real; so are his kills. Sho can't predict which.
 
@@ -396,7 +396,7 @@ Why it's right:
 
 | Opponent | Who reads Sho | Their counter | Sho's answer | Ace lesson | Carry into Arc 5 |
 | --- | --- | --- | --- | --- | --- |
-| Ougiminami | Nobody (their libero, late) | Set away from his side | Field map Lv1 | Time: everyone's last tournament | None |
+| Ougiminami | Nobody (their libero, late) | Set away from his side | The full map | Time: everyone's last tournament | None |
 | Kakugawa | Hyakuzawa, barely; their coach | Height | Shunpo; hit high off the top hand | **Reach** | Hyakuzawa measures his reach (1st-year camp) |
 | Date Tech (practice, invented) | Futakuchi, Aone | Read block on the hitter | High hands; the knee told 1st | The bad ball vs a wall | Koganegawa (camp); Futakuchi later |
 | Johzenji | Terushima | Shots that change in the hand; 2nd hitter | Feet over eyes; Mirage Tempo | **Joy** | Terushima as a reminder of fun |
