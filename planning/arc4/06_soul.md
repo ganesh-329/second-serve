@@ -579,7 +579,7 @@ Every chapter carries at least 2 of these engines, and each engine is a want aga
 3. Ukai praising the telling ("Good, you told me") on the knee day. It's ordinary now.
 4. The link between Nagi's "1 more" and Asahi's "SUGA! ONE MORE!". Not by Suga, Asahi, Noya, Nagi or the narrator.
 5. The link between "1 more" for the ball and "1 more clip" at 3:14 a.m.
-6. Why Mio's name for the eye ("Observation Haki") is the same one Nagi used in his head since ch 5.
+6. (Dec 17: retired. Nagi never thinks "Observation Haki" now; the name is Mio's own, from ch 52.)
 7. Hinata connecting Matsumoto's knee to Nagi's knee. He says "Then don't jump," and nothing else.
 8. Oikawa's knee brace as a mirror of Nagi's knee. "Don't stare, it's rude" is the limit.
 9. Oikawa's "no next time". He stops mid-sentence; nobody finishes it.
