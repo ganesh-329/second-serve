@@ -1891,11 +1891,11 @@ It was a high, loopy, nervous ball, exactly like the thirty on Friday night. Sho
 
 He was at the top of his jump with his arm back, and the ball was still a meter above him.
 
-He came down. The ball came down after him and landed on his forearm on the way, and dribbled over the net, and Hinata dove and dug it, and Kageyama set Tanaka, and Tanaka hit it into the floor between Sho and Yamaguchi before either of them had turned around.
+He came down. The ball came down after him, bounced off his forearm and dribbled over the net. Hinata dove and dug it, Kageyama set Tanaka, and Tanaka hit it into the floor between Sho and Yamaguchi before either of them had turned around.
 
 0-5.
 
-Sho landed and stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he hadn't been able to do on Friday night.
+Sho stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he couldn't do on Friday night.
 
 The timing he was using had been built for a different body, eleven centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 86 centimeters on a good day, with a bad knee waiting. Sho's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Sho's legs ran ahead of it.
 
@@ -1903,7 +1903,7 @@ So: wait. Watch the ball go up. Watch it stop. Count one. Then go.
 
 He tried to picture doing it. It was like being asked to hold your breath while somebody counted very slowly.
 
-Kageyama served again, at the corner. Tsukishima took it. Yamaguchi's set drifted tight and nearly over, and Tanaka slammed it, and Tsukishima got a hand on it and sent it back up, and Hinata, going for it, ran into Tanaka, and the ball fell between them.
+Kageyama served again, at the corner. Yamaguchi's set drifted tight, and Tanaka's spike came back up off Tsukishima's hand. Hinata ran into Tanaka going for it, and the ball fell between them.
 
 1-5.
 
@@ -1911,7 +1911,7 @@ Kageyama served again, at the corner. Tsukishima took it. Yamaguchi's set drifte
 
 "Watch where you're going!" Tanaka rubbed his shoulder. "Call it! Yell 'mine' and I'll get out of your way!"
 
-Yamaguchi's careful underhand serve floated over the tape, Hinata passed it badly, and Tanaka hit Kageyama's tight set into Tsukishima's hands. Yamaguchi's next serve went into the net. He stood at the end line looking at the net as if it had moved.
+Yamaguchi's careful underhand serve won a point when Tanaka hit into Tsukishima's hands. His next serve went into the net. He stood at the end line looking at the net as if it had moved.
 
 "Sorry," he said, to the gym. "Sorry, Tsukki."
 
@@ -1921,13 +1921,13 @@ Yamaguchi's careful underhand serve floated over the tape, Hinata passed it badl
 
 Tsukishima's first block on Hinata came at 2-6.
 
-Hinata served from the end line, a plain overhand that came in high and slow, and Tsukishima passed it to Yamaguchi, and Yamaguchi set Sho, and Sho was early again and hit it off his own fingertips into Hinata's side, where Kageyama dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
+Hinata served, a plain overhand that came in high and slow. Yamaguchi set Sho, and Sho was early again and hit it off his own fingertips into Hinata's side, where Kageyama dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
 
 Hinata ran in from the three-meter line and jumped. He went up higher than anybody had a right to expect, high enough that Daichi's eyebrows went up on the sideline.
 
 Tsukishima stood there.
 
-He waited, tall and still, with his hands at his chest, and watched Hinata go up, and went up himself when Hinata was nearly at the top, late, unhurried, and put his hands out over the net. Hinata swung into them. The ball came straight back down on Hinata's side.
+He waited with his hands at his chest and watched Hinata go up. He went up himself when Hinata was nearly at the top, late and unhurried, and put his hands out over the net. Hinata swung into them. The ball came straight back down on Hinata's side.
 
 3-6.
 
@@ -1937,7 +1937,7 @@ Hinata glared up at him with his mouth shut tight.
 
 Sho served next. It was his first serve in a game in this body, and it went into the net. 3-7.
 
-He did it again at 6-7, the same way: Hinata up, Tsukishima waiting, Tsukishima late, the ball down. Sho watched it from the corner and saw what Tsukishima was doing. He was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit. It was cold and patient and very good.
+He did it again at 6-7, the same way: Hinata up, Tsukishima waiting, Tsukishima late, the ball down. Tsukishima was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit. It was cold and patient and very good.
 
 At 7-8, while Yamaguchi chased a stray ball into the corner, Tsukishima turned to Hinata at the net as if they'd been chatting.
 
@@ -1957,11 +1957,11 @@ Sho was three meters from Kageyama. He saw Kageyama's face before Kageyama could
 
 ---
 
-Tsukishima blocked Hinata a third time at 9-9, and Hinata clenched his fists. Tanaka hit one off Yamaguchi's arms to tie it. At 10-10, Kageyama served an ace into the corner, and Sho, on the next one, got his feet there first and his arms flat and passed it, high, nearly to Yamaguchi. Yamaguchi set Tsukishima, and Tsukishima tipped it over Hinata's head into the empty middle. 11-11.
+Tsukishima blocked Hinata a third time at 9-9, and Hinata clenched his fists. Tanaka tied it at 10-10, and Kageyama served an ace into the corner. On the next one, Sho got his feet there first and his arms flat, and passed it high, nearly to Yamaguchi. Yamaguchi set Tsukishima, who tipped it over Hinata's head into the empty middle. 11-11.
 
 Nobody cheered the pass.
 
-Yamaguchi served. Tanaka passed it, and Kageyama set Tanaka, and Tsukishima got a touch on it, and it came up off his fingers soft and high on Sho's side. Yamaguchi ran under it and sent up another nervous rainbow toward the left.
+Yamaguchi served. Tsukishima got a touch on Tanaka's attack, and it came up off his fingers soft and high on Sho's side. Yamaguchi ran under it and sent up another nervous rainbow toward the left.
 
 This time Sho waited.
 
@@ -1993,11 +1993,9 @@ Tanaka shook his hand out and stared at it. Then he looked at Sho through the ne
 
 Satoshi had learned it at nineteen from a grumpy setter on his university team, who'd said *if you can't get around the wall, hit the wall.* Sho bowed to Tanaka.
 
-Yamaguchi served again and lost the rally to a Tanaka spike off his forearm. 12-12. Hinata served into the net. 13-12.
+Two rallies later, at 13-12, it was Sho's serve.
 
-That made it Sho's serve.
-
-He went to the end line with the ball. His second serve in a game, and this one had to go in. Satoshi's serve had been a jump topspin, hard, the kind that came off a long toss and a full approach, and Sho's arms had no idea how to do it. So he stood still at the line and tossed it low and hit a plain float, flat-handed, the serve a junior high kid hits, and it went over the tape by a hand's width and dropped in front of Hinata, who passed it straight up in the air and screamed "MINE" at it on the way down.
+It was his second serve in a game, and this one had to go in. Satoshi's serve had been a hard jump topspin, and Sho's arms had no idea how to do it. So he stood still at the line, tossed it low and hit a plain float, flat-handed, the serve a junior high kid hits. It cleared the tape by a hand's width and dropped in front of Hinata, who passed it straight up in the air and screamed "MINE" at it on the way down.
 
 Kageyama set Tanaka on the left. Sho, at the net now, went up to block him, too early again, and Tanaka waited, actually waited, hanging there, until Sho's hands had started to come down. Then he hit a cross over them into the floor.
 
@@ -2009,11 +2007,11 @@ He landed and pointed at Sho with both index fingers.
 
 "Please teach me that one too, senpai."
 
-Tanaka went back to his spot grinning at the floor.
+Tanaka walked back to his place grinning at the floor.
 
 ---
 
-Tanaka served. Tsukishima passed, Yamaguchi set Tsukishima, and Hinata got a hand on the attack and kept it alive for Kageyama, who set Tanaka on the left.
+Tanaka served. Hinata kept the rally alive with a hand on Tsukishima's attack, and Kageyama set Tanaka on the left.
 
 Sho read him: shoulders open, chest turned toward the middle of the court.
 
@@ -2025,9 +2023,9 @@ Tanaka hit it cross. Right where Sho had said. Into the empty floor.
 
 13-14.
 
-Tsukishima landed. Sho went back to his. Neither of them looked at the other.
+Tsukishima landed, and neither of them looked at the other.
 
-Tanaka served again, at the corner, where Tsukishima was already standing. Tsukishima passed. Yamaguchi set Sho, and Sho watched the ball stop and counted one and hit it past Hinata's hands into the floor. 14-14.
+Tanaka served again, at the corner, where Tsukishima was already standing. Yamaguchi set Sho off Tsukishima's pass, and Sho watched the ball stop, counted one and hit it past Hinata's hands. 14-14.
 
 Tsukishima served. Hinata passed it, high, and Kageyama set Tanaka on the left.
 
@@ -2041,7 +2039,7 @@ Tanaka hit line, straight into Tsukishima's hands, and the ball went down on Tan
 
 15-14.
 
-Tsukishima landed, already looking bored. On the way past Sho he said, with his eyes on the floor, too low for anybody else:
+Tsukishima landed, already looking bored, and said on the way past Sho, too low for anybody else:
 
 "Don't do that again."
 
@@ -2059,11 +2057,11 @@ Sho looked at him.
 
 ---
 
-Tsukishima kept serving. Hinata hit Kageyama's set into the net, and on the next rally Kageyama set Tanaka so fast that Tanaka was still turning around when it went past him.
+Tsukishima kept serving. Hinata hit a set into the net, and then Kageyama set Tanaka so fast that Tanaka was still turning around when it went past him.
 
 The accident happened at 17-14.
 
-Tsukishima's serve was long and safe. Tanaka passed it. Kageyama had the ball, and he hesitated, a tiny hitch in his hands, and Sho saw his eyes go to Tanaka. Then Hinata came flying in behind him from nowhere, shouting "I'M HERE! I'M HERE!" as if the gym were on fire, and Kageyama's hands changed their mind in the middle of the set.
+Tanaka passed Tsukishima's long, safe serve. Kageyama had the ball, and he hesitated, a tiny hitch in his hands, and Sho saw his eyes go to Tanaka. Then Hinata came flying in behind him from nowhere, shouting "I'M HERE! I'M HERE!" as if the gym were on fire, and Kageyama's hands changed their mind in the middle of the set.
 
 The ball went to Hinata. Low and quick and wrong.
 
@@ -2079,9 +2077,9 @@ Hinata hit it. It barely cleared the tape, dribbled off the top of the net onto 
 
 "No!" said Hinata, happily.
 
-Kageyama served. Tsukishima passed, and Yamaguchi set Sho, and Sho hit it straight into Hinata's raised hands, and it dropped on his own side. 17-16.
+Kageyama served. Sho hit Yamaguchi's set straight into Hinata's raised hands. 17-16.
 
-Kageyama served again. Tsukishima passed it, Yamaguchi set him, and Tsukishima's attack came off Tanaka's block high into Hinata's side, where Tanaka dug it up to the net.
+Kageyama served again, and Tanaka dug Tsukishima's attack up to the net.
 
 Kageyama's next set to Hinata was fast. Fast and perfect, a straight line to the spot where a hitter should be. Hinata was a step behind it, jumping at empty air while the ball went past him and out.
 
@@ -2105,7 +2103,7 @@ Yamaguchi served. Kageyama set Hinata again, faster. Hinata missed it by more. 1
 
 Kageyama stopped in the middle of it, with his mouth still open and his hands up in the air.
 
-*Faster. Higher. Why can't you keep up.* Tsukishima had said those words across this net ten minutes ago, and Kageyama had just heard himself start shouting them again. Sho saw it land on his face.
+*Faster. Higher. Why can't you keep up.* Tsukishima had said those words across this net ten minutes ago, and Kageyama had just heard himself start shouting them again.
 
 The match had more or less stopped around them. Tanaka stood between the two of them with his hands up, saying "Oi, oi, oi."
 
@@ -2147,11 +2145,11 @@ Hinata's whole face went still, for once.
 
 ---
 
-19-16. Yamaguchi served again. Tanaka passed it. Kageyama, still red to the ears, set him high and safe, and Tanaka hit it into Tsukishima's hands, both of them, and it went down on Tanaka's side.
+Yamaguchi served again. Kageyama, still red to the ears, set Tanaka high and safe, and Tanaka hit it into both of Tsukishima's hands.
 
 20-16.
 
-On Sho's side of the net, Tsukishima rolled his eyes. Yamaguchi bounced on his heels at the end line with the ball, his serve again. Sho bent his knees and sank into his ready position in the corner and watched.
+Tsukishima rolled his eyes. Yamaguchi bounced on his heels at the end line, his serve again. Sho sank into his ready position in the corner and watched.
 
 Yamaguchi served. Tanaka took it, a clean, ugly bump up toward the net, and Kageyama slid under it.
 
@@ -2168,7 +2166,7 @@ The analyst in Sho, the one who'd rewound 10,000 rallies, looked at that run and
 - Divergence (ours): Sho plays in Daichi's spot; Tsukishima and Yamaguchi split receive to hide him; Yamaguchi sets for their side (he's never set). Kageyama's 1st toss to Hinata is Thursday (canon: the day before the match). The accidental 1st quick scores (canon: it goes out). Set scores are the fic's own.
 - Invented: Thursday 4:56, Tanaka 1st with the door open; Sho: "Early." Tanaka: "EARLIER THAN YOU." (the ritual starts; ch 17, ch 34, ch 37). 1 flat nikuman. Hinata's promise: "I promise. I'll try my hardest to make you lose." "GOOD!" Shoe lockers: "You've been playing for a week." "I promised Hinata." "That's worse." Friday: the cake (380 yen, bakery by the station): "...This is bribery." "Yes." Tsukishima stays 10 minutes: "You're the hole." "So hide me." "You want me to receive for you." "That's shameless." He places them; Yamaguchi sets. Sho and Yamaguchi stay till 7:10 practicing sets (30; Sho early and can't work out why); "Don't tell Tsukki we stayed." "I won't."
 - Friday dinner: Dad reads the rules off his phone (the winner of a rally serves, 25 by 2, the libero) until Mom says "Eat" (ch 30 relies on this). Mio: "Are you going to win?" "I'm going to try." "That means no." Dad: shoes after the game on Saturday, the shop by the station shuts at 7.
-- Match, set 1 (3 on 3, rally scoring). Servers: Sho's side Tsukishima, Yamaguchi, Sho; Hinata's side Kageyama, Hinata, Tanaka. Tsukishima serves 1st; 0-1 Tanaka line; Kageyama serves at Sho to 0-5 (the corner, then Tsukishima moves into it; Sho early on Yamaguchi's 1st set); the timing fix (Satoshi jumped 68 cm; wait, watch it stop, count 1). 1-5 side out; Yamaguchi serves 2-5, then into the net (2-6). Tsukishima's late blocks on Hinata at 2-6 (to 3-6), 6-7 and 9-9; Sho's 1st serve goes into the net at 3-6 (3-7); Tanaka ties it, 10-10. The King story at 7-8 ("Then I was on the bench."). Kageyama's ace at 10-10; Sho's 1st good pass in the match, Tsukishima tips (11-11). 12-11: on Yamaguchi's serve, Sho tools Tanaka's right hand past the antenna (1st real kill in this body; "You *used* my hand." "I DID NOT TEACH YOU THAT."; Satoshi learned it at 19 from a grumpy setter on his university team). 12-12; Hinata serves into the net, 13-12. Sho's 2nd serve, the 1st to go in: a plain standing float (Satoshi's was a jump topspin). 13-13: Tanaka waits out Sho's early block, cross. Tanaka serves: 13-14, Sho says "Cross", Tsukishima ignores it; 14-14, Sho hits past Hinata. Tsukishima serves: 15-14, Sho says "Line", Tsukishima moves and stuffs Tanaka; "Don't do that again." "...Okay." (Sho never calls Tsukishima's blocks after this; ch 6 must drop "Sho called 'line' twice and 'cross' once"); 16-14, 17-14. 17-15: the accidental quick. Kageyama serves: 17-16; 18-16, the 1st failed fast set (side out). Yamaguchi serves: 19-16; Sugawara's and Kageyama's talks; 20-16 (Tsukishima stuffs Tanaka). Yamaguchi serves at 20-16; Hinata runs before Kageyama touches the ball, eyes shut.
+- Match, set 1 (3 on 3, rally scoring). Servers: Sho's side Tsukishima, Yamaguchi, Sho; Hinata's side Kageyama, Hinata, Tanaka. Tsukishima serves 1st; 0-1 Tanaka line; Kageyama serves at Sho to 0-5 (the corner, then Tsukishima moves into it; Sho early on Yamaguchi's 1st set); the timing fix (Satoshi jumped 86 cm; wait, watch it stop, count 1). 1-5 side out; Yamaguchi serves 2-5, then into the net (2-6). Tsukishima's late blocks on Hinata at 2-6 (to 3-6), 6-7 and 9-9; Sho's 1st serve goes into the net at 3-6 (3-7); Tanaka ties it, 10-10. The King story at 7-8 ("Then I was on the bench."). Kageyama's ace at 10-10; Sho's 1st good pass in the match, Tsukishima tips (11-11). 12-11: on Yamaguchi's serve, Sho tools Tanaka's right hand past the antenna (1st real kill in this body; "You *used* my hand." "I DID NOT TEACH YOU THAT."; Satoshi learned it at 19 from a grumpy setter on his university team). 12-12 and 13-12 told in one line ("Two rallies later, at 13-12"; Dec 17 trim). Sho's 2nd serve, the 1st to go in: a plain standing float (Satoshi's was a jump topspin). 13-13: Tanaka waits out Sho's early block, cross. Tanaka serves: 13-14, Sho says "Cross", Tsukishima ignores it; 14-14, Sho hits past Hinata. Tsukishima serves: 15-14, Sho says "Line", Tsukishima moves and stuffs Tanaka; "Don't do that again." "...Okay." (Sho never calls Tsukishima's blocks after this; ch 6 must drop "Sho called 'line' twice and 'cross' once"); 16-14, 17-14. 17-15: the accidental quick. Kageyama serves: 17-16; 18-16, the 1st failed fast set (side out). Yamaguchi serves: 19-16; Sugawara's and Kageyama's talks; 20-16 (Tsukishima stuffs Tanaka). Yamaguchi serves at 20-16; Hinata runs before Kageyama touches the ball, eyes shut.
 - Ch 5 servers from here: 20-17 Hinata; 21-17 and 22-17 Sho; 22-18 to 22-20 Tanaka; 23-20 Tsukishima; 23-21 onward Kageyama. Hinata's side serves 1st in set 2.
 - Ace line: the tool off Tanaka's hand; Sho's 1st serve.
 - Next: Ch 5, the freak quick; Emperor's Eye partially awakens.

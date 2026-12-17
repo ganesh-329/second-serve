@@ -25,7 +25,7 @@ Sources read: every Continuity block in `arc3.md` (ch 30 to 45), the prose where
 6. **Hand-up rule now covers knees** (SHO 2 page 1), and Sho has to tell 3 people in a set order: Coach 1st, Mom the same day, Mio all of it.
 7. **The eye reads hitters and setters only.** Every Arc 3 firing obeys this (table in section 3). Never on a blocker, never on the ball after contact.
 8. **Karasuno's rotation when Sho has Asahi's spot is fixed** by ch 41 and ch 44: clockwise Sho, Tsukishima, Tanaka, Kageyama, Daichi, Hinata (Sho opposite Kageyama). Reuse it or change it on purpose (section 5, item 15).
-9. **Status card at the end of Arc 3:** Power C, Jump B, Speed C, Stamina B, Reception C, Serve C, Block D, Set D, Mentality A, Shamelessness S, Eye Conditioned (Elite Observational Genius), Meta Vision Half map (Long-Term Strategic Scrutiny), 188 cm, #13.
+9. **Where he stands at the end of Arc 3 (cards and stat letters retired Nov 22):** 188 cm, #13; the eye reads hitters and setters a blink early, costs stamina and mental pressure, and sometimes doesn't come (CORE, Dec 14); the map rules options out on the far side.
 10. **Dad's string** shows up in ch 34 (1648) as a habit everybody knows, but it was never shown in Arc 1 or 2. Either show it once in Arc 4 or treat it as offstage June recovery work.
 
 ---
@@ -61,7 +61,7 @@ Format: thread / where it was set / who owes what / status at the end of ch 45 /
 | 21 | Asahi's back: "Coach. My back... I'm telling you now. Before." Ice, "done for today" | ch 43 (4930) | Asahi to Ukai | Unresolved | Must be stated early Arc 4 (recovered after a week's rest, for example). It is the ace's hand going up; never explain the mirror |
 | 22 | Asahi meat bun ledger "That's 3"; Sho's invented "Kobayashi" story | Arc 2 [handoff 94] | Asahi owes buns? | Dormant through Arc 3 | Optional small payoff; retire or close |
 | 23 | Tanaka: "If it comes to me, I'm finishing it." (paid, ch 41); "Don't be bad." "If you're bad I'm going in." "THAT'S MY SPOT YOU'RE BEING GOOD IN!" | ch 38, 41 | — | Tanaka's arc is his | Arc 4: Tanaka's canon slump/"I'm a nobody" moment vs Shiratorizawa [memory] stays his; Sho competes for his spot cleanly |
-| 24 | Kageyama: "What do you see?" "Too much." "Too much what?" Sho drank. "Tch." | ch 35 (2275) | Sho owes Kageyama an answer | Unanswered | A good Arc 4 conversation (Kageyama asks again after the field map forms). Sho still never announces the eye |
+| 24 | Kageyama: "What do you see?" "Too much." "Too much what?" Sho drank. "Tch." | ch 35 (2275) | Sho owes Kageyama an answer | Unanswered | A good Arc 4 conversation (Kageyama asks again after the full map forms). Sho still never announces the eye |
 | 25 | Kageyama: "When I'm back, I'll set you so many you'll be sick of hitting." | Arc 2 ch 21 [handoff 101] | Kageyama owes sets | Partly paid (back-row run at match point, ch 44, "run in practice, kept for a match", 5358; since Dec 12 Sho's run is a decoy and Kageyama sets Tanaka, today's ch 51) | Arc 4: the high bad ball and back-row attack sessions after practice |
 | 26 | Kageyama: "Again." (shares bottle) / "You were there. All 3." | ch 43, 44 | — | Closed | — |
 | 27 | Suga's English: Wednesdays (Center Exam), Sho helps; Classical 58 | Arc 2 ch 28, ch 30 to 31 | Sho owes Suga English | Ongoing (3rd years stayed) | 1 Wednesday library beat in Arc 4 keeps the 3rd years human |
@@ -121,8 +121,8 @@ Format: thread / where it was set / who owes what / status at the end of ch 45 /
 | **Notebook page 1, SHO 2** | *Reach: ___. (Measure Monday. Garage wall. Mio.)* / *Weight room. Mon, Wed, Fri. 40 min. Technique 1st. Write the numbers.* / *Knees: anything hurts, hand up. Tell Coach 1st. Same day.* / *Arms. Enough to hold Bokuto's line. Then enough to hit it.* / *The bad ball. Ask for it.* / *1 more.* / *Play all 3 sets. In a match that counts.* (5728-5745, 5775) | Sho | Every line is an Arc 4 payoff (section 7). Mio: "Don't put sad things on the 1st page." |
 | **Old June page** (still in the full old notebook) | *Hand up at the burning. / Tell Coach 1st. / Build the map so I don't need the eye. / Listen. / Play all 3 sets.* | — | Superseded by SHO 2 but reread in ch 45 |
 | **Ukai's new-quick rule** | No new quick in games until 7/10 in practice (ch 38); "7. Out of 10." "Then you can use it." (ch 43); "use it when you want" (ch 44) | Ukai | Closed. Quick is Hinata's and Kageyama's; Sho gives no notes on it (he "saw how and didn't write it", ch 43) |
-| **Eye rules (author)** | Pure talent; adapts like a muscle; never announced; shows only in play; Ukai calls it IQ; shows hitter or setter a blink early; never the ball after contact; never blockers unless an earned change. Sho can invite it in calm moments ("*If you'd like to come, now would be a good time.*"); it sometimes comes on its own | — | Lv1 on command reserved for Arc 5 Inarizaki. Arc 4 must not let Sho summon it in a hot rally on purpose and get it every time |
-| **Map rules** | Rules options out by scouting, sound, memory, elimination ("Look at what can't happen. Stand in what's left."). Ikkei: "Terrible hitters do things that can't happen. So do good ones, sometimes." | — | Field map Lv1 forms at Ougiminami (bible). Bible: "Can't run it while the eye fires" (bible 548). Note: ch 41 has them *agree* in 1 rally; that is the eye and the half map together, allowed |
+| **Eye rules (author)** | Pure talent; adapts like a muscle; never announced; shows only in play; Ukai calls it IQ; shows hitter or setter a blink early; never the ball after contact; never blockers unless an earned change. Sho can invite it in calm moments ("*If you'd like to come, now would be a good time.*"); it sometimes comes on its own | — | Active control (he wishes, it comes) starts at nationals (CORE, Dec 14). Arc 4 must not let Sho summon it in a hot rally on purpose and get it every time |
+| **Map rules** | Rules options out by scouting, sound, memory, elimination ("Look at what can't happen. Stand in what's left."). Ikkei: "Terrible hitters do things that can't happen. So do good ones, sometimes." | — | The full map forms at Ougiminami (bible). Bible: "Can't run it while the eye fires" (bible 548). Note: ch 41 has them *agree* in 1 rally; that is the eye and the half map together, allowed |
 | **Older Arc 2 rules, now dead** | "2 checks max"; "Don't ask it. Be ready for both."; Sho saying a name for the eye aloud | — | Superseded by "ask it nicely". Since Dec 10 Mio names it "Observation Haki" in ch 50 (Sho's old private name, now hers); Sho never says it aloud |
 
 ---
@@ -156,7 +156,7 @@ Pattern Arc 4 inherits: uninvited firings cost a sting early (ch 32, 33), then n
 | 32 | Front-row block vs Bokuto: right read, jumped too early | Read | Block-timing seed |
 | 33 to 34 | The stop on tape: heels, knees, hands, 3 frames; 7 stops, 4 right, 3 wrong (all Kenma) | Tape | *So keep it. Then what?* |
 | 35 | Ikkei: "Look at what can't happen." Keishin frozen on the chair: no hard line, no deep cross, no tip. Traffic on the drive home ("Taxi.") | Ruling out (debut), wide gaze | Slow "for a month. Maybe 2." |
-| 36 | 16 days in the receive line; heels down "in a wider place"; Yaku's 10 | Ruling out + Yaku's feet first | Reception D to C |
+| 36 | 16 days in the receive line; heels down "in a wider place"; Yaku's 10 | Ruling out + Yaku's feet first | Receive steadier (shown in play) |
 | 36 | Day 1 vs Fukurodani at 14-19: ruled out Bokuto's line correctly, Bokuto turned in the air and hit it, **3 times** | Ruling out (failed vs a great hitter) | "Good ones do things that can't happen. Sometimes." |
 | 36 | Ubugawa #9's "thud" platform heard in warm-up; Sogeking ace off #9 (15-17); Ubugawa serves him back (2 bad passes) | Sound -> serve target | Ukai: "Sounds." "Hm. Keep doing it. And get your feet sorted." |
 | 37 | Kuroo's shadow (Kagemane), night 4: 3 digs off Kuroo's outside hand | Block-shadow map | Becomes a standard tool |
@@ -172,18 +172,18 @@ Pattern Arc 4 inherits: uninvited firings cost a sting early (ch 32, 33), then n
 
 ## 4. Stat ledger
 
-### 4a. Status cards on the page in Arc 3 (3 cards)
+### 4a. Growth on the page in Arc 3 (these were 3 status cards until Nov 22; the cards are gone from the chapters, the growth stays)
 
 | Card | Ch / line | Change | What earned it on the page |
 |---|---|---|---|
-| Arc 3 start (carried from ch 13, Arc 1) | handoff 99 | Power C, Jump B, Speed C, Stamina B, Reception D, Serve D, Block E, Set E, Mentality B, Shamelessness S, Eye Partial awakening, Meta Vision Scanning, 182 (old card; Ganesh, Dec 12: 187 in April) | — |
-| 1 | ch 36, 2718 | **Reception D to C** | 16 days of ruling out in the receive line; Yaku: "Your feet are late... we stop *there*"; Yaku's 10 complete on day 3 (feet first; the 9th at his chest, the 10th half a step off the tape) |
+| Arc 3 start (carried from ch 13, Arc 1) | handoff 99 | The old start-of-arc card (stat letters, retired); height 187 in April (Ganesh, Dec 12) | — |
+| 1 | ch 36, 2718 | **Reception improves** | 16 days of ruling out in the receive line; Yaku: "Your feet are late... we stop *there*"; Yaku's 10 complete on day 3 (feet first; the 9th at his chest, the 10th half a step off the tape) |
 | 2 | ch 39, 3820 | **Hitting: deciding late** | Akaashi sets for him and calls line or cross at the top: 6/20, 11/20, 14/20 plus a redo = 15. "Your cross is ordinary now." (Dec 12, Ganesh: Sho never sets; the old setting lesson, the 2nd-ball sets and the set to Tanaka are cut.) |
-| 3 (end of Arc 3) | ch 45, 5752 | **Serve D to C; Block E to D; Mentality B to A; Emperor's Eye Partial awakening to Conditioned (trait Elite Observational Genius); Meta Vision Scanning to Half map (trait Long-Term Strategic Scrutiny); height 187 to 188** | Serve: targeting (Ubugawa #9 ace, ch 36; Ubugawa ace #1 made to pass, ch 38; Kuroo, ch 39; Shinzen right-sider and the seam serve, ch 41; Konoha, ch 43; short in front of Bokuto's knees, ch 44). Block: waiting a beat and a half (ch 38), soft blocks, his 1st stuff (ch 41), soft block on Bokuto (ch 43). Mentality: tells Mio the hand, tells Coach before the lie, laughs at losses, names his own failure plainly (ch 44). Eye: 2 rallies with no sting (ch 36), invited (ch 37, 42, 44), no cost. Map: ruling out + shadow + map-only kill (ch 43). Height: Dad's pencil *188. Aug.* |
+| 3 (end of Arc 3) | ch 45, 5752 | **Serve, block and mentality improve; the eye comes when asked more often; the map rules options out; height 187 to 188** | Serve: targeting (Ubugawa #9 ace, ch 36; Ubugawa ace #1 made to pass, ch 38; Kuroo, ch 39; Shinzen right-sider and the seam serve, ch 41; Konoha, ch 43; short in front of Bokuto's knees, ch 44). Block: waiting a beat and a half (ch 38), soft blocks, his 1st stuff (ch 41), soft block on Bokuto (ch 43). Mentality: tells Mio the hand, tells Coach before the lie, laughs at losses, names his own failure plainly (ch 44). Eye: 2 rallies with no sting (ch 36), invited (ch 37, 42, 44); it still costs stamina and mental pressure (CORE, Dec 14). Map: ruling out + shadow + map-only kill (ch 43). Height: Dad's pencil *188. Jul.* (today's ch 52) |
 
-**Unchanged in Arc 3 (Arc 4 targets):** Power C (Ukai: "He needs 5 kilos"; the platform collapsed on Bokuto: the weight room is the reason Power moves), Jump B (bible: spike reach about 324 cm now), Speed C, Stamina B, Shamelessness S.
+**Unchanged in Arc 3 (Arc 4 targets):** arm strength (Ukai: "He needs 5 kilos"; the platform collapsed on Bokuto: the weight room is the reason it moves), jump (bible: spike reach about 324 cm now), speed, stamina.
 
-**Bible guard:** status card only when a rank changes, readers only. Arc 4's natural candidates: Power C to B (weight room numbers + a ball he holds that he couldn't at the camp in July), Serve C to B (jump float), Meta Vision Half map to Field map Lv1 (Ougiminami, per bible), possibly Jump B to A late. Eye stays Conditioned (Lv1 is Arc 5).
+**Bible guard (Nov 22):** no status cards; growth shows in training numbers, match play and coach feedback. Arc 4's natural growth: stronger arms (weight room numbers + a ball he holds that he couldn't at the camp in July), the jump float, the full map (Ougiminami, per bible). The eye stays a probability event until nationals (CORE, Dec 14).
 
 ### 4b. Other running numbers
 
@@ -290,8 +290,8 @@ Ranked by reader pull. "Must" = a reader will notice if it's missing.
 6. **Must: the knee moment, told to Coach 1st, the same day to Mom, all of it to Mio.** Something small in the left knee (or the right, to dodge the obvious), hand up, off, Ukai decides. Pudding bet B (hurting yourself on purpose = quitting) is the family test. Sho's left hand on his left knee is the reader's alarm.
 7. **Must: Asahi's back resolved and Asahi as the ace in the prelims** (Ushijima, "Me too"). Sho is the rotation sub; his minutes come from the wing.
 8. **Must: Ushijima.** Hinata: "He's who we have to beat to get to Tokyo." The June newspaper photo; Sho's want to stand across a net from the top 3. Tsukishima's Ushijima block and Hinata vs Ushijima stay theirs.
-9. **Must: the field map Lv1 forms (Ougiminami).** The status card change readers have been told is coming.
-10. **Expected: the jump float** (Shimada's cues back), Serve C to B.
+9. **Must: the full map forms (Ougiminami).** Readers have been told it's coming.
+10. **Expected: the jump float** (Shimada's cues back), the serve's growth shown in its results.
 11. **Expected: arms vs a heavy ball.** The platform that "gave a few degrees" on Bokuto's line: in Arc 4 it holds against a big Miyagi hitter (Ushijima's left arm is the cruel test).
 12. **Expected: Ikkei's return visit** ("Bring him back after the camp").
 13. **Expected: Kageyama's "What do you see?"** asked again; Sho still doesn't say "the eye".
@@ -303,4 +303,4 @@ Ranked by reader pull. "Must" = a reader will notice if it's missing.
 19. **Nice: the doctor once** (a pre-tournament check, "120" moving, screens rule) only if it earns its scene; the eye's cost is stamina and mental pressure, not danger (CORE), so the clinic is about Mom, not danger.
 20. **Seed only (pays in Arc 5):** Kenma's ears, Bokuto's "come to Nationals", Akaashi's "At 8-10. The line.", Nekomata's "stupid or an ace", Hinata's "lie better", the eye on command at Inarizaki.
 
-**Things readers must NOT get in Arc 4:** the eye named out loud by Sho; Satoshi's name again (said once, ch 45); an explanation of the knee or the number 5; Sho giving notes on the quick or calling Tsukishima's blocks; the eye reading a blocker; a status card without a rank change.
+**Things readers must NOT get in Arc 4:** the eye named out loud by Sho; Satoshi's name again (said once, ch 45); an explanation of the knee or the number 5; Sho giving notes on the quick or calling Tsukishima's blocks; the eye reading a blocker; any status card or stat letter (retired Nov 22).

@@ -12,7 +12,7 @@
 
 
 Agent 3 of 10. Subject: Kiyose Sho, 188 cm, 1st-year receiving outside hitter, Karasuno #13, sub ace for Asahi and Tanaka.
-Stats in force (end of ch 45): Power C, Jump B, Speed C, Stamina B, Reception C, Serve C, Block D, Set D, Mentality A. Emperor's Eye: Conditioned (reads hitters and setters, a tell a blink early, about 0.2s; never the ball after contact; currently not blockers). Meta Vision: Half map, Field map Lv1 planned at Ougiminami. Spike reach about 324 cm (bible), target 330 by the prelims.
+Where he stands (end of today's ch 52; stat letters retired Nov 22): the eye reads hitters and setters a blink early, never the ball after contact, never blockers in Arc 4; it costs stamina and mental pressure and sometimes doesn't come (CORE, Dec 14). The map rules options out on the far side; the full map is planned at Ougiminami. Spike reach about 324 cm (bible), target 330 by the prelims.
 
 Tags: [web: URL] for a fact found in this research or in planning/arc3/04_tactics.md sources; [memory] for something I know but did not verify this session; [estimate] for my own numbers; [unsure] for things I could not pin down. Note for the author: WebFetch to goldmedalsquared.com failed (host not allowed in this session), so GMS material comes from search snippets only.
 
@@ -20,7 +20,7 @@ Tags: [web: URL] for a fact found in this research or in planning/arc3/04_tactic
 
 ## 0. The 1-paragraph thesis
 
-An all-rounder gets the team to the 3rd touch. An ace is the player the team gives the 3rd touch to when the 1st 2 went wrong, and who turns it into a point or at least into "not a point for them." Arc 3 gave Sho the 1st job. Arc 4's job is the 2nd, and the honest way to do it with Power C is the way real undersized or underpowered outside hitters do it: **feet to the ball, one look at the block on the last steps, a full arm swing every time, and a shot menu wide enough that the block can't sit on 1 answer.** His reading helps him choose; his body has to deliver. Power C to B is earned by the arm getting fast enough that the choice stops being "where can I put this" and becomes "where do I want this."
+An all-rounder gets the team to the 3rd touch. An ace is the player the team gives the 3rd touch to when the 1st 2 went wrong, and who turns it into a point or at least into "not a point for them." Arc 3 gave Sho the 1st job. Arc 4's job is the 2nd, and the honest way to do it with his arms as they are is the way real undersized or underpowered outside hitters do it: **feet to the ball, one look at the block on the last steps, a full arm swing every time, and a shot menu wide enough that the block can't sit on 1 answer.** His reading helps him choose; his body has to deliver. The stronger arms are earned by the arm getting fast enough that the choice stops being "where can I put this" and becomes "where do I want this."
 
 ---
 
@@ -69,7 +69,7 @@ An all-rounder gets the team to the 3rd touch. An ace is the player the team giv
 ### The 6 shot tools (each one with a real cue)
 
 1. **Tool / wipe-off.** On a tight set close your feet and wipe the outside hand toward the antenna; swing flat and straight ahead, not down [web: https://usavolleyball.org/resource/tips-for-tooling-the-block/]. Sho already did it to Kuroo (arc 1) and to Bokuto's little finger (ch 44). In Arc 4 it becomes a practiced shot with a count, not a surprise.
-2. **High hands.** For an outside hitter facing a big block, the best bet is often high off the hands or over the block; coaches train reaching high with an elastic band at the net [web: https://www.hudl.com/blog/plan-your-attack-hit-around-the-block]. The aim point is the top of the blocker's fingers so the ball deflects deep out of bounds. Cue: "hands high, thumbs back" is a blocker cue in the USAV glossary [web: https://usavolleyball.org/wp-content/uploads/2020/12/Junior-High-Glossary-Cue-Words.pdf]; the hitter's job is to hit above that thumb. **This is the Power C shot.** It needs reach and wrist more than raw speed.
+2. **High hands.** For an outside hitter facing a big block, the best bet is often high off the hands or over the block; coaches train reaching high with an elastic band at the net [web: https://www.hudl.com/blog/plan-your-attack-hit-around-the-block]. The aim point is the top of the blocker's fingers so the ball deflects deep out of bounds. Cue: "hands high, thumbs back" is a blocker cue in the USAV glossary [web: https://usavolleyball.org/wp-content/uploads/2020/12/Junior-High-Glossary-Cue-Words.pdf]; the hitter's job is to hit above that thumb. **This is the shot for arms that aren't strong yet.** It needs reach and wrist more than raw speed.
 3. **Roll shot.** Slower, precise; heel of the open hand under the ball, swing hard and high, aim flat to the back wall; use it only after other hits so it surprises; a hitter who rolls only in front of a triple block is easy to read [web: https://volleyball.ca/uploads/Development/Coach/Skills/One_page_desc./ADV_DEV/EN/Hitting_-_The_Roll_Shot_for_e_module.pdf ; https://canada.humankinetics.com/blogs/excerpt/attackers-success-determined-by-variety-of-shots].
 4. **The seam.** When the middle is late, the gap between 2 blockers. Real but rarer than fans think; the low seam is "almost never" there [web: https://usavolleyball.org/resource/how-to-succeed-as-an-undersized-player/]. Best when a decoy (Hinata) pulls the middle and a pin blocker has to close alone.
 5. **Line vs cross from one approach.** Volleyball Canada's stated goal: one consistent approach to the net that allows both line and cross [web: https://volleyball.ca/uploads/Development/Coach/Skills/One_page_desc./DEV/English/Attacking_Basics_Sharp_Cross_Court_for_e_module_skill_description.pdf]. Blockers read the shoulder angle (angled = cross, square = line) and the set location (pin set tends to go line, short set goes cross) [web: https://dickssportinggoods.com/protips/sports-and-activities/volleyball/volleyball-defense-how-to-read-a-hitter-when-blocking ; https://usavolleyball.org/resource/staying-square-to-the-volleyball-net-while-blocking-five-steps/]. One player's article: for line, turn the shoulder or rotate the torso, not both, or the ball goes out [web: https://www.volleyball1on1.com/?p=4269]. Plant tells exist (foot plant direction) [web: search snippet, secondary PDF].
@@ -118,11 +118,11 @@ So the eye's attacking use in Arc 4 is **on his own setter**, which fits the aut
 
 ### Can the map read the block in Arc 4 without the eye? Yes, in 3 earned layers
 1. **Scouting layer (between rallies, Arc 4 from the start).** Long-Term Strategic Scrutiny applied to blockers: for each opponent he writes 3 lines on the bench (example vs Seijoh: *Kindaichi goes with H on fast, reads plain* (already in the ch 21 notebook); *Matsukawa's outside hand turns in late*; *Iwaizumi leaves his hand if you look at it*). That's realistic: scouting reports for blocks are ordinary coaching work [web: https://usavolleyball.org/resource/opponent-analysis-and-scouting-reports/].
-2. **Snapshot layer (in the approach, Field map Lv1).** When the Field map forms at Ougiminami, its 1st new trick is to put the block on the map from **1 look on the penultimate step**, the same look coaches teach. Before Lv1 the look gives him "2 blockers, middle late." After Lv1 it gives him "2 blockers, middle's left hand at the tape, the seam is 1 ball wide for about 1 more frame." That's the map doing what a good hitter's peripheral vision does, just more organized.
+2. **Snapshot layer (in the approach, the full map).** When the full map forms at Ougiminami, its 1st new trick is to put the block on the map from **1 look on the penultimate step**, the same look coaches teach. Before it forms the look gives him "2 blockers, middle late." After, it gives him "2 blockers, middle's left hand at the tape, the seam is 1 ball wide for about 1 more frame." That's the map doing what a good hitter's peripheral vision does, just more organized.
 3. **Sound layer (in quiet gyms only).** The 3rd squeak. Earned from Tanaka's 5 a.m. sound reads; fails in the final's noise, which forces him to swing without it in the biggest match. Good drama, and true.
 
 ### Should the eye read a blocker in Arc 4? Recommend: 1 uninvited flicker, on Tendou only, in the final
-The argument that makes it earned: the eye reads bodies that **act before the ball**. A read blocker reacts to the ball, so there's nothing to see early. A **guess blocker commits before the set**, which makes him move like a hitter: his body acts first. So Tendou is the 1 blocker in Miyagi the eye *could* catch, and it does so once, without being asked, late in the final. It shows Tendou already sliding line. Sho hits cross through the space. 1 point. He doesn't try to get it back the next rally, it doesn't come, and he notes it in *SHO 2*: *T. moves first. It saw him.* That plants Inarizaki (Full awakening Lv1 can target a blocker) without breaking the Arc 4 rule in spirit. If the author prefers the rule untouched, the same rally works with the map: Tendou's guesses follow the hitter's last 3 shots (Tendou studies habits [memory]), so Sho builds a pattern for 3 swings and breaks it on the 4th (pattern bias, arc3 S5 [web: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01834/pdf]).
+The argument that makes it earned: the eye reads bodies that **act before the ball**. A read blocker reacts to the ball, so there's nothing to see early. A **guess blocker commits before the set**, which makes him move like a hitter: his body acts first. So Tendou is the 1 blocker in Miyagi the eye *could* catch, and it does so once, without being asked, late in the final. It shows Tendou already sliding line. Sho hits cross through the space. 1 point. He doesn't try to get it back the next rally, it doesn't come, and he notes it in *SHO 2*: *T. moves first. It saw him.* That plants nationals (where active control might reach a blocker) without breaking the Arc 4 rule in spirit. (The author chose the map version on Nov 12: the eye never reads a blocker in Arc 4; bible, "The author's calls".) If the author prefers the rule untouched, the same rally works with the map: Tendou's guesses follow the hitter's last 3 shots (Tendou studies habits [memory]), so Sho builds a pattern for 3 swings and breaks it on the 4th (pattern bias, arc3 S5 [web: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.01834/pdf]).
 
 ---
 
@@ -138,7 +138,7 @@ The argument that makes it earned: the eye reads bodies that **act before the ba
 ### Realistic numbers [estimate, from the efficiency and OOS sources above]
 - Elite men after a poor pass: about 37% kills [web: Smarter Volley snippet].
 - A good high school OH on true high balls: kills 25 to 30%, errors (including blocked) 15 to 20%, efficiency about .100.
-- Sho at the start of Arc 4 (Power C): kills about 2 in 10, errors 2 in 10, efficiency .000. By the final (Power B): 4 in 10 kills, 2 in 10 errors, efficiency .200. That's the shape of an ace being built, and it's still worse than Asahi.
+- Sho at the start of Arc 4: kills about 2 in 10, errors 2 in 10, efficiency .000. By the final, with stronger arms: 4 in 10 kills, 2 in 10 errors, efficiency .200. That's the shape of an ace being built, and it's still worse than Asahi.
 
 ### Drill that should be on the page
 "**10 bad balls**": Ukai or Suga throws/bump-sets a ball from the back court, high, off the net, to zone 4. Against 2 blockers (Tsukishima and Hinata, or Tsukishima and Asahi). Sho counts kills, keeps-in-play, and errors on the whiteboard. Week 1: 2 kills, 5 in play, 3 errors. Week 4: 4, 4, 2. Asahi does the same drill next to him and gets 6. The coaching source on facing the 2 biggest blockers when they know the ball's coming [web: coachingvb snippet] is exactly this drill.
@@ -154,7 +154,7 @@ The argument that makes it earned: the eye reads bodies that **act before the ba
 - Drill: OH digs to the setter, setter sets a pipe to the OH [web: volleyball1on1 snippet].
 
 ### Why it's Sho's weapon
-He lives in the back row (receiving OH), and an OH is only a front-row threat for 3 of 6 rotations. A pipe makes him a threat in all 6. It's also the attack that most uses his strengths: Jump B, reading his own setter's body, and the map telling him which blockers are committed to front-row hitters (Hinata's decoy pulls the middle and the pipe goes through the space). The arc3 report already ranked "pipe" as an Arc 4 growth target.
+He lives in the back row (receiving OH), and an OH is only a front-row threat for 3 of 6 rotations. A pipe makes him a threat in all 6. It's also the attack that most uses his strengths: his jump, reading his own setter's body, and the map telling him which blockers are committed to front-row hitters (Hinata's decoy pulls the middle and the pipe goes through the space). The arc3 report already ranked "pipe" as an Arc 4 growth target.
 
 ### Back-row attack options for Karasuno
 - **Pipe (zone 6, quick-ish set between zones 3 and 4):** needs Kageyama. Timing work is Kageyama asking the hitter what he wants (canon trait), which keeps it Kageyama's.
@@ -169,7 +169,7 @@ He receives a lot, then has to attack. The trap is passing and staying on his he
 
 ## 7. Serve receive as an OH who must then attack
 
-- Reception C is enough to pass and still hit, if he passes **high** rather than fast. A high, slightly off pass gives him time to get to his approach; a fast perfect pass to Kageyama sometimes means he's late to his own attack.
+- His receive as it is now is enough to pass and still hit, if he passes **high** rather than fast. A high, slightly off pass gives him time to get to his approach; a fast perfect pass to Kageyama sometimes means he's late to his own attack.
 - Opponents serve the passer they want to keep out of the attack. A real tactic: serve the OH in front of his approach lane so he must pass and then attack (or serve the seam between him and Noya) [web: https://www.theartofcoachingvolleyball.com/serving-to-the-seams/ ; arc3 S17]. Seijoh and Shiratorizawa will do this to him. Ushiwaka's serve and Semi's pinch serve will go at the new OH [memory for Semi's serve; estimate for target].
 - **Seam rule on the team:** Noya has right of way; the player moving right takes the short seam [web: https://coachingvb.com/whose-ball-seam-responsibilities]. Easy on-page line from Noya: "Seam's mine. You hit."
 - Stat: pass rating 0 to 3. A good high school passer averages about 2.0 [estimate]. Sho at C: about 1.9; he should be shown passing 2.0+ on floats and about 1.6 on big jump serves.
@@ -189,7 +189,7 @@ The bible's Noun KB lists **Yamaguchi as the "Jump float specialist"**, and his 
 **Recommended fix:**
 1. Sho trains the jump float in Arc 4 under Shimada **as Yamaguchi's training partner**: they serve at each other's pass. Sho's version is "flatter, deeper, less wobble" (an OH's float, hit harder and lower); Yamaguchi's is the one that dances. Shimada can say exactly that.
 2. **Match debut after Seijoh**, in the final vs Shiratorizawa, once, from the end line, at a target (the seam between Ohira and the libero, or at Goshiki as he rotates into receive [memory: Goshiki receives as OH]).
-3. Serve C to B comes from **target accuracy** (the counted marker: 7 of 10 to a named seam in practice), not from the serve being scary. Mio can count with chalk in the yard (a sheet on the garage door with 2 lines).
+3. The serve's growth comes from **target accuracy** (the counted marker: 7 of 10 to a named seam in practice), not from the serve being scary. Mio can count with chalk in the yard (a sheet on the garage door with 2 lines).
 4. Never put Sho's jump float in the same set as Yamaguchi's.
 
 ---
@@ -235,21 +235,21 @@ The bible's Noun KB lists **Yamaguchi as the "Jump float specialist"**, and his 
 
 | Match | Attempts | Kills | Errors | Eff. | OOS kills/att | Note |
 |---|---|---|---|---|---|---|
-| Ougiminami | 9 | 4 | 1 | .333 | 1/2 | Easy block; Field map forms |
+| Ougiminami | 9 | 4 | 1 | .333 | 1/2 | Easy block; the full map forms |
 | Kakugawa | 8 | 3 | 2 | .125 | 0/2 | Blocked twice by the big hands; adjusts to high hands |
 | Johzenji | 4 | 2 | 0 | .500 | 0/0 | Small sample; not his match |
 | Wakutani South | 12 | 4 | 3 | .083 | 2/6 | The bad-ball match; lots of OOS swings without Daichi; low efficiency, high value |
 | Seijoh | 14 | 5 | 3 | .143 | 2/5 | 3 sets; blocked by Iwaizumi once; the "1 more" kill if placed here |
-| Shiratorizawa | 18 | 6 | 4 | .111 | 3/7 | Tendou stuffs him twice early; Power B shows in sets 4 and 5 |
+| Shiratorizawa | 18 | 6 | 4 | .111 | 3/7 | Tendou stuffs him twice early; the stronger arms show in sets 4 and 5 |
 | **Arc 4 total** | **65** | **24** | **13** | **.169** | **8/22 (36%)** | Below Asahi; an ace being built |
 
 Compare Asahi over the same matches: about .280, OOS 40% [estimate]. Tanaka about .230 [estimate]. Sho beats neither, and that's the point; his number that looks like an ace's is the OOS 36%, which is close to what elite men get after a bad pass. Yachi can keep the sheet; Sho reads it on the bus (and the analyst in him is pleased and annoyed).
 
 ---
 
-## 11. Power C to B: how his attack grows, on the page
+## 11. Stronger arms: how his attack grows, on the page
 
-Power B should mean: **he can hit a hard ball through a 2-man high school block's hands, or deep off them, from a high bad set**, not just place it. The arc of it:
+Stronger arms (no stat letters since Nov 22) should mean: **he can hit a hard ball through a 2-man high school block's hands, or deep off them, from a high bad set**, not just place it. The arc of it:
 
 | Stage | When | What changes | Marker someone counts |
 |---|---|---|---|
@@ -259,7 +259,7 @@ Power B should mean: **he can hit a hard ball through a 2-man high school block'
 | 4. Unreadable approach | Weeks 3 to 6 | Same 45 degrees, shoulder turn only for line | Tsukishima's calls on tape: 14/20 to 11/20 |
 | 5. The bad ball | Weeks 2 to 8 and every match | "10 bad balls" drill | 2/10 to 4/10 kills |
 | 6. The swing after a block | Wakutani and Seijoh | He gets stuffed and asks for the next one | "Swing after block" stat: kill on the next swing |
-| 7. Power B | End of Arc 4 (after the final) | The swing goes through Ohira's hands or deep off Tendou's | Reach 330; OOS 36% across the prelims |
+| 7. Stronger arms | End of Arc 4 (after the final) | The swing goes through Ohira's hands or deep off Tendou's | Reach 330; OOS 36% across the prelims |
 
 **Realism check on reach:** +7 cm of spike reach across about 8 to 10 weeks for a 15-year-old who is still growing, with a new strength and plyo program and a better approach, is plausible but on the high side [estimate; I couldn't confirm a study figure this session]. Part of it should come from technique (the penultimate step and arm drive), which is fast to improve, and part from 1 cm of height growth (Dad's pencil). Splitting it like that on the page keeps it honest.
 
@@ -271,14 +271,14 @@ Power B should mean: **he can hit a hard ball through a 2-man high school block'
 
 Notation: zones 1 to 6 (1 right back, 2 right front, 3 middle front, 4 left front, 5 left back, 6 middle back). Sho is a right-handed OH. Scores are suggestions and must be checked against each canon score (bible canon timeline) and rotation logic by the continuity agent.
 
-### A. Ougiminami (spread, soft, small block) : Field map Lv1 forms
-**Rally A1, "The map puts the block on it."** Ougiminami jump float to zone 5 seam between Sho and Noya. Noya: "Mine!" Pass high to Kageyama at the 3 m line. Kageyama sets a 4 to Sho, slightly inside. On the penultimate step Sho takes the 1 look: their middle is still at the 3 crossing over for Hinata; the outside blocker sets line. For the 1st time the look *stays*: block, defense, the empty deep 1 corner, all on 1 page. He hits seam, hard, between the outside blocker and the late middle. Kill. Why: a spread middle has the longest way to travel; the map gives him the seam the late middle can't close. This is the Field map's debut as an *attacker's* tool, which makes the forming of the map an ace beat.
+### A. Ougiminami (spread, soft, small block) : the full map forms
+**Rally A1, "The map puts the block on it."** Ougiminami jump float to zone 5 seam between Sho and Noya. Noya: "Mine!" Pass high to Kageyama at the 3 m line. Kageyama sets a 4 to Sho, slightly inside. On the penultimate step Sho takes the 1 look: their middle is still at the 3 crossing over for Hinata; the outside blocker sets line. For the 1st time the look *stays*: block, defense, the empty deep 1 corner, all on 1 page. He hits seam, hard, between the outside blocker and the late middle. Kill. Why: a spread middle has the longest way to travel; the map gives him the seam the late middle can't close. This is the full map's debut as an *attacker's* tool, which makes the forming of the map an ace beat.
 **Rally A2, the same approach, line.** Next time in the same rotation, the middle arrives (they adjusted). Sho shows the same approach and turns only his shoulder: line, past the outside blocker's hand. That's the 1st "same approach" proof in a match.
 
 ### B. Kakugawa (Hyakuzawa, 201 cm, a tall block on 1 spot; a 1-weapon team [memory])
 Hinata vs Hyakuzawa is Hinata's canon matchup (keep it his). Sho's angle is **the attacker vs a tall block**, not the hitter-vs-hitter.
 **Rally B1, stuffed.** Sho in Tanaka's spot, front row zone 4. Pass from Daichi. Kageyama's 4 set is good. Hyakuzawa is the right-side blocker in front of him [estimate rotation]. Sho swings cross; the hands are higher than he's ever hit into in a match (Bokuto at camp was higher). Stuffed. 1 point to Kakugawa.
-**Rally B2, high hands.** 3 rallies later, similar set. He aims at the tops of the fingers, flat, toward zone 1 out of bounds: the high-hands shot. Off Hyakuzawa's fingertips and into the stands. Why it's realistic: a tall, newer blocker reaches high but doesn't press his hands over the net or turn the outside hand in; high hands is the coached answer to a big block [web: Hudl]. It's the 1st time he chooses *off* the block as a weapon, which is Power C with brains.
+**Rally B2, high hands.** 3 rallies later, similar set. He aims at the tops of the fingers, flat, toward zone 1 out of bounds: the high-hands shot. Off Hyakuzawa's fingertips and into the stands. Why it's realistic: a tall, newer blocker reaches high but doesn't press his hands over the net or turn the outside hand in; high hands is the coached answer to a big block [web: Hudl]. It's the 1st time he chooses *off* the block as a weapon, which is a weak arm used with brains.
 
 ### C. Johzenji (Terushima; flashy, flexible, fun; Kageyama's nosebleed, Narita in [canon timeline])
 Not Sho's match. 1 rally is enough.
@@ -300,7 +300,7 @@ Seijoh knows him. Iwaizumi: "Next time you look at my hand, I'll leave it there.
 **Rally F1, Tendou guesses him.** Set 1. Sho in back row for Asahi, then front in Tanaka's spot in set 1's later rotations? (Check entries.) Tendou studies him for 2 swings and then stuffs his cross, before the set arrives (a guess, committed). 2 stuffs in set 1. Tendou sings at him [memory: Tendou's songs].
 **Rally F2, the noise kills the sound layer.** Set 2 (the 31-29 marathon). He waits for the 3rd squeak and can't hear it over the cheer squad. He swings into a full block. He learns he has to do it without his ears. (Honest limit.)
 **Rally F3, pattern, then break.** Set 4. He hits cross 3 times in this rotation on purpose (2 kills, 1 dug). 4th: Tendou is already sliding cross. The 1 uninvited flicker (Section 4) or the map's pattern break: line, through where Tendou isn't. 1 point, mid-set. Tendou: "Ohh, the analyst." (Or whatever the voice agent decides.)
-**Rally F4, Power B shows.** Set 5, mid. A bad pass from Ushijima's serve, Daichi bump-sets high to zone 4. Ohira and Kawanishi set the block. Sho goes wide, waits, full swing, and the ball goes *through* Ohira's hands, not off them: deep, into the 6 zone, Yamagata can't hold it. That's the 1st time the arm beats a block in a match that counts. Status card after the final: Power C to B.
+**Rally F4, the arms show.** Set 5, mid. A bad pass from Ushijima's serve, Daichi bump-sets high to zone 4. Ohira and Kawanishi set the block. Sho goes wide, waits, full swing, and the ball goes *through* Ohira's hands, not off them: deep, into the 6 zone, Yamagata can't hold it. That's the 1st time the arm beats a block in a match that counts. (No card: the growth shows in the rally and Takeda's log.)
 **Jump float debut** (Section 8): set 4 or 5, pinch-serve situation, targeted at the seam Goshiki passes in. 1 serve, 1 bad pass, Karasuno transition point. Never Yamaguchi's set.
 **Protected:** Tsukishima's Ushijima block, Hinata blocking Ushijima, Hinata vs Ushijima, the final point (Hinata's [memory]) all stay theirs. Sho is either on the bench or in the back row for those, and he calls nothing.
 

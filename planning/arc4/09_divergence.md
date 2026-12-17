@@ -84,11 +84,11 @@ If agent 8 (training) puts the knee moment elsewhere, keep the principle: Ukai's
   - Sho: "I'll try to be a bit bad. So you look good."
   - Tanaka: "DON'T BE NICE TO ME, IT'S WORSE."
 
-**What Sho does:** This is where the **Field map Lv1 forms** (bible timeline): a whole set on court, the same 6 rotations coming round twice, Ougiminami's habits repeating, and the map stops being snapshots and holds. Concretely: he notices on the 2nd lap of rotations that their setter never sets the middle when the pass pulls him past the 3 m line, and the map rules out 2 of the 3 options before the setter touches it. He calls it once, to Daichi, in plain words.
+**What Sho does:** This is where the **full map forms** (bible timeline): a whole set on court, the same 6 rotations coming round twice, Ougiminami's habits repeating, and the map stops being snapshots and holds. Concretely: he notices on the 2nd lap of rotations that their setter never sets the middle when the pass pulls him past the 3 m line, and the map rules out 2 of the 3 options before the setter touches it. He calls it once, to Daichi, in plain words.
 
 **Protected:** Tsukishima's habit-read block (set 1 in the fic, so Sho isn't on court and can't be thought to have called it). Put it in set 1.
 
-**Bend:** set 2 goes **25-19** (canon 25-13). Reason: Karasuno's first-choice wing is on the bench, Sho makes 2 hitting errors and gets stuffed once in his 1st official full set (the ace is raw: Power C), and Ougiminami's float server aims at him for 3 rotations. Karasuno still wins comfortably. The bend makes Sho look new, which protects the later matches from feeling cheap.
+**Bend:** set 2 goes **25-19** (canon 25-13). Reason: Karasuno's first-choice wing is on the bench, Sho makes 2 hitting errors and gets stuffed once in his 1st official full set (the ace is raw: his arms aren't strong yet), and Ougiminami's float server aims at him for 3 rotations. Karasuno still wins comfortably. The bend makes Sho look new, which protects the later matches from feeling cheap.
 
 **Ace line:** he gets 1 high ball out of system at about 17-12, swings at full reach, and it goes in off the block. 1 kill out of 1 bad ball. He counts jumps for the knee (Ukai asked for a number): *31 jumps. Knee: 0.*
 
@@ -127,7 +127,7 @@ If agent 8 (training) puts the knee moment elsewhere, keep the principle: Ukai's
 - Johzenji's blockers are jumpy and switch who they jump with; they've timed Tanaka's approach by mid set 1. That's the bible's 1st trigger ("Blockers have read Karasuno's attack rhythm"). Sho's approach (the same 4 steps for line and cross, from the ace path) resets their timing for 2 rotations, then Tanaka goes back on.
 - When Kageyama goes off bleeding, the call is about setters and middles: Suga for Kageyama, Narita for Hinata, because Narita has drilled with Suga. Sho has nothing to do with that unit, and Ukai doesn't look at him. That's the honest reason he's out.
 
-**What Sho does:** the map runs into a team with almost no patterns. Johzenji's "fun" volleyball breaks the map's elimination (they set whoever is laughing). This is the 1st clear limit of Field map Lv1, right after it formed: it needs habits to rule things out, and Johzenji has fewer. The eye still works on Terushima's wrist (hitter), so Sho digs Terushima once with the eye and then gets beaten by a no-look tip from a player the map had ruled out. Good honest loss of a point.
+**What Sho does:** the map runs into a team with almost no patterns. Johzenji's "fun" volleyball breaks the map's elimination (they set whoever is laughing). This is the 1st clear limit of the full map, right after it formed: it needs habits to rule things out, and Johzenji has fewer. The eye still works on Terushima's wrist (hitter), so Sho digs Terushima once with the eye and then gets beaten by a no-look tip from a player the map had ruled out. Good honest loss of a point.
 
 **Protected, and where Sho must NOT be:**
 - **Kageyama's nosebleed** and his blocking of Futamata.
@@ -164,7 +164,7 @@ If agent 8 (training) puts the knee moment elsewhere, keep the principle: Ukai's
 - Set 2 is Ennoshita's. Changing more than one thing in the minute after the captain goes off would tell the team Ukai has panicked. He leaves the unit alone, and Karasuno loses set 2 20-25 (canon).
 - By set 3 Wakutani's servers have found that serve receive without Daichi has a hole: Ennoshita is passing and trying to lead at the same time. Ukai takes 1 job off Ennoshita: in Asahi's back-row rotations, Sho comes in and takes the zone-6/zone-1 receive, so Ennoshita can pass less and talk more. That's ordinary volleyball and it helps Ennoshita lead; it doesn't replace him.
 
-**What Sho does:** receives 7 of 9 serves aimed at him cleanly enough (Reception C: early, on balance, not always perfect); 1 shank. Wakutani adapts: they serve at Ennoshita again, and Ennoshita has to pass his way through it. Good: the leadership test comes back to its owner.
+**What Sho does:** receives 7 of 9 serves aimed at him cleanly enough (his receive as it is now: early, on balance, not always perfect); 1 shank. Wakutani adapts: they serve at Ennoshita again, and Ennoshita has to pass his way through it. Good: the leadership test comes back to its owner.
 
 **Protected, and where Sho must NOT be:**
 - **Ennoshita's leadership.** Every huddle line in set 2 and set 3 is Ennoshita's. Sho says nothing in huddles in this match.
@@ -282,7 +282,7 @@ If agent 8 (training) puts the knee moment elsewhere, keep the principle: Ukai's
 - **The notebook line:** paid literally, in the match that counts most.
 - **Bends:** larger: set 1 closer (20-25), set 3 closer or even won (if won, the match becomes 3-1 and canon's set 5, Tsukishima's return and the 21-19 ending vanish: **reject that**). Set 5 with Sho on court for the ending means he's on court for Hinata's final point.
 - **Pros:** the most dramatic ace payoff; the notebook page ends Arc 4 completed; the clearest picture of "wing spiker in Arc 4".
-- **Cons:** breaks the bible's long plan (sub ace until Nationals); Tanaka loses 3 of 5 sets in a final, which reads as Tanaka written down (rivalry rule broken); answers early the open question "starter at Nationals?"; Sho on court for set 5's ending crowds Tsukishima's return and Hinata's point; the win starts to feel like Sho's, which is the cheapness the author fears; power creep (Power C to B is planned for the end of the arc, so he isn't yet strong enough to carry 3 sets vs Ushijima's team on the page). Not recommended.
+- **Cons:** breaks the bible's long plan (sub ace until Nationals); Tanaka loses 3 of 5 sets in a final, which reads as Tanaka written down (rivalry rule broken); answers early the open question "starter at Nationals?"; Sho on court for set 5's ending crowds Tsukishima's return and Hinata's point; the win starts to feel like Sho's, which is the cheapness the author fears; power creep (the stronger arms are planned for the end of the arc, so he isn't yet strong enough to carry 3 sets vs Ushijima's team on the page). Not recommended.
 
 **Recommendation: Option B.** It gives Sho the biggest match of his life so far, the ace's "1 more" in the set that decides whether Karasuno survives, a full set that's honestly lost, and it leaves the notebook's last line half-open for Nationals, which is the right shape for a sub ace. It keeps Tsukishima's 2 moments, Suga's set, Hinata's set 4 and final point, and Asahi vs Ushijima untouched.
 

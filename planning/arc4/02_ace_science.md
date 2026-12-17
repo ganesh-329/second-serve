@@ -60,7 +60,7 @@ Starting assumptions for Sho [estimate]: 68 kg body mass after camp (Mom: "You'r
 
 Rule of thumb Sho would use (V.League S&C habit) [memory]: add load only when every rep of every set looked the same as rep 1; add 2.5 kg to lower-body lifts at most once a week in season; never add load and volume in the same week; drop a week's load by about a 3rd before the big tournament weekend (a taper).
 
-**Power C to B** (bible) fits: by week 12 his front squat has gone from an empty bar to 50 kg, pull-ups 4 to 9, Nordics from falling to controlling. Those are realistic, countable, and modest. An adult reader who lifts will believe every number.
+**Stronger arms by the end of the arc** (bible) fits: by week 12 his front squat has gone from an empty bar to 50 kg, pull-ups 4 to 9, Nordics from falling to controlling. Those are realistic, countable, and modest. An adult reader who lifts will believe every number.
 
 ### 1.4 A 40-minute session (Mon, Wed, Fri, 7 a.m.)
 [estimate, built from the NSCA / FIFA 11+ structure]
@@ -132,7 +132,7 @@ Rule of thumb Sho would use (V.League S&C habit) [memory]: add load only when ev
 
 ### 4.2 Reach numbers: plausibility check for 188 cm
 - Standing reach (1 arm, feet flat) is usually about 1.31 to 1.35 times height [memory]. For 188 cm: **246 to 254 cm; use 247 cm** (Dec 12: was 242 for 183 cm; the numbers below were rechecked at 188 on Dec 14) [estimate]. The men's net is 243 cm; Japanese high school boys play at 240 cm [memory; check with the canon agent]. So his standing reach is about the height of the net tape. A real, quiet page detail.
-- Spike reach 324 cm (canon's scale, Ganesh, Dec 14; was 318) means an approach jump touch of 324 minus 247 = **77 cm** at 188 cm. That is very good for a 15-year-old [estimate], and it sits where canon puts Karasuno's hitters (Tanaka 324, Daichi 327, Asahi 333 at first-year nationals). It fits "Jump B" for a tall 1st year. The 330 target means an 82 cm jump touch at 189 cm (about 248 standing); about 338 in his 2nd year at about 191 cm (about 251 standing) means about 87 cm, a real ace's jump; about 345 in his 3rd year is Satoshi's old peak (198 cm, about 259 standing, about 86 cm; Ganesh, Dec 14, was 330).
+- Spike reach 324 cm (canon's scale, Ganesh, Dec 14; was 318) means an approach jump touch of 324 minus 247 = **77 cm** at 188 cm. That is very good for a 15-year-old [estimate], and it sits where canon puts Karasuno's hitters (Tanaka 324, Daichi 327, Asahi 333 at first-year nationals). It fits a good jump for a tall 1st year. The 330 target means an 82 cm jump touch at 189 cm (about 248 standing); about 338 in his 2nd year at about 191 cm (about 251 standing) means about 87 cm, a real ace's jump; about 345 in his 3rd year is Satoshi's old peak (198 cm, about 259 standing, about 86 cm; Ganesh, Dec 14, was 330).
 - Japanese pro reference points (Wikipedia profiles): Asano 178 cm, spike 335; Fukatsu 180 cm, 330; Yoneyama 185 cm, 340; Watanabe 196 cm, 335. Profile reach numbers vary by source (1 player is listed at both 325 and 340). [web: https://en.wikipedia.org/wiki/Hiroaki_Asano ; https://en.wikipedia.org/wiki/Hideomi_Fukatsu ; https://en.wikipedia.org/wiki/Yuta_Yoneyama ; https://en.wikipedia.org/wiki/Sogo_Watanabe ; https://volleyballvault.com/the-highest-vertical-jumps-in-volleyball/] **Satoshi's 330 in college at 198 cm is plausible** (the bible's number; this file said 340 before Dec 14) for an elite college ace (pro-level jump). Sho at 335 in his 2nd year (with growth to about 191) is plausible too. A satisfying analyst detail: Sho knows profile numbers are rounded up, so he never trusts any number he didn't chalk himself.
 - Japanese research: 最高到達点 (highest reach) is listed in player profiles next to name and height and used as a key ability indicator; 1 small high school club's team average rose from 237 to 264 cm over several years (small and unrepresentative). [web: https://tsukuba.repo.nii.ac.jp/record/38485/files/%E7%94%B7%E5%AD%90%E3%83%90%E3%83%AC%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%AB%E9%81%B8%E6%89%8B%E3%81%AE%E8%BA%AB%E9%95%B7%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%A0%94%E7%A9%B6.pdf ; https://iwate-u.repo.nii.ac.jp/record/13775/files/al-no31p095-115.pdf]
 
@@ -163,7 +163,7 @@ Rule of thumb Sho would use (V.League S&C habit) [memory]: add load only when ev
 - Floats are hard to receive and have fewer errors than the jump spin. [web: https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2020.559277/pdf]
 - Why the jump float works [memory]: higher contact point, so a flatter trajectory can clear the net and still drop; less time for the receiver; the float wobble still happens at about the same speed.
 - Mechanics: approach like the attack (Jim Stone: 4 steps, toss on the 2nd), or a short 2 to 3 step version; toss low, without spin, in front of the hitting shoulder, leading into the court; firm hand and wrist, contact through the center of the ball (some coach the heel of the hand), short follow-through with the palm to the target; a downward swing or a wrist roll turns it into a weak topspin; learn it as "the same strike as the standing float, just higher". [web: https://www.theartofcoachingvolleyball.com/how-to-teach-the-jump-float-serve/ ; https://coachesinsider.com/volleyball/jump-float-serve-with-jim-stone/ ; https://usavolleyball.org/resource/five-keys-to-a-wicked-jump-float-serve/ ; https://us.humankinetics.com/blogs/excerpt/jump-floater-serve-keeps-volleyball-opponents-on-their-heels]
-- How long to learn [estimate]: a player with a solid standing float (Sho, Serve C) can get the jump float into the court 6 to 7 times in 10 in practice within 2 to 3 weeks of daily reps (20 to 30 a day); reliable enough to use in a match (8 in 10, aimed at a zone) in 6 to 8 weeks. Pressure costs about 1 in 10.
+- How long to learn [estimate]: a player with a solid standing float (Sho's flat standing float) can get the jump float into the court 6 to 7 times in 10 in practice within 2 to 3 weeks of daily reps (20 to 30 a day); reliable enough to use in a match (8 in 10, aimed at a zone) in 6 to 8 weeks. Pressure costs about 1 in 10.
 - **Protected moment:** Yamaguchi owns Karasuno's float. Sho can ask him a question about the wrist (he asks, Yamaguchi answers, a small earned moment for Yamaguchi) but never teaches him. Asahi owns the jump spin.
 
 ---
@@ -231,7 +231,7 @@ Week 1 = the 1st Monday after camp (Mon Jul 30, 2012; was "late August"). Spring
 | 9 | Front squat 45 kg; RFE split squat bodyweight | 3x6 | 8 | 40 | 329 | 8 / 10, 3 to the called zone | 5 / 2 | 70 | Prelim weekend 1 (if here): 1 jump float ace |
 | 10 | Taper: front squat 40 kg 2x5 | 2x5 | 8 | 20 | 329 | 8 / 10 | 5 / 1 | 70 | Taper; Monday chalk 329 |
 | 11 | Taper: light | 2x5 | 8 | 20 | **330** (fresh day, week of the final) | 8 / 10 under pressure 7 | 5 / 1 | 70, 189 cm | Final vs Shiratorizawa: the 1st "1 more" |
-| 12 | Front squat 50 kg 3x5; RDL 60 kg 3x6 | 3x6, controls to 30 cm | 9 | 40 | 330 | 8 / 10 | 5 / 1 | 70.5 | After the prelims: Power card C to B is earned; Serve C to B |
+| 12 | Front squat 50 kg 3x5; RDL 60 kg 3x6 | 3x6, controls to 30 cm | 9 | 40 | 330 | 8 / 10 | 5 / 1 | 70.5 | After the prelims: the stronger arms and the jump float show in the final (no cards since Nov 22) |
 
 Notes:
 - If the author wants 330 exactly "by the prelims", put the mark in the taper week before the 1st prelim day and call it a best-ever on a fresh morning; keep the next measured week at 329 (real noise).
@@ -256,7 +256,7 @@ Notes:
 Bonus seeds:
 - **Same time, same shoes.** Mio wants to measure at 6 a.m. because "you're taller in the morning, I read it." Sho: "Then it's a lie." She writes *NO LIES* at the top of the page and underlines it twice.
 - **Yamaguchi's wrist.** Sho asks Yamaguchi, quietly, how he keeps his wrist so still on the float. Yamaguchi, surprised to be asked, shows him (heel of the hand, wrist locked, stop the hand). Sho says thank you and goes and misses 4 of 10 jump floats long. Yamaguchi's float stays Yamaguchi's.
-- **The pencil in November.** Dad's door frame: *189. Nov.* Dad: "Mm." Mio: "He grew 1." Mom: "And you're not thinner." The knee isn't mentioned at dinner because there is nothing to mention.
+- **The pencil on Mon Oct 1** (bible calendar; was November). Dad's door frame: *189. Oct.* Dad: "Mm." Mio: "He grew 1." Mom: "And you're not thinner." The knee isn't mentioned at dinner because there is nothing to mention.
 
 ---
 

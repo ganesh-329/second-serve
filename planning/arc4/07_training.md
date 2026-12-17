@@ -112,7 +112,7 @@ Weight in kg is Mom's; reach in cm is Mio's; height is Dad's. **CW** = chapter-w
 | Mon 6 | Weight room A at 7:00 (summer holidays; the 2nd term starts Mon Aug 27, after Obon) | 1L: Takeda: front squat 25 kg 3 x 5 |
 | Wed 8 | Weight room B, light (taper) | 1L |
 | Fri 10 | **No weight room** (Ukai: "Nothing heavy the day before."). Practice light | 1L |
-| **Sat 11** | **1st stage: Ohgiminami, then Kakugawa** (other agents). Field map Lv1 forms vs Ohgiminami (bible). Vs Kakugawa, Sho faces a 2 m middle with 2 weeks of the program: his reach is what it was in July | Match chapters. Ace line: 1 swing into Hyakuzawa's hands that tells Sho how far he still is |
+| **Sat 11** | **1st stage: Ohgiminami, then Kakugawa** (other agents). The full map forms vs Ohgiminami (bible). Vs Kakugawa, Sho faces a 2 m middle with 2 weeks of the program: his reach is what it was in July | Match chapters. Ace line: 1 swing into Hyakuzawa's hands that tells Sho how far he still is |
 | Sun 12 | Rest. Walk with Dad. **Garage wall: 324** ("Same." "It's been 2 weeks." "It's still same.") | **Mio**, 1L inside a family scene |
 
 ### Week 3: Mon Sep 3 to Sun Sep 9. **1L (2 lines), plus 1 small scene: the 1st jump float**
@@ -274,7 +274,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 | Back-row attack | None | 3 foot faults in 10 (wk 5) | Off | **0 in 10; 4 kills in 10** | Yachi's camcorder |
 | High bad ball | | **3/10** (wk 3) | Off | **6/10** (on the whiteboard) | Ukai |
 | Receive upkeep | Yaku's 10 brought home | 8 to 9 in a row | 9 (more reps in the knee week) | **10 in a row** | Noya |
-| Eye and map | Field map Lv1 forms wk 2 (Ougiminami) | Maintenance only | | Tape budget used for Seijoh and Shiratorizawa | Sho's timer; Takeda brings the tapes |
+| Eye and map | The full map forms (Ougiminami, Aug 11) | Maintenance only | | Tape budget used for Seijoh and Shiratorizawa | Sho's timer; Takeda brings the tapes |
 
 ---
 
@@ -283,7 +283,7 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 - **The screen rule, checked against the chapters:** Arc 2's doctor limited screens to 1 hour a day, never before bed, which meant no match tape for the ex-analyst (Arc 3 report, section 1). At the pre-camp check (ch 35 to 36) it rose to **2 hours a day, still not before bed** (arc3.md: "You can have 2 hours of screens now. Still not before bed."). Nekomata showed him tape at camp and Ukai said "Don't use them all." So **match tape is allowed now, within 2 hours, never at night.**
 - **Arc 4 rule (Sho's own, written on page 2 of *SHO 2*)** [design]: *Tape: 20 min a day. Kitchen timer. Never after 9.* The danger isn't his eyes any more; it's 3:14 a.m. and the rewind button (ch 34: he dismissed his own alarm without noticing). Mom's rule covers the night; the timer covers him. Takeda brings Inter-High footage of Seijoh and Shiratorizawa in October; Sho watches it in 20-minute pieces at the kitchen table where Mom can see the screen.
 - **The eye itself:** no training. Before nationals it's a probability event (CORE, Dec 14): it comes often when he's settled, he can ask for it and sometimes it doesn't come, and it drains stamina and puts mental pressure on him, so he spends it on the rallies that matter. The ace seed (reading blockers' hands a blink early) stays rare and uninvited in Arc 4 (bible). No drill targets it.
-- **The map:** Field map Lv1 forms at Ougiminami (week 2). After that it's kept by playing: 6 v 6 and scrimmages. No more pudding cups.
+- **The map:** the full map forms at Ougiminami (Aug 11 on the 2012 calendar). After that it's kept by playing: 6 v 6 and scrimmages. No more pudding cups.
 - **Traffic Light (Brock string):** down to 2 minutes, only on long-screen days, Dad at the far end. 1 line in the whole arc is plenty.
 - **Sunday walks with Dad:** the hill road every Sunday, about 1 hour. Dad walks; Sho walks. In Arc 3 he counted cars at the edge of his eyes; in Arc 4 the walk becomes the knee's test (week 6) and one conversation, the only one in the arc where Dad starts it. Sample: Dad: "Your sister measures you." "On Sundays." "Mm." A long stretch of road. "She keeps the chalk in her pencil case." That's the scene.
 
@@ -319,13 +319,13 @@ That night he tells her (the Arc 2 terms: all of it). Sample:
 
 ---
 
-## 10. Status cards this calendar can earn (for the status card plan)
+## 10. Growth this calendar can show (status cards retired Nov 22)
 
-- **Serve C to B:** earned when the jump float wins points in a match that counts. Best home: the Wakutani South match (Oct 25) or Johzenji, so Yamaguchi's float vs Seijoh stays his alone. Training evidence on the page: Tanaka's chalk 8/10, 5/10 in the zone (week 9).
-- **Power C to B:** earned in the final vs Shiratorizawa, on a high bad ball through or off a real block, ideally the 1st "1 more" kill. Training evidence: Takeda's log (10 kg goblet to 52.5 kg front squat; 0 to 3 x 3 Nordics) and Ukai's 6/10. The Bokuto line ("Get bigger arms!") pays here; don't award it on the gym numbers alone.
-- **Jump stays B.** 324 to 330 is real progress inside a grade (bible: about 338 in 2nd year, Jump B to A then).
-- **Height 189** on whichever card comes next.
-- No card for the knee week. Nothing changed rank; something changed in Satoshi.
+- **The jump float:** shown when the jump float wins points in a match that counts. Best home: the Wakutani South match (Oct 25) or Johzenji, so Yamaguchi's float vs Seijoh stays his alone. Training evidence on the page: Tanaka's chalk 8/10, 5/10 in the zone (week 9).
+- **The arms:** shown in the final vs Shiratorizawa, on a high bad ball through or off a real block, ideally the 1st "1 more" kill. Training evidence: Takeda's log (10 kg goblet to 52.5 kg front squat; 0 to 3 x 3 Nordics) and Ukai's 6/10. The Bokuto line ("Get bigger arms!") pays here; don't show it on the gym numbers alone.
+- **The big jump waits.** 324 to 330 is real progress; the next big step is about 338 in the 2nd year (bible).
+- **Height 189:** Dad's pencil, Mon Oct 1 (bible calendar).
+- Nothing to show for the knee week but the numbers going to 0. Something changed in Satoshi.
 
 ---
 
