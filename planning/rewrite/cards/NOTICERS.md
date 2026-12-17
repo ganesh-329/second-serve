@@ -26,6 +26,7 @@ Each line is a clever or senior person reacting to what Nagi does. The 2.5 check
 
 | Ch | Who | What | Kind |
 |---|---|---|---|
+| 21 | Ukai | "Who told you that?" "Don't be good at things I didn't teach you." | a coach's joke, brought down at once by "passes worst" |
 | 23 | Tsukishima | "So are your eyes." | a limit, never a gift |
 | 24 | Oikawa | "And Tall-kun!" | a rival's tease |
 | 26 | Ennoshita | "That was a nice one off the hand." | a senior's thanks for a point |
@@ -41,4 +42,4 @@ Each line is a clever or senior person reacting to what Nagi does. The 2.5 check
 ## Watch
 - Oikawa four times in ch 24 to 33. Each is a tease, a test or concern; none says Nagi is good. If two land in a row in the drafts, cut the weaker.
 - Tsukishima stays unimpressed all arc (CORE).
-- Chapters with no noticer: 21, 22, 25, 28, 32, 34, 36.
+- Chapters with no noticer: 22, 25, 28, 32, 34, 36 (ch 21 gained Ukai's line when drafted).

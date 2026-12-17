@@ -245,3 +245,14 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 ### Ganesh's answers to the Arc 1 questions, Dec 17 (relayed)
 - **Ch 10 is now "Great King"** (his "Title change"), matching every line of dialogue. Changed in arc1.md (heading and the ch 9 Next note), the bible table, CHAPTER_MAP_V2, CHAPTER_MAP and the ch 10 card. Old review and history files keep the old title as a record. The Webnovel title waits for prompt 06, since rewrite/v2-webnovel stays untouched until then (KNOCK_ON #9).
 - **Staged ch 16 copy deleted** (his "Ok"): planning/rewrite/new_chapters/ch16_both_feet.md; ch 16 lives in arc1.md.
+
+## Arc 2 (prompt 05), Dec 17
+
+### Ch 21 "Bracket"
+- **Six wins:** Daichi counts the road on the board (Tokonami, Date Tech, Seijoh, two more, Shiratorizawa: six in a row, one spot for Miyagi). It follows Ukai's bracket and ch 33's canon line "We play two more today. Then Shiratorizawa." The Spring High is not named here (Ukai names it first in ch 34). No narrated definition of the tournament: Daichi's count carries it.
+- **Tanaka's line shot is his own (H-027, Ganesh's call):** Tanaka catches Nagi watching his feet; Ukai sends him to look at them on his own time; by Friday he has found the left foot and made the words "Foot lies. Hand tells the truth." Nagi teaches nothing. Kept the phrase because ch 26, ch 35 and Arc 3 call it back.
+- **Nagi's Date Tech read stays half wrong on purpose:** Ukai's praise of it is a coach's joke, and ch 25 has Ukai correct it ("He's reading."). Logged in NOTICERS as ch 21's one noticer.
+- **Hook moved to Friday's fifth fifty** (the card said the first): the clipboard sheet Ukai has carried since April, the column longer, Nagi can't read it, "Fifty more tomorrow." Plants ch 29's "twice what it was in April".
+- **Checker (sub-agent) fixes taken:** the clipboard line no longer has Nagi know what he can't read; Tanaka's swings now read as sounds he hears ("The first caught the tape..."); Yamaguchi comes back "once the gym had emptied out" and Nagi finds him after his fifty, so the two don't clash; "his turn to do the watching"; Nagi's "I would've won, though." cut so Hinata and Kageyama keep their race; Tanaka's shouting cut from six capitals to four; the hedge "He didn't mean anything by it." reworded; "Friday morning" added so "That's twice today" has its setup.
+- **Checker fixes not taken:** none of the MUST items left. GENIUS_GAP's Hinata and Noya receive mirror stays where its design places it, not added here.
+- **Ch 20 Continuity block:** "Tanaka's 'foot thing' lessons are open threads" now reads "Tanaka's line shot (his own, ch 21)".

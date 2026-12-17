@@ -42,15 +42,23 @@ Daichi smiled. It was the smile.
 
 Nagi ran twenty laps. On lap seven, Hinata joined him for no reason at all, and on lap twelve Hinata started racing him, and on lap thirteen Kageyama joined in to race Hinata, and by lap twenty Nagi was the only one still running at a normal speed while the other two were arguing about who'd lapped who.
 
-*Their race,* he thought, and then, because he couldn't help it: *I would've won, though.*
-
 ---
 
-The bracket went up on the whiteboard that afternoon in Ukai's handwriting, which looked like it had been written on a moving bus.
-
-It was the Inter-High bracket. The Inter-High was the big summer tournament for high school teams, the national one, and every prefecture held its own prelims in June to decide who got to go. Miyagi sent one boys' team. Lose in June, and the next chance was the Spring High, the other national tournament, in winter.
+The bracket appeared on the whiteboard that afternoon in Ukai's handwriting, which looked like it had been written on a moving bus.
 
 "Day one, Tokonami." Tap. "Win that, it's Date Tech." Tap, harder. "Day two, if you're still breathing, probably Seijoh. And up here," he drew a big lopsided circle, "Shiratorizawa. Ushijima. They win Miyagi every year. It's boring."
+
+Hinata's hand went up. "How many is that? To get to the national one?"
+
+Ukai looked at Daichi. Daichi came to the board and put a finger on Karasuno's line at the bottom and followed it up, box by box, counting on his other hand.
+
+"Tokonami. Date Tech. Seijoh, probably. Two more after that." His finger stopped on the lopsided circle. "Then them. That's six. Six in a row, and only the winner goes. Miyagi gets one spot."
+
+"Six," said Hinata. "That's fine. That's only six."
+
+"In a row," said Daichi. "Lose once, and the summer's over."
+
+He said it to Hinata, but he looked at Suga and Asahi when he said it, and then he sat down again.
 
 "Date Tech!" Nishinoya slapped Asahi on the back hard enough to move him. "We're gonna SMASH them, right, Asahi-san?"
 
@@ -82,13 +90,17 @@ He turned back to Nagi and narrowed his eyes.
 
 "Then teach me faster, Coach."
 
-Tanaka made a noise like a balloon losing air. Hinata looked between them with his mouth open.
+Tanaka made a noise like a balloon losing air. Hinata looked from one of them to the other, lost.
 
-Ukai jabbed the marker at him. "You. Receive. After practice, every day until the prelims."
+Ukai jabbed the marker at him. "Fine. Here's one. In June they serve whoever passes worst. Right now that's you."
+
+Tanaka stopped making the noise.
+
+"Fifty a day. After practice, every day until the prelims. I'm counting."
 
 "Ennoshita-san's already feeding me."
 
-"Then do it MORE."
+"Then he can count for me."
 
 "Teacher's pet," Tsukishima murmured, from the back.
 
@@ -98,117 +110,51 @@ Yamaguchi snorted, then clapped a hand over his mouth. "Sorry, Tsukki."
 
 ---
 
-Ennoshita fed him after practice with one basket of balls, from a box by the net, in a voice that never went up or down. Narita stood behind Nagi to chase the shanks. Kinoshita sat on the bench with his chin on his fist, counting.
+Tanaka spent that week trying to hit the ball down the line.
 
-"Shoulders," said Ennoshita, and fed one.
+He'd said he would, in the club room after Nekoma, to the lockers, and when Tanaka said something to a locker he meant it. In the hitting lines on Monday he went line every time it was his turn. A few went in. More went into Tsukishima's hands, because Tsukishima had been waiting for that shot since the three on three.
 
-Nagi passed it. "My shoulders are perfect."
+Nagi was two places behind him in the line, and his eyes kept going to Tanaka's feet. It was a habit from eight years of watching tape, and it came along everywhere he went.
 
-"Your shoulders are early." Another ball. "They turn before your feet get there."
+On the fourth one, Tanaka landed, turned around and caught him at it.
 
-"He's said 'shoulders' thirty times," Narita reported from behind him.
+"Oi. What are you looking at?"
 
-"Nine shanks," said Kinoshita.
+"Your feet, senpai."
 
-"Kinoshita-san," said Nagi, between balls, "are you counting my sins?"
+"What about my feet?" Tanaka squinted at him. Then his face changed. "You did this in the three on three. You told Tsukishima 'line', and I hit it straight into his hands."
 
-"Somebody has to. I had twelve yesterday."
+"I did."
 
-"Ennoshita told us to count," said Narita.
+"From my feet?"
 
-"I didn't tell you to tell him I told you," said Ennoshita, and fed a short one that Nagi had to dive for.
+Nagi started to answer.
 
-Nagi came up off the floor with his chin stinging. "Ennoshita-san. That one was personal."
+"Tanaka," said Ukai, from his chair by the net, his eyes on his clipboard. "Your feet. Go look at them on your own time."
 
-"That one was a free ball." Another. "You'll get four of those against Date Tech. Shoulders."
+Tanaka looked at Ukai. Then at Nagi, who was halfway into his answer. Nagi let it go.
 
-They did it for twenty minutes. By the end, Kinoshita had stopped counting out loud and was just holding up fingers, which was somehow worse.
+"...Yes, Coach," said Tanaka. He walked away staring at his shoes the whole time, and bumped into Kinoshita.
 
-"Eleven," Kinoshita said.
+At six the next morning Tanaka was already at the far net, alone, sweating through a shirt that said FIGHTING SPIRIT in English with one of the letters backwards. He tossed a ball up for himself, hit it, and checked his feet before it had even landed.
 
-"Narita-san," said Nagi, wiping his face on his shirt, "you're my favorite."
+"Don't say anything," said Tanaka.
 
-"I didn't do anything," said Narita.
+"I wasn't going to, senpai."
 
-"That's why."
+"Good."
 
-Ennoshita laughed, once, through his nose. Then he picked up a ball from the floor and turned it over in his hands while the other two collected the rest.
+Nagi took a ball to the wall by the door and started his passes. Behind him he could hear each swing land. The first caught the tape, the next went long, and then one went wide into the bleachers and hit a folded chair with a sound like a gong. Then a pause while Tanaka looked at his feet, and the next toss.
 
-"I watched you take my spot," he said. "Against Seijoh."
+Hinata and Kageyama came in at 6:20, shouting at each other. Nobody paid them any attention. That was just the weather now.
 
-Nagi stopped with the basket on his hip.
-
-"You were stiff the whole first set," said Ennoshita, in the same voice he'd used to say *shoulders*.
-
-"I was," said Nagi. "My hands were wet the whole time. I wiped them on my shorts fourteen times."
-
-"Thirteen."
-
-Nagi looked at him.
-
-Ennoshita put the last ball in the basket. "I had a lot of time on the bench," he said. "Eat more. You're getting thin."
-
-"You sound like my mom," said Narita.
-
-"Your mom's right too," said Ennoshita, and went to get his bag.
-
-Nagi already knew. His belt had gone in a notch since April. He'd started taking a second onigiri to morning practice, and it wasn't enough.
-
----
-
-The morning after Nekoma, Nagi had got to the gym at 6:10 to teach Tanaka the foot thing. Tanaka was already at the far net, alone, swinging at nothing, sweating through a shirt that said FIGHTING SPIRIT in English with one of the letters backwards.
-
-"You're late," said Tanaka.
-
-"It's 6:10, senpai."
-
-"You're LATE."
-
-Hinata and Kageyama were shouting at each other at the other end of the gym. Nobody paid them any attention. That was just the weather now.
-
-Nagi picked up a ball. "Okay. The foot thing."
-
-"The foot thing," said Tanaka, like it was a kata. Then he frowned. "Wait. I can already hit line. I hit one past Tsukishima in the three on three."
-
-"The first one, yes. He was late." Nagi turned the ball in his hands. "The second time, you squared your shoulders and hips to the net before you jumped, and I told him 'line', and he was standing right there."
-
-"...You did do that." Tanaka's eyes narrowed. "Traitor."
-
-"I was on the other team, senpai. Your body says line before you hit it. Anybody who watches feet and hips can see it. So we make it say cross."
-
-"Your left foot is the liar. Plant it square, the same as if you're going cross, so the blocker's eyes say cross. Same approach. Same shoulders. Then, at the top, the left arm drops and the hand goes to the line." Nagi mimed it, slowly, twice. "Foot says cross. Hand says line."
-
-"Foot lies. Hand tells the truth."
-
-"...Sure, senpai. That's a better way to say it."
-
-Tanaka tried it. Into the tape.
-
-"Again," said Tanaka, before Nagi could.
-
-Into the tape. Then long. Then wide, into the bleachers, where it hit a folded chair with a sound like a gong. Then, on the ninth one, straight down the line, a hand's width inside, a perfect hard slap on the varnish.
-
-Tanaka landed and stared at the spot.
-
-"Oi," he said. "Did that count?"
-
-"Line. A hand inside. It counts."
-
-"Say it louder."
-
-"It counts, senpai."
-
-Tanaka turned to face the empty bleachers, threw both fists in the air, and roared, "IT COUNTS!"
-
-At the other end of the gym, Hinata and Kageyama stopped arguing to look. Then they went back to arguing.
-
-The next day Nagi came at 6:00. Tanaka was already there, already sweating.
+On Wednesday Tanaka was there before six again.
 
 "Senpai. Do you sleep here?"
 
 "Ha?! I LIVE here now."
 
-On Friday, Tanaka decided it was his turn. He set up on the other side of the net and blocked Nagi for twenty minutes straight, hands up early, eyes on Nagi's shoulders, and he stuffed him four times in a row.
+On Friday morning, Tanaka decided it was his turn to do the watching. He set up on the other side of the net and blocked Nagi for twenty minutes straight, hands up early, eyes on Nagi's shoulders, and he stuffed him four times in a row.
 
 "Senpai," said Nagi, picking himself up, "you're being mean."
 
@@ -218,11 +164,17 @@ On Friday, Tanaka decided it was his turn. He set up on the other side of the ne
 
 "Figure it out. AGAIN."
 
-On the walk to the club room afterward, Tanaka slung his towel over his shoulder and said, to the hallway ceiling, "Don't think I'm thanking you for the foot thing."
+On the walk to the club room afterward, Tanaka hung his towel around his neck and talked to the hallway ceiling.
 
-"I would never dream of it, senpai."
+"It's the left one."
 
-"Good."
+"Senpai?"
+
+"My left foot. It points where I'm going to hit. Every single time. It took me four days of staring at it." He scowled up at the ceiling while he said it. "So I'm going to make it lie. Plant it like I'm going cross, and then my hand goes line." "Foot lies. Hand tells the truth."
+
+"That's good, senpai."
+
+"I know it's good. It doesn't work yet."
 
 They walked a few more steps.
 
@@ -274,11 +226,11 @@ Nagi turned around. "You're counting too?"
 
 ---
 
-Yamaguchi had been doing a thing all week where he left with his bag like everyone else, said goodbye to Tsukishima at the gate, and then came back ten minutes later when the gym was empty.
+Yamaguchi had been doing a thing all week where he left with his bag like everyone else, said goodbye to Tsukishima at the gate, and then came back once the gym had emptied out.
 
-Nagi, coming back from the vending machine with his one melon soda of the week, caught him at it on Thursday.
+Nagi, coming back from the vending machine after his fifty, with his one melon soda of the week, caught him at it on Thursday.
 
-Yamaguchi was at the far end line, alone, serving floats into the empty court. Toss. Pause. Hit. The ball wobbled over the net like it was drunk and dropped on the end line.
+Yamaguchi was alone on the far end line, serving floats into the empty court. Toss. Pause. Hit. The ball wobbled over the net like it was drunk and dropped on the end line.
 
 Yamaguchi saw him, and went red to the ears.
 
@@ -292,7 +244,7 @@ Yamaguchi saw him, and went red to the ears.
 
 "IT'S SHIMADA-SAN!"
 
-"I know. I walk you there every week."
+"I know. I'm at the bus stop with you every week."
 
 "...Oh." Yamaguchi deflated. "Right. Sorry."
 
@@ -308,15 +260,90 @@ Yamaguchi stared at him. "You're not making fun of me?"
 
 Yamaguchi laughed, a startled little sound, and picked up another ball. Nagi drank his melon soda and left him to it, and somewhere behind him a ball hit the end line again, on purpose.
 
-**Continuity (ch 21, 1st half)**
+---
 
-- Split Nov 14 (Option B) from old ch 16; this half gets its full Continuity block when it is rebuilt. Facts for this stretch are in ch 23's block (the 2nd half's old block; ch 22's Yamaguchi chapter has sat between them since Dec 11).
-- Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added, every spoken line kept. This half's facts and quotes still sit in ch 23's block (old ch 16's block). The prose now writes its counts as words (Dec 4 numbers rule): "Twenty laps.", (the Asahi stomachache count is gone from the page), "thirty times", "Nine shanks," "four of those against Date Tech", "Eleven," "fourteen times." "Thirteen.", the ninth try, "four times in a row", "six times in a row", "That's three."; ch 23's block keeps the old digits until ch 23's pass updates its quotes. Kept as digits: "190-something", "5 p.m.", "6:10", "6:00", "20 yen", "160 centimeters".
-- Tanaka's first foot-thing lesson is at 6:10 the morning after Nekoma (was "on Wednesday"; no weekday named), so it keeps ch 20's "Show me the foot thing." "Tomorrow, senpai." (match day May 6). In canon's year, 2012 (Ganesh, Dec 14), May 6 is a Sunday, so the lesson is Monday May 7 and "the Monday after Nekoma" is May 7 too; the chapter runs thread by thread. The next day Nagi came at 6:00; Tanaka blocked him on Friday; Asahi and Yamaguchi are both Thursday.
-- The local channel's 5 p.m. rerun is of "last year's prelims" (the prose no longer says "highlights"; same fact, ch 23's block still says "prelim highlights").
-- Lines later chapters call back, all on the page here: "Foot lies. Hand tells the truth." (ch 26; ch 35 "Face lies if you make it."; ch 51 "FACE LIES!"); the FIGHTING SPIRIT shirt with the backward letter (ch 39); Nagi's Date Tech read ("I think he guesses early"; ch 24's notebook keeps it as read and commit) and "Television." (ch 24, ch 25); Asahi's "Y-yeah. Smash." and Nagi's *That was not the voice of a man about to smash anything* (ch 23's "Asahi's stomachache about Date Tech" calls back to this beat; the old "nine of stomachache" line is gone) and Ennoshita's count of the hand wipes (ch 23); "That's three." (the meat-bun count from ch 15's "You owe me two meat buns now."); Yamaguchi's float with Shimada on Sundays, which Nagi set up in ch 15, and the toss height Nagi means to steal (ch 24 "It's my height. I made it."); Tanaka at the gym before Nagi every morning (ch 24); Ukai's unlit cigarette (ch 47); "At Golden Week you asked if I'd ever thought about doing this professionally." (ch 17).
-- Recommended fixes taken (Ganesh, Dec 4): Nagi's "I don't lie about data. I lie about everything else." is now "I don't lie about data," said Nagi. "Ask anyone." (negative-parallelism rule; ch 23's pass updates its block quote). Ukai: "Congratulations first. Then 'I told you so.'" (topper "In that order." cut). Ukai "narrowed his eyes" (van comparison cut). For ch 24's pass: "last week" for the bracket talk becomes "in May" in all three lines, and "2 sources" becomes "Two sources".
-- Plain English sweep (Ganesh's Dec 4 rule; report planning/editorial/changelog/plain_english_13-19.md): Tanaka's "kata" became "like it was a secret technique" on Dec 4, and went back to "like it was a kata" under the Dec 11 glossary rule (Kata is in planning/publishing/GLOSSARY.md).
+Ennoshita fed him after practice that Friday, fifty balls from the box by the net, in a voice that never went up or down. It was the fifth fifty of the week. Narita stood behind Nagi to chase the shanks. Kinoshita sat on the bench with his chin on his fist, counting.
+
+"Shoulders," said Ennoshita, and fed one.
+
+Nagi passed it. "My shoulders are perfect."
+
+"Your shoulders are early." Another ball. "They turn before your feet get there."
+
+*That's twice today,* Nagi thought. *Tanaka-senpai in the morning, and now him.*
+
+"He's said 'shoulders' thirty times," Narita reported from behind him.
+
+"Nine shanks," said Kinoshita.
+
+"Kinoshita-san," said Nagi, between balls, "are you counting my sins?"
+
+"Somebody has to. I had twelve yesterday."
+
+"Coach told Ennoshita to count," said Narita. "Ennoshita told us."
+
+"I didn't tell you to tell him I told you," said Ennoshita, and fed a short one that Nagi had to dive for.
+
+Nagi came up off the floor with his chin stinging. "Ennoshita-san. That one was personal."
+
+"That one was a free ball." Another. "You'll get four of those against Date Tech. Shoulders."
+
+They went through all fifty. By the end, Kinoshita had stopped counting out loud and was just holding up fingers, which was worse.
+
+"Eleven," Kinoshita said.
+
+"Narita-san," said Nagi, wiping his face on his shirt, "you're my favorite."
+
+"I didn't do anything," said Narita.
+
+"That's why."
+
+Ennoshita laughed, once, through his nose. Then he picked a ball off the floor and turned it over in his hands while the other two collected the rest.
+
+"I watched you take my spot," he said. "Against Seijoh."
+
+Nagi stopped with the basket on his hip.
+
+"You were stiff the whole first set," said Ennoshita, in the same voice he'd used to say *shoulders*.
+
+"I was," said Nagi. "My hands were wet the whole time. I wiped them on my shorts fourteen times."
+
+"Thirteen."
+
+Nagi looked at him.
+
+Ennoshita put the last ball in the basket. "I had a lot of time on the bench," he said. "Eat more. You're getting thin."
+
+"You sound like my mom," said Narita.
+
+"Your mom's right too," said Ennoshita, and went to get his bag.
+
+Nagi already knew. His belt had gone in a notch since April. He'd started taking a second onigiri to morning practice, and it wasn't enough.
+
+Ukai was in the doorway with his clipboard. He held out a hand without a word, and Kinoshita stood up and told him the number.
+
+Ukai wrote it down. For a second the page faced Nagi. It was the same sheet Ukai had carried since April, and the column of pencil numbers was longer now. From where he stood, he couldn't read a single one.
+
+"Is it better, Coach?"
+
+Ukai turned the clipboard over and tucked it under his arm.
+
+"Fifty more tomorrow," he said.
+
+**Continuity (ch 21)**
+
+- Rewritten Dec 17 (rewrite series, prompt 05, Arc 2). Replaces the old split note: this chapter now keeps its own facts, and ch 23's block no longer has to carry them.
+- Clock (2012, canon's year): Monday May 7, Ukai stays "Through the prelims and after"; the bracket on the whiteboard that afternoon. Tuesday May 8 at six, Tanaka at the far net in the FIGHTING SPIRIT shirt (one letter backwards); Hinata and Kageyama come in at 6:20. Wednesday, Tanaka there before six: "I LIVE here now." Thursday, Asahi's lunch ("That's three.") and Yamaguchi's floats after practice. Friday morning, Tanaka blocks Nagi four times in a row; Friday after practice, Ennoshita feeds the fifth fifty; Ukai writes the number. Inter-High prelims start Saturday June 2.
+- The road (Daichi counts it on the board): Tokonami, Date Tech, Seijoh probably, two more, then Shiratorizawa. "That's six. Six in a row, and only the winner goes. Miyagi gets one spot." "Lose once, and the summer's over." Ch 33's "We play two more today. Then Shiratorizawa." fits it. The Spring High is not named here; Ukai names it first in ch 34.
+- Ukai's receive plan: "In June they serve whoever passes worst. Right now that's you." "Fifty a day. After practice, every day until the prelims. I'm counting." Ennoshita feeds, Narita chases the shanks, Kinoshita counts and tells Ukai the number. Ukai keeps the counts on the same clipboard sheet he has carried since April; Nagi can't read it, and Ukai turns it over. Hook: "Fifty more tomorrow." Plants ch 29's "twice what it was in April" (KNOCK_ON #4: later counts stay above 171 and in order).
+- Ennoshita on Friday: "Shoulders," "Your shoulders are early. They turn before your feet get there." Narita: "He's said 'shoulders' thirty times." Kinoshita counts the shanks: "Nine shanks," then "Eleven" at the end of the fifty. "I watched you take my spot." Nagi wiped his hands on his shorts fourteen times; Ennoshita: "Thirteen." "Eat more. You're getting thin." Nagi's belt is a notch in since April; a second onigiri at morning practice.
+- Tanaka's line shot is his own (H-027, Ganesh's Dec 17 call; KNOCK_ON #2): he vowed to the lockers in ch 20; Monday he hits line every time, mostly into Tsukishima's hands. Nagi watches his feet from habit; "Oi. What are you looking at?" "Your feet, senpai." Tanaka remembers the three on three ("You told Tsukishima 'line'"): "From my feet?" Ukai, without looking up: "Tanaka. Your feet. Go look at them on your own time." Nagi teaches nothing. Friday, Tanaka reads Nagi's shoulders on the block ("Figure it out. AGAIN."), and on the walk he says what he found: "It's the left one... My left foot. It points where I'm going to hit... So I'm going to make it lie. Plant it like I'm going cross, and then my hand goes line." "Foot lies. Hand tells the truth." "I know it's good. It doesn't work yet." "Thanks." "What was that?" "NOTHING."
+- Nagi's Date Tech read is deliberately half right: "I think he guesses early... picks one hitter before the set and jumps with him no matter what." Ukai corrects it in ch 25 ("He's reading."). "Television." The 5 p.m. rerun of last year's prelims, plus twenty minutes of a cooking show. Ukai: "Don't be good at things I didn't teach you." "Then teach me faster, Coach." Tsukishima: "Teacher's pet."
+- Yamaguchi: floats on the far end line after the gym empties, Thursday; "That you've been seeing an older man every Sunday?" "IT'S SHIMADA-SAN!" "I know. I'm at the bus stop with you every week." (new ch 16: Yamaguchi set the bus stop himself; KNOCK_ON #1). The toss: "Same height, same little stop at the top." "I'm going to steal it." (ch 24 "It's my height. I made it.")
+- Asahi: "Y-yeah. Smash." and *That was not the voice of a man about to smash anything.* The cheese bun at lunch is the third ("That's three."), counting from ch 15's two.
+- Lines later chapters call back: "Foot lies. Hand tells the truth." (ch 26 as Tanaka's words in Nagi's head; ch 35 "Face lies if you make it."; Arc 3 "FACE LIES!"); the FIGHTING SPIRIT shirt (Arc 3); Tanaka at the gym before Nagi every morning (ch 24); Nagi's Date Tech read and "Television." (ch 24, 25); Ennoshita's hand-wipe count (ch 23); Ukai's unlit cigarette; "At Golden Week you asked if I'd ever thought about doing this professionally." (ch 17).
+- Noticers: Ukai's "Who told you that?" and "Don't be good at things I didn't teach you." (a coach's joke, brought down at once by "passes worst"). Tsukishima stays unimpressed.
+- Next: Ch 22 "Don't wave goodbye" (Yamaguchi POV), Sunday May 13 behind Shimada Mart.
 
 ## Chapter 22: Don't wave goodbye (Yamaguchi)
 
