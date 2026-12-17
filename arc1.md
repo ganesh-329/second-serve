@@ -1677,7 +1677,21 @@ Behind him, Yamaguchi made a small noise. Then he leaned around Tsukishima's arm
 
 ---
 
-The bakery by the station sold strawberry shortcake by the slice for 380 yen. On Friday Nagi bought one on the way to school and carried it all morning in its plastic box inside his bag, and at lunch he moved it into the shade under his desk because the window row got the sun. At four, before practice, he held it out to Tsukishima at the gym door with both hands, and bowed.
+The bakery by the station near home sold strawberry shortcake by the slice for 380 yen. On Thursday evening Nagi bought the last one and carried it home flat in both hands, and put it on the top shelf of the fridge.
+
+Mio found it in ten minutes. She stood in the light of the open fridge and looked at the box, and then at him.
+
+"Who's that for?"
+
+"A first year on the team. He doesn't like me."
+
+"You're bribing him."
+
+"Yes."
+
+Mio shut the fridge. "Mom," she called, "he's bribing people."
+
+On Friday, at seven o'clock morning practice, he held it out to Tsukishima at the gym door with both hands, and bowed.
 
 Tsukishima looked at the box for longer than he looked at most things.
 
@@ -1687,7 +1701,7 @@ Tsukishima looked at the box for longer than he looked at most things.
 
 Tsukishima took the box. He put it on the bench by his bag, unopened, and went to warm up. Yamaguchi, passing the bench, looked at it as if it might get up and leave.
 
-After practice, Tsukishima stayed. He stood by the net with his arms folded while everybody else rolled the balls in, and when Daichi had gone and Sugawara had gone and it was the three of them in the gym, he stayed ten minutes, which Yamaguchi said afterward was ten minutes longer than he stayed for anyone.
+After practice that evening, Tsukishima stayed. He stood by the net with his arms folded while everybody else rolled the balls in. Daichi went, and Sugawara went, and then it was the three of them on the court. Tanaka sat on the stage steps with the key, facing the wall so he wouldn't see what they were planning for Saturday, humming loudly. Tsukishima stayed ten minutes, which Yamaguchi said afterward was ten minutes longer than he stayed for anyone.
 
 He spent them telling Nagi how bad his receiving was.
 
@@ -1723,7 +1737,7 @@ Yamaguchi looked at his hands.
 
 "Tsukki," he said.
 
-"It's three on three," said Tsukishima. "Nobody cares." He picked up his bag and the cake box and went to the door. "That was ten minutes."
+"It's three on three," said Tsukishima. "Nobody cares." He picked up his bag and went to the door. "That was ten minutes."
 
 The door slid shut behind him.
 
@@ -1741,7 +1755,11 @@ Yamaguchi laughed, short, surprised. He turned the ball over. Then he threw it u
 
 "Again," said Nagi.
 
-They did thirty. Yamaguchi's sets went everywhere, high, low, tight, loopy, a rainbow every time. Nagi was early on almost all of them, and couldn't work out why, which bothered him more than the sets. By the end Yamaguchi's sets were coming down roughly where he aimed about half the time, and he'd stopped apologizing after each one. At 7:10 the caretaker put his head in and switched off the far lights to tell them to go home.
+They did thirty. Yamaguchi's sets went everywhere, high, low, tight, loopy, a rainbow every time. Nagi was early on almost all of them, and couldn't work out why, which bothered him more than the sets. By the end Yamaguchi's sets were coming down roughly where he aimed about half the time, and he'd stopped apologizing after each one.
+
+Then Tanaka stood up from the stage steps and switched off the far lights. He stood under the near ones with the key on its red string around his finger.
+
+"Home," he said. "I didn't see any of that. On Saturday I'll see all of it."
 
 At the door, putting his shoes on, Yamaguchi said, "Don't tell Tsukki we stayed."
 
@@ -1755,7 +1773,7 @@ At the door, putting his shoes on, Yamaguchi said, "Don't tell Tsukki we stayed.
 
 His father was reading the volleyball rules off his phone at dinner.
 
-He'd found them on Thursday, on a website with a blue background and a lot of diagrams, and he'd been reading them in the evenings since, and tonight he'd decided to share. He held the phone at arm's length because his reading glasses were upstairs.
+He'd found them on Tuesday, on a website with a blue background and a lot of diagrams, and he'd been reading them in the evenings since, and tonight he'd decided to share. He held the phone at arm's length because his reading glasses were upstairs.
 
 "'A team scores a point by grounding the ball on the opponent's court,'" his father read. "'The team that wins the rally serves.'" He looked up. "So if you win, you serve."
 
@@ -1895,9 +1913,9 @@ He came down. The ball came down after him, bounced off his forearm and dribbled
 
 Nagi stood with his arms at his sides while Hinata's side cheered, and the analyst in him did the sum he couldn't do on Friday night.
 
-The timing he was using had been built for a different body, eleven centimeters taller. Satoshi's legs had sat down deep on the last step and jumped 86 centimeters on a good day, with a bad knee waiting. Nagi's didn't sit down at all. They left quick and shallow and topped out lower, and got to the top too soon. Every approach he'd made since Tuesday had started on Satoshi's clock, and Nagi's legs ran ahead of it.
+The timing he was using had been built for a different body, eleven centimeters taller. Satoshi dropped low on his last step, and on a good day he jumped 86 centimeters. Nagi's legs didn't drop at all. They left quick and shallow and topped out lower. Every approach since Tuesday had been timed for Satoshi's legs, and Nagi's left the floor sooner, so he reached the top before the ball did.
 
-So: wait. Watch the ball go up. Watch it stop. Count one. Then go.
+So he had to wait. Watch the ball go up. Watch it stop. Count one. Then go.
 
 He tried to picture doing it. It was like being asked to hold your breath while somebody counted very slowly.
 
@@ -1919,7 +1937,7 @@ Yamaguchi's careful underhand serve won a point when Tanaka hit into Tsukishima'
 
 Tsukishima's first block on Hinata came at 2-6.
 
-Hinata served, a plain overhand that came in high and slow. Yamaguchi set Nagi, and Nagi was early again and hit it off his own fingertips into Hinata's side, where Kageyama dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
+Hinata served, a plain overhand that came in high and slow. Yamaguchi set Nagi, and Nagi was early again and hit it off his own fingertips into Hinata's side, where Tanaka dug it to the net. Kageyama set Hinata. Fast, flat, out toward the left.
 
 Hinata ran in from the three-meter line and jumped. He went up higher than anybody had a right to expect, high enough that Daichi's eyebrows went up on the sideline.
 
@@ -1937,7 +1955,7 @@ Nagi served next. It was his first serve in a game in this body, and it went int
 
 He did it again at 6-7, the same way: Hinata up, Tsukishima waiting, Tsukishima late, the ball down. Tsukishima was going up last on purpose. He let Hinata spend his jump, and then put his hands where Hinata had to hit. It was cold and patient and very good.
 
-At 7-8, while Yamaguchi chased a stray ball into the corner, Tsukishima turned to Hinata at the net as if they'd been chatting.
+At 7-7, while Yamaguchi chased a stray ball into the corner, Tsukishima turned to Hinata at the net as if they'd been chatting.
 
 "You know why they call him King?" he said. "His own teammates gave him that name. In junior high. He shouted at them every rally. *Faster. Higher. Why can't you keep up.* And in his last match, they stopped jumping for his tosses. He set the ball, and nobody went. They just let it fall." He smiled. "I heard about it from someone who was there."
 
@@ -1955,7 +1973,7 @@ Nagi was three meters from Kageyama. He saw Kageyama's face before Kageyama coul
 
 ---
 
-Tsukishima blocked Hinata a third time at 9-9, and Hinata clenched his fists. Tanaka tied it at 10-10, and Kageyama served an ace into the corner. On the next one, Nagi got his feet there first and his arms flat, and passed it high, nearly to Yamaguchi. Yamaguchi set Tsukishima, who tipped it over Hinata's head into the empty middle. 11-11.
+Tsukishima blocked Hinata a third time at 9-7, and Hinata clenched his fists. Hinata's side took the next three, the last of them Tanaka's, to tie it at 10-10. Then Kageyama served an ace into the corner. On the next one, Nagi got his feet there first and his arms flat, and passed it high, nearly to Yamaguchi. Yamaguchi set Tsukishima, who tipped it over Hinata's head into the empty middle. 11-11.
 
 Nobody cheered the pass.
 
@@ -1981,7 +1999,7 @@ It was the first ball he'd hit right in this body. His palm stung. He could feel
 
 "Nice kill!" Yamaguchi yelled, and then looked startled that he'd yelled it.
 
-Tanaka shook his hand out and stared at it. Then he looked at Nagi through the net, and his face went from shock to outrage to an enormous, gleeful grin.
+Tanaka shook his hand out and stared at it. Then he looked at Nagi through the net and started to grin.
 
 "You used me," Tanaka said. "You *used* my hand."
 
@@ -2003,9 +2021,9 @@ He landed and pointed at Nagi with both index fingers.
 
 "THAT'S how it's done, rookie!"
 
-"Please teach me that one too, senpai."
+"I went too early," said Nagi.
 
-Tanaka walked back to his place grinning at the floor.
+"You go early on *everything*." Tanaka walked back to his place grinning at the floor.
 
 ---
 
@@ -2155,16 +2173,16 @@ Hinata was already running.
 
 Before Kageyama had touched the ball. A small orange blur tore in from the left at full speed toward a place in the air where there was no ball yet, no set, nothing at all, and his eyes were shut.
 
-The analyst in Nagi, the one who'd rewound 10,000 rallies, looked at that run and found nothing to hold.
+The analyst in Nagi, the one who'd rewound more rallies than he could count, looked at that run and found nothing to hold.
 
 **Continuity (ch 4)**
 
 - Revised Nov 13 (revision pass of ch 1 to 31). No status card.
 - Canon: Kageyama spikes at Hinata at dawn and won't toss to him; Hinata digs a deep ball on his way to the floor; Kageyama's 1st toss to Hinata; "Saturday. We win."; Daichi knew about morning practice ("It's good that you all got so much morning practice in this week"; "He knew the *whole time*"); Kiyoko's walk-past and Tanaka's worship ("Don't look directly at her"); Hinata and Kageyama race to the gym; Tsukishima talks loudly about who to shut down 1st and Yamaguchi says "They can hear you"; Tanaka's 1st point down the line and shirt swing; Tsukishima blocks Hinata repeatedly, going up late; Tsukishima tells the King story mid-match (his teammates stopped jumping for his tosses in his last junior high match; he was benched); Kageyama: a toss to nobody is what scares him; Hinata: "That's middle school. I'm here now."; the failed fast sets, Kageyama's bad explanation and his yell stopping halfway; Sugawara tells Kageyama he's cutting off Hinata's speed and jump, and that he envies him; Kageyama tells Hinata he envies him, and to jump without looking at the ball ("I'll put it in your hand"; ch 5 can say "He said don't look"). Strawberry shortcake is Tsukishima's canon favorite.
 - Divergence (ours): Nagi plays in Daichi's spot; Tsukishima and Yamaguchi split receive to hide him; Yamaguchi sets for their side (he's never set). Kageyama's 1st toss to Hinata is Thursday (canon: the day before the match). The accidental 1st quick scores (canon: it goes out). Set scores are the fic's own.
-- Invented: Thursday 4:56, Tanaka 1st with the door open; Nagi: "Early." Tanaka: "EARLIER THAN YOU." (the ritual starts; ch 17, ch 34, ch 37). 1 flat nikuman. Hinata's promise: "I promise. I'll try my hardest to make you lose." "GOOD!" Shoe lockers: "You've been playing for a week." "I promised Hinata." "That's worse." Friday: the cake (380 yen, bakery by the station): "...This is bribery." "Yes." Tsukishima stays 10 minutes: "You're the hole." "So hide me." "You want me to receive for you." "That's shameless." He places them; Yamaguchi sets. Nagi and Yamaguchi stay till 7:10 practicing sets (30; Nagi early and can't work out why); "Don't tell Tsukki we stayed." "I won't."
-- Friday dinner: Dad reads the rules off his phone (the winner of a rally serves, 25 by 2, the libero) until Mom says "Eat" (ch 30 relies on this). Mio: "Are you going to win?" "I'm going to try." "That means no." Dad: shoes after the game on Saturday, the shop by the station shuts at 7.
-- Match, set 1 (3 on 3, rally scoring). Servers: Nagi's side Tsukishima, Yamaguchi, Nagi; Hinata's side Kageyama, Hinata, Tanaka. Tsukishima serves 1st; 0-1 Tanaka line; Kageyama serves at Nagi to 0-5 (the corner, then Tsukishima moves into it; Nagi early on Yamaguchi's 1st set); the timing fix (Satoshi jumped 86 cm; wait, watch it stop, count 1). 1-5 side out; Yamaguchi serves 2-5, then into the net (2-6). Tsukishima's late blocks on Hinata at 2-6 (to 3-6), 6-7 and 9-9; Nagi's 1st serve goes into the net at 3-6 (3-7); Tanaka ties it, 10-10. The King story at 7-8 ("Then I was on the bench."). Kageyama's ace at 10-10; Nagi's 1st good pass in the match, Tsukishima tips (11-11). 12-11: on Yamaguchi's serve, Nagi tools Tanaka's right hand past the antenna (1st real kill in this body; "You *used* my hand." "I DID NOT TEACH YOU THAT."; Satoshi learned it at 19 from a grumpy setter on his university team). 12-12 and 13-12 told in one line ("Two rallies later, at 13-12"; Dec 17 trim). Nagi's 2nd serve, the 1st to go in: a plain standing float (Satoshi's was a jump topspin). 13-13: Tanaka waits out Nagi's early block, cross. Tanaka serves: 13-14, Nagi says "Cross", Tsukishima ignores it; 14-14, Nagi hits past Hinata. Tsukishima serves: 15-14, Nagi says "Line", Tsukishima moves and stuffs Tanaka; "Don't do that again." "...Okay." (Nagi never calls Tsukishima's blocks after this; ch 6 must drop "Nagi called 'line' twice and 'cross' once"); 16-14, 17-14. 17-15: the accidental quick. Kageyama serves: 17-16; 18-16, the 1st failed fast set (side out). Yamaguchi serves: 19-16; Sugawara's and Kageyama's talks; 20-16 (Tsukishima stuffs Tanaka). Yamaguchi serves at 20-16; Hinata runs before Kageyama touches the ball, eyes shut.
+- Invented: Thursday 4:56, Tanaka 1st with the door open; Nagi: "Early." Tanaka: "EARLIER THAN YOU." (the ritual starts; ch 17, ch 34, ch 37). 1 flat nikuman. Hinata's promise: "I promise. I'll try my hardest to make you lose." "GOOD!" Shoe lockers: "You've been playing for a week." "I promised Hinata." "That's worse." The cake (Dec 17, Ganesh: no bakery opens before dawn practice, and cream can't sit in a bag): Thursday evening on the walk home, 380 yen, the bakery by the family's own station (ch 32), the last slice; the home fridge overnight; Mio: "Who's that for?" "A first year on the team. He doesn't like me." "You're bribing him." "Yes." "Mom, he's bribing people." Friday, 7 o'clock morning practice, at the gym door: "...This is bribery." "Yes." Tsukishima puts it on the bench by his bag. After practice that evening Tsukishima stays 10 minutes: "You're the hole." "So hide me." "You want me to receive for you." "That's shameless." He places them; Yamaguchi sets. Tanaka locks up (ch 2's key): he sits on the stage steps facing the wall, humming, so he won't see Saturday's plans; Nagi and Yamaguchi stay on practicing sets (30; Nagi early and can't work out why) until Tanaka switches off the far lights: "Home. I didn't see any of that. On Saturday I'll see all of it." (Dec 17: was the caretaker at 7:10; no clock time here.) "Don't tell Tsukki we stayed." "I won't."
+- Friday dinner: Dad found the rules on Tuesday (Dec 17: was Thursday) and reads them off his phone (the winner of a rally serves, 25 by 2, the libero) until Mom says "Eat" (ch 30 relies on this). Mio: "Are you going to win?" "I'm going to try." "That means no." Dad: shoes after the game on Saturday, the shop by the station shuts at 7.
+- Match, set 1 (3 on 3, rally scoring). Servers: Nagi's side Tsukishima, Yamaguchi, Nagi; Hinata's side Kageyama, Hinata, Tanaka. Tsukishima serves 1st; 0-1 Tanaka line; Kageyama serves at Nagi to 0-5 (the corner, then Tsukishima moves into it; Nagi early on Yamaguchi's 1st set); the timing fix (Satoshi dropped low on his last step and jumped 86 cm on a good day; his timing was built for those legs, Nagi's leave the floor sooner; wait, watch it stop, count 1). 1-5 side out; Yamaguchi serves 2-5, then into the net (2-6). Tsukishima's late blocks on Hinata at 2-6 (to 3-6; Tanaka digs Nagi's early hit, Kageyama sets Hinata), 6-7 (to 7-7) and 9-7 (to 10-7); Nagi's 1st serve goes into the net at 3-6 (3-7). The King story at 7-7 ("Then I was on the bench."). Tsukishima serves from 4-7 to 10-7; Hinata's side takes the next 3 (the last 2 on Kageyama's serve), Tanaka ties it, 10-10 (Dec 17, B19: was King at 7-8 and the 3rd block at 9-9, which no rotation fits; rotation.py rerun clean, TOOL_TEST.md). Kageyama's ace at 10-10; Nagi's 1st good pass in the match, Tsukishima tips (11-11). 12-11: on Yamaguchi's serve, Nagi tools Tanaka's right hand past the antenna (1st real kill in this body; Tanaka looks at him through the net and starts to grin; "You *used* my hand." "I DID NOT TEACH YOU THAT." (kept: an earned comic roar, Tanaka thinks he's the teacher since ch 2); Satoshi learned it at 19 from a grumpy setter on his university team). 12-12 and 13-12 told in one line ("Two rallies later, at 13-12"; Dec 17 trim). Nagi's 2nd serve, the 1st to go in: a plain standing float (Satoshi's was a jump topspin). 13-13: Tanaka waits out Nagi's early block, cross. "THAT'S how it's done, rookie!" "I went too early." "You go early on *everything*." (Dec 17: was "Please teach me that one too, senpai.") Tanaka serves: 13-14, Nagi says "Cross", Tsukishima ignores it; 14-14, Nagi hits past Hinata. Tsukishima serves: 15-14, Nagi says "Line", Tsukishima moves and stuffs Tanaka; "Don't do that again." "...Okay." (Nagi never calls Tsukishima's blocks after this; ch 6 must drop "Nagi called 'line' twice and 'cross' once"); 16-14, 17-14. 17-15: the accidental quick. Kageyama serves: 17-16; 18-16, the 1st failed fast set (side out). Yamaguchi serves: 19-16; Sugawara's and Kageyama's talks; 20-16 (Tsukishima stuffs Tanaka). Yamaguchi serves at 20-16; Hinata runs before Kageyama touches the ball, eyes shut.
 - Ch 5 servers from here: 20-17 Hinata; 21-17 and 22-17 Nagi; 22-18 to 22-20 Tanaka; 23-20 Tsukishima; 23-21 onward Kageyama. Hinata's side serves 1st in set 2.
 - Ace line: the tool off Tanaka's hand; Nagi's 1st serve.
 - Next: Ch 5, the freak quick; Emperor's Eye partially awakens.

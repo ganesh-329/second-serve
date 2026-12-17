@@ -22,10 +22,12 @@ A ; server Hinata ; expect 3-6 ; note Tsukishima's first block on Hinata
 B ; server Nagi ; expect 3-7 ; note Nagi's first serve, into the net
 fill 6-7                                  # text skips to 6-7
 A ; expect 7-7 ; note second block, "again at 6-7"
-fill 7-8                                  # the King story at 7-8
-fill 9-9
-A ; expect 10-9 ; note third block, "at 9-9"
-B ; expect 10-10 ; note Tanaka ties it
+# the King story at 7-7 (Dec 17, B19: was 7-8); no rally
+fill 9-7
+A ; expect 10-7 ; note third block, "at 9-7" (Dec 17, B19: was 9-9)
+B ; expect 10-8 ; note Hinata's side takes the next three
+B ; expect 10-9
+B ; expect 10-10 ; note the last of them Tanaka's, ties it
 B ; server Kageyama ; expect 10-11 ; note Kageyama's ace
 A ; server Kageyama ; expect 11-11 ; note Tsukishima tips
 A ; server Yamaguchi ; expect 12-11 ; note Nagi tools Tanaka
