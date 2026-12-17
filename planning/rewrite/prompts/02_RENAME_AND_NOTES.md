@@ -88,11 +88,15 @@ Then fix every place that depends on the old trade:
 
 **B18. Ch 45 (Ukai POV): receiver first, then the ace.** Ganesh: Ukai needs sufficient reasons for making Nagi a receiver first, and only then the switch to ace; his first year coaching, so his decisions matter. Add a short passage in Ukai's head (one to three paragraphs, in his voice, where it fits best, probably near "I've been using him as a passer who can serve"): why he made him a passer in May and June (Karasuno's weak spot was serve receive; the kid read the serve before it crossed the net; his legs and arm weren't ready to hit hard, so a passer's job let his head work while his body caught up), and what Ukai missed (he watched what the kid could see and didn't watch how fast the rest was growing). Add one line of Ukai doubting himself as a first-year coach if it fits naturally. Don't repeat what the chapter already says.
 
+**B19. Ch 4: the score error the rotation checker found (prompt 01, `planning/research/volleyball_2012/TOOL_TEST.md`).** Between 6-7 and 10-10 the named scores can't all be true with Kageyama serving the ace at 10-10. Apply the smallest fix TOOL_TEST.md found: the King scene's "At 7-8" becomes "At 7-7", and the summary's "a third time at 9-9" becomes "at 9-7". The King scene stays where it is; "Tanaka tied it at 10-10", the ace and 11-11 stay. Rerun `rotation.py` on the whole of set 1 (ch 4 to ch 5's end of the set) after the change and paste the result into TOOL_TEST.md. Update ch 4's Continuity block (it lists "The King story at 7-8", "9-9" and the server path). This note is Ganesh's own wish (no plot holes), so it goes in now, with ch 4's other notes, instead of waiting for prompt 03; prompt 03 marks it Already fixed.
+
+**B20. Bible: the Shiratorizawa final row (prompt 01, DECISIONS.md, Dec 17, 01 step 4).** The bible's Arc 4 table differs from the wiki on two numbers. Correct the bible to the wiki's numbers, except where the bible says the fic changes a number on purpose (the 21-25 set, bible line about it): keep that one and make sure the row says it's deliberate. Check `planning/arc4/` for the same numbers and fix them the same way.
+
 ### Step B-end: checks for Part B
 1. For every chapter you touched: run `aipatterns.py` on the whole chapter and fix real hits in the lines you changed; run `chapter.py check 1 52`; grep the chapter for dashes; reread each changed paragraph aloud in your head for grammar.
 2. Run the `editorial-review` skill (report-only) on each changed scene; fix what it finds; log anything you chose not to fix.
 3. Commit per chapter ("Ch 4: Dec 17 notes (cake, lock-up, rules night, timing lines, Tanaka dig)", and so on). Push main.
 4. Merge main into duet/webnovel; copy every change into the matching `webnovel/` file; run `webnovel.py check` until 0 files differ; handle any CUT the report shows (read the cut, keep each Webnovel chapter ending on a hook, run `map` if a cut moves). Commit and push.
-5. Write `planning/rewrite/DEC17_NOTES_DONE.md`: one line per note (B1 to B18): file, what changed, commit. No before/after dumps (Ganesh dislikes them).
+5. Write `planning/rewrite/DEC17_NOTES_DONE.md`: one line per note (B1 to B20): file, what changed, commit. No before/after dumps (Ganesh dislikes them).
 6. Update `handofff.md` Status with one line for this prompt.
 7. Post your final note.
