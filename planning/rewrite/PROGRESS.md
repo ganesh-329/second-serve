@@ -104,3 +104,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Ganesh's calls: ch 37 back to the strict make-up rule (ask moves to Arc 3, KNOCK_ON #20); ch 36 athletes comparison taken out (back to 875cc9b) (this commit).
 - Prompt 05 Arc 3 run started Dec 17 (Ganesh's go, relayed). Make-up order fixed in every note first (KNOCK_ON #20) (this commit).
 - Ganesh's STORY_DEBUGGING.md added upstream (af94853). Ch 36 judged by it: double-vision line and "Then I stop." kept; warning-signs list cut; scan talk cut to the plain "No scan" answer (this commit).
+- Arc 3 slogan sweep (Step 1b): nine lines rewritten in ch 39, 42, 45, 47 (three), 50, 51 and 54; "So beat them." kept (ch 51 callback); log in DECISIONS.md (this commit).
