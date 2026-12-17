@@ -65,7 +65,7 @@ Each person below: what they want (bible soul sheet), what the book gives them n
 - **Book now:** his return (ch 12 to 15), the Iron Wall broken (ch 25, his), jump serves at camp, a stiff back, and telling Ukai first (ch 48, 50).
 - **Beats:**
   1. Ch 13, kept: "Then we'll both have to fight him for it."
-  2. Ch 49, RESHAPE (H-088, PPL-04): Asahi starts. Nagi comes in for one rotation on Ukai's reason (UKAI.md). The ace sits for two games of eight, not three in a row.
+  2. Ch 49, RESHAPE (H-088, PPL-04): Asahi plays set 1. Nagi takes set 2 for the lie, on Ukai's reason (UKAI.md). The ace is on court for part of every camp day, and the lie keeps its whole set.
   3. Ch 50, kept: "I'm telling you now. Before." stays Asahi's growth.
 - **Risk:** the ace path needs Nagi on the wing at camp. Ch 48 and ch 50 still give him whole sets.
 
