@@ -15,6 +15,9 @@ Inputs: the approved design in `planning/rewrite/design/` (CHAPTER_MAP_V2.md is 
 2. For each chapter, write a **chapter card** in `planning/rewrite/cards/chNN.md` (new numbering): POV; date, weekday and the clock of the day (checked against `audit/CLOCK.md`); who's present and where (PLACES.md); what each person in the chapter wants (Soul sheet); the beats in order, each with its purpose and owner; the threads it carries and the H-IDs it fixes; facts it plants and pays; every match, with lineups and the score path run through `rotation.py`; what the reader must know before each line (KNOWLEDGE.md); the ending hook; the target length. One card per chapter, a page at most.
 3. Commit the cards for the arc ("Rewrite Arc N: chapter cards") and push rewrite/v2.
 
+## Step 1b: Slogan sweep (Arc 3 run only; Ganesh, Dec 17)
+Before or alongside Step 2 for Arc 3, sweep every Arc 3 chapter (ch 38 to 54) for poster, slogan or motto lines from coaches and teammates, the way the Arc 1 sweep did (07bc9b5) and Arc 2 does chapter by chapter. Cut or rewrite each one into plain, practical speech (Ukai cares through instructions). Keep jokes, instructions, comebacks and canon lines. Report every change as before -> after in DECISIONS.md, and check ch 53's callback to Ukai's "So beat them." (arc1.md ch 18) still reads true. The checker flags any slogan line it finds as MUST FIX (CLAUDE.md, "The conversations are the soul").
+
 ## Step 2: One chapter at a time
 For each chapter, in the order from Step 1. **KEEP** chapters need only Step 2.6 (the knock-on check). **LIGHT** chapters: make the line fixes, then 2.4 to 2.9.
 

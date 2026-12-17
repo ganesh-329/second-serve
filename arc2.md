@@ -2466,7 +2466,7 @@ The Seijoh girls screamed. Down the rail, Tanaka had both hands around the bar.
 
 The fourth one the receiver got his arms on. It went straight up into the lights and came down on Seijoh's side as a free ball, and Oikawa put it up for a hitter on the left, who hit it into the floor. Oikawa put his hands together and bowed to the row of girls.
 
-Ukai and Takeda-sensei had come up the stairs and were standing at the end of the rail by the 飛べ banner. Hinata went down the rail to them at a half run. Kageyama was already there, and Nagi went after Hinata.
+Ukai and Takeda-sensei had come up the stairs and were standing at the end of the rail by the 飛べ banner. Hinata went down the rail to them at a half run. Kageyama was already there. Nagi left Shimada and Yamaguchi to the toss and went after Hinata.
 
 "Coach! Coach. The Great King's serve. Why does he serve like that? He's a setter!"
 
@@ -2496,7 +2496,7 @@ The next ball went to the left, to their number 4, and it hit the floor so hard 
 
 "Him." The next pass went to Oikawa, and Kindaichi came in fast, and the set was there before he'd left the floor, low and quick, right at his hand. He hit it straight down.
 
-"Faster. Lower. Right in his face, because that guy likes it in his face." Ukai scratched his jaw. "Kageyama's sets are about the best balls in this building to hit. Fast, and exactly where your hand's going to be. That's a weapon. But he gives you the ball he thinks is right."
+"Faster. Lower. Right in his face, because that guy likes it in his face." Ukai glanced along the rail. "Kageyama's sets are about the best balls in this building to hit. Fast, and exactly where your hand's going to be. He gives you the ball he thinks is right."
 
 Kageyama had his arms crossed on the rail and his chin down on them.
 
@@ -2504,7 +2504,7 @@ Kageyama had his arms crossed on the rail and his chin down on them.
 
 Hinata had his mouth open. "How do you know if somebody's scared?"
 
-"You talk to them. You watch them in practice. You remember." Ukai thought about it. "You know an orchestra. Same players. Same music. Put a different conductor up front, and it sounds different."
+"You talk to them. You watch them in practice. You remember." Ukai looked for a better way to say it. "You know an orchestra. Same players. Same music. Put a different conductor up front, and it sounds different."
 
 "The guy with the stick!"
 
@@ -2520,7 +2520,7 @@ Nagi watched. Oikawa set the left side, then the number 3 again, then faked to K
 
 Ukai looked at him sideways. "At the hitters. When all of them look good, that's him."
 
-*So you watch the five guys who aren't him,* thought Nagi. Satoshi had known that on film, with a rally he could run back ten times. From a rail, with one look at each ball, he'd been watching Oikawa like everybody else.
+*So you watch the five guys who aren't him,* thought Nagi, and he took his eyes off Oikawa.
 
 Hinata had turned around. "Kageyama. You were on his team, right? In middle school?"
 
@@ -2566,7 +2566,7 @@ Kageyama was awake, looking out at the rice fields going gray. "Oi. Tomorrow."
 
 "Does that matter?"
 
-Kageyama thought about it. "...Dunno."
+Kageyama took his time. "...Dunno."
 
 When the bus got back to school, Ukai walked them straight into the Second Gymnasium in their track jackets and sat them on the floor in front of the whiteboard. It was after 4. The gym was warm and smelled like it always did, wax and old knee pads, and it was strange how small it looked after the City Gymnasium.
 
@@ -2574,7 +2574,7 @@ When the bus got back to school, Ukai walked them straight into the Second Gymna
 
 He drew Seijoh's lineup on the board, across from theirs.
 
-"They watched us today. We watched them. So the quick's not a surprise anymore." He tapped Hinata's circle. "It still works. It just doesn't win by itself. Tomorrow we win by stopping them, and that means receive. Their serves are going to come at us all day."
+"They watched us today. We watched them. So the quick's not a surprise anymore." He tapped Hinata's circle. "It still works. It won't win the match on its own. So tomorrow it's receive. Their serves are going to come at us all day."
 
 He drew arrows for a new receive formation and walked them through it twice. Then he made them stand up and do it on the court, over and over, until the light in the high windows had gone orange. Daichi asked about the third rotation. Nishinoya asked if he could take more of the court and Ukai said yes. Hinata kept raising his hand and then lowering it.
 
@@ -2664,11 +2664,11 @@ Mio put her chopsticks down across her bowl. "Who's tomorrow?"
 
 "Yeah. A lot."
 
-She thought about it with her chin on her fist. "If you lose tomorrow, I'm not counting it."
+She frowned at her bowl. "If you lose tomorrow, I'm not counting it."
 
 "Why not?"
 
-"Because they're better. Only if you quit. I said fair."
+"Because they're better. It only counts if you quit. I said I'd win fair."
 
 "That's not how bets work, Mio," said his mother.
 
@@ -2708,7 +2708,7 @@ Nagi went upstairs and set his alarm for 4:15.
 
 ---
 
-The alarm went at 4:15. Downstairs the kitchen light was already on, and his mother was packing rice into the box.
+When he came down a little after 4:15, the kitchen light was already on, and his mother was packing rice into the box.
 
 "What's for lunch?"
 
@@ -2742,7 +2742,7 @@ Oikawa was crouched in front of the vending machine, getting a can out of the sl
 
 "See? I wrote it down." He stood up. "You were so serious about it yesterday."
 
-"You said my name at your school. At the gate."
+"You said my name at your school too. At the gate."
 
 "Did I?" Oikawa smiled. "Tall-kun's cuter. It suits you."
 
@@ -2760,21 +2760,23 @@ Nagi put the full bottle in the carrier and took an empty one.
 
 "Some things."
 
-"Mean." Oikawa turned the can in his hand without opening it. "I was watching Tobio-chan. You kept getting in the way. Against the green ones, and the first ones. Three serves. Floats. All in, very careful. Then you came in for the boy with the buzz cut at 13 all, and Tobio-chan gave you a flat one out to the antenna." He tilted his head. "That's new, by the way. Him setting a ball because it's easier for someone."
+"Mean." Oikawa turned the can in his hand without opening it. "I was watching Tobio-chan, and you kept getting in the way. Three floats in your first match, all in, very careful. Then against the green ones you came in for the boy with the buzz cut at 13 all, and Tobio-chan gave you a flat one out to the antenna." He tilted his head. "Your coach's idea, I bet. Tobio-chan doesn't think of things like that."
 
 Nagi turned the tap a little further. The water came out at the same speed.
 
-"The first one, you changed your mind in the air and went into their big boy," said Oikawa. "The second one, he got you again. The third one, you looked at the end guy's hand, and then you hit the hand." He turned his chin a little, to the side and down, toward a right hand that wasn't there. "Like that. Right before you jump."
+"The first one, you changed your mind in the air and went into their big boy," said Oikawa. "The second one, he got you again. The third one, you went for the end guy's hand, and then you hit the hand." He turned his chin a little, to the side and down, toward a right hand that wasn't there. "Like that. Right before you jump."
 
 "...You could see that from upstairs?"
 
-"We sat behind your bench. Who told you to look at the hand?"
+"We sat behind your bench. Who told you about the hand?"
 
-"A senpai told me where it would be."
+"A senpai. He said the hand tells the truth."
 
-"And then you watched for it." Oikawa opened the can and drank some. "I do that too. So do our blockers. When you look at the hand, they'll move it."
+"Good senpai." Oikawa opened the can and drank some. "I go by the hand too. So do our blockers. When a hitter looks at the hand, they move it."
 
-"Now you'll be thinking about your chin when you jump," said Oikawa. "It's hard to hit when you're thinking about your chin."
+"I know. Somebody on my team caught me looking, in May. I stopped."
+
+"Your eyes stopped. Your chin didn't." Oikawa smiled at him. "Now you'll be thinking about your chin when you jump. It's hard to hit when you're thinking about your chin."
 
 The bottle in Nagi's hand had filled. Water was running over the top, over his fingers.
 
@@ -2792,7 +2794,7 @@ Iwaizumi was at the end of the hallway in the same jacket, with a ball under his
 
 They went around the corner.
 
-Nagi turned the tap off. He poured a little out of the top of the bottle, capped it and put it in the carrier. Then he stood there and tried to remember where his eyes had gone before the third hit yesterday, the one off the hand. He could remember the hand, and the ball going off it into the boards, and the line judge's flag.
+Nagi turned the tap off. He poured a little out of the top of the bottle, capped it and put it in the carrier. Then he stood there and tried to remember what his head had done before the third hit yesterday, the one off the hand. He could remember the hand, and the ball going off it into the boards, and the line judge's flag.
 
 ---
 
@@ -2806,7 +2808,7 @@ On the second floor behind Karasuno's bench, Shimada and Takinoue had their konb
 
 Ukai pulled them in before the teams lined up.
 
-"They've got no hole, so don't go looking for one," he said. "Their serves are going to come. Get it up. Doesn't have to be pretty. Get it up and give it to Kageyama." He looked around the circle. "Okay. Go."
+"Nishinoya, take everything you can reach. Sawamura, you're next to him," he said. "Get it up. Doesn't have to be pretty. Get it up and give it to Kageyama." He looked around the circle. "Okay. Go."
 
 The lines met at the net. Daichi and Oikawa shook hands, and Oikawa held on a little longer than he needed to and smiled the whole time. Then he looked past Daichi.
 
@@ -2820,23 +2822,23 @@ Nagi sat down on the bench next to Suga with the bottles at his feet. Ennoshita 
 
 The first points went fast.
 
-On one of the first rallies, Seijoh's pass went up to Oikawa, and every Karasuno blocker watched the hitters, because that was what you watched, and Oikawa jumped and slapped it straight over the net with one hand, into the middle of the court, where nobody was.
+On the first rally, Seijoh dug Tanaka's spike up to Oikawa. Every Karasuno blocker watched the hitters, because that was what you watched. Oikawa jumped and slapped it straight over the net with one hand, into the middle of the court, where nobody was.
 
 He landed and pointed at Kageyama. He said something Nagi couldn't hear. From the shape of his mouth, it was something like *do it again*.
 
 The next rally Iwaizumi hit through Tanaka's hands, and Seijoh was two ahead, and the girls on the second floor were already chanting.
 
-Then Karasuno got a pass up, and Hinata, Asahi and Tanaka all ran in for it at once, three hitters coming, and Seijoh's blockers went up to meet them. Kageyama jumped and tipped it straight over with one hand, into the gap behind Seijoh's block.
+Then Karasuno got a pass up. Hinata and Tanaka ran in, and Asahi came from the back row, three hitters coming at once, and Seijoh's blockers went up to meet them. Kageyama jumped and tipped it straight over with one hand, into the gap behind Seijoh's block.
 
 He landed and looked across the net at Oikawa, and his face didn't move.
 
 On the bench, Suga grinned. "He's copying."
 
-Kageyama went back to serve after that. He bounced the ball, looked at Oikawa again, and hit it with everything he had. It went long by a meter. He stood at the end line with his hand still up.
+Kageyama had the next serve. He bounced the ball, looked at Oikawa again, and hit it with everything he had. It went long by a meter. He stood at the end line with his hand still up.
 
 "Don't," said Ukai, under his breath. "Don't play his game."
 
-Seijoh sided out on the next rally, and a few rallies after that it was Oikawa's turn to serve. He bounced the ball three times, held it out in both hands, and the gym went quiet the way it had the day before.
+Seijoh had the serve back, and it was Oikawa's turn. He bounced the ball three times, held it out in both hands, and the whole gym held still, the way it had the day before.
 
 He hit it at Nishinoya.
 
@@ -2854,17 +2856,17 @@ Takeda-sensei wrote it down.
 
 On the court Oikawa had walked up to Kindaichi and was talking to him with a hand on his shoulder. Kindaichi was nodding. Oikawa pointed at Hinata, and then at the ceiling.
 
-The next time Hinata went up for a quick, Kindaichi went up with him, and he got higher than Nagi had ever seen him get, high enough that Hinata had to change his swing in the air.
+The next time Hinata went up for a quick, Kindaichi went up with him, and he got higher than Nagi had ever seen him get, high enough that Hinata had to change his swing in the air. The ball went into the net. Seijoh had the serve again.
 
 "Huh," said Suga.
 
-A few rallies later Hinata ran in again, yelling "Send it!", and Kageyama set Asahi, high on the left, and Asahi hammered it at Oikawa in the back row, and it went off Oikawa's forearms into the stands. The Karasuno bench was on its feet. Oikawa's eyes went to Hinata, and then to Kageyama, and he smiled. In the noise he turned to his bench and made a T with his hands.
+Karasuno won the serve back on the next rally. Hinata ran in again, yelling "Send it!", and Kageyama set Asahi, high on the left. Asahi hammered it at Oikawa in the back row. It went off Oikawa's forearms into the stands. The Karasuno bench was on its feet. Oikawa's eyes went to Hinata, and then to Kageyama, and he smiled. In the noise he turned to his bench and made a T with his hands.
 
 The referee blew the whistle. Seijoh's timeout.
 
 "Already?" said Yamaguchi.
 
-Nagi looked at the scoreboard. It was early. They were barely into the set and nobody was running away with it.
+Nagi looked at the scoreboard. 3-4. They were barely into the set, and nobody was running away with it.
 
 Across the court, Seijoh's players came in to their bench. Iwaizumi was the last one, and he said something to Oikawa as he reached him, short, with his eyebrows down. Oikawa answered with a smile and a shrug and a hand held flat in the air, like he was saying *trust me*.
 
@@ -2872,24 +2874,26 @@ Then Oikawa leaned in to the circle and talked, and the players around him nodde
 
 Hinata was drinking water. He didn't notice.
 
-He watched the hitters, the way Ukai had said. Kindaichi, Iwaizumi, the number 3, Kunimi. They were all nodding.
+Nagi watched the hitters, the way Ukai had said. Kindaichi, Iwaizumi, the number 3, Kunimi. They were all nodding.
 
 Kageyama saw it. He had a bottle in his hand and wasn't drinking from it. He was staring across the net at the Seijoh circle.
 
 **Continuity (ch 27)**
 
 - Canon covered (ch 47 to 50, ep 18 to 19): Seijoh's first match on the next court, Oikawa's consecutive aces unnerving Karasuno, realising they know little about Oikawa as a setter; Ukai's conductor comparison (paraphrased); the team returns to the gym for a meeting; Ukai: the quick is less effective now that Seijoh has seen it, focus on stopping Seijoh, a new receive formation; Kageyama quiet, Hinata declares they'll beat Seijoh; day 2: Oikawa and Daichi shake hands; Oikawa tells Kageyama he looks forward to beating him; Hinata cuts in; Oikawa's 2nd-ball attack and challenge; Iwaizumi scores; Kageyama dumps after Hinata, Asahi and Tanaka all run in; Kageyama's serve goes out; Oikawa serves hard at Noya on purpose (Ukai explains); Hinata's quick past Kindaichi; Oikawa talks to Kindaichi and Kindaichi jumps higher; Hinata calls for the ball and Kageyama sets someone else (here: Asahi, off Oikawa's forearms in the back row); Oikawa watches Hinata, smiles, and calls an early timeout (wiki, ep 20: Oikawa has decoded Hinata's spoken calls). Hinata's calls are on the page: "Bring it!" for the fast quick, "Send it!" for a slower ball that may go to him or someone else. Kageyama notices the huddle looking at Hinata.
-- Invented or unverified: Oikawa's ace count in Seijoh's first match (Seijoh beat Oomisaki 25-14, 25-12 per the results pages; the opponent isn't named in the chapter); Ukai's exact words on the setter; Kageyama saying he once asked Oikawa to teach him his serve (canon shows it later as a flashback); the bus beats; the meeting details; Ukai's pre-match words; Seijoh's early-timeout huddle as Nagi sees it; scores are left vague on purpose.
+- Invented or unverified: Oikawa's ace count in Seijoh's first match (Seijoh beat Oomisaki 25-14, 25-12 per the results pages; the opponent isn't named in the chapter); Ukai's exact words on the setter; Kageyama saying he once asked Oikawa to teach him his serve (canon shows it later as a flashback); the bus beats; the meeting details; Ukai's pre-match words; Seijoh's early-timeout huddle as Nagi sees it. Set 1 scores follow logs/ch28_seijoh_set1.log; the page names only 3-4 at the time-out.
 - Fic differs from canon: Yamaguchi has trained with Shimada on Sundays since ch 15 (canon says about a week). The TV crew scene and Oikawa's all-night DVD study aren't shown (Nagi isn't there).
 - Ukai to Nagi on scouting a setter: "At the hitters. When all of them look good, that's him." Nagi wrote *watch the hitters* under Oikawa in the notebook.
 - Kageyama: "I asked him to teach me his serve once." "He said no." On the bus: Kindaichi and Kunimi know his sets. "...Dunno."
-- Dinner: Mio's sneakers kicked off in the genkan. Nagi passed on Tanaka's katsu compliment; Mio asked "The loud one with no hair?" (she has never been told what Tanaka looks like). "He has hair. It's short." Mom: "Mio. Eat your rice." "Tell him thank you. From me." Mio: "If you lose tomorrow, I'm not counting it... Only if you quit. I said fair." Still 3 puddings. Dad: "Tomorrow. What time?" "Bus is at 7." Dad moved his fan to dry Nagi's jersey. Nobody mentioned the gym.
+- Dinner: Mio's sneakers kicked off in the genkan. Nagi passed on Tanaka's katsu compliment; Mio asked "The loud one with no hair?" (she has never been told what Tanaka looks like). "He has hair. It's short." Mom: "Mio. Eat your rice." "Tell him thank you. From me." Mio: "If you lose tomorrow, I'm not counting it... Because they're better. It only counts if you quit. I said I'd win fair." (ch 24: "I want to win fair.") Still 3 puddings. Dad: "Tomorrow. What time?" "Bus is at 7." Dad moved his fan to dry Nagi's jersey. Nobody mentioned the gym.
 - Day 1 evening: back at school after 4, meeting and receive drills in the Second Gymnasium until the light went orange, home nearly 8. Day 2: Mio's sneakers lined up at the door again; Nagi took the umbrella. Mio and Dad back in the stands, across the court behind the Seijoh girls. Nagi told Tanaka his mom said thank you ("Oh. Okay. That's. Okay.").
-- Oikawa at the sink: "See? I wrote it down." "Tall-kun's cuter." Seijoh sat behind Karasuno's bench on day 1. He watched Nagi both days: 3 floats, the sub at 13 all, Kageyama's flatter set ("Him setting a ball because it's easier for someone. That's new."), going into the big one, then looking at the end blocker's hand and turning his chin toward it before he jumps. "When you look at the hand, they'll move it." "Now you'll be thinking about your chin when you jump." Iwaizumi ("Oi. Shittykawa.") dragged him off. Oikawa: "Today's from very close, Kiyose-kun." Nagi can't remember where his eyes went on that hit.
-- Score at chapter end: early in set 1, close, at Seijoh's first timeout. Canon set 1 ends 15-25.
+- Oikawa at the sink: "See? I wrote it down." "Tall-kun's cuter." Seijoh sat behind Karasuno's bench on day 1. He watched Nagi on day 1: 3 floats in the first match, the sub for Tanaka at 13 all against Date Tech, Kageyama's flatter set ("Your coach's idea, I bet. Tobio-chan doesn't think of things like that."; it was Ukai's plan, ch 26, so Kageyama's growth stays Suga's), the three swings (into the big one; stuffed again on a high ball; "you went for the end guy's hand, and then you hit the hand"), and Nagi's chin turning toward that hand before he jumps. "Who told you about the hand?" "A senpai. He said the hand tells the truth." "Good senpai." "When a hitter looks at the hand, they move it." KNOCK_ON #11: "I know. Somebody on my team caught me looking, in May. I stopped." (Tsukishima, ch 23, unnamed to Oikawa) "Your eyes stopped. Your chin didn't." "Now you'll be thinking about your chin when you jump." Iwaizumi ("Oi. Shittykawa.") dragged him off. Oikawa: "Today's from very close, Kiyose-kun." Nagi can't remember what his head did on that hit.
+- Set 1 on the page (MATCH_SEIJOH_IH): Seijoh serves first; 0-1 Oikawa's one-hand dump after digging Tanaka; 0-2 Iwaizumi through Tanaka; 1-2 Kageyama's dump (Asahi comes from the back row); 1-3 Kageyama's serve long; "Seijoh had the serve back, and it was Oikawa's turn."; 2-3 Oikawa's serve at Noya, Hinata's quick past Kindaichi; 2-4 Kindaichi's high jump, Hinata's ball into the net ("Seijoh had the serve again."); 3-4 "Karasuno won the serve back", Asahi off Oikawa's forearms; Seijoh's early time-out at 3-4 (H-036, H-040). Canon set 1 ends 15-25.
+- Ukai's pre-match words are instructions only (Noya takes everything he can reach, Sawamura next to him, get it up, give it to Kageyama); no slogans (Dec 17 rule).
 - No status card.
 - Next: Ch 28 "Set 1" (canon ch 51 to 55): Oikawa has read Hinata's spoken calls ("bring it" and "send it") and marks Hinata on the superhuman quick; Kindaichi serves at the gap Kageyama crosses; Oikawa serves at Tanaka; Tanaka's slump and self-slap; Suga in for Kageyama at 20-11; Seijoh 25-15. Nagi stays on the bench (per the outline Oikawa reads Nagi's 2 looks in set 1, so if Nagi goes in at all, Oikawa's chin read pays off).
 - Merge (Dec 10): Oikawa's sink line counts three swings, as ch 26 now has them: into the big one, stuffed by him again on a high ball, then off the end guy's hand.
+- Rewrite Dec 17 (prompt 05, LIGHT): KNOCK_ON #11 (the chin); H-036 wording; Asahi from the back row on Kageyama's dump; Ukai's setter talk without "That's a weapon. But", the meeting without "Tomorrow we win by stopping them", the pre-match "They've got no hole" cut (slogan screen); Oikawa no longer credits Kageyama with setting for Nagi; Nagi takes his eyes off Oikawa at Ukai's tip (Satoshi line cut); repeated "thought about it" beats cut.
 
 ## Chapter 28: Set 1
 
