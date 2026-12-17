@@ -3101,7 +3101,7 @@ Bokuto looked at him, and then at the clock over the stage, and then back at him
 
 On the fourth morning, at 6:05, he passed Yaku's ten again. It took him two tries. Yaku counted it out loud to the end, and said, "Hm," and turned around and served at Lev.
 
-The games that day went badly, though less badly than the first day. Hinata and Kageyama weren't speaking. Hinata jumped with his eyes open and got up off the floor every time with his jaw clenched, and went again, and Kageyama couldn't make the ball stop at the top. Nagi played his pieces, a rotation here and a rotation there, and passed Ubugawa's servers, and some of his passes went to the setter now. When Ubugawa's #9 came on to serve, he looked at Nagi first, and then away.
+The games that day went badly, though less badly than the first day. Hinata and Kageyama weren't speaking. Hinata jumped with his eyes open and got up off the floor every time with his jaw clenched, and went again, and Kageyama couldn't make the ball stop at the top. Nagi played his pieces, a rotation here and a rotation there, and passed Ubugawa's servers, and some of his passes went to the setter now.
 
 At 7:40 Nagi went back to the third gym.
 
@@ -3135,7 +3135,7 @@ Nagi stood in the back court and looked at Kuroo's hands.
 
 They were the best hands on the court. He'd written it in May, on the bench, in the notebook: *Kuroo's hands at the net, open early, steering instead of stopping.* He'd never once, in May, thought of standing behind them.
 
-Akaashi set. Bokuto came in. Kuroo went up, and his hands went out over the net, angled to take the line, and Nagi knew the piece of court behind them was out of Bokuto's reach. Kuroo had crossed it out for him.
+Akaashi set. Bokuto came in. Kuroo went up, and his hands went out over the net, angled to take the line, and Nagi knew the piece of court behind them was out of Bokuto's reach.
 
 Nagi stood on the edge of it.
 
@@ -3175,7 +3175,7 @@ Akaashi picked up a ball from the basket, walked to his spot under the net, and 
 
 Then Akaashi tossed the ball up to himself, and set it.
 
-Nagi saw it from nine meters away, because he knew how to read Akaashi's sets now. In Tokyo he'd worked it out: tight to the net meant Akaashi wanted cross; out toward the antenna meant line. This set was neither. It was a fraction higher than any all evening, and a fraction slower, and a fraction off the net, and it hung at the top in the place where Bokuto's hand would be if Bokuto went now. It let Bokuto choose where to hit. It only told him to come.
+Nagi saw it from nine meters away. It was a fraction higher than any all evening, and a fraction slower, and a fraction off the net, and it hung at the top in the place where Bokuto's hand would be if Bokuto went now.
 
 Bokuto's head came up. His feet moved before he'd decided anything, one step, two, and then he was running, and he went up into that ball and hit it with everything, straight down into Kuroo's side of the court, so hard it bounced up and hit a light, and the light swung on its wire, and the moths scattered.
 
@@ -3183,13 +3183,11 @@ Bokuto's head came up. His feet moved before he'd decided anything, one step, tw
 
 "I set it, Bokuto-san," said Akaashi, and picked up another ball.
 
-Nagi had sulked like that, once. At nineteen, in a white shirt with a navy 5 on it, after a ball he should have killed. Somebody had set him the next one a fraction higher than usual. He'd never asked who decided that, or why.
-
 Kuroo got up off the floor, dusting his shorts, and went back to the net.
 
-Twenty balls later Bokuto hit one through Lev's hands, hard, and afterward lay down flat on the floor with his arms out, grinning up at the lights. Lev asked him why he never tipped, when tipping was so much easier.
+Twenty balls later Bokuto hit one through Lev's hands, hard. Lev asked him why he never tipped, when tipping was so much easier.
 
-"I tip when it's boring," said Bokuto, to the lights. "The big one, you hit. That's the whole point of the big one."
+"I tip when it's boring," said Bokuto. "The big one, you hit. That's the whole point of the big one."
 
 At 9:20 Nagi bowed and went to call his sister, and Bokuto shouted after him across the dark grass, "Four! Tomorrow you dig four!"
 
@@ -3201,13 +3199,23 @@ At dinner Tsukishima wasn't at Karasuno's table. Yamaguchi was, in his usual pla
 
 "He said he'd eat later," said Yamaguchi, when Tanaka asked. "He never eats later."
 
-Nagi saw it, ate his rice, and at 7:40 went to the third gym.
+At 7:40 Nagi went to the third gym.
 
-He went the back way, past the side of the dorm. Around the corner, out of the light from the windows, Yamaguchi's voice came out of the dark, louder than Nagi had ever heard it. "...so where's your pride, Tsukki?"
+---
 
-Tsukishima answered without raising his voice at all. "It's just a club."
+Yamaguchi found Tsukishima behind the dorm, out of the light from the windows, sitting on the edge of the drain with his headphones around his neck.
 
-Nagi kept his eyes on the path and walked on past the corner, and went up the steps to the third gym.
+"You said you'd eat later."
+
+"I will."
+
+"You won't." Yamaguchi stood there with his hands in fists. "You're not even trying anymore. Everybody else goes and asks. Hinata asks everybody. You just do what's enough and stop. So where's your pride, Tsukki?"
+
+Tsukishima looked up at him. "It's just a club."
+
+"Then why are you sitting out here?"
+
+Tsukishima didn't answer that. Yamaguchi stood there a little longer, breathing hard, and then turned around and went back inside, fast, before his voice could go.
 
 ---
 
@@ -3219,11 +3227,11 @@ Bokuto had learned too. He turned his whole body and hit the ball high off the v
 
 Nagi ran it down and got a hand to it, flat out on the floor, and it went into the curtain.
 
-He lay with his cheek on the floor, looking at the dusty red curtain with a volleyball-shaped dent in it, and breathing. Then he got up and went back.
+He lay with his cheek on the floor, looking at the dusty red curtain, and breathing. Then he got up and went back.
 
 After that there wasn't much for him to do. Lev's hands kept being useful. Kuroo's hands were always useful. Between them they'd crossed out most of the court behind the net, and what was left was small enough that Nagi could stand at its edge and wait, with his weight easy and his breathing slow, and let the edges of the gym come to him the way Ikkei had said: the net, the tape, the space over Kuroo's hands, the moths and the swinging lights. He felt quieter inside than he had all week.
 
-He'd asked before. In April, in May, on courts in Miyagi, he'd stood with his jaw clenched and begged it to come, and it never had. It came when it wanted.
+He'd asked before. In April and May he'd stood with his jaw clenched and begged it to come, and it hadn't. On the set point against Seijoh he had pulled at it with everything he had, and it had come, and it had cost him a nosebleed on the bench. Mostly it came when it wanted.
 
 Tonight he asked differently. He stood on the edge of Kuroo's shadow with nothing in particular riding on the answer, and thought, *If you'd like to come, now would be a good time.* And if it didn't, he'd dig what he could, and that would be fine.
 
@@ -3235,13 +3243,11 @@ The gym went quiet.
 
 He felt it arrive the way you feel somebody sit down next to you on a bench.
 
-Everything about Bokuto came at him at once as Bokuto hung over the net. A blink early, Nagi knew what Bokuto would do. He would twist his whole body at the top and hit high, at the very tips of Kuroo's outside fingers, so the ball would fly off them. The eye gave him that much. Where it would land, Nagi already knew. He'd lain on the floor ten minutes ago looking at the dent the same shot had made in the curtain.
+Everything about Bokuto came at him at once as Bokuto hung over the net. A blink early, Nagi knew what Bokuto would do. He would twist his whole body at the top and hit high, at the very tips of Kuroo's outside fingers, so the ball would fly off them. The eye gave him that much. Where it would land, Nagi already knew.
 
-He was already going, three steps back and to the right, toward the stage. He got there with time to turn around and wait, and look up, and watch the ball come off Kuroo's fingertips exactly where it had come off before, and look at it all the way down onto his arms, the long still look, Yaku's look. It fell into his arms and he gave with it, soft, and it went up, high and slow, to the setter's spot.
+He was already going, three steps back and to the right, toward the stage. He got there as the ball came off Kuroo's fingertips, exactly where it had come off before, and turned, and looked at it all the way down onto his arms, the long still look, Yaku's look. It fell into his arms and he gave with it, soft, and it went up, high and slow, to the setter's spot.
 
-Kuroo, coming down, didn't have to move. He caught it at chest height, and stood holding it.
-
-On the other side of the net, Akaashi had gone very still. Before Kuroo had rolled the ball back under the net, before Bokuto had started shouting, Akaashi was looking across the court at Nagi, and he went on looking while Kuroo rolled the ball to his feet and while he picked it up.
+Kuroo had already landed. He didn't have to move. He caught it at chest height, and stood holding it.
 
 "Three!" Bokuto roared. "THAT WAS MY BEST FINGERTIP ONE! AKAASHI, HE GOT MY BEST FINGERTIP ONE!"
 
@@ -3275,37 +3281,21 @@ Kuroo laughed. "And you're scared of her."
 
 "Yes," said Nagi.
 
-Kuroo stopped laughing, and looked at him, and nodded slowly. "Fair," he said. "Go on."
+"Fair," he said. "Go on."
 
-Akaashi, at the ball basket, straightened up and gave Nagi a small bow, and said, "Thank you for the digs, Kiyose-kun," and Nagi bowed back and went out of the side door into the dark.
+Nagi bowed and went out of the side door into the dark.
 
 ---
 
-The moon was coming up over the hill.
+There was a half moon over the penalty hill, white, low and going down, so that the road going straight up the hill seemed to run toward it. Behind him, through the open windows, he could hear the crack of Bokuto's hand on the ball, and Bokuto's voice, and Kuroo laughing.
 
-It was huge, low and orange, the way the moon only is when it's just come up behind something, and it was coming up over the penalty hill, so that the road going straight up seemed to go into it. The grass was silver on one side of the path and black on the other. Behind him, through the open windows, he could hear the crack of Bokuto's hand on the ball, and Bokuto's voice, and Kuroo laughing.
+Tsukishima was standing beside the side door, in the dark just outside the light, with his hands in his pockets.
 
-He'd gone about thirty meters along the path when he saw somebody coming the other way.
+"I watched the last ten minutes," he said. "You dug one ball. He's hit about forty."
 
-He was tall and thin, with his hands in his pockets, and he was walking slowly, as if he hadn't quite decided to come this way.
+"Yes," said Nagi.
 
-Tsukishima stopped when he saw Nagi. They stood on the path, three meters apart, in the light of the moon.
-
-Tsukishima's face was doing nothing. It always did nothing. His shoulders were a little high and his chin a little low, and Nagi, who had watched people's shoulders for a living, made himself stop reading them.
-
-"Are they still in there?" said Tsukishima. "Bokuto-san. And Kuroo-san."
-
-"Yes."
-
-Tsukishima looked past him at the lit doorway, at the light coming out of it onto the grass, and didn't move.
-
-Nagi stepped off the path onto the grass, to give him room, and went on.
-
-When he'd gone another twenty meters he looked back, once.
-
-Tsukishima was standing in the lit doorway of the third gym, a long dark shape against the light, with his hands in his pockets. Then he went in.
-
-Nagi walked on toward the dining hall with the moon on his right.
+Tsukishima looked past him at the lit doorway. Nagi stepped off the path onto the grass and went on.
 
 ---
 
@@ -3315,7 +3305,7 @@ Nagi walked on toward the dining hall with the moon on his right.
 
 "Whose hands?"
 
-"Kuroo-san. The tall one with the bad hair. He blocks." He was on the bench outside the dining hall, with the moon a little higher now over the hill and going from orange to gold. "If you stand at the edge of where his hands are, the ball comes to you."
+"Kuroo-san. The tall one with the bad hair. He blocks." He was on the bench outside the dining hall, with the half moon lower now over the hill. "If you stand at the edge of where his hands are, the ball comes to you."
 
 "That doesn't make sense."
 
@@ -3337,15 +3327,15 @@ He looked at the moon.
 
 "Different how?"
 
-He thought about how to say it to a ten-year-old sitting on the stairs at home in her pajamas, with a pencil and a notebook with *NAGI* on the cover, so that it would be true.
+He thought about how to say it to a ten-year-old.
 
 "It always just comes when it wants," he said. "I can't make it. I've tried. Tonight I asked. The way you'd ask somebody to come over. And it came."
 
 The line went quiet.
 
-"Did it hurt?"
+"Did they go heavy?"
 
-"No."
+"No. My legs did."
 
 He heard her pencil. Then it stopped.
 
@@ -3355,7 +3345,7 @@ He heard her pencil. Then it stopped.
 
 "Then ask it nicely."
 
-She hung up. He sat on the bench with the phone in his hand and the moon going gold over the hill.
+She hung up. He sat on the bench with the phone in his hand.
 
 A lighter clicked in the dark, near the vending machines. Ukai came along the path from the staff building with the cigarette lit for once and held low. Takeda-sensei walked beside him, carrying a clipboard against his chest and talking quietly about tomorrow's games. They were nearly past the bench when Ukai saw Nagi's forearms, purple to the elbow under the light.
 
@@ -3365,7 +3355,7 @@ He stopped.
 
 "Yes, Coach."
 
-Ukai looked at the forearms. Then he said to Takeda-sensei, "Tomorrow. First game. Tanaka gets a rest. This one starts in his spot. Whole set."
+Ukai looked at the forearms. Then he said to Takeda-sensei, "Tomorrow. First game. This one starts in Tanaka's spot, a whole set. I want to see him on the wing. Tanaka's resting, not benched."
 
 Takeda-sensei wrote it on the clipboard.
 
@@ -3373,24 +3363,25 @@ Takeda-sensei wrote it on the clipboard.
 
 **Continuity (ch 46)**
 
-- Nagi POV, nights 3 to 5 of the Shinzen camp (day 4 in brief). The eye: **invited on night 5, on Bokuto, and it came; no cost.** (Bible "Conditioned": "he can invite it in calm moments" begins here, early and once.) No status card.
+- Nagi POV, nights 3 to 5 of the Shinzen camp (day 4 in brief), with one short scene of Yamaguchi and Tsukishima's own. The eye: **invited on night 5, on Bokuto, and it came; eyes clear, legs tired after (stamina).** H-048 / KNOCK_ON #14: "In April and May he'd stood with his jaw clenched and begged it to come, and it hadn't. On the set point against Seijoh he had pulled at it with everything he had, and it had come, and it had cost him a nosebleed on the bench. Mostly it came when it wanted." (Bible "Conditioned": "he can invite it in calm moments" begins here, early and once.) No status card.
 - **The 3rd gym (canon venue; details invented):** oldest building; gray-gold wooden floor; windows that don't close; stage with a dusty red curtain; lights on long wires; moths; cicadas. **Present nights 3 to 5: Bokuto, Akaashi, Kuroo, Lev** (Kuroo coaching Lev's blocking, canon). Tsukishima arrives only at the end of night 5. Hinata not there yet.
 - **Rules (Akaashi):** a dig counts if it goes up to the setter's spot on Nagi's own side, settable; anything else is a touch. **Kuroo, landing, catches good digs and rolls them under the net.** Bokuto counts the floor ones ("You're counting the wrong thing, Bokuto-san." "I'm counting the *good* thing!").
 - **Night 3:** "Kiyose. Kiyose Nagi." Bokuto: "My best cross." Akaashi: "It was line, Bokuto-san." Bokuto a little shorter than Nagi (185 vs 188) and 3 times as loud, and fills more of the gym (Dec 12). Line passed Nagi's right hand. 4 touches in 20. Bokuto decides in the air. **1st dig on ball 38** (went where the shoulder pointed at the last instant); "One!... AKAASHI! HE DUG ONE!" Laughing on his back. Lev: "Why is he laughing?" Kuroo: "He's from Karasuno." **9:20 he leaves every night to call Mio at 9:30.** "Tomorrow... And you dig two."
-- **Day 4:** Yaku's 10 again in 2 tries ("Hm"). Games lost, less badly. Hinata eyes open; Kageyama's set won't stop (theirs). Ubugawa's #9 looks at Nagi and away.
+- **Day 4:** Yaku's 10 again in 2 tries ("Hm"). Games lost, less badly. Hinata eyes open; Kageyama's set won't stop (theirs).
 - **Night 4, Kuroo's shadow (Kagemane debut):** "You're reading Bokuto... Don't. Read me... I take his line away... Behind my hands, that's dead... The edge of it, just off my outside hand, that's where the ball comes when he tries to go around me. Stand on the edge of my shadow." "So you're crossing things out. For me." "Is that what it's called? Sounds clever. It's just blocking." (May notebook: *Kuroo's hands at the net, open early, steering instead of stopping.*) **Digs 1, 2, 3** off Kuroo's outside hand. "He wants 50!" "EVERYBODY wants 50!"
-- **Bokuto's sulk (canon trait; this instance invented, short):** rushed 3 balls (net, long, into Lev's hands); "Don't set me. I'm no good today." Kuroo sat down to wait. **Akaashi waited with the ball until Bokuto looked, then set a ball that was neither tight (cross) nor out (line): higher, slower, off the net, hanging; "It let Bokuto choose where to hit. It only told him to come."** Bokuto killed it into a light. "I set it, Bokuto-san." Satoshi at 19 (white shirt, navy 5) had been set "the next one a fraction higher" after a ball he should have killed; never asked who decided.
-- **Night 5 (moonrise night):** at dinner Tsukishima absent; Yamaguchi's rice untouched, looking at the empty place and the door (theirs). **On the walk to the third gym, behind the dorm: Yamaguchi's raised voice ("...so where's your pride, Tsukki?"), Tsukishima's flat "It's just a club."; Nagi walks on** (Dec 12, Ganesh call 9; the full scene and Akiteru wait for the later Tsukishima POV). In the gym: 2 digs; Lev's hands useful ("There!"). Ball 16: Bokuto turned and hit high off Kuroo's fingertips, deep to the stage corner (dent in the curtain). Calm: little left to do; wide gaze. **He'd asked before (April, May) with his jaw clenched, never answered. Tonight: "*If you'd like to come, now would be a good time.*" It came "the way you feel somebody sit down next to you on a bench."** The eye gave only Bokuto's turn and the high wrist at Kuroo's outside fingertips; **Nagi's memory of ball 16 supplied the corner.** 3 steps, waited, Yaku's long look, soft give, **high and slow to the setter's spot; Kuroo caught it at chest height without moving.** Akaashi went still and kept looking at Nagi. "THAT WAS MY BEST FINGERTIP ONE!" Eyes "clear and wide, with no ache behind them." He didn't ask again. **6 digs in all.** "Bokuto-san, the camp ends in three days."
-- **9:20:** "9:30, Bokuto-san." Kuroo: "Girlfriend?" "My sister." "How old?" "Ten." "And you're scared of her." "Yes." "Fair. Go on." Akaashi: "Thank you for the digs, Kiyose-kun."
-- **Moonrise:** huge orange moon over the penalty hill. **Tsukishima on the path: "Are they still in there? Bokuto-san. And Kuroo-san." "Yes."** Nagi stepped onto the grass; looked back once; Tsukishima went in. **The night inside is Tsukishima's (canon: his question, Bokuto's "the moment", Kuroo's blocking advice).**
-- **Night 5 call:** "Bokuto-san. And Kuroo-san's hands." "If you stand at the edge of where his hands are, the ball comes to you." "That doesn't make sense." "It does when you do it." "Six. Out of about sixty." "Still bad. Better." **"Tonight I asked... And it came." "Did it hurt?" "No." "Then ask it again tomorrow." "It might not come." "Then ask it nicely."**
-- **Ukai and Takeda pass (lighter, clipboard):** Ukai sees Nagi's forearms purple to the elbow. "Third gym?" "Yes, Coach." **"Tomorrow. First game. Tanaka gets a rest. This one starts in his spot. Whole set."** (Dec 12; ch 47's 3:40 thought gives the full reason: every set for four days, off the hill shaking.) Takeda wrote it down. "Hm."
+- **Bokuto's sulk (canon trait; this instance invented, short):** rushed 3 balls (net, long, into Lev's hands); "Don't set me. I'm no good today." Kuroo sat down to wait. **Akaashi waited with the ball until Bokuto looked, then set a ball that was neither tight (cross) nor out (line): higher, slower, off the net, hanging; "I set it, Bokuto-san." (the beat ends on Akaashi; Nagi's Tokyo set-reading and the Satoshi parallel cut, Dec 17 gate)** Bokuto killed it into a light. "I set it, Bokuto-san." Satoshi at 19 (white shirt, navy 5) had been set "the next one a fraction higher" after a ball he should have killed; never asked who decided.
+- **Night 5:** at dinner Tsukishima absent; Yamaguchi's rice untouched ("He said he'd eat later... He never eats later."). **Yamaguchi and Tsukishima, behind the dorm (canon; their own short scene, Nagi not there, Dec 17):** "You said you'd eat later." "I will." "You won't... So where's your pride, Tsukki?" "It's just a club." "Then why are you sitting out here?" No answer; Yamaguchi goes in before his voice goes. Third gym: 2 digs off Kuroo's shadow; Bokuto's fingertip shot into the curtain; the invited eye; **H-076:** Nagi goes three steps back and right on the eye's read and arrives as the ball comes off Kuroo's fingertips; Kuroo has already landed; six digs in all.
+- **9:20:** "9:30, Bokuto-san." Kuroo: "Girlfriend?" "My sister." "How old?" "Ten." "And you're scared of her." "Yes." "Fair. Go on." (Akaashi's "Thank you for the digs" cut: one of his two thank-yous, SIDE_STORIES.)
+- **Moon (H-077):** a half moon, white, low over the penalty hill, going down. **Tsukishima by the side door (SIDE_STORIES): "I watched the last ten minutes. You dug one ball. He's hit about forty." "Yes."** Nagi stepped onto the grass and went on; he does not see whether Tsukishima goes in. **The night inside is Tsukishima's (canon: his question, Bokuto's "the moment", Kuroo's blocking advice).**
+- **Night 5 call:** "Bokuto-san. And Kuroo-san's hands." "If you stand at the edge of where his hands are, the ball comes to you." "That doesn't make sense." "It does when you do it." "Six. Out of about sixty." "Still bad. Better." **"Tonight I asked... And it came." "Did they go heavy?" "No. My legs did." "Then ask it again tomorrow." "It might not come." "Then ask it nicely."**
+- **Ukai and Takeda pass (lighter, clipboard):** Ukai sees Nagi's forearms purple to the elbow. "Third gym?" "Yes, Coach." **"Tomorrow. First game. This one starts in Tanaka's spot, a whole set. I want to see him on the wing. Tanaka's resting, not benched."** (UKAI) (Dec 12; ch 47's 3:40 thought gives the full reason: every set for four days, off the hill shaking.) Takeda wrote it down. "Hm."
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added, no line added. Numbers as words in prose (Dec 4 rule; Bokuto's and Mio's counts in speech are words: "One!", "Three!", "Six.", "fifty"); digits kept for clock times (6:05, 7:40, 9:20, 9:30), jersey numbers (13, #9, navy 5). Line edits: "Bokuto kept changing his mind at the top" (was "turning into somebody else"); "The second came ten balls later, the same way: Kuroo's hands, the edge of the shadow, up."; Kuroo "sat down on the floor where he was, to wait" (simile cut); "Nagi had sulked like that, once." (was "been that"); "and thought, *If you'd like..." (was "thought, at nothing,"); "He'd lain on the floor ten minutes ago looking at the dent the same shot had made in the curtain."; "the long still look, Yaku's look" kept in the prose (the planned "the one long look Yaku had told him to take" was not applied; settled Dec 14); Akaashi "went on looking while Kuroo rolled the ball to his feet and while he picked it up"; "The eye gave him that much." (was "That was all the eye gave him."); "when Ukai saw Nagi's forearms"; "Then, still looking at Nagi, he said to Takeda". Akaashi's set: "It let Bokuto choose where to hit. It only told him to come." (negative parallelism removed; ch 53's "the 1 that only told him to come" still holds).
 - The eye is grounded (Dec 4 rule): Kuroo's block is now something Nagi knows, never sees: "Kuroo went up, and his hands went out over the net, angled to take the line, and Nagi knew the piece of court behind them was out of Bokuto's reach. Kuroo had crossed it out for him." (was "behind them, on the floor, a piece of the court went dark"); night 5 "Between them they'd crossed out most of the court behind the net" (was "the court behind the net was mostly dark now"). Ikkei's tool is always "crossing out" (ch 44 and 45). The invited firing: the gym goes quiet, everything about Bokuto at once, a blink early he knows the turn and the high hit off Kuroo's outside fingertips; the corner comes from ball sixteen. No image, no cost ("no ache behind them"). Nobody notices; Akaashi sees only the dig.
 - Cultural and volleyball first uses: none new. Stage, antenna, setter's spot, three-meter line, tape, dig, -san, -kun all explained earlier (arc1). Kuroo explains his own "shadow" in the scene. "First tempo" is not in this chapter, and since Dec 12 it is not in ch 47 either (Ukai's timeout there talks about "the new quick").
 - Editorial pass, attempt 2 (checker): Kuroo blocks on Nagi's side, so he "walked back across the court to Nagi" and "went back to his spot at the net" (was ducking under the net), and watches Nagi "with his head on one side" (no "over the tape"); "as Bokuto hung over the net" (pronoun); "He dug three more that night off the edge of Kuroo's shadow, the ordinary way. Six in all."
 - Next: Ch 47 "Hand up" (**surprise Ukai POV 2**): day 6 from the bench; Ukai watches Nagi play a whole set and sees a 1st year become an all-rounder (the dig, the block that waits, the serve at the right man, standing at the edge of the block's shadow; no set: Nagi never sets, Ganesh Dec 12); once, out of habit, Nagi's hand twitches toward the rule: "Burning?" "...No." "Then stay on." Ukai's word: IQ. Hinata and Kageyama "back in action" around here (canon ch 90; theirs).
 - Medium editorial pass (Dec 10): fragment runs joined ("Tall. Thin.", "High. Slow.", the opening roll call), two filler gestures and a simile cut, two turns rewritten, Kuroo now goes "back to his spot at the net" as attempt 2 intended, and "when Ukai saw Nagi's forearms" and "still looking at Nagi" now match this block; every quoted line above and the notebook entry untouched.
+- **Dec 17 gate cuts:** #9 looking away; Nagi's Tokyo read of Akaashi's sets and "It only told him to come"; the Satoshi sulk parallel; Bokuto's floor pose; Akaashi's long look after the eye dig; the curtain "dent" callback; "Kuroo had crossed it out for him."; Kuroo's slow nod; Nagi looking back at Tsukishima; the picture of Mio on the stairs.
 
 ## Chapter 47: Hand up (Ukai)
 
@@ -4210,7 +4201,7 @@ Tsukishima stood at the net beside Kuroo with his hands loose at his sides, as i
 
 "Don't call me that," said Tsukishima.
 
-Nagi went and sat on the edge of the stage with his legs hanging over, beside the dusty red curtain with the dent in it. He'd left the notebook in the classroom, in his bag, under his towel. His shoulder ached from Akaashi's sets.
+Nagi went and sat on the edge of the stage with his legs hanging over, beside the dusty red curtain. He'd left the notebook in the classroom, in his bag, under his towel. His shoulder ached from Akaashi's sets.
 
 ---
 

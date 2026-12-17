@@ -490,3 +490,8 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 - Eye cost lines rewritten to the Dec 17 rule: the doctor's and Ukai's rules are "if they go heavy"; at Ubugawa he waits for "the weight behind his eyes and the headache" and gets heavy legs instead.
 - Noya's "Second best." placed on day 3 after Yaku's ten, so Noya has his own want (stay the best) and his own next step (a game with Yaku), and Yaku agrees.
 - The sticky note / 120 chain cut by the gate; Mom's sleeve hold cut, the green tea kept.
+
+### Ch 46 (Kuroo's hands)
+- Yamaguchi's "where's your pride, Tsukki?" was overheard by Nagi on his way past (chance witnessing). Four questions: needed (canon turning point), a result can't carry Yamaguchi's anger, it is their feeling. So it is now a short scene of theirs behind the dorm; Nagi isn't there.
+- The invited eye now sits after the Seijoh pull ("it had come, and it had cost him a nosebleed"), so the two read as different: pulling versus asking calmly.
+- Moon: half moon, white, going down (H-077).
