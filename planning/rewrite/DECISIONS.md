@@ -116,3 +116,8 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - Kept the "rainbow" image for Yamaguchi's sets, because ch 5 and ch 8 call back to it.
 - Kept Tsukishima's "with his arms folded" in the ten minutes after practice, because "Then he unfolded his arms" pays it off (he commits to the plan).
 - Checker fixes: "He did it again at 6-7" now names Tsukishima; the tool line now reads "He couldn't hit past a blocker that big, so he would use him."; cut "It was cold and patient and very good." and the hedge "more or less".
+
+### Ch 5 (LIGHT), Dec 17
+- H-004: kept the freeze and the miss; he now gets two steps and the ball lands "a long way past Nagi's reaching arms", so the first firing shows he can't act on it yet (CORE: he freezes the first time).
+- H-005: the rally at 22-20 had Hinata's side attacking off Nagi's side's serve receive. Chose Yamaguchi's nerves as the cause ("came off his arms too hard and went straight back over the net, an easy free ball"), since his nerves are already on the page; the score is unchanged.
+- Banned repeats removed ("walked back to his spot", "went back to his own spot", "For a long second"); Continuity's eye entry updated to match.

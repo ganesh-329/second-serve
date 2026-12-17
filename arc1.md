@@ -2216,17 +2216,17 @@ Hinata was going to hit it hard, at an angle across the court, into the back cor
 
 It was like knowing the end of a sentence before someone finishes saying it. Nobody else had heard the gym go quiet.
 
-Nagi was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. For a long second his legs didn't move. He knew where it was going, and he stood there knowing it. Then they went all at once, sprinting left along the back line toward the empty corner.
+Nagi was in the back right corner, where Tsukishima had put him, as far from that spot as he could be. At first his legs didn't move. He knew where it was going, and he stood there knowing it. Then they went all at once, and he got two steps along the back line toward the empty corner.
 
-They were too slow.
+It was far too late.
 
-The ball hit Hinata's palm with a crack like a door slamming in an empty house. It went past Tsukishima's fingertips and down into the back left corner, and hit the floor two meters short of Nagi's arms.
+The ball hit Hinata's palm with a crack like a door slamming in an empty house. It went past Tsukishima's fingertips and down into the back left corner, and hit the floor a long way past Nagi's reaching arms.
 
 20-17.
 
 The sound came back all at once. Shoes. Breathing. Somebody on the bench saying, "Eh?"
 
-Nagi stood with his arms still out, halfway across the back court, a long way from where he'd started. His calves knew they'd moved before the ball was hit. He could feel it in them.
+Nagi stood with his arms still out, hardly off his starting spot. His calves knew they'd moved before the ball was hit. He could feel it in them.
 
 Then he looked at Hinata.
 
@@ -2292,7 +2292,7 @@ That made it Nagi's serve. He went back to the line and served his plain float, 
 
 Tsukishima watched him from the net. "How long are you going to keep trying that?" he called across the net. "It worked once. Lucky."
 
-Hinata glared at him. Kageyama walked back to his spot, flexing his fingers, as if Tsukishima were weather.
+Hinata glared at him. Kageyama flexed his fingers as if Tsukishima were weather.
 
 Nagi was waiting for the quiet to come back.
 
@@ -2330,7 +2330,7 @@ Kageyama looked at him. "No."
 
 Tsukishima's jaw tightened.
 
-Tanaka served it in, and Nagi, from the back, watched Tsukishima's feet at the net while the ball was in the air. They went half a step toward the middle. Then, as the pass came up, a whole step, toward wherever Hinata was going to be.
+Tanaka served it in. Yamaguchi's pass came off his arms too hard and went straight back over the net, an easy free ball. While it was in the air, Nagi watched Tsukishima's feet at the net from the back. They went half a step toward the middle. Then, as Hinata's side passed it up, a whole step, toward wherever Hinata was going to be.
 
 Nagi saw the gap open on the left, where Tanaka was coming. He saw it a beat before Kageyama did. He had it in his mouth: *Tsukishima, left.*
 
@@ -2436,7 +2436,7 @@ He blinked hard. The gym stayed flat. The net was a gray stripe painted on the f
 
 Yamaguchi looked at him for a bit, as if he'd never heard of anybody being allergic to a gym.
 
-Kageyama served again, at him again. Tsukishima got there first this time. He came across from the left in two long steps and put himself in front of Nagi, in the corner he'd put Nagi in on Friday and told him not to leave, and passed it, flat and easy, and went back to his own spot.
+Kageyama served again, at him again. Tsukishima got there first this time. He came across from the left in two long steps and put himself in front of Nagi, in the corner he'd put Nagi in on Friday and told him not to leave, and passed it, flat and easy, and stepped back to the left.
 
 He kept his eyes front. Nagi stood behind him, in the corner of a world gone flat as paper, and watched Tsukishima's back.
 
@@ -2502,7 +2502,7 @@ Under the towel, Nagi's hands stopped on the bottle.
 
 Daichi waited. When nothing came, his footsteps went back toward the sideline.
 
-Nagi sat in the dark under the towel and listened to his own heart. It had come twice, both times on Hinata, and every time he'd waited for it, it had stayed away. He thought about telling somebody. He thought about how that would go. *Excuse me, Captain. Sometimes I see Hinata's arm before it moves. Also I'm forty-four, sort of.*
+Nagi sat in the dark under the towel and listened to his own heart. It had come twice, both times on Hinata, and every time he'd waited for it, it had stayed away. He pictured telling somebody, and how that would go. *Excuse me, Captain. Sometimes I see Hinata's arm before it moves. Also I'm forty-four, sort of.*
 
 He kept the towel on.
 
@@ -2546,11 +2546,12 @@ Nagi pulled the towel off, blinked until the lights stopped stinging, and stood 
 
 **Continuity (ch 5)**
 
+- Rewrite Dec 17 (prompt 05, LIGHT): H-004, at the first firing Nagi freezes, gets two steps, and the ball lands well beyond him. H-005, at 22-20 Yamaguchi's pass comes off his arms too hard and goes straight back over as a free ball, so Hinata's side attacks off a ball that crossed the net. Banned repeats gone ("back to his spot"); "He pictured telling somebody". Score path rechecked against the set 1 log.
 - Revised Nov 13 (revision pass of ch 1 to 31). Status card removed Nov 22 (user: grounded tone, no cards).
 - Canon: the 1st freak quick (Kageyama's fast flat set, Hinata swinging with his eyes closed); the reveal that his eyes were shut ("If I look at it, I can't stop looking at it!"; Kageyama: "I said don't LOOK at it. I didn't say close your..."); "It hit right here. Right in the middle."; the next try hits Hinata in the face and Kageyama smiles ("Don't laugh!"); Tsukishima: "It worked once. Lucky." and "Stop setting to him"; Tsukishima cheats his block and Tanaka scores in the gap; Hinata stands beside Kageyama; Tsukishima pulls Yamaguchi into the block and leaves the back court; the cut-across freak quick; Tanaka scores the last point of set 1 down the line; set 1 to Hinata's side 25-23 (canon score).
 - Divergence (ours): Nagi is in Daichi's spot; Daichi says it first from the sideline ("His eyes were closed"), and Nagi saw it too (Dec 12). On the cut-across, where canon Daichi lunged and missed [memory, unverified], Nagi digs it; Yamaguchi pushes a free ball over and Hinata scores on the next quick anyway.
-- Servers (3 on 3, rally scoring): Yamaguchi at 20-16 (the 1st quick, 20-17); Hinata at 20-17 (the ball hits Hinata's face, 21-17); Nagi at 21-17 (Hinata early into the net, 22-17) and 22-17 (the quick works with Nagi flat-footed, 22-18); Tanaka at 22-18 (Nagi reads the direction on his own, short, 22-19; Tsukishima's shifted block, Tanaka in the gap, 22-20; Nagi's low line through the gap under Hinata's outside elbow, 23-20); Tsukishima at 23-20 (Hinata beside Kageyama; the cut-across; the dig; Yamaguchi's free ball; Hinata, 23-21); Kageyama at 23-21 (misread serve 23-22; Tsukishima covers Nagi, Nagi swings late into the net 23-23; Hinata 23-24; set point, Tanaka down the line past Nagi's block, 23-25).
-- Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug; for about a second Nagi takes in everything about Hinata at once, shoulder, hips, arm, where he looks, his gut adds it up, time seems to slow, and he knows the swing 1 blink early; nobody else notices; grounded eye rule, Dec 4; from the back right corner Nagi freezes for a long second, then his legs go, too slow; the ball lands deep left 2 m short of his arms). Firing 2 at 23-20 on the cut-across (it comes again at once: the swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Nagi moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost: burning dry eyes, a thumb of pressure behind them, watering; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
+- Servers (3 on 3, rally scoring): Yamaguchi at 20-16 (the 1st quick, 20-17); Hinata at 20-17 (the ball hits Hinata's face, 21-17); Nagi at 21-17 (Hinata early into the net, 22-17) and 22-17 (the quick works with Nagi flat-footed, 22-18); Tanaka at 22-18 (Nagi reads the direction on his own, short, 22-19; Yamaguchi's pass goes straight over as a free ball, Tsukishima's shifted block, Tanaka in the gap, 22-20; Nagi's low line through the gap under Hinata's outside elbow, 23-20); Tsukishima at 23-20 (Hinata beside Kageyama; the cut-across; the dig; Yamaguchi's free ball; Hinata, 23-21); Kageyama at 23-21 (misread serve 23-22; Tsukishima covers Nagi, Nagi swings late into the net 23-23; Hinata 23-24; set point, Tanaka down the line past Nagi's block, 23-25).
+- Emperor's Eye, partial awakening (ledger section 2): firing 1 at 20-16 on the 1st freak quick (silence like a pulled plug; for about a second Nagi takes in everything about Hinata at once, shoulder, hips, arm, where he looks, his gut adds it up, time seems to slow, and he knows the swing 1 blink early; nobody else notices; grounded eye rule, Dec 4; from the back right corner Nagi freezes, then his legs go, two steps along the back line, far too late; the ball lands deep left, well beyond him). Firing 2 at 23-20 on the cut-across (it comes again at once: the swing goes hard and cross; Satoshi's tape memory turns the swing into a place; Nagi moves early and digs it off the inside of his right forearm, numb to the elbow). The eye shows the hitter's swing only. Cost: burning dry eyes, a thumb of pressure behind them, watering; depth gone about 3 minutes across 3 rallies (misread serve, late swing, a ball he doesn't move for; flat "like a picture", back "like a camera finding focus"). 4 times he watched for it and got nothing. He can't call it up. At 22-18 he learns the trap (waiting for it makes him flat-footed) and plays the ball he can see (22-19).
 - At 22-20 Nagi sees Tsukishima's block shift and the gap open, and keeps "Tsukishima, left" in his mouth (ch 4: "Don't do that again.").
 - No "Observation Haki" in this chapter (Dec 17, Ganesh: it misled the reader; the voice in his head is cut). The name comes only in ch 52, from Mio, and Nagi tells her it isn't really that. Tsukishima: "Are you concussed?" "Maybe." "Get up. You're in the way." Yamaguchi: "Your eyes are red." (ch 29 echo) "Allergies."
 - Nagi laughs on the floor after the dig (the origin of the habit; ch 39, 40 and 44).
