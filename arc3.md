@@ -2703,7 +2703,7 @@ After that, while the others went to warm up, he caught Nagi at the side of the 
 
 "Same rule," he said. "Hand up if they go heavy, and you come off."
 
-"They haven't gone heavy since Tokyo, Coach. And only for a bit there."
+"They haven't gone heavy since Tokyo, Coach. And only for a bit there. The doctor says I can have two hours of screens a day now."
 
 "Then it won't cost you anything to keep the rule," said Ukai, and went to shout at Noya.
 
@@ -3379,27 +3379,27 @@ Takeda-sensei wrote it on the clipboard.
 - The eye is grounded (Dec 4 rule): Kuroo's block is now something Nagi knows, never sees: "Kuroo went up, and his hands went out over the net, angled to take the line, and Nagi knew the piece of court behind them was out of Bokuto's reach. Kuroo had crossed it out for him." (was "behind them, on the floor, a piece of the court went dark"); night 5 "Between them they'd crossed out most of the court behind the net" (was "the court behind the net was mostly dark now"). Ikkei's tool is always "crossing out" (ch 44 and 45). The invited firing: the gym goes quiet, everything about Bokuto at once, a blink early he knows the turn and the high hit off Kuroo's outside fingertips; the corner comes from ball sixteen. No image, no cost ("no ache behind them"). Nobody notices; Akaashi sees only the dig.
 - Cultural and volleyball first uses: none new. Stage, antenna, setter's spot, three-meter line, tape, dig, -san, -kun all explained earlier (arc1). Kuroo explains his own "shadow" in the scene. "First tempo" is not in this chapter, and since Dec 12 it is not in ch 47 either (Ukai's timeout there talks about "the new quick").
 - Editorial pass, attempt 2 (checker): Kuroo blocks on Nagi's side, so he "walked back across the court to Nagi" and "went back to his spot at the net" (was ducking under the net), and watches Nagi "with his head on one side" (no "over the tape"); "as Bokuto hung over the net" (pronoun); "He dug three more that night off the edge of Kuroo's shadow, the ordinary way. Six in all."
-- Next: Ch 47 "Hand up" (**surprise Ukai POV 2**): day 6 from the bench; Ukai watches Nagi play a whole set and sees a 1st year become an all-rounder (the dig, the block that waits, the serve at the right man, standing at the edge of the block's shadow; no set: Nagi never sets, Ganesh Dec 12); once, out of habit, Nagi's hand twitches toward the rule: "Burning?" "...No." "Then stay on." Ukai's word: IQ. Hinata and Kageyama "back in action" around here (canon ch 90; theirs).
+- Next: Ch 47 "Hand up" (**surprise Ukai POV 2**): day 6 from the bench; Ukai watches Nagi play a whole set and sees a 1st year become an all-rounder (the dig, the block that waits, the serve at the right man, standing at the edge of the block's shadow; no set: Nagi never sets, Ganesh Dec 12); once, out of habit, Nagi's hand twitches toward the rule: "Heavy?" "...No." "Then stay on." Ukai's word: IQ. Hinata and Kageyama "back in action" around here (canon ch 90; theirs).
 - Medium editorial pass (Dec 10): fragment runs joined ("Tall. Thin.", "High. Slow.", the opening roll call), two filler gestures and a simile cut, two turns rewritten, Kuroo now goes "back to his spot at the net" as attempt 2 intended, and "when Ukai saw Nagi's forearms" and "still looking at Nagi" now match this block; every quoted line above and the notebook entry untouched.
 - **Dec 17 gate cuts:** #9 looking away; Nagi's Tokyo read of Akaashi's sets and "It only told him to come"; the Satoshi sulk parallel; Bokuto's floor pose; Akaashi's long look after the eye dig; the curtain "dent" callback; "Kuroo had crossed it out for him."; Kuroo's slow nod; Nagi looking back at Tsukishima; the picture of Mio on the stairs.
 
 ## Chapter 47: Hand up (Ukai)
 
-Ukai Keishin couldn't sleep on a futon. He never had. At home he slept on a proper bed above the shop, with the delivery trucks going past at four and the fridge compressor downstairs going on and off all night, and that was fine. On a classroom floor in Saitama, with thirteen teenagers snoring and Takeda-sensei talking in his sleep about lesson plans, he lay awake from three and gave up at 5:30.
+Ukai Keishin couldn't sleep on a futon. He never had. At home he slept on a proper bed above the shop, with the delivery trucks going past at four and the fridge compressor downstairs going on and off all night, and that was fine. On a classroom floor in Saitama, with thirteen teenagers snoring around him, he lay awake from three and gave up at 5:30.
 
 By six he was standing at the vending machines outside Shinzen's main gym with a can of black coffee and an unlit cigarette, which he held between two fingers to give his hand something to do.
 
 The mist was still lying in the trees. Through the high windows of the gym he could see three figures and hear the thump of balls. The small one at the service line was Nekoma's libero, Yaku. The enormous one in the middle of the court, arms everywhere, was Nekoma's new middle, Lev. And the third, standing a little apart from Lev with his weight easy and his arms out, was his own first year, Kiyose.
 
-Ukai watched him pass six in a row onto a strip of tape by the net. Then a seventh. On the eighth the ball came off his arms half a step wide, and the little libero said something short, and Kiyose nodded and started counting again from one, without pulling a face about it.
+Ukai watched him pass six in a row onto a strip of tape by the net. Then a seventh. On the eighth the ball came off his arms a step and a half wide, and the little libero said something short, and Kiyose nodded and started counting again from one, without pulling a face about it.
 
-He'd been doing that every morning. Nobody had told him to. Ukai had found out on the second day from Takeda-sensei, who'd found out from Nekomata, who'd mentioned it the way you'd mention that somebody's dog had been sleeping in your garden: *Your tall one turned up at six and begged Yaku to bully him.*
+He'd been doing that every morning. Nobody had told him to. Ukai had found out on the second day from Takeda-sensei, who'd found out from Nekomata, who'd said it in passing: *Your tall one turned up at six and asked Yaku to bully him.*
 
 Ukai drank his coffee. He'd been coaching since spring. Most days, if he was honest, and at six in the morning outside somebody else's gym he could be, it felt like exactly what it was: a man of twenty-six who ran a convenience store, standing in other people's gyms in a tracksuit, pretending. His grandfather had taken Karasuno to the nationals. His grandfather was a name other coaches said in a particular voice. *Old Ukai's grandson,* people called him at tournaments, before they called him anything else.
 
 And now there was a first year who saw some things on a court before he did, and whose feet were still late. Ukai had told him that months ago, and Nekoma's libero had needed to tell him again.
 
-He'd known it since May, really. Since the practice match, when the kid had pointed from the bench at Nekoma's back row shifting a step every time their setter touched the ball, and Ukai had looked, and it was true, and he hadn't seen it. He'd let his pride be annoyed about that for a week or so. Then he'd started reading the notebook.
+He'd known it since May, really. After the practice match he'd borrowed the kid's notebook and found Nekoma's back row in it, shifting one step every time their setter touched the ball. He'd thought back over the match, and it was true, and he hadn't seen it from the bench. He'd let his pride be annoyed about that for a week or so. Then he'd started reading the notebook every week.
 
 Inside the gym Kiyose passed ten in a row onto the tape, and the little libero stood at the service line looking at him, and said something Ukai couldn't hear, and Kiyose bowed.
 
@@ -3419,9 +3419,7 @@ Ukai stopped in the doorway of the dining hall with his tray and felt his should
 
 "It IS there! You're looking at the wrong PLACE!"
 
-The whole Karasuno table was eating with their heads down, trying not to grin. Tanaka had his face in his rice bowl. Suga was looking at the ceiling with wet eyes. Daichi caught Ukai's eye across the hall and nodded, once.
-
-"Listen to them," Suga said to the ceiling. "I missed that noise."
+The whole Karasuno table was eating with their heads down, trying not to grin. Tanaka had his face in his rice bowl. Daichi caught Ukai's eye across the hall and nodded, once.
 
 Ukai sat down at the end of the table and ate his miso soup. They were talking. He didn't care what about.
 
@@ -3448,8 +3446,6 @@ Kiyose landed softly on both feet and jogged around to the back of the line.
 Ukai stood at the net and watched four more. Three of them were the same. One went into the net because he'd run under the ball.
 
 The kid had been hitting at about seventy percent all week. Ukai could see that now: the careful swing of a boy who'd been put on to pass. And under it, the whole time, there'd been this, and Ukai had been too busy looking at what the kid could see to look at what he could do. The kid had let him, because he was fifteen and polite, and a first year doesn't walk up to his coach and say *put me on the wing*.
-
-Ukai had never even asked what position he'd played in middle school. He suspected the answer was none, and that it didn't matter.
 
 Asahi was graduating in March.
 
@@ -3507,8 +3503,6 @@ Block. Karasuno's point.
 
 "Because then the ace has to pass," said Ukai. "If the ace passes, he's late to hit, or he's tired when he hits. Either way their setter's got one less good option. It's an old trick. First serve of a game, you go at the guy who's going to hit next." He watched the kid walk back to the end line with his face doing nothing at all. "I didn't teach him that."
 
-He'd have liked to be the one who taught him that.
-
 ---
 
 For the rest of the set he watched the kid the way he never had before, leaving the eyes out of it and taking in everything else.
@@ -3539,9 +3533,9 @@ It dropped off their hands onto Karasuno's side, and nobody could cover it.
 
 Ukai didn't move. On Ukai's other side, Tanaka sat up.
 
-Kiyose got up off the floor and looked at the three blockers, the way he'd looked at the tape on Yaku's floor at six in the morning.
+Kiyose got up off the floor and looked at the three blockers.
 
-Ukai had seen aces get blocked like that and go small. He'd watched Asahi go small for a whole year. A boy stuffed at 15-19 usually tapped the next one, played safe, asked for nothing.
+Ukai had seen aces get blocked like that and go small. He'd watched Asahi play small since April. A boy stuffed at 15-19 usually tapped the next one, played safe, asked for nothing.
 
 Three rallies later Kageyama set him again, a good ball this time, high on the left, with two Ubugawa blockers coming across to meet it. Kiyose went up for it with the same full swing. At the top his wrist turned out, and his hand went across the ball from the inside, and the ball went off the outside hand of the end blocker, off the edge of the little finger, and out toward the stands, so fast Ubugawa's libero didn't turn his head.
 
@@ -3557,7 +3551,7 @@ He'd seen the kid tool a block before. Against Date Tech, after Aone, their big 
 
 At 21-22, Ubugawa's #1 came in from the left. Kiyose was in the back row, in the middle, just off the edge of Tsukishima's block. Ukai, who'd been watching him all set, saw him stop.
 
-The kid went completely still, heels down, the way the notebook said he did. Nekoma's setter had spotted it in Tokyo. Then he went, before #1 hit it, two full steps back and to the right, and #1's arm came through and hit the ball exactly where the kid was already standing, and it came up off his arms to Kageyama, perfect.
+The kid went completely still, heels down, the way the notebook said he did. Then he went, before #1 hit it, two full steps back and to the right, and #1's arm came through and hit the ball exactly where the kid was already standing, and it came up off his arms to Kageyama, perfect.
 
 The rally went on. Kageyama set Asahi. Asahi was blocked; it came back up and went over and came back, a long ugly rally with the ball crossing the net four times, and Ubugawa finally put it away in the corner. 21-23.
 
@@ -3571,7 +3565,7 @@ He'd made that rule in June, after Seijoh, because he'd already left this kid on
 
 All week he'd been ready for the hand to come up at the worst possible moment, at set point or at deuce, and he'd decided he would keep the rule then most of all.
 
-Tanaka was already up off the bench, already at the substitution zone with the paddle in his hand, his face set. He'd said, back in June, *I'll be watching for it.* He had been.
+Tanaka was already up off the bench, already at the substitution zone with the paddle in his hand, his face set. He'd said, back in June, *I'll be watching for it.*
 
 But the hand had stopped halfway.
 
@@ -3579,9 +3573,9 @@ Ukai went to the line and stood there, close to the court, and said it low, so o
 
 "Oi. Kiyose."
 
-The kid looked at him. His hand was still halfway up. His face was doing that polite nothing it did, but his eyes were on Ukai's, and Ukai looked hard at them. They were clear, dry and steady.
+The kid looked at him. His hand was still halfway up. His face was doing that polite nothing it did, but his eyes were on Ukai's, and Ukai looked hard at them. They were wide open and steady, and the lids weren't drooping.
 
-"Burning?" said Ukai.
+"Heavy?" said Ukai.
 
 The kid didn't answer straight away. Ukai watched him check, and let him take his time.
 
@@ -3655,13 +3649,13 @@ Asahi hated it for about ten serves. The eleventh went in hard and flat, into th
 
 "I didn't do anything different," said Asahi.
 
-"You tossed it lower, with one hand." Ukai pointed at him. "You're my ace, Asahi. I want that serve every time."
+"You tossed it lower, with one hand." Ukai pointed at him. "Toss it like that every time."
 
-Asahi's ears went red, and he took another ball from the basket.
+Asahi nodded and took another ball from the basket.
 
-At the net behind them Nishinoya had talked Tanaka into hitting for him. He was jumping from behind the three-meter line and setting with his fingers in the air, which a libero may only do from back there, and half his sets were coming down short. "Too low!" Noya yelled, before Tanaka had even landed. "Ryu! When it's bad, you tell me it's bad! Don't just hit it!"
+At the net behind them Nishinoya had talked Tanaka into hitting for him. He was jumping from behind the three-meter line and setting with his fingers in the air, which a libero has to do from back there if Tanaka is going to hit it above the net, and half his sets were coming down short. "Too low!" Noya yelled, before Tanaka had even landed. "Ryu! When it's bad, you tell me it's bad! Don't just hit it!"
 
-Suga came over from the reserves' end with his jacket still zipped, watched two of the short ones, and took the ball off Tanaka, whose legs were done anyway. "Higher, Noya," he said. "I'm a setter. I know what I'm owed." The next one came down where it should, and Suga hit it into the floor. Then he turned and pointed at Kageyama, who was drinking at the wall. "And you. Don't get comfortable. I haven't given up that spot."
+Suga came over from the reserves' end with his jacket still zipped, watched two of the short ones, and took the ball off Tanaka, whose legs were done anyway. "Higher, Noya," he said. The next one came down where it should, and Suga hit it into the floor. Then he turned and pointed at Kageyama, who was drinking at the wall. "And you. Don't get comfortable. I haven't given up that spot."
 
 Kageyama lowered his bottle and bowed to him, very seriously. Suga laughed and went back for another. Ukai watched him go. There was no game for Suga on the clipboard this week, and Suga knew that as well as he did.
 
@@ -3691,7 +3685,7 @@ Hinata opened his mouth, ready to argue.
 
 Hinata shut his mouth.
 
-"Yes, Coach," said Hinata and Kageyama, at exactly the same moment in exactly the same voice, and then glared at each other for having done it.
+"Yes, Coach," said Hinata and Kageyama.
 
 They lost that one too, 20-25. Karasuno went up the hill again. Ukai sat on the bench afterward and found he was tired somewhere behind his eyes, and that he wanted a proper cigarette more than he'd wanted anything all week.
 
@@ -3721,7 +3715,7 @@ He smoked half the cigarette. Takeda-sensei waited.
 
 "An arm?"
 
-"I've been using him as a passer who can serve. Back row, receive, defense. He's good at all of it, so I kept using him for it." He tapped ash into the tin by the machine. "He's a wing spiker, sensei. I've had him in the wrong box all summer. You should've seen him in hitting lines this morning, when he wasn't being careful. I know what a real hitter's arm looks like. That's one."
+"I've been using him as a passer who can serve. Back row, receive, defense. He's good at all of it, so I kept using him for it." He tapped ash into the tin by the machine. "He's a wing spiker, sensei. I've had him in the wrong box all summer. You should've seen him in hitting lines this morning, when he wasn't being careful. I know what a real hitter's arm looks like, and he has one."
 
 Takeda-sensei was quiet.
 
@@ -3745,21 +3739,19 @@ Footsteps on the path. They both turned.
 
 It was Nekomata, coming from the staff building in a cardigan with his hands behind his back, small and old and smiling at nothing.
 
-"Ukai-kun. Takeda-sensei. Good evening." He beamed at them. "Your 13. The one who goes still and digs Bokuto-kun. I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape I'd like to show him."
+"Ukai-kun. Takeda-sensei. Good evening." He beamed at them. "Your 13. I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape I'd like to show him."
 
 "His doctor gives him two hours of screen time a day now," said Ukai. "Don't use them all."
 
 "Half an hour," said Nekomata. "I promise." And he nodded to them both, and went on along the path toward the third gym, where the thud of the balls was still coming out into the dark.
 
-Ukai watched him go up to the lit doorway and stop there, a small dark shape against the light, watching whatever was going on inside. Nekomata stayed in the doorway, the way old coaches did.
+Ukai watched him go up to the lit doorway and stop there, a small dark shape against the light, watching whatever was going on inside. Nekomata stayed in the doorway.
 
-Ukai's grandfather stood like that.
-
-He could go over there. Tell the old cat to leave his first year alone. Tell him he wasn't to turn the kid into an analyst; the kid had a bad enough habit of writing things down already.
+He could go over there and tell the old cat to leave his first year alone.
 
 He stayed where he was.
 
-He'd tell the kid himself, when they got home, at Karasuno, in a room under the old gym with a squat rack in it and the baseball club's rusty plates, with the key in his hand. *You're a wing spiker. Act like it.* He'd say it properly.
+He'd tell the kid himself, when they got home, at Karasuno, in a room under the old gym with a squat rack in it and the baseball club's rusty plates, with the key in his hand. He'd tell him he was a wing spiker, and he'd say it properly.
 
 "Sensei," he said.
 
@@ -3773,22 +3765,23 @@ He'd tell the kid himself, when they got home, at Karasuno, in a room under the 
 
 - **Ukai Keishin POV (surprise POV 2 of Arc 3; close third, past tense).** Day 6 of the Shinzen camp, 6 a.m. to night. No status card.
 - **Camp calendar (fixed): 8 days counting the arrival morning; last day = day 8** (ch 46's line corrected to "ends in 3 days"). Day 7: ch 48 and ch 49 (3v3 at night). Day 8: ch 50 (Shinzen, the flip), ch 51 (Nekoma), ch 52 to 53 (Ubugawa brief, Fukurodani final).
-- **Ukai's soul beats:** can't sleep on futons (bed above the shop, trucks at 4); unlit cigarette between 2 fingers; **26, coaching since spring, "a man... who ran a convenience store, standing in other people's gyms in a tracksuit, pretending"**; "*Old Ukai's grandson*"; the kid pointed from the bench at Nekoma's back row shifting in May, before he'd seen it (ch 19 has Nagi write it in the notebook on the bench; nobody hears him say it); pride annoyed for a week or so, then he read the notebook. **Keishin was Karasuno's setter under his grandfather (canon setter; "3 years" invented).** **The hand-up rule is his own:** made in June under the awning by the drainpipe after Seijoh, out of his guilt at 21-20 in the second set (ch 30, ch 34; "I left you on... because we were winning and I wanted it"). (The broken-ankle teammate story was cut, Dec 12, Ganesh.)
-- **6 a.m.:** watched Nagi pass Yaku's 10 through the window. Nekomata told Takeda on day 2: "*Your tall one turned up at six and begged Yaku to bully him.*"
+- **Ukai's soul beats:** can't sleep on futons (bed above the shop, trucks at 4); unlit cigarette between 2 fingers; **26, coaching since spring, "a man... who ran a convenience store, standing in other people's gyms in a tracksuit, pretending"**; "*Old Ukai's grandson*"; **H-080 (Dec 17):** after the May practice match he borrowed the notebook and found Nekoma's back row shifting one step with the setter (ch 19 has Nagi write it on the bench); pride annoyed for a week or so, then he read the notebook every week. **H-079:** "He'd watched Asahi play small since April." **Keishin was Karasuno's setter under his grandfather (canon setter; "3 years" invented).** **The hand-up rule is his own:** made in June under the awning by the drainpipe after Seijoh, out of his guilt at 21-20 in the second set (ch 30, ch 34; "I left you on... because we were winning and I wanted it"). (The broken-ankle teammate story was cut, Dec 12, Ganesh.)
+- **6 a.m.:** watched Nagi pass Yaku's 10 through the window. Nekomata told Takeda on day 2: "*Your tall one turned up at six and asked Yaku to bully him.*" (ch 45 "Please bully me too"). **H-081:** a pass "a step and a half wide" resets Yaku's count.
 - **Breakfast: Hinata and Kageyama shouting again, the 1st time in 2 weeks (canon ch 90, back in action; wording invented).**
-- **Hitting lines (the ace seed, from Ukai's eyes):** approach a hair slow on the last 2 steps; clean plant, left knee straight over the toe; both arms up, the bow, hips-trunk-shoulder-arm, contact at the top in front of the right shoulder; cross kill "like a door slamming in an empty house"; 1 into the net (ran under it). **About 70% all week; Ukai had been "too busy looking at what the kid could see to look at what he could do."** Never asked his middle-school position. "Asahi was graduating in March." **"Is there a weight room at Karasuno?" "There's a room with some weights in it. Under the old gym. The baseball club used it, I think, before they moved." "Find out. When we get home."**
+- **Hitting lines (the ace seed, from Ukai's eyes):** approach a hair slow on the last 2 steps; clean plant, left knee straight over the toe; both arms up, the bow, hips-trunk-shoulder-arm, contact at the top in front of the right shoulder; cross kill "like a door slamming in an empty house"; 1 into the net (ran under it). **About 70% all week; Ukai had been "too busy looking at what the kid could see to look at what he could do."** "Asahi was graduating in March." **"Is there a weight room at Karasuno?" "There's a room with some weights in it. Under the old gym. The baseball club used it, I think, before they moved." "Find out. When we get home."**
 - **Game 1, day 6 vs Ubugawa: lost 23-25.** Kiyose on the wing in Tanaka's spot, whole set. Tanaka: 2 seconds of quiet, the grin, the slap: "Don't be bad." "I'll try not to, senpai." "If you're bad I'm going in." Rule: "Hand up, you come off."
 - **What Ukai saw:** Ubugawa hid #9 near the net. **Nagi served their ace #1 (deep on the left of the passing line) to make him pass; late out to the antenna; setter went middle; Tsukishima blocked.** Ukai explains: "If the ace passes, he's late to hit, or he's tired when he hits... your first serve at a team you don't know, you go at the guy who's going to hit next." "I didn't teach him that." **Back row: off the outside edge of Tsukishima's block; 2 balls off Tsukishima's hands came to him. Front row vs Ubugawa's right side: early once (hit over), then waited a beat and a half; soft block up to Noya ("Nice touch!").** (11-13 setting beat cut, Dec 12, Ganesh: Nagi doesn't set in this game.) **15-18: Noya's blind save to the left antenna; full swing into a triple block, stuffed (15-19); looked at the blockers; 3 rallies later, a good high ball: tooled off the end blocker's little finger.** Tanaka: "OFF THE HAND! THAT'S HOW YOU DO IT, KIYOSE!" ... "I'm still taking it back." Ukai remembers earlier tools (Date Tech after Aone's stuffs; Oikawa at 24-23). (The out-of-system KILL stays for ch 52-53.)
-- **21-22:** the stop (heels down), 2 steps before #1 hit, perfect dig; long rally lost, 21-23. **Nagi's right hand came up halfway and hung.** Tanaka already at the sub zone with the paddle ("I'll be watching for it", June). **"But the hand had stopped halfway." (Dec 12: the quoted rule line cut; "A hand all the way up meant off, no questions.")"** Ukai at the line, low so only Nagi heard: **"Oi. Kiyose... Burning?"** Ukai watched him check and let him take his time (till comparison cut Dec 12). **"...No." (surprised at his own hand) "Then stay on."** Tanaka sat back down. Ukai's hand not steady with the cigarette.
+- **21-22:** the stop (heels down), 2 steps before #1 hit, perfect dig; long rally lost, 21-23. **Nagi's right hand came up halfway and hung.** Tanaka already at the sub zone with the paddle ("I'll be watching for it", June). **"But the hand had stopped halfway." (Dec 12: the quoted rule line cut; "A hand all the way up meant off, no questions.")"** Ukai at the line, low so only Nagi heard: **"Oi. Kiyose... Heavy?"** (KNOCK_ON #8, Dec 17: his eyes "wide open and steady, and the lids weren't drooping") Ukai watched him check and let him take his time (till comparison cut Dec 12). **"...No." (surprised at his own hand) "Then stay on."** Tanaka sat back down. Ukai's hand not steady with the cigarette.
 - End: 21-23, 21-24, then 23-24 (Asahi swing off Nagi's pass on the 21-24 serve receive, 22-24; Tsukishima block on Karasuno's serve, 23-24), Karasuno serving at 23-24; Ubugawa's #1 hit the last ball at Nagi, hard; good dig to Kageyama; Hinata (eyes open) into the block: 23-25. Up the hill.
-- **Between the games (Dec 12, the team's third of the chapter):** Tanaka came up the hill last, legs gone, and asked Ukai: "Coach. What do I need to do?" Ukai: "Your cross is the best on this team... Give me a line they have to respect, and they can't sit on your cross any more." "One a game, to start. A real one, hit hard. A tip doesn't count." Tanaka: "I'm getting my spot back, Coach." Ukai wrote *Tanaka: line* on the clipboard. **Asahi's jump serve:** about 1 in 3 went where he meant; Ubugawa's coach told Ukai to make him toss with his hitting hand only, a bit lower, with spin; the 11th went in hard and flat; Ukai: "You're my ace, Asahi. I want that serve every time." **Noya's jump sets** (Dec 12, V045-04): Tanaka hitting for him, half the sets short; "When it's bad, you tell me it's bad! Don't just hit it!" **Suga** took over from Tanaka: "Higher, Noya... I'm a setter. I know what I'm owed."; to Kageyama: "Don't get comfortable. I haven't given up that spot." Kageyama bowed; no game for Suga on the clipboard this week (Dec 12, Ganesh call 3). **Tsukishima** waited and went late in game 2; Takeda: he was with Kuroo in the old gym until late; Ukai wrote *Tsukishima* under *Tanaka*.
-- **Game 2 vs Shinzen: at 8-12, Ukai's timeout tells them to keep using the new quick in games (canon: they kept trying it at camp; Dec 12, Ganesh, replaces the old ban):** "It's not ready... So keep using it... It'll go in the net. We'll lose, and you'll run the hill... Fine. I want it working by the prelims. It doesn't have to work today." (Dec 17 slogan sweep.) "Yes, Coach" together, glaring. **Lost 20-25** (Karasuno still winless at camp; the 1st win is ch 50).
-- **Night, vending machines, Takeda:** "It's IQ." ... **"And an arm... He's a wing spiker, sensei. I've had him in the wrong box all summer... (Dec 12, reader batch 9: "He's an ace" cut so the word stays Nagi's own in ch 49)... He needs five kilos... Legs, shoulders. A year of somebody putting bad balls up for him. And the weight room."** "I'll find the key." "That's on me." **Ukai's head after "That's one." (Dec 17, Ganesh, B18):** putting him there in May hadn't been stupid: Karasuno's hole was serve receive, the kid moved to the ball before it was over the net, his legs left the floor too early, his arm a size behind, so passing let his head work while his body caught up; he'd make that call again in May; "It was June and July he'd like back."; in March he'd been minding his family's shop; some nights, what would a coach with ten years in him have seen. (What he missed is already in the hitting-lines scene: "too busy looking at what the kid could see".) Ikkei's line ("*That one sees the hit before the hitter does*"), worked on for 3 weeks: "He'd have seen the arm too, from the door."
-- **Nekomata (cardigan):** "I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape." Ukai: "His doctor gives him two hours of screen time a day. Don't use them all." "Half an hour. I promise." Nekomata stood in the 3rd gym doorway watching, like Ikkei. Ukai stayed put. **He'll tell Nagi at home, in the room under the old gym, with the key: "*You're a wing spiker. Act like it.*"** "The key. Don't forget." "I won't."
+- **Between the games (Dec 12, the team's third of the chapter):** Tanaka came up the hill last, legs gone, and asked Ukai: "Coach. What do I need to do?" Ukai: "Your cross is the best on this team... Give me a line they have to respect, and they can't sit on your cross any more." "One a game, to start. A real one, hit hard. A tip doesn't count." Tanaka: "I'm getting my spot back, Coach." Ukai wrote *Tanaka: line* on the clipboard. **Asahi's jump serve:** about 1 in 3 went where he meant; Ubugawa's coach told Ukai to make him toss with his hitting hand only, a bit lower, with spin; the 11th went in hard and flat; Ukai: "Toss it like that every time." Asahi nodded. ("You're my ace" cut by the Dec 17 gate.) **Noya's jump sets** (Dec 12, V045-04): Tanaka hitting for him, half the sets short (H-078: "which a libero has to do from back there if Tanaka is going to hit it above the net"); "When it's bad, you tell me it's bad! Don't just hit it!" **Suga** took over from Tanaka: "Higher, Noya."; to Kageyama: "Don't get comfortable. I haven't given up that spot." Kageyama bowed; no game for Suga on the clipboard this week (Dec 12, Ganesh call 3). **Tsukishima** waited and went late in game 2; Takeda: he was with Kuroo in the old gym until late; Ukai wrote *Tsukishima* under *Tanaka*.
+- **Game 2 vs Shinzen: at 8-12, Ukai's timeout tells them to keep using the new quick in games (canon: they kept trying it at camp; Dec 12, Ganesh, replaces the old ban):** "It's not ready... So keep using it... It'll go in the net. We'll lose, and you'll run the hill... Fine. I want it working by the prelims. It doesn't have to work today." (Dec 17 slogan sweep.) "Yes, Coach," said Hinata and Kageyama. **Lost 20-25** (Karasuno still winless at camp; the 1st win is ch 50).
+- **Night, vending machines, Takeda:** "It's IQ." ... **"And an arm... He's a wing spiker, sensei. I've had him in the wrong box all summer... (Dec 12, reader batch 9: "He's an ace" cut so the word stays Nagi's own in ch 49)... He needs five kilos... Legs, shoulders. A year of somebody putting bad balls up for him. And the weight room."** "I'll find the key." "That's on me." **"I know what a real hitter's arm looks like, and he has one."** **Ukai's head after it (Dec 17, Ganesh, B18):** putting him there in May hadn't been stupid: Karasuno's hole was serve receive, the kid moved to the ball before it was over the net, his legs left the floor too early, his arm a size behind, so passing let his head work while his body caught up; he'd make that call again in May; "It was June and July he'd like back."; in March he'd been minding his family's shop; some nights, what would a coach with ten years in him have seen. (What he missed is already in the hitting-lines scene: "too busy looking at what the kid could see".) Ikkei's line ("*That one sees the hit before the hitter does*"), worked on for 3 weeks: "He'd have seen the arm too, from the door."
+- **Nekomata (cardigan):** "I'd like to borrow him tomorrow, after lunch. For half an hour. I have some tape." Ukai: "His doctor gives him two hours of screen time a day now. Don't use them all." (H-074: Nagi told him in ch 45.) "Half an hour. I promise." Nekomata stood in the 3rd gym doorway watching. Ukai stayed put. **He'll tell Nagi at home, in the room under the old gym, with the key, that he's a wing spiker, "and he'd say it properly."** "The key. Don't forget." "I won't."
 - Editorial pass (Dec 5, 2026), light line edit; no scene cut, moved or added. Numbers as words in prose (Dec 4 rule); digits kept for clock times (3:40, 5:30, 9:20), scores and jersey numbers (#1, #9, 13). Line edits: "the kid had pointed from the bench at Nekoma's back row" (was "muttered on the bench about"; ch 18 has no spoken line); "because of 21-20 in the second set" (was "21 all in the 2nd set"; ch 30 and ch 34); "First tempo. Hinata, you jump when the ball's in Kageyama's hands" (first use of the term; Ukai's own sentence explains it; was "you go when"); the 23-24 rally: Karasuno had won the point before, so it served, and Ubugawa's #1 "hit the last ball at Kiyose, hard. He dug it, a good dig, to Kageyama" (was "Ubugawa served the last ball at Kiyose, a big jump serve. He passed it"); "But the rule was shoulder height, and the hand had stopped halfway." (negative parallelism); "looked at the three blockers, the way he'd looked" (tic "for a second" cut); "went completely still, heels down, the way the notebook said he did. Nekoma's setter had spotted it in Tokyo." (was "for a piece of a second" and "the way Nekoma's setter had read in Tokyo"); "Nekomata stayed in the doorway, the way old coaches did." (was "He didn't go in. He just stood there"); the recalled rule ends "No argument, and I don't ask you anything in front of anybody." (ch 34's words).
 - The eye is grounded (Dec 4 rule): Ukai POV, so the eye stays invisible. Ukai sees only the outside of it: the stop (heels down), two steps before #1 hit, the dig. No image, no "ghost". Nagi's own account of the eye firing in this game is ch 48's (to Mio).
 - Cultural and volleyball first uses: "first tempo" is not used (the Dec 12 timeout says "the new quick"; Ukai's old explaining line went with it). Everything else was explained earlier (futon ch 17, miso ch 2, sensei ch 6, float ch 4, quick ch 4, free ball ch 4, substitution zone and paddle ch 24, set point ch 5, hitting line ch 13, wing spiker ch 1, "the old cat" ch 13, the hill ch 45, Spring High ch 36); "triple block" follows "three Ubugawa blockers" in the line before; the tool is described in the same sentence.
 - Editorial pass, attempt 2 (checker): first tempo explained once, by Ukai ("First tempo. Hinata, you jump when..."); "Nekomata stayed in the doorway, the way old coaches did."; "Last week he'd lined up straight in front of the hitter, like most diggers."; "Nekoma's setter had spotted it in Tokyo."; cut "His face looked as if somebody had taken something off him, which somebody had."; "a Kiyose pass that let Asahi swing and a Tsukishima block" (order fixed: the pass is serve receive at 21-24); Ikkei at the net "exactly like this, watching." (was "saying nothing and seeing everything").
+- **Dec 17 gate cuts (invented beats):** Takeda-sensei talking in his sleep; Nekomata's dog-in-the-garden simile; Suga's wet eyes and "I missed that noise"; the middle-school position aside; "He'd have liked to be the one who taught him that."; "the way he'd looked at the tape on Yaku's floor"; "He had been." (Tanaka watching); "Nekoma's setter had spotted it in Tokyo."; "You're my ace, Asahi" and Asahi's red ears; Suga's "I know what I'm owed"; Hinata and Kageyama's same-voice glare; Nekomata's "The one who goes still and digs Bokuto-kun" (H-084); the analyst joke; "Ukai's grandfather stood like that." and "the way old coaches did"; "Act like it." (slogan).
 - Next: Ch 48 "All of it" (Nagi): day 7: Nekomata's tape after lunch ("You'd make a fine analyst." "I'd rather play."); Akaashi sets for him and teaches him to decide late at the top (hitting, not setting; Nagi never sets, Dec 12); the 9:30 call where he tells Mio all of it (including the hand that went halfway up on its own, "No", staying on; playing the wing). The weight-room news is Ukai's to deliver at home (not in ch 48).
 - Medium editorial pass (Dec 10): light line edits in narration only (filler gestures, fragment runs and anaphora joined into sentences, a few turn shapes and decorative phrases cut, small grammar fixes); no scene, score, rally, rule or fact changed; every quoted line above, Ikkei's line and the italic thoughts untouched.
 

@@ -495,3 +495,4 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 - Yamaguchi's "where's your pride, Tsukki?" was overheard by Nagi on his way past (chance witnessing). Four questions: needed (canon turning point), a result can't carry Yamaguchi's anger, it is their feeling. So it is now a short scene of theirs behind the dorm; Nagi isn't there.
 - The invited eye now sits after the Seijoh pull ("it had come, and it had cost him a nosebleed"), so the two read as different: pulling versus asking calmly.
 - Moon: half moon, white, going down (H-077).
+- Ch 47: the hand-up check is "Heavy?" with Ukai looking at the lids. "You're my ace, Asahi" cut as a poster line (Ukai cares through the toss instruction); "*You're a wing spiker. Act like it.*" becomes "He'd tell him he was a wing spiker, and he'd say it properly." Card beat 1 (clipboard back to April) is carried by the notebook memory and "since April"; no clipboard gesture added.
