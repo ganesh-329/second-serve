@@ -49,7 +49,7 @@ Don't batch chapters to save time. One chapter, fully checked, then the next.
 ## Step 3: Arc-level checks
 After the last chapter of the arc:
 1. Run `python3 -I planning/editorial/tools/chapter.py check` over the arc, and the lint tool.
-2. Re-run the audit categories for this arc on the new text: CLOCK, KNOWLEDGE, PLACES, MATCHES (every score path through `rotation.py`), CANON, NAGI, THREADS. Write `planning/rewrite/audit/ARC_N_RECHECK.md`: every H-ID for this arc marked fixed (with the chapter and line) or still open (with the reason). **Target: zero open confirmed holes.** If any remain, fix them before the hard stop.
+2. Re-run the audit categories for this arc on the new text: CLOCK, KNOWLEDGE, PLACES, MATCHES (every score path through `rotation.py`), CANON, NAGI, THREADS. Write `planning/rewrite/audit/ARC_N_RECHECK.md`: every H-ID for this arc marked fixed (with the chapter and line) or still open (with the reason). **Target: zero open findings of any severity**, Minor and Cosmetic included, each fixed with a story beat, not a bland patch, and without breaking anything that worked. If any remain, fix them before the hard stop.
 3. Read the whole arc once, start to finish, as a reader. List anything that drags, repeats or rings false, and fix it.
 4. Update the bible's arc outline and chapter table, Soul sheet entries that changed, and `handofff.md` (Status and Next).
 
