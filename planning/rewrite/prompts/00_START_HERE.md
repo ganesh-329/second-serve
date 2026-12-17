@@ -6,7 +6,7 @@ You're Claude Duet, working on "Second Serve", Ganesh's Haikyuu!! reincarnation 
 |---|---|---|---|
 | 01_RESEARCH.md | 2012 to 2013 volleyball rules, match mechanics, a rotation checker, the canon event spine from the wiki, and background for Satoshi's life | No | Research folder pushed |
 | 02_RENAME_AND_NOTES.md | Rename Kiyose Sho to Kiyose Nagi everywhere, and apply Ganesh's Dec 17 line notes | Yes (book and Webnovel) | Both branches pushed, Webnovel check at 0 |
-| 03_PLOT_HOLE_AUDIT.md | Check every claim in the ChatGPT review, then run our own full plot-hole audit | No (report only) | AUDIT.md for Ganesh |
+| 03_PLOT_HOLE_AUDIT.md | Prove or disprove every claim in the ChatGPT review from the text (never take it at face value), then run our own full plot-hole audit | No (report only) | AUDIT.md for Ganesh |
 | 04_REWRITE_DESIGN.md | Design the Arc 1 to 3 rewrite: new chapter map, side stories, family, Satoshi, the genius gap, every audit fix placed | No (plans only) | **Hard stop: Ganesh approves the design** |
 | 05_REWRITE_ARC.md | Rewrite one arc, chapter by chapter, on the rewrite branch. Run three times: Arc 1, Arc 2, Arc 3 | Not until Ganesh approves | **Hard stop after each arc** |
 | 06_FINISH_AND_PUBLISH.md | Whole-book check, bible and Arc 4 plan update, Webnovel rebuild, republishing guide, merge after approval | Yes, after Ganesh's OK | Final report |
@@ -18,7 +18,8 @@ Run them in that order. Never start a prompt before the one before it has finish
 - No more plot holes. "Plot holes are exasperating. I hate it." Every hole is found, checked against the text, and fixed with a story beat.
 - From now on the story is **Nagi-focused**. The manga follows Hinata and Kageyama; this book follows Nagi. Canon events still happen (they're the shared ground), but the divergence is **horizontal, not vertical**: more side stories, more time for other people, more world. The results and the big canon turning points don't move (see "Canon" below).
 - Side stories like the ones already working (Ennoshita, Tanaka, Yamaguchi). He hopes Tsukishima is inspired too. Yachi gets **one** early meeting in their shared class (1-5): they're acquaintances, nothing more.
-- More time with Dad and Mom (and Mio), and more time exploring Matsumoto Satoshi: his parents, his dream, his life.
+- More time with Dad and Mom (and Mio), and more time exploring Matsumoto Satoshi's dreams and his life as a player and analyst.
+- **Satoshi (Ganesh's decision, Dec 17, final):** Satoshi was an orphan. The book never explores his parents. Nobody from his life can be found in Nagi's world either, because Satoshi's world was the real world: it has no Karasuno, no Haikyuu schools and no kids with coloured hair. Nagi's world is a different world. So no teammate, coach, friend or relative of Satoshi's exists here, and Nagi never looks for one. What the book explores is his dreams: what he wanted from volleyball, what he lost, and what he wants now through Nagi.
 - Nagi is a genius whose body and current-life experience haven't caught up with what he knows. He sees himself fixing faults he already understands. Everyone else sees a beginner improving at an absurd rate. The reader must see both. That gives a contrast with Hinata: both started late, on parallel routes that never meet. **Nagi never overshadows Hinata.**
 - "This is a huge rewrite. I don't want Duet to half-ass it." Take it seriously, do the hard work, and use the GitHub repo well.
 
@@ -52,16 +53,19 @@ If this file and a repo file disagree, the repo file wins, except where this fil
 - Backup branches named in a prompt may be created exactly as named. No other branch. Never open a pull request.
 
 ### 4. Git safety
-- Never force-push, rebase, reset, revert, squash, amend a pushed commit or delete a branch. The only merges allowed are the ones a prompt names (main into duet/webnovel; main into rewrite/v2). If git asks for anything else, stop and tell Ganesh.
+- Never force-push, rebase, reset, revert, squash, amend a pushed commit or delete a branch. The only merges allowed are the ones a prompt names: main into duet/webnovel, main into rewrite/v2, and in prompt 06 rewrite/v2 into rewrite/v2-webnovel, then (after Ganesh's OK) rewrite/v2 into main and rewrite/v2-webnovel into duet/webnovel. If git asks for anything else, stop and tell Ganesh.
 - `git pull` before every commit. One task per commit, with a plain message that says what changed. **No AI co-author or attribution lines in commits.** (Ganesh writes or approves his own.)
 - Line endings: `arc1.md`, `arc2.md`, `arc3.md` and most rule files use CRLF; Webnovel files use LF. Read and write with Python using `newline=''` and keep each file's existing endings. Check with `git diff --stat` and `file` before every commit: a whole-file diff means you broke the endings.
 
 ### 5. Credits
-Use your own Duet credits for all of this work. Do every step yourself as Duet's own tasks. **Don't start Claude Code sessions, Cowork or fast mode** for any part of it: Ganesh's Duet credit doesn't cover them. If you can see your usage, note it in each prompt's final report. If you're about to run out partway through a prompt, finish the current chapter or step cleanly, commit and push, write where you stopped in `planning/rewrite/PROGRESS.md`, and tell Ganesh.
+Use only your own Duet credit for all of this work. Do every step yourself as Duet's own tasks.
+- **Never use Ganesh's Claude Code usage.** Don't start, hand off to or ask for Claude Code sessions, Cowork or fast mode for any part of this series, not even for one step, a script or a review. If a step seems to need one, find a way to do it yourself or log it as "Left for Ganesh".
+- **Don't stop because you expect a limit.** Ganesh has checked: a daily spending figure (such as $75) is not a reason to stop or slow down. Keep working until the system itself actually refuses to continue. Don't ration the work, shorten a chapter or skip a check to save credit.
+- If the system does stop you mid-prompt: the work you've already pushed is safe. When you're resumed, `git pull`, read `planning/rewrite/PROGRESS.md`, and carry on from the last finished step. To make that possible, commit and push after every finished step or chapter, and keep PROGRESS.md current in the same commit.
 
 ### 6. Decide, log, and know what's Ganesh's
 - You make ordinary editorial calls yourself (Ganesh, Dec 4: "always take the recommended option"). For each real choice, weigh two or three options, pick the one that's surprising and true to the character ("Fix with a story beat"), and log it in `planning/rewrite/DECISIONS.md`: date, prompt, file, the options, the choice, why. One or two lines each.
-- **Ganesh's calls** (never make these yourself; log them as "Left for Ganesh" and keep going with the rest): a change to a match result or a canon turning point; anything that contradicts LONG_TERM_DIRECTION.md; a new hard rule; anything about who knows Nagi's secret (nobody ever does); Satoshi's facts beyond what prompt 04 asks you to propose; whether Satoshi's parents are alive in Nagi's world; deleting the only copy of a decision.
+- **Ganesh's calls** (never make these yourself; log them as "Left for Ganesh" and keep going with the rest): a change to a match result or a canon turning point; anything that contradicts LONG_TERM_DIRECTION.md; a new hard rule; anything about who knows Nagi's secret (nobody ever does); any Satoshi fact beyond what prompt 04 asks you to propose (his orphanhood and the rule that nobody from his life exists in Nagi's world are already decided); deleting the only copy of a decision.
 - A change to a story fact that later chapters rely on is allowed **only** inside an approved design (prompt 04) and must list every later chapter, plan file and Webnovel file it touches.
 
 ### 7. Never fabricate
@@ -80,4 +84,4 @@ No invented sources, quotes, scores, rules, dates, test results or "verified" cl
 - Every edit to text that's live goes into the matching Webnovel file in the same step, and `python3 -I planning/publishing/tools/webnovel.py check <checkout>/webnovel` must report 0 files differ (CLAUDE.md "Book and Webnovel stay in step"). The script only reports; it never changes Webnovel files, and you must not make it.
 
 ### 10. When to stop and ask
-Only for: a hard stop named in a prompt; git refusing something; a merge conflict you can't resolve without losing someone's work; a "Left for Ganesh" item that blocks everything else in the prompt; running out of credit. Otherwise keep going and log.
+Only for: a hard stop named in a prompt; git refusing something; a merge conflict you can't resolve without losing someone's work; a "Left for Ganesh" item that blocks everything else in the prompt; the system actually refusing to continue (see rule 5). Otherwise keep going and log.
