@@ -428,7 +428,7 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 
 ### Slogan screen, Arc 3 (ch 39 to 54) (Ganesh, Dec 17; prompt 05 Step 1b, KNOCK_ON #12)
 - Same rule as Arc 1. A subagent read every dialogue line in arc3.md; I judged each hit in its scene (STORY_DEBUGGING.md: smallest change that keeps the beat). Prose plus the Continuity notes that quoted the old lines. Ch 38 is new and gets the screen when it is written.
-- Ch 39 (moves to ch 38): Ukai's "It's IQ. Volleyball sense. You can't teach it," became "It's IQ. Volleyball sense," (IQ stays for the ch 44 and ch 47 callbacks; "You can't teach it" was the poster half and praised Nagi out loud).
+- Ch 39 (moves to ch 38): Ukai's "It's IQ. Volleyball sense. You can't teach it." KEPT. The subagent flagged it and I first cut the last sentence; then I found it on KEEP.md (Ganesh approved that list on Dec 17) and put it back. It is Ukai's plain answer to Takeda-sensei's "Is that good?", not a line to the team.
 - Ch 42: Nekomata's "Don't help them. Don't hurt them either. Just play." became "Don't go after it. That's theirs to sort out. Play your own game."
 - Ch 45: Ukai's omnivores talk keeps the canon word; "Eat it. All of it. Every trick, every habit, every technique you see, eat it and take it home" became "When you see something that works, go and ask them how they do it."; the "Got it?" / "YES!" rally cut.
 - Ch 47: Tanaka's "I'm getting it back, Coach. One step at a time." became "I'm getting my spot back, Coach."
