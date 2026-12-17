@@ -6646,7 +6646,7 @@ Shimada was changing his shoes by the door.
 
 Nagi had prepared for this. He'd prepared for it since the second time Shimada served a ball nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
 
-He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
+He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I'd like to stand next to you while you serve, and ask about every ball, and copy the..."
 
 "Sure," said Shimada.
 
@@ -6751,7 +6751,7 @@ He thought about the gym in Sendai, and the setter, and the ball he hadn't calle
 - Nagi and Hinata: first to him with a towel after the face hit ("Nice receive. Wrong body part."), then stepped away for Kageyama's talk.
 - Nagi and Noya: "We're even." "My block was prettier." "Your feet were LATE!"
 - Nagi and Suga: Suga rubs his right fingertips after setting Asahi; Nagi walked away to give him the moment.
-- Nagi and Shimada: Nagi's full pitch was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the lot behind Shimada Mart. Yamaguchi walks up and asks Shimada himself: "Shimada-san. Can I come too? I want to learn that serve." (Ganesh, Dec 11: his own step, as in canon). Nagi: "Sundays. Behind Shimada Mart. I'll come get you."
+- Nagi and Shimada: Nagi's full pitch ("...and in exchange, I'd like to stand next to you while you serve, and ask about every ball, and copy the...", Dec 17: no "teach me", Ganesh's answer to 02) was cut off by "Sure." Cues: "Smack it and freeze. Don't wave goodbye." "If you can still see the logo, you didn't spin it." Sundays, the lot behind Shimada Mart. Yamaguchi walks up and asks Shimada himself: "Shimada-san. Can I come too? I want to learn that serve." (Ganesh, Dec 11: his own step, as in canon). Nagi: "Sundays. Behind Shimada Mart. I'll come get you."
 - Nagi and Asahi: the 2nd meat bun on the gym step. "You're not going to say anything about the game?" "You owe me two meat buns now. That's all I've got." Asahi never thanks Nagi for the block. Noya came out and stole half Asahi's bun.
 - Family: lost 2-0 "against a bunch of twenty-six-year-olds". Mio silently put a pudding cup by Nagi's plate. Nobody mentioned the bet.
 - Notebook: crossed out "stopped asking for the ball", wrote "He called for it." New page: Shimada's jump float cues. Thinking of the Sendai gym, his hand stays off his knee.
