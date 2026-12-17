@@ -29,3 +29,4 @@ New chapter numbers. Each item says the Arc 1 change, the later line it touches,
 
 
 Status, prompt 06 Step 2 (Dec 18): #7 DONE (the line is in planning/arc4/08_continuity.md; the Tokyo hook is cut from 06_soul.md). Only #9 is open, for Step 3.
+Status, prompt 06 Step 3 (Dec 18): #9 DONE (019 "Great King", map row rebuilt, listed in REPUBLISH_GUIDE.md). No item is open.
