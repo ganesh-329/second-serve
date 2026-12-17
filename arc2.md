@@ -2004,7 +2004,7 @@ On the far side, the big one crouched in the middle with his hands in front of h
 
 ## Chapter 26: Ace
 
-Kageyama looked at Hinata for a while. Then he bent his knees and waited.
+Kageyama looked at Hinata. Then he bent his knees and waited.
 
 Date Tech served. Daichi passed it high. Hinata ran, and the big one ran with him, and Kageyama set the quick, the way Hinata had asked.
 
@@ -2018,7 +2018,7 @@ Kageyama was under it. And then Daichi was running in from the right, and Tanaka
 
 Asahi came from behind him.
 
-Nagi saw him late, the way the blockers did. A big shape in the back row, four long steps, taking off behind the three-meter line for a pipe, the back-row hit up the middle, while every pair of green hands was still turned toward the orange hair. Asahi went up and stayed up. Nagi watched his head come up at the top of the jump and his eyes go over the net to the far end of the court, the empty part.
+Nagi saw him late, the way the blockers did. A big shape in the back row, four long steps, taking off behind the three-meter line for a pipe, while every pair of green hands was still turned toward the orange hair. Asahi went up and stayed up. Nagi watched his head come up at the top of the jump and his eyes go over the net to the far end of the court, the empty part.
 
 He hit it into the end line. It bounced up into the green balcony.
 
@@ -2088,7 +2088,7 @@ Tsukishima looked down at him. "...Hang on."
 
 "I'm a little jealous of you, honestly," said Asahi. "You don't look nervous at all."
 
-Tsukishima drank. "He's going to be loud up there whatever happens. Everyone's going to watch him." He put the cap back on. "So if there's trouble, I'll deal with it from the back."
+Tsukishima drank. "He's going to be loud up there whatever happens. Everyone's going to watch him." He put the cap back on. "So if there's trouble, I'll deal with it quietly, where nobody's looking."
 
 "Kiyose," said Ukai. "Here."
 
@@ -2192,15 +2192,15 @@ Kageyama walked past him to his spot. "Same as practice. Flatter."
 
 Date Tech served to Daichi. Daichi passed it to the net, and the set came out fast and low toward the antenna, a little quicker than in practice. Nagi was already on the short run.
 
-He saw the right-side blocker first. He was late. His feet were still setting when Nagi left the floor.
+He saw the right-side blocker first. The blocker was late. His feet were still setting when Nagi left the floor.
 
-Then the big one was there. He had come all the way across from the middle, and his hands went over the tape next to the late guy's. Nagi was already swinging. He turned the ball cross, away from the late hand, and it went into the big one's palms and dropped beside his own left foot.
+Then the big one was there. He had come all the way across from the middle, and his hands went over the tape next to the late guy's. Nagi was already swinging. He turned the ball cross, away from the late hand, and it went into the big one's palms and dropped beside Nagi's left foot.
 
 The drum went off on the far balcony. 13-14.
 
 Nagi landed and watched the ball roll away under the bench. Then he looked up. The big one was looking at him through the net. Then he turned away.
 
-*So that's what it looks like from this side. You see the hands, and then you're on the floor.*
+*So that's what it looks like from this side. You see the hands, and then the ball's on the floor.*
 
 "Oi," said Kageyama.
 
@@ -2224,7 +2224,7 @@ Karasuno sided out on a Tsukishima tip that dropped behind the block, and they r
 
 This time the right-side blocker was on time. His feet were set out on the line, and his outside hand was turned in toward the court. The big one was there too, right beside him.
 
-*Foot lies. Hand tells the truth.*
+*Foot lies. Hand tells the truth,* Tanaka had said in May, about his own feet.
 
 Nagi hit high off the outside hand. The ball came off the right-side blocker's fingertips and went flying wide past the sideline into the advertising boards. The line judge flicked her flag up and touched the top of it with her other hand, the sign that the ball had come off a blocker on its way out. 15-15.
 
@@ -2234,7 +2234,7 @@ Nagi hit high off the outside hand. The ball came off the right-side blocker's f
 
 Kageyama walked past him. "...That one was fine."
 
-They lost the next rally when the number 6 hit cross past Daichi again. Nagi stayed on his hitter with his hands up, like Ukai had said, and the ball went somewhere else. 15-16.
+They lost the next rally when the number 6 came from the back row and hit cross past Daichi again. Nagi stayed on his hitter with his hands up, like Ukai had said, and the ball went somewhere else. 15-16.
 
 At the dead ball Ukai raised his hand. Tanaka was already waiting in the substitution zone.
 
@@ -2264,7 +2264,7 @@ Suga laughed a little. "Kageyama'll tell you about it later."
 
 "Ah. He did."
 
-Ennoshita leaned around Suga from the other side. "That was a nice one off the hand. He didn't see it coming."
+Ennoshita leaned around Suga from the other side. "Thanks for that point."
 
 "Thank you."
 
@@ -2282,7 +2282,7 @@ On the court Nishinoya was already clapping. "Next one! Next one, Asahi-san!"
 
 Hinata rotated up to the front row after that, and scored a quick on his first ball back. The number 1 answered with a quick of his own on the next rally. Karasuno edged ahead, one point, then two, then three.
 
-The number 6 said something to the number 1 between rallies, grinning. Nagi couldn't hear it. The number 1 went red and yelled something back, and on the next ball he and the big one went up together on Asahi and stuffed it.
+At 22-20 the number 6 said something to the captain with the band between rallies, grinning. Nagi couldn't hear it. The captain only said, "Oi." On the next ball Asahi swung from the back row. The captain and the big one went up together and stuffed it. 22-21.
 
 Then Hinata's quick hit the big one's hands and fell, straight down, into the narrow space between the big one and the net, on Date Tech's side. The big one stood and looked at the spot on the floor. His shoulders went up and down once. The captain with the band came over and patted his back with both hands, talking fast, and the number 1 put an arm around his neck.
 
@@ -2294,7 +2294,7 @@ By then Hinata had rotated to the back row, and Nishinoya was in for him. Hinata
 
 "Asahi-san's up front," Hinata said. "It's fine. Asahi-san's up front."
 
-Karasuno served. Daichi dug Date Tech's attack, and Kageyama gave it to Asahi on the left, and the big one and the number 1 went up together and blocked it.
+Daichi served. He dug Date Tech's attack too, and Kageyama gave it to Asahi on the left. The big one and the captain with the band went up together and blocked it.
 
 It came off their hands and shot back over Karasuno's court toward the end line, toward Nishinoya, too far and too low for his arms. Nishinoya stuck his right foot out, sideways, and the ball hit the top of his shoe and went straight up.
 
@@ -2322,7 +2322,7 @@ Ukai's arms were folded. "Right now a high one's what the team needs."
 
 Suga had both hands on his knees.
 
-Asahi went up into it. The big one was there, and the number 1, and the captain with the band, all three of them. Asahi hit it straight into their hands, as hard as Nagi had seen anyone hit a ball in this life. It went through the top of the block. It clipped the tape, rolled along it, and dropped on the other side.
+Asahi went up into it. The big one was there, and the captain with the band, and the third blocker beside them. Asahi hit it straight into their hands, as hard as Nagi had seen anyone hit a ball in this life. It went through the top of the block. It clipped the tape, rolled along it, and dropped on the other side.
 
 The number 6 dove for it and missed by the width of a finger.
 
@@ -2338,7 +2338,19 @@ In the hallway afterward the team stood around the vending machines in their tra
 
 *His foot,* thought Nagi. *Match point, and Noya-san kept it up with his foot.* Satoshi would have cut that rally out for the Tuesday meeting and played it twice.
 
-"I'm the ace, but..." Asahi said. "Everyone out there was a hero. Really."
+Date Tech came down the hallway with their bags on their shoulders, on the way out. The big one walked in the middle of them again. The number 6 slowed down beside Asahi.
+
+"Ace-san," he said. "Nice last ball. Really annoying." He moved his bag to the other shoulder. "Guess we're the ones who want a rematch now."
+
+"Oi," said the captain with the band, over his shoulder. "Walk."
+
+The number 6 walked.
+
+"...Thank you?" Asahi said, to the end of the hallway.
+
+Nishinoya laughed so hard he had to hold on to the vending machine.
+
+"I'm the ace, but..." Asahi said, when Nishinoya had stopped. "Everyone out there was a hero. Really."
 
 Hinata turned around to Suga. "That was Suga-san's idea! He told us before the match! Hold the jump half a beat and they go up too early!"
 
@@ -2358,7 +2370,7 @@ Shimada leaned on the rail next to Nagi with his forearms crossed on top of it. 
 
 "Thank you."
 
-"That hit off the end guy's hand. That was good." He pointed his chin at the court below. "Yamaguchi says you're tossing the float behind you again."
+He pointed his chin at the court below. "Yamaguchi says you're tossing the float behind you again."
 
 Nagi looked at Yamaguchi.
 
@@ -2424,22 +2436,25 @@ Tsukishima came and leaned on the rail on Yamaguchi's other side. Shimada starte
 
 **Continuity (ch 26)**
 
-- Canon covered (ch 44 to 48, ep 17 to 18): after Aone's clean block, Hinata is blocked again; Noya saves it; Daichi, Hinata and Tanaka all rush the net, Date Tech goes with Hinata, and Asahi's pipe from behind Hinata scores (he looks at the far court before he hits); Asahi thanks Kageyama, Hinata and Noya; Hinata: no score but exciting; Kageyama: the strongest decoy is as cool as any ace; Hinata's quick through 2 blockers; Asahi wins set 1 (25-19); Ukai's rotation change so Aone faces Hinata less (canon: a double rotation; here Ukai puts the same six in a new order, because set 1's order keeps Tanaka and Tsukishima opposite each other); Asahi: can't only rely on Hinata; Hinata: he'll score as the strongest decoy; Asahi to Tsukishima about facing the big one; Hinata: flashy is his job, Tsukishima just endures; Asahi envies Tsukishima; Tsukishima handles trouble from the back; Asahi and Tsukishima block Aone's quick; Moniwa misses a block on Asahi; Futakuchi's jump serves; Hinata switched back to the front rotation and scores; Kamasaki answers with a quick; Futakuchi teases Kamasaki, Kamasaki blocks Asahi; Hinata's quick falls between Aone and the net; Aone's frustration and his seniors reassuring him; 24-22, Hinata rotates out; Asahi blocked, Noya's foot save; Suga, Hinata, Noya call to Asahi; Kageyama hesitates; Suga and Asahi call to him; the high set; Takeda asks why high, Ukai says it's what the team needs; Asahi through the block, the ball clips the tape and drops; Futakuchi misses by a hair; Aone's handshake with Hinata; Asahi's "everyone's a hero"; Hinata credits Suga with the idea of holding the jump half a beat (ch 25's held jump); Suga, who sat the whole match, wants to win one with his own toss someday (Dec 11, Duet reader B: he never played here); Daichi glad he still wants to fight; Seijoh's first match on the next court, Oikawa's serve and consecutive aces.
-- Invented or unverified: 13-9 after the pipe; set 2 scores 13-13 to 15-16; 23-21 (Hinata's quick off Aone) and 23-22 (Hinata's serve lost) before 24-22; the final 25-22 (only 24-22 is on the wiki); the exact canon wording of every line (all paraphrased); Ukai's tactical reason for the sub; Hinata holding Nagi's sleeve; Shimada and Yamaguchi at the railing; Shimada's comment on Nagi's float toss.
+- Canon covered (ch 44 to 48, ep 17 to 18): after Aone's clean block, Hinata is blocked again; Noya saves it; Daichi, Hinata and Tanaka all rush the net, Date Tech goes with Hinata, and Asahi's pipe from behind Hinata scores (he looks at the far court before he hits); Asahi thanks Kageyama, Hinata and Noya; Hinata: no score but exciting; Kageyama: the strongest decoy is as cool as any ace; Hinata's quick through 2 blockers; Asahi wins set 1 (25-19); Ukai's rotation change so Aone faces Hinata less (canon: a double rotation; here Ukai puts the same six in a new order, because set 1's order keeps Tanaka and Tsukishima opposite each other); Asahi: can't only rely on Hinata; Hinata: he'll score as the strongest decoy; Asahi to Tsukishima about facing the big one; Hinata: flashy is his job, Tsukishima just endures; Asahi envies Tsukishima; Tsukishima will handle trouble quietly, behind the scenes ("where nobody's looking"); Asahi and Tsukishima block Aone's quick; Moniwa misses a block on Asahi; Futakuchi's jump serves; Hinata switched back to the front rotation and scores; Kamasaki answers with a quick; Hinata's quick falls between Aone and the net; Aone's frustration and his seniors reassuring him; 24-22, Hinata rotates out; Asahi blocked, Noya's foot save; Suga, Hinata, Noya call to Asahi; Kageyama hesitates; Suga and Asahi call to him; the high set; Takeda asks why high, Ukai says it's what the team needs; Asahi through the block, the ball clips the tape and drops; Futakuchi misses by a hair; Aone's handshake with Hinata; Asahi's "everyone's a hero"; Hinata credits Suga with the idea of holding the jump half a beat (ch 25's held jump); Suga, who sat the whole match, wants to win one with his own toss someday (Dec 11, Duet reader B: he never played here); Daichi glad he still wants to fight; Seijoh's first match on the next court, Oikawa's serve and consecutive aces.
+- Moved from canon (ours, H-033): Futakuchi needles the captain with the band (Moniwa), not Kamasaki, and Moniwa and Aone stuff Asahi's back-row swing at 22-21 (Kamasaki and Aone are never in the front row together in this order); at match point the block is Aone, Moniwa and the third front-row blocker.
+- Invented or unverified: 13-9 after the pipe; set 2 scores 13-13 to 15-16; 23-21 (Hinata's quick off Aone) and 23-22 (Hinata's serve lost) before 24-22; the final 25-22 (only 24-22 is on the wiki); the exact canon wording of every line (all paraphrased); Ukai's tactical reason for the sub; Hinata holding Nagi's sleeve; Shimada and Yamaguchi at the railing; Shimada's comment on Nagi's float toss; Futakuchi's hallway line (H-031): "Ace-san. Nice last ball. Really annoying." "Guess we're the ones who want a rematch now." Moniwa: "Oi. Walk." Asahi: "...Thank you?" Noya laughs holding the vending machine.
 - Nagi went in for Tanaka at 13-13 in set 2 (Ukai: Date Tech's right-side blocker had Tanaka's timing after a whole set; Nagi's shorter run, higher contact and a flatter set to the antenna make him start over). Tanaka: "I don't like it." ... "I'm just saying it. Okay." (quote updated Dec 4 to match the prose) Then he told Nagi the right-side blocker leaves his outside hand open when he's on time. Ukai's orders: don't hit into the big one, go off the outside hand or tip; stay on your hitter on the block.
-- On court: Nagi went cross into the big one and got stuffed (13-14). Kageyama: "The right side was late. Why'd you go cross?" "Next time go at the late guy." Nagi's short serve-receive went too far off the net; Kageyama set him high out of the corner, and Aone came across with the right-side blocker and stuffed him again (13-15). Then he tooled the outside hand of a two-man block, the right-side blocker with Aone right beside him (15-15). (Dec 4 editorial pass, Ganesh's Nov 13 decision: Aone stuffs Nagi twice and Nagi tools a block with Aone in it; arc3's Ukai POV, "after Aone had stuffed him twice", now holds. Before, 13-15 was Kageyama setting Asahi off the bad pass, a Date Tech block touch, Daichi's second-touch free ball put away.) Kageyama: "...That one was fine." Tanaka came back at 15-16: "Nice hand."
-- Bench after: Suga ("How was it? Up close." "Fast. Faster than from upstairs."), Ennoshita ("That was a nice one off the hand.").
-- Nagi's inner line on being stuffed: "You see the hands, and then you're on the floor."
+- On court: Nagi went cross into the big one and got stuffed (13-14). Kageyama: "The right side was late. Why'd you go cross?" "Next time go at the late guy." Nagi's short serve-receive went too far off the net; Kageyama set him high out of the corner, and Aone came across with the right-side blocker and stuffed him again (13-15). Then, with Tanaka's own words in his head ("*Foot lies. Hand tells the truth,* Tanaka had said in May, about his own feet."; the motto is Tanaka's, ch 21), he tooled the outside hand of a two-man block, the right-side blocker with Aone right beside him (15-15). (Dec 4 editorial pass, Ganesh's Nov 13 decision: Aone stuffs Nagi twice and Nagi tools a block with Aone in it; arc3's Ukai POV, "after Aone had stuffed him twice", now holds. Before, 13-15 was Kageyama setting Asahi off the bad pass, a Date Tech block touch, Daichi's second-touch free ball put away.) Kageyama: "...That one was fine." Tanaka came back at 15-16: "Nice hand."
+- Bench after: Suga ("How was it? Up close." "Fast. Faster than from upstairs."), Ennoshita ("Thanks for that point."). Shimada no longer praises the tool at the rail (too many reacting to one hit).
+- Nagi's inner line on being stuffed: "You see the hands, and then the ball's on the floor."
 - Railing: Shimada told Nagi he's tossing the float behind him ("Toss it where you're going to hit it."). Yamaguchi noticed Oikawa's toss lands in the same place every time and asked Shimada to spend Sunday only on the toss ("Bring the ball. Mine's flat."). Tsukishima came back with tea; the secret holds. Oikawa's "I'll show you my serve. From very close." is in Nagi's head (ch 10, where Oikawa said "From very, very close.").
 - The eye did not fire this chapter.
 - No status card.
 - Next: Ch 27 "Scouting Seijoh" (canon ch 48 to 50): end of day 1 (home? dinner? Mio and Dad, who were in the stands), day 2, Seijoh. Nagi and Oikawa, 2 people who watch the same way.
 - Editorial pass (Dec 4, 2026), light line edit; no scene cut, moved or added. Numbers follow the Dec 4 rule (three green jerseys, four long steps, one by one, two rows of six circles, twenty-five points, "Two more things.", second floor, thirty meters, "The whole two hours?"). Kept as digits: scores, jersey numbers ("the number 6", "the number 1"), set labels ("set 1", "set 2").
 - Plain English and style (Dec 4): cut the tic "for a while" (first line) and "for a fraction of a second" (Kageyama's hands now "stop at the top, a beat too long"); negative parallelisms reworded: Tanaka's "It's not your fault! It's Coach's!" is now "Blame Coach!", Ukai's "Not now. When I say." is now "this set, when I say.", "Nishinoya didn't reach for it." and "Except the ball didn't hit the floor." cut, Shimada's "He doesn't chase it." cut. The Satoshi aside after 25-22 ("At the club I'd have clipped that rally for the Monday meeting...") was cut Dec 4; on Dec 12 (D025-02) a new one came back after the hallway, on Noya's foot save: "Satoshi would have cut that rally out for the Tuesday meeting and played it twice." It is the one Satoshi aside in the chapter (Tuesday, as in ch 29's meetings). No manga-editor line is on the page.
-- First use in the book, explained in the scene (Ganesh, Dec 4): "pipe" ("taking off behind the three-meter line for a pipe, the back-row hit up the middle"); the line judge's touch signal ("the sign that the ball had come off a blocker on its way out").
+- First use in the book (Ganesh, Dec 4): "pipe" (the gloss "the back-row hit up the middle" was cut Dec 17 under the Dec 11 glossary rule; "back row", "behind the three-meter line" and "up the middle" around it show what it is, and pipe is in GLOSSARY.md); the line judge's touch signal ("the sign that the ball had come off a blocker on its way out").
 - Set 2 lineup (Dec 4, volleyball fix): Ukai says "Same guys, new order." and moves the magnets around (was "Same lineup, different start ... He moved 2 magnets ... So we shift 1 spot."). Set 1's serving order (ch 25) has Tanaka opposite Tsukishima, so no shift of it can put Nagi (in for Tanaka) at left front with Tsukishima in the middle, as set 2 needs.
-- Score path (bookkeeping, not in the text; Dec 4): Set 1 continues ch 25's path: Date Tech serves at 12-9 into Kageyama's serving rotation (Tanaka, Hinata, Daichi in front; Noya in for Tsukishima); Asahi's pipe from the back middle sides out, 13-9, Tanaka serves. 25-19 is legal, e.g. with seven side-outs, so Hinata is serving at 24-19 and Asahi is front left. Daichi and Tanaka "running in from the right / left" is after the serve, when front-row players may switch. Set 2 (Karasuno serves first): serving order Kageyama, Hinata, Daichi, Tsukishima, Tanaka, Asahi; one legal start is Kageyama serving. At 13-13 Date Tech serves; Karasuno has Hinata in the serving spot (Noya in for him), Daichi, Tsukishima and Tanaka (Nagi, left front) in front, Asahi and Kageyama behind. 13-14, 13-15 (Aone's two stuffs); Tsukishima's tip sides out 14-15, Daichi serves (Tsukishima, Nagi, Asahi in front; Nagi slides left); tool 15-15; 15-16; Tanaka back in. Tanaka's cross 16-16 (Tsukishima serves); 17-16; Asahi blocked 17-17; 18-17 (Tanaka serves; Asahi, Kageyama, Hinata in front, Noya in for Tsukishima); Hinata's quick 19-17; the number 1's quick 19-18; 20-18 (Asahi serves), 21-18; Asahi's back-row hit stuffed 21-19; 22-19 (Kageyama serves); 22-20, 22-21; Hinata's quick off Aone 23-21 (Hinata serves); 23-22; 24-22 (Daichi serves; Tsukishima, Tanaka, Asahi in front, Noya in for Hinata); Noya's foot, Asahi through the block, 25-22. Every rally is legal.
+- Score path (bookkeeping, not in the text; Dec 4): Set 1 continues ch 25's path: Date Tech serves at 12-9 into Kageyama's serving rotation (Tanaka, Hinata, Daichi in front; Noya in for Tsukishima); Asahi's pipe from the back middle sides out, 13-9, Tanaka serves. 25-19 is legal, e.g. with seven side-outs, so Hinata is serving at 24-19 and Asahi is front left. Daichi and Tanaka "running in from the right / left" is after the serve, when front-row players may switch. Set 2 (Karasuno serves first): serving order Kageyama, Hinata, Daichi, Tsukishima, Tanaka, Asahi; one legal start is Kageyama serving. At 13-13 Date Tech serves; Karasuno has Hinata in the serving spot (Noya in for him), Daichi, Tsukishima and Tanaka (Nagi, left front) in front, Asahi and Kageyama behind. 13-14, 13-15 (Aone's two stuffs); Tsukishima's tip sides out 14-15, Daichi serves (Tsukishima, Nagi, Asahi in front; Nagi slides left); tool 15-15; 15-16; Tanaka back in. Tanaka's cross 16-16 (Tsukishima serves); 17-16; Asahi blocked 17-17; 18-17 (Tanaka serves; Asahi, Kageyama, Hinata in front, Noya in for Tsukishima); Hinata's quick 19-17; the number 1's quick 19-18; 20-18 (Asahi serves), 21-18; 21-19; 22-19 (Kageyama serves); 22-20; Moniwa and Aone stuff Asahi's back-row swing 22-21; Hinata's quick off Aone 23-21 (Hinata serves); 23-22; 24-22 (Daichi serves; Tsukishima, Tanaka, Asahi in front, Noya in for Hinata); Aone and Moniwa block, Noya's foot, Asahi through Aone, Moniwa and the third blocker, the number 6 dives from the back row, 25-22. Every rally is legal (logs ch25_26_datetech_set1 and ch26_datetech_set2, no errors).
+- Date Tech rotation (H-034), checked rally by rally in both logs: the big one is in the front row at every rally that names him (13-9, the two stuffs on Nagi, 15-15, 17-17, 22-21, 23-21, the last ball) and in the back row at 24-19 of set 1 (a two-man block) and while the number 1 has his quick at 19-18; the number 1 and the big one are never front together; the number 6 is front at 13-13 and back row at 15-16, 16-16 and the last ball.
 - For ch 27 (Dec 4 pass): Nagi's tool is now his third swing at Aone's block, after two stuffs. Ch 27 must change Oikawa's lines to "The first one, you changed your mind in the air and went into their big boy. The second one, he got you again. The third one, you looked at the end guy's hand, and then you hit the hand.", Nagi's thought to "before the third hit yesterday", and its block to "going into the big one twice".
+- Rewrite Dec 17 (prompt 05, LIGHT): H-031 (the hallway rematch line, Futakuchi's own turned around), H-033 (Moniwa and Aone at 22-21 and the last ball), H-034 (rotation line), H-035 (25-22 is canon: the wiki gives 25-22). KNOCK_ON #10: the motto is named as Tanaka's. Shimada's praise cut; Ennoshita's line is a thanks for the point; the pipe gloss cut.
 
 ## Chapter 27: Scouting Seijoh
 

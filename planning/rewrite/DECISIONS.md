@@ -292,3 +292,10 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **Eye cost:** heavy eyes for a few rallies (Dec 17 rule). The eye beat now says once that knowing came in the same blink as the move (checker MUST).
 - **Checker notes taken:** Date Tech's time-out shown on their whiteboard, not overheard across the court; "You're so fast!" in normal case; chained sentences split; "The blocker stood listening"; Tanaka's ball goes in at the sideline, not into the railing (ch 26's pipe keeps the balcony bounce); Shimada's line no longer has a narration sentence inside it.
 
+### Ch 26 "Ace" (LIGHT)
+- **H-031:** hallway, the number 6 to Asahi: "Nice last ball. Really annoying." "Guess we're the ones who want a rematch now." Captain: "Oi. Walk." Asahi: "...Thank you?"
+- **H-033:** 22-21 the captain with the band and the big one stuff Asahi's back-row swing after the number 6 needles the captain; at match point the blockers are the big one, the captain and the third front-row man (the number 1 is never front with the big one).
+- **H-034 / H-035:** rotation line in the Continuity block; 25-22 listed as canon.
+- **KNOCK_ON #10:** "*Foot lies. Hand tells the truth,* Tanaka had said in May, about his own feet."
+- **Checker notes taken:** split the 22-21 chain; pronouns in the first stuff ("The blocker was late.", "beside Nagi's left foot"); "the ball's on the floor"; Tsukishima's line now "quietly, where nobody's looking" (canon's behind-the-scenes sense; "from the back" read as back row); the pipe gloss cut (Dec 11 glossary rule); Shimada's praise cut and Ennoshita's line is "Thanks for that point."
+
