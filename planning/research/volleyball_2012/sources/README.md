@@ -1,6 +1,6 @@
 # Sources for RULES_2012.md
 
-All read on Dec 17, 2026 through a web reader. **No copies are saved here.** Ganesh has a standing rule, "Ask me before this: Download anything", so I read the PDFs online and recorded what I read instead of downloading them (prompt 01 allows this: "If you can't download it, record the URL and what you read"). Ganesh said yes on Dec 17, but this session's network refuses the four hosts marked * (403, host not allowed), so the files are still missing. They can be saved here once those hosts are allowed for this environment, or from copies Ganesh drops in the project files.
+All read on Dec 17, 2026 through a web reader. Ganesh said yes to saving the PDFs (Dec 17), and once he opened the network the coordinator fetched three of them on **Dec 17, 2026 at 06:56 UTC**; they are saved in this folder (table below, with SHA-256). The fourth, the FIVB 2009-12 rulebook at websites.mygameday.app, now answers with the site's own 403 Forbidden page, so it is not saved. The FIVB's own site (www.fivb.org) is not reachable from this session either, so no official copy of the 2009-12 text is here. Everything RULES_2012.md quotes from it rests on the online read of Dec 17 and has no page numbers yet. Nothing was fetched from a mirror or an unofficial copy.
 
 | Short name | What it is | URL |
 | --- | --- | --- |
@@ -17,3 +17,14 @@ All read on Dec 17, 2026 through a web reader. **No copies are saved here.** Gan
 | FIVB 2025-2028 changes | vbahk summary: serving team free to stand anywhere at the serve | https://vbahk.org.hk/items/media/Refereeing/202528_Volleyball_Rules/VB/fivbvolleyball_rulesmodification20252028.pdf |
 
 Not found: the JVA 2012 rulebook text; a 2012 national high school federation rulebook; the 2012 Miyagi prelim formats; the 2012 Inter-High nationals format.
+
+## Saved files
+
+| File | Source (short name) | Link fetched | Fetched | SHA-256 |
+| --- | --- | --- | --- | --- |
+| fivb_rules_changes_2014_highlighted.pdf | vbahk comparison | https://www.vbahk.org.hk/items/media/Refereeing/vbrules_of_the_game__pertinent_changes_2014__en_highlighted.pdf | Dec 17, 2026, 06:56 UTC | 7423c3df1c8698142ecdbc0377ec0dfefddeebbaccb8775a955be41f60701840 |
+| H25rule_kaisei-renraku.pdf | Yamagata H25 | https://www.volleyball.yamagata-koutairen.jp/image/i-file/H25/H25rule_kaisei-renraku.pdf | Dec 17, 2026, 06:56 UTC | baebefae533fc199b90de4f39031fdb9a40788cd3315cecad42b8ca4def41f21 |
+| rule_kaisei2015.pdf | Gakken 2015 | https://gakkokyoiku.gakken.co.jp/wp-content/uploads/2023/04/rule_kaisei2015.pdf | Dec 17, 2026, 06:56 UTC | cbb2fcf59bc928c7175d06316b6c9952a6d876b56688676a4e86a2c8f94891cf |
+| (not saved) | FIVB 2009-12 | https://websites.mygameday.app/get_file.cgi?id=1061478 | Dec 17, 2026, 06:56 UTC: the site's own 403 Forbidden page | |
+
+**What the saved files confirm about cards (checked Dec 17).** Yamagata H25, page 3, lists under 【改正点】 (changes for fiscal 2013) item (8) minor misconduct: stage 1 a verbal warning through the game captain, stage 2 a yellow card, "not in itself a sanction", written on the score sheet with no immediate penalty (rule 21.1); and item (9) the new card list: warning no penalty, penalty red card, expulsion yellow and red together, disqualification yellow and red apart (rule 21.6). Because H25 lists these as April 2013 changes, it supports RULES_2012.md's reading that the 2012 cards worked differently. The 2009-12 wording itself (21.3.1 penalty with a yellow card, 21.6 card list) still comes only from the online read; page numbers wait for an official copy.
