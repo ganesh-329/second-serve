@@ -202,7 +202,7 @@ The third time through he had to put his hand over his mouth to keep from laughi
 
 Then he skipped to the afternoon, the careful game. There was nothing to circle in it. The figure stood with quiet feet and watched the setter and dug what came at it and missed what didn't, and was never early, and never wrong, and never anything.
 
-He knew that figure. He'd fast-forwarded past it 10,000 times. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning. Nobody gave that player the ball at twenty-four all.
+He knew that figure. He'd spent eight years fast-forwarding past it. A tidy receiver on a team that lost, the kind no coach ever asked about on a Tuesday morning. Nobody gave that player the ball at twenty-four all.
 
 He paused it and found he was leaning closer.
 

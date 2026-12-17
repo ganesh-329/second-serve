@@ -114,7 +114,7 @@ Shimada was changing his shoes by the door.
 
 Nagi had prepared for this. He'd prepared for it since the second time Shimada served a ball nobody could touch. He'd learned from Oikawa that you came in with a full pitch, every angle covered, because people with good serves guarded them like gold.
 
-He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I would like you to teach me..."
+He bowed. "Shimada-san. I have a proposal. I can carry heavy things, I'll restock shelves at your store for free on Sundays, and in exchange, I'd like to stand next to you while you serve, and ask about every ball, and copy the..."
 
 "Sure," said Shimada.
 

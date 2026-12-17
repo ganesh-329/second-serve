@@ -80,7 +80,7 @@ He'd decided somewhere around 24-22, while he was watching the toss for the seco
 
 He bowed, a little too deep.
 
-"Please teach me your jump serve," he said. "I'll pay."
+"Please teach me your toss," he said. "For the jump serve. I'll pay."
 
 The whole of Karasuno went silent.
 
@@ -266,7 +266,7 @@ Upstairs, after the bath, he sat on the floor with his back against the bed, bec
 >
 > Watched our receive all through set 3 from behind the bench. Saw me shank 1 into the table. Served Tsukishima. **Picks the one who'll mind most.**
 >
-> Smiled at the quick. Shut down for half a beat when I asked to learn his serve. **He hates being asked.** Kageyama went stiff when I asked. Number 4 looked at Kageyama 1st.
+> Smiled at the quick. Shut down for half a beat when I asked to learn his toss. **He hates being asked.** Kageyama went stiff when I asked. Number 4 looked at Kageyama 1st.
 >
 > Daichi found the formation fix while I was still on the 1st half of it. No tape. Remember that.
 >

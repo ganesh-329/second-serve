@@ -144,7 +144,11 @@ The door slid shut behind him.
 
 Yamaguchi stood at the net with a ball in his hands, looking at the door.
 
-"He's going to watch me mess it up," he said. "On Saturday. In front of everybody."
+"Tsukki ate it at lunch," he said. "The cake. All of it. He called it bribery the whole time."
+
+"It was."
+
+"I know." He spun the ball once between his palms. "He's going to watch me mess it up. On Saturday. In front of everybody."
 
 "Probably."
 
