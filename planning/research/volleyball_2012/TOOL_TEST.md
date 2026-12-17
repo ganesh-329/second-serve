@@ -62,6 +62,16 @@ I tried dropping each landmark in the stretch, alone and in pairs, and ran the t
 
 So one possible fix: move the King story to a score on Tsukishima's run (7-7, 8-7 or 9-7), and put the third block on that run too (for example 9-7 or 10-7 instead of "at 9-9"), with Hinata's side coming back from 10-7 to 10-10 on Kageyama's serve before the ace. Other fixes exist if prompt 03 prefers to change a server instead (dropping all the score landmarks from 6-7 to 10-10 leaves three orders that fit). Which beat moves is a story choice, so it's prompt 03's.
 
+### Ganesh's idea: change only the summary paragraph (tested Dec 17)
+
+Ganesh (Dec 17): the King story at 7-8 is a scene, while the 9-9 and 10-10 lines are a one-paragraph summary after it, so the cleanest fix may be to change the numbers in that summary and leave the King scene alone. Prompt 03 should weigh both options and pick the one that disturbs the story least.
+
+Tested with the checker, book unchanged:
+
+- **Summary numbers only, King left at 7-8: does not fit.** I tried the third block at every score from 7-8 to 10-10, dropped the 9-9 and 10-10 numbers altogether, and gave the ace to Hinata or Tanaka instead of Kageyama. None fits. The reason is the King's own score: once Hinata's side leads 7-8 after the 7-7 block, it can win only two more rallies before 10-10, and Kageyama cannot be serving at 10-10 on any order of rallies.
+- **Smallest fix that fits: two numbers, no scene moves.** Change the King scene's "At 7-8" to "At 7-7" (or 8-7), and the summary's "a third time at 9-9" to "at 9-7" (or 8-7). "Tanaka tied it at 10-10", the ace, 11-11 and everything after stay. The set then runs as the table above: Tsukishima serves Sho's side to 10-7, Hinata's side comes back with three straight, the last two on Kageyama's serve, and Tanaka ties it. Checked: King 7-7 with the third block at 7-7, 8-7 or 9-7 all fit; King 8-7 fits with the block at 8-7 or 9-7.
+- What changes for the reader: the King talk happens with Hinata's side level or behind, and the summary becomes a comeback for Hinata's side, which may suit Tanaka tying it. Prompt 03 decides.
+
 ### Everything else in the set fits
 
 - 0-0 to 6-7: every named server and score fits (Tsukishima, Kageyama to 0-5, Yamaguchi at 1-5 and 2-5, Hinata at 2-6, Sho's net serve at 3-6).
