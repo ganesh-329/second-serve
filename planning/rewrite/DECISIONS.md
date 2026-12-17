@@ -451,3 +451,10 @@ Judged by STORY_DEBUGGING.md and his aim (a calm check-up where rest puts Nagi r
 - Wednesday scenes added for a reason each: Saeko's voices (Tanaka owns the study trick, and it's how Nagi finally hears who's crying), Kageyama's 24 (seeds the fail), Nagi's 44 (moved from ch 40's card).
 - Checker fixes taken: Suga's promise reaches past Wednesday ("And Thursday, and Friday"); no quick from Suga to Hinata (only Kageyama sets it); clock ("After the passage", not "At seven"); Nagi asks Suga at lunch; the window detail cut to the notebook, the Ukai door chat cut; Mom's 6/7 became a star (all seven right), the calendar became three fingers; the jump line moved from Tsukishima to Kageyama so Tsukishima keeps one line; voices trick explained in Tanaka's words; Suga's old test is his first-year paper; Takeda-sensei's double "31" and "he meant it" cut (too sweet, after the milk note); Dad's second newspaper beat cut; Nagi reports his 38.
 - Left short (2,561 words) rather than padded.
+
+### Ch 40 (Villager B)
+- Takeda-sensei's ask (KNOCK_ON #20, step 2): seen through the open staff-room door after the results, bow held, the vice principal's glasses off, no words. Options (a) overheard words, (b) the bow, (c) Tanaka reports it. Chose (b), per the card; ch 39's lit window is the only earlier seed.
+- Ushiwaka (H-061): Hinata's shout outside 1-4 Thursday morning; the run is Wednesday night after the library, so it fits ch 39's evenings.
+- Mom's exam morning: "They're mine." became "I made them." (clear); the stacked hand images cut after the milk note.
+- Hook: Nagi's ambition line cut so the bow and the two empty places are what linger.
+- Full checker list in cards/ch40.md.

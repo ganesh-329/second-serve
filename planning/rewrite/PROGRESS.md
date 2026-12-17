@@ -109,3 +109,4 @@ One line per finished step, with its commit. On a resume: `git pull`, read this 
 - Ch 38 "Light work" written (NEW, 4,622 words): H-059, H-060, H-013, H-107, H-106; chapter.py NOT_WRITTEN emptied; ch 39 trimmed to its practice-test part until its rewrite (this commit).
 - Dec 17: ch 38 Kageyama's birthday milk cut at Ganesh's ask (scene ends on Ukai's line); card, continuity, DECISIONS updated. Similar gestures flagged to him, not changed.
 - Dec 17: ch 39 "Red pen" rewritten (2,561 words; hook now Takeda-sensei's lit window).
+- Dec 17: ch 40 "Villager B" rewritten (3,800 words): H-060 to H-064, KNOCK_ON #19, #20 step 2; Mom's exam morning (NEW).
