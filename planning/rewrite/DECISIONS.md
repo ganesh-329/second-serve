@@ -223,3 +223,10 @@ Cards: planning/rewrite/cards/ (README, ch01 to ch20, four match cards with eigh
 - **Dad's door frame (design family beat):** Dad gets up with the pencil and the tape measure; Nagi says "Give it till June." It shows the family's quiet care without a number, and pays off at *187. Jun.* (KNOCK_ON #5).
 - **Noticers rationed:** Kuroo's "You quit checking on everybody" cut (CORE habit 1); Kuroo keeps his joke and his handshake line, Kenma keeps his look.
 - **The owner gets the last line:** the club room scene ends on Daichi's "Sit" and everyone sitting at once.
+
+### Renumbering to V2 (end of Arc 1), Dec 17
+- Done in one commit as 05 step 2.8 asks. Mapping: 1 to 15 unchanged; old 16 to 36 add one; old 37 to 52 add two. New ch 16 "Both feet" sits in arc1.md; arc3.md starts at ch 39 until ch 38 "Light work" is written in the Arc 3 run.
+- chapter.py knows ch 38 is not written yet (NOT_WRITTEN): `check` and `stats` skip it with a note, and `extract 38` stops with a clear error, so nothing passes silently.
+- Not renumbered, on purpose: canon chapter and episode numbers, historical notes that quote old numbers ("revision pass of ch 1 to 31", "was ch 26"), and the bible's Option B history line. Arc 1 lines written today were already in V2 numbers and kept.
+- Left for prompt 06 (RUN_PLAN.md scope): CLAUDE.md, the CORE file, handofff.md, STATE.md and the Arc 4 plan files still use Dec 11 numbers. CHAPTER_MAP.md says so.
+- The staged copy planning/rewrite/new_chapters/ch16_both_feet.md stays; deleting it needs Ganesh's OK.
