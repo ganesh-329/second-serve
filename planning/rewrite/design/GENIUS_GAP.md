@@ -26,14 +26,16 @@ Growth shows through training results, match performance and coach feedback (CLA
 | Apr, day 1 (ch 1) | About 40 clean wall passes of 200 | Nagi, the wall | Now |
 | Apr, day 2 to 3 (ch 2 to 3) | Tanaka's wrist turn: shown once, the sixth ball lands cross | Tanaka | Now |
 | Apr, week 2 (ch 6) | Notebook: *Wall: 118/200.* under *Slow.* | Nagi's notebook | NEW (one line) |
-| Apr 21 (ch 8) | "On your sixth day you hit over Tanaka and through Hinata." | Daichi | Now |
-| May (ch 13) | Ukai starts a clipboard. "Name. Pass. Good, bad, ugly." First tally for Nagi: mostly ugly | Ukai | NEW (fixes the missing "Ask me again Wednesday" too, see UKAI.md) |
+| Apr 10 (ch 8) | "On your sixth day you hit over Tanaka and through Hinata." | Daichi | Now |
+| Apr 16 (ch 13) | Ukai turns up with his grandfather's clipboard | Ukai | NEW |
+| Apr 18 to 27 (NEW chapter after old 15) | The Wednesday check, "Better. Still no. Ask me next month." Ukai's first tally sheet: "Name. Pass. Good, bad, ugly." Mostly ugly for Nagi | Ukai | NEW (pays "Ask me again Wednesday", see UKAI.md) |
 | Golden Week (ch 16) | Mio reads *Wall: 171/200* over his shoulder and says nothing; she writes it on her own hand | Mio | NEW |
-| Jun (ch 20) | Ukai's receive drill: "Fifty a day. I'm counting." | Ukai's clipboard | NEW reason line (UKAI.md) |
+| May (ch 20) | Ukai's receive drill: "Fifty a day. I'm counting." | Ukai's clipboard | NEW reason line (UKAI.md) |
 | Jun (ch 28) | "Your receive's still the worst on this bench, Kiyose. It's also twice what it was in April." The number now rests on the clipboard the reader has seen | Ukai | Now (anchored) |
 | Jun (ch 34, Tanaka POV) | Tanaka remembers it took him most of a year to learn the wrist turn; the kid had it by the sixth ball | Tanaka | NEW (one paragraph) |
 | Jun (ch 35) | *187. Jun.* The height didn't move. The body is what holds him back | Dad, the door frame | Now |
-| Jul (ch 37) | "He's guessing from the sound, and he's right more than he's wrong." / "It's IQ. Volleyball sense. You can't teach it." | Ukai to Takeda-sensei | Now |
+| Jun 11 (NEW chapter after old 36, from old ch 37's opening) | "He's guessing from the sound, and he's right more than he's wrong." / "It's IQ. Volleyball sense. You can't teach it." | Ukai to Takeda-sensei | Now (moved with its scene) |
+| Jun 11 to 24 (same chapter) | Ukai tallies Nagi's end-line calls for two weeks and doesn't show him | Ukai's clipboard | NEW |
 | Jul (ch 40, Kenma POV) | "That's a lot to fix in two months." | Kenma | Now |
 | Jul (ch 43) | Yaku's ten in a row; "Again tomorrow. Or it was luck." | Yaku | Now |
 | Jul (ch 45, Ukai POV) | Ukai turns his clipboard back to April and reads the columns. He doesn't like what the numbers say about how long other boys take. "It's IQ." / "And an arm." | Ukai | NEW beat inside a kept chapter |
@@ -63,7 +65,7 @@ The clipboard is the spine of the ladder. It belongs to Ukai (his first year coa
 - **What Nagi thinks:** the camp is full of people better than him (Bokuto, Akaashi, Kuroo, Yaku), and the notebook fills with faults. His legs go heavy. The eye costs him.
 - **What others see:** a first year who in four months reads like a third year and has a strength problem anyone can name.
 - **Who notices (H-084 fix, NAG-09):** the current ch 42 to 46 stack has six notices in five chapters. The rewrite keeps four and spaces them out:
-  1. Ukai to Takeda-sensei, ch 37 (kept; Nagi only overhears it, and uses it later in the car in ch 42).
+  1. Ukai to Takeda-sensei, ch 37's opening, which moves into the NEW chapter after old 36 (kept; Nagi only overhears it, and uses it later in the car in ch 42).
   2. Kenma, ch 40 (his own POV, private).
   3. Ikkei, ch 42 (kept: "Half the time. The other half he's a scarecrow with a notebook." The insult is half of it).
   4. Ukai, ch 45 (his POV, with Takeda-sensei; Nagi asleep upstairs).
